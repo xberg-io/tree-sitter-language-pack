@@ -197,4 +197,5 @@ Part of [tree-sitter-language-pack](https://github.com/xberg-io/tree-sitter-lang
 - [crawlberg](https://docs.crawlberg.xberg.io) — web crawling and scraping with HTML→Markdown and headless-Chrome fallback.
 - [html-to-markdown](https://docs.html-to-markdown.xberg.io) — fast, lossless HTML→Markdown engine.
 - [liter-llm](https://docs.liter-llm.xberg.io) — universal LLM API client with native bindings for 14 languages and 165 providers.
+- [Sponsor Xberg.io](https://github.com/sponsors/xberg-io) — fund maintenance, benchmarks, and releases across the ecosystem.
 - [Discord](https://discord.gg/xt9WY3GnKR) — community, roadmap, announcements.
