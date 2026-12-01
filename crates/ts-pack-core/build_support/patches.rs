@@ -77,7 +77,11 @@ fn apply_grammar_patches(
     definitions: &BTreeMap<String, LanguageDefinition>,
     selected: &[String],
 ) {
-    println!("cargo:rerun-if-changed={}", patches_root.display());
+    // ~keep The release bundle's `patches/` is unpacked into OUT_DIR by this same run, so
+    // watching it would mark every build dirty. Cargo scans a watched directory recursively.
+    if !patches_root.starts_with(env::var("OUT_DIR").unwrap()) {
+        println!("cargo:rerun-if-changed={}", patches_root.display());
+    }
     let entries =
         fs::read_dir(patches_root).unwrap_or_else(|e| panic!("Failed to read {}: {e}", patches_root.display()));
     let mut language_dirs: Vec<PathBuf> = entries
@@ -98,7 +102,6 @@ fn apply_grammar_patches(
              A misnamed patch directory is a patch that never applies and never reports, \
              so this is a hard error: rename the directory to the language key or delete it."
         );
-        println!("cargo:rerun-if-changed={}", dir.display());
         if !selected.contains(&language) {
             continue;
         }
@@ -122,7 +125,6 @@ fn apply_language_patches(grammar_root: &Path, patch_dir: &Path, language: &str)
     patch_files.sort();
 
     for patch_path in &patch_files {
-        println!("cargo:rerun-if-changed={}", patch_path.display());
         if let Err(e) = apply_grammar_patch(grammar_root, patch_path) {
             panic!(
                 "Failed to apply {} to grammar '{language}' at {}: {e}. \

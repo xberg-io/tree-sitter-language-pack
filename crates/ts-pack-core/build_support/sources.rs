@@ -142,14 +142,9 @@ pub(crate) fn ensure_parser_sources(parsers_dir: &Path, selected: &[String], out
     }
 
     let cache_dir = out_dir.join("_parsers");
-    // ~keep Same two-probe strategy for the OUT_DIR parser-source cache.
-    let cache_populated = match selected.first() {
-        Some(first) => cache_dir.join(first).join("src/parser.c").exists(),
-        None => cache_dir.join("parsers").join("python").join("src/parser.c").exists(),
-    };
-    if cache_populated {
-        let inner = cache_dir.join("parsers");
-        return if inner.is_dir() { inner } else { cache_dir };
+    let inner = cache_dir.join("parsers");
+    if parsers_root_populated(&inner, selected) {
+        return inner;
     }
 
     // ~keep Dev checkouts clone upstream grammars before falling back to release tarballs.
@@ -202,7 +197,6 @@ pub(crate) fn ensure_parser_sources(parsers_dir: &Path, selected: &[String], out
     archive.unpack(&cache_dir).expect("extract parser-sources tarball");
 
     // ~keep Release tarballs contain top-level `parsers/` and `sources/`, nested under OUT_DIR extraction.
-    let inner = cache_dir.join("parsers");
     if inner.is_dir() { inner } else { cache_dir }
 }
 
