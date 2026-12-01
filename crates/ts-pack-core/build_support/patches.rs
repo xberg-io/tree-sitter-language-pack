@@ -77,8 +77,8 @@ fn apply_grammar_patches(
     definitions: &BTreeMap<String, LanguageDefinition>,
     selected: &[String],
 ) {
-    // ~keep The release bundle's `patches/` is unpacked into OUT_DIR by this same run, so
-    // watching it would mark every build dirty. Cargo scans a watched directory recursively.
+    // ~keep The bundle's patches/ is unpacked into OUT_DIR with fresh directory mtimes; it is
+    // build output, not an input to watch. Cargo scans a watched directory recursively.
     if !patches_root.starts_with(env::var("OUT_DIR").unwrap()) {
         println!("cargo:rerun-if-changed={}", patches_root.display());
     }

@@ -17,7 +17,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
-- Builds from the published crate no longer re-download and unpack the parser-source bundle on every build-script run (the `OUT_DIR` cache was probed at the wrong path), and no longer rebuild the crate on every `cargo build` (the bundle's `patches/` inside `OUT_DIR` was a `rerun-if-changed` trigger).
+- Builds that use the released parser-source bundle (published crate, sdists) no longer re-download and unpack it on every build-script run (the `OUT_DIR` cache was probed at the wrong path), and no longer rebuild the crate on every `cargo build` (the bundle's `patches/` and query files inside `OUT_DIR` were `rerun-if-changed` triggers). The cache is reused only after a complete unpack of the same `TSLP_SOURCE_BUNDLE_URL`.
 
 ## [1.28.0] - 2026-11-26
 

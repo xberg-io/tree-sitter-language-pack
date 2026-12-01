@@ -121,7 +121,8 @@ fn report_no_interpreter(runners: &[Vec<String>]) {
 /// 1. Workspace `parsers/` tree is already populated → use it as-is.
 /// 2. `TSLP_OFFLINE=1` → return the empty workspace dir; downstream code falls
 ///    into the "missing parser, skipping" warning path.
-/// 3. OUT_DIR cache already populated from a prior run → reuse it.
+/// 3. OUT_DIR cache fully unpacked from the same bundle URL by a prior run →
+///    reuse it. A changed file behind an unchanged URL needs `cargo clean`.
 /// 4. Workspace tree exists (`scripts/clone_vendors.py` is present) → invoke
 ///    it to clone upstream grammars locally. Bridges the gap for fresh
 ///    workspace clones and unpublished rc builds where the remote release
@@ -136,23 +137,10 @@ pub(crate) fn ensure_parser_sources(parsers_dir: &Path, selected: &[String], out
     if parsers_root_populated(parsers_dir, selected) {
         return parsers_dir.to_path_buf();
     }
-    if env::var("TSLP_OFFLINE").is_ok_and(|v| !v.is_empty() && v != "0") {
-        println!("cargo:warning=TSLP_OFFLINE set; refusing to download parser sources");
-        return parsers_dir.to_path_buf();
-    }
-
-    let cache_dir = out_dir.join("_parsers");
-    let inner = cache_dir.join("parsers");
-    if parsers_root_populated(&inner, selected) {
-        return inner;
-    }
-
-    // ~keep Dev checkouts clone upstream grammars before falling back to release tarballs.
-    // ~keep This covers fresh workspaces and unpublished rc builds.
-    let project_root = parsers_dir.parent().unwrap_or(parsers_dir).to_path_buf();
     println!("cargo:rerun-if-env-changed=TSLP_OFFLINE");
     println!("cargo:rerun-if-env-changed=TSLP_SOURCE_BUNDLE_URL");
-    if try_clone_vendors_locally(&project_root, parsers_dir, selected) {
+    if env::var("TSLP_OFFLINE").is_ok_and(|v| !v.is_empty() && v != "0") {
+        println!("cargo:warning=TSLP_OFFLINE set; refusing to download parser sources");
         return parsers_dir.to_path_buf();
     }
 
@@ -161,6 +149,22 @@ pub(crate) fn ensure_parser_sources(parsers_dir: &Path, selected: &[String], out
         "https://github.com/xberg-io/tree-sitter-language-pack/releases/download/v{version}/parser-sources-{version}.tar.zst"
     );
     let url = env::var("TSLP_SOURCE_BUNDLE_URL").unwrap_or(default_url);
+    let cache_dir = out_dir.join("_parsers");
+    let inner = cache_dir.join("parsers");
+    // ~keep Written only after a complete unpack and keyed by URL, so an interrupted
+    // unpack or a different bundle is a cache miss.
+    let stamp = cache_dir.join(".bundle-url");
+    if fs::read_to_string(&stamp).is_ok_and(|cached| cached == url) {
+        return inner;
+    }
+
+    // ~keep Dev checkouts clone upstream grammars before falling back to release tarballs.
+    // ~keep This covers fresh workspaces and unpublished rc builds.
+    let project_root = parsers_dir.parent().unwrap_or(parsers_dir).to_path_buf();
+    if try_clone_vendors_locally(&project_root, parsers_dir, selected) {
+        return parsers_dir.to_path_buf();
+    }
+
     let sha_url = format!("{url}.sha256");
 
     println!("cargo:warning=Downloading parser sources from {url}");
@@ -190,14 +194,16 @@ pub(crate) fn ensure_parser_sources(parsers_dir: &Path, selected: &[String], out
         "SHA-256 mismatch for {url}: expected {expected}, got {actual}"
     );
 
+    let _ = fs::remove_dir_all(&cache_dir);
     fs::create_dir_all(&cache_dir).expect("create OUT_DIR/_parsers");
     let cursor = std::io::Cursor::new(body);
     let decoder = zstd::stream::read::Decoder::with_buffer(cursor).expect("zstd decoder");
     let mut archive = tar::Archive::new(decoder);
     archive.unpack(&cache_dir).expect("extract parser-sources tarball");
+    fs::write(&stamp, &url).expect("write OUT_DIR/_parsers/.bundle-url");
 
     // ~keep Release tarballs contain top-level `parsers/` and `sources/`, nested under OUT_DIR extraction.
-    if inner.is_dir() { inner } else { cache_dir }
+    inner
 }
 
 fn fetch_bytes(url: &str) -> Result<Vec<u8>, String> {
