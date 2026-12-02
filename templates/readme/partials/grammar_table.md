@@ -168,7 +168,7 @@
 | Jsonnet | [sourcegraph/tree-sitter-jsonnet](https://github.com/sourcegraph/tree-sitter-jsonnet) | 14 | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ |
 | Julia | [tree-sitter/tree-sitter-julia](https://github.com/tree-sitter/tree-sitter-julia) | 14 | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ |
 | Just | [casey/tree-sitter-just](https://github.com/casey/tree-sitter-just) | 14 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Kcl | [kcl-lang/tree-sitter-kcl](https://github.com/kcl-lang/tree-sitter-kcl) | 14 | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ |
+| Kcl | [kcl-lang/tree-sitter-kcl](https://github.com/kcl-lang/tree-sitter-kcl) | 14 | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ |
 | Kconfig | [tree-sitter-grammars/tree-sitter-kconfig](https://github.com/tree-sitter-grammars/tree-sitter-kconfig) | 14 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | KDL | [tree-sitter-grammars/tree-sitter-kdl](https://github.com/tree-sitter-grammars/tree-sitter-kdl) | 14 | ✅ | ✅ | ✅ | ✅ | ✅ | n/a |
 | Kitty | [OXY2DEV/tree-sitter-kitty](https://github.com/OXY2DEV/tree-sitter-kitty) | 14 | ✅ | ✅ | ❌ | ❌ | ❌ | n/a |
