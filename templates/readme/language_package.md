@@ -53,6 +53,15 @@
 
 {% include 'partials/installation.md' %}
 
+{% if language == "swift" %}
+> **Acquisition deadline limitation.** Swift exposes `getLanguageCacheOnly` for
+> offline lookups, but not `getLanguageWithDeadline`: alef's capsule-returning
+> free-function forwarder types every parameter as `String`, which would pass a
+> string where the bridge expects a `Double`. Use `getLanguage` (60-second
+> default) or `getLanguageCacheOnly`; the deadline control is available from
+> every other binding.
+{% endif %}
+
 ## Coding-agent plugin
 
 Install the [tree-sitter-language-pack plugin](https://github.com/xberg-io/tree-sitter-language-pack/blob/main/plugin/README.md)

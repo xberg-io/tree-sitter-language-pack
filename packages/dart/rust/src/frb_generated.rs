@@ -40,7 +40,7 @@ flutter_rust_bridge::frb_generated_boilerplate!(
     default_rust_auto_opaque = RustAutoOpaqueMoi,
 );
 pub(crate) const FLUTTER_RUST_BRIDGE_CODEGEN_VERSION: &str = "2.13.0";
-pub(crate) const FLUTTER_RUST_BRIDGE_CODEGEN_CONTENT_HASH: i32 = 303985156;
+pub(crate) const FLUTTER_RUST_BRIDGE_CODEGEN_CONTENT_HASH: i32 = 2025784879;
 
 // Section: executor
 
@@ -3269,6 +3269,63 @@ fn wire__crate__get_language_impl(
         },
     )
 }
+fn wire__crate__get_language_cache_only_impl(
+    port_: flutter_rust_bridge::for_generated::MessagePort,
+    ptr_: flutter_rust_bridge::for_generated::PlatformGeneralizedUint8ListPtr,
+    rust_vec_len_: i32,
+    data_len_: i32,
+) {
+    FLUTTER_RUST_BRIDGE_HANDLER.wrap_normal::<flutter_rust_bridge::for_generated::SseCodec, _, _>(
+        flutter_rust_bridge::for_generated::TaskInfo {
+            debug_name: "get_language_cache_only",
+            port: Some(port_),
+            mode: flutter_rust_bridge::for_generated::FfiCallMode::Normal,
+        },
+        move || {
+            let message = unsafe {
+                flutter_rust_bridge::for_generated::Dart2RustMessageSse::from_wire(ptr_, rust_vec_len_, data_len_)
+            };
+            let mut deserializer = flutter_rust_bridge::for_generated::SseDeserializer::new(message);
+            let api_name = <String>::sse_decode(&mut deserializer);
+            deserializer.end();
+            move |context| {
+                transform_result_sse::<_, AlefBridgeError>((move || {
+                    let output_ok = crate::get_language_cache_only(api_name)?;
+                    std::result::Result::Ok(output_ok)
+                })())
+            }
+        },
+    )
+}
+fn wire__crate__get_language_with_deadline_impl(
+    port_: flutter_rust_bridge::for_generated::MessagePort,
+    ptr_: flutter_rust_bridge::for_generated::PlatformGeneralizedUint8ListPtr,
+    rust_vec_len_: i32,
+    data_len_: i32,
+) {
+    FLUTTER_RUST_BRIDGE_HANDLER.wrap_normal::<flutter_rust_bridge::for_generated::SseCodec, _, _>(
+        flutter_rust_bridge::for_generated::TaskInfo {
+            debug_name: "get_language_with_deadline",
+            port: Some(port_),
+            mode: flutter_rust_bridge::for_generated::FfiCallMode::Normal,
+        },
+        move || {
+            let message = unsafe {
+                flutter_rust_bridge::for_generated::Dart2RustMessageSse::from_wire(ptr_, rust_vec_len_, data_len_)
+            };
+            let mut deserializer = flutter_rust_bridge::for_generated::SseDeserializer::new(message);
+            let api_name = <String>::sse_decode(&mut deserializer);
+            let api_deadline_secs = <f64>::sse_decode(&mut deserializer);
+            deserializer.end();
+            move |context| {
+                transform_result_sse::<_, AlefBridgeError>((move || {
+                    let output_ok = crate::get_language_with_deadline(api_name, api_deadline_secs)?;
+                    std::result::Result::Ok(output_ok)
+                })())
+            }
+        },
+    )
+}
 fn wire__crate__get_locals_query_impl(
     port_: flutter_rust_bridge::for_generated::MessagePort,
     ptr_: flutter_rust_bridge::for_generated::PlatformGeneralizedUint8ListPtr,
@@ -3672,6 +3729,12 @@ const _: fn() = || {
             let _: String = actual;
         }
         crate::Error::CacheLock { field0 } => {
+            let _: String = field0;
+        }
+        crate::Error::AcquisitionTimeout { deadline_secs } => {
+            let _: f64 = deadline_secs;
+        }
+        crate::Error::CacheMiss { field0 } => {
             let _: String = field0;
         }
     }
@@ -4289,6 +4352,16 @@ impl SseDecode for crate::Error {
                 let mut var_field0 = <String>::sse_decode(deserializer);
                 return crate::Error::CacheLock { field0: var_field0 };
             }
+            13 => {
+                let mut var_deadlineSecs = <f64>::sse_decode(deserializer);
+                return crate::Error::AcquisitionTimeout {
+                    deadline_secs: var_deadlineSecs,
+                };
+            }
+            14 => {
+                let mut var_field0 = <String>::sse_decode(deserializer);
+                return crate::Error::CacheMiss { field0: var_field0 };
+            }
             _ => {
                 unimplemented!("");
             }
@@ -4320,6 +4393,13 @@ impl SseDecode for crate::ExportKind {
             2 => crate::ExportKind::ReExport,
             _ => unreachable!("Invalid variant for ExportKind: {}", inner),
         };
+    }
+}
+
+impl SseDecode for f64 {
+    // Codec=Sse (Serialization based), see doc to use other codecs
+    fn sse_decode(deserializer: &mut flutter_rust_bridge::for_generated::SseDeserializer) -> Self {
+        deserializer.cursor.read_f64::<NativeEndian>().unwrap()
     }
 }
 
@@ -5016,20 +5096,22 @@ fn pde_ffi_dispatcher_primary_impl(
         91 => wire__crate__get_indents_query_impl(port, ptr, rust_vec_len, data_len),
         92 => wire__crate__get_injections_query_impl(port, ptr, rust_vec_len, data_len),
         93 => wire__crate__get_language_impl(port, ptr, rust_vec_len, data_len),
-        94 => wire__crate__get_locals_query_impl(port, ptr, rust_vec_len, data_len),
-        95 => wire__crate__get_parser_impl(port, ptr, rust_vec_len, data_len),
-        96 => wire__crate__get_tags_query_impl(port, ptr, rust_vec_len, data_len),
-        97 => wire__crate__has_language_impl(port, ptr, rust_vec_len, data_len),
+        94 => wire__crate__get_language_cache_only_impl(port, ptr, rust_vec_len, data_len),
+        95 => wire__crate__get_language_with_deadline_impl(port, ptr, rust_vec_len, data_len),
+        96 => wire__crate__get_locals_query_impl(port, ptr, rust_vec_len, data_len),
+        97 => wire__crate__get_parser_impl(port, ptr, rust_vec_len, data_len),
+        98 => wire__crate__get_tags_query_impl(port, ptr, rust_vec_len, data_len),
+        99 => wire__crate__has_language_impl(port, ptr, rust_vec_len, data_len),
         #[cfg(feature = "download")]
-        98 => wire__crate__init_impl(port, ptr, rust_vec_len, data_len),
-        99 => wire__crate__language_count_impl(port, ptr, rust_vec_len, data_len),
+        100 => wire__crate__init_impl(port, ptr, rust_vec_len, data_len),
+        101 => wire__crate__language_count_impl(port, ptr, rust_vec_len, data_len),
         #[cfg(feature = "download")]
-        100 => wire__crate__manifest_groups_impl(port, ptr, rust_vec_len, data_len),
+        102 => wire__crate__manifest_groups_impl(port, ptr, rust_vec_len, data_len),
         #[cfg(feature = "download")]
-        101 => wire__crate__manifest_languages_impl(port, ptr, rust_vec_len, data_len),
+        103 => wire__crate__manifest_languages_impl(port, ptr, rust_vec_len, data_len),
         #[cfg(any(feature = "download", not(feature = "download")))]
-        102 => wire__crate__prefetch_impl(port, ptr, rust_vec_len, data_len),
-        103 => wire__crate__process_impl(port, ptr, rust_vec_len, data_len),
+        104 => wire__crate__prefetch_impl(port, ptr, rust_vec_len, data_len),
+        105 => wire__crate__process_impl(port, ptr, rust_vec_len, data_len),
         _ => unreachable!(),
     }
 }
@@ -5454,6 +5536,10 @@ impl flutter_rust_bridge::IntoDart for FrbWrapper<crate::Error> {
             ]
             .into_dart(),
             crate::Error::CacheLock { field0 } => [12.into_dart(), field0.into_into_dart().into_dart()].into_dart(),
+            crate::Error::AcquisitionTimeout { deadline_secs } => {
+                [13.into_dart(), deadline_secs.into_into_dart().into_dart()].into_dart()
+            }
+            crate::Error::CacheMiss { field0 } => [14.into_dart(), field0.into_into_dart().into_dart()].into_dart(),
             _ => {
                 unimplemented!("");
             }
@@ -6170,6 +6256,14 @@ impl SseEncode for crate::Error {
                 <i32>::sse_encode(12, serializer);
                 <String>::sse_encode(field0, serializer);
             }
+            crate::Error::AcquisitionTimeout { deadline_secs } => {
+                <i32>::sse_encode(13, serializer);
+                <f64>::sse_encode(deadline_secs, serializer);
+            }
+            crate::Error::CacheMiss { field0 } => {
+                <i32>::sse_encode(14, serializer);
+                <String>::sse_encode(field0, serializer);
+            }
             _ => {
                 unimplemented!("");
             }
@@ -6200,6 +6294,13 @@ impl SseEncode for crate::ExportKind {
             },
             serializer,
         );
+    }
+}
+
+impl SseEncode for f64 {
+    // Codec=Sse (Serialization based), see doc to use other codecs
+    fn sse_encode(self, serializer: &mut flutter_rust_bridge::for_generated::SseSerializer) {
+        serializer.cursor.write_f64::<NativeEndian>(self).unwrap();
     }
 }
 

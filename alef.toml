@@ -1021,6 +1021,12 @@ abi_compatible = true
 module_name = "TreeSitterLanguagePack"
 package_name = "TreeSitterLanguagePack"
 min_macos_version = "15.0"
+# ~keep alef's capsule-returning free-function forwarder (forwarders/capsule.rs) types every
+# ~keep parameter as String, so a Language-returning function with a numeric parameter emits a
+# ~keep Swift wrapper that passes String to a Double bridge argument and does not compile. Keep
+# ~keep the deadline lookup off the Swift surface until that generator path maps parameter types;
+# ~keep get_language_cache_only (one String parameter) remains exposed. See the Swift README note.
+exclude_functions = ["get_language_with_deadline"]
 
 [crates.swift.capsule_types.Language]
 host_type = "SwiftTreeSitter.Language"
@@ -1121,6 +1127,8 @@ functions = [
   "has_language",
   "language_count",
   "get_language",
+  "get_language_with_deadline",
+  "get_language_cache_only",
   "get_parser",
   "detect_language",
   "detect_language_from_path",

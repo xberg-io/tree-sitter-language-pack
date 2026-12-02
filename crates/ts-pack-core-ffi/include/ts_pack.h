@@ -326,6 +326,8 @@ enum TS_PACKAlefFfiErrorCode
   TreeSitterLanguagePackErrorDownload = 110,
   TreeSitterLanguagePackErrorChecksumMismatch = 111,
   TreeSitterLanguagePackErrorCacheLock = 112,
+  TreeSitterLanguagePackErrorAcquisitionTimeout = 113,
+  TreeSitterLanguagePackErrorCacheMiss = 114,
 };
 #if __STDC_VERSION__ >= 202311L
 typedef enum TS_PACKAlefFfiErrorCode TS_PACKAlefFfiErrorCode;
@@ -3164,6 +3166,65 @@ uintptr_t ts_pack_get_injections_query_len(const char *_language);
  * \endcode
  */
 const TSLanguage *ts_pack_get_language(const char *name);
+
+/**
+ * Get a tree-sitter `Language` by name without any network access.
+ *
+ * Returns a statically compiled grammar, or a dynamic grammar whose shared
+ * library is present right now. Anything else fails with `Error.CacheMiss`
+ * and no request is made â the manifest is never fetched, not even to discover
+ * a download URL.
+ *
+ * The on-disk cache is checked on every call, so a concurrent
+ * `clean_cache` turns a later cache-only lookup into a miss instead of a
+ * download. In builds without the `download` feature this behaves the same way
+ * as `get_language` for locally available grammars, but reports a missing
+ * grammar as `Error.CacheMiss`.
+ * \note Returns `Error.CacheMiss` when the grammar is known but not cached, or
+ * `Error.LanguageNotFound` when the name is not recognised at all.
+ * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
+ * freed with the appropriate free function.
+ * \code
+ * use tree_sitter_language_pack::get_language_cache_only;
+ *
+ * // Never touch the network; fail if the grammar was not pre-fetched.
+ * let _lang = get_language_cache_only("rust")?;
+ * # Ok::<(), tree_sitter_language_pack::Error>(())
+ * \endcode
+ */
+const TSLanguage *ts_pack_get_language_cache_only(const char *name);
+
+/**
+ * Get a tree-sitter `Language` by name with a wall-clock acquisition deadline.
+ *
+ * Behaves like `get_language` but bounds the complete acquisition by
+ * `deadline_secs`: the in-process and cross-process cache-lock waits, DNS
+ * resolution, redirects, the manifest request and the complete platform-bundle
+ * download all draw from the same budget.
+ *
+ * When the budget is exhausted the call fails with
+ * `Error.AcquisitionTimeout` and nothing partial is returned. With no
+ * deadline, `get_language` keeps the historical 60-second network timeout,
+ * which surfaces as `Error.Download`.
+ *
+ * In builds without the `download` feature there is no network step at all, so
+ * the argument is validated and otherwise unused.
+ * \note Returns `Error.Config` when `deadline_secs` is not a positive finite
+ * number, `Error.LanguageNotFound` for an unknown name,
+ * `Error.AcquisitionTimeout` when the budget is exhausted, or
+ * `Error.Download` for any other fetch failure.
+ * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
+ * freed with the appropriate free function.
+ * \code
+ * use tree_sitter_language_pack::get_language_with_deadline;
+ *
+ * // Fail fast on a slow link.
+ * let _lang = get_language_with_deadline("rust", 5.0)?;
+ * # Ok::<(), tree_sitter_language_pack::Error>(())
+ * \endcode
+ */
+const TSLanguage *ts_pack_get_language_with_deadline(const char *name,
+                                                            double deadline_secs);
 
 /**
  * Get the locals query for a language, if bundled.

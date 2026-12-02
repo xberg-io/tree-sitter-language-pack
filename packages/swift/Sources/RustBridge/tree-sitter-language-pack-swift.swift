@@ -187,6 +187,9 @@ public func getInjectionsQuery<GenericIntoRustString: IntoRustString>(_ language
 public func getLanguage<GenericIntoRustString: IntoRustString>(_ name: GenericIntoRustString) -> UInt {
     __swift_bridge__$get_language({ let rustString = name.intoRustString(); rustString.isOwned = false; return rustString.ptr }())
 }
+public func getLanguageCacheOnly<GenericIntoRustString: IntoRustString>(_ name: GenericIntoRustString) -> UInt {
+    __swift_bridge__$get_language_cache_only({ let rustString = name.intoRustString(); rustString.isOwned = false; return rustString.ptr }())
+}
 public func getLocalsQuery<GenericIntoRustString: IntoRustString>(_ language: GenericIntoRustString) -> RustString {
     RustString(ptr: __swift_bridge__$get_locals_query({ let rustString = language.intoRustString(); rustString.isOwned = false; return rustString.ptr }()))
 }

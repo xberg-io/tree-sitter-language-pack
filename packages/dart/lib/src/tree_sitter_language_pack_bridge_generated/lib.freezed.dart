@@ -847,7 +847,7 @@ extension ErrorPatterns on Error {
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeMap<TResult extends Object?>({TResult Function( Error_LanguageNotFound value)?  languageNotFound,TResult Function( Error_DynamicLoad value)?  dynamicLoad,TResult Function( Error_NullLanguagePointer value)?  nullLanguagePointer,TResult Function( Error_ParserSetup value)?  parserSetup,TResult Function( Error_LockPoisoned value)?  lockPoisoned,TResult Function( Error_Config value)?  config,TResult Function( Error_ParseFailed value)?  parseFailed,TResult Function( Error_ParseTimeout value)?  parseTimeout,TResult Function( Error_QueryError value)?  queryError,TResult Function( Error_InvalidRange value)?  invalidRange,TResult Function( Error_Download value)?  download,TResult Function( Error_ChecksumMismatch value)?  checksumMismatch,TResult Function( Error_CacheLock value)?  cacheLock,required TResult orElse(),}){
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>({TResult Function( Error_LanguageNotFound value)?  languageNotFound,TResult Function( Error_DynamicLoad value)?  dynamicLoad,TResult Function( Error_NullLanguagePointer value)?  nullLanguagePointer,TResult Function( Error_ParserSetup value)?  parserSetup,TResult Function( Error_LockPoisoned value)?  lockPoisoned,TResult Function( Error_Config value)?  config,TResult Function( Error_ParseFailed value)?  parseFailed,TResult Function( Error_ParseTimeout value)?  parseTimeout,TResult Function( Error_QueryError value)?  queryError,TResult Function( Error_InvalidRange value)?  invalidRange,TResult Function( Error_Download value)?  download,TResult Function( Error_ChecksumMismatch value)?  checksumMismatch,TResult Function( Error_CacheLock value)?  cacheLock,TResult Function( Error_AcquisitionTimeout value)?  acquisitionTimeout,TResult Function( Error_CacheMiss value)?  cacheMiss,required TResult orElse(),}){
 final _that = this;
 switch (_that) {
 case Error_LanguageNotFound() when languageNotFound != null:
@@ -863,7 +863,9 @@ return queryError(_that);case Error_InvalidRange() when invalidRange != null:
 return invalidRange(_that);case Error_Download() when download != null:
 return download(_that);case Error_ChecksumMismatch() when checksumMismatch != null:
 return checksumMismatch(_that);case Error_CacheLock() when cacheLock != null:
-return cacheLock(_that);case _:
+return cacheLock(_that);case Error_AcquisitionTimeout() when acquisitionTimeout != null:
+return acquisitionTimeout(_that);case Error_CacheMiss() when cacheMiss != null:
+return cacheMiss(_that);case _:
   return orElse();
 
 }
@@ -881,7 +883,7 @@ return cacheLock(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult map<TResult extends Object?>({required TResult Function( Error_LanguageNotFound value)  languageNotFound,required TResult Function( Error_DynamicLoad value)  dynamicLoad,required TResult Function( Error_NullLanguagePointer value)  nullLanguagePointer,required TResult Function( Error_ParserSetup value)  parserSetup,required TResult Function( Error_LockPoisoned value)  lockPoisoned,required TResult Function( Error_Config value)  config,required TResult Function( Error_ParseFailed value)  parseFailed,required TResult Function( Error_ParseTimeout value)  parseTimeout,required TResult Function( Error_QueryError value)  queryError,required TResult Function( Error_InvalidRange value)  invalidRange,required TResult Function( Error_Download value)  download,required TResult Function( Error_ChecksumMismatch value)  checksumMismatch,required TResult Function( Error_CacheLock value)  cacheLock,}){
+@optionalTypeArgs TResult map<TResult extends Object?>({required TResult Function( Error_LanguageNotFound value)  languageNotFound,required TResult Function( Error_DynamicLoad value)  dynamicLoad,required TResult Function( Error_NullLanguagePointer value)  nullLanguagePointer,required TResult Function( Error_ParserSetup value)  parserSetup,required TResult Function( Error_LockPoisoned value)  lockPoisoned,required TResult Function( Error_Config value)  config,required TResult Function( Error_ParseFailed value)  parseFailed,required TResult Function( Error_ParseTimeout value)  parseTimeout,required TResult Function( Error_QueryError value)  queryError,required TResult Function( Error_InvalidRange value)  invalidRange,required TResult Function( Error_Download value)  download,required TResult Function( Error_ChecksumMismatch value)  checksumMismatch,required TResult Function( Error_CacheLock value)  cacheLock,required TResult Function( Error_AcquisitionTimeout value)  acquisitionTimeout,required TResult Function( Error_CacheMiss value)  cacheMiss,}){
 final _that = this;
 switch (_that) {
 case Error_LanguageNotFound():
@@ -897,7 +899,9 @@ return queryError(_that);case Error_InvalidRange():
 return invalidRange(_that);case Error_Download():
 return download(_that);case Error_ChecksumMismatch():
 return checksumMismatch(_that);case Error_CacheLock():
-return cacheLock(_that);}
+return cacheLock(_that);case Error_AcquisitionTimeout():
+return acquisitionTimeout(_that);case Error_CacheMiss():
+return cacheMiss(_that);}
 }
 /// A variant of `map` that fallback to returning `null`.
 ///
@@ -911,7 +915,7 @@ return cacheLock(_that);}
 /// }
 /// ```
 
-@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>({TResult? Function( Error_LanguageNotFound value)?  languageNotFound,TResult? Function( Error_DynamicLoad value)?  dynamicLoad,TResult? Function( Error_NullLanguagePointer value)?  nullLanguagePointer,TResult? Function( Error_ParserSetup value)?  parserSetup,TResult? Function( Error_LockPoisoned value)?  lockPoisoned,TResult? Function( Error_Config value)?  config,TResult? Function( Error_ParseFailed value)?  parseFailed,TResult? Function( Error_ParseTimeout value)?  parseTimeout,TResult? Function( Error_QueryError value)?  queryError,TResult? Function( Error_InvalidRange value)?  invalidRange,TResult? Function( Error_Download value)?  download,TResult? Function( Error_ChecksumMismatch value)?  checksumMismatch,TResult? Function( Error_CacheLock value)?  cacheLock,}){
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>({TResult? Function( Error_LanguageNotFound value)?  languageNotFound,TResult? Function( Error_DynamicLoad value)?  dynamicLoad,TResult? Function( Error_NullLanguagePointer value)?  nullLanguagePointer,TResult? Function( Error_ParserSetup value)?  parserSetup,TResult? Function( Error_LockPoisoned value)?  lockPoisoned,TResult? Function( Error_Config value)?  config,TResult? Function( Error_ParseFailed value)?  parseFailed,TResult? Function( Error_ParseTimeout value)?  parseTimeout,TResult? Function( Error_QueryError value)?  queryError,TResult? Function( Error_InvalidRange value)?  invalidRange,TResult? Function( Error_Download value)?  download,TResult? Function( Error_ChecksumMismatch value)?  checksumMismatch,TResult? Function( Error_CacheLock value)?  cacheLock,TResult? Function( Error_AcquisitionTimeout value)?  acquisitionTimeout,TResult? Function( Error_CacheMiss value)?  cacheMiss,}){
 final _that = this;
 switch (_that) {
 case Error_LanguageNotFound() when languageNotFound != null:
@@ -927,7 +931,9 @@ return queryError(_that);case Error_InvalidRange() when invalidRange != null:
 return invalidRange(_that);case Error_Download() when download != null:
 return download(_that);case Error_ChecksumMismatch() when checksumMismatch != null:
 return checksumMismatch(_that);case Error_CacheLock() when cacheLock != null:
-return cacheLock(_that);case _:
+return cacheLock(_that);case Error_AcquisitionTimeout() when acquisitionTimeout != null:
+return acquisitionTimeout(_that);case Error_CacheMiss() when cacheMiss != null:
+return cacheMiss(_that);case _:
   return null;
 
 }
@@ -944,7 +950,7 @@ return cacheLock(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function( String field0)?  languageNotFound,TResult Function( String field0)?  dynamicLoad,TResult Function( String field0)?  nullLanguagePointer,TResult Function( String field0)?  parserSetup,TResult Function( String field0)?  lockPoisoned,TResult Function( String field0)?  config,TResult Function()?  parseFailed,TResult Function( BigInt timeoutMs)?  parseTimeout,TResult Function( String field0)?  queryError,TResult Function( String field0)?  invalidRange,TResult Function( String field0)?  download,TResult Function( String file,  String expected,  String actual)?  checksumMismatch,TResult Function( String field0)?  cacheLock,required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function( String field0)?  languageNotFound,TResult Function( String field0)?  dynamicLoad,TResult Function( String field0)?  nullLanguagePointer,TResult Function( String field0)?  parserSetup,TResult Function( String field0)?  lockPoisoned,TResult Function( String field0)?  config,TResult Function()?  parseFailed,TResult Function( BigInt timeoutMs)?  parseTimeout,TResult Function( String field0)?  queryError,TResult Function( String field0)?  invalidRange,TResult Function( String field0)?  download,TResult Function( String file,  String expected,  String actual)?  checksumMismatch,TResult Function( String field0)?  cacheLock,TResult Function( double deadlineSecs)?  acquisitionTimeout,TResult Function( String field0)?  cacheMiss,required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case Error_LanguageNotFound() when languageNotFound != null:
 return languageNotFound(_that.field0);case Error_DynamicLoad() when dynamicLoad != null:
@@ -959,7 +965,9 @@ return queryError(_that.field0);case Error_InvalidRange() when invalidRange != n
 return invalidRange(_that.field0);case Error_Download() when download != null:
 return download(_that.field0);case Error_ChecksumMismatch() when checksumMismatch != null:
 return checksumMismatch(_that.file,_that.expected,_that.actual);case Error_CacheLock() when cacheLock != null:
-return cacheLock(_that.field0);case _:
+return cacheLock(_that.field0);case Error_AcquisitionTimeout() when acquisitionTimeout != null:
+return acquisitionTimeout(_that.deadlineSecs);case Error_CacheMiss() when cacheMiss != null:
+return cacheMiss(_that.field0);case _:
   return orElse();
 
 }
@@ -977,7 +985,7 @@ return cacheLock(_that.field0);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function( String field0)  languageNotFound,required TResult Function( String field0)  dynamicLoad,required TResult Function( String field0)  nullLanguagePointer,required TResult Function( String field0)  parserSetup,required TResult Function( String field0)  lockPoisoned,required TResult Function( String field0)  config,required TResult Function()  parseFailed,required TResult Function( BigInt timeoutMs)  parseTimeout,required TResult Function( String field0)  queryError,required TResult Function( String field0)  invalidRange,required TResult Function( String field0)  download,required TResult Function( String file,  String expected,  String actual)  checksumMismatch,required TResult Function( String field0)  cacheLock,}) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function( String field0)  languageNotFound,required TResult Function( String field0)  dynamicLoad,required TResult Function( String field0)  nullLanguagePointer,required TResult Function( String field0)  parserSetup,required TResult Function( String field0)  lockPoisoned,required TResult Function( String field0)  config,required TResult Function()  parseFailed,required TResult Function( BigInt timeoutMs)  parseTimeout,required TResult Function( String field0)  queryError,required TResult Function( String field0)  invalidRange,required TResult Function( String field0)  download,required TResult Function( String file,  String expected,  String actual)  checksumMismatch,required TResult Function( String field0)  cacheLock,required TResult Function( double deadlineSecs)  acquisitionTimeout,required TResult Function( String field0)  cacheMiss,}) {final _that = this;
 switch (_that) {
 case Error_LanguageNotFound():
 return languageNotFound(_that.field0);case Error_DynamicLoad():
@@ -992,7 +1000,9 @@ return queryError(_that.field0);case Error_InvalidRange():
 return invalidRange(_that.field0);case Error_Download():
 return download(_that.field0);case Error_ChecksumMismatch():
 return checksumMismatch(_that.file,_that.expected,_that.actual);case Error_CacheLock():
-return cacheLock(_that.field0);}
+return cacheLock(_that.field0);case Error_AcquisitionTimeout():
+return acquisitionTimeout(_that.deadlineSecs);case Error_CacheMiss():
+return cacheMiss(_that.field0);}
 }
 /// A variant of `when` that fallback to returning `null`
 ///
@@ -1006,7 +1016,7 @@ return cacheLock(_that.field0);}
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function( String field0)?  languageNotFound,TResult? Function( String field0)?  dynamicLoad,TResult? Function( String field0)?  nullLanguagePointer,TResult? Function( String field0)?  parserSetup,TResult? Function( String field0)?  lockPoisoned,TResult? Function( String field0)?  config,TResult? Function()?  parseFailed,TResult? Function( BigInt timeoutMs)?  parseTimeout,TResult? Function( String field0)?  queryError,TResult? Function( String field0)?  invalidRange,TResult? Function( String field0)?  download,TResult? Function( String file,  String expected,  String actual)?  checksumMismatch,TResult? Function( String field0)?  cacheLock,}) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function( String field0)?  languageNotFound,TResult? Function( String field0)?  dynamicLoad,TResult? Function( String field0)?  nullLanguagePointer,TResult? Function( String field0)?  parserSetup,TResult? Function( String field0)?  lockPoisoned,TResult? Function( String field0)?  config,TResult? Function()?  parseFailed,TResult? Function( BigInt timeoutMs)?  parseTimeout,TResult? Function( String field0)?  queryError,TResult? Function( String field0)?  invalidRange,TResult? Function( String field0)?  download,TResult? Function( String file,  String expected,  String actual)?  checksumMismatch,TResult? Function( String field0)?  cacheLock,TResult? Function( double deadlineSecs)?  acquisitionTimeout,TResult? Function( String field0)?  cacheMiss,}) {final _that = this;
 switch (_that) {
 case Error_LanguageNotFound() when languageNotFound != null:
 return languageNotFound(_that.field0);case Error_DynamicLoad() when dynamicLoad != null:
@@ -1021,7 +1031,9 @@ return queryError(_that.field0);case Error_InvalidRange() when invalidRange != n
 return invalidRange(_that.field0);case Error_Download() when download != null:
 return download(_that.field0);case Error_ChecksumMismatch() when checksumMismatch != null:
 return checksumMismatch(_that.file,_that.expected,_that.actual);case Error_CacheLock() when cacheLock != null:
-return cacheLock(_that.field0);case _:
+return cacheLock(_that.field0);case Error_AcquisitionTimeout() when acquisitionTimeout != null:
+return acquisitionTimeout(_that.deadlineSecs);case Error_CacheMiss() when cacheMiss != null:
+return cacheMiss(_that.field0);case _:
   return null;
 
 }
@@ -1873,6 +1885,142 @@ class _$Error_CacheLockCopyWithImpl<$Res>
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') $Res call({Object? field0 = null,}) {
   return _then(Error_CacheLock(
+field0: null == field0 ? _self.field0 : field0 // ignore: cast_nullable_to_non_nullable
+as String,
+  ));
+}
+
+
+}
+
+/// @nodoc
+
+
+class Error_AcquisitionTimeout extends Error {
+  const Error_AcquisitionTimeout({required this.deadlineSecs}): super._();
+
+
+ final  double deadlineSecs;
+
+/// Create a copy of Error
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$Error_AcquisitionTimeoutCopyWith<Error_AcquisitionTimeout> get copyWith => _$Error_AcquisitionTimeoutCopyWithImpl<Error_AcquisitionTimeout>(this, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is Error_AcquisitionTimeout&&(identical(other.deadlineSecs, deadlineSecs) || other.deadlineSecs == deadlineSecs));
+}
+
+
+@override
+int get hashCode {
+    return Object.hash(runtimeType,deadlineSecs);
+}
+
+@override
+String toString() {
+  return "Language acquisition exceeded its configured deadline";
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class $Error_AcquisitionTimeoutCopyWith<$Res> implements $ErrorCopyWith<$Res> {
+  factory $Error_AcquisitionTimeoutCopyWith(Error_AcquisitionTimeout value, $Res Function(Error_AcquisitionTimeout) _then) = _$Error_AcquisitionTimeoutCopyWithImpl;
+@useResult
+$Res call({
+ double deadlineSecs
+});
+
+
+
+
+}
+/// @nodoc
+class _$Error_AcquisitionTimeoutCopyWithImpl<$Res>
+    implements $Error_AcquisitionTimeoutCopyWith<$Res> {
+  _$Error_AcquisitionTimeoutCopyWithImpl(this._self, this._then);
+
+  final Error_AcquisitionTimeout _self;
+  final $Res Function(Error_AcquisitionTimeout) _then;
+
+/// Create a copy of Error
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') $Res call({Object? deadlineSecs = null,}) {
+  return _then(Error_AcquisitionTimeout(
+deadlineSecs: null == deadlineSecs ? _self.deadlineSecs : deadlineSecs // ignore: cast_nullable_to_non_nullable
+as double,
+  ));
+}
+
+
+}
+
+/// @nodoc
+
+
+class Error_CacheMiss extends Error {
+  const Error_CacheMiss({required this.field0}): super._();
+
+
+ final  String field0;
+
+/// Create a copy of Error
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$Error_CacheMissCopyWith<Error_CacheMiss> get copyWith => _$Error_CacheMissCopyWithImpl<Error_CacheMiss>(this, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is Error_CacheMiss&&(identical(other.field0, field0) || other.field0 == field0));
+}
+
+
+@override
+int get hashCode {
+    return Object.hash(runtimeType,field0);
+}
+
+@override
+String toString() {
+  return "Cache miss: language '" + field0.toString() + "' is not present in the parser cache (cache-only acquisition does not download)";
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class $Error_CacheMissCopyWith<$Res> implements $ErrorCopyWith<$Res> {
+  factory $Error_CacheMissCopyWith(Error_CacheMiss value, $Res Function(Error_CacheMiss) _then) = _$Error_CacheMissCopyWithImpl;
+@useResult
+$Res call({
+ String field0
+});
+
+
+
+
+}
+/// @nodoc
+class _$Error_CacheMissCopyWithImpl<$Res>
+    implements $Error_CacheMissCopyWith<$Res> {
+  _$Error_CacheMissCopyWithImpl(this._self, this._then);
+
+  final Error_CacheMiss _self;
+  final $Res Function(Error_CacheMiss) _then;
+
+/// Create a copy of Error
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') $Res call({Object? field0 = null,}) {
+  return _then(Error_CacheMiss(
 field0: null == field0 ? _self.field0 : field0 // ignore: cast_nullable_to_non_nullable
 as String,
   ));
