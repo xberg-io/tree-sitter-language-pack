@@ -6,7 +6,7 @@ use std::path::{Path, PathBuf};
 
 /// Directory holding committed grammar source patches, relative to the project
 /// root in a workspace build and to the crate root in a published crate.
-const GRAMMAR_PATCHES_DIR: &str = "patches";
+pub(crate) const GRAMMAR_PATCHES_DIR: &str = "patches";
 
 /// Extension of a unified diff under [`GRAMMAR_PATCHES_DIR`].
 const GRAMMAR_PATCH_EXTENSION: &str = "patch";
@@ -178,7 +178,11 @@ fn apply_grammar_patch(grammar_root: &Path, patch_path: &Path) -> Result<(), Str
     if uses_crlf {
         output = output.replace('\n', "\r\n");
     }
-    fs::write(&file_path, output).map_err(|e| format!("write {}: {e}", file_path.display()))
+    let mut tmp = file_path.as_os_str().to_owned();
+    tmp.push(".tmp");
+    fs::write(&tmp, output)
+        .and_then(|()| fs::rename(&tmp, &file_path))
+        .map_err(|e| format!("write {}: {e}", file_path.display()))
 }
 
 /// Extract the grammar-root-relative target path from a unified diff's `+++` header.
@@ -401,7 +405,9 @@ fn apply_msvc_compat_patch(path: &Path, lang: &str, subs: &[(&str, &str)]) {
         );
         return;
     }
-    if let Err(e) = fs::write(path, patched) {
+    let mut tmp = path.as_os_str().to_owned();
+    tmp.push(".tmp");
+    if let Err(e) = fs::write(&tmp, patched).and_then(|()| fs::rename(&tmp, path)) {
         println!(
             "cargo:warning=Failed to apply MSVC compat patch to {} ({lang}): {e}",
             path.display()
