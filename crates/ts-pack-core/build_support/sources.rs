@@ -144,7 +144,7 @@ pub(crate) fn ensure_parser_sources(parsers_dir: &Path, selected: &[String], out
         return parsers_dir.to_path_buf();
     }
 
-    let version = env::var("CARGO_PKG_VERSION").unwrap_or_else(|_| "unknown".to_string());
+    let version = env!("CARGO_PKG_VERSION");
     let default_url = format!(
         "https://github.com/xberg-io/tree-sitter-language-pack/releases/download/v{version}/parser-sources-{version}.tar.zst"
     );
