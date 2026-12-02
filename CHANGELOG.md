@@ -7,9 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.28.1] - 2026-12-02
+
 ### Changed
 
+- Update 25 grammars to their latest revisions: apex, baml, bitbake, c3, cfml, elixir, faust, fsharp, fsharp_signature, gitattributes, gnuplot, kcl, lean, meson, nix, nushell, postgres, python, scala, sflog, soql, sosl, starlark, swift and sysml. KCL now bundles `highlights`, `locals` and `tags` queries.
+- Remove the Swift scanner patch: the pinned grammar now traps on a wasm allocation failure itself, so `patches/swift/wasm-allocation-failure.patch` and its test are gone.
+- Regenerate with Alef 0.132.8. The macOS `-undefined,dynamic_lookup` link argument moves from `.cargo/config.toml` into a generated `build.rs` for each Python, PHP and Ruby extension crate.
 - Update `rmcp` to 3.12 and drop its default `chrono` feature, so `chrono` is no longer in the dependency tree.
+- Refresh the Rust lockfiles (`ahash`, `cc`, `http`, `jiff`, `rustls`, `sha2`, `zip`, ...), move the Kotlin Android package to AGP 9.5.3, and refresh the plugin lock for ai-rulez 5.16.0.
 
 ### Added
 
@@ -17,7 +23,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
-- Builds that use the released parser-source bundle (published crate, sdists) no longer re-download and unpack it on every build-script run (the `OUT_DIR` cache was probed at the wrong path), and no longer rebuild the crate on every `cargo build` (the bundle's `patches/` and query files inside `OUT_DIR` were `rerun-if-changed` triggers). The cache is reused only after a complete unpack of the same `TSLP_SOURCE_BUNDLE_URL` with unchanged grammar patches.
+- Builds that use the released parser-source bundle (published crate, sdists) no longer re-download and unpack it on every build-script run (the `OUT_DIR` cache was probed at the wrong path), and no longer rebuild the crate on every `cargo build` (the bundle's `patches/` and query files inside `OUT_DIR` were `rerun-if-changed` triggers). The cache is reused only after a complete unpack of the same `TSLP_SOURCE_BUNDLE_URL` with unchanged grammar patches (#235).
 
 ## [1.28.0] - 2026-11-26
 
