@@ -1,0 +1,37 @@
+Project ecommerce {
+  database_type: 'PostgreSQL'
+  Note: 'Storefront schema'
+}
+
+Table users as U {
+  id integer [pk, increment]
+  email varchar [not null, unique]
+  status user_status [default: 'active']
+  created_at timestamp
+  Note: 'Customer accounts'
+
+  indexes {
+    email [unique]
+    (status, created_at) [name: 'idx_status_created']
+  }
+}
+
+Table orders {
+  id integer [pk]
+  user_id integer [ref: > users.id]
+  total decimal
+}
+
+Enum user_status {
+  active
+  suspended
+  deleted [note: 'soft delete']
+}
+
+Ref user_orders: orders.user_id > users.id
+Ref: orders.id > users.id
+
+TableGroup core {
+  users
+  orders
+}

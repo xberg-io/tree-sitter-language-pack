@@ -1,0 +1,24 @@
+{
+  "id": "smoke_gpr",
+  "description": "Smoke test: load gpr and parse a simple project",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "project Demo is\nend Demo;\n",
+    "config": {
+      "language": "gpr"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_gpr",
+    "title": "Smoke test: load gpr and parse a simple project"
+  }
+}

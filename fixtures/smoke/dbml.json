@@ -1,0 +1,24 @@
+{
+  "id": "smoke_dbml",
+  "description": "Smoke test: load dbml and parse a simple table",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "Table users {\n  id integer\n}\n",
+    "config": {
+      "language": "dbml"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_dbml",
+    "title": "Smoke test: load dbml and parse a simple table"
+  }
+}

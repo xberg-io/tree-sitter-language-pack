@@ -1,0 +1,24 @@
+{
+  "id": "smoke_pest",
+  "description": "Smoke test: load pest and parse a simple grammar rule",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "file = { SOI ~ ANY* ~ EOI }\n",
+    "config": {
+      "language": "pest"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_pest",
+    "title": "Smoke test: load pest and parse a simple grammar rule"
+  }
+}

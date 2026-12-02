@@ -1,0 +1,24 @@
+{
+  "id": "smoke_systemrdl",
+  "description": "Smoke test: load systemrdl and parse a simple addrmap",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "addrmap top {\n  reg status_t {\n  };\n};\n",
+    "config": {
+      "language": "systemrdl"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_systemrdl",
+    "title": "Smoke test: load systemrdl and parse a simple addrmap"
+  }
+}

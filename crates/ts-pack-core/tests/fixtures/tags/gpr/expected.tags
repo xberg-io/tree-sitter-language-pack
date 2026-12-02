@@ -1,0 +1,16 @@
+definition.module	My_Project
+definition.variable	Project_Name
+definition.variable	Version
+definition.variable	Source_Dirs
+definition.variable	Main
+definition.type	Build_Kind
+definition.variable	Build
+reference.type	Build_Kind
+definition.variable	Common_Flags
+definition.variable	Compiler_Flags
+reference.variable	Common_Flags
+definition.module	Compiler
+reference.variable	Default_Switches
+reference.variable	Compiler_Flags
+definition.module	Builder
+reference.variable	Executable

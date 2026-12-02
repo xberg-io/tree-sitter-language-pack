@@ -1,0 +1,37 @@
+addrmap top {
+  name = "Top";
+  desc = "Example register block";
+
+  reg status_t {
+    field {
+      sw = rw;
+      hw = r;
+      reset = 0;
+    } status[7:0];
+
+    field {
+      sw = r;
+      hw = w;
+    } error[8];
+  };
+  status_t status_reg @ 0x0;
+
+  reg ctrl_t {
+    field {
+      sw = rw;
+      hw = r;
+    } enable[0:0];
+  };
+  ctrl_t ctrl_reg @ 0x4;
+
+  enum mode_e {
+    IDLE = 0 { desc = "idle"; };
+    RUN = 1;
+  };
+
+  mem buffer_t {
+    mementries = 256;
+    memwidth = 32;
+  };
+  buffer_t buffer @ 0x100;
+};

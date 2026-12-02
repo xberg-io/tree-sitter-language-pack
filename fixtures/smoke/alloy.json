@@ -1,0 +1,24 @@
+{
+  "id": "smoke_alloy",
+  "description": "Smoke test: load alloy and parse a simple config block",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "logging {\n  level = \"debug\"\n}\n",
+    "config": {
+      "language": "alloy"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_alloy",
+    "title": "Smoke test: load alloy and parse a simple config block"
+  }
+}

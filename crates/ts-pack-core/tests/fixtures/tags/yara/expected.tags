@@ -1,0 +1,13 @@
+definition.class	Suspicious_Packer
+definition.constant	magic
+definition.constant	text
+definition.constant	regex
+reference.constant	magic
+reference.constant	text
+definition.class	Helper
+definition.constant	a
+definition.constant	b
+reference.constant	a
+definition.class	Main
+reference.class	Suspicious_Packer
+reference.class	Helper

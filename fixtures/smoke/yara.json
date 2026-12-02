@@ -1,0 +1,24 @@
+{
+  "id": "smoke_yara",
+  "description": "Smoke test: load yara and parse a simple rule",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "rule Example {\n    condition:\n        true\n}\n",
+    "config": {
+      "language": "yara"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_yara",
+    "title": "Smoke test: load yara and parse a simple rule"
+  }
+}

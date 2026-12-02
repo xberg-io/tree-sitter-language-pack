@@ -1,0 +1,20 @@
+project My_Project is
+   Project_Name := "My_Project";
+   Version := "1.0.0";
+   Source_Dirs := ("src", "lib");
+   Main := "main.adb";
+
+   type Build_Kind is ("Debug", "Release");
+   Build : Build_Kind := external ("BUILD", "Debug");
+
+   Common_Flags := ("-O2");
+   Compiler_Flags := Common_Flags & ("-gnat2022");
+
+   package Compiler is
+      for Default_Switches ("Ada") use Compiler_Flags;
+   end Compiler;
+
+   package Builder is
+      for Executable ("main.adb") use "my_app";
+   end Builder;
+end My_Project;

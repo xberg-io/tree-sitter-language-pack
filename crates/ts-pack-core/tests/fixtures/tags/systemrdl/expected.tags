@@ -1,0 +1,16 @@
+definition.class	top
+definition.class	status_t
+definition.field	status
+definition.field	error
+reference.type	status_t
+definition.field	status_reg
+definition.class	ctrl_t
+definition.field	enable
+reference.type	ctrl_t
+definition.field	ctrl_reg
+definition.enum	mode_e
+definition.constant	IDLE
+definition.constant	RUN
+definition.class	buffer_t
+reference.type	buffer_t
+definition.field	buffer

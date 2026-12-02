@@ -1,0 +1,16 @@
+file = { SOI ~ item* ~ EOI }
+item = { assignment | call }
+
+assignment = { identifier ~ "=" ~ expression }
+call = { identifier ~ "(" ~ expression ~ ")" }
+
+expression = { term ~ (operator ~ term)* }
+term = _{ int | string | identifier | "(" ~ expression ~ ")" }
+
+int = @{ ASCII_DIGIT+ }
+string = { "\"" ~ inner ~ "\"" }
+inner = @{ char* }
+char = { !"\"" ~ ANY }
+
+identifier = @{ (ASCII_ALPHA | "_") ~ (ASCII_ALPHANUMERIC | "_")* }
+operator = { "+" | "-" | "*" | "/" }
