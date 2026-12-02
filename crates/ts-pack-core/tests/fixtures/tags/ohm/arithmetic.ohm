@@ -1,0 +1,12 @@
+// A small arithmetic grammar with a super grammar and rule descriptions.
+Arithmetic <: Base {
+  Exp = AddExp
+
+  AddExp = AddExp "+" MulExp -- plus
+         | MulExp
+
+  MulExp = MulExp "*" number -- times
+         | number
+
+  number = digit+
+}

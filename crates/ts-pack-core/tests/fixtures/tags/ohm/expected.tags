@@ -1,0 +1,14 @@
+definition.class	Arithmetic
+reference.class	Base
+definition.method	Exp
+reference.call	AddExp
+definition.method	AddExp
+reference.call	AddExp
+reference.call	MulExp
+reference.call	MulExp
+definition.method	MulExp
+reference.call	MulExp
+reference.call	number
+reference.call	number
+definition.method	number
+reference.call	digit

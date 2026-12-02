@@ -31,6 +31,11 @@
     "repo": "https://github.com/SShadowS/tree-sitter-al",
     "rev": "431b9615efb58dfa2e3d8b14f05b9f75365bfbdc"
   },
+  "alloy": {
+    "extensions": ["alloy"],
+    "repo": "https://github.com/mattsre/tree-sitter-alloy",
+    "rev": "58d462b1cdb077682b130caa324f3822aeb00b8e"
+  },
   "angular": {
     "abi_version": 14,
     "extensions": [],
@@ -258,6 +263,9 @@
     "rev": "66272d2b6c73fb61157541b69dd0a7ce7b42a5ad"
   },
   "commonlisp": {
+    "ambiguous": {
+      "cl": ["opencl"]
+    },
     "branch": "master",
     "extensions": ["lisp", "cl"],
     "repo": "https://github.com/theHamsta/tree-sitter-commonlisp",
@@ -348,6 +356,11 @@
     "generate": true,
     "repo": "https://github.com/UserNobody14/tree-sitter-dart",
     "rev": "0038280b774b65c1b89ba7fec50624d8baed9fe1"
+  },
+  "dbml": {
+    "extensions": ["dbml"],
+    "repo": "https://github.com/dynamotn/tree-sitter-dbml",
+    "rev": "5066af94a26dabceb2d71fd928ddb7a20f99b8a3"
   },
   "desktop": {
     "abi_version": 14,
@@ -700,6 +713,11 @@
     "generate": true,
     "repo": "https://github.com/tree-sitter-grammars/tree-sitter-gpg-config",
     "rev": "4024eb268c59204280f8ac71ef146b8ff5e737f6"
+  },
+  "gpr": {
+    "extensions": ["gpr"],
+    "repo": "https://github.com/brownts/tree-sitter-gpr",
+    "rev": "cea857d3c18d1385d1f5b66cd09ea1e44173945c"
   },
   "graphql": {
     "extensions": ["graphql", "gql"],
@@ -1184,6 +1202,15 @@
     "repo": "https://github.com/tree-sitter-grammars/tree-sitter-odin",
     "rev": "d2ca8efb4487e156a60d5bd6db2598b872629403"
   },
+  "ohm": {
+    "extensions": ["ohm"],
+    "repo": "https://github.com/novusnota/tree-sitter-ohm",
+    "rev": "a1de3e748a185a335b446613aaeff1eb10e83cdf"
+  },
+  "opencl": {
+    "repo": "https://github.com/lefp/tree-sitter-opencl",
+    "rev": "8e1d24a57066b3cd1bb9685bbc1ca9de5c1b78fb"
+  },
   "openscad": {
     "extensions": ["scad"],
     "repo": "https://github.com/bollian/tree-sitter-openscad",
@@ -1215,6 +1242,11 @@
     "extensions": ["pl", "pm"],
     "repo": "https://github.com/tree-sitter-perl/tree-sitter-perl",
     "rev": "42f05ca7d82fddc9ef3fb58b4d287bda46bebc96"
+  },
+  "pest": {
+    "extensions": ["pest"],
+    "repo": "https://github.com/pest-parser/tree-sitter-pest",
+    "rev": "c19629a0c50e6ca2485c3b154b1dde841a08d169"
   },
   "pgn": {
     "abi_version": 14,
@@ -1624,6 +1656,12 @@
     "generate": true,
     "repo": "https://github.com/alex-pinkus/tree-sitter-swift",
     "rev": "a8bf5cf40bf3ff4588ebbfe40b71c7df5754681f"
+  },
+  "systemrdl": {
+    "extensions": ["rdl"],
+    "generate": true,
+    "repo": "https://github.com/SystemRDL/tree-sitter-systemrdl",
+    "rev": "2c27e329f7724e39f40439e68e22133e285a3e3b"
   },
   "systemverilog": {
     "abi_version": 14,
@@ -2287,6 +2325,11 @@
     "extensions": ["xresources", "xdefaults"],
     "repo": "https://github.com/ValdezFOmar/tree-sitter-xresources",
     "rev": "09ba29084c5806adde4208e71ebb5ed165afaf56"
+  },
+  "yara": {
+    "extensions": ["yar", "yara"],
+    "repo": "https://github.com/egibs/tree-sitter-yara",
+    "rev": "eb3ede203275c38000177f72ec0f9965312806ef"
   },
   "yang": {
     "extensions": ["yang"],
