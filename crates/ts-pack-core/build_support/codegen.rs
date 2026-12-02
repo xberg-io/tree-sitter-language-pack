@@ -378,7 +378,9 @@ pub(crate) fn generate_queries_registry(
         for (langs, (_, query_file)) in langs_by_kind.iter_mut().zip(QUERY_KINDS) {
             if let Some(p) = effective_query_path(&overlays_dir, parsers_dir, lang, query_file) {
                 langs.push(lang.clone());
-                println!("cargo:rerun-if-changed={}", p.display());
+                if !p.starts_with(out_dir) {
+                    println!("cargo:rerun-if-changed={}", p.display());
+                }
             }
         }
     }

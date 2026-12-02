@@ -15,6 +15,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Bundle a `tags` query for Circom: templates, functions, signals, components and calls. Circom moves to Decurity/tree-sitter-circom `2b08e76`, which stops names from carrying the preceding space (Decurity/tree-sitter-circom#6), so it is no longer grammar blocked.
 
+### Fixed
+
+- Builds that use the released parser-source bundle (published crate, sdists) no longer re-download and unpack it on every build-script run (the `OUT_DIR` cache was probed at the wrong path), and no longer rebuild the crate on every `cargo build` (the bundle's `patches/` and query files inside `OUT_DIR` were `rerun-if-changed` triggers). The cache is reused only after a complete unpack of the same `TSLP_SOURCE_BUNDLE_URL` with unchanged grammar patches.
+
 ## [1.28.0] - 2026-11-26
 
 ### Added

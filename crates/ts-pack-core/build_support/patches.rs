@@ -6,13 +6,13 @@ use std::path::{Path, PathBuf};
 
 /// Directory holding committed grammar source patches, relative to the project
 /// root in a workspace build and to the crate root in a published crate.
-const GRAMMAR_PATCHES_DIR: &str = "patches";
+pub(crate) const GRAMMAR_PATCHES_DIR: &str = "patches";
 
 /// Extension of a unified diff under [`GRAMMAR_PATCHES_DIR`].
 const GRAMMAR_PATCH_EXTENSION: &str = "patch";
 
 /// Escape hatch that disables the grammar patch layer. Local debugging only.
-const SKIP_GRAMMAR_PATCHES_ENV: &str = "TSLP_SKIP_GRAMMAR_PATCHES";
+pub(crate) const SKIP_GRAMMAR_PATCHES_ENV: &str = "TSLP_SKIP_GRAMMAR_PATCHES";
 
 /// One hunk of a unified diff: the 1-based pre-image start line plus the body,
 /// each line tagged with its leading marker (`b' '`, `b'+'` or `b'-'`).
@@ -77,7 +77,11 @@ fn apply_grammar_patches(
     definitions: &BTreeMap<String, LanguageDefinition>,
     selected: &[String],
 ) {
-    println!("cargo:rerun-if-changed={}", patches_root.display());
+    // ~keep The bundle's patches/ is unpacked into OUT_DIR with fresh directory mtimes; it is
+    // build output, not an input to watch. Cargo scans a watched directory recursively.
+    if !patches_root.starts_with(env::var("OUT_DIR").unwrap()) {
+        println!("cargo:rerun-if-changed={}", patches_root.display());
+    }
     let entries =
         fs::read_dir(patches_root).unwrap_or_else(|e| panic!("Failed to read {}: {e}", patches_root.display()));
     let mut language_dirs: Vec<PathBuf> = entries
@@ -98,7 +102,6 @@ fn apply_grammar_patches(
              A misnamed patch directory is a patch that never applies and never reports, \
              so this is a hard error: rename the directory to the language key or delete it."
         );
-        println!("cargo:rerun-if-changed={}", dir.display());
         if !selected.contains(&language) {
             continue;
         }
@@ -122,7 +125,6 @@ fn apply_language_patches(grammar_root: &Path, patch_dir: &Path, language: &str)
     patch_files.sort();
 
     for patch_path in &patch_files {
-        println!("cargo:rerun-if-changed={}", patch_path.display());
         if let Err(e) = apply_grammar_patch(grammar_root, patch_path) {
             panic!(
                 "Failed to apply {} to grammar '{language}' at {}: {e}. \
@@ -176,7 +178,11 @@ fn apply_grammar_patch(grammar_root: &Path, patch_path: &Path) -> Result<(), Str
     if uses_crlf {
         output = output.replace('\n', "\r\n");
     }
-    fs::write(&file_path, output).map_err(|e| format!("write {}: {e}", file_path.display()))
+    let mut tmp = file_path.as_os_str().to_owned();
+    tmp.push(".tmp");
+    fs::write(&tmp, output)
+        .and_then(|()| fs::rename(&tmp, &file_path))
+        .map_err(|e| format!("write {}: {e}", file_path.display()))
 }
 
 /// Extract the grammar-root-relative target path from a unified diff's `+++` header.
@@ -399,7 +405,9 @@ fn apply_msvc_compat_patch(path: &Path, lang: &str, subs: &[(&str, &str)]) {
         );
         return;
     }
-    if let Err(e) = fs::write(path, patched) {
+    let mut tmp = path.as_os_str().to_owned();
+    tmp.push(".tmp");
+    if let Err(e) = fs::write(&tmp, patched).and_then(|()| fs::rename(&tmp, path)) {
         println!(
             "cargo:warning=Failed to apply MSVC compat patch to {} ({lang}): {e}",
             path.display()

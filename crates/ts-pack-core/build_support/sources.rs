@@ -1,3 +1,4 @@
+use crate::patches::{GRAMMAR_PATCHES_DIR, SKIP_GRAMMAR_PATCHES_ENV};
 use sha2::{Digest, Sha256};
 use std::env;
 use std::fs;
@@ -121,7 +122,8 @@ fn report_no_interpreter(runners: &[Vec<String>]) {
 /// 1. Workspace `parsers/` tree is already populated → use it as-is.
 /// 2. `TSLP_OFFLINE=1` → return the empty workspace dir; downstream code falls
 ///    into the "missing parser, skipping" warning path.
-/// 3. OUT_DIR cache already populated from a prior run → reuse it.
+/// 3. OUT_DIR cache fully unpacked from the same bundle URL and patches by a
+///    prior run → reuse it. A changed file behind an unchanged URL needs `cargo clean`.
 /// 4. Workspace tree exists (`scripts/clone_vendors.py` is present) → invoke
 ///    it to clone upstream grammars locally. Bridges the gap for fresh
 ///    workspace clones and unpublished rc builds where the remote release
@@ -136,36 +138,45 @@ pub(crate) fn ensure_parser_sources(parsers_dir: &Path, selected: &[String], out
     if parsers_root_populated(parsers_dir, selected) {
         return parsers_dir.to_path_buf();
     }
+    println!("cargo:rerun-if-env-changed=TSLP_OFFLINE");
+    println!("cargo:rerun-if-env-changed=TSLP_SOURCE_BUNDLE_URL");
     if env::var("TSLP_OFFLINE").is_ok_and(|v| !v.is_empty() && v != "0") {
         println!("cargo:warning=TSLP_OFFLINE set; refusing to download parser sources");
         return parsers_dir.to_path_buf();
     }
 
-    let cache_dir = out_dir.join("_parsers");
-    // ~keep Same two-probe strategy for the OUT_DIR parser-source cache.
-    let cache_populated = match selected.first() {
-        Some(first) => cache_dir.join(first).join("src/parser.c").exists(),
-        None => cache_dir.join("parsers").join("python").join("src/parser.c").exists(),
-    };
-    if cache_populated {
-        let inner = cache_dir.join("parsers");
-        return if inner.is_dir() { inner } else { cache_dir };
-    }
-
-    // ~keep Dev checkouts clone upstream grammars before falling back to release tarballs.
-    // ~keep This covers fresh workspaces and unpublished rc builds.
-    let project_root = parsers_dir.parent().unwrap_or(parsers_dir).to_path_buf();
-    println!("cargo:rerun-if-env-changed=TSLP_OFFLINE");
-    println!("cargo:rerun-if-env-changed=TSLP_SOURCE_BUNDLE_URL");
-    if try_clone_vendors_locally(&project_root, parsers_dir, selected) {
-        return parsers_dir.to_path_buf();
-    }
-
-    let version = env::var("CARGO_PKG_VERSION").unwrap_or_else(|_| "unknown".to_string());
+    let version = env!("CARGO_PKG_VERSION");
     let default_url = format!(
         "https://github.com/xberg-io/tree-sitter-language-pack/releases/download/v{version}/parser-sources-{version}.tar.zst"
     );
     let url = env::var("TSLP_SOURCE_BUNDLE_URL").unwrap_or(default_url);
+    let cache_dir = out_dir.join("_parsers");
+    let inner = cache_dir.join("parsers");
+    let project_root = parsers_dir.parent().unwrap_or(parsers_dir).to_path_buf();
+    let mut hasher = Sha256::new();
+    for root in [project_root.as_path(), Path::new(env!("CARGO_MANIFEST_DIR"))] {
+        let dir = root.join(GRAMMAR_PATCHES_DIR);
+        hasher.update([0]);
+        hash_tree(&mut hasher, &dir, &dir);
+    }
+    let patches_digest: String = hasher.finalize().iter().map(|b| format!("{b:02x}")).collect();
+    let skip = env::var(SKIP_GRAMMAR_PATCHES_ENV).unwrap_or_default();
+    let key = format!("{url}\n{patches_digest}\n{skip}");
+    // ~keep Written only after a complete unpack and keyed by URL, patch contents and the
+    // skip-patches variable, so an interrupted unpack, a different bundle, an edited patch
+    // or a skip build after a patched one is a cache miss. A bundle
+    // without `parsers/` is never reused, and a deleted `parsers/` is unpacked again.
+    let stamp = cache_dir.join(".bundle-url");
+    if inner.is_dir() && fs::read_to_string(&stamp).is_ok_and(|cached| cached == key) {
+        return inner;
+    }
+
+    // ~keep Dev checkouts clone upstream grammars before falling back to release tarballs.
+    // ~keep This covers fresh workspaces and unpublished rc builds.
+    if try_clone_vendors_locally(&project_root, parsers_dir, selected) {
+        return parsers_dir.to_path_buf();
+    }
+
     let sha_url = format!("{url}.sha256");
 
     println!("cargo:warning=Downloading parser sources from {url}");
@@ -195,15 +206,42 @@ pub(crate) fn ensure_parser_sources(parsers_dir: &Path, selected: &[String], out
         "SHA-256 mismatch for {url}: expected {expected}, got {actual}"
     );
 
+    if let Err(e) = fs::remove_dir_all(&cache_dir)
+        && e.kind() != std::io::ErrorKind::NotFound
+    {
+        panic!("Failed to remove {}: {e}", cache_dir.display());
+    }
     fs::create_dir_all(&cache_dir).expect("create OUT_DIR/_parsers");
     let cursor = std::io::Cursor::new(body);
     let decoder = zstd::stream::read::Decoder::with_buffer(cursor).expect("zstd decoder");
     let mut archive = tar::Archive::new(decoder);
     archive.unpack(&cache_dir).expect("extract parser-sources tarball");
+    fs::write(&stamp, &key).expect("write OUT_DIR/_parsers/.bundle-url");
 
     // ~keep Release tarballs contain top-level `parsers/` and `sources/`, nested under OUT_DIR extraction.
-    let inner = cache_dir.join("parsers");
     if inner.is_dir() { inner } else { cache_dir }
+}
+
+// ~keep Each file is hashed as its path relative to `root`, a NUL and the digest of its
+// contents, so the key survives a moved checkout and two trees never hash the same
+// input. Only `<lang>/` directories one level below `root` are entered, the level
+// that patches.rs reads, so a link cycle cannot recurse.
+fn hash_tree(hasher: &mut Sha256, root: &Path, dir: &Path) {
+    let Ok(entries) = fs::read_dir(dir) else { return };
+    let mut paths: Vec<PathBuf> = entries.map(|e| e.expect("read patches entry").path()).collect();
+    paths.sort();
+    for path in paths {
+        if dir == root && path.is_dir() {
+            hash_tree(hasher, root, &path);
+        } else if path.is_file() {
+            let relative = path.strip_prefix(root).expect("entry under the patches root");
+            hasher.update(relative.as_os_str().as_encoded_bytes());
+            hasher.update([0]);
+            hasher.update(Sha256::digest(
+                fs::read(&path).unwrap_or_else(|e| panic!("Failed to read {}: {e}", path.display())),
+            ));
+        }
+    }
 }
 
 fn fetch_bytes(url: &str) -> Result<Vec<u8>, String> {
