@@ -44,6 +44,7 @@
     "liquid": "Liquid template layer; it has no macros or named blocks, and assign/capture only bind render-time locals",
     "llvm_mir": "body of a Machine IR function (the YAML `body:` block): basic blocks are numbered and referenced by number, and the function and its frame are declared in the surrounding YAML",
     "luap": "Lua pattern (regex-like) strings; no declarations",
+    "markdoc": "Markdoc inline tag syntax: `{% tag %}` invocations, attributes, variables and function calls resolve against a schema configured in JavaScript, and the grammar parses the surrounding document text as one opaque `markdown` token (no heading or link nodes), so a Markdoc file declares nothing",
     "markdown_inline": "inline-span layer injected into markdown paragraphs; headings are tagged by the markdown block grammar",
     "mermaid": "diagram description: flowchart vertex ids, sequence participants, class-diagram classes and members, ER entities and state ids are labels local to the one diagram that draws them; no source file defines or references them, so indexing them finds nothing to navigate to",
     "norg_meta": "the key/value metadata block injected into Norg documents; the document's headings are tagged by the norg grammar",

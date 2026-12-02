@@ -1,0 +1,42 @@
+[DOCUMENT]
+TITLE: Sensor requirements
+
+[GRAMMAR]
+ELEMENTS:
+- TAG: REQUIREMENT
+  FIELDS:
+  - TITLE: TITLE
+    TYPE: String
+    REQUIRED: True
+  - TITLE: STATEMENT
+    TYPE: String
+    REQUIRED: False
+
+[SECTION]
+UID: SDOC-SEC-1
+TITLE: Overview
+
+[REQUIREMENT]
+UID: REQ-001
+TITLE: Boot time
+STATEMENT: The sensor shall boot within 100 ms.
+
+[REQUIREMENT]
+UID: REQ-002
+TITLE: Calibration
+STATEMENT: See [LINK: REQ-001] for the boot budget.
+RELATIONS:
+- TYPE: Parent
+  VALUE: REQ-001
+  ROLE: Child
+
+[REQUIREMENT]
+UID: REQ-003
+TITLE: Sensor suite
+STATEMENT: Covers every sensor requirement.
+RELATIONS:
+- TYPE: Child
+  VALUE: REQ-001
+  ROLE: Parent
+
+[/SECTION]

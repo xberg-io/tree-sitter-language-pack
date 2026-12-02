@@ -1,0 +1,24 @@
+{
+  "id": "smoke_basic",
+  "description": "Smoke test: load basic and parse a numbered loop",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "10 LET total = 0\n20 FOR i = 1 TO 10\n30 LET total = total + i\n40 NEXT i\n50 PRINT total\n60 END\n",
+    "config": {
+      "language": "basic"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_basic",
+    "title": "Smoke test: load basic and parse a numbered loop"
+  }
+}

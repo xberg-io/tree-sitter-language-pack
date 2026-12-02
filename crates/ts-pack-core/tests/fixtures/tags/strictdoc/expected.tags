@@ -1,0 +1,8 @@
+definition.section	Sensor requirements
+definition.type	REQUIREMENT
+definition.section	Overview
+definition.label	REQ-001
+definition.label	REQ-002
+reference.label	REQ-001
+definition.label	REQ-003
+reference.label	REQ-001

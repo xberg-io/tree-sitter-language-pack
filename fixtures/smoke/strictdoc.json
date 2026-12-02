@@ -1,0 +1,24 @@
+{
+  "id": "smoke_strictdoc",
+  "description": "Smoke test: load strictdoc and parse a document with one requirement",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "[DOCUMENT]\nTITLE: Sensor requirements\n\n[REQUIREMENT]\nUID: REQ-001\nTITLE: Boot time\nSTATEMENT: The sensor shall boot within 100 ms.\n",
+    "config": {
+      "language": "strictdoc"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_strictdoc",
+    "title": "Smoke test: load strictdoc and parse a document with one requirement"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "smoke_varlink",
+  "description": "Smoke test: load varlink and parse an interface with a type and a method",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "interface org.example.ping\n\ntype Point (x: int, y: int)\n\nmethod Ping(point: Point) -> (point: Point)\n",
+    "config": {
+      "language": "varlink"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_varlink",
+    "title": "Smoke test: load varlink and parse an interface with a type and a method"
+  }
+}

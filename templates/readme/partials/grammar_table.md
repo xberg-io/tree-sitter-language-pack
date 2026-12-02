@@ -24,6 +24,7 @@
 | Ballerina | [heshanpadmasiri/tree-sitter-ballerina](https://github.com/heshanpadmasiri/tree-sitter-ballerina) | 14 | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ |
 | Baml | [BoundaryML/baml](https://github.com/BoundaryML/baml) | 14 | ✅ | ✅ | ❌ | ❌ | ❌ | blocked |
 | Bash | [TheAuditorTool/tree-sitter-bash](https://github.com/TheAuditorTool/tree-sitter-bash) | 14 | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ |
+| Basic | [Ra77a3l3-jar/tree-sitter-basic](https://github.com/Ra77a3l3-jar/tree-sitter-basic) | 14 | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ |
 | Bass | [vito/tree-sitter-bass](https://github.com/vito/tree-sitter-bass) | 14 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Batch | [davidevofficial/tree-sitter-batch](https://github.com/davidevofficial/tree-sitter-batch) | 14 | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ |
 | Beancount | [polarmutex/tree-sitter-beancount](https://github.com/polarmutex/tree-sitter-beancount) | 14 | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |
@@ -98,6 +99,7 @@
 | Facility | [FacilityApi/tree-sitter-facility](https://github.com/FacilityApi/tree-sitter-facility) | 14 | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ |
 | Faust | [khiner/tree-sitter-faust](https://github.com/khiner/tree-sitter-faust) | 14 | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ |
 | Fennel | [TravonteD/tree-sitter-fennel](https://github.com/TravonteD/tree-sitter-fennel) | 14 | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ |
+| Fga | [matoous/tree-sitter-fga](https://github.com/matoous/tree-sitter-fga) | 14 | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ |
 | Fidl | [google/tree-sitter-fidl](https://github.com/google/tree-sitter-fidl) | 14 | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ |
 | Firrtl | [tree-sitter-grammars/tree-sitter-firrtl](https://github.com/tree-sitter-grammars/tree-sitter-firrtl) | 14 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Fish | [ram02z/tree-sitter-fish](https://github.com/ram02z/tree-sitter-fish) | 14 | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ |
@@ -106,6 +108,7 @@
 | Foam | [FoamScience/tree-sitter-foam](https://github.com/FoamScience/tree-sitter-foam) | 14 | ✅ | ✅ | ✅ | ✅ | ✅ | n/a |
 | Forth | [AlexanderBrevig/tree-sitter-forth](https://github.com/AlexanderBrevig/tree-sitter-forth) | 14 | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ |
 | Fortran | [stadelmanma/tree-sitter-fortran](https://github.com/stadelmanma/tree-sitter-fortran) | 15 | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |
+| Freebasic | [Ra77a3l3-jar/tree-sitter-freebasic](https://github.com/Ra77a3l3-jar/tree-sitter-freebasic) | 14 | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ |
 | Fsharp Signature | [ionide/tree-sitter-fsharp](https://github.com/ionide/tree-sitter-fsharp) | 14 | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ |
 | Func | [tree-sitter-grammars/tree-sitter-func](https://github.com/tree-sitter-grammars/tree-sitter-func) | 14 | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ |
 | Fusion | [jirgn/tree-sitter-fusion](https://gitlab.com/jirgn/tree-sitter-fusion) | 14 | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |
@@ -196,6 +199,7 @@
 | M68k | [grahambates/tree-sitter-m68k](https://github.com/grahambates/tree-sitter-m68k) | 14 | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ |
 | Magik | [krn-robin/tree-sitter-magik](https://github.com/krn-robin/tree-sitter-magik) | 14 | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ |
 | Make | [alemuller/tree-sitter-make](https://github.com/alemuller/tree-sitter-make) | 14 | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ |
+| Markdoc | [markdoc-extra/tree-sitter-markdoc](https://github.com/markdoc-extra/tree-sitter-markdoc) | 14 | ✅ | ✅ | ❌ | ❌ | ❌ | n/a |
 | Markdown | [tree-sitter-grammars/tree-sitter-markdown](https://github.com/tree-sitter-grammars/tree-sitter-markdown) | 14 | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ |
 | Markdown Inline | [tree-sitter-grammars/tree-sitter-markdown](https://github.com/tree-sitter-grammars/tree-sitter-markdown) | 14 | ✅ | ✅ | ❌ | ❌ | ❌ | n/a |
 | MATLAB | [acristoffers/tree-sitter-matlab](https://github.com/acristoffers/tree-sitter-matlab) | 14 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
@@ -311,6 +315,7 @@
 | Stan | [WardBrian/tree-sitter-stan](https://github.com/WardBrian/tree-sitter-stan) | 14 | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ |
 | Starlark | [tree-sitter-grammars/tree-sitter-starlark](https://github.com/tree-sitter-grammars/tree-sitter-starlark) | 14 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Strace | [sigmaSd/tree-sitter-strace](https://github.com/sigmaSd/tree-sitter-strace) | 14 | ✅ | ❌ | ❌ | ❌ | ❌ | n/a |
+| Strictdoc | [manueldiagostino/tree-sitter-strictdoc](https://github.com/manueldiagostino/tree-sitter-strictdoc) | 14 | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ |
 | Styled | [mskelton/tree-sitter-styled](https://github.com/mskelton/tree-sitter-styled) | 14 | ❌ | ❌ | ❌ | ❌ | ❌ | n/a |
 | Superhtml | [kristoff-it/superhtml](https://github.com/kristoff-it/superhtml) | 14 | ✅ | ✅ | ❌ | ❌ | ❌ | n/a |
 | Svelte | [Himujjal/tree-sitter-svelte](https://github.com/Himujjal/tree-sitter-svelte) | 14 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
@@ -352,6 +357,7 @@
 | Uxntal | [tree-sitter-grammars/tree-sitter-uxntal](https://github.com/tree-sitter-grammars/tree-sitter-uxntal) | 14 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | V | [nedpals/tree-sitter-v](https://github.com/nedpals/tree-sitter-v) | 14 | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ |
 | Vala | [matbme/tree-sitter-vala](https://github.com/matbme/tree-sitter-vala) | 14 | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ |
+| Varlink | [bachorp/tree-sitter-varlink](https://github.com/bachorp/tree-sitter-varlink) | 14 | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ |
 | Vb | [CodeAnt-AI/tree-sitter-vb-dotnet](https://github.com/CodeAnt-AI/tree-sitter-vb-dotnet) | 14 | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ |
 | Vento | [ventojs/tree-sitter-vento](https://github.com/ventojs/tree-sitter-vento) | 14 | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ |
 | Verilog | [tree-sitter/tree-sitter-verilog](https://github.com/tree-sitter/tree-sitter-verilog) | 14 | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ |
@@ -364,6 +370,7 @@
 | Wast | [mkatychev/tree-sitter-wasm](https://github.com/mkatychev/tree-sitter-wasm) | 14 | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ |
 | Wat | [mkatychev/tree-sitter-wasm](https://github.com/mkatychev/tree-sitter-wasm) | 14 | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ |
 | Wdl | [stjude-rust-labs/tree-sitter-wdl](https://github.com/stjude-rust-labs/tree-sitter-wdl) | 14 | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ |
+| Wesl | [wgsl-tooling-wg/tree-sitter-wesl](https://github.com/wgsl-tooling-wg/tree-sitter-wesl) | 14 | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ |
 | WGSL | [szebniok/tree-sitter-wgsl](https://github.com/szebniok/tree-sitter-wgsl) | 14 | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ |
 | Wgsl Bevy | [tree-sitter-grammars/tree-sitter-wgsl-bevy](https://github.com/tree-sitter-grammars/tree-sitter-wgsl-bevy) | 14 | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ |
 | Wit | [bytecodealliance/tree-sitter-wit](https://github.com/bytecodealliance/tree-sitter-wit) | 14 | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ |

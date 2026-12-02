@@ -1,0 +1,24 @@
+{
+  "id": "smoke_fga",
+  "description": "Smoke test: load fga and parse a model with a type and a relation",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "model\n  schema 1.1\n\ntype user\n\ntype document\n  relations\n    define viewer: [user]\n",
+    "config": {
+      "language": "fga"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_fga",
+    "title": "Smoke test: load fga and parse a model with a type and a relation"
+  }
+}

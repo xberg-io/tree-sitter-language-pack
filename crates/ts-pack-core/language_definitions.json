@@ -92,6 +92,10 @@
     "repo": "https://github.com/TheAuditorTool/tree-sitter-bash",
     "rev": "05144cb2adad0c232ff4e525c5084d17a693e9fb"
   },
+  "basic": {
+    "repo": "https://github.com/Ra77a3l3-jar/tree-sitter-basic",
+    "rev": "a98449c11d6c688b54c1ca132148a62d7e586a2a"
+  },
   "bass": {
     "extensions": [],
     "repo": "https://github.com/vito/tree-sitter-bass",
@@ -515,6 +519,11 @@
     "repo": "https://github.com/TravonteD/tree-sitter-fennel",
     "rev": "36eb796a84b4f57bdf159d0a99267260d4960c89"
   },
+  "fga": {
+    "extensions": ["fga"],
+    "repo": "https://github.com/matoous/tree-sitter-fga",
+    "rev": "b17d4593107baea124197bc8a034579c90e9ff12"
+  },
   "fidl": {
     "extensions": ["fidl"],
     "repo": "https://github.com/google/tree-sitter-fidl",
@@ -552,6 +561,14 @@
     "generate": true,
     "repo": "https://github.com/stadelmanma/tree-sitter-fortran",
     "rev": "d05165a6f0bd044ba1f89865927a752dd5168e66"
+  },
+  "freebasic": {
+    "ambiguous": {
+      "bas": ["basic"]
+    },
+    "extensions": ["bas", "bi"],
+    "repo": "https://github.com/Ra77a3l3-jar/tree-sitter-freebasic",
+    "rev": "dbf696adb4c0b9c020074e75043c90592981ee7f"
   },
   "fsharp": {
     "abi_version": 14,
@@ -1041,6 +1058,11 @@
     "extensions": ["mk", "makefile"],
     "repo": "https://github.com/alemuller/tree-sitter-make",
     "rev": "a4b9187417d6be349ee5fd4b6e77b4172c6827dd"
+  },
+  "markdoc": {
+    "extensions": ["markdoc"],
+    "repo": "https://github.com/markdoc-extra/tree-sitter-markdoc",
+    "rev": "e4211fe541a13350275e4684de79adfebe9a91f8"
   },
   "markdown": {
     "abi_version": 14,
@@ -1634,6 +1656,11 @@
     "repo": "https://github.com/tree-sitter-grammars/tree-sitter-starlark",
     "rev": "5654e4512e83f3a3f7dfab3de80715c1e2eea4a4"
   },
+  "strictdoc": {
+    "extensions": ["sdoc"],
+    "repo": "https://github.com/manueldiagostino/tree-sitter-strictdoc",
+    "rev": "bba07bd4d41835e3e5f456a9603ce601b1be1937"
+  },
   "superhtml": {
     "directory": "tree-sitter-superhtml",
     "extensions": ["shtml"],
@@ -1836,6 +1863,11 @@
     "repo": "https://github.com/nedpals/tree-sitter-v",
     "rev": "fee18d64a51127b32a221a56509f77c942d9923f"
   },
+  "varlink": {
+    "extensions": ["varlink"],
+    "repo": "https://github.com/bachorp/tree-sitter-varlink",
+    "rev": "95f420e12b703fdc66cd0c2c46c801fe189a178b"
+  },
   "vb": {
     "c_symbol": "vb_dotnet",
     "extensions": ["vb"],
@@ -1895,6 +1927,11 @@
     "extensions": ["wat"],
     "repo": "https://github.com/mkatychev/tree-sitter-wasm",
     "rev": "ec42b8446502783edad7f34cbfd0d9051ea672ee"
+  },
+  "wesl": {
+    "extensions": ["wesl"],
+    "repo": "https://github.com/wgsl-tooling-wg/tree-sitter-wesl",
+    "rev": "b600a65818e4dd7f4d32407d1427643c27f3c389"
   },
   "wgsl": {
     "branch": "master",

@@ -1,0 +1,24 @@
+{
+  "id": "smoke_freebasic",
+  "description": "Smoke test: load freebasic and parse a function and a call",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "Function Add(a As Integer, b As Integer) As Integer\n  Return a + b\nEnd Function\n\nPrint Add(2, 3)\n",
+    "config": {
+      "language": "freebasic"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_freebasic",
+    "title": "Smoke test: load freebasic and parse a function and a call"
+  }
+}

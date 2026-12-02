@@ -1,0 +1,24 @@
+{
+  "id": "smoke_wesl",
+  "description": "Smoke test: load wesl and parse a struct and a function",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "struct Vertex {\n  position: vec3<f32>,\n}\n\nfn transform(v: Vertex) -> vec3<f32> {\n  return v.position;\n}\n",
+    "config": {
+      "language": "wesl"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_wesl",
+    "title": "Smoke test: load wesl and parse a struct and a function"
+  }
+}

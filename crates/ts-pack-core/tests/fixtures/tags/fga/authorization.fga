@@ -1,0 +1,20 @@
+module authorization
+
+type user
+
+type group
+  relations
+    define member: [user]
+
+type document
+  relations
+    define parent: [document]
+    define owner: [user]
+    define editor: [user, group#member] or owner
+    define viewer: [user, group#member] or editor
+    define reader: editor from parent
+    define can_view: [user with is_active]
+
+condition is_active(current_time: timestamp, start_time: timestamp) {
+  current_time > start_time
+}

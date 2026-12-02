@@ -1,0 +1,35 @@
+# Ping service
+interface org.example.ping
+
+# A point in three dimensions
+type Point (
+  x: int,
+  y: int,
+  z: int
+)
+
+# A colour
+type Colour (RED, GREEN, BLUE)
+
+# A labelled point
+type Location (
+  point: Point,
+  label: string
+)
+
+# The requested point is not reachable
+error NotFound (
+  point: Point,
+  reason: string
+)
+
+# A field is missing
+error InvalidArgument (
+  field: string
+)
+
+# Ping the service
+method Ping(point: Point) -> (point: Point)
+
+# Paint a point
+method Paint(colour: Colour, point: Point) -> (point: Point)

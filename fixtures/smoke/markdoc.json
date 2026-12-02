@@ -1,0 +1,24 @@
+{
+  "id": "smoke_markdoc",
+  "description": "Smoke test: load markdoc and parse a heading with an inline tag",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "# Release notes\n\n{% callout type=\"info\" %}\nThis release adds **Markdoc** support.\n{% /callout %}\n\nHello {% $name %}, read the [guide](/docs/guide).\n",
+    "config": {
+      "language": "markdoc"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_markdoc",
+    "title": "Smoke test: load markdoc and parse a heading with an inline tag"
+  }
+}
