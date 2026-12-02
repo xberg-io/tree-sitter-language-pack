@@ -160,10 +160,11 @@ pub(crate) fn ensure_parser_sources(parsers_dir: &Path, selected: &[String], out
     let patches_digest: String = hasher.finalize().iter().map(|b| format!("{b:02x}")).collect();
     let key = format!("{url}\n{patches_digest}");
     // ~keep Written only after a complete unpack and keyed by URL and patch contents, so an
-    // interrupted unpack, a different bundle or an edited patch is a cache miss.
+    // interrupted unpack, a different bundle or an edited patch is a cache miss. A bundle
+    // without `parsers/` is never reused, and a deleted `parsers/` is unpacked again.
     let stamp = cache_dir.join(".bundle-url");
-    if fs::read_to_string(&stamp).is_ok_and(|cached| cached == key) {
-        return if inner.is_dir() { inner } else { cache_dir };
+    if inner.is_dir() && fs::read_to_string(&stamp).is_ok_and(|cached| cached == key) {
+        return inner;
     }
 
     // ~keep Dev checkouts clone upstream grammars before falling back to release tarballs.
