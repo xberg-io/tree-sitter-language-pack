@@ -1,4 +1,4 @@
-use crate::patches::GRAMMAR_PATCHES_DIR;
+use crate::patches::{GRAMMAR_PATCHES_DIR, SKIP_GRAMMAR_PATCHES_ENV};
 use sha2::{Digest, Sha256};
 use std::env;
 use std::fs;
@@ -155,12 +155,16 @@ pub(crate) fn ensure_parser_sources(parsers_dir: &Path, selected: &[String], out
     let project_root = parsers_dir.parent().unwrap_or(parsers_dir).to_path_buf();
     let mut hasher = Sha256::new();
     for root in [project_root.as_path(), Path::new(env!("CARGO_MANIFEST_DIR"))] {
-        hash_tree(&mut hasher, &root.join(GRAMMAR_PATCHES_DIR));
+        let dir = root.join(GRAMMAR_PATCHES_DIR);
+        hasher.update([0]);
+        hash_tree(&mut hasher, &dir, &dir);
     }
     let patches_digest: String = hasher.finalize().iter().map(|b| format!("{b:02x}")).collect();
-    let key = format!("{url}\n{patches_digest}");
-    // ~keep Written only after a complete unpack and keyed by URL and patch contents, so an
-    // interrupted unpack, a different bundle or an edited patch is a cache miss. A bundle
+    let skip = env::var(SKIP_GRAMMAR_PATCHES_ENV).unwrap_or_default();
+    let key = format!("{url}\n{patches_digest}\n{skip}");
+    // ~keep Written only after a complete unpack and keyed by URL, patch contents and the
+    // skip-patches variable, so an interrupted unpack, a different bundle, an edited patch
+    // or a skip build after a patched one is a cache miss. A bundle
     // without `parsers/` is never reused, and a deleted `parsers/` is unpacked again.
     let stamp = cache_dir.join(".bundle-url");
     if inner.is_dir() && fs::read_to_string(&stamp).is_ok_and(|cached| cached == key) {
@@ -218,16 +222,24 @@ pub(crate) fn ensure_parser_sources(parsers_dir: &Path, selected: &[String], out
     if inner.is_dir() { inner } else { cache_dir }
 }
 
-fn hash_tree(hasher: &mut Sha256, dir: &Path) {
+// ~keep Each file is hashed as its path relative to `root`, a NUL and the digest of its
+// contents, so the key survives a moved checkout and two trees never hash the same
+// input. Only `<lang>/` directories one level below `root` are entered, the level
+// that patches.rs reads, so a link cycle cannot recurse.
+fn hash_tree(hasher: &mut Sha256, root: &Path, dir: &Path) {
     let Ok(entries) = fs::read_dir(dir) else { return };
     let mut paths: Vec<PathBuf> = entries.map(|e| e.expect("read patches entry").path()).collect();
     paths.sort();
     for path in paths {
-        if path.is_dir() {
-            hash_tree(hasher, &path);
-        } else {
-            hasher.update(path.as_os_str().as_encoded_bytes());
-            hasher.update(fs::read(&path).unwrap_or_else(|e| panic!("Failed to read {}: {e}", path.display())));
+        if dir == root && path.is_dir() {
+            hash_tree(hasher, root, &path);
+        } else if path.is_file() {
+            let relative = path.strip_prefix(root).expect("entry under the patches root");
+            hasher.update(relative.as_os_str().as_encoded_bytes());
+            hasher.update([0]);
+            hasher.update(Sha256::digest(
+                fs::read(&path).unwrap_or_else(|e| panic!("Failed to read {}: {e}", path.display())),
+            ));
         }
     }
 }

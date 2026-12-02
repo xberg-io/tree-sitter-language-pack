@@ -12,7 +12,7 @@ pub(crate) const GRAMMAR_PATCHES_DIR: &str = "patches";
 const GRAMMAR_PATCH_EXTENSION: &str = "patch";
 
 /// Escape hatch that disables the grammar patch layer. Local debugging only.
-const SKIP_GRAMMAR_PATCHES_ENV: &str = "TSLP_SKIP_GRAMMAR_PATCHES";
+pub(crate) const SKIP_GRAMMAR_PATCHES_ENV: &str = "TSLP_SKIP_GRAMMAR_PATCHES";
 
 /// One hunk of a unified diff: the 1-based pre-image start line plus the body,
 /// each line tagged with its leading marker (`b' '`, `b'+'` or `b'-'`).
