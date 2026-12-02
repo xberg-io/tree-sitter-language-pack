@@ -145,23 +145,11 @@ pub(crate) fn ensure_parser_sources(parsers_dir: &Path, selected: &[String], out
         return parsers_dir.to_path_buf();
     }
 
-    let version = env!("CARGO_PKG_VERSION");
-    let default_url = format!(
-        "https://github.com/xberg-io/tree-sitter-language-pack/releases/download/v{version}/parser-sources-{version}.tar.zst"
-    );
-    let url = env::var("TSLP_SOURCE_BUNDLE_URL").unwrap_or(default_url);
+    let (url, version) = bundle_url();
     let cache_dir = out_dir.join("_parsers");
     let inner = cache_dir.join("parsers");
     let project_root = parsers_dir.parent().unwrap_or(parsers_dir).to_path_buf();
-    let mut hasher = Sha256::new();
-    for root in [project_root.as_path(), Path::new(env!("CARGO_MANIFEST_DIR"))] {
-        let dir = root.join(GRAMMAR_PATCHES_DIR);
-        hasher.update([0]);
-        hash_tree(&mut hasher, &dir, &dir);
-    }
-    let patches_digest: String = hasher.finalize().iter().map(|b| format!("{b:02x}")).collect();
-    let skip = env::var(SKIP_GRAMMAR_PATCHES_ENV).unwrap_or_default();
-    let key = format!("{url}\n{patches_digest}\n{skip}");
+    let key = parser_cache_key(&project_root, &url);
     // ~keep Written only after a complete unpack and keyed by URL, patch contents and the
     // skip-patches variable, so an interrupted unpack, a different bundle, an edited patch
     // or a skip build after a patched one is a cache miss. A bundle
@@ -220,6 +208,29 @@ pub(crate) fn ensure_parser_sources(parsers_dir: &Path, selected: &[String], out
 
     // ~keep Release tarballs contain top-level `parsers/` and `sources/`, nested under OUT_DIR extraction.
     if inner.is_dir() { inner } else { cache_dir }
+}
+
+/// Resolve the parser-source bundle URL and the crate version its default names.
+fn bundle_url() -> (String, &'static str) {
+    let version = env!("CARGO_PKG_VERSION");
+    let default_url = format!(
+        "https://github.com/xberg-io/tree-sitter-language-pack/releases/download/v{version}/parser-sources-{version}.tar.zst"
+    );
+    (env::var("TSLP_SOURCE_BUNDLE_URL").unwrap_or(default_url), version)
+}
+
+/// Key the OUT_DIR source cache on the bundle URL, the project and crate
+/// `patches/` contents, and the skip-patches switch.
+fn parser_cache_key(project_root: &Path, url: &str) -> String {
+    let mut hasher = Sha256::new();
+    for root in [project_root, Path::new(env!("CARGO_MANIFEST_DIR"))] {
+        let dir = root.join(GRAMMAR_PATCHES_DIR);
+        hasher.update([0]);
+        hash_tree(&mut hasher, &dir, &dir);
+    }
+    let patches_digest: String = hasher.finalize().iter().map(|b| format!("{b:02x}")).collect();
+    let skip = env::var(SKIP_GRAMMAR_PATCHES_ENV).unwrap_or_default();
+    format!("{url}\n{patches_digest}\n{skip}")
 }
 
 // ~keep Each file is hashed as its path relative to `root`, a NUL and the digest of its
