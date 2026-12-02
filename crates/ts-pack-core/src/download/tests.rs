@@ -964,3 +964,5 @@ fn concurrent_threads_share_cache() {
         final_content.len()
     );
 }
+
+mod acquisition;

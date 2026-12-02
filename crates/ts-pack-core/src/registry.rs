@@ -96,10 +96,21 @@ pub(crate) fn lang_name_from_lib_filename(filename: &str) -> Option<String> {
 /// `KNOWN_LANGUAGES` is emitted from a `BTreeMap` in `build.rs`, so it is sorted
 /// by byte order and can be binary-searched; `known_languages_is_sorted` pins
 /// that cross-file invariant so the search cannot silently start lying. ~keep
+#[inline]
+pub(crate) fn known_language(name: &str) -> bool {
+    KNOWN_LANGUAGES.binary_search(&name).is_ok()
+}
+
+/// Whether this build compiled the grammar into the binary rather than leaving it
+/// to the download cache.
+///
+/// A statically compiled grammar is always available offline, so a cache-only
+/// acquisition must return it even when no cache directory exists or has just
+/// been cleaned.
 #[cfg(feature = "download")]
 #[inline]
-fn known_language(name: &str) -> bool {
-    KNOWN_LANGUAGES.binary_search(&name).is_ok()
+pub(crate) fn is_statically_compiled(name: &str) -> bool {
+    STATIC_LANGUAGES.iter().any(|&(linked, _)| linked == name)
 }
 
 #[inline(always)]

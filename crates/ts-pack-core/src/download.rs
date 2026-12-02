@@ -9,6 +9,7 @@ use std::time::Duration;
 use serde::{Deserialize, Serialize};
 use sha2::{Digest, Sha256};
 
+use crate::acquisition::AcquisitionDeadline;
 use crate::error::Error;
 use crate::pack_config::TlsRootsMode;
 
@@ -128,6 +129,8 @@ pub struct DownloadManager {
     cache_dir: PathBuf,
     manifest: Mutex<Option<ParserManifest>>,
     agent: ureq::Agent,
+    #[cfg_attr(alef, alef(skip))]
+    deadline: Option<AcquisitionDeadline>,
 }
 
 impl DownloadManager {
@@ -162,12 +165,32 @@ impl DownloadManager {
     /// exported across the binding boundary (see `pack_config.rs`).
     #[cfg_attr(alef, alef(skip))]
     pub fn with_cache_dir_and_tls(version: &str, cache_dir: PathBuf, tls_roots: Option<TlsRootsMode>) -> Self {
+        Self::with_cache_dir_tls_and_deadline(version, cache_dir, tls_roots, None)
+    }
+
+    /// Create a download manager that applies a wall-clock deadline to the whole
+    /// acquisition.
+    pub(crate) fn with_cache_dir_and_deadline(
+        version: &str,
+        cache_dir: PathBuf,
+        deadline: Option<AcquisitionDeadline>,
+    ) -> Self {
+        Self::with_cache_dir_tls_and_deadline(version, cache_dir, None, deadline)
+    }
+
+    fn with_cache_dir_tls_and_deadline(
+        version: &str,
+        cache_dir: PathBuf,
+        tls_roots: Option<TlsRootsMode>,
+        deadline: Option<AcquisitionDeadline>,
+    ) -> Self {
         let mode = resolve_tls_roots(tls_roots);
         Self {
             version: version.to_string(),
             cache_dir,
             manifest: Mutex::new(None),
             agent: build_agent(mode),
+            deadline,
         }
     }
 
@@ -259,6 +282,32 @@ impl DownloadManager {
         langs
     }
 
+    /// Run `work` while holding the cross-process download cache lock.
+    ///
+    /// With no deadline this takes the historical blocking lock. With a deadline
+    /// it polls the same lock and returns [`Error::AcquisitionTimeout`] instead
+    /// of blocking past the caller's budget. The work runs inside the loop arm
+    /// so the guard never escapes the iteration.
+    fn with_cache_lock<R>(&self, work: impl FnOnce() -> Result<R, Error>) -> Result<R, Error> {
+        let mut lock = DownloadCacheLock::open(self.version_cache_dir()?)?;
+        let Some(deadline) = self.deadline else {
+            let _guard = lock.lock_exclusive()?;
+            return work();
+        };
+
+        loop {
+            match lock.try_lock_exclusive()? {
+                Some(_guard) => return work(),
+                None => {
+                    if deadline.is_expired() {
+                        return Err(deadline.timeout());
+                    }
+                    thread::sleep(deadline.poll_interval());
+                }
+            }
+        }
+    }
+
     /// Ensure the specified languages are available in the cache.
     /// Downloads the platform bundle if any requested languages are missing.
     ///
@@ -288,9 +337,7 @@ impl DownloadManager {
         }
 
         // ~keep Acquire the cross-process lock only for the mutation window; avoid TOCTOU retry loops.
-        let mut lock = DownloadCacheLock::open(self.version_cache_dir()?)?;
-        let _guard = lock.lock_exclusive()?;
-        self.ensure_languages_locked(&resolved)
+        self.with_cache_lock(|| self.ensure_languages_locked(&resolved))
     }
 
     /// Inner implementation of `ensure_languages`; caller must hold the
@@ -365,15 +412,15 @@ impl DownloadManager {
         }
 
         // ~keep Do not call `ensure_languages()` here; fd locks are not reentrant and can deadlock.
-        let mut lock = DownloadCacheLock::open(self.version_cache_dir()?)?;
-        let _guard = lock.lock_exclusive()?;
-        self.ensure_languages_locked(&group_langs.iter().map(String::as_str).collect::<Vec<_>>())
+        self.with_cache_lock(|| {
+            self.ensure_languages_locked(&group_langs.iter().map(String::as_str).collect::<Vec<_>>())
+        })
     }
 
     /// Check if a language library is already in the cache.
     ///
     /// Accepts a language name or alias; resolution happens in [`Self::lib_path`].
-    fn is_cached(&self, name: &str) -> bool {
+    pub(crate) fn is_cached(&self, name: &str) -> bool {
         self.lib_path(name).exists()
     }
 
@@ -400,9 +447,7 @@ impl DownloadManager {
     #[cfg_attr(alef, alef(skip))]
     pub fn fetch_manifest(&self) -> Result<ParserManifest, Error> {
         // ~keep Serialize the public manifest network fetch and atomic write against concurrent processes.
-        let mut lock = DownloadCacheLock::open(self.version_cache_dir()?)?;
-        let _guard = lock.lock_exclusive()?;
-        self.fetch_manifest_inner_locked()
+        self.with_cache_lock(|| self.fetch_manifest_inner_locked())
     }
 
     /// Read the on-disk cached manifest without acquiring the file lock and
@@ -448,13 +493,11 @@ impl DownloadManager {
         let body = if url.starts_with("file://") {
             read_file_url(&url)?
         } else {
-            self.agent
-                .get(&url)
-                .call()
-                .map_err(|e| Error::Download(format!("Failed to fetch manifest from {url}: {e}")))?
+            let response = self.http_get(&url, "Failed to fetch manifest from")?;
+            response
                 .into_body()
                 .read_to_string()
-                .map_err(|e| Error::Download(format!("Failed to read manifest body: {e}")))?
+                .map_err(|e| self.map_ureq_body_error("Failed to read manifest body", &e))?
         };
 
         let manifest: ParserManifest = serde_json::from_str(&body)?;
@@ -492,21 +535,16 @@ impl DownloadManager {
         }
 
         // ~keep Absent/stale manifests must be fetched under the file lock to serialize the write.
-        let mut lock = DownloadCacheLock::open(self.version_cache_dir()?)?;
-        let _guard = lock.lock_exclusive()?;
-
-        // ~keep Double-check after acquiring the lock; another process may have written the manifest.
-        let manifest = {
+        self.with_cache_lock(|| {
+            // ~keep Double-check after acquiring the lock; another process may have written the manifest.
             let mut mem_guard = self.manifest.lock().map_err(|e| Error::LockPoisoned(e.to_string()))?;
             if let Some(ref existing) = *mem_guard {
                 return Self::resolve_group(existing, group);
             }
             let fetched = self.fetch_manifest_inner_locked()?;
             *mem_guard = Some(fetched.clone());
-            fetched
-        };
-
-        Self::resolve_group(&manifest, group)
+            Self::resolve_group(&fetched, group)
+        })
     }
 
     /// Extract the list of language names for `group` from a manifest, or
@@ -606,11 +644,7 @@ impl DownloadManager {
         }
 
         tracing::info!(url, expected_size, "downloading parser bundle");
-        let response = self
-            .agent
-            .get(url)
-            .call()
-            .map_err(|e| Error::Download(format!("Failed to download {}: {}", url, e)))?;
+        let response = self.http_get(url, "Failed to download")?;
 
         let cap = bundle_read_cap(expected_size);
         let mut data = Vec::new();
@@ -622,7 +656,7 @@ impl DownloadManager {
             .into_reader()
             .take(cap.saturating_add(1))
             .read_to_end(&mut data)
-            .map_err(|e| Error::Download(format!("Failed to read download body: {}", e)))?;
+            .map_err(|e| self.map_body_error("Failed to read download body", e))?;
 
         if data.len() as u64 > cap {
             return Err(Error::Download(format!(
@@ -738,9 +772,7 @@ impl DownloadManager {
     /// Returns the number of library files extracted (including those already cached).
     pub fn download_all_best_effort(&self) -> Result<usize, Error> {
         // ~keep Keep manifest fetch/write and bundle download/extract inside one lock to prevent TOCTOU races.
-        let mut lock = DownloadCacheLock::open(self.version_cache_dir()?)?;
-        let _guard = lock.lock_exclusive()?;
-        self.download_all_best_effort_locked()
+        self.with_cache_lock(|| self.download_all_best_effort_locked())
     }
 
     /// Inner implementation of `download_all_best_effort`; caller must hold the

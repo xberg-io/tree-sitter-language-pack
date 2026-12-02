@@ -121,4 +121,28 @@ pub enum Error {
     #[error("Download cache lock error: {0}")]
     #[cfg_attr(alef, alef(error_code = 112))]
     CacheLock(String),
+
+    /// A language acquisition exceeded the caller's wall-clock deadline.
+    ///
+    /// Raised only when an acquisition supplies a deadline through
+    /// [`get_language_with_deadline`](crate::get_language_with_deadline).
+    /// The deadline covers the in-process and cross-process cache-lock waits, DNS
+    /// resolution, redirects, the manifest request and the complete platform
+    /// bundle download. Without a deadline the network timeout stays at the
+    /// default 60 seconds and surfaces as [`Error::Download`].
+    #[error("Language acquisition exceeded its configured deadline")]
+    #[cfg_attr(alef, alef(error_code = 113))]
+    AcquisitionTimeout {
+        /// The deadline the caller supplied, in seconds.
+        deadline_secs: f64,
+    },
+
+    /// A cache-only acquisition found the requested language absent from the cache.
+    ///
+    /// Raised only by a cache-only lookup: the caller asked for no network I/O,
+    /// so a language that is known but not cached is reported as a miss rather
+    /// than downloaded.
+    #[error("Cache miss: language '{0}' is not present in the parser cache (cache-only acquisition does not download)")]
+    #[cfg_attr(alef, alef(error_code = 114))]
+    CacheMiss(String),
 }

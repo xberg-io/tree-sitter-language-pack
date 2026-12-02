@@ -402,4 +402,27 @@ impl DownloadCacheLock {
             .write()
             .map_err(|e| Error::CacheLock(format!("acquire exclusive download lock: {e}")))
     }
+
+    /// Acquire the exclusive lock, giving up when `deadline` expires.
+    ///
+    /// `None` is exactly [`Self::lock_exclusive`] — the historical unbounded
+    /// wait. With a deadline the lock is polled so a competing holder cannot
+    /// block the caller past its budget, which is what makes the acquisition
+    /// deadline cover lock waits as well as network I/O.
+    pub(crate) fn try_lock_exclusive(&mut self) -> Result<Option<fd_lock::RwLockWriteGuard<'_, File>>, Error> {
+        match self.inner.try_write() {
+            Ok(guard) => Ok(Some(guard)),
+            // ~keep WouldBlock means another process/thread holds the lock; Interrupted means a
+            // ~keep signal arrived before the attempt completed. Both are retryable.
+            Err(error)
+                if matches!(
+                    error.kind(),
+                    std::io::ErrorKind::WouldBlock | std::io::ErrorKind::Interrupted
+                ) =>
+            {
+                Ok(None)
+            }
+            Err(error) => Err(Error::CacheLock(format!("acquire exclusive download lock: {error}"))),
+        }
+    }
 }

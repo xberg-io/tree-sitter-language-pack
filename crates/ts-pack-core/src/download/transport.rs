@@ -68,3 +68,54 @@ pub(super) fn build_agent(mode: TlsRootsMode) -> ureq::Agent {
         .build()
         .new_agent()
 }
+
+impl super::DownloadManager {
+    /// Issue a GET that honours the manager's acquisition deadline.
+    ///
+    /// The deadline is recomputed for every request, so the manifest request and
+    /// the bundle request share one budget instead of each receiving the full
+    /// allowance. `timeout_global` covers DNS resolution, connect, redirects and
+    /// the complete response body, exactly the phases the acquisition deadline is
+    /// documented to bound. With no deadline the agent's 60-second default is
+    /// left untouched.
+    pub(super) fn http_get(&self, url: &str, context: &str) -> Result<ureq::http::Response<ureq::Body>, Error> {
+        let request = self.agent.get(url);
+        let request = match self.deadline {
+            Some(deadline) => request.config().timeout_global(Some(deadline.remaining()?)).build(),
+            None => request,
+        };
+        request
+            .call()
+            .map_err(|error| self.map_http_error(context, url, &error))
+    }
+
+    pub(super) fn map_http_error(&self, context: &str, url: &str, error: &ureq::Error) -> Error {
+        if let Some(deadline) = self.deadline
+            && (matches!(error, ureq::Error::Timeout(_)) || deadline.is_expired())
+        {
+            return deadline.timeout();
+        }
+        Error::Download(format!("{context} {url}: {error}"))
+    }
+
+    pub(super) fn map_body_error(&self, context: &str, error: std::io::Error) -> Error {
+        if let Some(deadline) = self.deadline
+            && (matches!(
+                error.kind(),
+                std::io::ErrorKind::TimedOut | std::io::ErrorKind::WouldBlock
+            ) || deadline.is_expired())
+        {
+            return deadline.timeout();
+        }
+        Error::Download(format!("{context}: {error}"))
+    }
+
+    pub(super) fn map_ureq_body_error(&self, context: &str, error: &ureq::Error) -> Error {
+        if let Some(deadline) = self.deadline
+            && (matches!(error, ureq::Error::Timeout(_)) || deadline.is_expired())
+        {
+            return deadline.timeout();
+        }
+        Error::Download(format!("{context}: {error}"))
+    }
+}

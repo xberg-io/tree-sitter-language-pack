@@ -42,6 +42,8 @@
 //! from the crate root (for example [`process`] and [`StructureItem`]); their backing
 //! modules are internal implementation details.
 
+/// Options controlling one language acquisition (deadline and cache-only mode).
+pub mod acquisition;
 /// Error types for tree-sitter language pack operations.
 pub mod error;
 pub(crate) mod extensions;
@@ -191,40 +193,75 @@ static DOWNLOAD_CACHE_LOCK: Mutex<()> = Mutex::new(());
 /// ```
 #[tracing::instrument(level = "debug", skip_all, fields(language = name))]
 pub fn get_language(name: &str) -> Result<Language, Error> {
-    #[cfg(feature = "download")]
-    {
-        // ~keep Lock-free probe first: only take the global download lock on an actual miss.
-        if let Ok(lang) = REGISTRY.get_language(name) {
-            return Ok(lang);
-        }
-        let _cache_guard = DOWNLOAD_CACHE_LOCK
-            .lock()
-            .unwrap_or_else(|poisoned| recover_poisoned_lock("download_cache", poisoned));
-        // ~keep Double-check under the lock: another thread may have downloaded it.
-        if let Ok(lang) = REGISTRY.get_language(name) {
-            return Ok(lang);
-        }
-        ensure_cache_registered()?;
-        let cache_dir = effective_cache_dir()?;
-        let dm = DownloadManager::with_cache_dir(env!("CARGO_PKG_VERSION"), cache_dir);
-        let resolved = crate::registry::resolve_alias(name);
-        dm.ensure_languages(&[resolved])?;
-        if let Ok(lang) = REGISTRY.get_language(resolved) {
-            return Ok(lang);
-        }
-        // ~keep Retry once: concurrent cache cleanup can delete the file between extraction and registry lookup.
-        // ~keep `ensure_languages` is idempotent and TOCTOU-safe, so the second pass can restore the cache.
-        dm.ensure_languages(&[resolved])?;
-        REGISTRY.get_language(resolved)
-    }
+    crate::acquisition::acquire_language(name, None, false)
+}
 
-    #[cfg(not(feature = "download"))]
-    {
-        if let Ok(lang) = REGISTRY.get_language(name) {
-            return Ok(lang);
-        }
-        Err(Error::LanguageNotFound(name.to_string()))
-    }
+/// Get a tree-sitter [`Language`] by name with a wall-clock acquisition deadline.
+///
+/// Behaves like [`get_language`] but bounds the complete acquisition by
+/// `deadline_secs`: the in-process and cross-process cache-lock waits, DNS
+/// resolution, redirects, the manifest request and the complete platform-bundle
+/// download all draw from the same budget.
+///
+/// When the budget is exhausted the call fails with
+/// [`Error::AcquisitionTimeout`] and nothing partial is returned. With no
+/// deadline, [`get_language`] keeps the historical 60-second network timeout,
+/// which surfaces as [`Error::Download`].
+///
+/// In builds without the `download` feature there is no network step at all, so
+/// the argument is validated and otherwise unused.
+///
+/// # Errors
+///
+/// Returns [`Error::Config`] when `deadline_secs` is not a positive finite
+/// number, [`Error::LanguageNotFound`] for an unknown name,
+/// [`Error::AcquisitionTimeout`] when the budget is exhausted, or
+/// [`Error::Download`] for any other fetch failure.
+///
+/// # Example
+///
+/// ```no_run
+/// use tree_sitter_language_pack::get_language_with_deadline;
+///
+/// // Fail fast on a slow link.
+/// let _lang = get_language_with_deadline("rust", 5.0)?;
+/// # Ok::<(), tree_sitter_language_pack::Error>(())
+/// ```
+#[tracing::instrument(level = "debug", skip_all, fields(language = name, deadline_secs = deadline_secs))]
+pub fn get_language_with_deadline(name: &str, deadline_secs: f64) -> Result<Language, Error> {
+    crate::acquisition::acquire_language(name, Some(deadline_secs), false)
+}
+
+/// Get a tree-sitter [`Language`] by name without any network access.
+///
+/// Returns a statically compiled grammar, or a dynamic grammar whose shared
+/// library is present right now. Anything else fails with [`Error::CacheMiss`]
+/// and no request is made — the manifest is never fetched, not even to discover
+/// a download URL.
+///
+/// The on-disk cache is checked on every call, so a concurrent
+/// [`clean_cache`] turns a later cache-only lookup into a miss instead of a
+/// download. In builds without the `download` feature this behaves the same way
+/// as [`get_language`] for locally available grammars, but reports a missing
+/// grammar as [`Error::CacheMiss`].
+///
+/// # Errors
+///
+/// Returns [`Error::CacheMiss`] when the grammar is known but not cached, or
+/// [`Error::LanguageNotFound`] when the name is not recognised at all.
+///
+/// # Example
+///
+/// ```no_run
+/// use tree_sitter_language_pack::get_language_cache_only;
+///
+/// // Never touch the network; fail if the grammar was not pre-fetched.
+/// let _lang = get_language_cache_only("rust")?;
+/// # Ok::<(), tree_sitter_language_pack::Error>(())
+/// ```
+#[tracing::instrument(level = "debug", skip_all, fields(language = name))]
+pub fn get_language_cache_only(name: &str) -> Result<Language, Error> {
+    crate::acquisition::acquire_language(name, None, true)
 }
 
 /// Get a [`Parser`] pre-configured for the given language.
