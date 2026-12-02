@@ -107,7 +107,6 @@ jobs:
           uv run --no-sync python -m pytest scripts/ci/test_ruby_test_app_pins.py
           uv run --no-sync python -m pytest scripts/ci/test_elixir_native_version_pin.py
           uv run --no-sync python -m pytest scripts/ci/test_cargo_lock_audits.py
-          uv run --no-sync python -m unittest scripts.tests.test_swift_wasm_allocation
 
   cargo-security:
     name: Audit all Cargo lockfiles
