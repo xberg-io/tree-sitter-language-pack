@@ -354,7 +354,6 @@ pub fn language_source(name: &str) -> Result<GrammarSource, Error> {
 ///
 /// let sources = language_sources();
 /// assert!(sources.windows(2).all(|pair| pair[0].language <= pair[1].language));
-/// # Ok::<(), tree_sitter_language_pack::Error>(())
 /// ```
 pub fn language_sources() -> Vec<GrammarSource> {
     REGISTRY.language_sources()
