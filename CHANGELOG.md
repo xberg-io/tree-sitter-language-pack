@@ -7,6 +7,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.29.0] - 2026-12-03
+
+### Added
+
+- Add 55 grammars, taking the pack from 371 to 426 languages: alloy, amber, basic, concerto, cylc, dbml, debian, dunstrc, embedded_perl, fga, freebasic, gaptst, gemini, ghostty, go_format_string, goctl, gpr, haskell_literate, hdl, hosts, jjrevset, jjtemplate, klog, ld, ldif, log, lua_format_string, mail, markdoc, metamath, nearley, nim_format_string, ohm, opencl, passwd, pest, proverif, ptx, quint, rifleconf, robots_txt, rpmspec, sgf, shellcheckrc, slisp, strictdoc, styx, systemrdl, tql, varlink, werk, wesl, wikitext, xtc and yara. New grammars bundle their upstream tags query where one exists; proverif, ptx and quint, which ship none upstream, get a hand-written query in `query-overlays/`, and grammars that declare no named symbols are recorded in `sources/tags_coverage.json`.
+- Add `get_language_with_deadline` and `get_language_cache_only` to every binding, with `AcquisitionTimeout` and `CacheMiss` error variants. A per-call deadline bounds lock waits, DNS, redirects, the manifest request and the complete platform bundle download; cache-only lookup returns an available language or `CacheMiss` without a network request, including after a concurrent cache cleanup. Swift exposes the cache-only lookup only, because Alef's capsule forwarder mistypes the deadline parameter.
+- Accept Codeberg and Sourcehut as grammar sources (ADR-0009). The same HTTPS, owner-and-repository and full-SHA validation applies, with `~` allowed in the path for Sourcehut.
+
+### Changed
+
+- Vendoring sets aside a `tree-sitter.json` with no top-level `metadata` for the duration of `tree-sitter generate`, so grammars that still ship the older manifest shape build against the pinned CLI.
+- The grammar notices script reads license files from Codeberg and Sourcehut in addition to GitHub and GitLab.
+
 ## [1.28.1] - 2026-12-02
 
 ### Changed
