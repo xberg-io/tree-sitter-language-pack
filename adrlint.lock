@@ -40,3 +40,8 @@ blake3 = "984ad36e1d9ac5410246a0636a6914b2383af88d71c707947594e7c72fd98b6e"
 number = 8
 status = "accepted"
 blake3 = "e05e98112263c49d704dfae791adc985224762132691a5b4cf426e4bc38fdd5e"
+
+[adrs."adrs/0009-grammar-sources-may-come-from-codeberg-and-sourcehut.md"]
+number = 9
+status = "accepted"
+blake3 = "ada203ac1536c54a0fdf1bac45fc533ac2bfff7ae4761e297aaa292853b150be"
