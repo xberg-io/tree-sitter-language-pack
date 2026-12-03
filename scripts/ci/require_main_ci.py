@@ -63,6 +63,10 @@ SUCCESS_CONCLUSIONS = frozenset({"neutral", "skipped", "success"})
 
 PENDING_STATUSES = frozenset({"pending", "queued", "requested", "waiting", "in_progress"})
 
+# ~keep Bounds a pathological response; 100 runs per page is far more than one SHA
+# ~keep receives in practice.
+MAX_PAGES = 20
+
 
 @dataclass(frozen=True)
 class Run:
@@ -77,7 +81,8 @@ class Run:
 
 
 def _workflow_name(path: str) -> str:
-    return path.rsplit("/", 1)[-1]
+    # ~keep GitHub can decorate a run's path with the ref, e.g. `ci.yaml@main`.
+    return path.rsplit("/", 1)[-1].split("@", 1)[0]
 
 
 def parse_runs(payload: dict) -> list[Run]:
@@ -162,8 +167,16 @@ def fetch_runs(
     token: str | None,
     api: Callable[[str, str | None], dict] = _gh_api,
 ) -> list[Run]:
-    payload = api(f"repos/{repo}/actions/runs?head_sha={sha}&per_page=100", token)
-    return select_runs(parse_runs(payload))
+    runs: list[Run] = []
+    page = 1
+    while page <= MAX_PAGES:
+        payload = api(f"repos/{repo}/actions/runs?head_sha={sha}&per_page=100&page={page}", token)
+        page_runs = payload.get("workflow_runs", [])
+        runs.extend(parse_runs(payload))
+        if len(page_runs) < 100:
+            break
+        page += 1
+    return select_runs(runs)
 
 
 def _print_runs(runs: list[Run]) -> None:

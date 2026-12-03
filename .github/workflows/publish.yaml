@@ -6383,8 +6383,26 @@ jobs:
           print('Verified preparation and 3/3 plugin distribution jobs succeeded')
           PYTHON
 
+  plugin-release-gate:
+    name: Require green main CI for plugins-only
+    if: ${{ inputs.plugins-only && inputs.dry_run != true && inputs.dry_run != 'true' && github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    permissions:
+      contents: read
+      actions: read
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+      - name: Require green main CI
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SHA: ${{ github.sha }}
+        run: python3 scripts/ci/require_main_ci.py --sha "$SHA"
+
   dispatch-plugin-npm:
     name: Publish missing npm plugin version
+    needs: [plugin-release-gate]
     if: ${{ github.event_name == 'workflow_dispatch' && inputs.plugins-only && inputs.dry_run != true && inputs.dry_run != 'true' && github.ref == 'refs/heads/main' }}
     runs-on: ubuntu-latest
     permissions:
@@ -6451,6 +6469,7 @@ jobs:
 
   dispatch-plugin-hermes:
     name: Publish missing Hermes plugin version
+    needs: [plugin-release-gate]
     if: ${{ github.event_name == 'workflow_dispatch' && inputs.plugins-only && inputs.dry_run != true && inputs.dry_run != 'true' && github.ref == 'refs/heads/main' }}
     runs-on: ubuntu-latest
     environment: pypi

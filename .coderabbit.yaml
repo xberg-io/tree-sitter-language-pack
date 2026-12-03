@@ -6,7 +6,9 @@ early_access: false
 
 reviews:
   profile: "chill"
-  request_changes_workflow: false
+  # ~keep This is the PR gate: CodeRabbit requests changes on major findings so the
+  # ~keep branch ruleset cannot merge a PR with an unresolved finding.
+  request_changes_workflow: true
   high_level_summary: true
   poem: false
   review_status: true

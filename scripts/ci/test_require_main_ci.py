@@ -70,6 +70,41 @@ def test_parse_and_select_only_main_push_evidence() -> None:
     assert [run.workflow for run in selected] == ["ci.yaml"]
 
 
+def test_workflow_name_strips_ref_suffix() -> None:
+    assert gate._workflow_name(".github/workflows/ci.yaml@main") == "ci.yaml"
+    assert gate._workflow_name(".github/workflows/ci-rust.yaml") == "ci-rust.yaml"
+
+
+def test_fetch_runs_follows_pagination() -> None:
+    def payload(count: int, offset: int) -> dict:
+        return {
+            "workflow_runs": [
+                {
+                    "path": ".github/workflows/ci.yaml",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "event": "push",
+                    "head_branch": "main",
+                    "html_url": f"u{offset + index}",
+                }
+                for index in range(count)
+            ]
+        }
+
+    pages = iter([payload(100, 0), payload(1, 100)])
+    requested: list[str] = []
+
+    def api(path: str, _token: str | None) -> dict:
+        requested.append(path)
+        return next(pages)
+
+    runs = gate.fetch_runs(REPO, SHA, None, api)
+
+    assert len(runs) == 101
+    assert "page=1" in requested[0]
+    assert "page=2" in requested[1]
+
+
 def test_all_success_passes() -> None:
     runs = [_run("ci.yaml"), _run("ci-rust.yaml"), _run("ci-e2e.yaml")]
     problems, pending = gate.evaluate(runs, gate.DEFAULT_REQUIRED)
