@@ -1,0 +1,24 @@
+{
+  "id": "smoke_xtc",
+  "description": "Smoke test: load xtc and parse a simple configuration line",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "P_INDICES [0] TEST\nP_STATUS 0.0.0.0\n",
+    "config": {
+      "language": "xtc"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_xtc",
+    "title": "Smoke test: load xtc and parse a simple configuration line"
+  }
+}

@@ -1,0 +1,14 @@
+definition.function	main
+reference.call	expression
+definition.function	expression
+reference.call	expression
+reference.call	term
+reference.call	expression
+reference.call	term
+reference.call	term
+definition.function	term
+reference.call	number
+reference.call	expression
+reference.call	pair
+definition.function	number
+definition.macro	pair

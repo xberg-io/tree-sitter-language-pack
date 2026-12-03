@@ -1,0 +1,24 @@
+{
+  "id": "smoke_hdl",
+  "description": "Smoke test: load hdl and parse a simple chip",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "CHIP Not {\n  IN in;\n  OUT out;\n\n  PARTS:\n  Nand(a=in, b=in, out=out);\n}\n",
+    "config": {
+      "language": "hdl"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_hdl",
+    "title": "Smoke test: load hdl and parse a simple chip"
+  }
+}

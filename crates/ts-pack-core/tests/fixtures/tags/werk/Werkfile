@@ -1,0 +1,17 @@
+# Compile a small C program and run it.
+default target = "build"
+config cc = which "clang"
+
+build "app" {
+    from "main.c"
+    run "{cc} -o <out> <in>"
+}
+
+task build {
+    build "app"
+}
+
+task run {
+    build "build"
+    run "<out>"
+}

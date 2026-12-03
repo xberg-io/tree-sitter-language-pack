@@ -816,6 +816,11 @@
     "repo": "https://github.com/MichaHoffmann/tree-sitter-hcl",
     "rev": "64ad62785d442eb4d45df3a1764962dafd5bc98b"
   },
+  "hdl": {
+    "extensions": ["hdl"],
+    "repo": "https://github.com/quantonganh/tree-sitter-hdl",
+    "rev": "2199fdf1d302100a53002ea2cf540999119836a0"
+  },
   "heex": {
     "abi_version": 14,
     "extensions": ["heex"],
@@ -843,6 +848,10 @@
     "extensions": ["hoon"],
     "repo": "https://github.com/urbit-pilled/tree-sitter-hoon",
     "rev": "1545137aadcc63660c47db9ad98d02fa602655d0"
+  },
+  "hosts": {
+    "repo": "https://github.com/ath3/tree-sitter-hosts",
+    "rev": "301b9379ce7dfc8bdbe2c2699a6887dcb73953f9"
   },
   "html": {
     "branch": "master",
@@ -1175,6 +1184,11 @@
     "extensions": ["nasm"],
     "repo": "https://github.com/naclsn/tree-sitter-nasm",
     "rev": "d1b3638d017f2a8585e26dcfc66fe1df94185e30"
+  },
+  "nearley": {
+    "extensions": ["ne"],
+    "repo": "https://github.com/mi2ebi/tree-sitter-nearley",
+    "rev": "12d01113e194c8e83f6341aab8c2a5f21db9cac9"
   },
   "netlinx": {
     "extensions": ["axs", "axi"],
@@ -1631,6 +1645,11 @@
     "repo": "https://github.com/tree-sitter-grammars/tree-sitter-scss",
     "rev": "5da5ba71a558b007b352c505bfcd9095ae337022"
   },
+  "sgf": {
+    "extensions": ["sgf"],
+    "repo": "https://github.com/lykahb/tree-sitter-sgf",
+    "rev": "b7e0fb713b29495722e056fdc3dc4f889f6d6ed2"
+  },
   "slang": {
     "abi_version": 14,
     "extensions": ["slang"],
@@ -2011,6 +2030,11 @@
     "repo": "https://github.com/wgsl-tooling-wg/tree-sitter-wesl",
     "rev": "b600a65818e4dd7f4d32407d1427643c27f3c389"
   },
+  "werk": {
+    "extensions": ["werk"],
+    "repo": "https://github.com/little-bonsai/tree-sitter-werk",
+    "rev": "92b0f7fe98465c4c435794a58e961306193d1c1e"
+  },
   "wgsl": {
     "branch": "master",
     "extensions": ["wgsl"],
@@ -2052,6 +2076,11 @@
     "extensions": ["xml", "xsl", "xslt"],
     "repo": "https://github.com/tree-sitter-grammars/tree-sitter-xml",
     "rev": "5000ae8f22d11fbe93939b05c1e37cf21117162d"
+  },
+  "xtc": {
+    "extensions": ["xpc", "xtc"],
+    "repo": "https://github.com/Alexis-Lapierre/tree-sitter-xtc",
+    "rev": "7bc11b736250c45e25cfb0215db2f8393779957e"
   },
   "yaml": {
     "abi_version": 14,

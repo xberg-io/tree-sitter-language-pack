@@ -1,0 +1,24 @@
+{
+  "id": "smoke_nearley",
+  "description": "Smoke test: load nearley and parse a simple grammar",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "main -> number \"+\" number\nnumber -> [0-9]:+\n",
+    "config": {
+      "language": "nearley"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_nearley",
+    "title": "Smoke test: load nearley and parse a simple grammar"
+  }
+}

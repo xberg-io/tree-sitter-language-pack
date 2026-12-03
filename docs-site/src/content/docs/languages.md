@@ -1,9 +1,9 @@
 ---
 title: Supported Languages
-description: "The full list of 408 tree-sitter grammars bundled by tree-sitter-language-pack, with file extensions, source repository, and ABI version."
+description: "The full list of 414 tree-sitter grammars bundled by tree-sitter-language-pack, with file extensions, source repository, and ABI version."
 ---
 
-tree-sitter-language-pack supports **408** languages.
+tree-sitter-language-pack supports **414** languages.
 
 | Language | Extensions | Repository | ABI |
 |----------|------------|------------|-----|
@@ -158,11 +158,13 @@ tree-sitter-language-pack supports **408** languages.
 | Haskell Persistent | — | [MercuryTechnologies/tree-sitter-haskell-persistent](https://github.com/MercuryTechnologies/tree-sitter-haskell-persistent) | 14 |
 | Haxe | `.hx` | [vantreeseba/tree-sitter-haxe](https://github.com/vantreeseba/tree-sitter-haxe) | 15 |
 | HCL | `.hcl` | [MichaHoffmann/tree-sitter-hcl](https://github.com/MichaHoffmann/tree-sitter-hcl) | 14 |
+| Hdl | `.hdl` | [quantonganh/tree-sitter-hdl](https://github.com/quantonganh/tree-sitter-hdl) | 14 |
 | Heex | `.heex` | [phoenixframework/tree-sitter-heex](https://github.com/phoenixframework/tree-sitter-heex) | 14 |
 | Hjson | `.hjson` | [winston0410/tree-sitter-hjson](https://github.com/winston0410/tree-sitter-hjson) | 14 |
 | HLSL | `.hlsl` | [theHamsta/tree-sitter-hlsl](https://github.com/theHamsta/tree-sitter-hlsl) | 14 |
 | Hocon | `.hocon` | [antosha417/tree-sitter-hocon](https://github.com/antosha417/tree-sitter-hocon) | 14 |
 | Hoon | `.hoon` | [urbit-pilled/tree-sitter-hoon](https://github.com/urbit-pilled/tree-sitter-hoon) | 14 |
+| Hosts | — | [ath3/tree-sitter-hosts](https://github.com/ath3/tree-sitter-hosts) | 14 |
 | HTML | `.html`, `.htm` | [tree-sitter/tree-sitter-html](https://github.com/tree-sitter/tree-sitter-html) | 14 |
 | Htmldjango | — | [interdependence/tree-sitter-htmldjango](https://github.com/interdependence/tree-sitter-htmldjango) | 14 |
 | HTTP | `.http` | [rest-nvim/tree-sitter-http](https://github.com/rest-nvim/tree-sitter-http) | 14 |
@@ -230,6 +232,7 @@ tree-sitter-language-pack supports **408** languages.
 | Motoko | `.mo` | [grammars/motoko](https://github.com/xberg-io/tree-sitter-language-pack/tree/main/grammars/motoko) (vendored) | 14 |
 | Move | `.move` | [tree-sitter-grammars/tree-sitter-move](https://github.com/tree-sitter-grammars/tree-sitter-move) | 14 |
 | NASM | `.nasm` | [naclsn/tree-sitter-nasm](https://github.com/naclsn/tree-sitter-nasm) | 14 |
+| Nearley | `.ne` | [mi2ebi/tree-sitter-nearley](https://github.com/mi2ebi/tree-sitter-nearley) | 14 |
 | Netlinx | `.axs`, `.axi` | [Norgate-AV/tree-sitter-netlinx](https://github.com/Norgate-AV/tree-sitter-netlinx) | 14 |
 | nginx | `.conf`, `.nginx` | [opa-oz/tree-sitter-nginx](https://github.com/opa-oz/tree-sitter-nginx) | 14 |
 | Nickel | `.ncl` | [nickel-lang/tree-sitter-nickel](https://github.com/nickel-lang/tree-sitter-nickel) | 14 |
@@ -314,6 +317,7 @@ tree-sitter-language-pack supports **408** languages.
 | Scheme | `.scm` | [6cdh/tree-sitter-scheme](https://github.com/6cdh/tree-sitter-scheme) | 14 |
 | SCSS | `.scss` | [tree-sitter-grammars/tree-sitter-scss](https://github.com/tree-sitter-grammars/tree-sitter-scss) | 14 |
 | Sflog | `.sflog` | [aheber/tree-sitter-sfapex](https://github.com/aheber/tree-sitter-sfapex) | 14 |
+| Sgf | `.sgf` | [lykahb/tree-sitter-sgf](https://github.com/lykahb/tree-sitter-sgf) | 14 |
 | Slang | `.slang` | [tree-sitter-grammars/tree-sitter-slang](https://github.com/tree-sitter-grammars/tree-sitter-slang) | 15 |
 | Slim | `.slim` | [kolen/tree-sitter-slim](https://github.com/kolen/tree-sitter-slim) | 14 |
 | Slint | `.slint` | [slint-ui/tree-sitter-slint](https://github.com/slint-ui/tree-sitter-slint) | 14 |
@@ -394,6 +398,7 @@ tree-sitter-language-pack supports **408** languages.
 | Wast | `.wast` | [mkatychev/tree-sitter-wasm](https://github.com/mkatychev/tree-sitter-wasm) | 14 |
 | Wat | `.wat` | [mkatychev/tree-sitter-wasm](https://github.com/mkatychev/tree-sitter-wasm) | 14 |
 | Wdl | `.wdl` | [stjude-rust-labs/tree-sitter-wdl](https://github.com/stjude-rust-labs/tree-sitter-wdl) | 14 |
+| Werk | `.werk` | [little-bonsai/tree-sitter-werk](https://github.com/little-bonsai/tree-sitter-werk) | 14 |
 | Wesl | `.wesl` | [wgsl-tooling-wg/tree-sitter-wesl](https://github.com/wgsl-tooling-wg/tree-sitter-wesl) | 14 |
 | WGSL | `.wgsl` | [szebniok/tree-sitter-wgsl](https://github.com/szebniok/tree-sitter-wgsl) | 14 |
 | Wgsl Bevy | — | [tree-sitter-grammars/tree-sitter-wgsl-bevy](https://github.com/tree-sitter-grammars/tree-sitter-wgsl-bevy) | 14 |
@@ -406,6 +411,7 @@ tree-sitter-language-pack supports **408** languages.
 | XML | `.xml`, `.xsl`, `.xslt` | [tree-sitter-grammars/tree-sitter-xml](https://github.com/tree-sitter-grammars/tree-sitter-xml) | 14 |
 | Xquery | `.xq`, `.xqy`, `.xquery` | [grammars/xquery](https://github.com/xberg-io/tree-sitter-language-pack/tree/main/grammars/xquery) (vendored) | 14 |
 | Xresources | `.xresources`, `.xdefaults` | [ValdezFOmar/tree-sitter-xresources](https://github.com/ValdezFOmar/tree-sitter-xresources) | 14 |
+| Xtc | `.xpc`, `.xtc` | [Alexis-Lapierre/tree-sitter-xtc](https://github.com/Alexis-Lapierre/tree-sitter-xtc) | 14 |
 | YAML | `.yaml`, `.yml` | [tree-sitter-grammars/tree-sitter-yaml](https://github.com/tree-sitter-grammars/tree-sitter-yaml) | 14 |
 | Yang | `.yang` | [Hubro/tree-sitter-yang](https://github.com/Hubro/tree-sitter-yang) | 14 |
 | Yara | `.yar`, `.yara` | [egibs/tree-sitter-yara](https://github.com/egibs/tree-sitter-yara) | 14 |

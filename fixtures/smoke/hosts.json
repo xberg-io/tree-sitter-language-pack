@@ -1,0 +1,24 @@
+{
+  "id": "smoke_hosts",
+  "description": "Smoke test: load hosts and parse a simple entry",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "127.0.0.1 localhost\n",
+    "config": {
+      "language": "hosts"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_hosts",
+    "title": "Smoke test: load hosts and parse a simple entry"
+  }
+}

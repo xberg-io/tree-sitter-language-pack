@@ -38,6 +38,7 @@
     "heex": "HEEx template layer: `<.button>` and `<Module.fun>` tags call function components and `<:slot>` tags fill slots, all declared by def, attr and slot in the surrounding Elixir module (tagged by elixir); the template declares nothing, and :let binds render-time locals",
     "hjson": "human JSON data serialization; keys are data, not declarations",
     "hocon": "JSON-superset configuration data; nested keyed objects are values, as in JSON",
+    "hosts": "hosts-file data: each line maps an IP address to hostnames, so entries are runtime lookup data with no named blocks or declarations",
     "html": "document markup; ids are anchors and headings are ordinary elements with mixed inline content, while script and style blocks are injected languages tagged by their own grammars",
     "hurl": "sequence of HTTP request/response entries; captures are runtime extractions from responses, not declarations",
     "javadoc": "doc-comment markup inside Java comments; the documented symbols are tagged by the Java grammar",
@@ -81,6 +82,7 @@
     "rtf": "Rich Text Format control words and groups encoding styled text; document data, not source",
     "scfg": "generic directive/block config syntax with no notion of a declared name; what a directive means is application-defined",
     "sflog": "Salesforce debug log lines; runtime output, not source",
+    "sgf": "Smart Game Format game records: collections of game trees whose nodes carry standard SGF property identifiers (B, W, SZ) with bracketed values; the properties are game data, not declarations",
     "slim": "Slim markup layer; all definitions live in the injected Ruby",
     "soql": "a single Salesforce object query; no declarations",
     "sosl": "a single Salesforce search query; no declarations",
@@ -103,6 +105,7 @@
     "xcompose": "XCompose key-sequence to character mappings; no named definitions",
     "xit": "[x]it! plain-text checklist of task lines grouped under free-text titles; no declarations",
     "xml": "markup and data serialization; element names are vocabulary, not declarations (DTDs, which declare elements, are tagged by dtd)",
+    "xtc": "Xena Traffic Configuration scripts: each line is a built-in parameter command (P_INDICES, C_PORT) with indices and arguments that change a session's runtime state; the parameter names are a fixed command vocabulary and the indices and values are data, so nothing is declared",
     "ziggy": "Ziggy data documents (a JSON-like serialization); their schema is tagged by ziggy_schema"
   },
   "grammar_blocked": {
