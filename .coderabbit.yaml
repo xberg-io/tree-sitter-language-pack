@@ -1,0 +1,52 @@
+# Pull requests are reviewed by CodeRabbit only. Actions is main-only and is the
+# release gate (see scripts/ci/require_main_ci.py), so this file is the review
+# contract for PRs.
+language: "en-US"
+early_access: false
+
+reviews:
+  profile: "chill"
+  request_changes_workflow: false
+  high_level_summary: true
+  poem: false
+  review_status: true
+  collapse_walkthrough: false
+  auto_review:
+    enabled: true
+    drafts: false
+    base_branches:
+      - main
+  # Generated bindings, generated registry data and generated docs are rebuilt from
+  # their sources; reviewing them duplicates the generator's work and buries the
+  # hand-written diff. Review the source, the generator and the schema instead.
+  path_filters:
+    - "!packages/**"
+    - "!e2e/**"
+    - "!test_apps/**"
+    - "!catalog/**"
+    - "!docs-site/src/content/docs/reference/**"
+    - "!docs-site/src/snippets/generated/**"
+    - "!sources/grammars.lock.json"
+    - "!sources/bundle_hashes.json"
+    - "!**/Cargo.lock"
+  path_instructions:
+    - path: "crates/ts-pack-core/**"
+      instructions: >-
+        Focus on correctness, memory safety, FFI boundaries, error handling, and
+        cross-platform behavior. Flag any hash, verification or cache path that can
+        fail open, and any allocation added to a hot path without a measurement.
+    - path: "scripts/**"
+      instructions: >-
+        Focus on determinism, path handling, shell safety, and whether a gate can
+        pass because it examined nothing.
+    - path: ".github/workflows/**"
+      instructions: >-
+        Focus on permissions, secret exposure, runner cost, release-gate coverage,
+        and whether a path filter can make a required job skip silently.
+    - path: "adrs/**"
+      instructions: >-
+        Focus on whether the decision, alternatives and consequences are complete
+        and whether it contradicts an accepted ADR.
+
+chat:
+  auto_reply: true

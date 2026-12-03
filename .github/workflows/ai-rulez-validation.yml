@@ -1,22 +1,11 @@
 name: AI-Rulez validation
+
+# ~keep Pull requests are reviewed by CodeRabbit only; every Actions workflow is main-only
+# ~keep so PRs never consume runners. This workflow is part of the release gate: CI on main
+# ~keep must be green before a tag is created.
 on:
   push:
     branches: [main]
-    paths:
-      - ".ai-rulez/**"
-      - "modules/**"
-      - "plugin/**"
-      - "skills/**"
-      - ".agents/plugins/**"
-      - ".claude-plugin/**"
-      - ".codex/**"
-      - "scripts/sync*"
-      - "Cargo.toml"
-      - "pyproject.toml"
-      - "package.json"
-      - ".gitignore"
-      - ".github/workflows/ai-rulez-validation.yml"
-  pull_request:
     paths:
       - ".ai-rulez/**"
       - "modules/**"

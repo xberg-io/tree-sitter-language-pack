@@ -7,6 +7,9 @@ on:
       - "crates/ts-pack-core/**"
       - "crates/ts-pack-cli/**"
       - "e2e/rust/**"
+      # ~keep The release tag points at the Swift checksum pin commit, which changes only
+      # ~keep Package.swift. Keep the release tag committish covered by this gate.
+      - "Package.swift"
       - "Cargo.toml"
       - "Cargo.lock"
       - "rust-toolchain.toml"

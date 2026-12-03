@@ -11,6 +11,9 @@ on:
       - "sources/**"
       - "scripts/**"
       - "alef.toml"
+      # ~keep The release tag points at the Swift checksum pin commit, which changes only
+      # ~keep Package.swift. Keep the release tag committish covered by this gate.
+      - "Package.swift"
       - "Cargo.toml"
       - "Cargo.lock"
       - "pnpm-workspace.yaml"
