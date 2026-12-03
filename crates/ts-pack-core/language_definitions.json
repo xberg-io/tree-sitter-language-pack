@@ -430,6 +430,10 @@
     "repo": "https://github.com/tree-sitter-grammars/tree-sitter-xml",
     "rev": "5000ae8f22d11fbe93939b05c1e37cf21117162d"
   },
+  "dunstrc": {
+    "repo": "https://github.com/rotmh/tree-sitter-dunstrc",
+    "rev": "9cb9d5cc51cf5e2a47bb2a0e2f2e519ff11c1431"
+  },
   "earthfile": {
     "abi_version": 14,
     "extensions": [],
@@ -489,6 +493,11 @@
     "extensions": ["elv"],
     "repo": "https://github.com/elves/tree-sitter-elvish",
     "rev": "5e7210d945425b77f82cbaebc5af4dd3e1ad40f5"
+  },
+  "embedded_perl": {
+    "extensions": ["ep"],
+    "repo": "https://github.com/jobindex-open/tree-sitter-embedded-perl",
+    "rev": "5557a53f1f59a67cbd54c25bacd0c56d43158818"
   },
   "embeddedtemplate": {
     "branch": "master",
@@ -1194,6 +1203,10 @@
     "repo": "https://github.com/aMOPel/tree-sitter-nim",
     "rev": "4900b68ead86049b67c4f7dfc4a805f170a7970e"
   },
+  "nim_format_string": {
+    "repo": "https://github.com/aMOPel/tree-sitter-nim-format-string",
+    "rev": "d45f75022d147cda056e98bfba68222c9c8eca3a"
+  },
   "ninja": {
     "extensions": ["ninja"],
     "repo": "https://github.com/alemuller/tree-sitter-ninja",
@@ -1545,6 +1558,10 @@
     "repo": "https://github.com/rescript-lang/tree-sitter-rescript",
     "rev": "d93f5cb4187bc233e8d76d2b19f4a2fe3084bce7"
   },
+  "rifleconf": {
+    "repo": "https://github.com/purarue/tree-sitter-rifleconf",
+    "rev": "6389ef0fc0d48f0397ec233109c074a0cb685e36"
+  },
   "robot": {
     "abi_version": 14,
     "extensions": ["robot"],
@@ -1856,6 +1873,11 @@
     "extensions": ["tsx"],
     "repo": "https://github.com/tree-sitter/tree-sitter-typescript",
     "rev": "75b3874edb2dc714fb1fd77a32013d0f8699989f"
+  },
+  "tql": {
+    "extensions": ["tql"],
+    "repo": "https://github.com/tenzir/tree-sitter-tql",
+    "rev": "60cc100febffbcbbfbeff01d5612eac423e127cf"
   },
   "turtle": {
     "extensions": ["ttl"],
@@ -2178,6 +2200,11 @@
     "repo": "https://github.com/vitallium/tree-sitter-haml",
     "rev": "3d6ebc9b228b7118d52ca8753af830b9d011d505"
   },
+  "haskell_literate": {
+    "extensions": ["lhs"],
+    "repo": "https://github.com/LaurentRDC/tree-sitter-haskell-literate",
+    "rev": "8ad7bd1b1595f4cc1a4ccc775d4a3c460f43a596"
+  },
   "haskell_persistent": {
     "extensions": [],
     "repo": "https://github.com/MercuryTechnologies/tree-sitter-haskell-persistent",
@@ -2197,6 +2224,11 @@
     "extensions": [],
     "repo": "https://github.com/OXY2DEV/tree-sitter-kitty",
     "rev": "0e3eca6e786356bd37b1633f5e8b5a1c864333c1"
+  },
+  "klog": {
+    "extensions": ["klg"],
+    "repo": "https://github.com/Ansimorph/tree-sitter-klog",
+    "rev": "0b215fe75bdeb8368546e3cee36aca8c19212d06"
   },
   "koka": {
     "extensions": ["kk"],

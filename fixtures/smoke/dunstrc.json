@@ -1,0 +1,24 @@
+{
+  "id": "smoke_dunstrc",
+  "description": "Smoke test: load dunstrc and parse notification settings",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "[global]\n    font = Monospace 10\n    frame_color = \"#aaaaaa\"\n\n[urgency_low]\n    background = \"#222222\"\n    timeout = 5\n",
+    "config": {
+      "language": "dunstrc"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_dunstrc",
+    "title": "Smoke test: load dunstrc and parse notification settings"
+  }
+}

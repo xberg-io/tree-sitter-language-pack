@@ -232,6 +232,7 @@
     "c/smoke/smoke_dotenv.md",
     "c/smoke/smoke_doxygen.md",
     "c/smoke/smoke_dtd.md",
+    "c/smoke/smoke_dunstrc.md",
     "c/smoke/smoke_earthfile.md",
     "c/smoke/smoke_ebnf.md",
     "c/smoke/smoke_editorconfig.md",
@@ -244,6 +245,7 @@
     "c/smoke/smoke_elm.md",
     "c/smoke/smoke_elsa.md",
     "c/smoke/smoke_elvish.md",
+    "c/smoke/smoke_embedded_perl.md",
     "c/smoke/smoke_embeddedtemplate.md",
     "c/smoke/smoke_enforce.md",
     "c/smoke/smoke_erlang.md",
@@ -298,6 +300,7 @@
     "c/smoke/smoke_haml.md",
     "c/smoke/smoke_hare.md",
     "c/smoke/smoke_haskell.md",
+    "c/smoke/smoke_haskell_literate.md",
     "c/smoke/smoke_haskell_persistent.md",
     "c/smoke/smoke_haxe.md",
     "c/smoke/smoke_hcl.md",
@@ -335,6 +338,7 @@
     "c/smoke/smoke_kconfig.md",
     "c/smoke/smoke_kdl.md",
     "c/smoke/smoke_kitty.md",
+    "c/smoke/smoke_klog.md",
     "c/smoke/smoke_koka.md",
     "c/smoke/smoke_kotlin.md",
     "c/smoke/smoke_koto.md",
@@ -376,6 +380,7 @@
     "c/smoke/smoke_nginx.md",
     "c/smoke/smoke_nickel.md",
     "c/smoke/smoke_nim.md",
+    "c/smoke/smoke_nim_format_string.md",
     "c/smoke/smoke_ninja.md",
     "c/smoke/smoke_nix.md",
     "c/smoke/smoke_norg.md",
@@ -439,6 +444,7 @@
     "c/smoke/smoke_rego.md",
     "c/smoke/smoke_requirements.md",
     "c/smoke/smoke_rescript.md",
+    "c/smoke/smoke_rifleconf.md",
     "c/smoke/smoke_robot.md",
     "c/smoke/smoke_robots_txt.md",
     "c/smoke/smoke_roc.md",
@@ -505,6 +511,7 @@
     "c/smoke/smoke_tmux.md",
     "c/smoke/smoke_todotxt.md",
     "c/smoke/smoke_toml.md",
+    "c/smoke/smoke_tql.md",
     "c/smoke/smoke_tsql.md",
     "c/smoke/smoke_tsv.md",
     "c/smoke/smoke_tsx.md",
@@ -785,6 +792,7 @@
     "csharp/smoke/smoke_dotenv.md",
     "csharp/smoke/smoke_doxygen.md",
     "csharp/smoke/smoke_dtd.md",
+    "csharp/smoke/smoke_dunstrc.md",
     "csharp/smoke/smoke_earthfile.md",
     "csharp/smoke/smoke_ebnf.md",
     "csharp/smoke/smoke_editorconfig.md",
@@ -797,6 +805,7 @@
     "csharp/smoke/smoke_elm.md",
     "csharp/smoke/smoke_elsa.md",
     "csharp/smoke/smoke_elvish.md",
+    "csharp/smoke/smoke_embedded_perl.md",
     "csharp/smoke/smoke_embeddedtemplate.md",
     "csharp/smoke/smoke_enforce.md",
     "csharp/smoke/smoke_erlang.md",
@@ -851,6 +860,7 @@
     "csharp/smoke/smoke_haml.md",
     "csharp/smoke/smoke_hare.md",
     "csharp/smoke/smoke_haskell.md",
+    "csharp/smoke/smoke_haskell_literate.md",
     "csharp/smoke/smoke_haskell_persistent.md",
     "csharp/smoke/smoke_haxe.md",
     "csharp/smoke/smoke_hcl.md",
@@ -888,6 +898,7 @@
     "csharp/smoke/smoke_kconfig.md",
     "csharp/smoke/smoke_kdl.md",
     "csharp/smoke/smoke_kitty.md",
+    "csharp/smoke/smoke_klog.md",
     "csharp/smoke/smoke_koka.md",
     "csharp/smoke/smoke_kotlin.md",
     "csharp/smoke/smoke_koto.md",
@@ -929,6 +940,7 @@
     "csharp/smoke/smoke_nginx.md",
     "csharp/smoke/smoke_nickel.md",
     "csharp/smoke/smoke_nim.md",
+    "csharp/smoke/smoke_nim_format_string.md",
     "csharp/smoke/smoke_ninja.md",
     "csharp/smoke/smoke_nix.md",
     "csharp/smoke/smoke_norg.md",
@@ -992,6 +1004,7 @@
     "csharp/smoke/smoke_rego.md",
     "csharp/smoke/smoke_requirements.md",
     "csharp/smoke/smoke_rescript.md",
+    "csharp/smoke/smoke_rifleconf.md",
     "csharp/smoke/smoke_robot.md",
     "csharp/smoke/smoke_robots_txt.md",
     "csharp/smoke/smoke_roc.md",
@@ -1058,6 +1071,7 @@
     "csharp/smoke/smoke_tmux.md",
     "csharp/smoke/smoke_todotxt.md",
     "csharp/smoke/smoke_toml.md",
+    "csharp/smoke/smoke_tql.md",
     "csharp/smoke/smoke_tsql.md",
     "csharp/smoke/smoke_tsv.md",
     "csharp/smoke/smoke_tsx.md",
@@ -1338,6 +1352,7 @@
     "dart/smoke/smoke_dotenv.md",
     "dart/smoke/smoke_doxygen.md",
     "dart/smoke/smoke_dtd.md",
+    "dart/smoke/smoke_dunstrc.md",
     "dart/smoke/smoke_earthfile.md",
     "dart/smoke/smoke_ebnf.md",
     "dart/smoke/smoke_editorconfig.md",
@@ -1350,6 +1365,7 @@
     "dart/smoke/smoke_elm.md",
     "dart/smoke/smoke_elsa.md",
     "dart/smoke/smoke_elvish.md",
+    "dart/smoke/smoke_embedded_perl.md",
     "dart/smoke/smoke_embeddedtemplate.md",
     "dart/smoke/smoke_enforce.md",
     "dart/smoke/smoke_erlang.md",
@@ -1404,6 +1420,7 @@
     "dart/smoke/smoke_haml.md",
     "dart/smoke/smoke_hare.md",
     "dart/smoke/smoke_haskell.md",
+    "dart/smoke/smoke_haskell_literate.md",
     "dart/smoke/smoke_haskell_persistent.md",
     "dart/smoke/smoke_haxe.md",
     "dart/smoke/smoke_hcl.md",
@@ -1441,6 +1458,7 @@
     "dart/smoke/smoke_kconfig.md",
     "dart/smoke/smoke_kdl.md",
     "dart/smoke/smoke_kitty.md",
+    "dart/smoke/smoke_klog.md",
     "dart/smoke/smoke_koka.md",
     "dart/smoke/smoke_kotlin.md",
     "dart/smoke/smoke_koto.md",
@@ -1482,6 +1500,7 @@
     "dart/smoke/smoke_nginx.md",
     "dart/smoke/smoke_nickel.md",
     "dart/smoke/smoke_nim.md",
+    "dart/smoke/smoke_nim_format_string.md",
     "dart/smoke/smoke_ninja.md",
     "dart/smoke/smoke_nix.md",
     "dart/smoke/smoke_norg.md",
@@ -1545,6 +1564,7 @@
     "dart/smoke/smoke_rego.md",
     "dart/smoke/smoke_requirements.md",
     "dart/smoke/smoke_rescript.md",
+    "dart/smoke/smoke_rifleconf.md",
     "dart/smoke/smoke_robot.md",
     "dart/smoke/smoke_robots_txt.md",
     "dart/smoke/smoke_roc.md",
@@ -1611,6 +1631,7 @@
     "dart/smoke/smoke_tmux.md",
     "dart/smoke/smoke_todotxt.md",
     "dart/smoke/smoke_toml.md",
+    "dart/smoke/smoke_tql.md",
     "dart/smoke/smoke_tsql.md",
     "dart/smoke/smoke_tsv.md",
     "dart/smoke/smoke_tsx.md",
@@ -1891,6 +1912,7 @@
     "elixir/smoke/smoke_dotenv.md",
     "elixir/smoke/smoke_doxygen.md",
     "elixir/smoke/smoke_dtd.md",
+    "elixir/smoke/smoke_dunstrc.md",
     "elixir/smoke/smoke_earthfile.md",
     "elixir/smoke/smoke_ebnf.md",
     "elixir/smoke/smoke_editorconfig.md",
@@ -1903,6 +1925,7 @@
     "elixir/smoke/smoke_elm.md",
     "elixir/smoke/smoke_elsa.md",
     "elixir/smoke/smoke_elvish.md",
+    "elixir/smoke/smoke_embedded_perl.md",
     "elixir/smoke/smoke_embeddedtemplate.md",
     "elixir/smoke/smoke_enforce.md",
     "elixir/smoke/smoke_erlang.md",
@@ -1957,6 +1980,7 @@
     "elixir/smoke/smoke_haml.md",
     "elixir/smoke/smoke_hare.md",
     "elixir/smoke/smoke_haskell.md",
+    "elixir/smoke/smoke_haskell_literate.md",
     "elixir/smoke/smoke_haskell_persistent.md",
     "elixir/smoke/smoke_haxe.md",
     "elixir/smoke/smoke_hcl.md",
@@ -1994,6 +2018,7 @@
     "elixir/smoke/smoke_kconfig.md",
     "elixir/smoke/smoke_kdl.md",
     "elixir/smoke/smoke_kitty.md",
+    "elixir/smoke/smoke_klog.md",
     "elixir/smoke/smoke_koka.md",
     "elixir/smoke/smoke_kotlin.md",
     "elixir/smoke/smoke_koto.md",
@@ -2035,6 +2060,7 @@
     "elixir/smoke/smoke_nginx.md",
     "elixir/smoke/smoke_nickel.md",
     "elixir/smoke/smoke_nim.md",
+    "elixir/smoke/smoke_nim_format_string.md",
     "elixir/smoke/smoke_ninja.md",
     "elixir/smoke/smoke_nix.md",
     "elixir/smoke/smoke_norg.md",
@@ -2098,6 +2124,7 @@
     "elixir/smoke/smoke_rego.md",
     "elixir/smoke/smoke_requirements.md",
     "elixir/smoke/smoke_rescript.md",
+    "elixir/smoke/smoke_rifleconf.md",
     "elixir/smoke/smoke_robot.md",
     "elixir/smoke/smoke_robots_txt.md",
     "elixir/smoke/smoke_roc.md",
@@ -2164,6 +2191,7 @@
     "elixir/smoke/smoke_tmux.md",
     "elixir/smoke/smoke_todotxt.md",
     "elixir/smoke/smoke_toml.md",
+    "elixir/smoke/smoke_tql.md",
     "elixir/smoke/smoke_tsql.md",
     "elixir/smoke/smoke_tsv.md",
     "elixir/smoke/smoke_tsx.md",
@@ -2444,6 +2472,7 @@
     "go/smoke/smoke_dotenv.md",
     "go/smoke/smoke_doxygen.md",
     "go/smoke/smoke_dtd.md",
+    "go/smoke/smoke_dunstrc.md",
     "go/smoke/smoke_earthfile.md",
     "go/smoke/smoke_ebnf.md",
     "go/smoke/smoke_editorconfig.md",
@@ -2456,6 +2485,7 @@
     "go/smoke/smoke_elm.md",
     "go/smoke/smoke_elsa.md",
     "go/smoke/smoke_elvish.md",
+    "go/smoke/smoke_embedded_perl.md",
     "go/smoke/smoke_embeddedtemplate.md",
     "go/smoke/smoke_enforce.md",
     "go/smoke/smoke_erlang.md",
@@ -2510,6 +2540,7 @@
     "go/smoke/smoke_haml.md",
     "go/smoke/smoke_hare.md",
     "go/smoke/smoke_haskell.md",
+    "go/smoke/smoke_haskell_literate.md",
     "go/smoke/smoke_haskell_persistent.md",
     "go/smoke/smoke_haxe.md",
     "go/smoke/smoke_hcl.md",
@@ -2547,6 +2578,7 @@
     "go/smoke/smoke_kconfig.md",
     "go/smoke/smoke_kdl.md",
     "go/smoke/smoke_kitty.md",
+    "go/smoke/smoke_klog.md",
     "go/smoke/smoke_koka.md",
     "go/smoke/smoke_kotlin.md",
     "go/smoke/smoke_koto.md",
@@ -2588,6 +2620,7 @@
     "go/smoke/smoke_nginx.md",
     "go/smoke/smoke_nickel.md",
     "go/smoke/smoke_nim.md",
+    "go/smoke/smoke_nim_format_string.md",
     "go/smoke/smoke_ninja.md",
     "go/smoke/smoke_nix.md",
     "go/smoke/smoke_norg.md",
@@ -2651,6 +2684,7 @@
     "go/smoke/smoke_rego.md",
     "go/smoke/smoke_requirements.md",
     "go/smoke/smoke_rescript.md",
+    "go/smoke/smoke_rifleconf.md",
     "go/smoke/smoke_robot.md",
     "go/smoke/smoke_robots_txt.md",
     "go/smoke/smoke_roc.md",
@@ -2717,6 +2751,7 @@
     "go/smoke/smoke_tmux.md",
     "go/smoke/smoke_todotxt.md",
     "go/smoke/smoke_toml.md",
+    "go/smoke/smoke_tql.md",
     "go/smoke/smoke_tsql.md",
     "go/smoke/smoke_tsv.md",
     "go/smoke/smoke_tsx.md",
@@ -2997,6 +3032,7 @@
     "java/smoke/smoke_dotenv.md",
     "java/smoke/smoke_doxygen.md",
     "java/smoke/smoke_dtd.md",
+    "java/smoke/smoke_dunstrc.md",
     "java/smoke/smoke_earthfile.md",
     "java/smoke/smoke_ebnf.md",
     "java/smoke/smoke_editorconfig.md",
@@ -3009,6 +3045,7 @@
     "java/smoke/smoke_elm.md",
     "java/smoke/smoke_elsa.md",
     "java/smoke/smoke_elvish.md",
+    "java/smoke/smoke_embedded_perl.md",
     "java/smoke/smoke_embeddedtemplate.md",
     "java/smoke/smoke_enforce.md",
     "java/smoke/smoke_erlang.md",
@@ -3063,6 +3100,7 @@
     "java/smoke/smoke_haml.md",
     "java/smoke/smoke_hare.md",
     "java/smoke/smoke_haskell.md",
+    "java/smoke/smoke_haskell_literate.md",
     "java/smoke/smoke_haskell_persistent.md",
     "java/smoke/smoke_haxe.md",
     "java/smoke/smoke_hcl.md",
@@ -3100,6 +3138,7 @@
     "java/smoke/smoke_kconfig.md",
     "java/smoke/smoke_kdl.md",
     "java/smoke/smoke_kitty.md",
+    "java/smoke/smoke_klog.md",
     "java/smoke/smoke_koka.md",
     "java/smoke/smoke_kotlin.md",
     "java/smoke/smoke_koto.md",
@@ -3141,6 +3180,7 @@
     "java/smoke/smoke_nginx.md",
     "java/smoke/smoke_nickel.md",
     "java/smoke/smoke_nim.md",
+    "java/smoke/smoke_nim_format_string.md",
     "java/smoke/smoke_ninja.md",
     "java/smoke/smoke_nix.md",
     "java/smoke/smoke_norg.md",
@@ -3204,6 +3244,7 @@
     "java/smoke/smoke_rego.md",
     "java/smoke/smoke_requirements.md",
     "java/smoke/smoke_rescript.md",
+    "java/smoke/smoke_rifleconf.md",
     "java/smoke/smoke_robot.md",
     "java/smoke/smoke_robots_txt.md",
     "java/smoke/smoke_roc.md",
@@ -3270,6 +3311,7 @@
     "java/smoke/smoke_tmux.md",
     "java/smoke/smoke_todotxt.md",
     "java/smoke/smoke_toml.md",
+    "java/smoke/smoke_tql.md",
     "java/smoke/smoke_tsql.md",
     "java/smoke/smoke_tsv.md",
     "java/smoke/smoke_tsx.md",
@@ -3540,6 +3582,7 @@
     "kotlin-android/smoke/smoke_dotenv.md",
     "kotlin-android/smoke/smoke_doxygen.md",
     "kotlin-android/smoke/smoke_dtd.md",
+    "kotlin-android/smoke/smoke_dunstrc.md",
     "kotlin-android/smoke/smoke_earthfile.md",
     "kotlin-android/smoke/smoke_ebnf.md",
     "kotlin-android/smoke/smoke_editorconfig.md",
@@ -3552,6 +3595,7 @@
     "kotlin-android/smoke/smoke_elm.md",
     "kotlin-android/smoke/smoke_elsa.md",
     "kotlin-android/smoke/smoke_elvish.md",
+    "kotlin-android/smoke/smoke_embedded_perl.md",
     "kotlin-android/smoke/smoke_embeddedtemplate.md",
     "kotlin-android/smoke/smoke_enforce.md",
     "kotlin-android/smoke/smoke_erlang.md",
@@ -3606,6 +3650,7 @@
     "kotlin-android/smoke/smoke_haml.md",
     "kotlin-android/smoke/smoke_hare.md",
     "kotlin-android/smoke/smoke_haskell.md",
+    "kotlin-android/smoke/smoke_haskell_literate.md",
     "kotlin-android/smoke/smoke_haskell_persistent.md",
     "kotlin-android/smoke/smoke_haxe.md",
     "kotlin-android/smoke/smoke_hcl.md",
@@ -3643,6 +3688,7 @@
     "kotlin-android/smoke/smoke_kconfig.md",
     "kotlin-android/smoke/smoke_kdl.md",
     "kotlin-android/smoke/smoke_kitty.md",
+    "kotlin-android/smoke/smoke_klog.md",
     "kotlin-android/smoke/smoke_koka.md",
     "kotlin-android/smoke/smoke_kotlin.md",
     "kotlin-android/smoke/smoke_koto.md",
@@ -3684,6 +3730,7 @@
     "kotlin-android/smoke/smoke_nginx.md",
     "kotlin-android/smoke/smoke_nickel.md",
     "kotlin-android/smoke/smoke_nim.md",
+    "kotlin-android/smoke/smoke_nim_format_string.md",
     "kotlin-android/smoke/smoke_ninja.md",
     "kotlin-android/smoke/smoke_nix.md",
     "kotlin-android/smoke/smoke_norg.md",
@@ -3747,6 +3794,7 @@
     "kotlin-android/smoke/smoke_rego.md",
     "kotlin-android/smoke/smoke_requirements.md",
     "kotlin-android/smoke/smoke_rescript.md",
+    "kotlin-android/smoke/smoke_rifleconf.md",
     "kotlin-android/smoke/smoke_robot.md",
     "kotlin-android/smoke/smoke_robots_txt.md",
     "kotlin-android/smoke/smoke_roc.md",
@@ -3813,6 +3861,7 @@
     "kotlin-android/smoke/smoke_tmux.md",
     "kotlin-android/smoke/smoke_todotxt.md",
     "kotlin-android/smoke/smoke_toml.md",
+    "kotlin-android/smoke/smoke_tql.md",
     "kotlin-android/smoke/smoke_tsql.md",
     "kotlin-android/smoke/smoke_tsv.md",
     "kotlin-android/smoke/smoke_tsx.md",
@@ -4093,6 +4142,7 @@
     "php/smoke/smoke_dotenv.md",
     "php/smoke/smoke_doxygen.md",
     "php/smoke/smoke_dtd.md",
+    "php/smoke/smoke_dunstrc.md",
     "php/smoke/smoke_earthfile.md",
     "php/smoke/smoke_ebnf.md",
     "php/smoke/smoke_editorconfig.md",
@@ -4105,6 +4155,7 @@
     "php/smoke/smoke_elm.md",
     "php/smoke/smoke_elsa.md",
     "php/smoke/smoke_elvish.md",
+    "php/smoke/smoke_embedded_perl.md",
     "php/smoke/smoke_embeddedtemplate.md",
     "php/smoke/smoke_enforce.md",
     "php/smoke/smoke_erlang.md",
@@ -4159,6 +4210,7 @@
     "php/smoke/smoke_haml.md",
     "php/smoke/smoke_hare.md",
     "php/smoke/smoke_haskell.md",
+    "php/smoke/smoke_haskell_literate.md",
     "php/smoke/smoke_haskell_persistent.md",
     "php/smoke/smoke_haxe.md",
     "php/smoke/smoke_hcl.md",
@@ -4196,6 +4248,7 @@
     "php/smoke/smoke_kconfig.md",
     "php/smoke/smoke_kdl.md",
     "php/smoke/smoke_kitty.md",
+    "php/smoke/smoke_klog.md",
     "php/smoke/smoke_koka.md",
     "php/smoke/smoke_kotlin.md",
     "php/smoke/smoke_koto.md",
@@ -4237,6 +4290,7 @@
     "php/smoke/smoke_nginx.md",
     "php/smoke/smoke_nickel.md",
     "php/smoke/smoke_nim.md",
+    "php/smoke/smoke_nim_format_string.md",
     "php/smoke/smoke_ninja.md",
     "php/smoke/smoke_nix.md",
     "php/smoke/smoke_norg.md",
@@ -4300,6 +4354,7 @@
     "php/smoke/smoke_rego.md",
     "php/smoke/smoke_requirements.md",
     "php/smoke/smoke_rescript.md",
+    "php/smoke/smoke_rifleconf.md",
     "php/smoke/smoke_robot.md",
     "php/smoke/smoke_robots_txt.md",
     "php/smoke/smoke_roc.md",
@@ -4366,6 +4421,7 @@
     "php/smoke/smoke_tmux.md",
     "php/smoke/smoke_todotxt.md",
     "php/smoke/smoke_toml.md",
+    "php/smoke/smoke_tql.md",
     "php/smoke/smoke_tsql.md",
     "php/smoke/smoke_tsv.md",
     "php/smoke/smoke_tsx.md",
@@ -4646,6 +4702,7 @@
     "python/smoke/smoke_dotenv.md",
     "python/smoke/smoke_doxygen.md",
     "python/smoke/smoke_dtd.md",
+    "python/smoke/smoke_dunstrc.md",
     "python/smoke/smoke_earthfile.md",
     "python/smoke/smoke_ebnf.md",
     "python/smoke/smoke_editorconfig.md",
@@ -4658,6 +4715,7 @@
     "python/smoke/smoke_elm.md",
     "python/smoke/smoke_elsa.md",
     "python/smoke/smoke_elvish.md",
+    "python/smoke/smoke_embedded_perl.md",
     "python/smoke/smoke_embeddedtemplate.md",
     "python/smoke/smoke_enforce.md",
     "python/smoke/smoke_erlang.md",
@@ -4712,6 +4770,7 @@
     "python/smoke/smoke_haml.md",
     "python/smoke/smoke_hare.md",
     "python/smoke/smoke_haskell.md",
+    "python/smoke/smoke_haskell_literate.md",
     "python/smoke/smoke_haskell_persistent.md",
     "python/smoke/smoke_haxe.md",
     "python/smoke/smoke_hcl.md",
@@ -4749,6 +4808,7 @@
     "python/smoke/smoke_kconfig.md",
     "python/smoke/smoke_kdl.md",
     "python/smoke/smoke_kitty.md",
+    "python/smoke/smoke_klog.md",
     "python/smoke/smoke_koka.md",
     "python/smoke/smoke_kotlin.md",
     "python/smoke/smoke_koto.md",
@@ -4790,6 +4850,7 @@
     "python/smoke/smoke_nginx.md",
     "python/smoke/smoke_nickel.md",
     "python/smoke/smoke_nim.md",
+    "python/smoke/smoke_nim_format_string.md",
     "python/smoke/smoke_ninja.md",
     "python/smoke/smoke_nix.md",
     "python/smoke/smoke_norg.md",
@@ -4853,6 +4914,7 @@
     "python/smoke/smoke_rego.md",
     "python/smoke/smoke_requirements.md",
     "python/smoke/smoke_rescript.md",
+    "python/smoke/smoke_rifleconf.md",
     "python/smoke/smoke_robot.md",
     "python/smoke/smoke_robots_txt.md",
     "python/smoke/smoke_roc.md",
@@ -4919,6 +4981,7 @@
     "python/smoke/smoke_tmux.md",
     "python/smoke/smoke_todotxt.md",
     "python/smoke/smoke_toml.md",
+    "python/smoke/smoke_tql.md",
     "python/smoke/smoke_tsql.md",
     "python/smoke/smoke_tsv.md",
     "python/smoke/smoke_tsx.md",
@@ -5199,6 +5262,7 @@
     "ruby/smoke/smoke_dotenv.md",
     "ruby/smoke/smoke_doxygen.md",
     "ruby/smoke/smoke_dtd.md",
+    "ruby/smoke/smoke_dunstrc.md",
     "ruby/smoke/smoke_earthfile.md",
     "ruby/smoke/smoke_ebnf.md",
     "ruby/smoke/smoke_editorconfig.md",
@@ -5211,6 +5275,7 @@
     "ruby/smoke/smoke_elm.md",
     "ruby/smoke/smoke_elsa.md",
     "ruby/smoke/smoke_elvish.md",
+    "ruby/smoke/smoke_embedded_perl.md",
     "ruby/smoke/smoke_embeddedtemplate.md",
     "ruby/smoke/smoke_enforce.md",
     "ruby/smoke/smoke_erlang.md",
@@ -5265,6 +5330,7 @@
     "ruby/smoke/smoke_haml.md",
     "ruby/smoke/smoke_hare.md",
     "ruby/smoke/smoke_haskell.md",
+    "ruby/smoke/smoke_haskell_literate.md",
     "ruby/smoke/smoke_haskell_persistent.md",
     "ruby/smoke/smoke_haxe.md",
     "ruby/smoke/smoke_hcl.md",
@@ -5302,6 +5368,7 @@
     "ruby/smoke/smoke_kconfig.md",
     "ruby/smoke/smoke_kdl.md",
     "ruby/smoke/smoke_kitty.md",
+    "ruby/smoke/smoke_klog.md",
     "ruby/smoke/smoke_koka.md",
     "ruby/smoke/smoke_kotlin.md",
     "ruby/smoke/smoke_koto.md",
@@ -5343,6 +5410,7 @@
     "ruby/smoke/smoke_nginx.md",
     "ruby/smoke/smoke_nickel.md",
     "ruby/smoke/smoke_nim.md",
+    "ruby/smoke/smoke_nim_format_string.md",
     "ruby/smoke/smoke_ninja.md",
     "ruby/smoke/smoke_nix.md",
     "ruby/smoke/smoke_norg.md",
@@ -5406,6 +5474,7 @@
     "ruby/smoke/smoke_rego.md",
     "ruby/smoke/smoke_requirements.md",
     "ruby/smoke/smoke_rescript.md",
+    "ruby/smoke/smoke_rifleconf.md",
     "ruby/smoke/smoke_robot.md",
     "ruby/smoke/smoke_robots_txt.md",
     "ruby/smoke/smoke_roc.md",
@@ -5472,6 +5541,7 @@
     "ruby/smoke/smoke_tmux.md",
     "ruby/smoke/smoke_todotxt.md",
     "ruby/smoke/smoke_toml.md",
+    "ruby/smoke/smoke_tql.md",
     "ruby/smoke/smoke_tsql.md",
     "ruby/smoke/smoke_tsv.md",
     "ruby/smoke/smoke_tsx.md",
@@ -5752,6 +5822,7 @@
     "rust/smoke/smoke_dotenv.md",
     "rust/smoke/smoke_doxygen.md",
     "rust/smoke/smoke_dtd.md",
+    "rust/smoke/smoke_dunstrc.md",
     "rust/smoke/smoke_earthfile.md",
     "rust/smoke/smoke_ebnf.md",
     "rust/smoke/smoke_editorconfig.md",
@@ -5764,6 +5835,7 @@
     "rust/smoke/smoke_elm.md",
     "rust/smoke/smoke_elsa.md",
     "rust/smoke/smoke_elvish.md",
+    "rust/smoke/smoke_embedded_perl.md",
     "rust/smoke/smoke_embeddedtemplate.md",
     "rust/smoke/smoke_enforce.md",
     "rust/smoke/smoke_erlang.md",
@@ -5818,6 +5890,7 @@
     "rust/smoke/smoke_haml.md",
     "rust/smoke/smoke_hare.md",
     "rust/smoke/smoke_haskell.md",
+    "rust/smoke/smoke_haskell_literate.md",
     "rust/smoke/smoke_haskell_persistent.md",
     "rust/smoke/smoke_haxe.md",
     "rust/smoke/smoke_hcl.md",
@@ -5855,6 +5928,7 @@
     "rust/smoke/smoke_kconfig.md",
     "rust/smoke/smoke_kdl.md",
     "rust/smoke/smoke_kitty.md",
+    "rust/smoke/smoke_klog.md",
     "rust/smoke/smoke_koka.md",
     "rust/smoke/smoke_kotlin.md",
     "rust/smoke/smoke_koto.md",
@@ -5896,6 +5970,7 @@
     "rust/smoke/smoke_nginx.md",
     "rust/smoke/smoke_nickel.md",
     "rust/smoke/smoke_nim.md",
+    "rust/smoke/smoke_nim_format_string.md",
     "rust/smoke/smoke_ninja.md",
     "rust/smoke/smoke_nix.md",
     "rust/smoke/smoke_norg.md",
@@ -5959,6 +6034,7 @@
     "rust/smoke/smoke_rego.md",
     "rust/smoke/smoke_requirements.md",
     "rust/smoke/smoke_rescript.md",
+    "rust/smoke/smoke_rifleconf.md",
     "rust/smoke/smoke_robot.md",
     "rust/smoke/smoke_robots_txt.md",
     "rust/smoke/smoke_roc.md",
@@ -6025,6 +6101,7 @@
     "rust/smoke/smoke_tmux.md",
     "rust/smoke/smoke_todotxt.md",
     "rust/smoke/smoke_toml.md",
+    "rust/smoke/smoke_tql.md",
     "rust/smoke/smoke_tsql.md",
     "rust/smoke/smoke_tsv.md",
     "rust/smoke/smoke_tsx.md",
@@ -6305,6 +6382,7 @@
     "swift/smoke/smoke_dotenv.md",
     "swift/smoke/smoke_doxygen.md",
     "swift/smoke/smoke_dtd.md",
+    "swift/smoke/smoke_dunstrc.md",
     "swift/smoke/smoke_earthfile.md",
     "swift/smoke/smoke_ebnf.md",
     "swift/smoke/smoke_editorconfig.md",
@@ -6317,6 +6395,7 @@
     "swift/smoke/smoke_elm.md",
     "swift/smoke/smoke_elsa.md",
     "swift/smoke/smoke_elvish.md",
+    "swift/smoke/smoke_embedded_perl.md",
     "swift/smoke/smoke_embeddedtemplate.md",
     "swift/smoke/smoke_enforce.md",
     "swift/smoke/smoke_erlang.md",
@@ -6371,6 +6450,7 @@
     "swift/smoke/smoke_haml.md",
     "swift/smoke/smoke_hare.md",
     "swift/smoke/smoke_haskell.md",
+    "swift/smoke/smoke_haskell_literate.md",
     "swift/smoke/smoke_haskell_persistent.md",
     "swift/smoke/smoke_haxe.md",
     "swift/smoke/smoke_hcl.md",
@@ -6408,6 +6488,7 @@
     "swift/smoke/smoke_kconfig.md",
     "swift/smoke/smoke_kdl.md",
     "swift/smoke/smoke_kitty.md",
+    "swift/smoke/smoke_klog.md",
     "swift/smoke/smoke_koka.md",
     "swift/smoke/smoke_kotlin.md",
     "swift/smoke/smoke_koto.md",
@@ -6449,6 +6530,7 @@
     "swift/smoke/smoke_nginx.md",
     "swift/smoke/smoke_nickel.md",
     "swift/smoke/smoke_nim.md",
+    "swift/smoke/smoke_nim_format_string.md",
     "swift/smoke/smoke_ninja.md",
     "swift/smoke/smoke_nix.md",
     "swift/smoke/smoke_norg.md",
@@ -6512,6 +6594,7 @@
     "swift/smoke/smoke_rego.md",
     "swift/smoke/smoke_requirements.md",
     "swift/smoke/smoke_rescript.md",
+    "swift/smoke/smoke_rifleconf.md",
     "swift/smoke/smoke_robot.md",
     "swift/smoke/smoke_robots_txt.md",
     "swift/smoke/smoke_roc.md",
@@ -6578,6 +6661,7 @@
     "swift/smoke/smoke_tmux.md",
     "swift/smoke/smoke_todotxt.md",
     "swift/smoke/smoke_toml.md",
+    "swift/smoke/smoke_tql.md",
     "swift/smoke/smoke_tsql.md",
     "swift/smoke/smoke_tsv.md",
     "swift/smoke/smoke_tsx.md",
@@ -6858,6 +6942,7 @@
     "typescript/smoke/smoke_dotenv.md",
     "typescript/smoke/smoke_doxygen.md",
     "typescript/smoke/smoke_dtd.md",
+    "typescript/smoke/smoke_dunstrc.md",
     "typescript/smoke/smoke_earthfile.md",
     "typescript/smoke/smoke_ebnf.md",
     "typescript/smoke/smoke_editorconfig.md",
@@ -6870,6 +6955,7 @@
     "typescript/smoke/smoke_elm.md",
     "typescript/smoke/smoke_elsa.md",
     "typescript/smoke/smoke_elvish.md",
+    "typescript/smoke/smoke_embedded_perl.md",
     "typescript/smoke/smoke_embeddedtemplate.md",
     "typescript/smoke/smoke_enforce.md",
     "typescript/smoke/smoke_erlang.md",
@@ -6924,6 +7010,7 @@
     "typescript/smoke/smoke_haml.md",
     "typescript/smoke/smoke_hare.md",
     "typescript/smoke/smoke_haskell.md",
+    "typescript/smoke/smoke_haskell_literate.md",
     "typescript/smoke/smoke_haskell_persistent.md",
     "typescript/smoke/smoke_haxe.md",
     "typescript/smoke/smoke_hcl.md",
@@ -6961,6 +7048,7 @@
     "typescript/smoke/smoke_kconfig.md",
     "typescript/smoke/smoke_kdl.md",
     "typescript/smoke/smoke_kitty.md",
+    "typescript/smoke/smoke_klog.md",
     "typescript/smoke/smoke_koka.md",
     "typescript/smoke/smoke_kotlin.md",
     "typescript/smoke/smoke_koto.md",
@@ -7002,6 +7090,7 @@
     "typescript/smoke/smoke_nginx.md",
     "typescript/smoke/smoke_nickel.md",
     "typescript/smoke/smoke_nim.md",
+    "typescript/smoke/smoke_nim_format_string.md",
     "typescript/smoke/smoke_ninja.md",
     "typescript/smoke/smoke_nix.md",
     "typescript/smoke/smoke_norg.md",
@@ -7065,6 +7154,7 @@
     "typescript/smoke/smoke_rego.md",
     "typescript/smoke/smoke_requirements.md",
     "typescript/smoke/smoke_rescript.md",
+    "typescript/smoke/smoke_rifleconf.md",
     "typescript/smoke/smoke_robot.md",
     "typescript/smoke/smoke_robots_txt.md",
     "typescript/smoke/smoke_roc.md",
@@ -7131,6 +7221,7 @@
     "typescript/smoke/smoke_tmux.md",
     "typescript/smoke/smoke_todotxt.md",
     "typescript/smoke/smoke_toml.md",
+    "typescript/smoke/smoke_tql.md",
     "typescript/smoke/smoke_tsql.md",
     "typescript/smoke/smoke_tsv.md",
     "typescript/smoke/smoke_tsx.md",
@@ -7401,6 +7492,7 @@
     "wasm/smoke/smoke_dotenv.md",
     "wasm/smoke/smoke_doxygen.md",
     "wasm/smoke/smoke_dtd.md",
+    "wasm/smoke/smoke_dunstrc.md",
     "wasm/smoke/smoke_earthfile.md",
     "wasm/smoke/smoke_ebnf.md",
     "wasm/smoke/smoke_editorconfig.md",
@@ -7413,6 +7505,7 @@
     "wasm/smoke/smoke_elm.md",
     "wasm/smoke/smoke_elsa.md",
     "wasm/smoke/smoke_elvish.md",
+    "wasm/smoke/smoke_embedded_perl.md",
     "wasm/smoke/smoke_embeddedtemplate.md",
     "wasm/smoke/smoke_enforce.md",
     "wasm/smoke/smoke_erlang.md",
@@ -7467,6 +7560,7 @@
     "wasm/smoke/smoke_haml.md",
     "wasm/smoke/smoke_hare.md",
     "wasm/smoke/smoke_haskell.md",
+    "wasm/smoke/smoke_haskell_literate.md",
     "wasm/smoke/smoke_haskell_persistent.md",
     "wasm/smoke/smoke_haxe.md",
     "wasm/smoke/smoke_hcl.md",
@@ -7504,6 +7598,7 @@
     "wasm/smoke/smoke_kconfig.md",
     "wasm/smoke/smoke_kdl.md",
     "wasm/smoke/smoke_kitty.md",
+    "wasm/smoke/smoke_klog.md",
     "wasm/smoke/smoke_koka.md",
     "wasm/smoke/smoke_kotlin.md",
     "wasm/smoke/smoke_koto.md",
@@ -7545,6 +7640,7 @@
     "wasm/smoke/smoke_nginx.md",
     "wasm/smoke/smoke_nickel.md",
     "wasm/smoke/smoke_nim.md",
+    "wasm/smoke/smoke_nim_format_string.md",
     "wasm/smoke/smoke_ninja.md",
     "wasm/smoke/smoke_nix.md",
     "wasm/smoke/smoke_norg.md",
@@ -7608,6 +7704,7 @@
     "wasm/smoke/smoke_rego.md",
     "wasm/smoke/smoke_requirements.md",
     "wasm/smoke/smoke_rescript.md",
+    "wasm/smoke/smoke_rifleconf.md",
     "wasm/smoke/smoke_robot.md",
     "wasm/smoke/smoke_robots_txt.md",
     "wasm/smoke/smoke_roc.md",
@@ -7674,6 +7771,7 @@
     "wasm/smoke/smoke_tmux.md",
     "wasm/smoke/smoke_todotxt.md",
     "wasm/smoke/smoke_toml.md",
+    "wasm/smoke/smoke_tql.md",
     "wasm/smoke/smoke_tsql.md",
     "wasm/smoke/smoke_tsv.md",
     "wasm/smoke/smoke_tsx.md",
@@ -7954,6 +8052,7 @@
     "zig/smoke/smoke_dotenv.md",
     "zig/smoke/smoke_doxygen.md",
     "zig/smoke/smoke_dtd.md",
+    "zig/smoke/smoke_dunstrc.md",
     "zig/smoke/smoke_earthfile.md",
     "zig/smoke/smoke_ebnf.md",
     "zig/smoke/smoke_editorconfig.md",
@@ -7966,6 +8065,7 @@
     "zig/smoke/smoke_elm.md",
     "zig/smoke/smoke_elsa.md",
     "zig/smoke/smoke_elvish.md",
+    "zig/smoke/smoke_embedded_perl.md",
     "zig/smoke/smoke_embeddedtemplate.md",
     "zig/smoke/smoke_enforce.md",
     "zig/smoke/smoke_erlang.md",
@@ -8020,6 +8120,7 @@
     "zig/smoke/smoke_haml.md",
     "zig/smoke/smoke_hare.md",
     "zig/smoke/smoke_haskell.md",
+    "zig/smoke/smoke_haskell_literate.md",
     "zig/smoke/smoke_haskell_persistent.md",
     "zig/smoke/smoke_haxe.md",
     "zig/smoke/smoke_hcl.md",
@@ -8057,6 +8158,7 @@
     "zig/smoke/smoke_kconfig.md",
     "zig/smoke/smoke_kdl.md",
     "zig/smoke/smoke_kitty.md",
+    "zig/smoke/smoke_klog.md",
     "zig/smoke/smoke_koka.md",
     "zig/smoke/smoke_kotlin.md",
     "zig/smoke/smoke_koto.md",
@@ -8098,6 +8200,7 @@
     "zig/smoke/smoke_nginx.md",
     "zig/smoke/smoke_nickel.md",
     "zig/smoke/smoke_nim.md",
+    "zig/smoke/smoke_nim_format_string.md",
     "zig/smoke/smoke_ninja.md",
     "zig/smoke/smoke_nix.md",
     "zig/smoke/smoke_norg.md",
@@ -8161,6 +8264,7 @@
     "zig/smoke/smoke_rego.md",
     "zig/smoke/smoke_requirements.md",
     "zig/smoke/smoke_rescript.md",
+    "zig/smoke/smoke_rifleconf.md",
     "zig/smoke/smoke_robot.md",
     "zig/smoke/smoke_robots_txt.md",
     "zig/smoke/smoke_roc.md",
@@ -8227,6 +8331,7 @@
     "zig/smoke/smoke_tmux.md",
     "zig/smoke/smoke_todotxt.md",
     "zig/smoke/smoke_toml.md",
+    "zig/smoke/smoke_tql.md",
     "zig/smoke/smoke_tsql.md",
     "zig/smoke/smoke_tsv.md",
     "zig/smoke/smoke_tsx.md",
@@ -11052,6 +11157,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_dunstrc",
+        "language": "ffi"
+      },
+      "path": "c/smoke/smoke_dunstrc.md",
+      "language": "c",
+      "target": "ffi",
+      "session": "ffi",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_earthfile",
         "language": "ffi"
       },
@@ -11188,6 +11305,18 @@
         "language": "ffi"
       },
       "path": "c/smoke/smoke_elvish.md",
+      "language": "c",
+      "target": "ffi",
+      "session": "ffi",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_embedded_perl",
+        "language": "ffi"
+      },
+      "path": "c/smoke/smoke_embedded_perl.md",
       "language": "c",
       "target": "ffi",
       "session": "ffi",
@@ -11844,6 +11973,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_haskell_literate",
+        "language": "ffi"
+      },
+      "path": "c/smoke/smoke_haskell_literate.md",
+      "language": "c",
+      "target": "ffi",
+      "session": "ffi",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_haskell_persistent",
         "language": "ffi"
       },
@@ -12280,6 +12421,18 @@
         "language": "ffi"
       },
       "path": "c/smoke/smoke_kitty.md",
+      "language": "c",
+      "target": "ffi",
+      "session": "ffi",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_klog",
+        "language": "ffi"
+      },
+      "path": "c/smoke/smoke_klog.md",
       "language": "c",
       "target": "ffi",
       "session": "ffi",
@@ -12772,6 +12925,18 @@
         "language": "ffi"
       },
       "path": "c/smoke/smoke_nim.md",
+      "language": "c",
+      "target": "ffi",
+      "session": "ffi",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_nim_format_string",
+        "language": "ffi"
+      },
+      "path": "c/smoke/smoke_nim_format_string.md",
       "language": "c",
       "target": "ffi",
       "session": "ffi",
@@ -13528,6 +13693,18 @@
         "language": "ffi"
       },
       "path": "c/smoke/smoke_rescript.md",
+      "language": "c",
+      "target": "ffi",
+      "session": "ffi",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_rifleconf",
+        "language": "ffi"
+      },
+      "path": "c/smoke/smoke_rifleconf.md",
       "language": "c",
       "target": "ffi",
       "session": "ffi",
@@ -14320,6 +14497,18 @@
         "language": "ffi"
       },
       "path": "c/smoke/smoke_toml.md",
+      "language": "c",
+      "target": "ffi",
+      "session": "ffi",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_tql",
+        "language": "ffi"
+      },
+      "path": "c/smoke/smoke_tql.md",
       "language": "c",
       "target": "ffi",
       "session": "ffi",
@@ -17688,6 +17877,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_dunstrc",
+        "language": "csharp"
+      },
+      "path": "csharp/smoke/smoke_dunstrc.md",
+      "language": "csharp",
+      "target": "csharp",
+      "session": "csharp",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_earthfile",
         "language": "csharp"
       },
@@ -17824,6 +18025,18 @@
         "language": "csharp"
       },
       "path": "csharp/smoke/smoke_elvish.md",
+      "language": "csharp",
+      "target": "csharp",
+      "session": "csharp",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_embedded_perl",
+        "language": "csharp"
+      },
+      "path": "csharp/smoke/smoke_embedded_perl.md",
       "language": "csharp",
       "target": "csharp",
       "session": "csharp",
@@ -18480,6 +18693,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_haskell_literate",
+        "language": "csharp"
+      },
+      "path": "csharp/smoke/smoke_haskell_literate.md",
+      "language": "csharp",
+      "target": "csharp",
+      "session": "csharp",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_haskell_persistent",
         "language": "csharp"
       },
@@ -18916,6 +19141,18 @@
         "language": "csharp"
       },
       "path": "csharp/smoke/smoke_kitty.md",
+      "language": "csharp",
+      "target": "csharp",
+      "session": "csharp",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_klog",
+        "language": "csharp"
+      },
+      "path": "csharp/smoke/smoke_klog.md",
       "language": "csharp",
       "target": "csharp",
       "session": "csharp",
@@ -19408,6 +19645,18 @@
         "language": "csharp"
       },
       "path": "csharp/smoke/smoke_nim.md",
+      "language": "csharp",
+      "target": "csharp",
+      "session": "csharp",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_nim_format_string",
+        "language": "csharp"
+      },
+      "path": "csharp/smoke/smoke_nim_format_string.md",
       "language": "csharp",
       "target": "csharp",
       "session": "csharp",
@@ -20164,6 +20413,18 @@
         "language": "csharp"
       },
       "path": "csharp/smoke/smoke_rescript.md",
+      "language": "csharp",
+      "target": "csharp",
+      "session": "csharp",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_rifleconf",
+        "language": "csharp"
+      },
+      "path": "csharp/smoke/smoke_rifleconf.md",
       "language": "csharp",
       "target": "csharp",
       "session": "csharp",
@@ -20956,6 +21217,18 @@
         "language": "csharp"
       },
       "path": "csharp/smoke/smoke_toml.md",
+      "language": "csharp",
+      "target": "csharp",
+      "session": "csharp",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_tql",
+        "language": "csharp"
+      },
+      "path": "csharp/smoke/smoke_tql.md",
       "language": "csharp",
       "target": "csharp",
       "session": "csharp",
@@ -24324,6 +24597,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_dunstrc",
+        "language": "dart"
+      },
+      "path": "dart/smoke/smoke_dunstrc.md",
+      "language": "dart",
+      "target": "dart",
+      "session": "dart",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_earthfile",
         "language": "dart"
       },
@@ -24460,6 +24745,18 @@
         "language": "dart"
       },
       "path": "dart/smoke/smoke_elvish.md",
+      "language": "dart",
+      "target": "dart",
+      "session": "dart",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_embedded_perl",
+        "language": "dart"
+      },
+      "path": "dart/smoke/smoke_embedded_perl.md",
       "language": "dart",
       "target": "dart",
       "session": "dart",
@@ -25116,6 +25413,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_haskell_literate",
+        "language": "dart"
+      },
+      "path": "dart/smoke/smoke_haskell_literate.md",
+      "language": "dart",
+      "target": "dart",
+      "session": "dart",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_haskell_persistent",
         "language": "dart"
       },
@@ -25552,6 +25861,18 @@
         "language": "dart"
       },
       "path": "dart/smoke/smoke_kitty.md",
+      "language": "dart",
+      "target": "dart",
+      "session": "dart",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_klog",
+        "language": "dart"
+      },
+      "path": "dart/smoke/smoke_klog.md",
       "language": "dart",
       "target": "dart",
       "session": "dart",
@@ -26044,6 +26365,18 @@
         "language": "dart"
       },
       "path": "dart/smoke/smoke_nim.md",
+      "language": "dart",
+      "target": "dart",
+      "session": "dart",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_nim_format_string",
+        "language": "dart"
+      },
+      "path": "dart/smoke/smoke_nim_format_string.md",
       "language": "dart",
       "target": "dart",
       "session": "dart",
@@ -26800,6 +27133,18 @@
         "language": "dart"
       },
       "path": "dart/smoke/smoke_rescript.md",
+      "language": "dart",
+      "target": "dart",
+      "session": "dart",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_rifleconf",
+        "language": "dart"
+      },
+      "path": "dart/smoke/smoke_rifleconf.md",
       "language": "dart",
       "target": "dart",
       "session": "dart",
@@ -27592,6 +27937,18 @@
         "language": "dart"
       },
       "path": "dart/smoke/smoke_toml.md",
+      "language": "dart",
+      "target": "dart",
+      "session": "dart",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_tql",
+        "language": "dart"
+      },
+      "path": "dart/smoke/smoke_tql.md",
       "language": "dart",
       "target": "dart",
       "session": "dart",
@@ -30960,6 +31317,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_dunstrc",
+        "language": "elixir"
+      },
+      "path": "elixir/smoke/smoke_dunstrc.md",
+      "language": "elixir",
+      "target": "elixir",
+      "session": "elixir",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_earthfile",
         "language": "elixir"
       },
@@ -31096,6 +31465,18 @@
         "language": "elixir"
       },
       "path": "elixir/smoke/smoke_elvish.md",
+      "language": "elixir",
+      "target": "elixir",
+      "session": "elixir",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_embedded_perl",
+        "language": "elixir"
+      },
+      "path": "elixir/smoke/smoke_embedded_perl.md",
       "language": "elixir",
       "target": "elixir",
       "session": "elixir",
@@ -31752,6 +32133,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_haskell_literate",
+        "language": "elixir"
+      },
+      "path": "elixir/smoke/smoke_haskell_literate.md",
+      "language": "elixir",
+      "target": "elixir",
+      "session": "elixir",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_haskell_persistent",
         "language": "elixir"
       },
@@ -32188,6 +32581,18 @@
         "language": "elixir"
       },
       "path": "elixir/smoke/smoke_kitty.md",
+      "language": "elixir",
+      "target": "elixir",
+      "session": "elixir",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_klog",
+        "language": "elixir"
+      },
+      "path": "elixir/smoke/smoke_klog.md",
       "language": "elixir",
       "target": "elixir",
       "session": "elixir",
@@ -32680,6 +33085,18 @@
         "language": "elixir"
       },
       "path": "elixir/smoke/smoke_nim.md",
+      "language": "elixir",
+      "target": "elixir",
+      "session": "elixir",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_nim_format_string",
+        "language": "elixir"
+      },
+      "path": "elixir/smoke/smoke_nim_format_string.md",
       "language": "elixir",
       "target": "elixir",
       "session": "elixir",
@@ -33436,6 +33853,18 @@
         "language": "elixir"
       },
       "path": "elixir/smoke/smoke_rescript.md",
+      "language": "elixir",
+      "target": "elixir",
+      "session": "elixir",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_rifleconf",
+        "language": "elixir"
+      },
+      "path": "elixir/smoke/smoke_rifleconf.md",
       "language": "elixir",
       "target": "elixir",
       "session": "elixir",
@@ -34228,6 +34657,18 @@
         "language": "elixir"
       },
       "path": "elixir/smoke/smoke_toml.md",
+      "language": "elixir",
+      "target": "elixir",
+      "session": "elixir",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_tql",
+        "language": "elixir"
+      },
+      "path": "elixir/smoke/smoke_tql.md",
       "language": "elixir",
       "target": "elixir",
       "session": "elixir",
@@ -37596,6 +38037,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_dunstrc",
+        "language": "go"
+      },
+      "path": "go/smoke/smoke_dunstrc.md",
+      "language": "go",
+      "target": "go",
+      "session": "go",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_earthfile",
         "language": "go"
       },
@@ -37732,6 +38185,18 @@
         "language": "go"
       },
       "path": "go/smoke/smoke_elvish.md",
+      "language": "go",
+      "target": "go",
+      "session": "go",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_embedded_perl",
+        "language": "go"
+      },
+      "path": "go/smoke/smoke_embedded_perl.md",
       "language": "go",
       "target": "go",
       "session": "go",
@@ -38388,6 +38853,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_haskell_literate",
+        "language": "go"
+      },
+      "path": "go/smoke/smoke_haskell_literate.md",
+      "language": "go",
+      "target": "go",
+      "session": "go",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_haskell_persistent",
         "language": "go"
       },
@@ -38824,6 +39301,18 @@
         "language": "go"
       },
       "path": "go/smoke/smoke_kitty.md",
+      "language": "go",
+      "target": "go",
+      "session": "go",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_klog",
+        "language": "go"
+      },
+      "path": "go/smoke/smoke_klog.md",
       "language": "go",
       "target": "go",
       "session": "go",
@@ -39316,6 +39805,18 @@
         "language": "go"
       },
       "path": "go/smoke/smoke_nim.md",
+      "language": "go",
+      "target": "go",
+      "session": "go",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_nim_format_string",
+        "language": "go"
+      },
+      "path": "go/smoke/smoke_nim_format_string.md",
       "language": "go",
       "target": "go",
       "session": "go",
@@ -40072,6 +40573,18 @@
         "language": "go"
       },
       "path": "go/smoke/smoke_rescript.md",
+      "language": "go",
+      "target": "go",
+      "session": "go",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_rifleconf",
+        "language": "go"
+      },
+      "path": "go/smoke/smoke_rifleconf.md",
       "language": "go",
       "target": "go",
       "session": "go",
@@ -40864,6 +41377,18 @@
         "language": "go"
       },
       "path": "go/smoke/smoke_toml.md",
+      "language": "go",
+      "target": "go",
+      "session": "go",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_tql",
+        "language": "go"
+      },
+      "path": "go/smoke/smoke_tql.md",
       "language": "go",
       "target": "go",
       "session": "go",
@@ -44232,6 +44757,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_dunstrc",
+        "language": "java"
+      },
+      "path": "java/smoke/smoke_dunstrc.md",
+      "language": "java",
+      "target": "java",
+      "session": "java",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_earthfile",
         "language": "java"
       },
@@ -44368,6 +44905,18 @@
         "language": "java"
       },
       "path": "java/smoke/smoke_elvish.md",
+      "language": "java",
+      "target": "java",
+      "session": "java",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_embedded_perl",
+        "language": "java"
+      },
+      "path": "java/smoke/smoke_embedded_perl.md",
       "language": "java",
       "target": "java",
       "session": "java",
@@ -45024,6 +45573,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_haskell_literate",
+        "language": "java"
+      },
+      "path": "java/smoke/smoke_haskell_literate.md",
+      "language": "java",
+      "target": "java",
+      "session": "java",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_haskell_persistent",
         "language": "java"
       },
@@ -45460,6 +46021,18 @@
         "language": "java"
       },
       "path": "java/smoke/smoke_kitty.md",
+      "language": "java",
+      "target": "java",
+      "session": "java",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_klog",
+        "language": "java"
+      },
+      "path": "java/smoke/smoke_klog.md",
       "language": "java",
       "target": "java",
       "session": "java",
@@ -45952,6 +46525,18 @@
         "language": "java"
       },
       "path": "java/smoke/smoke_nim.md",
+      "language": "java",
+      "target": "java",
+      "session": "java",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_nim_format_string",
+        "language": "java"
+      },
+      "path": "java/smoke/smoke_nim_format_string.md",
       "language": "java",
       "target": "java",
       "session": "java",
@@ -46708,6 +47293,18 @@
         "language": "java"
       },
       "path": "java/smoke/smoke_rescript.md",
+      "language": "java",
+      "target": "java",
+      "session": "java",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_rifleconf",
+        "language": "java"
+      },
+      "path": "java/smoke/smoke_rifleconf.md",
       "language": "java",
       "target": "java",
       "session": "java",
@@ -47500,6 +48097,18 @@
         "language": "java"
       },
       "path": "java/smoke/smoke_toml.md",
+      "language": "java",
+      "target": "java",
+      "session": "java",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_tql",
+        "language": "java"
+      },
+      "path": "java/smoke/smoke_tql.md",
       "language": "java",
       "target": "java",
       "session": "java",
@@ -50748,6 +51357,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_dunstrc",
+        "language": "kotlin_android"
+      },
+      "path": "kotlin-android/smoke/smoke_dunstrc.md",
+      "language": "kotlin",
+      "target": "kotlin_android",
+      "session": "kotlin_android",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_earthfile",
         "language": "kotlin_android"
       },
@@ -50884,6 +51505,18 @@
         "language": "kotlin_android"
       },
       "path": "kotlin-android/smoke/smoke_elvish.md",
+      "language": "kotlin",
+      "target": "kotlin_android",
+      "session": "kotlin_android",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_embedded_perl",
+        "language": "kotlin_android"
+      },
+      "path": "kotlin-android/smoke/smoke_embedded_perl.md",
       "language": "kotlin",
       "target": "kotlin_android",
       "session": "kotlin_android",
@@ -51540,6 +52173,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_haskell_literate",
+        "language": "kotlin_android"
+      },
+      "path": "kotlin-android/smoke/smoke_haskell_literate.md",
+      "language": "kotlin",
+      "target": "kotlin_android",
+      "session": "kotlin_android",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_haskell_persistent",
         "language": "kotlin_android"
       },
@@ -51976,6 +52621,18 @@
         "language": "kotlin_android"
       },
       "path": "kotlin-android/smoke/smoke_kitty.md",
+      "language": "kotlin",
+      "target": "kotlin_android",
+      "session": "kotlin_android",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_klog",
+        "language": "kotlin_android"
+      },
+      "path": "kotlin-android/smoke/smoke_klog.md",
       "language": "kotlin",
       "target": "kotlin_android",
       "session": "kotlin_android",
@@ -52468,6 +53125,18 @@
         "language": "kotlin_android"
       },
       "path": "kotlin-android/smoke/smoke_nim.md",
+      "language": "kotlin",
+      "target": "kotlin_android",
+      "session": "kotlin_android",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_nim_format_string",
+        "language": "kotlin_android"
+      },
+      "path": "kotlin-android/smoke/smoke_nim_format_string.md",
       "language": "kotlin",
       "target": "kotlin_android",
       "session": "kotlin_android",
@@ -53224,6 +53893,18 @@
         "language": "kotlin_android"
       },
       "path": "kotlin-android/smoke/smoke_rescript.md",
+      "language": "kotlin",
+      "target": "kotlin_android",
+      "session": "kotlin_android",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_rifleconf",
+        "language": "kotlin_android"
+      },
+      "path": "kotlin-android/smoke/smoke_rifleconf.md",
       "language": "kotlin",
       "target": "kotlin_android",
       "session": "kotlin_android",
@@ -54016,6 +54697,18 @@
         "language": "kotlin_android"
       },
       "path": "kotlin-android/smoke/smoke_toml.md",
+      "language": "kotlin",
+      "target": "kotlin_android",
+      "session": "kotlin_android",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_tql",
+        "language": "kotlin_android"
+      },
+      "path": "kotlin-android/smoke/smoke_tql.md",
       "language": "kotlin",
       "target": "kotlin_android",
       "session": "kotlin_android",
@@ -57384,6 +58077,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_dunstrc",
+        "language": "php"
+      },
+      "path": "php/smoke/smoke_dunstrc.md",
+      "language": "php",
+      "target": "php",
+      "session": "php",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_earthfile",
         "language": "php"
       },
@@ -57520,6 +58225,18 @@
         "language": "php"
       },
       "path": "php/smoke/smoke_elvish.md",
+      "language": "php",
+      "target": "php",
+      "session": "php",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_embedded_perl",
+        "language": "php"
+      },
+      "path": "php/smoke/smoke_embedded_perl.md",
       "language": "php",
       "target": "php",
       "session": "php",
@@ -58176,6 +58893,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_haskell_literate",
+        "language": "php"
+      },
+      "path": "php/smoke/smoke_haskell_literate.md",
+      "language": "php",
+      "target": "php",
+      "session": "php",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_haskell_persistent",
         "language": "php"
       },
@@ -58612,6 +59341,18 @@
         "language": "php"
       },
       "path": "php/smoke/smoke_kitty.md",
+      "language": "php",
+      "target": "php",
+      "session": "php",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_klog",
+        "language": "php"
+      },
+      "path": "php/smoke/smoke_klog.md",
       "language": "php",
       "target": "php",
       "session": "php",
@@ -59104,6 +59845,18 @@
         "language": "php"
       },
       "path": "php/smoke/smoke_nim.md",
+      "language": "php",
+      "target": "php",
+      "session": "php",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_nim_format_string",
+        "language": "php"
+      },
+      "path": "php/smoke/smoke_nim_format_string.md",
       "language": "php",
       "target": "php",
       "session": "php",
@@ -59860,6 +60613,18 @@
         "language": "php"
       },
       "path": "php/smoke/smoke_rescript.md",
+      "language": "php",
+      "target": "php",
+      "session": "php",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_rifleconf",
+        "language": "php"
+      },
+      "path": "php/smoke/smoke_rifleconf.md",
       "language": "php",
       "target": "php",
       "session": "php",
@@ -60652,6 +61417,18 @@
         "language": "php"
       },
       "path": "php/smoke/smoke_toml.md",
+      "language": "php",
+      "target": "php",
+      "session": "php",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_tql",
+        "language": "php"
+      },
+      "path": "php/smoke/smoke_tql.md",
       "language": "php",
       "target": "php",
       "session": "php",
@@ -64020,6 +64797,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_dunstrc",
+        "language": "python"
+      },
+      "path": "python/smoke/smoke_dunstrc.md",
+      "language": "python",
+      "target": "python",
+      "session": "python",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_earthfile",
         "language": "python"
       },
@@ -64156,6 +64945,18 @@
         "language": "python"
       },
       "path": "python/smoke/smoke_elvish.md",
+      "language": "python",
+      "target": "python",
+      "session": "python",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_embedded_perl",
+        "language": "python"
+      },
+      "path": "python/smoke/smoke_embedded_perl.md",
       "language": "python",
       "target": "python",
       "session": "python",
@@ -64812,6 +65613,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_haskell_literate",
+        "language": "python"
+      },
+      "path": "python/smoke/smoke_haskell_literate.md",
+      "language": "python",
+      "target": "python",
+      "session": "python",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_haskell_persistent",
         "language": "python"
       },
@@ -65248,6 +66061,18 @@
         "language": "python"
       },
       "path": "python/smoke/smoke_kitty.md",
+      "language": "python",
+      "target": "python",
+      "session": "python",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_klog",
+        "language": "python"
+      },
+      "path": "python/smoke/smoke_klog.md",
       "language": "python",
       "target": "python",
       "session": "python",
@@ -65740,6 +66565,18 @@
         "language": "python"
       },
       "path": "python/smoke/smoke_nim.md",
+      "language": "python",
+      "target": "python",
+      "session": "python",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_nim_format_string",
+        "language": "python"
+      },
+      "path": "python/smoke/smoke_nim_format_string.md",
       "language": "python",
       "target": "python",
       "session": "python",
@@ -66496,6 +67333,18 @@
         "language": "python"
       },
       "path": "python/smoke/smoke_rescript.md",
+      "language": "python",
+      "target": "python",
+      "session": "python",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_rifleconf",
+        "language": "python"
+      },
+      "path": "python/smoke/smoke_rifleconf.md",
       "language": "python",
       "target": "python",
       "session": "python",
@@ -67288,6 +68137,18 @@
         "language": "python"
       },
       "path": "python/smoke/smoke_toml.md",
+      "language": "python",
+      "target": "python",
+      "session": "python",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_tql",
+        "language": "python"
+      },
+      "path": "python/smoke/smoke_tql.md",
       "language": "python",
       "target": "python",
       "session": "python",
@@ -70656,6 +71517,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_dunstrc",
+        "language": "ruby"
+      },
+      "path": "ruby/smoke/smoke_dunstrc.md",
+      "language": "ruby",
+      "target": "ruby",
+      "session": "ruby",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_earthfile",
         "language": "ruby"
       },
@@ -70792,6 +71665,18 @@
         "language": "ruby"
       },
       "path": "ruby/smoke/smoke_elvish.md",
+      "language": "ruby",
+      "target": "ruby",
+      "session": "ruby",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_embedded_perl",
+        "language": "ruby"
+      },
+      "path": "ruby/smoke/smoke_embedded_perl.md",
       "language": "ruby",
       "target": "ruby",
       "session": "ruby",
@@ -71448,6 +72333,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_haskell_literate",
+        "language": "ruby"
+      },
+      "path": "ruby/smoke/smoke_haskell_literate.md",
+      "language": "ruby",
+      "target": "ruby",
+      "session": "ruby",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_haskell_persistent",
         "language": "ruby"
       },
@@ -71884,6 +72781,18 @@
         "language": "ruby"
       },
       "path": "ruby/smoke/smoke_kitty.md",
+      "language": "ruby",
+      "target": "ruby",
+      "session": "ruby",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_klog",
+        "language": "ruby"
+      },
+      "path": "ruby/smoke/smoke_klog.md",
       "language": "ruby",
       "target": "ruby",
       "session": "ruby",
@@ -72376,6 +73285,18 @@
         "language": "ruby"
       },
       "path": "ruby/smoke/smoke_nim.md",
+      "language": "ruby",
+      "target": "ruby",
+      "session": "ruby",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_nim_format_string",
+        "language": "ruby"
+      },
+      "path": "ruby/smoke/smoke_nim_format_string.md",
       "language": "ruby",
       "target": "ruby",
       "session": "ruby",
@@ -73132,6 +74053,18 @@
         "language": "ruby"
       },
       "path": "ruby/smoke/smoke_rescript.md",
+      "language": "ruby",
+      "target": "ruby",
+      "session": "ruby",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_rifleconf",
+        "language": "ruby"
+      },
+      "path": "ruby/smoke/smoke_rifleconf.md",
       "language": "ruby",
       "target": "ruby",
       "session": "ruby",
@@ -73924,6 +74857,18 @@
         "language": "ruby"
       },
       "path": "ruby/smoke/smoke_toml.md",
+      "language": "ruby",
+      "target": "ruby",
+      "session": "ruby",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_tql",
+        "language": "ruby"
+      },
+      "path": "ruby/smoke/smoke_tql.md",
       "language": "ruby",
       "target": "ruby",
       "session": "ruby",
@@ -77646,6 +78591,20 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_dunstrc",
+        "language": "rust"
+      },
+      "path": "rust/smoke/smoke_dunstrc.md",
+      "language": "rust",
+      "target": "rust",
+      "session": "rust",
+      "requires": [
+        "crate:serde_json"
+      ],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_earthfile",
         "language": "rust"
       },
@@ -77804,6 +78763,20 @@
         "language": "rust"
       },
       "path": "rust/smoke/smoke_elvish.md",
+      "language": "rust",
+      "target": "rust",
+      "session": "rust",
+      "requires": [
+        "crate:serde_json"
+      ],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_embedded_perl",
+        "language": "rust"
+      },
+      "path": "rust/smoke/smoke_embedded_perl.md",
       "language": "rust",
       "target": "rust",
       "session": "rust",
@@ -78570,6 +79543,20 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_haskell_literate",
+        "language": "rust"
+      },
+      "path": "rust/smoke/smoke_haskell_literate.md",
+      "language": "rust",
+      "target": "rust",
+      "session": "rust",
+      "requires": [
+        "crate:serde_json"
+      ],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_haskell_persistent",
         "language": "rust"
       },
@@ -79078,6 +80065,20 @@
         "language": "rust"
       },
       "path": "rust/smoke/smoke_kitty.md",
+      "language": "rust",
+      "target": "rust",
+      "session": "rust",
+      "requires": [
+        "crate:serde_json"
+      ],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_klog",
+        "language": "rust"
+      },
+      "path": "rust/smoke/smoke_klog.md",
       "language": "rust",
       "target": "rust",
       "session": "rust",
@@ -79652,6 +80653,20 @@
         "language": "rust"
       },
       "path": "rust/smoke/smoke_nim.md",
+      "language": "rust",
+      "target": "rust",
+      "session": "rust",
+      "requires": [
+        "crate:serde_json"
+      ],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_nim_format_string",
+        "language": "rust"
+      },
+      "path": "rust/smoke/smoke_nim_format_string.md",
       "language": "rust",
       "target": "rust",
       "session": "rust",
@@ -80534,6 +81549,20 @@
         "language": "rust"
       },
       "path": "rust/smoke/smoke_rescript.md",
+      "language": "rust",
+      "target": "rust",
+      "session": "rust",
+      "requires": [
+        "crate:serde_json"
+      ],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_rifleconf",
+        "language": "rust"
+      },
+      "path": "rust/smoke/smoke_rifleconf.md",
       "language": "rust",
       "target": "rust",
       "session": "rust",
@@ -81458,6 +82487,20 @@
         "language": "rust"
       },
       "path": "rust/smoke/smoke_toml.md",
+      "language": "rust",
+      "target": "rust",
+      "session": "rust",
+      "requires": [
+        "crate:serde_json"
+      ],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_tql",
+        "language": "rust"
+      },
+      "path": "rust/smoke/smoke_tql.md",
       "language": "rust",
       "target": "rust",
       "session": "rust",
@@ -84926,6 +85969,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_dunstrc",
+        "language": "swift"
+      },
+      "path": "swift/smoke/smoke_dunstrc.md",
+      "language": "swift",
+      "target": "swift",
+      "session": "swift",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_earthfile",
         "language": "swift"
       },
@@ -85062,6 +86117,18 @@
         "language": "swift"
       },
       "path": "swift/smoke/smoke_elvish.md",
+      "language": "swift",
+      "target": "swift",
+      "session": "swift",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_embedded_perl",
+        "language": "swift"
+      },
+      "path": "swift/smoke/smoke_embedded_perl.md",
       "language": "swift",
       "target": "swift",
       "session": "swift",
@@ -85718,6 +86785,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_haskell_literate",
+        "language": "swift"
+      },
+      "path": "swift/smoke/smoke_haskell_literate.md",
+      "language": "swift",
+      "target": "swift",
+      "session": "swift",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_haskell_persistent",
         "language": "swift"
       },
@@ -86154,6 +87233,18 @@
         "language": "swift"
       },
       "path": "swift/smoke/smoke_kitty.md",
+      "language": "swift",
+      "target": "swift",
+      "session": "swift",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_klog",
+        "language": "swift"
+      },
+      "path": "swift/smoke/smoke_klog.md",
       "language": "swift",
       "target": "swift",
       "session": "swift",
@@ -86646,6 +87737,18 @@
         "language": "swift"
       },
       "path": "swift/smoke/smoke_nim.md",
+      "language": "swift",
+      "target": "swift",
+      "session": "swift",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_nim_format_string",
+        "language": "swift"
+      },
+      "path": "swift/smoke/smoke_nim_format_string.md",
       "language": "swift",
       "target": "swift",
       "session": "swift",
@@ -87402,6 +88505,18 @@
         "language": "swift"
       },
       "path": "swift/smoke/smoke_rescript.md",
+      "language": "swift",
+      "target": "swift",
+      "session": "swift",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_rifleconf",
+        "language": "swift"
+      },
+      "path": "swift/smoke/smoke_rifleconf.md",
       "language": "swift",
       "target": "swift",
       "session": "swift",
@@ -88194,6 +89309,18 @@
         "language": "swift"
       },
       "path": "swift/smoke/smoke_toml.md",
+      "language": "swift",
+      "target": "swift",
+      "session": "swift",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_tql",
+        "language": "swift"
+      },
+      "path": "swift/smoke/smoke_tql.md",
       "language": "swift",
       "target": "swift",
       "session": "swift",
@@ -91562,6 +92689,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_dunstrc",
+        "language": "node"
+      },
+      "path": "typescript/smoke/smoke_dunstrc.md",
+      "language": "typescript",
+      "target": "node",
+      "session": "node",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_earthfile",
         "language": "node"
       },
@@ -91698,6 +92837,18 @@
         "language": "node"
       },
       "path": "typescript/smoke/smoke_elvish.md",
+      "language": "typescript",
+      "target": "node",
+      "session": "node",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_embedded_perl",
+        "language": "node"
+      },
+      "path": "typescript/smoke/smoke_embedded_perl.md",
       "language": "typescript",
       "target": "node",
       "session": "node",
@@ -92354,6 +93505,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_haskell_literate",
+        "language": "node"
+      },
+      "path": "typescript/smoke/smoke_haskell_literate.md",
+      "language": "typescript",
+      "target": "node",
+      "session": "node",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_haskell_persistent",
         "language": "node"
       },
@@ -92790,6 +93953,18 @@
         "language": "node"
       },
       "path": "typescript/smoke/smoke_kitty.md",
+      "language": "typescript",
+      "target": "node",
+      "session": "node",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_klog",
+        "language": "node"
+      },
+      "path": "typescript/smoke/smoke_klog.md",
       "language": "typescript",
       "target": "node",
       "session": "node",
@@ -93282,6 +94457,18 @@
         "language": "node"
       },
       "path": "typescript/smoke/smoke_nim.md",
+      "language": "typescript",
+      "target": "node",
+      "session": "node",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_nim_format_string",
+        "language": "node"
+      },
+      "path": "typescript/smoke/smoke_nim_format_string.md",
       "language": "typescript",
       "target": "node",
       "session": "node",
@@ -94038,6 +95225,18 @@
         "language": "node"
       },
       "path": "typescript/smoke/smoke_rescript.md",
+      "language": "typescript",
+      "target": "node",
+      "session": "node",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_rifleconf",
+        "language": "node"
+      },
+      "path": "typescript/smoke/smoke_rifleconf.md",
       "language": "typescript",
       "target": "node",
       "session": "node",
@@ -94830,6 +96029,18 @@
         "language": "node"
       },
       "path": "typescript/smoke/smoke_toml.md",
+      "language": "typescript",
+      "target": "node",
+      "session": "node",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_tql",
+        "language": "node"
+      },
+      "path": "typescript/smoke/smoke_tql.md",
       "language": "typescript",
       "target": "node",
       "session": "node",
@@ -98078,6 +99289,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_dunstrc",
+        "language": "wasm"
+      },
+      "path": "wasm/smoke/smoke_dunstrc.md",
+      "language": "typescript",
+      "target": "wasm",
+      "session": "wasm",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_earthfile",
         "language": "wasm"
       },
@@ -98214,6 +99437,18 @@
         "language": "wasm"
       },
       "path": "wasm/smoke/smoke_elvish.md",
+      "language": "typescript",
+      "target": "wasm",
+      "session": "wasm",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_embedded_perl",
+        "language": "wasm"
+      },
+      "path": "wasm/smoke/smoke_embedded_perl.md",
       "language": "typescript",
       "target": "wasm",
       "session": "wasm",
@@ -98870,6 +100105,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_haskell_literate",
+        "language": "wasm"
+      },
+      "path": "wasm/smoke/smoke_haskell_literate.md",
+      "language": "typescript",
+      "target": "wasm",
+      "session": "wasm",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_haskell_persistent",
         "language": "wasm"
       },
@@ -99306,6 +100553,18 @@
         "language": "wasm"
       },
       "path": "wasm/smoke/smoke_kitty.md",
+      "language": "typescript",
+      "target": "wasm",
+      "session": "wasm",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_klog",
+        "language": "wasm"
+      },
+      "path": "wasm/smoke/smoke_klog.md",
       "language": "typescript",
       "target": "wasm",
       "session": "wasm",
@@ -99798,6 +101057,18 @@
         "language": "wasm"
       },
       "path": "wasm/smoke/smoke_nim.md",
+      "language": "typescript",
+      "target": "wasm",
+      "session": "wasm",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_nim_format_string",
+        "language": "wasm"
+      },
+      "path": "wasm/smoke/smoke_nim_format_string.md",
       "language": "typescript",
       "target": "wasm",
       "session": "wasm",
@@ -100554,6 +101825,18 @@
         "language": "wasm"
       },
       "path": "wasm/smoke/smoke_rescript.md",
+      "language": "typescript",
+      "target": "wasm",
+      "session": "wasm",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_rifleconf",
+        "language": "wasm"
+      },
+      "path": "wasm/smoke/smoke_rifleconf.md",
       "language": "typescript",
       "target": "wasm",
       "session": "wasm",
@@ -101346,6 +102629,18 @@
         "language": "wasm"
       },
       "path": "wasm/smoke/smoke_toml.md",
+      "language": "typescript",
+      "target": "wasm",
+      "session": "wasm",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_tql",
+        "language": "wasm"
+      },
+      "path": "wasm/smoke/smoke_tql.md",
       "language": "typescript",
       "target": "wasm",
       "session": "wasm",
@@ -104714,6 +106009,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_dunstrc",
+        "language": "zig"
+      },
+      "path": "zig/smoke/smoke_dunstrc.md",
+      "language": "zig",
+      "target": "zig",
+      "session": "zig",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_earthfile",
         "language": "zig"
       },
@@ -104850,6 +106157,18 @@
         "language": "zig"
       },
       "path": "zig/smoke/smoke_elvish.md",
+      "language": "zig",
+      "target": "zig",
+      "session": "zig",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_embedded_perl",
+        "language": "zig"
+      },
+      "path": "zig/smoke/smoke_embedded_perl.md",
       "language": "zig",
       "target": "zig",
       "session": "zig",
@@ -105506,6 +106825,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_haskell_literate",
+        "language": "zig"
+      },
+      "path": "zig/smoke/smoke_haskell_literate.md",
+      "language": "zig",
+      "target": "zig",
+      "session": "zig",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_haskell_persistent",
         "language": "zig"
       },
@@ -105942,6 +107273,18 @@
         "language": "zig"
       },
       "path": "zig/smoke/smoke_kitty.md",
+      "language": "zig",
+      "target": "zig",
+      "session": "zig",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_klog",
+        "language": "zig"
+      },
+      "path": "zig/smoke/smoke_klog.md",
       "language": "zig",
       "target": "zig",
       "session": "zig",
@@ -106434,6 +107777,18 @@
         "language": "zig"
       },
       "path": "zig/smoke/smoke_nim.md",
+      "language": "zig",
+      "target": "zig",
+      "session": "zig",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_nim_format_string",
+        "language": "zig"
+      },
+      "path": "zig/smoke/smoke_nim_format_string.md",
       "language": "zig",
       "target": "zig",
       "session": "zig",
@@ -107190,6 +108545,18 @@
         "language": "zig"
       },
       "path": "zig/smoke/smoke_rescript.md",
+      "language": "zig",
+      "target": "zig",
+      "session": "zig",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_rifleconf",
+        "language": "zig"
+      },
+      "path": "zig/smoke/smoke_rifleconf.md",
       "language": "zig",
       "target": "zig",
       "session": "zig",
@@ -107982,6 +109349,18 @@
         "language": "zig"
       },
       "path": "zig/smoke/smoke_toml.md",
+      "language": "zig",
+      "target": "zig",
+      "session": "zig",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_tql",
+        "language": "zig"
+      },
+      "path": "zig/smoke/smoke_tql.md",
       "language": "zig",
       "target": "zig",
       "session": "zig",
@@ -122059,6 +123438,66 @@
       "language": "zig"
     },
     {
+      "fixture_id": "smoke_dunstrc",
+      "language": "csharp"
+    },
+    {
+      "fixture_id": "smoke_dunstrc",
+      "language": "dart"
+    },
+    {
+      "fixture_id": "smoke_dunstrc",
+      "language": "elixir"
+    },
+    {
+      "fixture_id": "smoke_dunstrc",
+      "language": "ffi"
+    },
+    {
+      "fixture_id": "smoke_dunstrc",
+      "language": "go"
+    },
+    {
+      "fixture_id": "smoke_dunstrc",
+      "language": "java"
+    },
+    {
+      "fixture_id": "smoke_dunstrc",
+      "language": "kotlin_android"
+    },
+    {
+      "fixture_id": "smoke_dunstrc",
+      "language": "node"
+    },
+    {
+      "fixture_id": "smoke_dunstrc",
+      "language": "php"
+    },
+    {
+      "fixture_id": "smoke_dunstrc",
+      "language": "python"
+    },
+    {
+      "fixture_id": "smoke_dunstrc",
+      "language": "ruby"
+    },
+    {
+      "fixture_id": "smoke_dunstrc",
+      "language": "rust"
+    },
+    {
+      "fixture_id": "smoke_dunstrc",
+      "language": "swift"
+    },
+    {
+      "fixture_id": "smoke_dunstrc",
+      "language": "wasm"
+    },
+    {
+      "fixture_id": "smoke_dunstrc",
+      "language": "zig"
+    },
+    {
       "fixture_id": "smoke_earthfile",
       "language": "csharp"
     },
@@ -122776,6 +124215,66 @@
     },
     {
       "fixture_id": "smoke_elvish",
+      "language": "zig"
+    },
+    {
+      "fixture_id": "smoke_embedded_perl",
+      "language": "csharp"
+    },
+    {
+      "fixture_id": "smoke_embedded_perl",
+      "language": "dart"
+    },
+    {
+      "fixture_id": "smoke_embedded_perl",
+      "language": "elixir"
+    },
+    {
+      "fixture_id": "smoke_embedded_perl",
+      "language": "ffi"
+    },
+    {
+      "fixture_id": "smoke_embedded_perl",
+      "language": "go"
+    },
+    {
+      "fixture_id": "smoke_embedded_perl",
+      "language": "java"
+    },
+    {
+      "fixture_id": "smoke_embedded_perl",
+      "language": "kotlin_android"
+    },
+    {
+      "fixture_id": "smoke_embedded_perl",
+      "language": "node"
+    },
+    {
+      "fixture_id": "smoke_embedded_perl",
+      "language": "php"
+    },
+    {
+      "fixture_id": "smoke_embedded_perl",
+      "language": "python"
+    },
+    {
+      "fixture_id": "smoke_embedded_perl",
+      "language": "ruby"
+    },
+    {
+      "fixture_id": "smoke_embedded_perl",
+      "language": "rust"
+    },
+    {
+      "fixture_id": "smoke_embedded_perl",
+      "language": "swift"
+    },
+    {
+      "fixture_id": "smoke_embedded_perl",
+      "language": "wasm"
+    },
+    {
+      "fixture_id": "smoke_embedded_perl",
       "language": "zig"
     },
     {
@@ -126019,6 +127518,66 @@
       "language": "zig"
     },
     {
+      "fixture_id": "smoke_haskell_literate",
+      "language": "csharp"
+    },
+    {
+      "fixture_id": "smoke_haskell_literate",
+      "language": "dart"
+    },
+    {
+      "fixture_id": "smoke_haskell_literate",
+      "language": "elixir"
+    },
+    {
+      "fixture_id": "smoke_haskell_literate",
+      "language": "ffi"
+    },
+    {
+      "fixture_id": "smoke_haskell_literate",
+      "language": "go"
+    },
+    {
+      "fixture_id": "smoke_haskell_literate",
+      "language": "java"
+    },
+    {
+      "fixture_id": "smoke_haskell_literate",
+      "language": "kotlin_android"
+    },
+    {
+      "fixture_id": "smoke_haskell_literate",
+      "language": "node"
+    },
+    {
+      "fixture_id": "smoke_haskell_literate",
+      "language": "php"
+    },
+    {
+      "fixture_id": "smoke_haskell_literate",
+      "language": "python"
+    },
+    {
+      "fixture_id": "smoke_haskell_literate",
+      "language": "ruby"
+    },
+    {
+      "fixture_id": "smoke_haskell_literate",
+      "language": "rust"
+    },
+    {
+      "fixture_id": "smoke_haskell_literate",
+      "language": "swift"
+    },
+    {
+      "fixture_id": "smoke_haskell_literate",
+      "language": "wasm"
+    },
+    {
+      "fixture_id": "smoke_haskell_literate",
+      "language": "zig"
+    },
+    {
       "fixture_id": "smoke_haskell_persistent",
       "language": "csharp"
     },
@@ -128236,6 +129795,66 @@
     },
     {
       "fixture_id": "smoke_kitty",
+      "language": "zig"
+    },
+    {
+      "fixture_id": "smoke_klog",
+      "language": "csharp"
+    },
+    {
+      "fixture_id": "smoke_klog",
+      "language": "dart"
+    },
+    {
+      "fixture_id": "smoke_klog",
+      "language": "elixir"
+    },
+    {
+      "fixture_id": "smoke_klog",
+      "language": "ffi"
+    },
+    {
+      "fixture_id": "smoke_klog",
+      "language": "go"
+    },
+    {
+      "fixture_id": "smoke_klog",
+      "language": "java"
+    },
+    {
+      "fixture_id": "smoke_klog",
+      "language": "kotlin_android"
+    },
+    {
+      "fixture_id": "smoke_klog",
+      "language": "node"
+    },
+    {
+      "fixture_id": "smoke_klog",
+      "language": "php"
+    },
+    {
+      "fixture_id": "smoke_klog",
+      "language": "python"
+    },
+    {
+      "fixture_id": "smoke_klog",
+      "language": "ruby"
+    },
+    {
+      "fixture_id": "smoke_klog",
+      "language": "rust"
+    },
+    {
+      "fixture_id": "smoke_klog",
+      "language": "swift"
+    },
+    {
+      "fixture_id": "smoke_klog",
+      "language": "wasm"
+    },
+    {
+      "fixture_id": "smoke_klog",
       "language": "zig"
     },
     {
@@ -130696,6 +132315,66 @@
     },
     {
       "fixture_id": "smoke_nim",
+      "language": "zig"
+    },
+    {
+      "fixture_id": "smoke_nim_format_string",
+      "language": "csharp"
+    },
+    {
+      "fixture_id": "smoke_nim_format_string",
+      "language": "dart"
+    },
+    {
+      "fixture_id": "smoke_nim_format_string",
+      "language": "elixir"
+    },
+    {
+      "fixture_id": "smoke_nim_format_string",
+      "language": "ffi"
+    },
+    {
+      "fixture_id": "smoke_nim_format_string",
+      "language": "go"
+    },
+    {
+      "fixture_id": "smoke_nim_format_string",
+      "language": "java"
+    },
+    {
+      "fixture_id": "smoke_nim_format_string",
+      "language": "kotlin_android"
+    },
+    {
+      "fixture_id": "smoke_nim_format_string",
+      "language": "node"
+    },
+    {
+      "fixture_id": "smoke_nim_format_string",
+      "language": "php"
+    },
+    {
+      "fixture_id": "smoke_nim_format_string",
+      "language": "python"
+    },
+    {
+      "fixture_id": "smoke_nim_format_string",
+      "language": "ruby"
+    },
+    {
+      "fixture_id": "smoke_nim_format_string",
+      "language": "rust"
+    },
+    {
+      "fixture_id": "smoke_nim_format_string",
+      "language": "swift"
+    },
+    {
+      "fixture_id": "smoke_nim_format_string",
+      "language": "wasm"
+    },
+    {
+      "fixture_id": "smoke_nim_format_string",
       "language": "zig"
     },
     {
@@ -134476,6 +136155,66 @@
     },
     {
       "fixture_id": "smoke_rescript",
+      "language": "zig"
+    },
+    {
+      "fixture_id": "smoke_rifleconf",
+      "language": "csharp"
+    },
+    {
+      "fixture_id": "smoke_rifleconf",
+      "language": "dart"
+    },
+    {
+      "fixture_id": "smoke_rifleconf",
+      "language": "elixir"
+    },
+    {
+      "fixture_id": "smoke_rifleconf",
+      "language": "ffi"
+    },
+    {
+      "fixture_id": "smoke_rifleconf",
+      "language": "go"
+    },
+    {
+      "fixture_id": "smoke_rifleconf",
+      "language": "java"
+    },
+    {
+      "fixture_id": "smoke_rifleconf",
+      "language": "kotlin_android"
+    },
+    {
+      "fixture_id": "smoke_rifleconf",
+      "language": "node"
+    },
+    {
+      "fixture_id": "smoke_rifleconf",
+      "language": "php"
+    },
+    {
+      "fixture_id": "smoke_rifleconf",
+      "language": "python"
+    },
+    {
+      "fixture_id": "smoke_rifleconf",
+      "language": "ruby"
+    },
+    {
+      "fixture_id": "smoke_rifleconf",
+      "language": "rust"
+    },
+    {
+      "fixture_id": "smoke_rifleconf",
+      "language": "swift"
+    },
+    {
+      "fixture_id": "smoke_rifleconf",
+      "language": "wasm"
+    },
+    {
+      "fixture_id": "smoke_rifleconf",
       "language": "zig"
     },
     {
@@ -138436,6 +140175,66 @@
     },
     {
       "fixture_id": "smoke_toml",
+      "language": "zig"
+    },
+    {
+      "fixture_id": "smoke_tql",
+      "language": "csharp"
+    },
+    {
+      "fixture_id": "smoke_tql",
+      "language": "dart"
+    },
+    {
+      "fixture_id": "smoke_tql",
+      "language": "elixir"
+    },
+    {
+      "fixture_id": "smoke_tql",
+      "language": "ffi"
+    },
+    {
+      "fixture_id": "smoke_tql",
+      "language": "go"
+    },
+    {
+      "fixture_id": "smoke_tql",
+      "language": "java"
+    },
+    {
+      "fixture_id": "smoke_tql",
+      "language": "kotlin_android"
+    },
+    {
+      "fixture_id": "smoke_tql",
+      "language": "node"
+    },
+    {
+      "fixture_id": "smoke_tql",
+      "language": "php"
+    },
+    {
+      "fixture_id": "smoke_tql",
+      "language": "python"
+    },
+    {
+      "fixture_id": "smoke_tql",
+      "language": "ruby"
+    },
+    {
+      "fixture_id": "smoke_tql",
+      "language": "rust"
+    },
+    {
+      "fixture_id": "smoke_tql",
+      "language": "swift"
+    },
+    {
+      "fixture_id": "smoke_tql",
+      "language": "wasm"
+    },
+    {
+      "fixture_id": "smoke_tql",
       "language": "zig"
     },
     {
@@ -155161,6 +156960,66 @@
       "language": "zig"
     },
     {
+      "fixture_id": "smoke_dunstrc",
+      "language": "csharp"
+    },
+    {
+      "fixture_id": "smoke_dunstrc",
+      "language": "dart"
+    },
+    {
+      "fixture_id": "smoke_dunstrc",
+      "language": "elixir"
+    },
+    {
+      "fixture_id": "smoke_dunstrc",
+      "language": "ffi"
+    },
+    {
+      "fixture_id": "smoke_dunstrc",
+      "language": "go"
+    },
+    {
+      "fixture_id": "smoke_dunstrc",
+      "language": "java"
+    },
+    {
+      "fixture_id": "smoke_dunstrc",
+      "language": "kotlin_android"
+    },
+    {
+      "fixture_id": "smoke_dunstrc",
+      "language": "node"
+    },
+    {
+      "fixture_id": "smoke_dunstrc",
+      "language": "php"
+    },
+    {
+      "fixture_id": "smoke_dunstrc",
+      "language": "python"
+    },
+    {
+      "fixture_id": "smoke_dunstrc",
+      "language": "ruby"
+    },
+    {
+      "fixture_id": "smoke_dunstrc",
+      "language": "rust"
+    },
+    {
+      "fixture_id": "smoke_dunstrc",
+      "language": "swift"
+    },
+    {
+      "fixture_id": "smoke_dunstrc",
+      "language": "wasm"
+    },
+    {
+      "fixture_id": "smoke_dunstrc",
+      "language": "zig"
+    },
+    {
       "fixture_id": "smoke_earthfile",
       "language": "csharp"
     },
@@ -155878,6 +157737,66 @@
     },
     {
       "fixture_id": "smoke_elvish",
+      "language": "zig"
+    },
+    {
+      "fixture_id": "smoke_embedded_perl",
+      "language": "csharp"
+    },
+    {
+      "fixture_id": "smoke_embedded_perl",
+      "language": "dart"
+    },
+    {
+      "fixture_id": "smoke_embedded_perl",
+      "language": "elixir"
+    },
+    {
+      "fixture_id": "smoke_embedded_perl",
+      "language": "ffi"
+    },
+    {
+      "fixture_id": "smoke_embedded_perl",
+      "language": "go"
+    },
+    {
+      "fixture_id": "smoke_embedded_perl",
+      "language": "java"
+    },
+    {
+      "fixture_id": "smoke_embedded_perl",
+      "language": "kotlin_android"
+    },
+    {
+      "fixture_id": "smoke_embedded_perl",
+      "language": "node"
+    },
+    {
+      "fixture_id": "smoke_embedded_perl",
+      "language": "php"
+    },
+    {
+      "fixture_id": "smoke_embedded_perl",
+      "language": "python"
+    },
+    {
+      "fixture_id": "smoke_embedded_perl",
+      "language": "ruby"
+    },
+    {
+      "fixture_id": "smoke_embedded_perl",
+      "language": "rust"
+    },
+    {
+      "fixture_id": "smoke_embedded_perl",
+      "language": "swift"
+    },
+    {
+      "fixture_id": "smoke_embedded_perl",
+      "language": "wasm"
+    },
+    {
+      "fixture_id": "smoke_embedded_perl",
       "language": "zig"
     },
     {
@@ -159121,6 +161040,66 @@
       "language": "zig"
     },
     {
+      "fixture_id": "smoke_haskell_literate",
+      "language": "csharp"
+    },
+    {
+      "fixture_id": "smoke_haskell_literate",
+      "language": "dart"
+    },
+    {
+      "fixture_id": "smoke_haskell_literate",
+      "language": "elixir"
+    },
+    {
+      "fixture_id": "smoke_haskell_literate",
+      "language": "ffi"
+    },
+    {
+      "fixture_id": "smoke_haskell_literate",
+      "language": "go"
+    },
+    {
+      "fixture_id": "smoke_haskell_literate",
+      "language": "java"
+    },
+    {
+      "fixture_id": "smoke_haskell_literate",
+      "language": "kotlin_android"
+    },
+    {
+      "fixture_id": "smoke_haskell_literate",
+      "language": "node"
+    },
+    {
+      "fixture_id": "smoke_haskell_literate",
+      "language": "php"
+    },
+    {
+      "fixture_id": "smoke_haskell_literate",
+      "language": "python"
+    },
+    {
+      "fixture_id": "smoke_haskell_literate",
+      "language": "ruby"
+    },
+    {
+      "fixture_id": "smoke_haskell_literate",
+      "language": "rust"
+    },
+    {
+      "fixture_id": "smoke_haskell_literate",
+      "language": "swift"
+    },
+    {
+      "fixture_id": "smoke_haskell_literate",
+      "language": "wasm"
+    },
+    {
+      "fixture_id": "smoke_haskell_literate",
+      "language": "zig"
+    },
+    {
       "fixture_id": "smoke_haskell_persistent",
       "language": "csharp"
     },
@@ -161338,6 +163317,66 @@
     },
     {
       "fixture_id": "smoke_kitty",
+      "language": "zig"
+    },
+    {
+      "fixture_id": "smoke_klog",
+      "language": "csharp"
+    },
+    {
+      "fixture_id": "smoke_klog",
+      "language": "dart"
+    },
+    {
+      "fixture_id": "smoke_klog",
+      "language": "elixir"
+    },
+    {
+      "fixture_id": "smoke_klog",
+      "language": "ffi"
+    },
+    {
+      "fixture_id": "smoke_klog",
+      "language": "go"
+    },
+    {
+      "fixture_id": "smoke_klog",
+      "language": "java"
+    },
+    {
+      "fixture_id": "smoke_klog",
+      "language": "kotlin_android"
+    },
+    {
+      "fixture_id": "smoke_klog",
+      "language": "node"
+    },
+    {
+      "fixture_id": "smoke_klog",
+      "language": "php"
+    },
+    {
+      "fixture_id": "smoke_klog",
+      "language": "python"
+    },
+    {
+      "fixture_id": "smoke_klog",
+      "language": "ruby"
+    },
+    {
+      "fixture_id": "smoke_klog",
+      "language": "rust"
+    },
+    {
+      "fixture_id": "smoke_klog",
+      "language": "swift"
+    },
+    {
+      "fixture_id": "smoke_klog",
+      "language": "wasm"
+    },
+    {
+      "fixture_id": "smoke_klog",
       "language": "zig"
     },
     {
@@ -163798,6 +165837,66 @@
     },
     {
       "fixture_id": "smoke_nim",
+      "language": "zig"
+    },
+    {
+      "fixture_id": "smoke_nim_format_string",
+      "language": "csharp"
+    },
+    {
+      "fixture_id": "smoke_nim_format_string",
+      "language": "dart"
+    },
+    {
+      "fixture_id": "smoke_nim_format_string",
+      "language": "elixir"
+    },
+    {
+      "fixture_id": "smoke_nim_format_string",
+      "language": "ffi"
+    },
+    {
+      "fixture_id": "smoke_nim_format_string",
+      "language": "go"
+    },
+    {
+      "fixture_id": "smoke_nim_format_string",
+      "language": "java"
+    },
+    {
+      "fixture_id": "smoke_nim_format_string",
+      "language": "kotlin_android"
+    },
+    {
+      "fixture_id": "smoke_nim_format_string",
+      "language": "node"
+    },
+    {
+      "fixture_id": "smoke_nim_format_string",
+      "language": "php"
+    },
+    {
+      "fixture_id": "smoke_nim_format_string",
+      "language": "python"
+    },
+    {
+      "fixture_id": "smoke_nim_format_string",
+      "language": "ruby"
+    },
+    {
+      "fixture_id": "smoke_nim_format_string",
+      "language": "rust"
+    },
+    {
+      "fixture_id": "smoke_nim_format_string",
+      "language": "swift"
+    },
+    {
+      "fixture_id": "smoke_nim_format_string",
+      "language": "wasm"
+    },
+    {
+      "fixture_id": "smoke_nim_format_string",
       "language": "zig"
     },
     {
@@ -167578,6 +169677,66 @@
     },
     {
       "fixture_id": "smoke_rescript",
+      "language": "zig"
+    },
+    {
+      "fixture_id": "smoke_rifleconf",
+      "language": "csharp"
+    },
+    {
+      "fixture_id": "smoke_rifleconf",
+      "language": "dart"
+    },
+    {
+      "fixture_id": "smoke_rifleconf",
+      "language": "elixir"
+    },
+    {
+      "fixture_id": "smoke_rifleconf",
+      "language": "ffi"
+    },
+    {
+      "fixture_id": "smoke_rifleconf",
+      "language": "go"
+    },
+    {
+      "fixture_id": "smoke_rifleconf",
+      "language": "java"
+    },
+    {
+      "fixture_id": "smoke_rifleconf",
+      "language": "kotlin_android"
+    },
+    {
+      "fixture_id": "smoke_rifleconf",
+      "language": "node"
+    },
+    {
+      "fixture_id": "smoke_rifleconf",
+      "language": "php"
+    },
+    {
+      "fixture_id": "smoke_rifleconf",
+      "language": "python"
+    },
+    {
+      "fixture_id": "smoke_rifleconf",
+      "language": "ruby"
+    },
+    {
+      "fixture_id": "smoke_rifleconf",
+      "language": "rust"
+    },
+    {
+      "fixture_id": "smoke_rifleconf",
+      "language": "swift"
+    },
+    {
+      "fixture_id": "smoke_rifleconf",
+      "language": "wasm"
+    },
+    {
+      "fixture_id": "smoke_rifleconf",
       "language": "zig"
     },
     {
@@ -171538,6 +173697,66 @@
     },
     {
       "fixture_id": "smoke_toml",
+      "language": "zig"
+    },
+    {
+      "fixture_id": "smoke_tql",
+      "language": "csharp"
+    },
+    {
+      "fixture_id": "smoke_tql",
+      "language": "dart"
+    },
+    {
+      "fixture_id": "smoke_tql",
+      "language": "elixir"
+    },
+    {
+      "fixture_id": "smoke_tql",
+      "language": "ffi"
+    },
+    {
+      "fixture_id": "smoke_tql",
+      "language": "go"
+    },
+    {
+      "fixture_id": "smoke_tql",
+      "language": "java"
+    },
+    {
+      "fixture_id": "smoke_tql",
+      "language": "kotlin_android"
+    },
+    {
+      "fixture_id": "smoke_tql",
+      "language": "node"
+    },
+    {
+      "fixture_id": "smoke_tql",
+      "language": "php"
+    },
+    {
+      "fixture_id": "smoke_tql",
+      "language": "python"
+    },
+    {
+      "fixture_id": "smoke_tql",
+      "language": "ruby"
+    },
+    {
+      "fixture_id": "smoke_tql",
+      "language": "rust"
+    },
+    {
+      "fixture_id": "smoke_tql",
+      "language": "swift"
+    },
+    {
+      "fixture_id": "smoke_tql",
+      "language": "wasm"
+    },
+    {
+      "fixture_id": "smoke_tql",
       "language": "zig"
     },
     {

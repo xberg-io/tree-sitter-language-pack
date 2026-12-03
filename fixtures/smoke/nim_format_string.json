@@ -1,0 +1,24 @@
+{
+  "id": "smoke_nim_format_string",
+  "description": "Smoke test: load nim_format_string and parse a format string",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "Hello, {name}! You have {count:3d} new messages.\n",
+    "config": {
+      "language": "nim_format_string"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_nim_format_string",
+    "title": "Smoke test: load nim_format_string and parse a format string"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "smoke_tql",
+  "description": "Smoke test: load tql and parse a simple pipeline",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "// tql2\nlet $threshold = 5\nfrom {x: 1, y: 2}\nwhere x > $threshold\nselect x, y\n",
+    "config": {
+      "language": "tql"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_tql",
+    "title": "Smoke test: load tql and parse a simple pipeline"
+  }
+}

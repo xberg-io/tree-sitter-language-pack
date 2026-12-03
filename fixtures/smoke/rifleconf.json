@@ -1,0 +1,24 @@
+{
+  "id": "smoke_rifleconf",
+  "description": "Smoke test: load rifleconf and parse file-opening rules",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "# Use a text editor for source files.\next py, ext rs = $EDITOR -- \"$@\"\next pdf = zathura \"$@\"\nmime ^image/ = feh --scale-down \"$@\"\nelse = less \"$@\"\n",
+    "config": {
+      "language": "rifleconf"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_rifleconf",
+    "title": "Smoke test: load rifleconf and parse file-opening rules"
+  }
+}

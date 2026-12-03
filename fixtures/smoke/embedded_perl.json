@@ -1,0 +1,24 @@
+{
+  "id": "smoke_embedded_perl",
+  "description": "Smoke test: load embedded_perl and parse a Perl template",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "<html>\n<body>\n<% my $name = \"world\"; %>\n<p>Hello <%= $name %></p>\n</body>\n</html>\n",
+    "config": {
+      "language": "embedded_perl"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_embedded_perl",
+    "title": "Smoke test: load embedded_perl and parse a Perl template"
+  }
+}
