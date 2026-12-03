@@ -1,0 +1,24 @@
+{
+  "id": "smoke_passwd",
+  "description": "Smoke test: load passwd and parse simple account entries",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "root:x:0:0:root:/root:/bin/bash\ndaemon:x:1:1:daemon:/usr/sbin:/usr/sbin/nologin\n",
+    "config": {
+      "language": "passwd"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_passwd",
+    "title": "Smoke test: load passwd and parse simple account entries"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "smoke_gaptst",
+  "description": "Smoke test: load gaptst and parse a GAP test session",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "gap> 1 + 1;\n2\n\ngap> List([1, 2, 3], x -> x^2);\n[ 1, 4, 9 ]\n",
+    "config": {
+      "language": "gaptst"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_gaptst",
+    "title": "Smoke test: load gaptst and parse a GAP test session"
+  }
+}

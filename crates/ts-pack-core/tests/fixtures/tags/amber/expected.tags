@@ -1,0 +1,17 @@
+reference.module	std/text
+reference.module	std/path
+definition.constant	VERSION
+definition.variable	greeting
+definition.function	greet
+reference.type	Text
+reference.type	Text
+definition.function	word_count
+reference.type	Text
+reference.type	Num
+reference.call	split
+definition.function	main
+reference.type	Text
+reference.call	greet
+reference.call	word_count
+reference.call	basename
+reference.call	trim_right

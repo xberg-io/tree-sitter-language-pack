@@ -1,0 +1,24 @@
+{
+  "id": "smoke_jjtemplate",
+  "description": "Smoke test: load jjtemplate and parse a log template",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "name ++ \" <\" ++ email ++ \">\"",
+    "config": {
+      "language": "jjtemplate"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_jjtemplate",
+    "title": "Smoke test: load jjtemplate and parse a log template"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "smoke_ghostty",
+  "description": "Smoke test: load ghostty and parse terminal configuration",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "# Terminal appearance\nfont-family = \"JetBrains Mono\"\nfont-size = 13\nbackground = #1e1e2e\n",
+    "config": {
+      "language": "ghostty"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_ghostty",
+    "title": "Smoke test: load ghostty and parse terminal configuration"
+  }
+}

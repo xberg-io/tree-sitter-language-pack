@@ -161,6 +161,7 @@
     "c/smoke/smoke_aiken.md",
     "c/smoke/smoke_al.md",
     "c/smoke/smoke_alloy.md",
+    "c/smoke/smoke_amber.md",
     "c/smoke/smoke_angular.md",
     "c/smoke/smoke_apex.md",
     "c/smoke/smoke_applescript.md",
@@ -264,10 +265,12 @@
     "c/smoke/smoke_func.md",
     "c/smoke/smoke_fusion.md",
     "c/smoke/smoke_gap.md",
+    "c/smoke/smoke_gaptst.md",
     "c/smoke/smoke_gcode.md",
     "c/smoke/smoke_gdscript.md",
     "c/smoke/smoke_gdshader.md",
     "c/smoke/smoke_gherkin.md",
+    "c/smoke/smoke_ghostty.md",
     "c/smoke/smoke_git_config.md",
     "c/smoke/smoke_git_rebase.md",
     "c/smoke/smoke_gitattributes.md",
@@ -279,6 +282,7 @@
     "c/smoke/smoke_gn.md",
     "c/smoke/smoke_gnuplot.md",
     "c/smoke/smoke_go.md",
+    "c/smoke/smoke_goctl.md",
     "c/smoke/smoke_godot_resource.md",
     "c/smoke/smoke_gomod.md",
     "c/smoke/smoke_gosum.md",
@@ -318,6 +322,8 @@
     "c/smoke/smoke_javascript.md",
     "c/smoke/smoke_jinja2.md",
     "c/smoke/smoke_jjdescription.md",
+    "c/smoke/smoke_jjrevset.md",
+    "c/smoke/smoke_jjtemplate.md",
     "c/smoke/smoke_jq.md",
     "c/smoke/smoke_jsdoc.md",
     "c/smoke/smoke_json.md",
@@ -386,6 +392,7 @@
     "c/smoke/smoke_openscad.md",
     "c/smoke/smoke_org.md",
     "c/smoke/smoke_pascal.md",
+    "c/smoke/smoke_passwd.md",
     "c/smoke/smoke_pem.md",
     "c/smoke/smoke_penrose.md",
     "c/smoke/smoke_perl.md",
@@ -433,6 +440,7 @@
     "c/smoke/smoke_requirements.md",
     "c/smoke/smoke_rescript.md",
     "c/smoke/smoke_robot.md",
+    "c/smoke/smoke_robots_txt.md",
     "c/smoke/smoke_roc.md",
     "c/smoke/smoke_ron.md",
     "c/smoke/smoke_rshtml.md",
@@ -706,6 +714,7 @@
     "csharp/smoke/smoke_aiken.md",
     "csharp/smoke/smoke_al.md",
     "csharp/smoke/smoke_alloy.md",
+    "csharp/smoke/smoke_amber.md",
     "csharp/smoke/smoke_angular.md",
     "csharp/smoke/smoke_apex.md",
     "csharp/smoke/smoke_applescript.md",
@@ -809,10 +818,12 @@
     "csharp/smoke/smoke_func.md",
     "csharp/smoke/smoke_fusion.md",
     "csharp/smoke/smoke_gap.md",
+    "csharp/smoke/smoke_gaptst.md",
     "csharp/smoke/smoke_gcode.md",
     "csharp/smoke/smoke_gdscript.md",
     "csharp/smoke/smoke_gdshader.md",
     "csharp/smoke/smoke_gherkin.md",
+    "csharp/smoke/smoke_ghostty.md",
     "csharp/smoke/smoke_git_config.md",
     "csharp/smoke/smoke_git_rebase.md",
     "csharp/smoke/smoke_gitattributes.md",
@@ -824,6 +835,7 @@
     "csharp/smoke/smoke_gn.md",
     "csharp/smoke/smoke_gnuplot.md",
     "csharp/smoke/smoke_go.md",
+    "csharp/smoke/smoke_goctl.md",
     "csharp/smoke/smoke_godot_resource.md",
     "csharp/smoke/smoke_gomod.md",
     "csharp/smoke/smoke_gosum.md",
@@ -863,6 +875,8 @@
     "csharp/smoke/smoke_javascript.md",
     "csharp/smoke/smoke_jinja2.md",
     "csharp/smoke/smoke_jjdescription.md",
+    "csharp/smoke/smoke_jjrevset.md",
+    "csharp/smoke/smoke_jjtemplate.md",
     "csharp/smoke/smoke_jq.md",
     "csharp/smoke/smoke_jsdoc.md",
     "csharp/smoke/smoke_json.md",
@@ -931,6 +945,7 @@
     "csharp/smoke/smoke_openscad.md",
     "csharp/smoke/smoke_org.md",
     "csharp/smoke/smoke_pascal.md",
+    "csharp/smoke/smoke_passwd.md",
     "csharp/smoke/smoke_pem.md",
     "csharp/smoke/smoke_penrose.md",
     "csharp/smoke/smoke_perl.md",
@@ -978,6 +993,7 @@
     "csharp/smoke/smoke_requirements.md",
     "csharp/smoke/smoke_rescript.md",
     "csharp/smoke/smoke_robot.md",
+    "csharp/smoke/smoke_robots_txt.md",
     "csharp/smoke/smoke_roc.md",
     "csharp/smoke/smoke_ron.md",
     "csharp/smoke/smoke_rshtml.md",
@@ -1251,6 +1267,7 @@
     "dart/smoke/smoke_aiken.md",
     "dart/smoke/smoke_al.md",
     "dart/smoke/smoke_alloy.md",
+    "dart/smoke/smoke_amber.md",
     "dart/smoke/smoke_angular.md",
     "dart/smoke/smoke_apex.md",
     "dart/smoke/smoke_applescript.md",
@@ -1354,10 +1371,12 @@
     "dart/smoke/smoke_func.md",
     "dart/smoke/smoke_fusion.md",
     "dart/smoke/smoke_gap.md",
+    "dart/smoke/smoke_gaptst.md",
     "dart/smoke/smoke_gcode.md",
     "dart/smoke/smoke_gdscript.md",
     "dart/smoke/smoke_gdshader.md",
     "dart/smoke/smoke_gherkin.md",
+    "dart/smoke/smoke_ghostty.md",
     "dart/smoke/smoke_git_config.md",
     "dart/smoke/smoke_git_rebase.md",
     "dart/smoke/smoke_gitattributes.md",
@@ -1369,6 +1388,7 @@
     "dart/smoke/smoke_gn.md",
     "dart/smoke/smoke_gnuplot.md",
     "dart/smoke/smoke_go.md",
+    "dart/smoke/smoke_goctl.md",
     "dart/smoke/smoke_godot_resource.md",
     "dart/smoke/smoke_gomod.md",
     "dart/smoke/smoke_gosum.md",
@@ -1408,6 +1428,8 @@
     "dart/smoke/smoke_javascript.md",
     "dart/smoke/smoke_jinja2.md",
     "dart/smoke/smoke_jjdescription.md",
+    "dart/smoke/smoke_jjrevset.md",
+    "dart/smoke/smoke_jjtemplate.md",
     "dart/smoke/smoke_jq.md",
     "dart/smoke/smoke_jsdoc.md",
     "dart/smoke/smoke_json.md",
@@ -1476,6 +1498,7 @@
     "dart/smoke/smoke_openscad.md",
     "dart/smoke/smoke_org.md",
     "dart/smoke/smoke_pascal.md",
+    "dart/smoke/smoke_passwd.md",
     "dart/smoke/smoke_pem.md",
     "dart/smoke/smoke_penrose.md",
     "dart/smoke/smoke_perl.md",
@@ -1523,6 +1546,7 @@
     "dart/smoke/smoke_requirements.md",
     "dart/smoke/smoke_rescript.md",
     "dart/smoke/smoke_robot.md",
+    "dart/smoke/smoke_robots_txt.md",
     "dart/smoke/smoke_roc.md",
     "dart/smoke/smoke_ron.md",
     "dart/smoke/smoke_rshtml.md",
@@ -1796,6 +1820,7 @@
     "elixir/smoke/smoke_aiken.md",
     "elixir/smoke/smoke_al.md",
     "elixir/smoke/smoke_alloy.md",
+    "elixir/smoke/smoke_amber.md",
     "elixir/smoke/smoke_angular.md",
     "elixir/smoke/smoke_apex.md",
     "elixir/smoke/smoke_applescript.md",
@@ -1899,10 +1924,12 @@
     "elixir/smoke/smoke_func.md",
     "elixir/smoke/smoke_fusion.md",
     "elixir/smoke/smoke_gap.md",
+    "elixir/smoke/smoke_gaptst.md",
     "elixir/smoke/smoke_gcode.md",
     "elixir/smoke/smoke_gdscript.md",
     "elixir/smoke/smoke_gdshader.md",
     "elixir/smoke/smoke_gherkin.md",
+    "elixir/smoke/smoke_ghostty.md",
     "elixir/smoke/smoke_git_config.md",
     "elixir/smoke/smoke_git_rebase.md",
     "elixir/smoke/smoke_gitattributes.md",
@@ -1914,6 +1941,7 @@
     "elixir/smoke/smoke_gn.md",
     "elixir/smoke/smoke_gnuplot.md",
     "elixir/smoke/smoke_go.md",
+    "elixir/smoke/smoke_goctl.md",
     "elixir/smoke/smoke_godot_resource.md",
     "elixir/smoke/smoke_gomod.md",
     "elixir/smoke/smoke_gosum.md",
@@ -1953,6 +1981,8 @@
     "elixir/smoke/smoke_javascript.md",
     "elixir/smoke/smoke_jinja2.md",
     "elixir/smoke/smoke_jjdescription.md",
+    "elixir/smoke/smoke_jjrevset.md",
+    "elixir/smoke/smoke_jjtemplate.md",
     "elixir/smoke/smoke_jq.md",
     "elixir/smoke/smoke_jsdoc.md",
     "elixir/smoke/smoke_json.md",
@@ -2021,6 +2051,7 @@
     "elixir/smoke/smoke_openscad.md",
     "elixir/smoke/smoke_org.md",
     "elixir/smoke/smoke_pascal.md",
+    "elixir/smoke/smoke_passwd.md",
     "elixir/smoke/smoke_pem.md",
     "elixir/smoke/smoke_penrose.md",
     "elixir/smoke/smoke_perl.md",
@@ -2068,6 +2099,7 @@
     "elixir/smoke/smoke_requirements.md",
     "elixir/smoke/smoke_rescript.md",
     "elixir/smoke/smoke_robot.md",
+    "elixir/smoke/smoke_robots_txt.md",
     "elixir/smoke/smoke_roc.md",
     "elixir/smoke/smoke_ron.md",
     "elixir/smoke/smoke_rshtml.md",
@@ -2341,6 +2373,7 @@
     "go/smoke/smoke_aiken.md",
     "go/smoke/smoke_al.md",
     "go/smoke/smoke_alloy.md",
+    "go/smoke/smoke_amber.md",
     "go/smoke/smoke_angular.md",
     "go/smoke/smoke_apex.md",
     "go/smoke/smoke_applescript.md",
@@ -2444,10 +2477,12 @@
     "go/smoke/smoke_func.md",
     "go/smoke/smoke_fusion.md",
     "go/smoke/smoke_gap.md",
+    "go/smoke/smoke_gaptst.md",
     "go/smoke/smoke_gcode.md",
     "go/smoke/smoke_gdscript.md",
     "go/smoke/smoke_gdshader.md",
     "go/smoke/smoke_gherkin.md",
+    "go/smoke/smoke_ghostty.md",
     "go/smoke/smoke_git_config.md",
     "go/smoke/smoke_git_rebase.md",
     "go/smoke/smoke_gitattributes.md",
@@ -2459,6 +2494,7 @@
     "go/smoke/smoke_gn.md",
     "go/smoke/smoke_gnuplot.md",
     "go/smoke/smoke_go.md",
+    "go/smoke/smoke_goctl.md",
     "go/smoke/smoke_godot_resource.md",
     "go/smoke/smoke_gomod.md",
     "go/smoke/smoke_gosum.md",
@@ -2498,6 +2534,8 @@
     "go/smoke/smoke_javascript.md",
     "go/smoke/smoke_jinja2.md",
     "go/smoke/smoke_jjdescription.md",
+    "go/smoke/smoke_jjrevset.md",
+    "go/smoke/smoke_jjtemplate.md",
     "go/smoke/smoke_jq.md",
     "go/smoke/smoke_jsdoc.md",
     "go/smoke/smoke_json.md",
@@ -2566,6 +2604,7 @@
     "go/smoke/smoke_openscad.md",
     "go/smoke/smoke_org.md",
     "go/smoke/smoke_pascal.md",
+    "go/smoke/smoke_passwd.md",
     "go/smoke/smoke_pem.md",
     "go/smoke/smoke_penrose.md",
     "go/smoke/smoke_perl.md",
@@ -2613,6 +2652,7 @@
     "go/smoke/smoke_requirements.md",
     "go/smoke/smoke_rescript.md",
     "go/smoke/smoke_robot.md",
+    "go/smoke/smoke_robots_txt.md",
     "go/smoke/smoke_roc.md",
     "go/smoke/smoke_ron.md",
     "go/smoke/smoke_rshtml.md",
@@ -2886,6 +2926,7 @@
     "java/smoke/smoke_aiken.md",
     "java/smoke/smoke_al.md",
     "java/smoke/smoke_alloy.md",
+    "java/smoke/smoke_amber.md",
     "java/smoke/smoke_angular.md",
     "java/smoke/smoke_apex.md",
     "java/smoke/smoke_applescript.md",
@@ -2989,10 +3030,12 @@
     "java/smoke/smoke_func.md",
     "java/smoke/smoke_fusion.md",
     "java/smoke/smoke_gap.md",
+    "java/smoke/smoke_gaptst.md",
     "java/smoke/smoke_gcode.md",
     "java/smoke/smoke_gdscript.md",
     "java/smoke/smoke_gdshader.md",
     "java/smoke/smoke_gherkin.md",
+    "java/smoke/smoke_ghostty.md",
     "java/smoke/smoke_git_config.md",
     "java/smoke/smoke_git_rebase.md",
     "java/smoke/smoke_gitattributes.md",
@@ -3004,6 +3047,7 @@
     "java/smoke/smoke_gn.md",
     "java/smoke/smoke_gnuplot.md",
     "java/smoke/smoke_go.md",
+    "java/smoke/smoke_goctl.md",
     "java/smoke/smoke_godot_resource.md",
     "java/smoke/smoke_gomod.md",
     "java/smoke/smoke_gosum.md",
@@ -3043,6 +3087,8 @@
     "java/smoke/smoke_javascript.md",
     "java/smoke/smoke_jinja2.md",
     "java/smoke/smoke_jjdescription.md",
+    "java/smoke/smoke_jjrevset.md",
+    "java/smoke/smoke_jjtemplate.md",
     "java/smoke/smoke_jq.md",
     "java/smoke/smoke_jsdoc.md",
     "java/smoke/smoke_json.md",
@@ -3111,6 +3157,7 @@
     "java/smoke/smoke_openscad.md",
     "java/smoke/smoke_org.md",
     "java/smoke/smoke_pascal.md",
+    "java/smoke/smoke_passwd.md",
     "java/smoke/smoke_pem.md",
     "java/smoke/smoke_penrose.md",
     "java/smoke/smoke_perl.md",
@@ -3158,6 +3205,7 @@
     "java/smoke/smoke_requirements.md",
     "java/smoke/smoke_rescript.md",
     "java/smoke/smoke_robot.md",
+    "java/smoke/smoke_robots_txt.md",
     "java/smoke/smoke_roc.md",
     "java/smoke/smoke_ron.md",
     "java/smoke/smoke_rshtml.md",
@@ -3421,6 +3469,7 @@
     "kotlin-android/smoke/smoke_aiken.md",
     "kotlin-android/smoke/smoke_al.md",
     "kotlin-android/smoke/smoke_alloy.md",
+    "kotlin-android/smoke/smoke_amber.md",
     "kotlin-android/smoke/smoke_angular.md",
     "kotlin-android/smoke/smoke_apex.md",
     "kotlin-android/smoke/smoke_applescript.md",
@@ -3524,10 +3573,12 @@
     "kotlin-android/smoke/smoke_func.md",
     "kotlin-android/smoke/smoke_fusion.md",
     "kotlin-android/smoke/smoke_gap.md",
+    "kotlin-android/smoke/smoke_gaptst.md",
     "kotlin-android/smoke/smoke_gcode.md",
     "kotlin-android/smoke/smoke_gdscript.md",
     "kotlin-android/smoke/smoke_gdshader.md",
     "kotlin-android/smoke/smoke_gherkin.md",
+    "kotlin-android/smoke/smoke_ghostty.md",
     "kotlin-android/smoke/smoke_git_config.md",
     "kotlin-android/smoke/smoke_git_rebase.md",
     "kotlin-android/smoke/smoke_gitattributes.md",
@@ -3539,6 +3590,7 @@
     "kotlin-android/smoke/smoke_gn.md",
     "kotlin-android/smoke/smoke_gnuplot.md",
     "kotlin-android/smoke/smoke_go.md",
+    "kotlin-android/smoke/smoke_goctl.md",
     "kotlin-android/smoke/smoke_godot_resource.md",
     "kotlin-android/smoke/smoke_gomod.md",
     "kotlin-android/smoke/smoke_gosum.md",
@@ -3578,6 +3630,8 @@
     "kotlin-android/smoke/smoke_javascript.md",
     "kotlin-android/smoke/smoke_jinja2.md",
     "kotlin-android/smoke/smoke_jjdescription.md",
+    "kotlin-android/smoke/smoke_jjrevset.md",
+    "kotlin-android/smoke/smoke_jjtemplate.md",
     "kotlin-android/smoke/smoke_jq.md",
     "kotlin-android/smoke/smoke_jsdoc.md",
     "kotlin-android/smoke/smoke_json.md",
@@ -3646,6 +3700,7 @@
     "kotlin-android/smoke/smoke_openscad.md",
     "kotlin-android/smoke/smoke_org.md",
     "kotlin-android/smoke/smoke_pascal.md",
+    "kotlin-android/smoke/smoke_passwd.md",
     "kotlin-android/smoke/smoke_pem.md",
     "kotlin-android/smoke/smoke_penrose.md",
     "kotlin-android/smoke/smoke_perl.md",
@@ -3693,6 +3748,7 @@
     "kotlin-android/smoke/smoke_requirements.md",
     "kotlin-android/smoke/smoke_rescript.md",
     "kotlin-android/smoke/smoke_robot.md",
+    "kotlin-android/smoke/smoke_robots_txt.md",
     "kotlin-android/smoke/smoke_roc.md",
     "kotlin-android/smoke/smoke_ron.md",
     "kotlin-android/smoke/smoke_rshtml.md",
@@ -3966,6 +4022,7 @@
     "php/smoke/smoke_aiken.md",
     "php/smoke/smoke_al.md",
     "php/smoke/smoke_alloy.md",
+    "php/smoke/smoke_amber.md",
     "php/smoke/smoke_angular.md",
     "php/smoke/smoke_apex.md",
     "php/smoke/smoke_applescript.md",
@@ -4069,10 +4126,12 @@
     "php/smoke/smoke_func.md",
     "php/smoke/smoke_fusion.md",
     "php/smoke/smoke_gap.md",
+    "php/smoke/smoke_gaptst.md",
     "php/smoke/smoke_gcode.md",
     "php/smoke/smoke_gdscript.md",
     "php/smoke/smoke_gdshader.md",
     "php/smoke/smoke_gherkin.md",
+    "php/smoke/smoke_ghostty.md",
     "php/smoke/smoke_git_config.md",
     "php/smoke/smoke_git_rebase.md",
     "php/smoke/smoke_gitattributes.md",
@@ -4084,6 +4143,7 @@
     "php/smoke/smoke_gn.md",
     "php/smoke/smoke_gnuplot.md",
     "php/smoke/smoke_go.md",
+    "php/smoke/smoke_goctl.md",
     "php/smoke/smoke_godot_resource.md",
     "php/smoke/smoke_gomod.md",
     "php/smoke/smoke_gosum.md",
@@ -4123,6 +4183,8 @@
     "php/smoke/smoke_javascript.md",
     "php/smoke/smoke_jinja2.md",
     "php/smoke/smoke_jjdescription.md",
+    "php/smoke/smoke_jjrevset.md",
+    "php/smoke/smoke_jjtemplate.md",
     "php/smoke/smoke_jq.md",
     "php/smoke/smoke_jsdoc.md",
     "php/smoke/smoke_json.md",
@@ -4191,6 +4253,7 @@
     "php/smoke/smoke_openscad.md",
     "php/smoke/smoke_org.md",
     "php/smoke/smoke_pascal.md",
+    "php/smoke/smoke_passwd.md",
     "php/smoke/smoke_pem.md",
     "php/smoke/smoke_penrose.md",
     "php/smoke/smoke_perl.md",
@@ -4238,6 +4301,7 @@
     "php/smoke/smoke_requirements.md",
     "php/smoke/smoke_rescript.md",
     "php/smoke/smoke_robot.md",
+    "php/smoke/smoke_robots_txt.md",
     "php/smoke/smoke_roc.md",
     "php/smoke/smoke_ron.md",
     "php/smoke/smoke_rshtml.md",
@@ -4511,6 +4575,7 @@
     "python/smoke/smoke_aiken.md",
     "python/smoke/smoke_al.md",
     "python/smoke/smoke_alloy.md",
+    "python/smoke/smoke_amber.md",
     "python/smoke/smoke_angular.md",
     "python/smoke/smoke_apex.md",
     "python/smoke/smoke_applescript.md",
@@ -4614,10 +4679,12 @@
     "python/smoke/smoke_func.md",
     "python/smoke/smoke_fusion.md",
     "python/smoke/smoke_gap.md",
+    "python/smoke/smoke_gaptst.md",
     "python/smoke/smoke_gcode.md",
     "python/smoke/smoke_gdscript.md",
     "python/smoke/smoke_gdshader.md",
     "python/smoke/smoke_gherkin.md",
+    "python/smoke/smoke_ghostty.md",
     "python/smoke/smoke_git_config.md",
     "python/smoke/smoke_git_rebase.md",
     "python/smoke/smoke_gitattributes.md",
@@ -4629,6 +4696,7 @@
     "python/smoke/smoke_gn.md",
     "python/smoke/smoke_gnuplot.md",
     "python/smoke/smoke_go.md",
+    "python/smoke/smoke_goctl.md",
     "python/smoke/smoke_godot_resource.md",
     "python/smoke/smoke_gomod.md",
     "python/smoke/smoke_gosum.md",
@@ -4668,6 +4736,8 @@
     "python/smoke/smoke_javascript.md",
     "python/smoke/smoke_jinja2.md",
     "python/smoke/smoke_jjdescription.md",
+    "python/smoke/smoke_jjrevset.md",
+    "python/smoke/smoke_jjtemplate.md",
     "python/smoke/smoke_jq.md",
     "python/smoke/smoke_jsdoc.md",
     "python/smoke/smoke_json.md",
@@ -4736,6 +4806,7 @@
     "python/smoke/smoke_openscad.md",
     "python/smoke/smoke_org.md",
     "python/smoke/smoke_pascal.md",
+    "python/smoke/smoke_passwd.md",
     "python/smoke/smoke_pem.md",
     "python/smoke/smoke_penrose.md",
     "python/smoke/smoke_perl.md",
@@ -4783,6 +4854,7 @@
     "python/smoke/smoke_requirements.md",
     "python/smoke/smoke_rescript.md",
     "python/smoke/smoke_robot.md",
+    "python/smoke/smoke_robots_txt.md",
     "python/smoke/smoke_roc.md",
     "python/smoke/smoke_ron.md",
     "python/smoke/smoke_rshtml.md",
@@ -5056,6 +5128,7 @@
     "ruby/smoke/smoke_aiken.md",
     "ruby/smoke/smoke_al.md",
     "ruby/smoke/smoke_alloy.md",
+    "ruby/smoke/smoke_amber.md",
     "ruby/smoke/smoke_angular.md",
     "ruby/smoke/smoke_apex.md",
     "ruby/smoke/smoke_applescript.md",
@@ -5159,10 +5232,12 @@
     "ruby/smoke/smoke_func.md",
     "ruby/smoke/smoke_fusion.md",
     "ruby/smoke/smoke_gap.md",
+    "ruby/smoke/smoke_gaptst.md",
     "ruby/smoke/smoke_gcode.md",
     "ruby/smoke/smoke_gdscript.md",
     "ruby/smoke/smoke_gdshader.md",
     "ruby/smoke/smoke_gherkin.md",
+    "ruby/smoke/smoke_ghostty.md",
     "ruby/smoke/smoke_git_config.md",
     "ruby/smoke/smoke_git_rebase.md",
     "ruby/smoke/smoke_gitattributes.md",
@@ -5174,6 +5249,7 @@
     "ruby/smoke/smoke_gn.md",
     "ruby/smoke/smoke_gnuplot.md",
     "ruby/smoke/smoke_go.md",
+    "ruby/smoke/smoke_goctl.md",
     "ruby/smoke/smoke_godot_resource.md",
     "ruby/smoke/smoke_gomod.md",
     "ruby/smoke/smoke_gosum.md",
@@ -5213,6 +5289,8 @@
     "ruby/smoke/smoke_javascript.md",
     "ruby/smoke/smoke_jinja2.md",
     "ruby/smoke/smoke_jjdescription.md",
+    "ruby/smoke/smoke_jjrevset.md",
+    "ruby/smoke/smoke_jjtemplate.md",
     "ruby/smoke/smoke_jq.md",
     "ruby/smoke/smoke_jsdoc.md",
     "ruby/smoke/smoke_json.md",
@@ -5281,6 +5359,7 @@
     "ruby/smoke/smoke_openscad.md",
     "ruby/smoke/smoke_org.md",
     "ruby/smoke/smoke_pascal.md",
+    "ruby/smoke/smoke_passwd.md",
     "ruby/smoke/smoke_pem.md",
     "ruby/smoke/smoke_penrose.md",
     "ruby/smoke/smoke_perl.md",
@@ -5328,6 +5407,7 @@
     "ruby/smoke/smoke_requirements.md",
     "ruby/smoke/smoke_rescript.md",
     "ruby/smoke/smoke_robot.md",
+    "ruby/smoke/smoke_robots_txt.md",
     "ruby/smoke/smoke_roc.md",
     "ruby/smoke/smoke_ron.md",
     "ruby/smoke/smoke_rshtml.md",
@@ -5601,6 +5681,7 @@
     "rust/smoke/smoke_aiken.md",
     "rust/smoke/smoke_al.md",
     "rust/smoke/smoke_alloy.md",
+    "rust/smoke/smoke_amber.md",
     "rust/smoke/smoke_angular.md",
     "rust/smoke/smoke_apex.md",
     "rust/smoke/smoke_applescript.md",
@@ -5704,10 +5785,12 @@
     "rust/smoke/smoke_func.md",
     "rust/smoke/smoke_fusion.md",
     "rust/smoke/smoke_gap.md",
+    "rust/smoke/smoke_gaptst.md",
     "rust/smoke/smoke_gcode.md",
     "rust/smoke/smoke_gdscript.md",
     "rust/smoke/smoke_gdshader.md",
     "rust/smoke/smoke_gherkin.md",
+    "rust/smoke/smoke_ghostty.md",
     "rust/smoke/smoke_git_config.md",
     "rust/smoke/smoke_git_rebase.md",
     "rust/smoke/smoke_gitattributes.md",
@@ -5719,6 +5802,7 @@
     "rust/smoke/smoke_gn.md",
     "rust/smoke/smoke_gnuplot.md",
     "rust/smoke/smoke_go.md",
+    "rust/smoke/smoke_goctl.md",
     "rust/smoke/smoke_godot_resource.md",
     "rust/smoke/smoke_gomod.md",
     "rust/smoke/smoke_gosum.md",
@@ -5758,6 +5842,8 @@
     "rust/smoke/smoke_javascript.md",
     "rust/smoke/smoke_jinja2.md",
     "rust/smoke/smoke_jjdescription.md",
+    "rust/smoke/smoke_jjrevset.md",
+    "rust/smoke/smoke_jjtemplate.md",
     "rust/smoke/smoke_jq.md",
     "rust/smoke/smoke_jsdoc.md",
     "rust/smoke/smoke_json.md",
@@ -5826,6 +5912,7 @@
     "rust/smoke/smoke_openscad.md",
     "rust/smoke/smoke_org.md",
     "rust/smoke/smoke_pascal.md",
+    "rust/smoke/smoke_passwd.md",
     "rust/smoke/smoke_pem.md",
     "rust/smoke/smoke_penrose.md",
     "rust/smoke/smoke_perl.md",
@@ -5873,6 +5960,7 @@
     "rust/smoke/smoke_requirements.md",
     "rust/smoke/smoke_rescript.md",
     "rust/smoke/smoke_robot.md",
+    "rust/smoke/smoke_robots_txt.md",
     "rust/smoke/smoke_roc.md",
     "rust/smoke/smoke_ron.md",
     "rust/smoke/smoke_rshtml.md",
@@ -6146,6 +6234,7 @@
     "swift/smoke/smoke_aiken.md",
     "swift/smoke/smoke_al.md",
     "swift/smoke/smoke_alloy.md",
+    "swift/smoke/smoke_amber.md",
     "swift/smoke/smoke_angular.md",
     "swift/smoke/smoke_apex.md",
     "swift/smoke/smoke_applescript.md",
@@ -6249,10 +6338,12 @@
     "swift/smoke/smoke_func.md",
     "swift/smoke/smoke_fusion.md",
     "swift/smoke/smoke_gap.md",
+    "swift/smoke/smoke_gaptst.md",
     "swift/smoke/smoke_gcode.md",
     "swift/smoke/smoke_gdscript.md",
     "swift/smoke/smoke_gdshader.md",
     "swift/smoke/smoke_gherkin.md",
+    "swift/smoke/smoke_ghostty.md",
     "swift/smoke/smoke_git_config.md",
     "swift/smoke/smoke_git_rebase.md",
     "swift/smoke/smoke_gitattributes.md",
@@ -6264,6 +6355,7 @@
     "swift/smoke/smoke_gn.md",
     "swift/smoke/smoke_gnuplot.md",
     "swift/smoke/smoke_go.md",
+    "swift/smoke/smoke_goctl.md",
     "swift/smoke/smoke_godot_resource.md",
     "swift/smoke/smoke_gomod.md",
     "swift/smoke/smoke_gosum.md",
@@ -6303,6 +6395,8 @@
     "swift/smoke/smoke_javascript.md",
     "swift/smoke/smoke_jinja2.md",
     "swift/smoke/smoke_jjdescription.md",
+    "swift/smoke/smoke_jjrevset.md",
+    "swift/smoke/smoke_jjtemplate.md",
     "swift/smoke/smoke_jq.md",
     "swift/smoke/smoke_jsdoc.md",
     "swift/smoke/smoke_json.md",
@@ -6371,6 +6465,7 @@
     "swift/smoke/smoke_openscad.md",
     "swift/smoke/smoke_org.md",
     "swift/smoke/smoke_pascal.md",
+    "swift/smoke/smoke_passwd.md",
     "swift/smoke/smoke_pem.md",
     "swift/smoke/smoke_penrose.md",
     "swift/smoke/smoke_perl.md",
@@ -6418,6 +6513,7 @@
     "swift/smoke/smoke_requirements.md",
     "swift/smoke/smoke_rescript.md",
     "swift/smoke/smoke_robot.md",
+    "swift/smoke/smoke_robots_txt.md",
     "swift/smoke/smoke_roc.md",
     "swift/smoke/smoke_ron.md",
     "swift/smoke/smoke_rshtml.md",
@@ -6691,6 +6787,7 @@
     "typescript/smoke/smoke_aiken.md",
     "typescript/smoke/smoke_al.md",
     "typescript/smoke/smoke_alloy.md",
+    "typescript/smoke/smoke_amber.md",
     "typescript/smoke/smoke_angular.md",
     "typescript/smoke/smoke_apex.md",
     "typescript/smoke/smoke_applescript.md",
@@ -6794,10 +6891,12 @@
     "typescript/smoke/smoke_func.md",
     "typescript/smoke/smoke_fusion.md",
     "typescript/smoke/smoke_gap.md",
+    "typescript/smoke/smoke_gaptst.md",
     "typescript/smoke/smoke_gcode.md",
     "typescript/smoke/smoke_gdscript.md",
     "typescript/smoke/smoke_gdshader.md",
     "typescript/smoke/smoke_gherkin.md",
+    "typescript/smoke/smoke_ghostty.md",
     "typescript/smoke/smoke_git_config.md",
     "typescript/smoke/smoke_git_rebase.md",
     "typescript/smoke/smoke_gitattributes.md",
@@ -6809,6 +6908,7 @@
     "typescript/smoke/smoke_gn.md",
     "typescript/smoke/smoke_gnuplot.md",
     "typescript/smoke/smoke_go.md",
+    "typescript/smoke/smoke_goctl.md",
     "typescript/smoke/smoke_godot_resource.md",
     "typescript/smoke/smoke_gomod.md",
     "typescript/smoke/smoke_gosum.md",
@@ -6848,6 +6948,8 @@
     "typescript/smoke/smoke_javascript.md",
     "typescript/smoke/smoke_jinja2.md",
     "typescript/smoke/smoke_jjdescription.md",
+    "typescript/smoke/smoke_jjrevset.md",
+    "typescript/smoke/smoke_jjtemplate.md",
     "typescript/smoke/smoke_jq.md",
     "typescript/smoke/smoke_jsdoc.md",
     "typescript/smoke/smoke_json.md",
@@ -6916,6 +7018,7 @@
     "typescript/smoke/smoke_openscad.md",
     "typescript/smoke/smoke_org.md",
     "typescript/smoke/smoke_pascal.md",
+    "typescript/smoke/smoke_passwd.md",
     "typescript/smoke/smoke_pem.md",
     "typescript/smoke/smoke_penrose.md",
     "typescript/smoke/smoke_perl.md",
@@ -6963,6 +7066,7 @@
     "typescript/smoke/smoke_requirements.md",
     "typescript/smoke/smoke_rescript.md",
     "typescript/smoke/smoke_robot.md",
+    "typescript/smoke/smoke_robots_txt.md",
     "typescript/smoke/smoke_roc.md",
     "typescript/smoke/smoke_ron.md",
     "typescript/smoke/smoke_rshtml.md",
@@ -7226,6 +7330,7 @@
     "wasm/smoke/smoke_aiken.md",
     "wasm/smoke/smoke_al.md",
     "wasm/smoke/smoke_alloy.md",
+    "wasm/smoke/smoke_amber.md",
     "wasm/smoke/smoke_angular.md",
     "wasm/smoke/smoke_apex.md",
     "wasm/smoke/smoke_applescript.md",
@@ -7329,10 +7434,12 @@
     "wasm/smoke/smoke_func.md",
     "wasm/smoke/smoke_fusion.md",
     "wasm/smoke/smoke_gap.md",
+    "wasm/smoke/smoke_gaptst.md",
     "wasm/smoke/smoke_gcode.md",
     "wasm/smoke/smoke_gdscript.md",
     "wasm/smoke/smoke_gdshader.md",
     "wasm/smoke/smoke_gherkin.md",
+    "wasm/smoke/smoke_ghostty.md",
     "wasm/smoke/smoke_git_config.md",
     "wasm/smoke/smoke_git_rebase.md",
     "wasm/smoke/smoke_gitattributes.md",
@@ -7344,6 +7451,7 @@
     "wasm/smoke/smoke_gn.md",
     "wasm/smoke/smoke_gnuplot.md",
     "wasm/smoke/smoke_go.md",
+    "wasm/smoke/smoke_goctl.md",
     "wasm/smoke/smoke_godot_resource.md",
     "wasm/smoke/smoke_gomod.md",
     "wasm/smoke/smoke_gosum.md",
@@ -7383,6 +7491,8 @@
     "wasm/smoke/smoke_javascript.md",
     "wasm/smoke/smoke_jinja2.md",
     "wasm/smoke/smoke_jjdescription.md",
+    "wasm/smoke/smoke_jjrevset.md",
+    "wasm/smoke/smoke_jjtemplate.md",
     "wasm/smoke/smoke_jq.md",
     "wasm/smoke/smoke_jsdoc.md",
     "wasm/smoke/smoke_json.md",
@@ -7451,6 +7561,7 @@
     "wasm/smoke/smoke_openscad.md",
     "wasm/smoke/smoke_org.md",
     "wasm/smoke/smoke_pascal.md",
+    "wasm/smoke/smoke_passwd.md",
     "wasm/smoke/smoke_pem.md",
     "wasm/smoke/smoke_penrose.md",
     "wasm/smoke/smoke_perl.md",
@@ -7498,6 +7609,7 @@
     "wasm/smoke/smoke_requirements.md",
     "wasm/smoke/smoke_rescript.md",
     "wasm/smoke/smoke_robot.md",
+    "wasm/smoke/smoke_robots_txt.md",
     "wasm/smoke/smoke_roc.md",
     "wasm/smoke/smoke_ron.md",
     "wasm/smoke/smoke_rshtml.md",
@@ -7771,6 +7883,7 @@
     "zig/smoke/smoke_aiken.md",
     "zig/smoke/smoke_al.md",
     "zig/smoke/smoke_alloy.md",
+    "zig/smoke/smoke_amber.md",
     "zig/smoke/smoke_angular.md",
     "zig/smoke/smoke_apex.md",
     "zig/smoke/smoke_applescript.md",
@@ -7874,10 +7987,12 @@
     "zig/smoke/smoke_func.md",
     "zig/smoke/smoke_fusion.md",
     "zig/smoke/smoke_gap.md",
+    "zig/smoke/smoke_gaptst.md",
     "zig/smoke/smoke_gcode.md",
     "zig/smoke/smoke_gdscript.md",
     "zig/smoke/smoke_gdshader.md",
     "zig/smoke/smoke_gherkin.md",
+    "zig/smoke/smoke_ghostty.md",
     "zig/smoke/smoke_git_config.md",
     "zig/smoke/smoke_git_rebase.md",
     "zig/smoke/smoke_gitattributes.md",
@@ -7889,6 +8004,7 @@
     "zig/smoke/smoke_gn.md",
     "zig/smoke/smoke_gnuplot.md",
     "zig/smoke/smoke_go.md",
+    "zig/smoke/smoke_goctl.md",
     "zig/smoke/smoke_godot_resource.md",
     "zig/smoke/smoke_gomod.md",
     "zig/smoke/smoke_gosum.md",
@@ -7928,6 +8044,8 @@
     "zig/smoke/smoke_javascript.md",
     "zig/smoke/smoke_jinja2.md",
     "zig/smoke/smoke_jjdescription.md",
+    "zig/smoke/smoke_jjrevset.md",
+    "zig/smoke/smoke_jjtemplate.md",
     "zig/smoke/smoke_jq.md",
     "zig/smoke/smoke_jsdoc.md",
     "zig/smoke/smoke_json.md",
@@ -7996,6 +8114,7 @@
     "zig/smoke/smoke_openscad.md",
     "zig/smoke/smoke_org.md",
     "zig/smoke/smoke_pascal.md",
+    "zig/smoke/smoke_passwd.md",
     "zig/smoke/smoke_pem.md",
     "zig/smoke/smoke_penrose.md",
     "zig/smoke/smoke_perl.md",
@@ -8043,6 +8162,7 @@
     "zig/smoke/smoke_requirements.md",
     "zig/smoke/smoke_rescript.md",
     "zig/smoke/smoke_robot.md",
+    "zig/smoke/smoke_robots_txt.md",
     "zig/smoke/smoke_roc.md",
     "zig/smoke/smoke_ron.md",
     "zig/smoke/smoke_rshtml.md",
@@ -10080,6 +10200,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_amber",
+        "language": "ffi"
+      },
+      "path": "c/smoke/smoke_amber.md",
+      "language": "c",
+      "target": "ffi",
+      "session": "ffi",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_angular",
         "language": "ffi"
       },
@@ -11316,6 +11448,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_gaptst",
+        "language": "ffi"
+      },
+      "path": "c/smoke/smoke_gaptst.md",
+      "language": "c",
+      "target": "ffi",
+      "session": "ffi",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_gcode",
         "language": "ffi"
       },
@@ -11356,6 +11500,18 @@
         "language": "ffi"
       },
       "path": "c/smoke/smoke_gherkin.md",
+      "language": "c",
+      "target": "ffi",
+      "session": "ffi",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_ghostty",
+        "language": "ffi"
+      },
+      "path": "c/smoke/smoke_ghostty.md",
       "language": "c",
       "target": "ffi",
       "session": "ffi",
@@ -11488,6 +11644,18 @@
         "language": "ffi"
       },
       "path": "c/smoke/smoke_go.md",
+      "language": "c",
+      "target": "ffi",
+      "session": "ffi",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_goctl",
+        "language": "ffi"
+      },
+      "path": "c/smoke/smoke_goctl.md",
       "language": "c",
       "target": "ffi",
       "session": "ffi",
@@ -11956,6 +12124,30 @@
         "language": "ffi"
       },
       "path": "c/smoke/smoke_jjdescription.md",
+      "language": "c",
+      "target": "ffi",
+      "session": "ffi",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_jjrevset",
+        "language": "ffi"
+      },
+      "path": "c/smoke/smoke_jjrevset.md",
+      "language": "c",
+      "target": "ffi",
+      "session": "ffi",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_jjtemplate",
+        "language": "ffi"
+      },
+      "path": "c/smoke/smoke_jjtemplate.md",
       "language": "c",
       "target": "ffi",
       "session": "ffi",
@@ -12780,6 +12972,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_passwd",
+        "language": "ffi"
+      },
+      "path": "c/smoke/smoke_passwd.md",
+      "language": "c",
+      "target": "ffi",
+      "session": "ffi",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_pem",
         "language": "ffi"
       },
@@ -13336,6 +13540,18 @@
         "language": "ffi"
       },
       "path": "c/smoke/smoke_robot.md",
+      "language": "c",
+      "target": "ffi",
+      "session": "ffi",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_robots_txt",
+        "language": "ffi"
+      },
+      "path": "c/smoke/smoke_robots_txt.md",
       "language": "c",
       "target": "ffi",
       "session": "ffi",
@@ -16620,6 +16836,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_amber",
+        "language": "csharp"
+      },
+      "path": "csharp/smoke/smoke_amber.md",
+      "language": "csharp",
+      "target": "csharp",
+      "session": "csharp",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_angular",
         "language": "csharp"
       },
@@ -17856,6 +18084,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_gaptst",
+        "language": "csharp"
+      },
+      "path": "csharp/smoke/smoke_gaptst.md",
+      "language": "csharp",
+      "target": "csharp",
+      "session": "csharp",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_gcode",
         "language": "csharp"
       },
@@ -17896,6 +18136,18 @@
         "language": "csharp"
       },
       "path": "csharp/smoke/smoke_gherkin.md",
+      "language": "csharp",
+      "target": "csharp",
+      "session": "csharp",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_ghostty",
+        "language": "csharp"
+      },
+      "path": "csharp/smoke/smoke_ghostty.md",
       "language": "csharp",
       "target": "csharp",
       "session": "csharp",
@@ -18028,6 +18280,18 @@
         "language": "csharp"
       },
       "path": "csharp/smoke/smoke_go.md",
+      "language": "csharp",
+      "target": "csharp",
+      "session": "csharp",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_goctl",
+        "language": "csharp"
+      },
+      "path": "csharp/smoke/smoke_goctl.md",
       "language": "csharp",
       "target": "csharp",
       "session": "csharp",
@@ -18496,6 +18760,30 @@
         "language": "csharp"
       },
       "path": "csharp/smoke/smoke_jjdescription.md",
+      "language": "csharp",
+      "target": "csharp",
+      "session": "csharp",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_jjrevset",
+        "language": "csharp"
+      },
+      "path": "csharp/smoke/smoke_jjrevset.md",
+      "language": "csharp",
+      "target": "csharp",
+      "session": "csharp",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_jjtemplate",
+        "language": "csharp"
+      },
+      "path": "csharp/smoke/smoke_jjtemplate.md",
       "language": "csharp",
       "target": "csharp",
       "session": "csharp",
@@ -19320,6 +19608,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_passwd",
+        "language": "csharp"
+      },
+      "path": "csharp/smoke/smoke_passwd.md",
+      "language": "csharp",
+      "target": "csharp",
+      "session": "csharp",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_pem",
         "language": "csharp"
       },
@@ -19876,6 +20176,18 @@
         "language": "csharp"
       },
       "path": "csharp/smoke/smoke_robot.md",
+      "language": "csharp",
+      "target": "csharp",
+      "session": "csharp",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_robots_txt",
+        "language": "csharp"
+      },
+      "path": "csharp/smoke/smoke_robots_txt.md",
       "language": "csharp",
       "target": "csharp",
       "session": "csharp",
@@ -23160,6 +23472,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_amber",
+        "language": "dart"
+      },
+      "path": "dart/smoke/smoke_amber.md",
+      "language": "dart",
+      "target": "dart",
+      "session": "dart",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_angular",
         "language": "dart"
       },
@@ -24396,6 +24720,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_gaptst",
+        "language": "dart"
+      },
+      "path": "dart/smoke/smoke_gaptst.md",
+      "language": "dart",
+      "target": "dart",
+      "session": "dart",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_gcode",
         "language": "dart"
       },
@@ -24436,6 +24772,18 @@
         "language": "dart"
       },
       "path": "dart/smoke/smoke_gherkin.md",
+      "language": "dart",
+      "target": "dart",
+      "session": "dart",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_ghostty",
+        "language": "dart"
+      },
+      "path": "dart/smoke/smoke_ghostty.md",
       "language": "dart",
       "target": "dart",
       "session": "dart",
@@ -24568,6 +24916,18 @@
         "language": "dart"
       },
       "path": "dart/smoke/smoke_go.md",
+      "language": "dart",
+      "target": "dart",
+      "session": "dart",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_goctl",
+        "language": "dart"
+      },
+      "path": "dart/smoke/smoke_goctl.md",
       "language": "dart",
       "target": "dart",
       "session": "dart",
@@ -25036,6 +25396,30 @@
         "language": "dart"
       },
       "path": "dart/smoke/smoke_jjdescription.md",
+      "language": "dart",
+      "target": "dart",
+      "session": "dart",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_jjrevset",
+        "language": "dart"
+      },
+      "path": "dart/smoke/smoke_jjrevset.md",
+      "language": "dart",
+      "target": "dart",
+      "session": "dart",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_jjtemplate",
+        "language": "dart"
+      },
+      "path": "dart/smoke/smoke_jjtemplate.md",
       "language": "dart",
       "target": "dart",
       "session": "dart",
@@ -25860,6 +26244,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_passwd",
+        "language": "dart"
+      },
+      "path": "dart/smoke/smoke_passwd.md",
+      "language": "dart",
+      "target": "dart",
+      "session": "dart",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_pem",
         "language": "dart"
       },
@@ -26416,6 +26812,18 @@
         "language": "dart"
       },
       "path": "dart/smoke/smoke_robot.md",
+      "language": "dart",
+      "target": "dart",
+      "session": "dart",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_robots_txt",
+        "language": "dart"
+      },
+      "path": "dart/smoke/smoke_robots_txt.md",
       "language": "dart",
       "target": "dart",
       "session": "dart",
@@ -29700,6 +30108,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_amber",
+        "language": "elixir"
+      },
+      "path": "elixir/smoke/smoke_amber.md",
+      "language": "elixir",
+      "target": "elixir",
+      "session": "elixir",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_angular",
         "language": "elixir"
       },
@@ -30936,6 +31356,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_gaptst",
+        "language": "elixir"
+      },
+      "path": "elixir/smoke/smoke_gaptst.md",
+      "language": "elixir",
+      "target": "elixir",
+      "session": "elixir",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_gcode",
         "language": "elixir"
       },
@@ -30976,6 +31408,18 @@
         "language": "elixir"
       },
       "path": "elixir/smoke/smoke_gherkin.md",
+      "language": "elixir",
+      "target": "elixir",
+      "session": "elixir",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_ghostty",
+        "language": "elixir"
+      },
+      "path": "elixir/smoke/smoke_ghostty.md",
       "language": "elixir",
       "target": "elixir",
       "session": "elixir",
@@ -31108,6 +31552,18 @@
         "language": "elixir"
       },
       "path": "elixir/smoke/smoke_go.md",
+      "language": "elixir",
+      "target": "elixir",
+      "session": "elixir",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_goctl",
+        "language": "elixir"
+      },
+      "path": "elixir/smoke/smoke_goctl.md",
       "language": "elixir",
       "target": "elixir",
       "session": "elixir",
@@ -31576,6 +32032,30 @@
         "language": "elixir"
       },
       "path": "elixir/smoke/smoke_jjdescription.md",
+      "language": "elixir",
+      "target": "elixir",
+      "session": "elixir",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_jjrevset",
+        "language": "elixir"
+      },
+      "path": "elixir/smoke/smoke_jjrevset.md",
+      "language": "elixir",
+      "target": "elixir",
+      "session": "elixir",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_jjtemplate",
+        "language": "elixir"
+      },
+      "path": "elixir/smoke/smoke_jjtemplate.md",
       "language": "elixir",
       "target": "elixir",
       "session": "elixir",
@@ -32400,6 +32880,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_passwd",
+        "language": "elixir"
+      },
+      "path": "elixir/smoke/smoke_passwd.md",
+      "language": "elixir",
+      "target": "elixir",
+      "session": "elixir",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_pem",
         "language": "elixir"
       },
@@ -32956,6 +33448,18 @@
         "language": "elixir"
       },
       "path": "elixir/smoke/smoke_robot.md",
+      "language": "elixir",
+      "target": "elixir",
+      "session": "elixir",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_robots_txt",
+        "language": "elixir"
+      },
+      "path": "elixir/smoke/smoke_robots_txt.md",
       "language": "elixir",
       "target": "elixir",
       "session": "elixir",
@@ -36240,6 +36744,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_amber",
+        "language": "go"
+      },
+      "path": "go/smoke/smoke_amber.md",
+      "language": "go",
+      "target": "go",
+      "session": "go",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_angular",
         "language": "go"
       },
@@ -37476,6 +37992,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_gaptst",
+        "language": "go"
+      },
+      "path": "go/smoke/smoke_gaptst.md",
+      "language": "go",
+      "target": "go",
+      "session": "go",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_gcode",
         "language": "go"
       },
@@ -37516,6 +38044,18 @@
         "language": "go"
       },
       "path": "go/smoke/smoke_gherkin.md",
+      "language": "go",
+      "target": "go",
+      "session": "go",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_ghostty",
+        "language": "go"
+      },
+      "path": "go/smoke/smoke_ghostty.md",
       "language": "go",
       "target": "go",
       "session": "go",
@@ -37648,6 +38188,18 @@
         "language": "go"
       },
       "path": "go/smoke/smoke_go.md",
+      "language": "go",
+      "target": "go",
+      "session": "go",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_goctl",
+        "language": "go"
+      },
+      "path": "go/smoke/smoke_goctl.md",
       "language": "go",
       "target": "go",
       "session": "go",
@@ -38116,6 +38668,30 @@
         "language": "go"
       },
       "path": "go/smoke/smoke_jjdescription.md",
+      "language": "go",
+      "target": "go",
+      "session": "go",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_jjrevset",
+        "language": "go"
+      },
+      "path": "go/smoke/smoke_jjrevset.md",
+      "language": "go",
+      "target": "go",
+      "session": "go",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_jjtemplate",
+        "language": "go"
+      },
+      "path": "go/smoke/smoke_jjtemplate.md",
       "language": "go",
       "target": "go",
       "session": "go",
@@ -38940,6 +39516,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_passwd",
+        "language": "go"
+      },
+      "path": "go/smoke/smoke_passwd.md",
+      "language": "go",
+      "target": "go",
+      "session": "go",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_pem",
         "language": "go"
       },
@@ -39496,6 +40084,18 @@
         "language": "go"
       },
       "path": "go/smoke/smoke_robot.md",
+      "language": "go",
+      "target": "go",
+      "session": "go",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_robots_txt",
+        "language": "go"
+      },
+      "path": "go/smoke/smoke_robots_txt.md",
       "language": "go",
       "target": "go",
       "session": "go",
@@ -42780,6 +43380,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_amber",
+        "language": "java"
+      },
+      "path": "java/smoke/smoke_amber.md",
+      "language": "java",
+      "target": "java",
+      "session": "java",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_angular",
         "language": "java"
       },
@@ -44016,6 +44628,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_gaptst",
+        "language": "java"
+      },
+      "path": "java/smoke/smoke_gaptst.md",
+      "language": "java",
+      "target": "java",
+      "session": "java",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_gcode",
         "language": "java"
       },
@@ -44056,6 +44680,18 @@
         "language": "java"
       },
       "path": "java/smoke/smoke_gherkin.md",
+      "language": "java",
+      "target": "java",
+      "session": "java",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_ghostty",
+        "language": "java"
+      },
+      "path": "java/smoke/smoke_ghostty.md",
       "language": "java",
       "target": "java",
       "session": "java",
@@ -44188,6 +44824,18 @@
         "language": "java"
       },
       "path": "java/smoke/smoke_go.md",
+      "language": "java",
+      "target": "java",
+      "session": "java",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_goctl",
+        "language": "java"
+      },
+      "path": "java/smoke/smoke_goctl.md",
       "language": "java",
       "target": "java",
       "session": "java",
@@ -44656,6 +45304,30 @@
         "language": "java"
       },
       "path": "java/smoke/smoke_jjdescription.md",
+      "language": "java",
+      "target": "java",
+      "session": "java",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_jjrevset",
+        "language": "java"
+      },
+      "path": "java/smoke/smoke_jjrevset.md",
+      "language": "java",
+      "target": "java",
+      "session": "java",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_jjtemplate",
+        "language": "java"
+      },
+      "path": "java/smoke/smoke_jjtemplate.md",
       "language": "java",
       "target": "java",
       "session": "java",
@@ -45480,6 +46152,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_passwd",
+        "language": "java"
+      },
+      "path": "java/smoke/smoke_passwd.md",
+      "language": "java",
+      "target": "java",
+      "session": "java",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_pem",
         "language": "java"
       },
@@ -46036,6 +46720,18 @@
         "language": "java"
       },
       "path": "java/smoke/smoke_robot.md",
+      "language": "java",
+      "target": "java",
+      "session": "java",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_robots_txt",
+        "language": "java"
+      },
+      "path": "java/smoke/smoke_robots_txt.md",
       "language": "java",
       "target": "java",
       "session": "java",
@@ -49200,6 +49896,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_amber",
+        "language": "kotlin_android"
+      },
+      "path": "kotlin-android/smoke/smoke_amber.md",
+      "language": "kotlin",
+      "target": "kotlin_android",
+      "session": "kotlin_android",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_angular",
         "language": "kotlin_android"
       },
@@ -50436,6 +51144,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_gaptst",
+        "language": "kotlin_android"
+      },
+      "path": "kotlin-android/smoke/smoke_gaptst.md",
+      "language": "kotlin",
+      "target": "kotlin_android",
+      "session": "kotlin_android",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_gcode",
         "language": "kotlin_android"
       },
@@ -50476,6 +51196,18 @@
         "language": "kotlin_android"
       },
       "path": "kotlin-android/smoke/smoke_gherkin.md",
+      "language": "kotlin",
+      "target": "kotlin_android",
+      "session": "kotlin_android",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_ghostty",
+        "language": "kotlin_android"
+      },
+      "path": "kotlin-android/smoke/smoke_ghostty.md",
       "language": "kotlin",
       "target": "kotlin_android",
       "session": "kotlin_android",
@@ -50608,6 +51340,18 @@
         "language": "kotlin_android"
       },
       "path": "kotlin-android/smoke/smoke_go.md",
+      "language": "kotlin",
+      "target": "kotlin_android",
+      "session": "kotlin_android",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_goctl",
+        "language": "kotlin_android"
+      },
+      "path": "kotlin-android/smoke/smoke_goctl.md",
       "language": "kotlin",
       "target": "kotlin_android",
       "session": "kotlin_android",
@@ -51076,6 +51820,30 @@
         "language": "kotlin_android"
       },
       "path": "kotlin-android/smoke/smoke_jjdescription.md",
+      "language": "kotlin",
+      "target": "kotlin_android",
+      "session": "kotlin_android",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_jjrevset",
+        "language": "kotlin_android"
+      },
+      "path": "kotlin-android/smoke/smoke_jjrevset.md",
+      "language": "kotlin",
+      "target": "kotlin_android",
+      "session": "kotlin_android",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_jjtemplate",
+        "language": "kotlin_android"
+      },
+      "path": "kotlin-android/smoke/smoke_jjtemplate.md",
       "language": "kotlin",
       "target": "kotlin_android",
       "session": "kotlin_android",
@@ -51900,6 +52668,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_passwd",
+        "language": "kotlin_android"
+      },
+      "path": "kotlin-android/smoke/smoke_passwd.md",
+      "language": "kotlin",
+      "target": "kotlin_android",
+      "session": "kotlin_android",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_pem",
         "language": "kotlin_android"
       },
@@ -52456,6 +53236,18 @@
         "language": "kotlin_android"
       },
       "path": "kotlin-android/smoke/smoke_robot.md",
+      "language": "kotlin",
+      "target": "kotlin_android",
+      "session": "kotlin_android",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_robots_txt",
+        "language": "kotlin_android"
+      },
+      "path": "kotlin-android/smoke/smoke_robots_txt.md",
       "language": "kotlin",
       "target": "kotlin_android",
       "session": "kotlin_android",
@@ -55740,6 +56532,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_amber",
+        "language": "php"
+      },
+      "path": "php/smoke/smoke_amber.md",
+      "language": "php",
+      "target": "php",
+      "session": "php",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_angular",
         "language": "php"
       },
@@ -56976,6 +57780,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_gaptst",
+        "language": "php"
+      },
+      "path": "php/smoke/smoke_gaptst.md",
+      "language": "php",
+      "target": "php",
+      "session": "php",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_gcode",
         "language": "php"
       },
@@ -57016,6 +57832,18 @@
         "language": "php"
       },
       "path": "php/smoke/smoke_gherkin.md",
+      "language": "php",
+      "target": "php",
+      "session": "php",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_ghostty",
+        "language": "php"
+      },
+      "path": "php/smoke/smoke_ghostty.md",
       "language": "php",
       "target": "php",
       "session": "php",
@@ -57148,6 +57976,18 @@
         "language": "php"
       },
       "path": "php/smoke/smoke_go.md",
+      "language": "php",
+      "target": "php",
+      "session": "php",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_goctl",
+        "language": "php"
+      },
+      "path": "php/smoke/smoke_goctl.md",
       "language": "php",
       "target": "php",
       "session": "php",
@@ -57616,6 +58456,30 @@
         "language": "php"
       },
       "path": "php/smoke/smoke_jjdescription.md",
+      "language": "php",
+      "target": "php",
+      "session": "php",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_jjrevset",
+        "language": "php"
+      },
+      "path": "php/smoke/smoke_jjrevset.md",
+      "language": "php",
+      "target": "php",
+      "session": "php",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_jjtemplate",
+        "language": "php"
+      },
+      "path": "php/smoke/smoke_jjtemplate.md",
       "language": "php",
       "target": "php",
       "session": "php",
@@ -58440,6 +59304,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_passwd",
+        "language": "php"
+      },
+      "path": "php/smoke/smoke_passwd.md",
+      "language": "php",
+      "target": "php",
+      "session": "php",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_pem",
         "language": "php"
       },
@@ -58996,6 +59872,18 @@
         "language": "php"
       },
       "path": "php/smoke/smoke_robot.md",
+      "language": "php",
+      "target": "php",
+      "session": "php",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_robots_txt",
+        "language": "php"
+      },
+      "path": "php/smoke/smoke_robots_txt.md",
       "language": "php",
       "target": "php",
       "session": "php",
@@ -62280,6 +63168,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_amber",
+        "language": "python"
+      },
+      "path": "python/smoke/smoke_amber.md",
+      "language": "python",
+      "target": "python",
+      "session": "python",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_angular",
         "language": "python"
       },
@@ -63516,6 +64416,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_gaptst",
+        "language": "python"
+      },
+      "path": "python/smoke/smoke_gaptst.md",
+      "language": "python",
+      "target": "python",
+      "session": "python",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_gcode",
         "language": "python"
       },
@@ -63556,6 +64468,18 @@
         "language": "python"
       },
       "path": "python/smoke/smoke_gherkin.md",
+      "language": "python",
+      "target": "python",
+      "session": "python",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_ghostty",
+        "language": "python"
+      },
+      "path": "python/smoke/smoke_ghostty.md",
       "language": "python",
       "target": "python",
       "session": "python",
@@ -63688,6 +64612,18 @@
         "language": "python"
       },
       "path": "python/smoke/smoke_go.md",
+      "language": "python",
+      "target": "python",
+      "session": "python",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_goctl",
+        "language": "python"
+      },
+      "path": "python/smoke/smoke_goctl.md",
       "language": "python",
       "target": "python",
       "session": "python",
@@ -64156,6 +65092,30 @@
         "language": "python"
       },
       "path": "python/smoke/smoke_jjdescription.md",
+      "language": "python",
+      "target": "python",
+      "session": "python",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_jjrevset",
+        "language": "python"
+      },
+      "path": "python/smoke/smoke_jjrevset.md",
+      "language": "python",
+      "target": "python",
+      "session": "python",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_jjtemplate",
+        "language": "python"
+      },
+      "path": "python/smoke/smoke_jjtemplate.md",
       "language": "python",
       "target": "python",
       "session": "python",
@@ -64980,6 +65940,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_passwd",
+        "language": "python"
+      },
+      "path": "python/smoke/smoke_passwd.md",
+      "language": "python",
+      "target": "python",
+      "session": "python",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_pem",
         "language": "python"
       },
@@ -65536,6 +66508,18 @@
         "language": "python"
       },
       "path": "python/smoke/smoke_robot.md",
+      "language": "python",
+      "target": "python",
+      "session": "python",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_robots_txt",
+        "language": "python"
+      },
+      "path": "python/smoke/smoke_robots_txt.md",
       "language": "python",
       "target": "python",
       "session": "python",
@@ -68820,6 +69804,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_amber",
+        "language": "ruby"
+      },
+      "path": "ruby/smoke/smoke_amber.md",
+      "language": "ruby",
+      "target": "ruby",
+      "session": "ruby",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_angular",
         "language": "ruby"
       },
@@ -70056,6 +71052,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_gaptst",
+        "language": "ruby"
+      },
+      "path": "ruby/smoke/smoke_gaptst.md",
+      "language": "ruby",
+      "target": "ruby",
+      "session": "ruby",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_gcode",
         "language": "ruby"
       },
@@ -70096,6 +71104,18 @@
         "language": "ruby"
       },
       "path": "ruby/smoke/smoke_gherkin.md",
+      "language": "ruby",
+      "target": "ruby",
+      "session": "ruby",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_ghostty",
+        "language": "ruby"
+      },
+      "path": "ruby/smoke/smoke_ghostty.md",
       "language": "ruby",
       "target": "ruby",
       "session": "ruby",
@@ -70228,6 +71248,18 @@
         "language": "ruby"
       },
       "path": "ruby/smoke/smoke_go.md",
+      "language": "ruby",
+      "target": "ruby",
+      "session": "ruby",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_goctl",
+        "language": "ruby"
+      },
+      "path": "ruby/smoke/smoke_goctl.md",
       "language": "ruby",
       "target": "ruby",
       "session": "ruby",
@@ -70696,6 +71728,30 @@
         "language": "ruby"
       },
       "path": "ruby/smoke/smoke_jjdescription.md",
+      "language": "ruby",
+      "target": "ruby",
+      "session": "ruby",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_jjrevset",
+        "language": "ruby"
+      },
+      "path": "ruby/smoke/smoke_jjrevset.md",
+      "language": "ruby",
+      "target": "ruby",
+      "session": "ruby",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_jjtemplate",
+        "language": "ruby"
+      },
+      "path": "ruby/smoke/smoke_jjtemplate.md",
       "language": "ruby",
       "target": "ruby",
       "session": "ruby",
@@ -71520,6 +72576,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_passwd",
+        "language": "ruby"
+      },
+      "path": "ruby/smoke/smoke_passwd.md",
+      "language": "ruby",
+      "target": "ruby",
+      "session": "ruby",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_pem",
         "language": "ruby"
       },
@@ -72076,6 +73144,18 @@
         "language": "ruby"
       },
       "path": "ruby/smoke/smoke_robot.md",
+      "language": "ruby",
+      "target": "ruby",
+      "session": "ruby",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_robots_txt",
+        "language": "ruby"
+      },
+      "path": "ruby/smoke/smoke_robots_txt.md",
       "language": "ruby",
       "target": "ruby",
       "session": "ruby",
@@ -75572,6 +76652,20 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_amber",
+        "language": "rust"
+      },
+      "path": "rust/smoke/smoke_amber.md",
+      "language": "rust",
+      "target": "rust",
+      "session": "rust",
+      "requires": [
+        "crate:serde_json"
+      ],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_angular",
         "language": "rust"
       },
@@ -77014,6 +78108,20 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_gaptst",
+        "language": "rust"
+      },
+      "path": "rust/smoke/smoke_gaptst.md",
+      "language": "rust",
+      "target": "rust",
+      "session": "rust",
+      "requires": [
+        "crate:serde_json"
+      ],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_gcode",
         "language": "rust"
       },
@@ -77060,6 +78168,20 @@
         "language": "rust"
       },
       "path": "rust/smoke/smoke_gherkin.md",
+      "language": "rust",
+      "target": "rust",
+      "session": "rust",
+      "requires": [
+        "crate:serde_json"
+      ],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_ghostty",
+        "language": "rust"
+      },
+      "path": "rust/smoke/smoke_ghostty.md",
       "language": "rust",
       "target": "rust",
       "session": "rust",
@@ -77214,6 +78336,20 @@
         "language": "rust"
       },
       "path": "rust/smoke/smoke_go.md",
+      "language": "rust",
+      "target": "rust",
+      "session": "rust",
+      "requires": [
+        "crate:serde_json"
+      ],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_goctl",
+        "language": "rust"
+      },
+      "path": "rust/smoke/smoke_goctl.md",
       "language": "rust",
       "target": "rust",
       "session": "rust",
@@ -77760,6 +78896,34 @@
         "language": "rust"
       },
       "path": "rust/smoke/smoke_jjdescription.md",
+      "language": "rust",
+      "target": "rust",
+      "session": "rust",
+      "requires": [
+        "crate:serde_json"
+      ],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_jjrevset",
+        "language": "rust"
+      },
+      "path": "rust/smoke/smoke_jjrevset.md",
+      "language": "rust",
+      "target": "rust",
+      "session": "rust",
+      "requires": [
+        "crate:serde_json"
+      ],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_jjtemplate",
+        "language": "rust"
+      },
+      "path": "rust/smoke/smoke_jjtemplate.md",
       "language": "rust",
       "target": "rust",
       "session": "rust",
@@ -78722,6 +79886,20 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_passwd",
+        "language": "rust"
+      },
+      "path": "rust/smoke/smoke_passwd.md",
+      "language": "rust",
+      "target": "rust",
+      "session": "rust",
+      "requires": [
+        "crate:serde_json"
+      ],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_pem",
         "language": "rust"
       },
@@ -79370,6 +80548,20 @@
         "language": "rust"
       },
       "path": "rust/smoke/smoke_robot.md",
+      "language": "rust",
+      "target": "rust",
+      "session": "rust",
+      "requires": [
+        "crate:serde_json"
+      ],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_robots_txt",
+        "language": "rust"
+      },
+      "path": "rust/smoke/smoke_robots_txt.md",
       "language": "rust",
       "target": "rust",
       "session": "rust",
@@ -82882,6 +84074,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_amber",
+        "language": "swift"
+      },
+      "path": "swift/smoke/smoke_amber.md",
+      "language": "swift",
+      "target": "swift",
+      "session": "swift",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_angular",
         "language": "swift"
       },
@@ -84118,6 +85322,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_gaptst",
+        "language": "swift"
+      },
+      "path": "swift/smoke/smoke_gaptst.md",
+      "language": "swift",
+      "target": "swift",
+      "session": "swift",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_gcode",
         "language": "swift"
       },
@@ -84158,6 +85374,18 @@
         "language": "swift"
       },
       "path": "swift/smoke/smoke_gherkin.md",
+      "language": "swift",
+      "target": "swift",
+      "session": "swift",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_ghostty",
+        "language": "swift"
+      },
+      "path": "swift/smoke/smoke_ghostty.md",
       "language": "swift",
       "target": "swift",
       "session": "swift",
@@ -84290,6 +85518,18 @@
         "language": "swift"
       },
       "path": "swift/smoke/smoke_go.md",
+      "language": "swift",
+      "target": "swift",
+      "session": "swift",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_goctl",
+        "language": "swift"
+      },
+      "path": "swift/smoke/smoke_goctl.md",
       "language": "swift",
       "target": "swift",
       "session": "swift",
@@ -84758,6 +85998,30 @@
         "language": "swift"
       },
       "path": "swift/smoke/smoke_jjdescription.md",
+      "language": "swift",
+      "target": "swift",
+      "session": "swift",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_jjrevset",
+        "language": "swift"
+      },
+      "path": "swift/smoke/smoke_jjrevset.md",
+      "language": "swift",
+      "target": "swift",
+      "session": "swift",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_jjtemplate",
+        "language": "swift"
+      },
+      "path": "swift/smoke/smoke_jjtemplate.md",
       "language": "swift",
       "target": "swift",
       "session": "swift",
@@ -85582,6 +86846,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_passwd",
+        "language": "swift"
+      },
+      "path": "swift/smoke/smoke_passwd.md",
+      "language": "swift",
+      "target": "swift",
+      "session": "swift",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_pem",
         "language": "swift"
       },
@@ -86138,6 +87414,18 @@
         "language": "swift"
       },
       "path": "swift/smoke/smoke_robot.md",
+      "language": "swift",
+      "target": "swift",
+      "session": "swift",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_robots_txt",
+        "language": "swift"
+      },
+      "path": "swift/smoke/smoke_robots_txt.md",
       "language": "swift",
       "target": "swift",
       "session": "swift",
@@ -89422,6 +90710,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_amber",
+        "language": "node"
+      },
+      "path": "typescript/smoke/smoke_amber.md",
+      "language": "typescript",
+      "target": "node",
+      "session": "node",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_angular",
         "language": "node"
       },
@@ -90658,6 +91958,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_gaptst",
+        "language": "node"
+      },
+      "path": "typescript/smoke/smoke_gaptst.md",
+      "language": "typescript",
+      "target": "node",
+      "session": "node",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_gcode",
         "language": "node"
       },
@@ -90698,6 +92010,18 @@
         "language": "node"
       },
       "path": "typescript/smoke/smoke_gherkin.md",
+      "language": "typescript",
+      "target": "node",
+      "session": "node",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_ghostty",
+        "language": "node"
+      },
+      "path": "typescript/smoke/smoke_ghostty.md",
       "language": "typescript",
       "target": "node",
       "session": "node",
@@ -90830,6 +92154,18 @@
         "language": "node"
       },
       "path": "typescript/smoke/smoke_go.md",
+      "language": "typescript",
+      "target": "node",
+      "session": "node",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_goctl",
+        "language": "node"
+      },
+      "path": "typescript/smoke/smoke_goctl.md",
       "language": "typescript",
       "target": "node",
       "session": "node",
@@ -91298,6 +92634,30 @@
         "language": "node"
       },
       "path": "typescript/smoke/smoke_jjdescription.md",
+      "language": "typescript",
+      "target": "node",
+      "session": "node",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_jjrevset",
+        "language": "node"
+      },
+      "path": "typescript/smoke/smoke_jjrevset.md",
+      "language": "typescript",
+      "target": "node",
+      "session": "node",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_jjtemplate",
+        "language": "node"
+      },
+      "path": "typescript/smoke/smoke_jjtemplate.md",
       "language": "typescript",
       "target": "node",
       "session": "node",
@@ -92122,6 +93482,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_passwd",
+        "language": "node"
+      },
+      "path": "typescript/smoke/smoke_passwd.md",
+      "language": "typescript",
+      "target": "node",
+      "session": "node",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_pem",
         "language": "node"
       },
@@ -92678,6 +94050,18 @@
         "language": "node"
       },
       "path": "typescript/smoke/smoke_robot.md",
+      "language": "typescript",
+      "target": "node",
+      "session": "node",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_robots_txt",
+        "language": "node"
+      },
+      "path": "typescript/smoke/smoke_robots_txt.md",
       "language": "typescript",
       "target": "node",
       "session": "node",
@@ -95842,6 +97226,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_amber",
+        "language": "wasm"
+      },
+      "path": "wasm/smoke/smoke_amber.md",
+      "language": "typescript",
+      "target": "wasm",
+      "session": "wasm",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_angular",
         "language": "wasm"
       },
@@ -97078,6 +98474,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_gaptst",
+        "language": "wasm"
+      },
+      "path": "wasm/smoke/smoke_gaptst.md",
+      "language": "typescript",
+      "target": "wasm",
+      "session": "wasm",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_gcode",
         "language": "wasm"
       },
@@ -97118,6 +98526,18 @@
         "language": "wasm"
       },
       "path": "wasm/smoke/smoke_gherkin.md",
+      "language": "typescript",
+      "target": "wasm",
+      "session": "wasm",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_ghostty",
+        "language": "wasm"
+      },
+      "path": "wasm/smoke/smoke_ghostty.md",
       "language": "typescript",
       "target": "wasm",
       "session": "wasm",
@@ -97250,6 +98670,18 @@
         "language": "wasm"
       },
       "path": "wasm/smoke/smoke_go.md",
+      "language": "typescript",
+      "target": "wasm",
+      "session": "wasm",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_goctl",
+        "language": "wasm"
+      },
+      "path": "wasm/smoke/smoke_goctl.md",
       "language": "typescript",
       "target": "wasm",
       "session": "wasm",
@@ -97718,6 +99150,30 @@
         "language": "wasm"
       },
       "path": "wasm/smoke/smoke_jjdescription.md",
+      "language": "typescript",
+      "target": "wasm",
+      "session": "wasm",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_jjrevset",
+        "language": "wasm"
+      },
+      "path": "wasm/smoke/smoke_jjrevset.md",
+      "language": "typescript",
+      "target": "wasm",
+      "session": "wasm",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_jjtemplate",
+        "language": "wasm"
+      },
+      "path": "wasm/smoke/smoke_jjtemplate.md",
       "language": "typescript",
       "target": "wasm",
       "session": "wasm",
@@ -98542,6 +99998,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_passwd",
+        "language": "wasm"
+      },
+      "path": "wasm/smoke/smoke_passwd.md",
+      "language": "typescript",
+      "target": "wasm",
+      "session": "wasm",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_pem",
         "language": "wasm"
       },
@@ -99098,6 +100566,18 @@
         "language": "wasm"
       },
       "path": "wasm/smoke/smoke_robot.md",
+      "language": "typescript",
+      "target": "wasm",
+      "session": "wasm",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_robots_txt",
+        "language": "wasm"
+      },
+      "path": "wasm/smoke/smoke_robots_txt.md",
       "language": "typescript",
       "target": "wasm",
       "session": "wasm",
@@ -102382,6 +103862,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_amber",
+        "language": "zig"
+      },
+      "path": "zig/smoke/smoke_amber.md",
+      "language": "zig",
+      "target": "zig",
+      "session": "zig",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_angular",
         "language": "zig"
       },
@@ -103618,6 +105110,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_gaptst",
+        "language": "zig"
+      },
+      "path": "zig/smoke/smoke_gaptst.md",
+      "language": "zig",
+      "target": "zig",
+      "session": "zig",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_gcode",
         "language": "zig"
       },
@@ -103658,6 +105162,18 @@
         "language": "zig"
       },
       "path": "zig/smoke/smoke_gherkin.md",
+      "language": "zig",
+      "target": "zig",
+      "session": "zig",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_ghostty",
+        "language": "zig"
+      },
+      "path": "zig/smoke/smoke_ghostty.md",
       "language": "zig",
       "target": "zig",
       "session": "zig",
@@ -103790,6 +105306,18 @@
         "language": "zig"
       },
       "path": "zig/smoke/smoke_go.md",
+      "language": "zig",
+      "target": "zig",
+      "session": "zig",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_goctl",
+        "language": "zig"
+      },
+      "path": "zig/smoke/smoke_goctl.md",
       "language": "zig",
       "target": "zig",
       "session": "zig",
@@ -104258,6 +105786,30 @@
         "language": "zig"
       },
       "path": "zig/smoke/smoke_jjdescription.md",
+      "language": "zig",
+      "target": "zig",
+      "session": "zig",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_jjrevset",
+        "language": "zig"
+      },
+      "path": "zig/smoke/smoke_jjrevset.md",
+      "language": "zig",
+      "target": "zig",
+      "session": "zig",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_jjtemplate",
+        "language": "zig"
+      },
+      "path": "zig/smoke/smoke_jjtemplate.md",
       "language": "zig",
       "target": "zig",
       "session": "zig",
@@ -105082,6 +106634,18 @@
     },
     {
       "key": {
+        "fixture_id": "smoke_passwd",
+        "language": "zig"
+      },
+      "path": "zig/smoke/smoke_passwd.md",
+      "language": "zig",
+      "target": "zig",
+      "session": "zig",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "smoke_pem",
         "language": "zig"
       },
@@ -105638,6 +107202,18 @@
         "language": "zig"
       },
       "path": "zig/smoke/smoke_robot.md",
+      "language": "zig",
+      "target": "zig",
+      "session": "zig",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "smoke_robots_txt",
+        "language": "zig"
+      },
+      "path": "zig/smoke/smoke_robots_txt.md",
       "language": "zig",
       "target": "zig",
       "session": "zig",
@@ -116223,6 +117799,66 @@
       "language": "zig"
     },
     {
+      "fixture_id": "smoke_amber",
+      "language": "csharp"
+    },
+    {
+      "fixture_id": "smoke_amber",
+      "language": "dart"
+    },
+    {
+      "fixture_id": "smoke_amber",
+      "language": "elixir"
+    },
+    {
+      "fixture_id": "smoke_amber",
+      "language": "ffi"
+    },
+    {
+      "fixture_id": "smoke_amber",
+      "language": "go"
+    },
+    {
+      "fixture_id": "smoke_amber",
+      "language": "java"
+    },
+    {
+      "fixture_id": "smoke_amber",
+      "language": "kotlin_android"
+    },
+    {
+      "fixture_id": "smoke_amber",
+      "language": "node"
+    },
+    {
+      "fixture_id": "smoke_amber",
+      "language": "php"
+    },
+    {
+      "fixture_id": "smoke_amber",
+      "language": "python"
+    },
+    {
+      "fixture_id": "smoke_amber",
+      "language": "ruby"
+    },
+    {
+      "fixture_id": "smoke_amber",
+      "language": "rust"
+    },
+    {
+      "fixture_id": "smoke_amber",
+      "language": "swift"
+    },
+    {
+      "fixture_id": "smoke_amber",
+      "language": "wasm"
+    },
+    {
+      "fixture_id": "smoke_amber",
+      "language": "zig"
+    },
+    {
       "fixture_id": "smoke_angular",
       "language": "csharp"
     },
@@ -122403,6 +124039,66 @@
       "language": "zig"
     },
     {
+      "fixture_id": "smoke_gaptst",
+      "language": "csharp"
+    },
+    {
+      "fixture_id": "smoke_gaptst",
+      "language": "dart"
+    },
+    {
+      "fixture_id": "smoke_gaptst",
+      "language": "elixir"
+    },
+    {
+      "fixture_id": "smoke_gaptst",
+      "language": "ffi"
+    },
+    {
+      "fixture_id": "smoke_gaptst",
+      "language": "go"
+    },
+    {
+      "fixture_id": "smoke_gaptst",
+      "language": "java"
+    },
+    {
+      "fixture_id": "smoke_gaptst",
+      "language": "kotlin_android"
+    },
+    {
+      "fixture_id": "smoke_gaptst",
+      "language": "node"
+    },
+    {
+      "fixture_id": "smoke_gaptst",
+      "language": "php"
+    },
+    {
+      "fixture_id": "smoke_gaptst",
+      "language": "python"
+    },
+    {
+      "fixture_id": "smoke_gaptst",
+      "language": "ruby"
+    },
+    {
+      "fixture_id": "smoke_gaptst",
+      "language": "rust"
+    },
+    {
+      "fixture_id": "smoke_gaptst",
+      "language": "swift"
+    },
+    {
+      "fixture_id": "smoke_gaptst",
+      "language": "wasm"
+    },
+    {
+      "fixture_id": "smoke_gaptst",
+      "language": "zig"
+    },
+    {
       "fixture_id": "smoke_gcode",
       "language": "csharp"
     },
@@ -122643,6 +124339,66 @@
       "language": "zig"
     },
     {
+      "fixture_id": "smoke_ghostty",
+      "language": "csharp"
+    },
+    {
+      "fixture_id": "smoke_ghostty",
+      "language": "dart"
+    },
+    {
+      "fixture_id": "smoke_ghostty",
+      "language": "elixir"
+    },
+    {
+      "fixture_id": "smoke_ghostty",
+      "language": "ffi"
+    },
+    {
+      "fixture_id": "smoke_ghostty",
+      "language": "go"
+    },
+    {
+      "fixture_id": "smoke_ghostty",
+      "language": "java"
+    },
+    {
+      "fixture_id": "smoke_ghostty",
+      "language": "kotlin_android"
+    },
+    {
+      "fixture_id": "smoke_ghostty",
+      "language": "node"
+    },
+    {
+      "fixture_id": "smoke_ghostty",
+      "language": "php"
+    },
+    {
+      "fixture_id": "smoke_ghostty",
+      "language": "python"
+    },
+    {
+      "fixture_id": "smoke_ghostty",
+      "language": "ruby"
+    },
+    {
+      "fixture_id": "smoke_ghostty",
+      "language": "rust"
+    },
+    {
+      "fixture_id": "smoke_ghostty",
+      "language": "swift"
+    },
+    {
+      "fixture_id": "smoke_ghostty",
+      "language": "wasm"
+    },
+    {
+      "fixture_id": "smoke_ghostty",
+      "language": "zig"
+    },
+    {
       "fixture_id": "smoke_git_config",
       "language": "csharp"
     },
@@ -123300,6 +125056,66 @@
     },
     {
       "fixture_id": "smoke_go",
+      "language": "zig"
+    },
+    {
+      "fixture_id": "smoke_goctl",
+      "language": "csharp"
+    },
+    {
+      "fixture_id": "smoke_goctl",
+      "language": "dart"
+    },
+    {
+      "fixture_id": "smoke_goctl",
+      "language": "elixir"
+    },
+    {
+      "fixture_id": "smoke_goctl",
+      "language": "ffi"
+    },
+    {
+      "fixture_id": "smoke_goctl",
+      "language": "go"
+    },
+    {
+      "fixture_id": "smoke_goctl",
+      "language": "java"
+    },
+    {
+      "fixture_id": "smoke_goctl",
+      "language": "kotlin_android"
+    },
+    {
+      "fixture_id": "smoke_goctl",
+      "language": "node"
+    },
+    {
+      "fixture_id": "smoke_goctl",
+      "language": "php"
+    },
+    {
+      "fixture_id": "smoke_goctl",
+      "language": "python"
+    },
+    {
+      "fixture_id": "smoke_goctl",
+      "language": "ruby"
+    },
+    {
+      "fixture_id": "smoke_goctl",
+      "language": "rust"
+    },
+    {
+      "fixture_id": "smoke_goctl",
+      "language": "swift"
+    },
+    {
+      "fixture_id": "smoke_goctl",
+      "language": "wasm"
+    },
+    {
+      "fixture_id": "smoke_goctl",
       "language": "zig"
     },
     {
@@ -125640,6 +127456,126 @@
     },
     {
       "fixture_id": "smoke_jjdescription",
+      "language": "zig"
+    },
+    {
+      "fixture_id": "smoke_jjrevset",
+      "language": "csharp"
+    },
+    {
+      "fixture_id": "smoke_jjrevset",
+      "language": "dart"
+    },
+    {
+      "fixture_id": "smoke_jjrevset",
+      "language": "elixir"
+    },
+    {
+      "fixture_id": "smoke_jjrevset",
+      "language": "ffi"
+    },
+    {
+      "fixture_id": "smoke_jjrevset",
+      "language": "go"
+    },
+    {
+      "fixture_id": "smoke_jjrevset",
+      "language": "java"
+    },
+    {
+      "fixture_id": "smoke_jjrevset",
+      "language": "kotlin_android"
+    },
+    {
+      "fixture_id": "smoke_jjrevset",
+      "language": "node"
+    },
+    {
+      "fixture_id": "smoke_jjrevset",
+      "language": "php"
+    },
+    {
+      "fixture_id": "smoke_jjrevset",
+      "language": "python"
+    },
+    {
+      "fixture_id": "smoke_jjrevset",
+      "language": "ruby"
+    },
+    {
+      "fixture_id": "smoke_jjrevset",
+      "language": "rust"
+    },
+    {
+      "fixture_id": "smoke_jjrevset",
+      "language": "swift"
+    },
+    {
+      "fixture_id": "smoke_jjrevset",
+      "language": "wasm"
+    },
+    {
+      "fixture_id": "smoke_jjrevset",
+      "language": "zig"
+    },
+    {
+      "fixture_id": "smoke_jjtemplate",
+      "language": "csharp"
+    },
+    {
+      "fixture_id": "smoke_jjtemplate",
+      "language": "dart"
+    },
+    {
+      "fixture_id": "smoke_jjtemplate",
+      "language": "elixir"
+    },
+    {
+      "fixture_id": "smoke_jjtemplate",
+      "language": "ffi"
+    },
+    {
+      "fixture_id": "smoke_jjtemplate",
+      "language": "go"
+    },
+    {
+      "fixture_id": "smoke_jjtemplate",
+      "language": "java"
+    },
+    {
+      "fixture_id": "smoke_jjtemplate",
+      "language": "kotlin_android"
+    },
+    {
+      "fixture_id": "smoke_jjtemplate",
+      "language": "node"
+    },
+    {
+      "fixture_id": "smoke_jjtemplate",
+      "language": "php"
+    },
+    {
+      "fixture_id": "smoke_jjtemplate",
+      "language": "python"
+    },
+    {
+      "fixture_id": "smoke_jjtemplate",
+      "language": "ruby"
+    },
+    {
+      "fixture_id": "smoke_jjtemplate",
+      "language": "rust"
+    },
+    {
+      "fixture_id": "smoke_jjtemplate",
+      "language": "swift"
+    },
+    {
+      "fixture_id": "smoke_jjtemplate",
+      "language": "wasm"
+    },
+    {
+      "fixture_id": "smoke_jjtemplate",
       "language": "zig"
     },
     {
@@ -129723,6 +131659,66 @@
       "language": "zig"
     },
     {
+      "fixture_id": "smoke_passwd",
+      "language": "csharp"
+    },
+    {
+      "fixture_id": "smoke_passwd",
+      "language": "dart"
+    },
+    {
+      "fixture_id": "smoke_passwd",
+      "language": "elixir"
+    },
+    {
+      "fixture_id": "smoke_passwd",
+      "language": "ffi"
+    },
+    {
+      "fixture_id": "smoke_passwd",
+      "language": "go"
+    },
+    {
+      "fixture_id": "smoke_passwd",
+      "language": "java"
+    },
+    {
+      "fixture_id": "smoke_passwd",
+      "language": "kotlin_android"
+    },
+    {
+      "fixture_id": "smoke_passwd",
+      "language": "node"
+    },
+    {
+      "fixture_id": "smoke_passwd",
+      "language": "php"
+    },
+    {
+      "fixture_id": "smoke_passwd",
+      "language": "python"
+    },
+    {
+      "fixture_id": "smoke_passwd",
+      "language": "ruby"
+    },
+    {
+      "fixture_id": "smoke_passwd",
+      "language": "rust"
+    },
+    {
+      "fixture_id": "smoke_passwd",
+      "language": "swift"
+    },
+    {
+      "fixture_id": "smoke_passwd",
+      "language": "wasm"
+    },
+    {
+      "fixture_id": "smoke_passwd",
+      "language": "zig"
+    },
+    {
       "fixture_id": "smoke_pem",
       "language": "csharp"
     },
@@ -132540,6 +134536,66 @@
     },
     {
       "fixture_id": "smoke_robot",
+      "language": "zig"
+    },
+    {
+      "fixture_id": "smoke_robots_txt",
+      "language": "csharp"
+    },
+    {
+      "fixture_id": "smoke_robots_txt",
+      "language": "dart"
+    },
+    {
+      "fixture_id": "smoke_robots_txt",
+      "language": "elixir"
+    },
+    {
+      "fixture_id": "smoke_robots_txt",
+      "language": "ffi"
+    },
+    {
+      "fixture_id": "smoke_robots_txt",
+      "language": "go"
+    },
+    {
+      "fixture_id": "smoke_robots_txt",
+      "language": "java"
+    },
+    {
+      "fixture_id": "smoke_robots_txt",
+      "language": "kotlin_android"
+    },
+    {
+      "fixture_id": "smoke_robots_txt",
+      "language": "node"
+    },
+    {
+      "fixture_id": "smoke_robots_txt",
+      "language": "php"
+    },
+    {
+      "fixture_id": "smoke_robots_txt",
+      "language": "python"
+    },
+    {
+      "fixture_id": "smoke_robots_txt",
+      "language": "ruby"
+    },
+    {
+      "fixture_id": "smoke_robots_txt",
+      "language": "rust"
+    },
+    {
+      "fixture_id": "smoke_robots_txt",
+      "language": "swift"
+    },
+    {
+      "fixture_id": "smoke_robots_txt",
+      "language": "wasm"
+    },
+    {
+      "fixture_id": "smoke_robots_txt",
       "language": "zig"
     },
     {
@@ -148845,6 +150901,66 @@
       "language": "zig"
     },
     {
+      "fixture_id": "smoke_amber",
+      "language": "csharp"
+    },
+    {
+      "fixture_id": "smoke_amber",
+      "language": "dart"
+    },
+    {
+      "fixture_id": "smoke_amber",
+      "language": "elixir"
+    },
+    {
+      "fixture_id": "smoke_amber",
+      "language": "ffi"
+    },
+    {
+      "fixture_id": "smoke_amber",
+      "language": "go"
+    },
+    {
+      "fixture_id": "smoke_amber",
+      "language": "java"
+    },
+    {
+      "fixture_id": "smoke_amber",
+      "language": "kotlin_android"
+    },
+    {
+      "fixture_id": "smoke_amber",
+      "language": "node"
+    },
+    {
+      "fixture_id": "smoke_amber",
+      "language": "php"
+    },
+    {
+      "fixture_id": "smoke_amber",
+      "language": "python"
+    },
+    {
+      "fixture_id": "smoke_amber",
+      "language": "ruby"
+    },
+    {
+      "fixture_id": "smoke_amber",
+      "language": "rust"
+    },
+    {
+      "fixture_id": "smoke_amber",
+      "language": "swift"
+    },
+    {
+      "fixture_id": "smoke_amber",
+      "language": "wasm"
+    },
+    {
+      "fixture_id": "smoke_amber",
+      "language": "zig"
+    },
+    {
       "fixture_id": "smoke_angular",
       "language": "csharp"
     },
@@ -155025,6 +157141,66 @@
       "language": "zig"
     },
     {
+      "fixture_id": "smoke_gaptst",
+      "language": "csharp"
+    },
+    {
+      "fixture_id": "smoke_gaptst",
+      "language": "dart"
+    },
+    {
+      "fixture_id": "smoke_gaptst",
+      "language": "elixir"
+    },
+    {
+      "fixture_id": "smoke_gaptst",
+      "language": "ffi"
+    },
+    {
+      "fixture_id": "smoke_gaptst",
+      "language": "go"
+    },
+    {
+      "fixture_id": "smoke_gaptst",
+      "language": "java"
+    },
+    {
+      "fixture_id": "smoke_gaptst",
+      "language": "kotlin_android"
+    },
+    {
+      "fixture_id": "smoke_gaptst",
+      "language": "node"
+    },
+    {
+      "fixture_id": "smoke_gaptst",
+      "language": "php"
+    },
+    {
+      "fixture_id": "smoke_gaptst",
+      "language": "python"
+    },
+    {
+      "fixture_id": "smoke_gaptst",
+      "language": "ruby"
+    },
+    {
+      "fixture_id": "smoke_gaptst",
+      "language": "rust"
+    },
+    {
+      "fixture_id": "smoke_gaptst",
+      "language": "swift"
+    },
+    {
+      "fixture_id": "smoke_gaptst",
+      "language": "wasm"
+    },
+    {
+      "fixture_id": "smoke_gaptst",
+      "language": "zig"
+    },
+    {
       "fixture_id": "smoke_gcode",
       "language": "csharp"
     },
@@ -155265,6 +157441,66 @@
       "language": "zig"
     },
     {
+      "fixture_id": "smoke_ghostty",
+      "language": "csharp"
+    },
+    {
+      "fixture_id": "smoke_ghostty",
+      "language": "dart"
+    },
+    {
+      "fixture_id": "smoke_ghostty",
+      "language": "elixir"
+    },
+    {
+      "fixture_id": "smoke_ghostty",
+      "language": "ffi"
+    },
+    {
+      "fixture_id": "smoke_ghostty",
+      "language": "go"
+    },
+    {
+      "fixture_id": "smoke_ghostty",
+      "language": "java"
+    },
+    {
+      "fixture_id": "smoke_ghostty",
+      "language": "kotlin_android"
+    },
+    {
+      "fixture_id": "smoke_ghostty",
+      "language": "node"
+    },
+    {
+      "fixture_id": "smoke_ghostty",
+      "language": "php"
+    },
+    {
+      "fixture_id": "smoke_ghostty",
+      "language": "python"
+    },
+    {
+      "fixture_id": "smoke_ghostty",
+      "language": "ruby"
+    },
+    {
+      "fixture_id": "smoke_ghostty",
+      "language": "rust"
+    },
+    {
+      "fixture_id": "smoke_ghostty",
+      "language": "swift"
+    },
+    {
+      "fixture_id": "smoke_ghostty",
+      "language": "wasm"
+    },
+    {
+      "fixture_id": "smoke_ghostty",
+      "language": "zig"
+    },
+    {
       "fixture_id": "smoke_git_config",
       "language": "csharp"
     },
@@ -155922,6 +158158,66 @@
     },
     {
       "fixture_id": "smoke_go",
+      "language": "zig"
+    },
+    {
+      "fixture_id": "smoke_goctl",
+      "language": "csharp"
+    },
+    {
+      "fixture_id": "smoke_goctl",
+      "language": "dart"
+    },
+    {
+      "fixture_id": "smoke_goctl",
+      "language": "elixir"
+    },
+    {
+      "fixture_id": "smoke_goctl",
+      "language": "ffi"
+    },
+    {
+      "fixture_id": "smoke_goctl",
+      "language": "go"
+    },
+    {
+      "fixture_id": "smoke_goctl",
+      "language": "java"
+    },
+    {
+      "fixture_id": "smoke_goctl",
+      "language": "kotlin_android"
+    },
+    {
+      "fixture_id": "smoke_goctl",
+      "language": "node"
+    },
+    {
+      "fixture_id": "smoke_goctl",
+      "language": "php"
+    },
+    {
+      "fixture_id": "smoke_goctl",
+      "language": "python"
+    },
+    {
+      "fixture_id": "smoke_goctl",
+      "language": "ruby"
+    },
+    {
+      "fixture_id": "smoke_goctl",
+      "language": "rust"
+    },
+    {
+      "fixture_id": "smoke_goctl",
+      "language": "swift"
+    },
+    {
+      "fixture_id": "smoke_goctl",
+      "language": "wasm"
+    },
+    {
+      "fixture_id": "smoke_goctl",
       "language": "zig"
     },
     {
@@ -158262,6 +160558,126 @@
     },
     {
       "fixture_id": "smoke_jjdescription",
+      "language": "zig"
+    },
+    {
+      "fixture_id": "smoke_jjrevset",
+      "language": "csharp"
+    },
+    {
+      "fixture_id": "smoke_jjrevset",
+      "language": "dart"
+    },
+    {
+      "fixture_id": "smoke_jjrevset",
+      "language": "elixir"
+    },
+    {
+      "fixture_id": "smoke_jjrevset",
+      "language": "ffi"
+    },
+    {
+      "fixture_id": "smoke_jjrevset",
+      "language": "go"
+    },
+    {
+      "fixture_id": "smoke_jjrevset",
+      "language": "java"
+    },
+    {
+      "fixture_id": "smoke_jjrevset",
+      "language": "kotlin_android"
+    },
+    {
+      "fixture_id": "smoke_jjrevset",
+      "language": "node"
+    },
+    {
+      "fixture_id": "smoke_jjrevset",
+      "language": "php"
+    },
+    {
+      "fixture_id": "smoke_jjrevset",
+      "language": "python"
+    },
+    {
+      "fixture_id": "smoke_jjrevset",
+      "language": "ruby"
+    },
+    {
+      "fixture_id": "smoke_jjrevset",
+      "language": "rust"
+    },
+    {
+      "fixture_id": "smoke_jjrevset",
+      "language": "swift"
+    },
+    {
+      "fixture_id": "smoke_jjrevset",
+      "language": "wasm"
+    },
+    {
+      "fixture_id": "smoke_jjrevset",
+      "language": "zig"
+    },
+    {
+      "fixture_id": "smoke_jjtemplate",
+      "language": "csharp"
+    },
+    {
+      "fixture_id": "smoke_jjtemplate",
+      "language": "dart"
+    },
+    {
+      "fixture_id": "smoke_jjtemplate",
+      "language": "elixir"
+    },
+    {
+      "fixture_id": "smoke_jjtemplate",
+      "language": "ffi"
+    },
+    {
+      "fixture_id": "smoke_jjtemplate",
+      "language": "go"
+    },
+    {
+      "fixture_id": "smoke_jjtemplate",
+      "language": "java"
+    },
+    {
+      "fixture_id": "smoke_jjtemplate",
+      "language": "kotlin_android"
+    },
+    {
+      "fixture_id": "smoke_jjtemplate",
+      "language": "node"
+    },
+    {
+      "fixture_id": "smoke_jjtemplate",
+      "language": "php"
+    },
+    {
+      "fixture_id": "smoke_jjtemplate",
+      "language": "python"
+    },
+    {
+      "fixture_id": "smoke_jjtemplate",
+      "language": "ruby"
+    },
+    {
+      "fixture_id": "smoke_jjtemplate",
+      "language": "rust"
+    },
+    {
+      "fixture_id": "smoke_jjtemplate",
+      "language": "swift"
+    },
+    {
+      "fixture_id": "smoke_jjtemplate",
+      "language": "wasm"
+    },
+    {
+      "fixture_id": "smoke_jjtemplate",
       "language": "zig"
     },
     {
@@ -162345,6 +164761,66 @@
       "language": "zig"
     },
     {
+      "fixture_id": "smoke_passwd",
+      "language": "csharp"
+    },
+    {
+      "fixture_id": "smoke_passwd",
+      "language": "dart"
+    },
+    {
+      "fixture_id": "smoke_passwd",
+      "language": "elixir"
+    },
+    {
+      "fixture_id": "smoke_passwd",
+      "language": "ffi"
+    },
+    {
+      "fixture_id": "smoke_passwd",
+      "language": "go"
+    },
+    {
+      "fixture_id": "smoke_passwd",
+      "language": "java"
+    },
+    {
+      "fixture_id": "smoke_passwd",
+      "language": "kotlin_android"
+    },
+    {
+      "fixture_id": "smoke_passwd",
+      "language": "node"
+    },
+    {
+      "fixture_id": "smoke_passwd",
+      "language": "php"
+    },
+    {
+      "fixture_id": "smoke_passwd",
+      "language": "python"
+    },
+    {
+      "fixture_id": "smoke_passwd",
+      "language": "ruby"
+    },
+    {
+      "fixture_id": "smoke_passwd",
+      "language": "rust"
+    },
+    {
+      "fixture_id": "smoke_passwd",
+      "language": "swift"
+    },
+    {
+      "fixture_id": "smoke_passwd",
+      "language": "wasm"
+    },
+    {
+      "fixture_id": "smoke_passwd",
+      "language": "zig"
+    },
+    {
       "fixture_id": "smoke_pem",
       "language": "csharp"
     },
@@ -165162,6 +167638,66 @@
     },
     {
       "fixture_id": "smoke_robot",
+      "language": "zig"
+    },
+    {
+      "fixture_id": "smoke_robots_txt",
+      "language": "csharp"
+    },
+    {
+      "fixture_id": "smoke_robots_txt",
+      "language": "dart"
+    },
+    {
+      "fixture_id": "smoke_robots_txt",
+      "language": "elixir"
+    },
+    {
+      "fixture_id": "smoke_robots_txt",
+      "language": "ffi"
+    },
+    {
+      "fixture_id": "smoke_robots_txt",
+      "language": "go"
+    },
+    {
+      "fixture_id": "smoke_robots_txt",
+      "language": "java"
+    },
+    {
+      "fixture_id": "smoke_robots_txt",
+      "language": "kotlin_android"
+    },
+    {
+      "fixture_id": "smoke_robots_txt",
+      "language": "node"
+    },
+    {
+      "fixture_id": "smoke_robots_txt",
+      "language": "php"
+    },
+    {
+      "fixture_id": "smoke_robots_txt",
+      "language": "python"
+    },
+    {
+      "fixture_id": "smoke_robots_txt",
+      "language": "ruby"
+    },
+    {
+      "fixture_id": "smoke_robots_txt",
+      "language": "rust"
+    },
+    {
+      "fixture_id": "smoke_robots_txt",
+      "language": "swift"
+    },
+    {
+      "fixture_id": "smoke_robots_txt",
+      "language": "wasm"
+    },
+    {
+      "fixture_id": "smoke_robots_txt",
       "language": "zig"
     },
     {

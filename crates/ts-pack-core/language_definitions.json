@@ -36,6 +36,10 @@
     "repo": "https://github.com/mattsre/tree-sitter-alloy",
     "rev": "58d462b1cdb077682b130caa324f3822aeb00b8e"
   },
+  "amber": {
+    "repo": "https://github.com/amber-lang/tree-sitter-amber",
+    "rev": "107c6d4a420fb0c5962b62ebd9347b7eb0015957"
+  },
   "angular": {
     "abi_version": 14,
     "extensions": [],
@@ -621,6 +625,10 @@
     "repo": "https://github.com/airblast-dev/tree-sitter-gdshader",
     "rev": "68268631c8b6dc093985f1246b099f81b30ea7d1"
   },
+  "ghostty": {
+    "repo": "https://github.com/bezhermoso/tree-sitter-ghostty",
+    "rev": "a2075c3761a41449bb4faf69794c902dfef6d70e"
+  },
   "git_config": {
     "extensions": [],
     "repo": "https://github.com/the-mikedavis/tree-sitter-git-config",
@@ -695,6 +703,10 @@
     "generate": true,
     "repo": "https://github.com/tree-sitter/tree-sitter-go",
     "rev": "2346a3ab1bb3857b48b29d779a1ef9799a248cd7"
+  },
+  "goctl": {
+    "repo": "https://github.com/chaozwn/tree-sitter-goctl",
+    "rev": "49c43532689fe1f53e8b9e009d0521cab02c432b"
   },
   "godot_resource": {
     "extensions": ["tres", "tscn"],
@@ -919,6 +931,16 @@
     "generate": true,
     "repo": "https://github.com/Goldziher/tree-sitter-jinja2",
     "rev": "a4f8f18f3d58a0b7cfdcbd8b0a1845c9a85c640d"
+  },
+  "jjrevset": {
+    "extensions": ["jjrevset"],
+    "repo": "https://github.com/bryceberger/tree-sitter-jjrevset",
+    "rev": "d9af23944b884ec528b505f41d81923bb3136a51"
+  },
+  "jjtemplate": {
+    "extensions": ["jjtemplate"],
+    "repo": "https://github.com/bryceberger/tree-sitter-jjtemplate",
+    "rev": "4313eda8ac31c60e550e3ad5841b100a0a686715"
   },
   "jq": {
     "extensions": ["jq"],
@@ -1269,6 +1291,10 @@
     "repo": "https://github.com/Isopod/tree-sitter-pascal",
     "rev": "3a274dce7346b7d5e3238ff7450e0a45c0701d78"
   },
+  "passwd": {
+    "repo": "https://github.com/ath3/tree-sitter-passwd",
+    "rev": "20239395eacdc2e0923a7e5683ad3605aee7b716"
+  },
   "pem": {
     "abi_version": 14,
     "extensions": ["pem"],
@@ -1525,6 +1551,11 @@
     "generate": true,
     "repo": "https://github.com/Hubro/tree-sitter-robot",
     "rev": "85c0bf63b7146292404974e6b01d3f5cb2c80708"
+  },
+  "robots_txt": {
+    "extensions": ["robots"],
+    "repo": "https://github.com/opa-oz/tree-sitter-robots-txt",
+    "rev": "0c066107e3548de79316a6a4ec771e2f7cf7c468"
   },
   "roc": {
     "abi_version": 14,
@@ -2131,6 +2162,11 @@
     "license": "MIT",
     "repo": "https://gitlab.com/jirgn/tree-sitter-fusion",
     "rev": "19db2f47ba4c3a0f6238d4ae0e2abfca16e61dd6"
+  },
+  "gaptst": {
+    "extensions": ["tst"],
+    "repo": "https://github.com/gap-system/tree-sitter-gaptst",
+    "rev": "69086d7627c03e1f4baf766bcef14c60d9e92331"
   },
   "gcode": {
     "extensions": ["gcode", "gco", "ngc", "nc", "tap", "cnc"],

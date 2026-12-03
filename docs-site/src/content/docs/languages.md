@@ -1,9 +1,9 @@
 ---
 title: Supported Languages
-description: "The full list of 393 tree-sitter grammars bundled by tree-sitter-language-pack, with file extensions, source repository, and ABI version."
+description: "The full list of 401 tree-sitter grammars bundled by tree-sitter-language-pack, with file extensions, source repository, and ABI version."
 ---
 
-tree-sitter-language-pack supports **393** languages.
+tree-sitter-language-pack supports **401** languages.
 
 | Language | Extensions | Repository | ABI |
 |----------|------------|------------|-----|
@@ -15,6 +15,7 @@ tree-sitter-language-pack supports **393** languages.
 | Aiken | `.ak` | [aiken-lang/tree-sitter-aiken](https://github.com/aiken-lang/tree-sitter-aiken) | 14 |
 | AL | `.al` | [SShadowS/tree-sitter-al](https://github.com/SShadowS/tree-sitter-al) | 15 |
 | Alloy | `.alloy` | [mattsre/tree-sitter-alloy](https://github.com/mattsre/tree-sitter-alloy) | 14 |
+| Amber | — | [amber-lang/tree-sitter-amber](https://github.com/amber-lang/tree-sitter-amber) | 14 |
 | Angular | — | [dlvandenberg/tree-sitter-angular](https://github.com/dlvandenberg/tree-sitter-angular) | 14 |
 | Apex | `.trigger` | [aheber/tree-sitter-sfapex](https://github.com/aheber/tree-sitter-sfapex) | 14 |
 | Applescript | `.applescript`, `.scpt` | [waddie/tree-sitter-applescript](https://github.com/waddie/tree-sitter-applescript) | 14 |
@@ -118,10 +119,12 @@ tree-sitter-language-pack supports **393** languages.
 | Func | `.fc` | [tree-sitter-grammars/tree-sitter-func](https://github.com/tree-sitter-grammars/tree-sitter-func) | 14 |
 | Fusion | `.fusion` | [jirgn/tree-sitter-fusion](https://gitlab.com/jirgn/tree-sitter-fusion) | 14 |
 | Gap | `.g`, `.gi` | [gap-system/tree-sitter-gap](https://github.com/gap-system/tree-sitter-gap) | 14 |
+| Gaptst | `.tst` | [gap-system/tree-sitter-gaptst](https://github.com/gap-system/tree-sitter-gaptst) | 14 |
 | Gcode | `.gcode`, `.gco`, `.ngc`, `.nc`, `.tap`, `.cnc` | [ChocolateNao/tree-sitter-gcode](https://github.com/ChocolateNao/tree-sitter-gcode) | 14 |
 | Gdscript | `.gd` | [PrestonKnopp/tree-sitter-gdscript](https://github.com/PrestonKnopp/tree-sitter-gdscript) | 14 |
 | Gdshader | `.gdshader` | [airblast-dev/tree-sitter-gdshader](https://github.com/airblast-dev/tree-sitter-gdshader) | 14 |
 | Gherkin | `.feature` | [SamyAB/tree-sitter-gherkin](https://github.com/SamyAB/tree-sitter-gherkin) | 14 |
+| Ghostty | — | [bezhermoso/tree-sitter-ghostty](https://github.com/bezhermoso/tree-sitter-ghostty) | 14 |
 | Git Config | — | [the-mikedavis/tree-sitter-git-config](https://github.com/the-mikedavis/tree-sitter-git-config) | 14 |
 | Git Rebase | — | [the-mikedavis/tree-sitter-git-rebase](https://github.com/the-mikedavis/tree-sitter-git-rebase) | 14 |
 | gitattributes | `.gitattributes` | [ObserverOfTime/tree-sitter-gitattributes](https://github.com/ObserverOfTime/tree-sitter-gitattributes) | 14 |
@@ -133,6 +136,7 @@ tree-sitter-language-pack supports **393** languages.
 | GN | `.gn`, `.gni` | [tree-sitter-grammars/tree-sitter-gn](https://github.com/tree-sitter-grammars/tree-sitter-gn) | 14 |
 | gnuplot | `.gp`, `.gnuplot`, `.plt` | [dpezto/tree-sitter-gnuplot](https://github.com/dpezto/tree-sitter-gnuplot) | 15 |
 | Go | `.go` | [tree-sitter/tree-sitter-go](https://github.com/tree-sitter/tree-sitter-go) | 14 |
+| Goctl | — | [chaozwn/tree-sitter-goctl](https://github.com/chaozwn/tree-sitter-goctl) | 14 |
 | Godot Resource | `.tres`, `.tscn` | [PrestonKnopp/tree-sitter-godot-resource](https://github.com/PrestonKnopp/tree-sitter-godot-resource) | 14 |
 | Gomod | `.mod` | [camdencheek/tree-sitter-go-mod](https://github.com/camdencheek/tree-sitter-go-mod) | 14 |
 | Gosum | — | [tree-sitter-grammars/tree-sitter-go-sum](https://github.com/tree-sitter-grammars/tree-sitter-go-sum) | 14 |
@@ -172,6 +176,8 @@ tree-sitter-language-pack supports **393** languages.
 | JavaScript | `.js`, `.jsx`, `.mjs`, `.cjs` | [grammar-orchard/tree-sitter-javascript-orchard](https://github.com/grammar-orchard/tree-sitter-javascript-orchard) | 14 |
 | Jinja2 | `.j2`, `.jinja2` | [Goldziher/tree-sitter-jinja2](https://github.com/Goldziher/tree-sitter-jinja2) | 14 |
 | Jjdescription | `.jjdescription` | [ribru17/tree-sitter-jjdescription](https://github.com/ribru17/tree-sitter-jjdescription) | 14 |
+| Jjrevset | `.jjrevset` | [bryceberger/tree-sitter-jjrevset](https://github.com/bryceberger/tree-sitter-jjrevset) | 14 |
+| Jjtemplate | `.jjtemplate` | [bryceberger/tree-sitter-jjtemplate](https://github.com/bryceberger/tree-sitter-jjtemplate) | 14 |
 | Jq | `.jq` | [flurie/tree-sitter-jq](https://github.com/flurie/tree-sitter-jq) | 14 |
 | Jsdoc | — | [tree-sitter/tree-sitter-jsdoc](https://github.com/tree-sitter/tree-sitter-jsdoc) | 14 |
 | JSON | `.json` | [tree-sitter/tree-sitter-json](https://github.com/tree-sitter/tree-sitter-json) | 14 |
@@ -240,6 +246,7 @@ tree-sitter-language-pack supports **393** languages.
 | Openscad | `.scad` | [bollian/tree-sitter-openscad](https://github.com/bollian/tree-sitter-openscad) | 14 |
 | Org | `.org` | [milisims/tree-sitter-org](https://github.com/milisims/tree-sitter-org) | 14 |
 | Pascal | `.pas` | [Isopod/tree-sitter-pascal](https://github.com/Isopod/tree-sitter-pascal) | 14 |
+| Passwd | — | [ath3/tree-sitter-passwd](https://github.com/ath3/tree-sitter-passwd) | 14 |
 | Pem | `.pem` | [tree-sitter-grammars/tree-sitter-pem](https://github.com/tree-sitter-grammars/tree-sitter-pem) | 14 |
 | Penrose | `.style`, `.substance`, `.domain` | [klukaszek/tree-sitter-penrose](https://github.com/klukaszek/tree-sitter-penrose) | 14 |
 | Perl | `.pl`, `.pm` | [tree-sitter-perl/tree-sitter-perl](https://github.com/tree-sitter-perl/tree-sitter-perl) | 14 |
@@ -288,6 +295,7 @@ tree-sitter-language-pack supports **393** languages.
 | Rescript | `.res`, `.resi` | [rescript-lang/tree-sitter-rescript](https://github.com/rescript-lang/tree-sitter-rescript) | 14 |
 | reStructuredText | `.rst` | [stsewd/tree-sitter-rst](https://github.com/stsewd/tree-sitter-rst) | 14 |
 | Robot | `.robot` | [Hubro/tree-sitter-robot](https://github.com/Hubro/tree-sitter-robot) | 14 |
+| Robots Txt | `.robots` | [opa-oz/tree-sitter-robots-txt](https://github.com/opa-oz/tree-sitter-robots-txt) | 14 |
 | Roc | `.roc` | [faldor20/tree-sitter-roc](https://github.com/faldor20/tree-sitter-roc) | 14 |
 | Ron | `.ron` | [tree-sitter-grammars/tree-sitter-ron](https://github.com/tree-sitter-grammars/tree-sitter-ron) | 14 |
 | Rshtml | — | [rshtml/tree-sitter-rshtml](https://github.com/rshtml/tree-sitter-rshtml) | 14 |

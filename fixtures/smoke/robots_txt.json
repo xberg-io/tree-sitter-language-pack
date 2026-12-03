@@ -1,0 +1,24 @@
+{
+  "id": "smoke_robots_txt",
+  "description": "Smoke test: load robots_txt and parse crawler directives",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "User-agent: *\nDisallow: /admin/\nAllow: /admin/public/\nSitemap: https://example.com/sitemap.xml\n",
+    "config": {
+      "language": "robots_txt"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_robots_txt",
+    "title": "Smoke test: load robots_txt and parse crawler directives"
+  }
+}

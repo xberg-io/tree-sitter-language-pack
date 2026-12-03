@@ -1,0 +1,39 @@
+syntax = "v1"
+
+import "./base.api"
+
+info (
+    title:   "User API"
+    desc:    "User service"
+    version: "v1"
+)
+
+type (
+    UserInfoReq {
+        Id int64 `json:"id"`
+    }
+    UserInfoResp {
+        Id   int64  `json:"id"`
+        Name string `json:"name"`
+    }
+    GroupId int64
+)
+
+type UserId = int64
+
+type UpdateReq {
+    Name  string      `json:"name"`
+    Owner UserInfoReq `json:"owner"`
+}
+
+@server (
+    prefix: /v1
+    group:  user
+)
+service UserAPI {
+    @handler userInfo
+    get /user/info/:id (UserInfoReq) returns (UserInfoResp)
+
+    @handler updateUser
+    post /user/update (UpdateReq) returns (UserInfoResp)
+}

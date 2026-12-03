@@ -1,0 +1,22 @@
+import { trim_right, split } from "std/text"
+import { basename } from "std/path"
+
+const VERSION = "1.2.0"
+
+let greeting = "Hello"
+
+pub fun greet(name: Text): Text {
+    let message = "{greeting}, {name}!"
+    return message
+}
+
+fun word_count(text: Text): Num {
+    let words = split(text, " ")
+    return len(words)
+}
+
+fun main(args: [Text]) {
+    echo greet("Amber")
+    echo word_count("a b c")
+    echo basename(trim_right("/tmp/report/"))
+}

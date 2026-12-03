@@ -1,0 +1,24 @@
+{
+  "id": "smoke_goctl",
+  "description": "Smoke test: load goctl and parse a service definition",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "syntax = \"v1\"\n\ntype UserReq {\n    Id int64 `json:\"id\"`\n}\n\nservice UserAPI {\n    @handler getUser\n    get /users/:id (UserReq) returns (UserReq)\n}\n",
+    "config": {
+      "language": "goctl"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_goctl",
+    "title": "Smoke test: load goctl and parse a service definition"
+  }
+}
