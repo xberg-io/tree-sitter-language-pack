@@ -175,7 +175,10 @@ jobs:
     if: >-
       ${{ !inputs.plugins-only && (!inputs.nuget_runtime_run_id && (github.event_name != 'release' || github.actor != 'xberg-dev-publisher[bot]')) }}
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 240
+    permissions:
+      contents: read
+      actions: read
     outputs:
       tag: ${{ steps.meta.outputs.tag }}
       checkout_ref: ${{ steps.ref.outputs.checkout_ref }}
@@ -254,6 +257,24 @@ jobs:
           else
             echo "checkout_ref=${TAG}" >> "$GITHUB_OUTPUT"
           fi
+
+      # ~keep PRs are reviewed by CodeRabbit only; Actions is main-only and is the
+      # ~keep release gate. No publish job starts until every push workflow for the
+      # ~keep released commit is green. A dry run gates the dispatched commit.
+      - name: Require green main CI
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          DRY_RUN: ${{ steps.meta.outputs.dry_run }}
+          TAG: ${{ steps.meta.outputs.tag }}
+          DISPATCH_SHA: ${{ github.sha }}
+        run: |
+          set -euo pipefail
+          if [[ "${DRY_RUN}" == "true" ]]; then
+            sha="${DISPATCH_SHA}"
+          else
+            sha="$(gh api "repos/${GITHUB_REPOSITORY}/commits/${TAG}" --jq .sha)"
+          fi
+          python3 scripts/ci/require_main_ci.py --sha "$sha"
 
       - name: Release info
         run: |
@@ -6362,8 +6383,26 @@ jobs:
           print('Verified preparation and 3/3 plugin distribution jobs succeeded')
           PYTHON
 
+  plugin-release-gate:
+    name: Require green main CI for plugins-only
+    if: ${{ inputs.plugins-only && inputs.dry_run != true && inputs.dry_run != 'true' && github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    permissions:
+      contents: read
+      actions: read
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+      - name: Require green main CI
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SHA: ${{ github.sha }}
+        run: python3 scripts/ci/require_main_ci.py --sha "$SHA"
+
   dispatch-plugin-npm:
     name: Publish missing npm plugin version
+    needs: [plugin-release-gate]
     if: ${{ github.event_name == 'workflow_dispatch' && inputs.plugins-only && inputs.dry_run != true && inputs.dry_run != 'true' && github.ref == 'refs/heads/main' }}
     runs-on: ubuntu-latest
     permissions:
@@ -6430,6 +6469,7 @@ jobs:
 
   dispatch-plugin-hermes:
     name: Publish missing Hermes plugin version
+    needs: [plugin-release-gate]
     if: ${{ github.event_name == 'workflow_dispatch' && inputs.plugins-only && inputs.dry_run != true && inputs.dry_run != 'true' && github.ref == 'refs/heads/main' }}
     runs-on: ubuntu-latest
     environment: pypi

@@ -21,9 +21,28 @@ permissions:
   contents: read
 
 jobs:
+  # ~keep PRs are reviewed by CodeRabbit only; Actions is main-only and is the release
+  # ~keep gate. No tag is created until every push workflow for this commit is green.
+  release-gate:
+    name: Require green main CI
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    permissions:
+      contents: read
+      actions: read
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+      - name: Require green main CI
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SHA: ${{ github.sha }}
+        run: python3 scripts/ci/require_main_ci.py --sha "$SHA"
+
   # ~keep The Swift bridge links the vendored grammars, which publish.yaml generates the same way; parsers/ is
   # ~keep gitignored, so the downloaded sources leave the tree clean for alef's version sync.
   clone-vendors-shard:
+    needs: [release-gate]
     name: Clone vendors (shard ${{ matrix.shard }})
     runs-on: ubuntu-latest
     timeout-minutes: 30

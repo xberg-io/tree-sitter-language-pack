@@ -6,6 +6,8 @@ on:
     paths:
       - "crates/ts-pack-core/**"
       - "packages/swift/**"
+      # ~keep The release pin commit writes the bundle checksum here.
+      - "Package.swift"
       - "scripts/setup-swift-bridge.sh"
       - ".github/workflows/ci-swift.yaml"
   workflow_dispatch:

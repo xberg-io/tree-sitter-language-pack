@@ -31,6 +31,10 @@ on:
       - ".golangci.yml"
       - ".cargo/config.toml"
       - "rust-toolchain.toml"
+      # ~keep The release tag points at the Swift checksum pin commit, which changes only
+      # ~keep Package.swift. Without this path the tag commit would have no core CI run and
+      # ~keep the release gate could never pass.
+      - "Package.swift"
       - "Cargo.toml"
       - "Cargo.lock"
       - "mise.toml"
@@ -107,6 +111,8 @@ jobs:
           uv run --no-sync python -m pytest scripts/ci/test_ruby_test_app_pins.py
           uv run --no-sync python -m pytest scripts/ci/test_elixir_native_version_pin.py
           uv run --no-sync python -m pytest scripts/ci/test_cargo_lock_audits.py
+          uv run --no-sync python -m pytest scripts/ci/test_main_only_ci.py
+          uv run --no-sync python -m pytest scripts/ci/test_require_main_ci.py
 
   cargo-security:
     name: Audit all Cargo lockfiles
