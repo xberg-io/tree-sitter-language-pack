@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/Rukiza/tree-sitter-prolog",
+  "rev": "c246cf2bf36590a3cb4de380205376d3c46208e8",
+  "source_hash": "blake3:6c4c540f04f530d87369e4d068d51aa1ca37c102b652b30eec720f79126a6550",
+  "license": "ISC",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "prolog"
+  ],
+  "status": "maintained"
+}

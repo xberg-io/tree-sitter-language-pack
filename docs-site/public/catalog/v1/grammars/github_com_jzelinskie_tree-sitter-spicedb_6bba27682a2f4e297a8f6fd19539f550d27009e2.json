@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/jzelinskie/tree-sitter-spicedb",
+  "rev": "6bba27682a2f4e297a8f6fd19539f550d27009e2",
+  "source_hash": "blake3:6e476ad6fe081f0c2abe2ac593ef9aa332f3efdb86ca578da79801696c14c9a6",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "spicedb"
+  ],
+  "status": "maintained"
+}

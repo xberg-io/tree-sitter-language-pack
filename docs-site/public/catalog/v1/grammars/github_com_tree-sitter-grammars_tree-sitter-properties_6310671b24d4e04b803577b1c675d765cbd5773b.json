@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/tree-sitter-grammars/tree-sitter-properties",
+  "rev": "6310671b24d4e04b803577b1c675d765cbd5773b",
+  "source_hash": "blake3:4add6be385dd91fe7054f37fd572492147f7fda36e4069428102fec388552cea",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "properties"
+  ],
+  "status": "maintained"
+}

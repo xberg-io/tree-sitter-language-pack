@@ -1,0 +1,22 @@
+{
+  "name": "kcl",
+  "aliases": [],
+  "extensions": [
+    "k"
+  ],
+  "grammar": "github.com/kcl-lang/tree-sitter-kcl@28e40b9df67f0f463dacccb65d0d0ed3721a4de2",
+  "queries_hash": "blake3:b1ad241097c3e9e580600308c371fd438e169d9bf9ca1624ab9a47db8b5fbebe",
+  "query_kinds": [
+    "highlights.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "field",
+    "function",
+    "interface",
+    "variable"
+  ],
+  "status": "maintained"
+}

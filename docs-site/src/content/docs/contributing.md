@@ -7,7 +7,8 @@ Contributions are welcome: adding a grammar, fixing a bug, improving a binding, 
 
 For CI/CD workflow details, see the [CI/CD reference](/contributing/ci/). For the grammar
 manifest, the generated lock and the source-hash algorithm, see
-[Grammar manifest and lock](/contributing/grammar-lock/).
+[Grammar manifest and lock](/contributing/grammar-lock/), and for the published projection
+see [Grammar catalog](/guides/grammar-catalog/).
 
 ## Prerequisites
 

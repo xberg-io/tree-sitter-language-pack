@@ -1,0 +1,22 @@
+{
+  "name": "eiffel",
+  "aliases": [],
+  "extensions": [
+    "e"
+  ],
+  "grammar": "github.com/imustafin/tree-sitter-eiffel@ec098b67b98b7f5da10f8d66bdb6c52fc91341fc",
+  "queries_hash": "blake3:f1b796df01ab257b1823cb3ec6424014c31cd238e95e7ab81b0c83874fd0f91e",
+  "query_kinds": [
+    "highlights.scm",
+    "indents.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constant",
+    "field",
+    "method"
+  ],
+  "status": "maintained"
+}

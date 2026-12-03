@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/rmuir/tree-sitter-javadoc",
+  "rev": "d2b4d375f354aa70cd61fad28c62e80dd84e3ad2",
+  "source_hash": "blake3:ddcef9843d44e80c33a60b5a5339ad3e07879b86e68dad50e6d1c6810be3b7d1",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "javadoc"
+  ],
+  "status": "maintained"
+}

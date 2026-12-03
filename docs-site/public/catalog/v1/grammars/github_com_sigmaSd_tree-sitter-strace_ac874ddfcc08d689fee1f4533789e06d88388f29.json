@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/sigmaSd/tree-sitter-strace",
+  "rev": "ac874ddfcc08d689fee1f4533789e06d88388f29",
+  "source_hash": "blake3:f65f84db902f69f181bcd8a482d98c3e9080ed39dfdbce4ed5aeeafa1a4615ad",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "strace"
+  ],
+  "status": "maintained"
+}

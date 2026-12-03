@@ -1,0 +1,23 @@
+{
+  "name": "racket",
+  "aliases": [],
+  "extensions": [
+    "rkt"
+  ],
+  "grammar": "github.com/6cdh/tree-sitter-racket@b3cbbde75ce2de3079e33c7fe90bd41b1d45be48",
+  "queries_hash": "blake3:8f924c804d19890cbf7050357dee966840a3dd1dca55d4bc5f03545b28ae64be",
+  "query_kinds": [
+    "highlights.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "function",
+    "macro",
+    "module",
+    "variable"
+  ],
+  "status": "maintained"
+}

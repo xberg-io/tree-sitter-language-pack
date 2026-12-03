@@ -1,0 +1,22 @@
+{
+  "name": "djot",
+  "aliases": [],
+  "extensions": [
+    "dj"
+  ],
+  "grammar": "github.com/treeman/tree-sitter-djot@759a61896ccb2200a4becec4443e768638a21d58#patches:53dda4270e99",
+  "queries_hash": "blake3:2942959c5f83b59763036a2b5b999a48bb4ac57028adb7fc8f9211b3b772036f",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "indents.scm",
+    "injections.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "label"
+  ],
+  "status": "maintained"
+}

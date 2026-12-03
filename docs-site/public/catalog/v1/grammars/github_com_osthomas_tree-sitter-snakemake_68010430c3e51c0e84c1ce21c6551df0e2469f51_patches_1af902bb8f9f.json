@@ -1,0 +1,19 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/osthomas/tree-sitter-snakemake",
+  "rev": "68010430c3e51c0e84c1ce21c6551df0e2469f51",
+  "source_hash": "blake3:70cc16e98c1fc815be5ca6efdaf489170996e07b2de19cc1d57614274b7b5fcb",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [
+    {
+      "path": "patches/snakemake/serialize-buffer-overflow.patch",
+      "blake3": "blake3:e8f02022176e56b55b5953c14ca0e790a9cfb0b763a899cd5e38b625782462bf",
+      "base_rev": "68010430c3e51c0e84c1ce21c6551df0e2469f51"
+    }
+  ],
+  "languages": [
+    "snakemake"
+  ],
+  "status": "maintained"
+}

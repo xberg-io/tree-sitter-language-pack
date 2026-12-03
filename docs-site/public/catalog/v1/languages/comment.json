@@ -1,0 +1,12 @@
+{
+  "name": "comment",
+  "aliases": [],
+  "extensions": [],
+  "grammar": "github.com/stsewd/tree-sitter-comment@66272d2b6c73fb61157541b69dd0a7ce7b42a5ad",
+  "queries_hash": "blake3:af1349b9f5f9a1a6a0404dea36dcc9499bcb25c9adc112b7cc9a93cae41f3262",
+  "query_kinds": [],
+  "tags_status": "not-applicable",
+  "tags_reason": "parses TODO/FIXME/NOTE annotations inside comments of a host language; it has no declarations of its own",
+  "tags_kinds": [],
+  "status": "maintained"
+}

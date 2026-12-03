@@ -1,0 +1,19 @@
+{
+  "name": "gherkin",
+  "aliases": [],
+  "extensions": [
+    "feature"
+  ],
+  "grammar": "github.com/SamyAB/tree-sitter-gherkin@43873ee8de16476635b48d52c46f5b6407cb5c09",
+  "queries_hash": "blake3:28c58ca04f8d321d1b4e979eb54a8cd5ccc6025d439c9d7f3845d2706fdc28e8",
+  "query_kinds": [
+    "highlights.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "function",
+    "module"
+  ],
+  "status": "maintained"
+}

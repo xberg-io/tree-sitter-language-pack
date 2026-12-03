@@ -1,0 +1,14 @@
+{
+  "name": "git_rebase",
+  "aliases": [],
+  "extensions": [],
+  "grammar": "github.com/the-mikedavis/tree-sitter-git-rebase@32686d6b72980b36f876ae2d07719c9c3ed154e2",
+  "queries_hash": "blake3:ed2983a54d62f3290d21f8a50b3824e1a48dbefbec2c98cb94dc07b5eb894cbd",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "interactive rebase todo list of commands applied to commit hashes; no declarations",
+  "tags_kinds": [],
+  "status": "maintained"
+}

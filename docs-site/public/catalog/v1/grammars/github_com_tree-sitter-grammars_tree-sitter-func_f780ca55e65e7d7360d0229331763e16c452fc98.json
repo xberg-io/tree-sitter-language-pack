@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/tree-sitter-grammars/tree-sitter-func",
+  "rev": "f780ca55e65e7d7360d0229331763e16c452fc98",
+  "source_hash": "blake3:4f566f8c60e12ca5bfa1ac7cd410b07aab6c0f5a3187b231f1480f962b4f88ab",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "func"
+  ],
+  "status": "maintained"
+}

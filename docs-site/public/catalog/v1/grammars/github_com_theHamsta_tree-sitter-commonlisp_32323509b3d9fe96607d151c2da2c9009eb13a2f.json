@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/theHamsta/tree-sitter-commonlisp",
+  "rev": "32323509b3d9fe96607d151c2da2c9009eb13a2f",
+  "source_hash": "blake3:1bf0ea37607ac2a3a2f10e49691edfaa62511883e4c5a310611d3c9f345b6df6",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "commonlisp"
+  ],
+  "status": "maintained"
+}

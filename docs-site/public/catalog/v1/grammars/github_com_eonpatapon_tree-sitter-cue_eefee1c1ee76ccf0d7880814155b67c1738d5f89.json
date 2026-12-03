@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/eonpatapon/tree-sitter-cue",
+  "rev": "eefee1c1ee76ccf0d7880814155b67c1738d5f89",
+  "source_hash": "blake3:0c58a130f9bce63cf8eac00d6e9608223882c0648e6623bbddc1098128042a3a",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "cue"
+  ],
+  "status": "maintained"
+}

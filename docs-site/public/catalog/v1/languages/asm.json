@@ -1,0 +1,21 @@
+{
+  "name": "asm",
+  "aliases": [],
+  "extensions": [
+    "s",
+    "asm"
+  ],
+  "grammar": "github.com/rush-rs/tree-sitter-asm@839741fef4dab5128952334624905c82b40c7133",
+  "queries_hash": "blake3:111737fb8e26d3a6973889601e7eda5823ca4a0c4b06a053e43c6779f96ac109",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "constant",
+    "label"
+  ],
+  "status": "maintained"
+}

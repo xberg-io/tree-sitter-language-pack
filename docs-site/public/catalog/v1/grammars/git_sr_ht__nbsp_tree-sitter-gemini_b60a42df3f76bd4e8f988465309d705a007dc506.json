@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://git.sr.ht/~nbsp/tree-sitter-gemini",
+  "rev": "b60a42df3f76bd4e8f988465309d705a007dc506",
+  "source_hash": "blake3:6b04ee4f4580b51f7bc8507c0555e3ddc9836c175fcb73cd26cc17251b6fa94e",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "gemini"
+  ],
+  "status": "maintained"
+}

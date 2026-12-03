@@ -1,0 +1,26 @@
+{
+  "name": "go",
+  "aliases": [],
+  "extensions": [
+    "go"
+  ],
+  "grammar": "github.com/tree-sitter/tree-sitter-go@2346a3ab1bb3857b48b29d779a1ef9799a248cd7",
+  "queries_hash": "blake3:c753581683c1bfe1f9eca35da7b17c2d5ee55a281f92ac7e738c6b775c4278b3",
+  "query_kinds": [
+    "highlights.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constant",
+    "field",
+    "function",
+    "interface",
+    "method",
+    "module",
+    "type",
+    "variable"
+  ],
+  "status": "maintained"
+}

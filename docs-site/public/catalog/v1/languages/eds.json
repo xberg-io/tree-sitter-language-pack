@@ -1,0 +1,17 @@
+{
+  "name": "eds",
+  "aliases": [],
+  "extensions": [
+    "eds"
+  ],
+  "grammar": "github.com/uyha/tree-sitter-eds@26d529e6cfecde391a03c21d1474eb51e0285805",
+  "queries_hash": "blake3:98295715e3a939409c5b2e28bc06dd0007861a8b865ac7b336874fe71a22b2f1",
+  "query_kinds": [
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "module"
+  ],
+  "status": "maintained"
+}

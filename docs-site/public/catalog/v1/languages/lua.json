@@ -1,0 +1,24 @@
+{
+  "name": "lua",
+  "aliases": [],
+  "extensions": [
+    "lua"
+  ],
+  "grammar": "github.com/MunifTanjim/tree-sitter-lua@4fbec840c34149b7d5fe10097c93a320ee4af053",
+  "queries_hash": "blake3:56a8d4d9075ea7997a7db9227bbf2bf97a2ab4ca202c4d69c7ec8b56ef6019b2",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "constant",
+    "field",
+    "function",
+    "method",
+    "variable"
+  ],
+  "status": "maintained"
+}

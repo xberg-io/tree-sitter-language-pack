@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/Himujjal/tree-sitter-svelte",
+  "rev": "60ea1d673a1a3eeeb597e098d9ada9ed0c79ef4b",
+  "source_hash": "blake3:7bb60246cee9d1c49ba208a899b7158efbec659f6064c591d55c897cc28fd80a",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "svelte"
+  ],
+  "status": "maintained"
+}

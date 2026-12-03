@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/tree-sitter-grammars/tree-sitter-luau",
+  "rev": "a8914d6c1fc5131f8e1c13f769fa704c9f5eb02f",
+  "source_hash": "blake3:47acc0a5df505994f5623f62a07c12081fc21082131a57dae2a432b1d92b9fd5",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "luau"
+  ],
+  "status": "maintained"
+}

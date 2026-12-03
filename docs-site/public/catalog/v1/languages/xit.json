@@ -1,0 +1,14 @@
+{
+  "name": "xit",
+  "aliases": [],
+  "extensions": [
+    "xit"
+  ],
+  "grammar": "github.com/synaptiko/tree-sitter-xit@a4fad351bfa5efdcb379b40c36671413fbe9caac",
+  "queries_hash": "blake3:af1349b9f5f9a1a6a0404dea36dcc9499bcb25c9adc112b7cc9a93cae41f3262",
+  "query_kinds": [],
+  "tags_status": "not-applicable",
+  "tags_reason": "[x]it! plain-text checklist of task lines grouped under free-text titles; no declarations",
+  "tags_kinds": [],
+  "status": "maintained"
+}

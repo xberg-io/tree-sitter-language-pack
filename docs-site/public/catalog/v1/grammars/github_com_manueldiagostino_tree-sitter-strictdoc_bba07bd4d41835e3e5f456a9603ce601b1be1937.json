@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/manueldiagostino/tree-sitter-strictdoc",
+  "rev": "bba07bd4d41835e3e5f456a9603ce601b1be1937",
+  "source_hash": "blake3:a517d291351aa0f226cd00e5ff2ba6714a4b477ba08e2e80d1c033f38104e586",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "strictdoc"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/joelspadin/tree-sitter-devicetree",
+  "rev": "e78bf56f206cb47bee28a217423acb651e076848",
+  "source_hash": "blake3:2e50c0fac47378fcde083feb521b9f755942cbee39d93ebceaab09064d122542",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "devicetree"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/tree-sitter-grammars/tree-sitter-pony",
+  "rev": "73ff874ae4c9e9b45462673cbc0a1e350e2522a7",
+  "source_hash": "blake3:40577d2924437488f40572624bf58f59ba9deb505d97ad2cd4a6ff36efe75ef0",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "pony"
+  ],
+  "status": "maintained"
+}

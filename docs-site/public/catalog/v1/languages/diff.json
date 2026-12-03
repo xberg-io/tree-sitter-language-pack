@@ -1,0 +1,18 @@
+{
+  "name": "diff",
+  "aliases": [],
+  "extensions": [
+    "diff",
+    "patch"
+  ],
+  "grammar": "github.com/tree-sitter-grammars/tree-sitter-diff@ada384ac7bfc1307f32de474620120add29998fb",
+  "queries_hash": "blake3:81cea6b6643dda8338a1854fdaa2132cc4fceb59e60ddda0e35633079842aee9",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "unified diff hunks; the changed lines belong to whatever language was diffed",
+  "tags_kinds": [],
+  "status": "maintained"
+}

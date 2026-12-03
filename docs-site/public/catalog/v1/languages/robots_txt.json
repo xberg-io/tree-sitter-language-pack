@@ -1,0 +1,16 @@
+{
+  "name": "robots_txt",
+  "aliases": [],
+  "extensions": [
+    "robots"
+  ],
+  "grammar": "github.com/opa-oz/tree-sitter-robots-txt@0c066107e3548de79316a6a4ec771e2f7cf7c468",
+  "queries_hash": "blake3:6bf87adacceb5cc6c5588fee5e5eae0d9263c4d4279a46d93d2f9153710014f9",
+  "query_kinds": [
+    "injections.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "robots.txt crawler directives: user-agent tokens, allow and disallow path patterns and sitemap URLs configure crawling rather than declare named entities",
+  "tags_kinds": [],
+  "status": "maintained"
+}

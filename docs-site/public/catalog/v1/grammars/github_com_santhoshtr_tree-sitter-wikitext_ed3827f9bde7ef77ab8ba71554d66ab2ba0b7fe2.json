@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/santhoshtr/tree-sitter-wikitext",
+  "rev": "ed3827f9bde7ef77ab8ba71554d66ab2ba0b7fe2",
+  "source_hash": "blake3:d3dc7951883078d1651b6c8ac380b5fb7b48efda8d4a8479e5ef3b91ccd7a6d0",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "wikitext"
+  ],
+  "status": "maintained"
+}

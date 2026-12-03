@@ -1,0 +1,20 @@
+{
+  "name": "ini",
+  "aliases": [],
+  "extensions": [
+    "ini",
+    "cfg"
+  ],
+  "grammar": "github.com/justinmk/tree-sitter-ini@e4018b5176132b4f3c5d6e61cea383f42288d0f5",
+  "queries_hash": "blake3:70f4ae30df280d71e70628a25fcb85a0c4c9f00638a0b8461f9cee64ed1a0216",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "module"
+  ],
+  "status": "maintained"
+}

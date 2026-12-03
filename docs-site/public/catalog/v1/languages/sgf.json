@@ -1,0 +1,17 @@
+{
+  "name": "sgf",
+  "aliases": [],
+  "extensions": [
+    "sgf"
+  ],
+  "grammar": "github.com/lykahb/tree-sitter-sgf@b7e0fb713b29495722e056fdc3dc4f889f6d6ed2",
+  "queries_hash": "blake3:92c0492d6b0d72c176bad6848d8aec6b4fd942eb163271568d941aa4ecc44a72",
+  "query_kinds": [
+    "highlights.scm",
+    "indents.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "Smart Game Format game records: collections of game trees whose nodes carry standard SGF property identifiers (B, W, SZ) with bracketed values; the properties are game data, not declarations",
+  "tags_kinds": [],
+  "status": "maintained"
+}

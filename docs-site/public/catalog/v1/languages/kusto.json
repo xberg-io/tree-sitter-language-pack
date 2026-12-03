@@ -1,0 +1,19 @@
+{
+  "name": "kusto",
+  "aliases": [],
+  "extensions": [
+    "kql"
+  ],
+  "grammar": "github.com/Willem-J-an/tree-sitter-kusto@8353a1296607d6ba33db7c7e312226e5fc83e8ce",
+  "queries_hash": "blake3:8ac36c70a77e8538a11d2e106721c4e112c621e8e8e8dafd55cce1fd1c0c8013",
+  "query_kinds": [
+    "highlights.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "function",
+    "variable"
+  ],
+  "status": "maintained"
+}

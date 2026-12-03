@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/ObserverOfTime/tree-sitter-ssh-config",
+  "rev": "0c35b243392268f48fd096607da192d76c843398",
+  "source_hash": "blake3:ac7ce021f529901517c828bb49ca169d8469cb201d00da6634d1549d59818404",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "ssh_config"
+  ],
+  "status": "maintained"
+}

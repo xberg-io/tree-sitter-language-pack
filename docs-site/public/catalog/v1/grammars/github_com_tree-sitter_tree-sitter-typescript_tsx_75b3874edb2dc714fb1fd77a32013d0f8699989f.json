@@ -1,0 +1,14 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/tree-sitter/tree-sitter-typescript",
+  "rev": "75b3874edb2dc714fb1fd77a32013d0f8699989f",
+  "directory": "tsx",
+  "source_hash": "blake3:563a0d2e82acbc49759d427672f10f3c61841799589d35ec82deeb09b9d8aa6f",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "tsx"
+  ],
+  "status": "maintained"
+}

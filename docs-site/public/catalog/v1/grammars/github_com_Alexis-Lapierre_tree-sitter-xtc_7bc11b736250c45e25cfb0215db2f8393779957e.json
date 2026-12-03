@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/Alexis-Lapierre/tree-sitter-xtc",
+  "rev": "7bc11b736250c45e25cfb0215db2f8393779957e",
+  "source_hash": "blake3:8b842208cae2132cc90e66dc54cb95ad26f60f9ee9397da5f48fa19833de7073",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "xtc"
+  ],
+  "status": "maintained"
+}

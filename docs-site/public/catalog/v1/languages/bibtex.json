@@ -1,0 +1,20 @@
+{
+  "name": "bibtex",
+  "aliases": [],
+  "extensions": [
+    "bib"
+  ],
+  "grammar": "github.com/latex-lsp/tree-sitter-bibtex@8d04ed27b3bc7929f14b7df9236797dab9f3fa66",
+  "queries_hash": "blake3:60d08bd54331a8d18954b7d49275f8a50d86529f633b1d7e07a6f853f7b28055",
+  "query_kinds": [
+    "highlights.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "constant",
+    "label"
+  ],
+  "status": "maintained"
+}

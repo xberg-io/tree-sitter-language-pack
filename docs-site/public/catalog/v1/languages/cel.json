@@ -1,0 +1,20 @@
+{
+  "name": "cel",
+  "aliases": [],
+  "extensions": [
+    "cel"
+  ],
+  "grammar": "github.com/bufbuild/tree-sitter-cel@fd2e8efaa07e71e46dcc1d5c4c85556a742d8c36",
+  "queries_hash": "blake3:7b16c3e7b68d283763040343102f7d0ada2bce384604901e132926c0d7ea5b18",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "indents.scm",
+    "injections.scm",
+    "locals.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "a single Common Expression Language expression evaluated by a host; no declarations",
+  "tags_kinds": [],
+  "status": "maintained"
+}

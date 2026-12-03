@@ -1,0 +1,19 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/tlaplus-community/tree-sitter-tlaplus",
+  "rev": "add40814fda369f6efd989977b2c498aaddde984",
+  "source_hash": "blake3:30332474baf7851c85aeb1b7ec2537c39fde7673e1903930d83cd8e3eeeb24a7",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [
+    {
+      "path": "patches/tlaplus/serialize-buffer-overflow.patch",
+      "blake3": "blake3:af4acdf223f09870d32fb86a57a0e6e7291d472d4e366f11ecca3c546734144c",
+      "base_rev": "add40814fda369f6efd989977b2c498aaddde984"
+    }
+  ],
+  "languages": [
+    "tlaplus"
+  ],
+  "status": "maintained"
+}

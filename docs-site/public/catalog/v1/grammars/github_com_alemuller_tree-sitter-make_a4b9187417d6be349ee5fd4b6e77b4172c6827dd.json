@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/alemuller/tree-sitter-make",
+  "rev": "a4b9187417d6be349ee5fd4b6e77b4172c6827dd",
+  "source_hash": "blake3:970561e216fcc674a3f025c7a15f88bd3aa3897fefd4c52261fe79eae742ee52",
+  "license": "MIT",
+  "abi": 13,
+  "patches": [],
+  "languages": [
+    "make"
+  ],
+  "status": "maintained"
+}

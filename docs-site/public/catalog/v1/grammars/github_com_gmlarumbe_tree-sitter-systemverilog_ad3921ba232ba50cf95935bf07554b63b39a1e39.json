@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/gmlarumbe/tree-sitter-systemverilog",
+  "rev": "ad3921ba232ba50cf95935bf07554b63b39a1e39",
+  "source_hash": "blake3:ed5112df92d970c55f04736ad6822a2f347bb8d43723c4b6cc2a2d9bc63d5489",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "systemverilog"
+  ],
+  "status": "maintained"
+}

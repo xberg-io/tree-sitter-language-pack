@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/urbit-pilled/tree-sitter-hoon",
+  "rev": "1545137aadcc63660c47db9ad98d02fa602655d0",
+  "source_hash": "blake3:b7d85c8662df4c75022d9603ef5f14617eb8533199b3c5815539469ab60d4f73",
+  "license": "BSD-3-Clause",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "hoon"
+  ],
+  "status": "maintained"
+}

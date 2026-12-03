@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/tree-sitter-grammars/tree-sitter-hyprlang",
+  "rev": "cecd6b748107d9da1f7b4ca03ef95f1f71d93b8f",
+  "source_hash": "blake3:963a8ac8978b073bd8f55d74f5b20741196157ea0db504b4b3ea5f0dbba094b1",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "hyprlang"
+  ],
+  "status": "maintained"
+}

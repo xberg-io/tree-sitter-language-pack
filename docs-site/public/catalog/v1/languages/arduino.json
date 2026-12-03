@@ -1,0 +1,29 @@
+{
+  "name": "arduino",
+  "aliases": [],
+  "extensions": [
+    "ino"
+  ],
+  "grammar": "github.com/ObserverOfTime/tree-sitter-arduino@11dd46c9ae25135c473c0003a133bb06a484af0c",
+  "queries_hash": "blake3:01389ad71af7f4db11902e1788330b6c3e645aabddae7cf17a0680574a433a73",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constant",
+    "constructor",
+    "enum",
+    "field",
+    "function",
+    "macro",
+    "method",
+    "module",
+    "type",
+    "variable"
+  ],
+  "status": "maintained"
+}

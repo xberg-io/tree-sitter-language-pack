@@ -1,0 +1,89 @@
+{
+  "$defs": {
+    "Status": {
+      "enum": [
+        "maintained",
+        "archived",
+        "pinned-only",
+        "replaced-by"
+      ],
+      "type": "string"
+    },
+    "TagsStatus": {
+      "enum": [
+        "tags",
+        "not-applicable",
+        "grammar-blocked",
+        "missing"
+      ],
+      "type": "string"
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "properties": {
+    "aliases": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "extensions": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "grammar": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "queries_hash": {
+      "type": "string"
+    },
+    "query_kinds": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "replaced_by": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "status": {
+      "$ref": "#/$defs/Status"
+    },
+    "tags_kinds": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "tags_reason": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "tags_status": {
+      "$ref": "#/$defs/TagsStatus"
+    }
+  },
+  "required": [
+    "name",
+    "aliases",
+    "extensions",
+    "grammar",
+    "queries_hash",
+    "query_kinds",
+    "tags_status",
+    "tags_kinds",
+    "status"
+  ],
+  "title": "LanguageEntry",
+  "type": "object"
+}

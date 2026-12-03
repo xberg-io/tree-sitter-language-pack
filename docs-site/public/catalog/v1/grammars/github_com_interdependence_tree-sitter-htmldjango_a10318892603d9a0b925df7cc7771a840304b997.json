@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/interdependence/tree-sitter-htmldjango",
+  "rev": "a10318892603d9a0b925df7cc7771a840304b997",
+  "source_hash": "blake3:6ee795271efdb14e61eff9af42f3fda657be5fc39815c3dc9d50c31af84cf67b",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "htmldjango"
+  ],
+  "status": "maintained"
+}

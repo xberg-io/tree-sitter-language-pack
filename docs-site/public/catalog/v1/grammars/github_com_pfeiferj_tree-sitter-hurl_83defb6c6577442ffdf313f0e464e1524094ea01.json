@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/pfeiferj/tree-sitter-hurl",
+  "rev": "83defb6c6577442ffdf313f0e464e1524094ea01",
+  "source_hash": "blake3:1e2c261014b2030fa44b403357ce1b5f6f18e97607af0f78f68aa92c00a70c0d",
+  "license": "Apache-2.0",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "hurl"
+  ],
+  "status": "maintained"
+}

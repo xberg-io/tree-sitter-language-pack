@@ -612,6 +612,58 @@ jobs:
           dry-run: ${{ needs.prepare.outputs.dry_run }}
           token: ${{ steps.app-token.outputs.token }}
 
+  build-catalog:
+    name: Publish grammar catalog
+    needs: [prepare, validate-versions, clone-vendors]
+    if: ${{ !inputs.plugins-only && (always() && needs.validate-versions.result == 'success') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/create-github-app-token@v3
+        id: app-token
+        with:
+          app-id: ${{ secrets.BOT_APP_ID }}
+          private-key: ${{ secrets.BOT_APP_PRIVATE_KEY }}
+          owner: xberg-io
+
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ needs.prepare.outputs.checkout_ref }}
+
+      - name: Download parsers
+        uses: actions/download-artifact@v8
+        with:
+          name: language-parsers
+          path: parsers
+
+      - name: Setup Rust
+        uses: xberg-io/actions/setup-rust@v1
+        with:
+          components: ""
+          use-sccache: "false"
+          install-llvm-cov: "false"
+
+      - name: Verify the committed catalog
+        run: |
+          set -euo pipefail
+          cargo run --locked -p ts-pack-xtask -- catalog
+          mkdir -p dist
+          cp docs-site/public/catalog/v1/catalog.json "dist/catalog-v1-${{ needs.prepare.outputs.version }}.json"
+          cp docs-site/public/catalog/v1/schema.json "dist/catalog-v1-${{ needs.prepare.outputs.version }}.schema.json"
+
+      - name: Upload to GitHub Release
+        if: ${{ needs.prepare.outputs.dry_run != 'true' }}
+        uses: xberg-io/actions/publish-github-release@v1
+        with:
+          draft: "true"
+          tag: ${{ needs.prepare.outputs.tag }}
+          title: "Release ${{ needs.prepare.outputs.tag }}"
+          artifacts: |
+            dist/catalog-v1-*.json
+          dry-run: ${{ needs.prepare.outputs.dry_run }}
+          token: ${{ steps.app-token.outputs.token }}
+
   # Publishes the digest-pinned grammar redistribution notices alongside the parser
   # bundles (issue #191). The committed sources/grammar_notices.json already maps every
   # language to its pinned repo/rev/directory and retained license text, so this job
@@ -5316,6 +5368,7 @@ jobs:
       - prepare
       - validate-versions
       - build-grammar-notices
+      - build-catalog
       - upload-parser-binaries
       - upload-go-release
       - upload-c-ffi-release
@@ -5384,6 +5437,7 @@ jobs:
         env:
           RESULT_UPLOAD_PARSERS: ${{ needs.upload-parser-binaries.result }}
           RESULT_GRAMMAR_NOTICES: ${{ needs.build-grammar-notices.result }}
+          RESULT_CATALOG: ${{ needs.build-catalog.result }}
           RESULT_UPLOAD_GO: ${{ needs.upload-go-release.result }}
           RESULT_UPLOAD_C_FFI: ${{ needs.upload-c-ffi-release.result }}
           RESULT_SWIFT_RELEASE: ${{ needs.publish-swift-release.result }}
@@ -5419,6 +5473,7 @@ jobs:
 
           require_success "parser-binaries" "$RESULT_UPLOAD_PARSERS"
           require_success "grammar-notices" "$RESULT_GRAMMAR_NOTICES"
+          require_success "catalog" "$RESULT_CATALOG"
           require_success_when_enabled "cli-binaries" "$RESULT_UPLOAD_CLI" "$cli_enabled"
           require_success_when_enabled "go-ffi" "$RESULT_UPLOAD_GO" "$RELEASE_GO"
           require_success_when_enabled "go-ffi-stage" "$RESULT_STAGE_GO_FFI" "$RELEASE_GO"

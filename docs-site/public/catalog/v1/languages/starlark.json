@@ -1,0 +1,27 @@
+{
+  "name": "starlark",
+  "aliases": [
+    "bazel"
+  ],
+  "extensions": [
+    "star",
+    "bzl"
+  ],
+  "grammar": "github.com/tree-sitter-grammars/tree-sitter-starlark@5654e4512e83f3a3f7dfab3de80715c1e2eea4a4",
+  "queries_hash": "blake3:c90d746db4cea13bc1c0545c2c045d6ad296caa73b8f8254a36287652b95ba38",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "indents.scm",
+    "injections.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "function",
+    "variable"
+  ],
+  "status": "maintained"
+}

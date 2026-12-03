@@ -1,0 +1,23 @@
+{
+  "name": "verilog",
+  "aliases": [],
+  "extensions": [
+    "verilog"
+  ],
+  "grammar": "github.com/tree-sitter/tree-sitter-verilog@227d277b6a1a5e2bf818d6206935722a7503de08",
+  "queries_hash": "blake3:baaa9524eaec7b0d19c5bcfa3a8ad72f257129a7dfa89c9456ef08365bb5ed66",
+  "query_kinds": [
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constant",
+    "function",
+    "interface",
+    "macro",
+    "method",
+    "module"
+  ],
+  "status": "maintained"
+}

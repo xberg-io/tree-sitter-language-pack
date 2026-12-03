@@ -1,0 +1,12 @@
+{
+  "name": "phpdoc",
+  "aliases": [],
+  "extensions": [],
+  "grammar": "github.com/claytonrcarter/tree-sitter-phpdoc@12d50307e6c02e5f4f876fa6cf2edea1f7808c0d",
+  "queries_hash": "blake3:af1349b9f5f9a1a6a0404dea36dcc9499bcb25c9adc112b7cc9a93cae41f3262",
+  "query_kinds": [],
+  "tags_status": "not-applicable",
+  "tags_reason": "doc-comment markup inside PHP comments; the documented symbols are tagged by the PHP grammar",
+  "tags_kinds": [],
+  "status": "maintained"
+}

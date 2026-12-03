@@ -1,0 +1,23 @@
+{
+  "name": "gnuplot",
+  "aliases": [],
+  "extensions": [
+    "gp",
+    "gnuplot",
+    "plt"
+  ],
+  "grammar": "github.com/dpezto/tree-sitter-gnuplot@31a52c37e63001abb2d19b1d1849845450e70752",
+  "queries_hash": "blake3:5cbc5092c37e7e0a4b869bad128fd92fb15f2be802c1085ab2d3037769d09479",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "injections.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "function",
+    "variable"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,19 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/polarmutex/tree-sitter-beancount",
+  "rev": "97e38a1f9a20ec3d34ea9381bb45f2ba988c0de0",
+  "source_hash": "blake3:f097189dae143512a52bf7a7c9efc225aaa44a5ce63b871feb2cad18cd416e20",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [
+    {
+      "path": "patches/beancount/serialize-buffer-overflow.patch",
+      "blake3": "blake3:148bc220e510144a51e8f3a47dcfa788576d3092a7fa75fe661096dc55e19820",
+      "base_rev": "97e38a1f9a20ec3d34ea9381bb45f2ba988c0de0"
+    }
+  ],
+  "languages": [
+    "beancount"
+  ],
+  "status": "maintained"
+}

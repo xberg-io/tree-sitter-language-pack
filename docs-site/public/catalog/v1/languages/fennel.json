@@ -1,0 +1,19 @@
+{
+  "name": "fennel",
+  "aliases": [],
+  "extensions": [
+    "fnl"
+  ],
+  "grammar": "github.com/TravonteD/tree-sitter-fennel@36eb796a84b4f57bdf159d0a99267260d4960c89",
+  "queries_hash": "blake3:65181031fc37b96e1716425eb4be7c2c69fde08067021c25cb24601a9ae241ad",
+  "query_kinds": [
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "function",
+    "macro",
+    "variable"
+  ],
+  "status": "maintained"
+}

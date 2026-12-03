@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-orchard/tree-sitter-rust-orchard",
+  "rev": "7d8120b8fd67c88f7fe0a3d45acf70f3d8080a53",
+  "source_hash": "blake3:6d6953d17f28c442d498d9ec529c27eb54f490e8220a40ce53932aaed89319de",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "rust"
+  ],
+  "status": "maintained"
+}

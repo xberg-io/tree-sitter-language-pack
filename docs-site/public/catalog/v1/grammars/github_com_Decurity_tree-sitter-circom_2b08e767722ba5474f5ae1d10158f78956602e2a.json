@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/Decurity/tree-sitter-circom",
+  "rev": "2b08e767722ba5474f5ae1d10158f78956602e2a",
+  "source_hash": "blake3:c578089cea5ee2fcec880eac1daabedf49ce731cb1c584c92713b9867c14976c",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "circom"
+  ],
+  "status": "maintained"
+}

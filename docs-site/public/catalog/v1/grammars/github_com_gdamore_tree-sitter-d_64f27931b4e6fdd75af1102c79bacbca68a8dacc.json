@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/gdamore/tree-sitter-d",
+  "rev": "64f27931b4e6fdd75af1102c79bacbca68a8dacc",
+  "source_hash": "blake3:707e2cf5503cb870b39d7511794b507e5f62a22e9466eeccac1f213b38418b5d",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "d"
+  ],
+  "status": "maintained"
+}

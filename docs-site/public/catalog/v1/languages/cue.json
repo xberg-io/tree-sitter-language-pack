@@ -1,0 +1,25 @@
+{
+  "name": "cue",
+  "aliases": [],
+  "extensions": [
+    "cue"
+  ],
+  "grammar": "github.com/eonpatapon/tree-sitter-cue@eefee1c1ee76ccf0d7880814155b67c1738d5f89",
+  "queries_hash": "blake3:c160c41e25fb9a77198bea161185215998cc5a594feb247a74fbe829ee4306b7",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "indents.scm",
+    "injections.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "field",
+    "module",
+    "type",
+    "variable"
+  ],
+  "status": "maintained"
+}

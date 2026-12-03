@@ -1,0 +1,19 @@
+{
+  "name": "org",
+  "aliases": [],
+  "extensions": [
+    "org"
+  ],
+  "grammar": "github.com/milisims/tree-sitter-org@64cfbc213f5a83da17632c95382a5a0a2f3357c1",
+  "queries_hash": "blake3:74e4e2f8fa2c46d986a1c7374e6c884f75bc7f076884bf9fe062ad8a7a9bce95",
+  "query_kinds": [
+    "highlights.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "label",
+    "section"
+  ],
+  "status": "maintained"
+}

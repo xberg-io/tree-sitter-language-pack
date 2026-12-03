@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/cathaysia/tree-sitter-idl",
+  "rev": "bba2a7b82ee5a6619463da9871adf4bdc7ff08c6",
+  "source_hash": "blake3:b1b13e361b1b615a4eb1a5ae7f274318d11d6ee0e61232543330c94ccf35e587",
+  "license": "Apache-2.0",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "idl"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "linkerscript",
+  "aliases": [],
+  "extensions": [
+    "lds"
+  ],
+  "grammar": "github.com/tree-sitter-grammars/tree-sitter-linkerscript@f99011a3554213b654985a4b0a65b3b032ec4621",
+  "queries_hash": "blake3:8b8db6a483ef7a58737d74893b3a481f468caf0e200d9beed89dc64f94913844",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "indents.scm",
+    "injections.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "label",
+    "section",
+    "variable"
+  ],
+  "status": "maintained"
+}

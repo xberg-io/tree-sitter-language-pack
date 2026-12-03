@@ -1,0 +1,23 @@
+{
+  "name": "vim",
+  "aliases": [],
+  "extensions": [
+    "vim"
+  ],
+  "grammar": "github.com/tree-sitter-grammars/tree-sitter-vim@039c8d0aa1deae00ddeb0374dd70bcc0ec56938d",
+  "queries_hash": "blake3:a616b684c0459fc16974b4f815c23b7ba3fbd11d32f56a8c69889aba7e9c075d",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "injections.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "constant",
+    "function",
+    "module",
+    "variable"
+  ],
+  "status": "maintained"
+}

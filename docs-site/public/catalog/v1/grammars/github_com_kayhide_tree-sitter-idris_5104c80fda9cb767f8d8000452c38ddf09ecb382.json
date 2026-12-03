@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/kayhide/tree-sitter-idris",
+  "rev": "5104c80fda9cb767f8d8000452c38ddf09ecb382",
+  "source_hash": "blake3:aba4e6f6a75a72391a45f952082a6c9384ffc302b87b5c392b1a2ce96dfa8074",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "idris"
+  ],
+  "status": "maintained"
+}

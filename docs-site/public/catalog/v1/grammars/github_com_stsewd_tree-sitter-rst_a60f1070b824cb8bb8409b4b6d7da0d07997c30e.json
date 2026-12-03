@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/stsewd/tree-sitter-rst",
+  "rev": "a60f1070b824cb8bb8409b4b6d7da0d07997c30e",
+  "source_hash": "blake3:d1c6f272940b0b633a8c6273da1060bc83ec3ca2246fdef021063a961f4c8d45",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "rst"
+  ],
+  "status": "maintained"
+}

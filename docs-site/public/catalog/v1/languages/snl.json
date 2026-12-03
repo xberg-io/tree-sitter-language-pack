@@ -1,0 +1,23 @@
+{
+  "name": "snl",
+  "aliases": [],
+  "extensions": [
+    "stt"
+  ],
+  "grammar": "github.com/minijackson/tree-sitter-snl@846e2d6809ac5863a15b5494f20fd267c21221c8",
+  "queries_hash": "blake3:92d17f6a64a857a5fbb6068e963b077425d9895a10a2616fafeda81766cdebdb",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "function",
+    "method",
+    "module",
+    "variable"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/dpezto/tree-sitter-gnuplot",
+  "rev": "31a52c37e63001abb2d19b1d1849845450e70752",
+  "source_hash": "blake3:55c6adce44e3d7cfa5d713d78f08493fe4f788aafde20024de20d2b5399bbc80",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "gnuplot"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/phoenixframework/tree-sitter-heex",
+  "rev": "5842537f734d7c12685bf27d6005313e3e5a47a0",
+  "source_hash": "blake3:7fbd21d3c50bbddc4dc442651d7ec8b66465e83d77e845e20e7803de90e411cb",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "heex"
+  ],
+  "status": "maintained"
+}

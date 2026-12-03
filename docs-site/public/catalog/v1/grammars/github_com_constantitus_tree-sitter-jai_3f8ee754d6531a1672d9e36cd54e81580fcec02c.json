@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/constantitus/tree-sitter-jai",
+  "rev": "3f8ee754d6531a1672d9e36cd54e81580fcec02c",
+  "source_hash": "blake3:1e84564d88802c6fb03193d94b650b46112d8ef90a0bcc1dd99e130502be1020",
+  "license": "MIT-0",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "jai"
+  ],
+  "status": "maintained"
+}

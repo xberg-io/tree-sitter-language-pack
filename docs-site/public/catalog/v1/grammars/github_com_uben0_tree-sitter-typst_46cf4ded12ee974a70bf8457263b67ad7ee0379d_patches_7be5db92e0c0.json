@@ -1,0 +1,24 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/uben0/tree-sitter-typst",
+  "rev": "46cf4ded12ee974a70bf8457263b67ad7ee0379d",
+  "source_hash": "blake3:0cf14f4918266b36f95354cba2de981eacb9c7ae5d62d9dddf7b9a21bf5c9791",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [
+    {
+      "path": "patches/typst/serialize-buffer-overflow.patch",
+      "blake3": "blake3:9ffed46603552190da41591d1bef762f4c873319cbb9f73544c909f97e077157",
+      "base_rev": "46cf4ded12ee974a70bf8457263b67ad7ee0379d"
+    },
+    {
+      "path": "patches/typst/vec-u32-pop-off-by-one.patch",
+      "blake3": "blake3:bf58d747e63e06624eb1f5185faabfcec0fb38814b22ed809be6633d9ae35fd0",
+      "base_rev": "46cf4ded12ee974a70bf8457263b67ad7ee0379d"
+    }
+  ],
+  "languages": [
+    "typst"
+  ],
+  "status": "maintained"
+}

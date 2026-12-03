@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/6cdh/tree-sitter-scheme",
+  "rev": "45c72463ac4260ef6e07d1c0642ed43d4e9957b4",
+  "source_hash": "blake3:8a0bf0f5c17297399b22d0f5fb2c9f779cbfa53c1e84a49a11f62791aff94ff5",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "scheme"
+  ],
+  "status": "maintained"
+}

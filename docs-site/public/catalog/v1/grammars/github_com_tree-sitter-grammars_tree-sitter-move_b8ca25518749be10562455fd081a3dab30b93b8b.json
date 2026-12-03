@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/tree-sitter-grammars/tree-sitter-move",
+  "rev": "b8ca25518749be10562455fd081a3dab30b93b8b",
+  "source_hash": "blake3:0e8ae470f6358da73e7e76a6036aa0006cfc3588918745c4200dba2617828ad3",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "move"
+  ],
+  "status": "maintained"
+}

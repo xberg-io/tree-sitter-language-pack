@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/gap-system/tree-sitter-gaptst",
+  "rev": "69086d7627c03e1f4baf766bcef14c60d9e92331",
+  "source_hash": "blake3:0f8fc081237a72fc6827440825a99cfda0dc37fe628e0473a9fd1d9ab75edfd5",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "gaptst"
+  ],
+  "status": "maintained"
+}

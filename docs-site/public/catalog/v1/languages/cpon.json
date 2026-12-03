@@ -1,0 +1,20 @@
+{
+  "name": "cpon",
+  "aliases": [],
+  "extensions": [
+    "cpon"
+  ],
+  "grammar": "github.com/tree-sitter-grammars/tree-sitter-cpon@594289eadfec719198e560f9d7fd243c4db678d5",
+  "queries_hash": "blake3:cad69f3263355149a89ddf5b95cf45920ad4c040459b9c52e59bbf637b55ac7c",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "indents.scm",
+    "injections.scm",
+    "locals.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "Chainpack object notation: a JSON-like data serialization with no named definitions",
+  "tags_kinds": [],
+  "status": "maintained"
+}

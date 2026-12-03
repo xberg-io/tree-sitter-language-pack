@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/ventojs/tree-sitter-vento",
+  "rev": "4569bc1fb81f050ca4ef3ceefdd31cfeb35c4f0a",
+  "source_hash": "blake3:0c8a6cd9c48e2bb906638709f0b232adf40a9b5ad098db11aa4f89333340f3b5",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "vento"
+  ],
+  "status": "maintained"
+}

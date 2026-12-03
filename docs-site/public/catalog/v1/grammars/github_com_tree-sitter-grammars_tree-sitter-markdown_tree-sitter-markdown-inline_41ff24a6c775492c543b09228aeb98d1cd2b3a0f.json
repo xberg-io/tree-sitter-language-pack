@@ -1,0 +1,14 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/tree-sitter-grammars/tree-sitter-markdown",
+  "rev": "41ff24a6c775492c543b09228aeb98d1cd2b3a0f",
+  "directory": "tree-sitter-markdown-inline",
+  "source_hash": "blake3:0109757042d0c67b2a0de84f7da091b407c6f7f9df7d4dee2118d8c5ceaef98a",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "markdown_inline"
+  ],
+  "status": "maintained"
+}

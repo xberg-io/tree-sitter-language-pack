@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/artagnon/tree-sitter-mlir",
+  "rev": "a07be11d7689880d6ad867c0dbe1d68e34ddc626",
+  "source_hash": "blake3:8f641cf9eaaf04ae1b4dabcd3f4c2dd83dc05da198bd5042c1dd5e0fbd4b1dcc",
+  "license": "Apache-2.0",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "mlir"
+  ],
+  "status": "maintained"
+}

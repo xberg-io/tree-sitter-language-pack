@@ -1,0 +1,20 @@
+{
+  "name": "prql",
+  "aliases": [],
+  "extensions": [
+    "prql"
+  ],
+  "grammar": "github.com/PRQL/tree-sitter-prql@09e158cd3650581c0af4c49c2e5b10c4834c8646",
+  "queries_hash": "blake3:b562c9225d590cc67472798be38c00524cc5ee7d57efe3421237d9cf0f32e907",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "function",
+    "variable"
+  ],
+  "status": "maintained"
+}

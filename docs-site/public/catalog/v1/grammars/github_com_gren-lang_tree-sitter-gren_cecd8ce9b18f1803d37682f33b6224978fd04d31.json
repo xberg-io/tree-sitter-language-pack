@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/gren-lang/tree-sitter-gren",
+  "rev": "cecd8ce9b18f1803d37682f33b6224978fd04d31",
+  "source_hash": "blake3:e389f7978ce6d47958bd10940a5ba7155be8e3a4ce05b11cef16a8f222701ce2",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "gren"
+  ],
+  "status": "maintained"
+}

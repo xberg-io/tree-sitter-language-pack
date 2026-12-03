@@ -1,0 +1,16 @@
+{
+  "name": "hocon",
+  "aliases": [],
+  "extensions": [
+    "hocon"
+  ],
+  "grammar": "github.com/antosha417/tree-sitter-hocon@c390f10519ae69fdb03b3e5764f5592fb6924bcc",
+  "queries_hash": "blake3:1ef2b098670c95d869c30ee2df4897db5bf9f82364b525942793f427033f7d10",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "JSON-superset configuration data; nested keyed objects are values, as in JSON",
+  "tags_kinds": [],
+  "status": "maintained"
+}

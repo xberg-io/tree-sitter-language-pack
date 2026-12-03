@@ -1,0 +1,19 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/keidax/tree-sitter-crystal",
+  "rev": "51ad1411de9414b4600227553bb70953c352a627",
+  "source_hash": "blake3:29ccc490f010d33f356ee7afea26c2c61f2dd39761d2f67c0d58fda3a8fb04a4",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [
+    {
+      "path": "patches/crystal/serialize-buffer-overflow.patch",
+      "blake3": "blake3:e640b08fc55c349463dce8adcbdfc02b7023350681d51db3da8d0912d6a057a6",
+      "base_rev": "51ad1411de9414b4600227553bb70953c352a627"
+    }
+  ],
+  "languages": [
+    "crystal"
+  ],
+  "status": "maintained"
+}

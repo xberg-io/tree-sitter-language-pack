@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/stadelmanma/tree-sitter-fortran",
+  "rev": "d05165a6f0bd044ba1f89865927a752dd5168e66",
+  "source_hash": "blake3:3648563fcefa704a262e0b9a334b28c283c2fef53a46a3636fb53ce8fe57e7a2",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "fortran"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,14 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/alkoleft/tree-sitter-bsl",
+  "rev": "0276d95ff0e34e0df4c719243bd19ac1a9d92945",
+  "directory": "grammars/bsl",
+  "source_hash": "blake3:80253a4c01cd3c5f7ad47a9d1e70627172ce291ebec3382ef32ca7258d8a1044",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "bsl"
+  ],
+  "status": "maintained"
+}

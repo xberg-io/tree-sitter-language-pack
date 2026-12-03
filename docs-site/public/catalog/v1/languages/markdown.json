@@ -1,0 +1,20 @@
+{
+  "name": "markdown",
+  "aliases": [],
+  "extensions": [
+    "md",
+    "markdown"
+  ],
+  "grammar": "github.com/tree-sitter-grammars/tree-sitter-markdown/tree-sitter-markdown@41ff24a6c775492c543b09228aeb98d1cd2b3a0f",
+  "queries_hash": "blake3:42c0429cd7ddaac891374ef15cd35a235c0fa1d7682f39b4bb6fc3ea6fc49997",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "section"
+  ],
+  "status": "maintained"
+}

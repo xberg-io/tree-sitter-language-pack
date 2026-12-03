@@ -1,0 +1,16 @@
+{
+  "name": "llvm_mir",
+  "aliases": [],
+  "extensions": [
+    "mir"
+  ],
+  "grammar": "github.com/Flakebi/tree-sitter-llvm-mir@d166ff8c5950f80b0a476956e7a0ad2f27c12505",
+  "queries_hash": "blake3:7a8893e96873a00beb3f5d04844c5fdfb6812faddc564fc71c81959d91c30886",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "body of a Machine IR function (the YAML `body:` block): basic blocks are numbered and referenced by number, and the function and its frame are declared in the surrounding YAML",
+  "tags_kinds": [],
+  "status": "maintained"
+}

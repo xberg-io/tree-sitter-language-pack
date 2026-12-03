@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/tree-sitter-grammars/tree-sitter-starlark",
+  "rev": "5654e4512e83f3a3f7dfab3de80715c1e2eea4a4",
+  "source_hash": "blake3:e0bd36f879a9544838b509956d3d63e47223cbcb480ef98dc07700008db1535e",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "starlark"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/jobindex-open/tree-sitter-embedded-perl",
+  "rev": "5557a53f1f59a67cbd54c25bacd0c56d43158818",
+  "source_hash": "blake3:8e6dd975daae33b7f8c498a584b90a022b50f48b95e5ccccb6d0e79dde57957f",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "embedded_perl"
+  ],
+  "status": "maintained"
+}

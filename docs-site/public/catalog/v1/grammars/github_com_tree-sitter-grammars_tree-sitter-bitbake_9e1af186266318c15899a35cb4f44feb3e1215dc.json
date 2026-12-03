@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/tree-sitter-grammars/tree-sitter-bitbake",
+  "rev": "9e1af186266318c15899a35cb4f44feb3e1215dc",
+  "source_hash": "blake3:31d4f040d5e7d4e59c20e867fe0e3cf63d1ee2fb54082cb0170e0bccdc2ba942",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "bitbake"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,27 @@
+{
+  "name": "nim",
+  "aliases": [],
+  "extensions": [
+    "nim",
+    "nims"
+  ],
+  "grammar": "github.com/aMOPel/tree-sitter-nim@4900b68ead86049b67c4f7dfc4a805f170a7970e",
+  "queries_hash": "blake3:e7532b518891380678a638ef3b2652afddd323c4a0cab4fd592eea866c2042f8",
+  "query_kinds": [
+    "highlights.scm",
+    "indents.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constant",
+    "enum",
+    "function",
+    "macro",
+    "method",
+    "type",
+    "variable"
+  ],
+  "status": "maintained"
+}

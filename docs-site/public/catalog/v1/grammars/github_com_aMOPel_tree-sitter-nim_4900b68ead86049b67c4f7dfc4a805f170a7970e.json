@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/aMOPel/tree-sitter-nim",
+  "rev": "4900b68ead86049b67c4f7dfc4a805f170a7970e",
+  "source_hash": "blake3:d8eadad185c0a4df8812bc0ece33064f3e1a6f8caf6a7b4bac234ae079697c83",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "nim"
+  ],
+  "status": "maintained"
+}

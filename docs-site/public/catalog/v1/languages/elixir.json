@@ -1,0 +1,27 @@
+{
+  "name": "elixir",
+  "aliases": [],
+  "extensions": [
+    "ex",
+    "exs"
+  ],
+  "grammar": "github.com/elixir-lang/tree-sitter-elixir@549a016863d32733e3ec0e6d47a05d8f8076d2d6",
+  "queries_hash": "blake3:18ba0d9e7025a87e901e234d11dc64519d8bfc43bece510ee974873248adc5a5",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constant",
+    "function",
+    "interface",
+    "macro",
+    "method",
+    "module",
+    "type"
+  ],
+  "status": "maintained"
+}

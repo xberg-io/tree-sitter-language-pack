@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/tact-lang/tree-sitter-tact",
+  "rev": "1c689f0a8bbe5910db628a62bfc26d37f54bf9be",
+  "source_hash": "blake3:7d32b0b7a1318ec695d8b1aef4592911f723cf1e46537c88079ac83a5031a7b6",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "tact"
+  ],
+  "status": "maintained"
+}

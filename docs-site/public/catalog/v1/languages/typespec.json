@@ -1,0 +1,29 @@
+{
+  "name": "typespec",
+  "aliases": [],
+  "extensions": [
+    "tsp"
+  ],
+  "grammar": "github.com/happenslol/tree-sitter-typespec@395bef1e1eb4dd18365401642beb534e8a244056",
+  "queries_hash": "blake3:11b1cf51320814b5491c11f90195c339f0dd4834e844979a655b97ace0cd26c7",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "indents.scm",
+    "injections.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constant",
+    "enum",
+    "field",
+    "function",
+    "interface",
+    "method",
+    "module",
+    "type"
+  ],
+  "status": "maintained"
+}

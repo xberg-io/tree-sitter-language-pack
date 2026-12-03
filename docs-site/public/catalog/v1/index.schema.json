@@ -1,0 +1,79 @@
+{
+  "$defs": {
+    "Counts": {
+      "properties": {
+        "grammars": {
+          "format": "uint",
+          "minimum": 0,
+          "type": "integer"
+        },
+        "languages": {
+          "format": "uint",
+          "minimum": 0,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "grammars",
+        "languages"
+      ],
+      "type": "object"
+    },
+    "PackInfo": {
+      "properties": {
+        "lock_schema": {
+          "type": "string"
+        },
+        "tree_sitter": {
+          "type": "string"
+        },
+        "version": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "version",
+        "lock_schema",
+        "tree_sitter"
+      ],
+      "type": "object"
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "properties": {
+    "catalog": {
+      "type": "string"
+    },
+    "counts": {
+      "$ref": "#/$defs/Counts"
+    },
+    "grammars": {
+      "additionalProperties": {
+        "type": "string"
+      },
+      "type": "object"
+    },
+    "languages": {
+      "additionalProperties": {
+        "type": "string"
+      },
+      "type": "object"
+    },
+    "pack": {
+      "$ref": "#/$defs/PackInfo"
+    },
+    "schema": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema",
+    "pack",
+    "counts",
+    "catalog",
+    "grammars",
+    "languages"
+  ],
+  "title": "Index",
+  "type": "object"
+}

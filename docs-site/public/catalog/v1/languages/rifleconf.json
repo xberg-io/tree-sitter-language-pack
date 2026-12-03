@@ -1,0 +1,12 @@
+{
+  "name": "rifleconf",
+  "aliases": [],
+  "extensions": [],
+  "grammar": "github.com/purarue/tree-sitter-rifleconf@6389ef0fc0d48f0397ec233109c074a0cb685e36",
+  "queries_hash": "blake3:af1349b9f5f9a1a6a0404dea36dcc9499bcb25c9adc112b7cc9a93cae41f3262",
+  "query_kinds": [],
+  "tags_status": "not-applicable",
+  "tags_reason": "ranger rifle configuration: `condition = command` rules select files and launch programs; conditions, commands and their arguments are configuration data, not named declarations",
+  "tags_kinds": [],
+  "status": "maintained"
+}

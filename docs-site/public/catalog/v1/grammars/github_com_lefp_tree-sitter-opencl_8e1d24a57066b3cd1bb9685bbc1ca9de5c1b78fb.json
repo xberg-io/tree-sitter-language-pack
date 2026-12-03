@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/lefp/tree-sitter-opencl",
+  "rev": "8e1d24a57066b3cd1bb9685bbc1ca9de5c1b78fb",
+  "source_hash": "blake3:5466530aa6a6a9ccdf4dac053a1aded37f2b1846893a3443de9070f6de9df7dd",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "opencl"
+  ],
+  "status": "maintained"
+}

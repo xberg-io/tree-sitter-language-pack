@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/rescript-lang/tree-sitter-rescript",
+  "rev": "d93f5cb4187bc233e8d76d2b19f4a2fe3084bce7",
+  "source_hash": "blake3:a91213047c12124a07681880ab13bb70d94b9026fb08873339acf76384792b4e",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "rescript"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "tsv",
+  "aliases": [],
+  "extensions": [
+    "tsv"
+  ],
+  "grammar": "github.com/amaanq/tree-sitter-csv/tsv@f6bf6e35eb0b95fbadea4bb39cb9709507fcb181",
+  "queries_hash": "blake3:fb0bbcd6dc3fa7d6dcebfefb5af1f277dfc9aa4a9bf0c16e6ec917f35a0098b8",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "tab-separated tabular data; rows and fields have no names to index",
+  "tags_kinds": [],
+  "status": "maintained"
+}

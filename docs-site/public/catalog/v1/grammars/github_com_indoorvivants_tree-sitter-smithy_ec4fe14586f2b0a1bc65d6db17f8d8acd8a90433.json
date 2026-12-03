@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/indoorvivants/tree-sitter-smithy",
+  "rev": "ec4fe14586f2b0a1bc65d6db17f8d8acd8a90433",
+  "source_hash": "blake3:9d1d625b984118212a7599b875ed15479109747d760063ab1a3833c5ff9c3a09",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "smithy"
+  ],
+  "status": "maintained"
+}

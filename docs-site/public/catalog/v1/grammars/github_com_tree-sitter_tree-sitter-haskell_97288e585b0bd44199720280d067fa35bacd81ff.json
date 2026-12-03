@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/tree-sitter/tree-sitter-haskell",
+  "rev": "97288e585b0bd44199720280d067fa35bacd81ff",
+  "source_hash": "blake3:ef2dc91fe11c80eaf5c6db845f005dffcf6ab3657f11392e33d1add6168914f7",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "haskell"
+  ],
+  "status": "maintained"
+}

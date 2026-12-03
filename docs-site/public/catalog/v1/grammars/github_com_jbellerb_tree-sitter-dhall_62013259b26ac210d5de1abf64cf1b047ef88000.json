@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/jbellerb/tree-sitter-dhall",
+  "rev": "62013259b26ac210d5de1abf64cf1b047ef88000",
+  "source_hash": "blake3:f8d3f024df1107a86548cd9bd481d772e6ce3bf4caf61420cda4b1b3d222fc7d",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "dhall"
+  ],
+  "status": "maintained"
+}

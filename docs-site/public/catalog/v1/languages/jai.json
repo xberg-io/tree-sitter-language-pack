@@ -1,0 +1,23 @@
+{
+  "name": "jai",
+  "aliases": [],
+  "extensions": [
+    "jai"
+  ],
+  "grammar": "github.com/constantitus/tree-sitter-jai@3f8ee754d6531a1672d9e36cd54e81580fcec02c",
+  "queries_hash": "blake3:d6335de94c6073c3ff408780cc258d79bafe96f4be9825dea7bcec0c65c55b95",
+  "query_kinds": [
+    "highlights.scm",
+    "indents.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constant",
+    "enum",
+    "function",
+    "variable"
+  ],
+  "status": "maintained"
+}

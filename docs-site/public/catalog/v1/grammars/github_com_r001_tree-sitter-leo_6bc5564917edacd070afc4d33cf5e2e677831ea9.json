@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/r001/tree-sitter-leo",
+  "rev": "6bc5564917edacd070afc4d33cf5e2e677831ea9",
+  "source_hash": "blake3:5a1b046dcda5a814bd5290924035f9783b1f406c769c71acc9e5dffac9f95383",
+  "license": "Apache-2.0",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "leo"
+  ],
+  "status": "maintained"
+}

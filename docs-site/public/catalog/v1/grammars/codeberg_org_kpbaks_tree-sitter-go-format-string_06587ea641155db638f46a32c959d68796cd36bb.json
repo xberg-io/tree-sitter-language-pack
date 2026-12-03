@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://codeberg.org/kpbaks/tree-sitter-go-format-string",
+  "rev": "06587ea641155db638f46a32c959d68796cd36bb",
+  "source_hash": "blake3:3d3a34968db7090219b1dc9e6a3096f67a9c22501b2c5aad4f94e6d97511ee31",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "go_format_string"
+  ],
+  "status": "maintained"
+}

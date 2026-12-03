@@ -1,0 +1,21 @@
+{
+  "name": "gap",
+  "aliases": [],
+  "extensions": [
+    "g",
+    "gi"
+  ],
+  "grammar": "github.com/gap-system/tree-sitter-gap@96fe2e49745ecd62b80cd19dca01fb52b83f93a1",
+  "queries_hash": "blake3:1f79155cf39040af53106cd7b3b5d5754deb5b4a17a7b1f2130f889da0f5c164",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "function"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,25 @@
+{
+  "name": "netlinx",
+  "aliases": [],
+  "extensions": [
+    "axs",
+    "axi"
+  ],
+  "grammar": "github.com/Norgate-AV/tree-sitter-netlinx@1c166a97a3481f385136394b950d9556d28af7b8",
+  "queries_hash": "blake3:b9c512aa69423e821200a6f184fcd1d90233fa6e67cb362d19a481375fd3ef4d",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constant",
+    "function",
+    "module",
+    "variable"
+  ],
+  "status": "maintained"
+}

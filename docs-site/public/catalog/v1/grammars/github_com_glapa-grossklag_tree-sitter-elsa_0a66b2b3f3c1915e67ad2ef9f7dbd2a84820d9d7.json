@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/glapa-grossklag/tree-sitter-elsa",
+  "rev": "0a66b2b3f3c1915e67ad2ef9f7dbd2a84820d9d7",
+  "source_hash": "blake3:f0b38889f5ef3f2086cb4028ee68fcd4c867db334a6aed780053fa6168e4fc5f",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "elsa"
+  ],
+  "status": "maintained"
+}

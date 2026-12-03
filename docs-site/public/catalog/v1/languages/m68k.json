@@ -1,0 +1,19 @@
+{
+  "name": "m68k",
+  "aliases": [],
+  "extensions": [],
+  "grammar": "github.com/grahambates/tree-sitter-m68k@ab9f2ad96db56619d05a6474a52e3dbdd705a637",
+  "queries_hash": "blake3:96fca3de0dfea1fbec1be91093c31e5eb5894b96e8946683d252c09dca47a5bb",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "constant",
+    "label",
+    "macro"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "wesl",
+  "aliases": [],
+  "extensions": [
+    "wesl"
+  ],
+  "grammar": "github.com/wgsl-tooling-wg/tree-sitter-wesl@b600a65818e4dd7f4d32407d1427643c27f3c389",
+  "queries_hash": "blake3:7578f7f522e32a214d88d7a9549afde3c39d11f73064753f152f642a9c0ad221",
+  "query_kinds": [
+    "highlights.scm",
+    "indents.scm",
+    "injections.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constant",
+    "field",
+    "function",
+    "type",
+    "variable"
+  ],
+  "status": "maintained"
+}

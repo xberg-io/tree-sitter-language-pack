@@ -1,0 +1,14 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/aheber/tree-sitter-sfapex",
+  "rev": "06b8d2dc9258066df4139592c876bf5c37ce9fe5",
+  "directory": "apex",
+  "source_hash": "blake3:6a09e87fe6029711019c50bec5d0418f8ae956e63644e40bae9b0cdc5d16117c",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "apex"
+  ],
+  "status": "maintained"
+}

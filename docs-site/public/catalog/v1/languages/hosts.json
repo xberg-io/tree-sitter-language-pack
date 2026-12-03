@@ -1,0 +1,12 @@
+{
+  "name": "hosts",
+  "aliases": [],
+  "extensions": [],
+  "grammar": "github.com/ath3/tree-sitter-hosts@301b9379ce7dfc8bdbe2c2699a6887dcb73953f9",
+  "queries_hash": "blake3:af1349b9f5f9a1a6a0404dea36dcc9499bcb25c9adc112b7cc9a93cae41f3262",
+  "query_kinds": [],
+  "tags_status": "not-applicable",
+  "tags_reason": "hosts-file data: each line maps an IP address to hostnames, so entries are runtime lookup data with no named blocks or declarations",
+  "tags_kinds": [],
+  "status": "maintained"
+}

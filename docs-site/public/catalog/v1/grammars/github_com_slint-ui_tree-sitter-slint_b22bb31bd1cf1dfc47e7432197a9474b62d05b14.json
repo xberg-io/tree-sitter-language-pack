@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/slint-ui/tree-sitter-slint",
+  "rev": "b22bb31bd1cf1dfc47e7432197a9474b62d05b14",
+  "source_hash": "blake3:76165959a0a0532bb82b0d0477bc7c51787f7cba5f50758079aa4910d380cb1f",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "slint"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/Tudyx/tree-sitter-log",
+  "rev": "62cfe307e942af3417171243b599cc7deac5eab9",
+  "source_hash": "blake3:f7240070dc653f38772ba9ed32cee7878527a763878af2b3ea33e5f504515e6c",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "log"
+  ],
+  "status": "maintained"
+}

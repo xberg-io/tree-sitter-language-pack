@@ -1,0 +1,18 @@
+{
+  "name": "cedar",
+  "aliases": [],
+  "extensions": [
+    "cedar"
+  ],
+  "grammar": "github.com/DuskSystems/tree-sitter-cedar/cedar@2e9f10824728b13d4c019774b32ca0a883e97f96",
+  "queries_hash": "blake3:69bae33999ad76cacc077f94ccb829dd8235f9784dbb8022ef066e642887e61e",
+  "query_kinds": [
+    "highlights.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "function"
+  ],
+  "status": "maintained"
+}

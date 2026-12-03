@@ -1,0 +1,17 @@
+{
+  "name": "heex",
+  "aliases": [],
+  "extensions": [
+    "heex"
+  ],
+  "grammar": "github.com/phoenixframework/tree-sitter-heex@5842537f734d7c12685bf27d6005313e3e5a47a0",
+  "queries_hash": "blake3:f3bd1a734856603967cbc6e38c811f2dec67fdab58be1169b91edab94ff862d5",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "HEEx template layer: `<.button>` and `<Module.fun>` tags call function components and `<:slot>` tags fill slots, all declared by def, attr and slot in the surrounding Elixir module (tagged by elixir); the template declares nothing, and :let binds render-time locals",
+  "tags_kinds": [],
+  "status": "maintained"
+}

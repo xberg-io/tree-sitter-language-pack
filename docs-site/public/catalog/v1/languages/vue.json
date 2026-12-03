@@ -1,0 +1,19 @@
+{
+  "name": "vue",
+  "aliases": [],
+  "extensions": [
+    "vue"
+  ],
+  "grammar": "github.com/tree-sitter-grammars/tree-sitter-vue@ce8011a414fdf8091f4e4071752efc376f4afb08",
+  "queries_hash": "blake3:f4b24387ff1a6ee5e6be0c03556b336e4576b9e06075421f171ace47cbcf46a4",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "indents.scm",
+    "injections.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "Vue single-file component; its declarations live in the script block (injected JavaScript/TypeScript) and the template declares nothing",
+  "tags_kinds": [],
+  "status": "maintained"
+}

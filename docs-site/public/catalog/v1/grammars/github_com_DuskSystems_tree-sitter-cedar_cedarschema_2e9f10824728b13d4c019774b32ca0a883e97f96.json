@@ -1,0 +1,14 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/DuskSystems/tree-sitter-cedar",
+  "rev": "2e9f10824728b13d4c019774b32ca0a883e97f96",
+  "directory": "cedarschema",
+  "source_hash": "blake3:f8aad510e26f88f123c890482adbb87ebcda731954fee80de1a003d93cc33c38",
+  "license": "Apache-2.0",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "cedarschema"
+  ],
+  "status": "maintained"
+}

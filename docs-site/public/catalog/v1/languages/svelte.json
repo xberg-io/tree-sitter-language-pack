@@ -1,0 +1,22 @@
+{
+  "name": "svelte",
+  "aliases": [],
+  "extensions": [
+    "svelte"
+  ],
+  "grammar": "github.com/Himujjal/tree-sitter-svelte@60ea1d673a1a3eeeb597e098d9ada9ed0c79ef4b",
+  "queries_hash": "blake3:cf3266645d6c090c7aa8d237fdc35e8b73460bf824fef30307c3251d57b9d6df",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "indents.scm",
+    "injections.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "function"
+  ],
+  "status": "maintained"
+}

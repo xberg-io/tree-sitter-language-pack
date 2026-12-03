@@ -1,0 +1,23 @@
+{
+  "name": "agda",
+  "aliases": [],
+  "extensions": [
+    "agda"
+  ],
+  "grammar": "github.com/tree-sitter/tree-sitter-agda@e8d47a6987effe34d5595baf321d82d3519a8527#patches:8284e0032b4b",
+  "queries_hash": "blake3:4dc6a074ec47fe94083e56ff0abdb11f5e10f472a4f175511ee0a034a09c1f68",
+  "query_kinds": [
+    "highlights.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constructor",
+    "field",
+    "function",
+    "module",
+    "type"
+  ],
+  "status": "maintained"
+}

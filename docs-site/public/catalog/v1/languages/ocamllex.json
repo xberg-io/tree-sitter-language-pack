@@ -1,0 +1,20 @@
+{
+  "name": "ocamllex",
+  "aliases": [],
+  "extensions": [
+    "mll"
+  ],
+  "grammar": "github.com/atom-ocaml/tree-sitter-ocamllex@64d543e98b4092e2efe5d0c93d78ff4db9cbff39",
+  "queries_hash": "blake3:e937c08eb2aae15bf0f3a6f3df1561b5ba40c005fdf290c3349bbead49e6b62a",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "constant",
+    "function"
+  ],
+  "status": "maintained"
+}

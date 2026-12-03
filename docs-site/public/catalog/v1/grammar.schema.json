@@ -1,0 +1,105 @@
+{
+  "$defs": {
+    "PatchLock": {
+      "properties": {
+        "base_rev": {
+          "type": "string"
+        },
+        "blake3": {
+          "type": "string"
+        },
+        "path": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "path",
+        "blake3",
+        "base_rev"
+      ],
+      "type": "object"
+    },
+    "Status": {
+      "enum": [
+        "maintained",
+        "archived",
+        "pinned-only",
+        "replaced-by"
+      ],
+      "type": "string"
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "properties": {
+    "abi": {
+      "format": "uint32",
+      "minimum": 0,
+      "type": "integer"
+    },
+    "directory": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "kind": {
+      "type": "string"
+    },
+    "languages": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "license": {
+      "type": "string"
+    },
+    "local": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "patches": {
+      "items": {
+        "$ref": "#/$defs/PatchLock"
+      },
+      "type": "array"
+    },
+    "replaced_by": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "repo": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "rev": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "source_hash": {
+      "type": "string"
+    },
+    "status": {
+      "$ref": "#/$defs/Status"
+    }
+  },
+  "required": [
+    "kind",
+    "source_hash",
+    "license",
+    "abi",
+    "patches",
+    "languages",
+    "status"
+  ],
+  "title": "GrammarEntry",
+  "type": "object"
+}

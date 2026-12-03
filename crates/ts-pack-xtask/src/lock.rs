@@ -5,6 +5,7 @@
 //! license, the parser ABI, and the patch digests that produced them.
 
 use anyhow::{Context, Result, bail};
+use schemars::JsonSchema;
 use serde::{Deserialize, Serialize};
 use std::collections::BTreeMap;
 use std::fs;
@@ -41,7 +42,7 @@ pub struct GrammarLock {
     pub patches: Vec<PatchLock>,
 }
 
-#[derive(Debug, Clone, PartialEq, Eq, PartialOrd, Ord, Serialize, Deserialize)]
+#[derive(Debug, Clone, PartialEq, Eq, PartialOrd, Ord, Serialize, Deserialize, JsonSchema)]
 pub struct PatchLock {
     pub path: String,
     pub blake3: String,
@@ -297,6 +298,13 @@ pub fn generate(root: &Path, manifest: &Manifest) -> Result<Lock> {
         grammars,
         languages,
     })
+}
+
+/// Read the committed lock.
+pub fn load(root: &Path) -> Result<Lock> {
+    let path = project::lock_path(root);
+    let text = fs::read_to_string(&path).with_context(|| format!("read {}", path.display()))?;
+    serde_json::from_str(&text).with_context(|| format!("parse {}", path.display()))
 }
 
 /// Serialize deterministically, with a trailing newline.

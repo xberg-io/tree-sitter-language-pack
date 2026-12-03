@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/traxys/tree-sitter-lalrpop",
+  "rev": "27b0f7bb55b4cabd8f01a933d9ee6a49dbfc2192",
+  "source_hash": "blake3:2f6920bc5f9399ff3e8cf818fd7ae3c9a29d30bad8f528b4f6563a35bb715675",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "lalrpop"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "passwd",
+  "aliases": [],
+  "extensions": [],
+  "grammar": "github.com/ath3/tree-sitter-passwd@20239395eacdc2e0923a7e5683ad3605aee7b716",
+  "queries_hash": "blake3:af1349b9f5f9a1a6a0404dea36dcc9499bcb25c9adc112b7cc9a93cae41f3262",
+  "query_kinds": [],
+  "tags_status": "not-applicable",
+  "tags_reason": "account database file: each colon-separated entry holds user, uid, gid, gecos, home and shell values; the account name is data, not a declaration",
+  "tags_kinds": [],
+  "status": "maintained"
+}

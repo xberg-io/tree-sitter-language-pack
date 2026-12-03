@@ -1,0 +1,22 @@
+{
+  "name": "razor",
+  "aliases": [],
+  "extensions": [
+    "razor",
+    "cshtml"
+  ],
+  "grammar": "github.com/tris203/tree-sitter-razor@d4664e409caaea12f73c9525484e3cf88b1cf718",
+  "queries_hash": "blake3:b54d1d25ba8069d2b505516ac575384a3994d426c291b1d63c1ce6511ed4ba33",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "field",
+    "method",
+    "section"
+  ],
+  "status": "maintained"
+}

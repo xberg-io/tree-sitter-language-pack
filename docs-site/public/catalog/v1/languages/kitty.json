@@ -1,0 +1,15 @@
+{
+  "name": "kitty",
+  "aliases": [],
+  "extensions": [],
+  "grammar": "github.com/OXY2DEV/tree-sitter-kitty@0e3eca6e786356bd37b1633f5e8b5a1c864333c1",
+  "queries_hash": "blake3:801ea621e9f8a16b4e545f725fa88cbed63e5548c77286924765075ef8415c67",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "kitty.conf option lines set built-in options and map lines bind keys to built-in actions; the only user-named things, action_alias and kitten_alias, are shorthands for an action command line usable only in later map lines of the same config, not symbols worth indexing",
+  "tags_kinds": [],
+  "status": "maintained"
+}

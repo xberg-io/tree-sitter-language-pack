@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/pnx/tree-sitter-dotenv",
+  "rev": "4c9b86bcb61e3dac3225535f6eaf23487a66337f",
+  "source_hash": "blake3:f6eb64579ddc45e758e31d6441088f941cc3f0854b64e3ba00aeee97bc840e03",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "dotenv"
+  ],
+  "status": "maintained"
+}

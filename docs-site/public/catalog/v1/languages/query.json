@@ -1,0 +1,16 @@
+{
+  "name": "query",
+  "aliases": [],
+  "extensions": [],
+  "grammar": "github.com/tree-sitter-grammars/tree-sitter-query@8e9e223812ff30854fbc912adbec696ba5f0e023",
+  "queries_hash": "blake3:053f5aeb3a69723cc3b4a629fc7ec97c54524e7ea9a354da3ac0eb486b9454bb",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "injections.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "tree-sitter query patterns are anonymous; capture names label match results and are not declarations",
+  "tags_kinds": [],
+  "status": "maintained"
+}

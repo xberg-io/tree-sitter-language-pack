@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/tree-sitter-grammars/tree-sitter-bicep",
+  "rev": "bff59884307c0ab009bd5e81afd9324b46a6c0f9",
+  "source_hash": "blake3:2ae4cdb7ecabc2b704d83391ac08e0962e4ee342775f7be4d3ceb663300d8338",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "bicep"
+  ],
+  "status": "maintained"
+}

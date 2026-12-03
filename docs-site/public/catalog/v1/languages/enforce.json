@@ -1,0 +1,30 @@
+{
+  "name": "enforce",
+  "aliases": [],
+  "extensions": [
+    "enforce"
+  ],
+  "grammar": "github.com/simonvic/tree-sitter-enforce@f6daeccf744141c13b4a94c39d7de22307173735",
+  "queries_hash": "blake3:2698e7601e1741add4c7946f34f1112526a01c5c7c012a1da59ddf028341aee3",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "indents.scm",
+    "injections.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constant",
+    "constructor",
+    "enum",
+    "field",
+    "function",
+    "method",
+    "type",
+    "variable"
+  ],
+  "status": "maintained"
+}

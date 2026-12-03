@@ -1,0 +1,16 @@
+{
+  "name": "tmux",
+  "aliases": [],
+  "extensions": [],
+  "grammar": "github.com/Freed-Wu/tree-sitter-tmux@d974a14c2ca7b6303588c813e120864db0f7ab02",
+  "queries_hash": "blake3:bb8ed0a97981e9be867375d0c2fc12e2439da05dcdf5d3609121184637945605",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "injections.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "tmux.conf command lines (set-option, bind-key); no named definitions",
+  "tags_kinds": [],
+  "status": "maintained"
+}

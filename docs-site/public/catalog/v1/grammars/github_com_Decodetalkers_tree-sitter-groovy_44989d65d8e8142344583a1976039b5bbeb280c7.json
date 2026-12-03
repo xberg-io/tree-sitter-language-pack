@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/Decodetalkers/tree-sitter-groovy",
+  "rev": "44989d65d8e8142344583a1976039b5bbeb280c7",
+  "source_hash": "blake3:bce54f4864b1296258035a5cf96a85231132717315ba8710fd736b47748a005d",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "groovy"
+  ],
+  "status": "maintained"
+}

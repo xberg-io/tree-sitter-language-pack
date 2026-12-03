@@ -1,0 +1,19 @@
+{
+  "name": "ledger",
+  "aliases": [],
+  "extensions": [
+    "ldg",
+    "ledger",
+    "journal"
+  ],
+  "grammar": "github.com/cbarrete/tree-sitter-ledger@d5f3973cfe2d42f98819336ce6334ada75b7696f",
+  "queries_hash": "blake3:4f219c418398b3b7231875d53029609d68c45e2d7dd693afc3065bf52acf7626",
+  "query_kinds": [
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "type"
+  ],
+  "status": "maintained"
+}

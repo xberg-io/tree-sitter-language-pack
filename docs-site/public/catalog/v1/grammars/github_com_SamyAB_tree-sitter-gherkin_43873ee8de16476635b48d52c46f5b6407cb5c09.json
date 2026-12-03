@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/SamyAB/tree-sitter-gherkin",
+  "rev": "43873ee8de16476635b48d52c46f5b6407cb5c09",
+  "source_hash": "blake3:1b91bc756e0879766c89bbea7523522cd2c6f5c5e276c6bf0cd66d71db4b20d8",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "gherkin"
+  ],
+  "status": "maintained"
+}

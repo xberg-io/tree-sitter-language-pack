@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/gbprod/tree-sitter-twig",
+  "rev": "2208d2a3c3ee7ef378e97df2e51c18feb7ee9dfc",
+  "source_hash": "blake3:bdae1db755cdc5543b2ac8ef1aabdb24ff6436f878d3bb784df0ac5bf9883333",
+  "license": "WTFPL",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "twig"
+  ],
+  "status": "maintained"
+}

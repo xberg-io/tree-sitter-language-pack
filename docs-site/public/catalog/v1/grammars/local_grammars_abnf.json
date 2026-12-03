@@ -1,0 +1,12 @@
+{
+  "kind": "local",
+  "local": "grammars/abnf",
+  "source_hash": "blake3:0312751f4f02d310510a27180203ce429d9536a7f4f3eba7dc06ff8dc53b0041",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "abnf"
+  ],
+  "status": "maintained"
+}

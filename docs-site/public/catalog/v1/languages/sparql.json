@@ -1,0 +1,14 @@
+{
+  "name": "sparql",
+  "aliases": [],
+  "extensions": [
+    "sparql"
+  ],
+  "grammar": "github.com/GordianDziwis/tree-sitter-sparql@1ef52d35a73a2a5f2e433ecfd1c751c1360a923b",
+  "queries_hash": "blake3:af1349b9f5f9a1a6a0404dea36dcc9499bcb25c9adc112b7cc9a93cae41f3262",
+  "query_kinds": [],
+  "tags_status": "not-applicable",
+  "tags_reason": "RDF query statements; PREFIX lines alias namespaces and query variables are bound per query, not declared",
+  "tags_kinds": [],
+  "status": "maintained"
+}

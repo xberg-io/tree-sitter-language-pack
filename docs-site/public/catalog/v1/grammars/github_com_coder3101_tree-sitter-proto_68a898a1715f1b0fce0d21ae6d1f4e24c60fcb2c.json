@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/coder3101/tree-sitter-proto",
+  "rev": "68a898a1715f1b0fce0d21ae6d1f4e24c60fcb2c",
+  "source_hash": "blake3:2de9138abaf27c2a336266937c8a2d01efb571b3d4c03bd1b341cced4fa68ec2",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "proto"
+  ],
+  "status": "maintained"
+}

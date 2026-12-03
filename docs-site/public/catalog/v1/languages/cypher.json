@@ -1,0 +1,17 @@
+{
+  "name": "cypher",
+  "aliases": [],
+  "extensions": [
+    "cypher",
+    "cql"
+  ],
+  "grammar": "github.com/taekwombo/tree-sitter-cypher@8f156a9ef57843a4f37650b9237de09364e5a5ff",
+  "queries_hash": "blake3:b7f38865b8a2c777e39bd9ef17138e54ab6b2ba8ab6a25395882c8a4dc32ed05",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "graph query statements; MATCH/CREATE clauses bind pattern variables for one query, not reusable declarations",
+  "tags_kinds": [],
+  "status": "maintained"
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/minijackson/tree-sitter-snl",
+  "rev": "846e2d6809ac5863a15b5494f20fd267c21221c8",
+  "source_hash": "blake3:7db120b915f0afa22122ab503ff724247cd363a85c8fcc3a4728acdc0dcd08a3",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "snl"
+  ],
+  "status": "maintained"
+}

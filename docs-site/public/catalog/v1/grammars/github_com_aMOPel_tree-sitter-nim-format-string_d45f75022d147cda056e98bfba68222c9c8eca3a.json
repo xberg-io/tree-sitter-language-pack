@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/aMOPel/tree-sitter-nim-format-string",
+  "rev": "d45f75022d147cda056e98bfba68222c9c8eca3a",
+  "source_hash": "blake3:44e91326739e650f85acba262860b3dad569923f72c2dc980b5e51b85a2a5cb6",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "nim_format_string"
+  ],
+  "status": "maintained"
+}

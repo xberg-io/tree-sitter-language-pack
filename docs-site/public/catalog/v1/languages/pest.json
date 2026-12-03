@@ -1,0 +1,19 @@
+{
+  "name": "pest",
+  "aliases": [],
+  "extensions": [
+    "pest"
+  ],
+  "grammar": "github.com/pest-parser/tree-sitter-pest@c19629a0c50e6ca2485c3b154b1dde841a08d169",
+  "queries_hash": "blake3:aecfe3330981d95c933cabad7e4ccd0e14e81d7f1c1043c4aaf832d2ef2491ff",
+  "query_kinds": [
+    "highlights.scm",
+    "indents.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "function"
+  ],
+  "status": "maintained"
+}

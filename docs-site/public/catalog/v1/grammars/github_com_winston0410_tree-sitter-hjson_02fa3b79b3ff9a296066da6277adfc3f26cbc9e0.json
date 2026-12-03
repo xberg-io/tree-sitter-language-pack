@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/winston0410/tree-sitter-hjson",
+  "rev": "02fa3b79b3ff9a296066da6277adfc3f26cbc9e0",
+  "source_hash": "blake3:1734b339da5cfd89b1edd4a6ed8c7f35efc46494ab3733a42b0d7fd87bca455f",
+  "license": "MIT",
+  "abi": 13,
+  "patches": [],
+  "languages": [
+    "hjson"
+  ],
+  "status": "maintained"
+}

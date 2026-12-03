@@ -1,0 +1,22 @@
+{
+  "name": "nasm",
+  "aliases": [],
+  "extensions": [
+    "nasm"
+  ],
+  "grammar": "github.com/naclsn/tree-sitter-nasm@d1b3638d017f2a8585e26dcfc66fe1df94185e30",
+  "queries_hash": "blake3:ac55234cbf6152edf73d91d2ee1d72d80f9141d66b8dac0fe92d27270c7929fd",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constant",
+    "label",
+    "macro"
+  ],
+  "status": "maintained"
+}

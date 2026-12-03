@@ -1,0 +1,26 @@
+{
+  "name": "rescript",
+  "aliases": [],
+  "extensions": [
+    "res",
+    "resi"
+  ],
+  "grammar": "github.com/rescript-lang/tree-sitter-rescript@d93f5cb4187bc233e8d76d2b19f4a2fe3084bce7",
+  "queries_hash": "blake3:29e47f559982c64ec31a9f20a9a1c461e900b3ab0c1a79e4eb496f492f8ecfe5",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "constructor",
+    "field",
+    "function",
+    "module",
+    "type",
+    "variable"
+  ],
+  "status": "maintained"
+}

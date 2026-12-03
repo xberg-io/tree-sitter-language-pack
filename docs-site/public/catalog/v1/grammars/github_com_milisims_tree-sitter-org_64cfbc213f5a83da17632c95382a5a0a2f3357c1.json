@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/milisims/tree-sitter-org",
+  "rev": "64cfbc213f5a83da17632c95382a5a0a2f3357c1",
+  "source_hash": "blake3:48f7721b10368f44f74a19a689c54c5c99bd657687e415bef278faf4bbfb3c7e",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "org"
+  ],
+  "status": "maintained"
+}

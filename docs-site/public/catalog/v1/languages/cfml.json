@@ -1,0 +1,22 @@
+{
+  "name": "cfml",
+  "aliases": [],
+  "extensions": [
+    "cfc"
+  ],
+  "grammar": "github.com/cfmleditor/tree-sitter-cfml/cfml@9d6502f83972dbc0f005c45be70c7f9d06d5b900",
+  "queries_hash": "blake3:3fc150c54f435d822010b1b21d56a4faa85c920b2ebae1dd5d8f4e2b3d069f59",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "indents.scm",
+    "injections.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "function"
+  ],
+  "status": "maintained"
+}

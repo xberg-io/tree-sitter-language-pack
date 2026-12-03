@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/novusnota/tree-sitter-ohm",
+  "rev": "a1de3e748a185a335b446613aaeff1eb10e83cdf",
+  "source_hash": "blake3:226a6a9d28a7ad5cb4cfc0fbdb4ee95f0cfa537736790c9cc401565c957abeff",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "ohm"
+  ],
+  "status": "maintained"
+}

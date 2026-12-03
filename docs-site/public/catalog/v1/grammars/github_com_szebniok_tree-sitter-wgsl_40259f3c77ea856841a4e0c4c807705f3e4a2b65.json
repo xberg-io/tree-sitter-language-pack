@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/szebniok/tree-sitter-wgsl",
+  "rev": "40259f3c77ea856841a4e0c4c807705f3e4a2b65",
+  "source_hash": "blake3:f46b3a15a3c4c85fc80cd8da9009811d8e4f5c41b1970ec7daa36f4fba531082",
+  "license": "MIT",
+  "abi": 13,
+  "patches": [],
+  "languages": [
+    "wgsl"
+  ],
+  "status": "maintained"
+}

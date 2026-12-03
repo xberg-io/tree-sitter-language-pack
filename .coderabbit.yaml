@@ -26,6 +26,7 @@ reviews:
     - "!e2e/**"
     - "!test_apps/**"
     - "!catalog/**"
+    - "!docs-site/public/catalog/**"
     - "!docs-site/src/content/docs/reference/**"
     - "!docs-site/src/snippets/generated/**"
     - "!sources/grammars.lock.json"

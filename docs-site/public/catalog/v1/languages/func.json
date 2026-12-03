@@ -1,0 +1,20 @@
+{
+  "name": "func",
+  "aliases": [],
+  "extensions": [
+    "fc"
+  ],
+  "grammar": "github.com/tree-sitter-grammars/tree-sitter-func@f780ca55e65e7d7360d0229331763e16c452fc98",
+  "queries_hash": "blake3:4a1e41ac40c4938a466390131861721ede1ce711134b389ebae26367ab0d35fa",
+  "query_kinds": [
+    "highlights.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "constant",
+    "function",
+    "variable"
+  ],
+  "status": "maintained"
+}

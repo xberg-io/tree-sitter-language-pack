@@ -1,0 +1,18 @@
+{
+  "name": "properties",
+  "aliases": [],
+  "extensions": [
+    "properties"
+  ],
+  "grammar": "github.com/tree-sitter-grammars/tree-sitter-properties@6310671b24d4e04b803577b1c675d765cbd5773b",
+  "queries_hash": "blake3:9e5cf2b00b5448ce0163977433688e998b7ca17ee82d21c97b70123ed3143e72",
+  "query_kinds": [
+    "highlights.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "variable"
+  ],
+  "status": "maintained"
+}

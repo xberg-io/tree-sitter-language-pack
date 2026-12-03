@@ -1,0 +1,14 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/cfmleditor/tree-sitter-cfml",
+  "rev": "9d6502f83972dbc0f005c45be70c7f9d06d5b900",
+  "directory": "cfml",
+  "source_hash": "blake3:df66697705d943306ddad3dcd8bc1da1dcfae7ad5faabe980d656ee7bfdc0549",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "cfml"
+  ],
+  "status": "maintained"
+}

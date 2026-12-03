@@ -1,0 +1,25 @@
+{
+  "name": "bitbake",
+  "aliases": [],
+  "extensions": [
+    "bb",
+    "bbappend",
+    "bbclass"
+  ],
+  "grammar": "github.com/tree-sitter-grammars/tree-sitter-bitbake@9e1af186266318c15899a35cb4f44feb3e1215dc",
+  "queries_hash": "blake3:35489f0a649fc75adc992d28465aac75803967ce7d9f79d74294a518f0b0e927",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "indents.scm",
+    "injections.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "function",
+    "variable"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "bsl",
+  "aliases": [],
+  "extensions": [
+    "bsl"
+  ],
+  "grammar": "github.com/alkoleft/tree-sitter-bsl/grammars/bsl@0276d95ff0e34e0df4c719243bd19ac1a9d92945",
+  "queries_hash": "blake3:fa8b1d5749b85bf9c0fde2ebe74dae98b0dc71bbc4d221b933e68add9b550dec",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "function",
+    "variable"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/mskelton/tree-sitter-styled",
+  "rev": "319cdcaa0346ba6db668a222d938e5c3569e2a51",
+  "source_hash": "blake3:e704c3a8020f39db3694fcaa544276287e65bd46380cdd6d8bdb184ac39c2414",
+  "license": "ISC",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "styled"
+  ],
+  "status": "maintained"
+}

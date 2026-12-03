@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/ram02z/tree-sitter-fish",
+  "rev": "b7f1d682941e0c62dfcd6bf9ef481638351bab16",
+  "source_hash": "blake3:aef411a6b19e7b044ec6861cc6528185de8e1b9deb5d4b721ffb6591896d8b42",
+  "license": "Unlicense",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "fish"
+  ],
+  "status": "maintained"
+}

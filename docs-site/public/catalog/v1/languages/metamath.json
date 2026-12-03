@@ -1,0 +1,20 @@
+{
+  "name": "metamath",
+  "aliases": [],
+  "extensions": [
+    "mm"
+  ],
+  "grammar": "git.sr.ht/~m4dh0rs3/tree-sitter-metamath@f42e2e0242b0a98ffd57acdfa8f96c0fe9a9c03e",
+  "queries_hash": "blake3:3222da5b8e9a7dde3a109dd12f0593f4a795a8021282c3687413f0e9fd0a54d4",
+  "query_kinds": [
+    "highlights.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "function",
+    "variable"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/markdoc-extra/tree-sitter-markdoc",
+  "rev": "e4211fe541a13350275e4684de79adfebe9a91f8",
+  "source_hash": "blake3:eba2f4c4d81efa7f1e8e9086d6dae550092bf87f862383efbad431ae10c8f4b5",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "markdoc"
+  ],
+  "status": "maintained"
+}

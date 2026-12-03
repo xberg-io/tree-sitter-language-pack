@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/xasc/tree-sitter-t32",
+  "rev": "45b3830dfd4684e4764c1486bb966ab37ab869fe",
+  "source_hash": "blake3:ca14c229bb8a14e01021b97de82302005381b01ca9889a093f3b31036e593633",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "t32"
+  ],
+  "status": "maintained"
+}

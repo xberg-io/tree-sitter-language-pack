@@ -1,0 +1,19 @@
+{
+  "name": "latex",
+  "aliases": [],
+  "extensions": [
+    "tex"
+  ],
+  "grammar": "github.com/latex-lsp/tree-sitter-latex@fa8df448fc2c0192a8c2f8cfc97de53cb2b4ecb9",
+  "queries_hash": "blake3:4e3a7f67a7d6e5b7a9db79cb3d96a4c133a70e8db7d6db9ef6b68f72aa34c72f",
+  "query_kinds": [
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "label",
+    "macro",
+    "section"
+  ],
+  "status": "maintained"
+}

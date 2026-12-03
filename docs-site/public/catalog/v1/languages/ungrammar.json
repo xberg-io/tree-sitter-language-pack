@@ -1,0 +1,20 @@
+{
+  "name": "ungrammar",
+  "aliases": [],
+  "extensions": [],
+  "grammar": "github.com/tree-sitter-grammars/tree-sitter-ungrammar@debd26fed283d80456ebafa33a06957b0c52e451",
+  "queries_hash": "blake3:65117f62c14d9e358d4472792c18378de4cd93d65442ec37835690ce5ef54a18",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "indents.scm",
+    "injections.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "function"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/khiner/tree-sitter-faust",
+  "rev": "598a393136ac393839a328e5690c4879d8e040d3",
+  "source_hash": "blake3:436e96ec4926474e530dbe2a9994a5a8dd18a7747a27e67a131d97c6711d1eca",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "faust"
+  ],
+  "status": "maintained"
+}

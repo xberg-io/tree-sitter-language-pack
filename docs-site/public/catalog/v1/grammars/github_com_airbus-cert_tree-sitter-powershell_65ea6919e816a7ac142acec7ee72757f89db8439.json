@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/airbus-cert/tree-sitter-powershell",
+  "rev": "65ea6919e816a7ac142acec7ee72757f89db8439",
+  "source_hash": "blake3:0c22811bc2544634565c4e216dd4833a83d9ee80f91bd242ac85ca11b0291f58",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "powershell"
+  ],
+  "status": "maintained"
+}

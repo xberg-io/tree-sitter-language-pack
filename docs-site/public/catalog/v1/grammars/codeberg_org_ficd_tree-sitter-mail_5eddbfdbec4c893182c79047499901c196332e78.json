@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://codeberg.org/ficd/tree-sitter-mail",
+  "rev": "5eddbfdbec4c893182c79047499901c196332e78",
+  "source_hash": "blake3:a3835a7331bda775ba1689b150585eb0bb3a534c216fb24c2dcafa630f02877d",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "mail"
+  ],
+  "status": "maintained"
+}

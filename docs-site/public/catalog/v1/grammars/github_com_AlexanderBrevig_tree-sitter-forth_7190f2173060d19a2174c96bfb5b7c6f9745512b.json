@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/AlexanderBrevig/tree-sitter-forth",
+  "rev": "7190f2173060d19a2174c96bfb5b7c6f9745512b",
+  "source_hash": "blake3:63281fa4443cd42f2f24e1aa0dab0ef6f61554ff678bde7a46a9e8fa2a7142d2",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "forth"
+  ],
+  "status": "maintained"
+}

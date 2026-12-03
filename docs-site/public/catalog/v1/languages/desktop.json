@@ -1,0 +1,19 @@
+{
+  "name": "desktop",
+  "aliases": [],
+  "extensions": [
+    "desktop"
+  ],
+  "grammar": "github.com/ValdezFOmar/tree-sitter-desktop@808dcf17dff1f3525ebee141f457b1620747df9a",
+  "queries_hash": "blake3:1650f6833e37ab32cb0b46fb1b57314e307afd6d06f2f3ec8aa8cf573882e12c",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "module"
+  ],
+  "status": "maintained"
+}

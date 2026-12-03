@@ -1,0 +1,21 @@
+{
+  "name": "twig",
+  "aliases": [],
+  "extensions": [
+    "twig"
+  ],
+  "grammar": "github.com/gbprod/tree-sitter-twig@2208d2a3c3ee7ef378e97df2e51c18feb7ee9dfc",
+  "queries_hash": "blake3:c778d412ca08f5faa99510e892da266e0110b3ff8ee1ece7fcd1c74cf519ed9b",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "macro",
+    "section",
+    "variable"
+  ],
+  "status": "maintained"
+}

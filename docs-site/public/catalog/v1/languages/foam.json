@@ -1,0 +1,18 @@
+{
+  "name": "foam",
+  "aliases": [],
+  "extensions": [],
+  "grammar": "github.com/FoamScience/tree-sitter-foam@f72e493dadcca6a334c113b4cbaf864460541de4",
+  "queries_hash": "blake3:188a2d61ef96857ea6bedfadd5e6671b3fa5fea6d5f43513bd0712871e8f065a",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "indents.scm",
+    "injections.scm",
+    "locals.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "OpenFOAM dictionary data files; nested keyed sub-dictionaries are configuration values, as in JSON or HOCON",
+  "tags_kinds": [],
+  "status": "maintained"
+}

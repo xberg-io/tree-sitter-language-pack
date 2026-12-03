@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/camdencheek/tree-sitter-go-mod",
+  "rev": "2e886870578eeba1927a2dc4bd2e2b3f598c5f9a",
+  "source_hash": "blake3:a84a761d38fd00c3a5fa2a5f9cbca29386d4029cbae7819d919f8f473c2ffee7",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "gomod"
+  ],
+  "status": "maintained"
+}

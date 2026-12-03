@@ -1,0 +1,14 @@
+{
+  "kind": "git",
+  "repo": "https://gitlab.com/cryptomilk/tree-sitter-rpmspec",
+  "rev": "ea82a3995d079055fa08133319a1f22aa68c5b4d",
+  "directory": "rpmspec",
+  "source_hash": "blake3:fc67646bb22c85eb54a17dcdab74c0daeea18cb26c28cf41ef52b25f2c6a088d",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "rpmspec"
+  ],
+  "status": "maintained"
+}

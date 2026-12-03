@@ -1,0 +1,17 @@
+{
+  "name": "abnf",
+  "aliases": [],
+  "extensions": [
+    "abnf"
+  ],
+  "grammar": "local:grammars/abnf",
+  "queries_hash": "blake3:a99cca86367f0adbf81e9efcf6cceab012402bca8fe5429a9c4c4dc6ed5ec2a4",
+  "query_kinds": [
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "function"
+  ],
+  "status": "maintained"
+}

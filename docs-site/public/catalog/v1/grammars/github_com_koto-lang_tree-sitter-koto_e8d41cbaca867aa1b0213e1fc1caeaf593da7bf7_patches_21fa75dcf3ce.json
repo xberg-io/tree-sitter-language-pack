@@ -1,0 +1,19 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/koto-lang/tree-sitter-koto",
+  "rev": "e8d41cbaca867aa1b0213e1fc1caeaf593da7bf7",
+  "source_hash": "blake3:5d8c03dec9572cb0e7629cab9a2bf992bf2a72cffdc1ec8ba101893c2eb29dc6",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [
+    {
+      "path": "patches/koto/serialize-buffer-overflow.patch",
+      "blake3": "blake3:1fb56f8cee0fcbe3e2643f4d7da96f3e11cfe6af2d057da2ad92e5115c27c208",
+      "base_rev": "e8d41cbaca867aa1b0213e1fc1caeaf593da7bf7"
+    }
+  ],
+  "languages": [
+    "koto"
+  ],
+  "status": "maintained"
+}

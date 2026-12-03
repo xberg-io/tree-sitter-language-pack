@@ -1,0 +1,19 @@
+{
+  "name": "pug",
+  "aliases": [],
+  "extensions": [
+    "pug"
+  ],
+  "grammar": "github.com/zealot128/tree-sitter-pug@13e9195370172c86a8b88184cc358b23b677cc46",
+  "queries_hash": "blake3:77a33172a47a632ce3ed8a73cf4162bd3b265822d3164bacf43393303f00b479",
+  "query_kinds": [
+    "highlights.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "macro",
+    "section"
+  ],
+  "status": "maintained"
+}

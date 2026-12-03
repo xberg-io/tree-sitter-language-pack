@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/ath3/tree-sitter-hosts",
+  "rev": "301b9379ce7dfc8bdbe2c2699a6887dcb73953f9",
+  "source_hash": "blake3:21f95bd80fcb346a65fc9745dfeb4c1e32d439aa5a8e7f8877972b6f5ee1c223",
+  "license": "Unlicense",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "hosts"
+  ],
+  "status": "maintained"
+}

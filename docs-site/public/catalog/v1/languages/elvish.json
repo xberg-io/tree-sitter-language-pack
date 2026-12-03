@@ -1,0 +1,20 @@
+{
+  "name": "elvish",
+  "aliases": [],
+  "extensions": [
+    "elv"
+  ],
+  "grammar": "github.com/elves/tree-sitter-elvish@5e7210d945425b77f82cbaebc5af4dd3e1ad40f5",
+  "queries_hash": "blake3:a9cacb0f97f341a276c2161a8fc62359fd76df9b9af8ca34ede957b2bd5d8a70",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "function",
+    "variable"
+  ],
+  "status": "maintained"
+}

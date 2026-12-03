@@ -1,0 +1,12 @@
+{
+  "name": "tsql",
+  "aliases": [],
+  "extensions": [],
+  "grammar": "github.com/Crary-Systems/tree-sitter-tsql@443d2bc774f1d779af7dcabcc99160fb24da96e6",
+  "queries_hash": "blake3:af1349b9f5f9a1a6a0404dea36dcc9499bcb25c9adc112b7cc9a93cae41f3262",
+  "query_kinds": [],
+  "tags_status": "grammar-blocked",
+  "tags_reason": "the grammar has no DDL nodes: CREATE TABLE/PROCEDURE/FUNCTION/VIEW statements are not parsed as declarations, and error recovery turns their keywords into function calls, so no definition name can be captured",
+  "tags_kinds": [],
+  "status": "maintained"
+}

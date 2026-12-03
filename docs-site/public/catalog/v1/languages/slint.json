@@ -1,0 +1,21 @@
+{
+  "name": "slint",
+  "aliases": [],
+  "extensions": [
+    "slint"
+  ],
+  "grammar": "github.com/slint-ui/tree-sitter-slint@b22bb31bd1cf1dfc47e7432197a9474b62d05b14",
+  "queries_hash": "blake3:2029557a47853cc7afc146f465d7e4c0e2713ab7c60be41350b8da8d59d9d89c",
+  "query_kinds": [
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "enum",
+    "field",
+    "interface",
+    "method"
+  ],
+  "status": "maintained"
+}

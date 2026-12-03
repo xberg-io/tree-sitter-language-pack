@@ -1,0 +1,14 @@
+{
+  "name": "klog",
+  "aliases": [],
+  "extensions": [
+    "klg"
+  ],
+  "grammar": "github.com/Ansimorph/tree-sitter-klog@0b215fe75bdeb8368546e3cee36aca8c19212d06",
+  "queries_hash": "blake3:af1349b9f5f9a1a6a0404dea36dcc9499bcb25c9adc112b7cc9a93cae41f3262",
+  "query_kinds": [],
+  "tags_status": "not-applicable",
+  "tags_reason": "klog time-tracking records: date headers and entries of durations, time ranges and descriptive tags; runtime record data, not source that declares names",
+  "tags_kinds": [],
+  "status": "maintained"
+}

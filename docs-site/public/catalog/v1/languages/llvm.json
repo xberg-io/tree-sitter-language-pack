@@ -1,0 +1,21 @@
+{
+  "name": "llvm",
+  "aliases": [],
+  "extensions": [
+    "ll"
+  ],
+  "grammar": "github.com/benwilliamgraham/tree-sitter-llvm@2914786ae6774d4c4e25a230f4afe16aa68fe1c1",
+  "queries_hash": "blake3:cb9e9ecfe2d3a08b2a52837db3f934c39e6c16be4905914d176d5cf0933b7cd3",
+  "query_kinds": [
+    "highlights.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "constant",
+    "function",
+    "type",
+    "variable"
+  ],
+  "status": "maintained"
+}

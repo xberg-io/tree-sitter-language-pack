@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://codeberg.org/kpbaks/tree-sitter-lua-format-string",
+  "rev": "b275a217e651a71b0b90816ed8eb1e99bf6fdd25",
+  "source_hash": "blake3:5b17e029bfe8a9e097a88dba35fe387b618fb8e694f5fdb89e34050b7c118399",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "lua_format_string"
+  ],
+  "status": "maintained"
+}

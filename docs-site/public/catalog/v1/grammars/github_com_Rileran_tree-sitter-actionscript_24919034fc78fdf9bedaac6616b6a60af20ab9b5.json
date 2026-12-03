@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/Rileran/tree-sitter-actionscript",
+  "rev": "24919034fc78fdf9bedaac6616b6a60af20ab9b5",
+  "source_hash": "blake3:67c5abf2ef0d4070402bc18f50b6b8e002d14bc6c8dc832dab78420f330f34e7",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "actionscript"
+  ],
+  "status": "maintained"
+}

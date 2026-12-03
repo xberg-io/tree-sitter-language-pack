@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/joker1007/tree-sitter-rbs",
+  "rev": "ff2d91789c0edec421b5c51bad79f59a2abfa81e",
+  "source_hash": "blake3:71bbfe19b6d5a0ea6a619ee545a6cfb05610e51339352b20b962a389bf3d774e",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "rbs"
+  ],
+  "status": "maintained"
+}

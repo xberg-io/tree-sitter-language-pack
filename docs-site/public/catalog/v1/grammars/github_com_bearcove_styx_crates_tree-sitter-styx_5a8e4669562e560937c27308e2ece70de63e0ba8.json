@@ -1,0 +1,14 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/bearcove/styx",
+  "rev": "5a8e4669562e560937c27308e2ece70de63e0ba8",
+  "directory": "crates/tree-sitter-styx",
+  "source_hash": "blake3:a57e654a91f83d72fded97c6689f9b76b0ab074baeaeeab99c423c98995bcd20",
+  "license": "Apache-2.0",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "styx"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "task",
+  "aliases": [],
+  "extensions": [
+    "task"
+  ],
+  "grammar": "github.com/alexanderbrevig/tree-sitter-task@ed4fb3674dd2d889c36e121f7173099290452af2",
+  "queries_hash": "blake3:af1349b9f5f9a1a6a0404dea36dcc9499bcb25c9adc112b7cc9a93cae41f3262",
+  "query_kinds": [],
+  "tags_status": "not-applicable",
+  "tags_reason": "task-list lines (keywords, dates, identifiers) in the tree-sitter-task todo format; no declarations",
+  "tags_kinds": [],
+  "status": "maintained"
+}

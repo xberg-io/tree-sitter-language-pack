@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/jakestanger/tree-sitter-corn",
+  "rev": "464654742cbfd3a3de560aba120998f1d5dfa844",
+  "source_hash": "blake3:3a17018f776f57b5d06950a45c1facca15fa2b76a9de0bee78ea43b8a2de4cae",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "corn"
+  ],
+  "status": "maintained"
+}

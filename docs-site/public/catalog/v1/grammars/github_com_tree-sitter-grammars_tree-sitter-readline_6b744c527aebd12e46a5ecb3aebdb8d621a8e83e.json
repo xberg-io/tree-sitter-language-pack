@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/tree-sitter-grammars/tree-sitter-readline",
+  "rev": "6b744c527aebd12e46a5ecb3aebdb8d621a8e83e",
+  "source_hash": "blake3:aedd07d1b0b40d734572505a6164a69e7899045017c6073d20add8f68cdf1c8a",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "readline"
+  ],
+  "status": "maintained"
+}

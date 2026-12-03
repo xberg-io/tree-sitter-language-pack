@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/mi2ebi/tree-sitter-nearley",
+  "rev": "12d01113e194c8e83f6341aab8c2a5f21db9cac9",
+  "source_hash": "blake3:eb6988c12b945a298e372f46ffe1d0e291f92e552ad527a20b44857c86e94f02",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "nearley"
+  ],
+  "status": "maintained"
+}

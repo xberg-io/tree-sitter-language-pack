@@ -1,0 +1,21 @@
+{
+  "name": "corn",
+  "aliases": [],
+  "extensions": [
+    "corn"
+  ],
+  "grammar": "github.com/jakestanger/tree-sitter-corn@464654742cbfd3a3de560aba120998f1d5dfa844",
+  "queries_hash": "blake3:9de34f0be86c9bf35cb8a4ee5c9c42be7382aa8572c55b0f7f1f27787d202614",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "indents.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "constant"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,22 @@
+{
+  "name": "applescript",
+  "aliases": [],
+  "extensions": [
+    "applescript",
+    "scpt"
+  ],
+  "grammar": "github.com/waddie/tree-sitter-applescript@e47cf0c9ae03055aedcc086e62f41004a112e1a3",
+  "queries_hash": "blake3:4e7c8478022ca5e55a754d3f73eaf646a5a9584ab1fc1b41b4479a3cd8c20979",
+  "query_kinds": [
+    "highlights.scm",
+    "indents.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "field",
+    "function"
+  ],
+  "status": "maintained"
+}

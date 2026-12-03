@@ -1,0 +1,27 @@
+{
+  "name": "sway",
+  "aliases": [],
+  "extensions": [
+    "sw"
+  ],
+  "grammar": "github.com/FuelLabs/tree-sitter-sway@9b7845ce06ecb38b040c3940970b4fd0adc331d1",
+  "queries_hash": "blake3:e757f196e9692359983e0a676a82e94e34f58138681f02f2568c6817a80fa485",
+  "query_kinds": [
+    "highlights.scm",
+    "indents.scm",
+    "injections.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constant",
+    "enum",
+    "field",
+    "function",
+    "interface",
+    "method"
+  ],
+  "status": "maintained"
+}

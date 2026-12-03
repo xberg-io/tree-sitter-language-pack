@@ -1,0 +1,28 @@
+{
+  "name": "vala",
+  "aliases": [],
+  "extensions": [
+    "vala",
+    "vapi"
+  ],
+  "grammar": "github.com/matbme/tree-sitter-vala@31a08784cc74b61cb10c5d8314cf8a8aa98aa9a8",
+  "queries_hash": "blake3:da94b128b1b1e866b1462c1948420b26cbb818a5025d618b74cc55784e9db636",
+  "query_kinds": [
+    "highlights.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constant",
+    "constructor",
+    "enum",
+    "field",
+    "function",
+    "interface",
+    "method",
+    "module",
+    "type"
+  ],
+  "status": "maintained"
+}

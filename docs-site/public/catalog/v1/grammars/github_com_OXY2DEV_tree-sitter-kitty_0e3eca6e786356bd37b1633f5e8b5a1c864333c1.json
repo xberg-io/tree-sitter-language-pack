@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/OXY2DEV/tree-sitter-kitty",
+  "rev": "0e3eca6e786356bd37b1633f5e8b5a1c864333c1",
+  "source_hash": "blake3:d70791400a036e6af943231c20eaa6e7013533858438a8d006c6246e81e819a4",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "kitty"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/monaqa/tree-sitter-mermaid",
+  "rev": "90ae195b31933ceb9d079abfa8a3ad0a36fee4cc",
+  "source_hash": "blake3:3314ecde0a41c15e4d5d5dd6b8b40a2bfa11f0e5108d922976e8a54317013322",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "mermaid"
+  ],
+  "status": "maintained"
+}

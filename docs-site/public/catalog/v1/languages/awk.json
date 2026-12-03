@@ -1,0 +1,18 @@
+{
+  "name": "awk",
+  "aliases": [],
+  "extensions": [
+    "awk"
+  ],
+  "grammar": "github.com/Beaglefoot/tree-sitter-awk@34bbdc7cce8e803096f47b625979e34c1be38127",
+  "queries_hash": "blake3:55deaaa1216a6dfdeb889a133daccb526bffe398cb6f0b4fab8ee55181ee5461",
+  "query_kinds": [
+    "highlights.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "function"
+  ],
+  "status": "maintained"
+}

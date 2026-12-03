@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/matoous/tree-sitter-fga",
+  "rev": "b17d4593107baea124197bc8a034579c90e9ff12",
+  "source_hash": "blake3:834d0c480015a871bfa40a0dacaf4353757a2dfb1ce10c4c2714a1f0573277ca",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "fga"
+  ],
+  "status": "maintained"
+}

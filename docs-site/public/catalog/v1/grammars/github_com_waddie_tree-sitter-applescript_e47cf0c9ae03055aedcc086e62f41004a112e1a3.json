@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/waddie/tree-sitter-applescript",
+  "rev": "e47cf0c9ae03055aedcc086e62f41004a112e1a3",
+  "source_hash": "blake3:30094671d7b5ba8085df373ba1a05f50e73a05a47b28298181594f3996668e5d",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "applescript"
+  ],
+  "status": "maintained"
+}

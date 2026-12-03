@@ -1,0 +1,29 @@
+{
+  "name": "squirrel",
+  "aliases": [],
+  "extensions": [
+    "squirrel",
+    "nut"
+  ],
+  "grammar": "github.com/tree-sitter-grammars/tree-sitter-squirrel@072c969749e66f000dba35a33c387650e203e96e",
+  "queries_hash": "blake3:cb37d470efdae13b1f208c0741c45346026c65d52d388a1df449b210bb332f70",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "indents.scm",
+    "injections.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constant",
+    "enum",
+    "field",
+    "function",
+    "method",
+    "variable"
+  ],
+  "status": "maintained"
+}

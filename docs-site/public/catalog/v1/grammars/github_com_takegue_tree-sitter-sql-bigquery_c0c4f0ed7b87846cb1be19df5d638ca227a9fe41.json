@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/takegue/tree-sitter-sql-bigquery",
+  "rev": "c0c4f0ed7b87846cb1be19df5d638ca227a9fe41",
+  "source_hash": "blake3:5d467b6ed79d6079bdcbe9047042b20bad9f2e7dd018758a1dbe3f0a23523a03",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "sql_bigquery"
+  ],
+  "status": "maintained"
+}

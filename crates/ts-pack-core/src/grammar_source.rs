@@ -19,8 +19,15 @@ pub struct GrammarSource {
     /// same source and patch set.
     pub grammar_id: String,
     /// `blake3:<64 hex>` over the compiled source after patches.
+    ///
+    /// Changes when the compiled bytes change: a source edit, a patch that changes
+    /// them, or a generator update. A patch-file edit that leaves the compiled
+    /// bytes unchanged changes [`Self::grammar_id`] but not this value.
     pub source_hash: String,
     /// `blake3:<64 hex>` over the effective query set.
+    ///
+    /// Changes when a bundled or overlay query changes, independently of the
+    /// parser source.
     pub queries_hash: String,
     /// Upstream repository, absent for a local grammar.
     pub repo: Option<String>,

@@ -1,0 +1,21 @@
+{
+  "name": "magik",
+  "aliases": [],
+  "extensions": [
+    "magik"
+  ],
+  "grammar": "github.com/krn-robin/tree-sitter-magik@ed72470ac75542bf4b6e6ba683a3f4489d75c647",
+  "queries_hash": "blake3:4254cf7f98bb9303689558260c3652d25bff78ac146ffc02b1655dd9a60c09f0",
+  "query_kinds": [
+    "highlights.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "constant",
+    "function",
+    "method",
+    "variable"
+  ],
+  "status": "maintained"
+}

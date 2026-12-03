@@ -1,0 +1,27 @@
+{
+  "name": "pony",
+  "aliases": [],
+  "extensions": [
+    "pony"
+  ],
+  "grammar": "github.com/tree-sitter-grammars/tree-sitter-pony@73ff874ae4c9e9b45462673cbc0a1e350e2522a7",
+  "queries_hash": "blake3:b3009d9251194d56f3429ea7f925a72213cc19e0dd19ed008a3e276eee16d9b0",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "indents.scm",
+    "injections.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constructor",
+    "field",
+    "interface",
+    "method",
+    "type"
+  ],
+  "status": "maintained"
+}

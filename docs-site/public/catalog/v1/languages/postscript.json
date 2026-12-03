@@ -1,0 +1,19 @@
+{
+  "name": "postscript",
+  "aliases": [],
+  "extensions": [
+    "ps",
+    "eps"
+  ],
+  "grammar": "local:grammars/postscript",
+  "queries_hash": "blake3:536157651101babe24c9486f2bca24c0eb8805f6a17483e2949fac176aae188b",
+  "query_kinds": [
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "function",
+    "variable"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,33 @@
+{
+  "name": "c3",
+  "aliases": [],
+  "extensions": [
+    "c3",
+    "c3i",
+    "c3t"
+  ],
+  "grammar": "github.com/c3lang/tree-sitter-c3@a279a2fe3c3ed07b40ded315cf72de8a76236dae",
+  "queries_hash": "blake3:74f32344775365546a13e55b2ccb15bfee9e1f61a66e793d913fd53b21681614",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "indents.scm",
+    "injections.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constant",
+    "enum",
+    "field",
+    "function",
+    "interface",
+    "macro",
+    "method",
+    "module",
+    "type",
+    "variable"
+  ],
+  "status": "maintained"
+}

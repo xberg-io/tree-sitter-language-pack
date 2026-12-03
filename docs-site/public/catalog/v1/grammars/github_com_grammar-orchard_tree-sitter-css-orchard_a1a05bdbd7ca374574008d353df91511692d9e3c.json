@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-orchard/tree-sitter-css-orchard",
+  "rev": "a1a05bdbd7ca374574008d353df91511692d9e3c",
+  "source_hash": "blake3:23c791e5df9b5558ab2a339dc83b79fafbc1d7344b27858ec729fadaa4c28f14",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "css"
+  ],
+  "status": "maintained"
+}

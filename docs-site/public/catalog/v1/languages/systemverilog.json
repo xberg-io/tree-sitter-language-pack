@@ -1,0 +1,25 @@
+{
+  "name": "systemverilog",
+  "aliases": [],
+  "extensions": [
+    "sv",
+    "svh"
+  ],
+  "grammar": "github.com/gmlarumbe/tree-sitter-systemverilog@ad3921ba232ba50cf95935bf07554b63b39a1e39",
+  "queries_hash": "blake3:3eb8cd842b723fc68864ea0e6b5e929d2be842ca25b9c6913de2825457080a44",
+  "query_kinds": [
+    "highlights.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constant",
+    "function",
+    "interface",
+    "method",
+    "module",
+    "type"
+  ],
+  "status": "maintained"
+}

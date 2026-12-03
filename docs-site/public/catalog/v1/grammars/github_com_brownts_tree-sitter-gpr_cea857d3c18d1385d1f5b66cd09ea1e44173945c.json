@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/brownts/tree-sitter-gpr",
+  "rev": "cea857d3c18d1385d1f5b66cd09ea1e44173945c",
+  "source_hash": "blake3:bdb02459c0db814e67c5df02f19b969c121557f4415d0ccbe70cf747267b2b85",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "gpr"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "fusion",
+  "aliases": [],
+  "extensions": [
+    "fusion"
+  ],
+  "grammar": "gitlab.com/jirgn/tree-sitter-fusion@19db2f47ba4c3a0f6238d4ae0e2abfca16e61dd6",
+  "queries_hash": "blake3:d63039adc95c07e1d550beb145da593a0f41628c1c0409205190f8de8895291e",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "indents.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,29 @@
+{
+  "name": "groovy",
+  "aliases": [
+    "gradle"
+  ],
+  "extensions": [
+    "groovy",
+    "gradle"
+  ],
+  "grammar": "github.com/Decodetalkers/tree-sitter-groovy@44989d65d8e8142344583a1976039b5bbeb280c7",
+  "queries_hash": "blake3:baefdb73e46ac55227af178507ab830b4898ae9094bdcb3d32c00889f2bce9df",
+  "query_kinds": [
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constant",
+    "constructor",
+    "enum",
+    "field",
+    "function",
+    "interface",
+    "method",
+    "module",
+    "variable"
+  ],
+  "status": "maintained"
+}

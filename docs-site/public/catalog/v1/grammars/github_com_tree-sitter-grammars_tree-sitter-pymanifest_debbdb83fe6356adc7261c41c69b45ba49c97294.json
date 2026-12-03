@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/tree-sitter-grammars/tree-sitter-pymanifest",
+  "rev": "debbdb83fe6356adc7261c41c69b45ba49c97294",
+  "source_hash": "blake3:c1a19fbd4a968343d0039f06ca840ec9bd5e1ed58b8cbfba7974878dc172b61a",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "pymanifest"
+  ],
+  "status": "maintained"
+}

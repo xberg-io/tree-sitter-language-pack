@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/PorterAtGoogle/tree-sitter-textproto",
+  "rev": "568471b80fd8793d37ed01865d8c2208a9fefd1b",
+  "source_hash": "blake3:35dc672a11d7bef4b1be8569e8ed4d4e0394dfdbd3f61c15f5d72787ffa1aac3",
+  "license": "ISC",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "textproto"
+  ],
+  "status": "maintained"
+}

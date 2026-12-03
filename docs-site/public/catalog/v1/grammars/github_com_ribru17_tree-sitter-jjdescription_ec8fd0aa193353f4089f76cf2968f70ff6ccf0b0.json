@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/ribru17/tree-sitter-jjdescription",
+  "rev": "ec8fd0aa193353f4089f76cf2968f70ff6ccf0b0",
+  "source_hash": "blake3:76ff77fb408462da06bca32571db109bce48d6bdac56007f8b763b84016f163f",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "jjdescription"
+  ],
+  "status": "maintained"
+}

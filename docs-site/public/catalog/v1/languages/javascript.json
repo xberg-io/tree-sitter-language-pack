@@ -1,0 +1,29 @@
+{
+  "name": "javascript",
+  "aliases": [],
+  "extensions": [
+    "js",
+    "jsx",
+    "mjs",
+    "cjs"
+  ],
+  "grammar": "github.com/grammar-orchard/tree-sitter-javascript-orchard@c1cb25379be133c2ed7b34bf88680ee13136d09c",
+  "queries_hash": "blake3:e716a0820a46d85657a5974db4c22a0cb98da6359ab339d5db451e6405f207e8",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constant",
+    "constructor",
+    "field",
+    "function",
+    "method",
+    "variable"
+  ],
+  "status": "maintained"
+}

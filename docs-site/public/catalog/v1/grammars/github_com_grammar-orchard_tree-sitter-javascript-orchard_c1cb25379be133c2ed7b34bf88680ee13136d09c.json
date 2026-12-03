@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-orchard/tree-sitter-javascript-orchard",
+  "rev": "c1cb25379be133c2ed7b34bf88680ee13136d09c",
+  "source_hash": "blake3:7315694e1e5e960be011ba2ec75575a2abc8e92b183c9222729d732b393f666b",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "javascript"
+  ],
+  "status": "maintained"
+}

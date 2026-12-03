@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/the-mikedavis/tree-sitter-edoc",
+  "rev": "74774af7b45dd9cefbf9510328fc6ff2374afc50",
+  "source_hash": "blake3:46c9290e3736853e94c0e3edd18d14ba15e2c5cb711a42359c487283a5225ea2",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "edoc"
+  ],
+  "status": "maintained"
+}

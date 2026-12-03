@@ -1,0 +1,25 @@
+{
+  "name": "smali",
+  "aliases": [],
+  "extensions": [
+    "smali"
+  ],
+  "grammar": "github.com/tree-sitter-grammars/tree-sitter-smali@fdfa6a1febc43c7467aa7e937b87b607956f2346",
+  "queries_hash": "blake3:aa516abe9e534a008f9881d8a678f4ca2986b9e80d8e3c8bc5bf61a0de50fe43",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "indents.scm",
+    "injections.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constructor",
+    "field",
+    "method"
+  ],
+  "status": "maintained"
+}

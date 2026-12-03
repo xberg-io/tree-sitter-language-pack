@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/sourcegraph/tree-sitter-jsonnet",
+  "rev": "ddd075f1939aed8147b7aa67f042eda3fce22790",
+  "source_hash": "blake3:72958864bab6ba428f4649e99e6b1f6d368daf9b12f9bbac305be73750127592",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "jsonnet"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,18 @@
+{
+  "name": "dot",
+  "aliases": [],
+  "extensions": [
+    "dot",
+    "gv"
+  ],
+  "grammar": "github.com/rydesun/tree-sitter-dot@80327abbba6f47530edeb0df9f11bd5d5c93c14d",
+  "queries_hash": "blake3:01833c7c448c09ece42a4eb90012c82314821be6a4d9a296ca5b3f028991b56d",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "Graphviz graph description: a node exists by being mentioned (in an edge or a node statement that only sets its drawing attributes), so there is no declaration site, and graph, subgraph and cluster ids are drawing data local to the file",
+  "tags_kinds": [],
+  "status": "maintained"
+}

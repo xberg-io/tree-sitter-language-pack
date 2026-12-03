@@ -1,0 +1,20 @@
+{
+  "name": "wast",
+  "aliases": [],
+  "extensions": [
+    "wast"
+  ],
+  "grammar": "github.com/mkatychev/tree-sitter-wasm/wast@ec42b8446502783edad7f34cbfd0d9051ea672ee",
+  "queries_hash": "blake3:40e6053cc78c2efcba1fb742069c23040164ccefdd9efe3ed1d8117ce04d6864",
+  "query_kinds": [
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "function",
+    "module",
+    "type",
+    "variable"
+  ],
+  "status": "maintained"
+}

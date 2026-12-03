@@ -1,0 +1,14 @@
+{
+  "name": "dunstrc",
+  "aliases": [],
+  "extensions": [],
+  "grammar": "github.com/rotmh/tree-sitter-dunstrc@9cb9d5cc51cf5e2a47bb2a0e2f2e519ff11c1431",
+  "queries_hash": "blake3:f2750978a448e1732090007d32df7a111d5c5ecb543cc155655fd9204c022849",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "dunst notification-daemon configuration: `[section]` headers and `key = value` assignments set built-in options; keys and section names are configuration data, not declarations",
+  "tags_kinds": [],
+  "status": "maintained"
+}

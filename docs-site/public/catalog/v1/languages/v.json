@@ -1,0 +1,26 @@
+{
+  "name": "v",
+  "aliases": [],
+  "extensions": [
+    "v"
+  ],
+  "grammar": "github.com/nedpals/tree-sitter-v@fee18d64a51127b32a221a56509f77c942d9923f",
+  "queries_hash": "blake3:d1dd02180b23cd63b2c6e6ac7ff3d184984c318e9764a02c8fbdc4dce1ae4979",
+  "query_kinds": [
+    "highlights.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constant",
+    "enum",
+    "function",
+    "interface",
+    "method",
+    "module",
+    "type",
+    "variable"
+  ],
+  "status": "maintained"
+}

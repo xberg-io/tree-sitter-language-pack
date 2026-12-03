@@ -1,0 +1,20 @@
+{
+  "name": "wikitext",
+  "aliases": [],
+  "extensions": [
+    "wikitext"
+  ],
+  "grammar": "github.com/santhoshtr/tree-sitter-wikitext@ed3827f9bde7ef77ab8ba71554d66ab2ba0b7fe2",
+  "queries_hash": "blake3:26ef1e89e7499d169bab978897214ab9e64f31ab59e3a880a5ad23371117c6b2",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "injections.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "section"
+  ],
+  "status": "maintained"
+}

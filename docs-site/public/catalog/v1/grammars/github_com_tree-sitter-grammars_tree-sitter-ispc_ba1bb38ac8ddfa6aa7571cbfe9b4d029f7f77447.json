@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/tree-sitter-grammars/tree-sitter-ispc",
+  "rev": "ba1bb38ac8ddfa6aa7571cbfe9b4d029f7f77447",
+  "source_hash": "blake3:ccf12347fb94949398c1c1773db3c04d9d524f75923e8887907d6a20dadd593d",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "ispc"
+  ],
+  "status": "maintained"
+}

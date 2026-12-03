@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/UserNobody14/tree-sitter-dart",
+  "rev": "0038280b774b65c1b89ba7fec50624d8baed9fe1",
+  "source_hash": "blake3:3fd45c804e9b72e74b77625e55efbc79524806b9636ffc0a2600fcf888b875c0",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "dart"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,14 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/tree-sitter-grammars/tree-sitter-hcl",
+  "rev": "64ad62785d442eb4d45df3a1764962dafd5bc98b",
+  "directory": "dialects/terraform",
+  "source_hash": "blake3:affdda3e4bf1855f5579164c820fc09c85a5cf910fd3dcb14fd2622cc227d6e8",
+  "license": "Apache-2.0",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "terraform"
+  ],
+  "status": "maintained"
+}

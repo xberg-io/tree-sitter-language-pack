@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/accordproject/concerto-tree-sitter",
+  "rev": "920ba23ea93af56b19dfc38fcddf80b3ddc62685",
+  "source_hash": "blake3:a59cbc2bdb16db35949a4a77a9787fd3f4eae80e3cb1ff41e06fe9712ef3dfb6",
+  "license": "Apache-2.0",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "concerto"
+  ],
+  "status": "maintained"
+}

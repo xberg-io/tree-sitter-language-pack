@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/synaptiko/tree-sitter-xit",
+  "rev": "a4fad351bfa5efdcb379b40c36671413fbe9caac",
+  "source_hash": "blake3:6744a0c8b87123e1074a9b4282aa3c6047507ec6ba80448b2e3143d936241d27",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "xit"
+  ],
+  "status": "maintained"
+}

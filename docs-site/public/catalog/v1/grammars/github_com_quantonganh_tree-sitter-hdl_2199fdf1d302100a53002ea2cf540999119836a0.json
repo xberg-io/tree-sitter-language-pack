@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/quantonganh/tree-sitter-hdl",
+  "rev": "2199fdf1d302100a53002ea2cf540999119836a0",
+  "source_hash": "blake3:62386fccd5b4224037e8b4871c4b4c91317817216d9e07883c499c8bba9f7e50",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "hdl"
+  ],
+  "status": "maintained"
+}

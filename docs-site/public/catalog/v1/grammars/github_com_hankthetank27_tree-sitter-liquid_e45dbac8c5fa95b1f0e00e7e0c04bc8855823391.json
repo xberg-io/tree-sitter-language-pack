@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/hankthetank27/tree-sitter-liquid",
+  "rev": "e45dbac8c5fa95b1f0e00e7e0c04bc8855823391",
+  "source_hash": "blake3:baef3cd1382b82b8154aa17120287b11df1a012193270d631c82cce155d6b332",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "liquid"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,31 @@
+{
+  "name": "swift",
+  "aliases": [],
+  "extensions": [
+    "swift"
+  ],
+  "grammar": "github.com/alex-pinkus/tree-sitter-swift@a8bf5cf40bf3ff4588ebbfe40b71c7df5754681f",
+  "queries_hash": "blake3:a7f56a5b27bb8c4d85cfaa70d281e5ebe1c6deb4b90fee8fa61b3b5471e12599",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "indents.scm",
+    "injections.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constant",
+    "constructor",
+    "enum",
+    "field",
+    "function",
+    "interface",
+    "method",
+    "type",
+    "variable"
+  ],
+  "status": "maintained"
+}

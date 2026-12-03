@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://codeberg.org/maribu/tree-sitter-proverif",
+  "rev": "7741807092c4009c1fe4c3648da60ca72b1b80f1",
+  "source_hash": "blake3:7f57cce9d9cfe235266f5ad56e5b1cecbe05fd978e4ad7c636bbc09f3a77de35",
+  "license": "0BSD",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "proverif"
+  ],
+  "status": "maintained"
+}

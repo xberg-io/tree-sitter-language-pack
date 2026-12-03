@@ -1,0 +1,16 @@
+{
+  "name": "sflog",
+  "aliases": [],
+  "extensions": [
+    "sflog"
+  ],
+  "grammar": "github.com/aheber/tree-sitter-sfapex/sflog@06b8d2dc9258066df4139592c876bf5c37ce9fe5",
+  "queries_hash": "blake3:c21d993fa4915ca097650fa15d290561773be1e795d6c6dc86f9a03bb54fec07",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "Salesforce debug log lines; runtime output, not source",
+  "tags_kinds": [],
+  "status": "maintained"
+}

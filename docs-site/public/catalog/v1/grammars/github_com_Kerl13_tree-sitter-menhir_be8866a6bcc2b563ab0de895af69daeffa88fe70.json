@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/Kerl13/tree-sitter-menhir",
+  "rev": "be8866a6bcc2b563ab0de895af69daeffa88fe70",
+  "source_hash": "blake3:43192bea78819a80d2b9de2374e161059b894e180440d9f7ad2a4d8920ebaa3f",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "menhir"
+  ],
+  "status": "maintained"
+}

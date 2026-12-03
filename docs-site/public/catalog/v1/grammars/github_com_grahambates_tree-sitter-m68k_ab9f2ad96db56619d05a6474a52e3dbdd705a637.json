@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grahambates/tree-sitter-m68k",
+  "rev": "ab9f2ad96db56619d05a6474a52e3dbdd705a637",
+  "source_hash": "blake3:93ebb3a0c1cde9fcd4778b78b0d4db65f08a48a4b10aa914c57c221fd7a14ed7",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "m68k"
+  ],
+  "status": "maintained"
+}

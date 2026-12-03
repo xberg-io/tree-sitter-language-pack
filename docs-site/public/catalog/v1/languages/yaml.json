@@ -1,0 +1,19 @@
+{
+  "name": "yaml",
+  "aliases": [],
+  "extensions": [
+    "yaml",
+    "yml"
+  ],
+  "grammar": "github.com/tree-sitter-grammars/tree-sitter-yaml@a1c4812a73ec5e089de8e441fdea3a921e8d5079#patches:9a5808fe3db1",
+  "queries_hash": "blake3:8b816b435e3133d6340c70390362c3f714945b2ad2fd062ad16b7bd1d001d279",
+  "query_kinds": [
+    "highlights.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "label"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,22 @@
+{
+  "name": "ld",
+  "aliases": [],
+  "extensions": [
+    "ld"
+  ],
+  "grammar": "github.com/mtoohey31/tree-sitter-ld@0e9695ae0ede47b8744a8e2ad44d4d40c5d4e4c9",
+  "queries_hash": "blake3:4b7959da0419de2902f1b949b42b25415bd99df69cdf1c1e54059654d15e0386",
+  "query_kinds": [
+    "highlights.scm",
+    "indents.scm",
+    "injections.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "label",
+    "section",
+    "variable"
+  ],
+  "status": "maintained"
+}

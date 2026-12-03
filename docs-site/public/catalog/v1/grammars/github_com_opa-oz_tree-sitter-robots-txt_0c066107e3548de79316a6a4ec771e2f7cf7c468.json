@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/opa-oz/tree-sitter-robots-txt",
+  "rev": "0c066107e3548de79316a6a4ec771e2f7cf7c468",
+  "source_hash": "blake3:8aec74ce5a3d3105db84d64bd549dc864e749526403841623c87ebd5f5bdc969",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "robots_txt"
+  ],
+  "status": "maintained"
+}

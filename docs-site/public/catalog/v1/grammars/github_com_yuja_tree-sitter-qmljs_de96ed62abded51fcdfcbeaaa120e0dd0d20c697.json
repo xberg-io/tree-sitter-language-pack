@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/yuja/tree-sitter-qmljs",
+  "rev": "de96ed62abded51fcdfcbeaaa120e0dd0d20c697",
+  "source_hash": "blake3:ea7d2d160f6c2e0b714432f383906877a8f920ce5a7a6862429e79b99f913931",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "qmljs"
+  ],
+  "status": "maintained"
+}

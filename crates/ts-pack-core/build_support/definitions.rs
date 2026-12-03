@@ -21,6 +21,9 @@ pub(crate) struct LanguageDefinition {
     abi_version: Option<u32>,
     #[serde(default)]
     pub(crate) extensions: Vec<String>,
+    /// Alternative names that resolve to this language.
+    #[serde(default)]
+    pub(crate) aliases: Vec<String>,
     #[serde(default)]
     pub(crate) ambiguous: BTreeMap<String, Vec<String>>,
     /// Override for the C symbol name when it differs from the language name.

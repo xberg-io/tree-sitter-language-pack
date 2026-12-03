@@ -1,0 +1,16 @@
+{
+  "name": "embeddedtemplate",
+  "aliases": [],
+  "extensions": [
+    "erb"
+  ],
+  "grammar": "github.com/tree-sitter/tree-sitter-embedded-template@3499d85f0a0d937c507a4a65368f2f63772786e1",
+  "queries_hash": "blake3:bcadac447f1f3d1866671d3688ec40128597082cb898e4fb0239f5c27ce85390",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "ERB/EJS template layer; all definitions live in the injected Ruby or JavaScript",
+  "tags_kinds": [],
+  "status": "maintained"
+}

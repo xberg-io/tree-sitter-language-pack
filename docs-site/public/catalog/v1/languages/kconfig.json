@@ -1,0 +1,21 @@
+{
+  "name": "kconfig",
+  "aliases": [],
+  "extensions": [],
+  "grammar": "github.com/tree-sitter-grammars/tree-sitter-kconfig@9ac99fe4c0c27a35dc6f757cef534c646e944881",
+  "queries_hash": "blake3:93eda7cc1da29504e4a143fe5d98d0691f996da07fbcef8c4ad3950623fe0e72",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "indents.scm",
+    "injections.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "module",
+    "variable"
+  ],
+  "status": "maintained"
+}

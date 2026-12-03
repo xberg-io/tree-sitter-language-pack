@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/vito/tree-sitter-bass",
+  "rev": "28dc7059722be090d04cd751aed915b2fee2f89a",
+  "source_hash": "blake3:bd48b0b9eef873df1ba8c4dedac68da58f6c8d49590225bf2509e18ea54f26e7",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "bass"
+  ],
+  "status": "maintained"
+}

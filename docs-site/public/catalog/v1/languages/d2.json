@@ -1,0 +1,19 @@
+{
+  "name": "d2",
+  "aliases": [],
+  "extensions": [
+    "d2"
+  ],
+  "grammar": "github.com/ravsii/tree-sitter-d2@7bba28221d8c466d28b725124494bf89219326fd",
+  "queries_hash": "blake3:f3d65122808929cfd174e0debdec14ac0e460cb3866c77d442196366a454159f",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "injections.scm",
+    "locals.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "diagram description; its identifiers name shapes and connections to draw, not program symbols",
+  "tags_kinds": [],
+  "status": "maintained"
+}

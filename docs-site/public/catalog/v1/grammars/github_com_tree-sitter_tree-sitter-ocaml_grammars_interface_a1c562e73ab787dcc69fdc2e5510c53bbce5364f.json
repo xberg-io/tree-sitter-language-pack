@@ -1,0 +1,14 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/tree-sitter/tree-sitter-ocaml",
+  "rev": "a1c562e73ab787dcc69fdc2e5510c53bbce5364f",
+  "directory": "grammars/interface",
+  "source_hash": "blake3:afd0e96d86fcdfd6baedb140cf83d17d50bde10129ebc6d2e16cc77262f6ad73",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "ocaml_interface"
+  ],
+  "status": "maintained"
+}

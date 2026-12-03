@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/latex-lsp/tree-sitter-bibtex",
+  "rev": "8d04ed27b3bc7929f14b7df9236797dab9f3fa66",
+  "source_hash": "blake3:2f97470b669e3fa1802dfc531769f81d06a5698806d736b1acfafd6c0c188884",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "bibtex"
+  ],
+  "status": "maintained"
+}

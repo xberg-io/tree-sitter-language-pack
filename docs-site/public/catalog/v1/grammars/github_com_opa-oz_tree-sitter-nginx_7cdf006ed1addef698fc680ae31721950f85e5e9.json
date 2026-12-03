@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/opa-oz/tree-sitter-nginx",
+  "rev": "7cdf006ed1addef698fc680ae31721950f85e5e9",
+  "source_hash": "blake3:431d9d5674a04d811ea4399ba46f4f3f39b93386e48bfc36892475a8dacc4c7b",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "nginx"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,22 @@
+{
+  "name": "ql",
+  "aliases": [],
+  "extensions": [
+    "ql"
+  ],
+  "grammar": "github.com/tree-sitter/tree-sitter-ql@d9d6c853caf0f882e6371e4d4da5817c48c8a8d8",
+  "queries_hash": "blake3:8f4e2f43df769c28b293abfb8aa7a48622c7cd1d05fb5cad0da83bae162d14ba",
+  "query_kinds": [
+    "highlights.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "function",
+    "method",
+    "module",
+    "type"
+  ],
+  "status": "maintained"
+}

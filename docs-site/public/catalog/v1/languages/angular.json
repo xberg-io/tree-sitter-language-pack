@@ -1,0 +1,17 @@
+{
+  "name": "angular",
+  "aliases": [],
+  "extensions": [],
+  "grammar": "github.com/dlvandenberg/tree-sitter-angular@38a8014ed5452cd6b7cf1399c00177a1f5374256",
+  "queries_hash": "blake3:d7a5739bfff5bdaae9b9157b65867d2451dc3f1139f38bb6773c2545212c0ef8",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "indents.scm",
+    "injections.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "Angular component templates; the component classes, inputs and methods are declared in the TypeScript file that owns the template",
+  "tags_kinds": [],
+  "status": "maintained"
+}

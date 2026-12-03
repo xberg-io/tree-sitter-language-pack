@@ -1,0 +1,14 @@
+{
+  "name": "luap",
+  "aliases": [],
+  "extensions": [],
+  "grammar": "github.com/tree-sitter-grammars/tree-sitter-luap@c134aaec6acf4fa95fe4aa0dc9aba3eacdbbe55a",
+  "queries_hash": "blake3:3ef7c20bf68a7309b49bd54c9a8d78e3c543fe169e44aff22438e5c882789787",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "Lua pattern (regex-like) strings; no declarations",
+  "tags_kinds": [],
+  "status": "maintained"
+}

@@ -1,0 +1,14 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/amaanq/tree-sitter-csv",
+  "rev": "f6bf6e35eb0b95fbadea4bb39cb9709507fcb181",
+  "directory": "csv",
+  "source_hash": "blake3:3bba26ef7b38ee15b1950b470e128131e6b38c1eb74179aede682073a460e795",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "csv"
+  ],
+  "status": "maintained"
+}

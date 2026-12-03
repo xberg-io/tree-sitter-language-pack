@@ -1,0 +1,14 @@
+{
+  "name": "jjrevset",
+  "aliases": [],
+  "extensions": [
+    "jjrevset"
+  ],
+  "grammar": "github.com/bryceberger/tree-sitter-jjrevset@d9af23944b884ec528b505f41d81923bb3136a51",
+  "queries_hash": "blake3:af1349b9f5f9a1a6a0404dea36dcc9499bcb25c9adc112b7cc9a93cae41f3262",
+  "query_kinds": [],
+  "tags_status": "not-applicable",
+  "tags_reason": "Jujutsu revset expression: identifiers name commits and bookmarks in the repository and functions such as `ancestors()` are builtin calls, so the file declares nothing",
+  "tags_kinds": [],
+  "status": "maintained"
+}

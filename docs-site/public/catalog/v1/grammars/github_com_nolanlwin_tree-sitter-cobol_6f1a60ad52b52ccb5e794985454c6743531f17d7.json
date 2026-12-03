@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/nolanlwin/tree-sitter-cobol",
+  "rev": "6f1a60ad52b52ccb5e794985454c6743531f17d7",
+  "source_hash": "blake3:32bc2609faa4b89a12dc3eb7080c45d8a5bd5053b78b09282d0ac136b09da386",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "cobol"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "meson",
+  "aliases": [],
+  "extensions": [
+    "meson"
+  ],
+  "grammar": "github.com/Decodetalkers/tree-sitter-meson@3c4304db4aca0498c5c6e238b5e1c0050bd986da",
+  "queries_hash": "blake3:cf47f5719db2c3004c676a8f64118e2487af0bd435cb2916670b3a3c08e5663f",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "variable"
+  ],
+  "status": "maintained"
+}

@@ -21,6 +21,9 @@ pub struct ManifestEntry {
     #[serde(default)]
     pub extensions: Vec<String>,
     #[allow(dead_code)]
+    #[serde(default)]
+    pub aliases: Vec<String>,
+    #[allow(dead_code)]
     pub c_symbol: Option<String>,
     pub license: Option<String>,
 }

@@ -1,0 +1,12 @@
+{
+  "name": "lua_format_string",
+  "aliases": [],
+  "extensions": [],
+  "grammar": "codeberg.org/kpbaks/tree-sitter-lua-format-string@b275a217e651a71b0b90816ed8eb1e99bf6fdd25",
+  "queries_hash": "blake3:af1349b9f5f9a1a6a0404dea36dcc9499bcb25c9adc112b7cc9a93cae41f3262",
+  "query_kinds": [],
+  "tags_status": "not-applicable",
+  "tags_reason": "Lua string.format syntax injected inside a string literal; it declares nothing",
+  "tags_kinds": [],
+  "status": "maintained"
+}

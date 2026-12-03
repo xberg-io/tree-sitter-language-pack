@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/imustafin/tree-sitter-eiffel",
+  "rev": "ec098b67b98b7f5da10f8d66bdb6c52fc91341fc",
+  "source_hash": "blake3:66d3808cd4bfa140977c363259eb4355f4b8da6faee89f625f9f353f0e78f399",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "eiffel"
+  ],
+  "status": "maintained"
+}

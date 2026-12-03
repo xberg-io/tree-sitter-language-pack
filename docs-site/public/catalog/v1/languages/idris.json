@@ -1,0 +1,27 @@
+{
+  "name": "idris",
+  "aliases": [],
+  "extensions": [
+    "idr"
+  ],
+  "grammar": "github.com/kayhide/tree-sitter-idris@5104c80fda9cb767f8d8000452c38ddf09ecb382",
+  "queries_hash": "blake3:75a88699f9b7ada4ac83db951dc422d74c49e273a7d767f515b3ebb10bf9ccac",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constructor",
+    "field",
+    "function",
+    "interface",
+    "method",
+    "module",
+    "type"
+  ],
+  "status": "maintained"
+}

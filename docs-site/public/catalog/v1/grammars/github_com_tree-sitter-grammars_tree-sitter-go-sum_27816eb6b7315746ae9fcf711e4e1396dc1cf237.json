@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/tree-sitter-grammars/tree-sitter-go-sum",
+  "rev": "27816eb6b7315746ae9fcf711e4e1396dc1cf237",
+  "source_hash": "blake3:c8bfafa58dcfa477df5cb439000b9229c2d04ca21a342cf8bb22a2e3c20dc886",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "gosum"
+  ],
+  "status": "maintained"
+}

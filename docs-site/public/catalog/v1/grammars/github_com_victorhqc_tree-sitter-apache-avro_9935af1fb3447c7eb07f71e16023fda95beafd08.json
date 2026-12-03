@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/victorhqc/tree-sitter-apache-avro",
+  "rev": "9935af1fb3447c7eb07f71e16023fda95beafd08",
+  "source_hash": "blake3:6e0c9b79774b0d59ed145f6a8cbb4822884c75c11c1753e8e2ec7983495d970a",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "avro"
+  ],
+  "status": "maintained"
+}

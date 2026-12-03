@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/alemuller/tree-sitter-ninja",
+  "rev": "0a95cfdc0745b6ae82f60d3a339b37f19b7b9267",
+  "source_hash": "blake3:5bb0a86f70f047ed6d4469b4bf7d6a30cead44942dd91e43f9f8bd14423472ba",
+  "license": "MIT",
+  "abi": 13,
+  "patches": [],
+  "languages": [
+    "ninja"
+  ],
+  "status": "maintained"
+}

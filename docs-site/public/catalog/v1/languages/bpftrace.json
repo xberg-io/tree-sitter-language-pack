@@ -1,0 +1,21 @@
+{
+  "name": "bpftrace",
+  "aliases": [],
+  "extensions": [
+    "bt"
+  ],
+  "grammar": "github.com/sgruszka/tree-sitter-bpftrace@fbfd2612d3a8f56973672d978fe9facd7c33dbb4",
+  "queries_hash": "blake3:e37b5d28d3e2af5828aadd48286e15d6f7e0a464aa5417f030298ec242c98203",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "injections.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "macro",
+    "variable"
+  ],
+  "status": "maintained"
+}

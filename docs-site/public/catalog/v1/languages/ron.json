@@ -1,0 +1,20 @@
+{
+  "name": "ron",
+  "aliases": [],
+  "extensions": [
+    "ron"
+  ],
+  "grammar": "github.com/tree-sitter-grammars/tree-sitter-ron@78938553b93075e638035f624973083451b29055",
+  "queries_hash": "blake3:35909e6a9c7a5ccd742675e58457646e028d0f1e428856f6e047e81e17d84c2f",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "indents.scm",
+    "injections.scm",
+    "locals.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "Rusty Object Notation data serialization; struct names are type tags on values, not declarations",
+  "tags_kinds": [],
+  "status": "maintained"
+}

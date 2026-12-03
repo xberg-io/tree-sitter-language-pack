@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/tree-sitter-grammars/tree-sitter-poe-filter",
+  "rev": "205a7d576984feb38a9fc2d8cfe729617f9e0548",
+  "source_hash": "blake3:b38efbed9e471a46e8b6e3d44c24b17fa977751e6adb6dfa1872c2d88cf20034",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "poe_filter"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,19 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/tree-sitter/tree-sitter-agda",
+  "rev": "e8d47a6987effe34d5595baf321d82d3519a8527",
+  "source_hash": "blake3:710976a839d21be9b6072d91791c0713f885b48b6b71bdd7a8958818a079bced",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [
+    {
+      "path": "patches/agda/indent-stack-underflow.patch",
+      "blake3": "blake3:5ef48ea61e816b57e2d2053660172668d8a7ca5470dc00086c2aeae3a2764f45",
+      "base_rev": "e8d47a6987effe34d5595baf321d82d3519a8527"
+    }
+  ],
+  "languages": [
+    "agda"
+  ],
+  "status": "maintained"
+}

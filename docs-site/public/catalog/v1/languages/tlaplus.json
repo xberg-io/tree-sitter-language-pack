@@ -1,0 +1,24 @@
+{
+  "name": "tlaplus",
+  "aliases": [],
+  "extensions": [
+    "tla"
+  ],
+  "grammar": "github.com/tlaplus-community/tree-sitter-tlaplus@add40814fda369f6efd989977b2c498aaddde984#patches:c7520983a36e",
+  "queries_hash": "blake3:d2ad2976b0ecfa66935ebca96a83c0bc151a296bdc98487a9943d454299341a9",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "injections.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "constant",
+    "function",
+    "module",
+    "variable"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,14 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/mkatychev/tree-sitter-wasm",
+  "rev": "ec42b8446502783edad7f34cbfd0d9051ea672ee",
+  "directory": "wast",
+  "source_hash": "blake3:04b338a2c3c8a9f24000c23d7bc9af3a5b7d5b1ee521d17320525f6a8f665b0e",
+  "license": "Apache-2.0",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "wast"
+  ],
+  "status": "maintained"
+}

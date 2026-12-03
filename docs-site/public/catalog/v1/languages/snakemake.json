@@ -1,0 +1,26 @@
+{
+  "name": "snakemake",
+  "aliases": [],
+  "extensions": [
+    "smk"
+  ],
+  "grammar": "github.com/osthomas/tree-sitter-snakemake@68010430c3e51c0e84c1ce21c6551df0e2469f51#patches:1af902bb8f9f",
+  "queries_hash": "blake3:d9d8ac98d826624c25daf848ca60be04fdd9a60792075c6d3462693811468e34",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "indents.scm",
+    "injections.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constant",
+    "function",
+    "method",
+    "module"
+  ],
+  "status": "maintained"
+}

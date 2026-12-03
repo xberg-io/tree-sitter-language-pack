@@ -1,0 +1,24 @@
+{
+  "name": "vb",
+  "aliases": [],
+  "extensions": [
+    "vb"
+  ],
+  "grammar": "github.com/CodeAnt-AI/tree-sitter-vb-dotnet@cfca210ce8fdcb5245bd9cd5c47ce0a21a8488d5",
+  "queries_hash": "blake3:fbafa687cbb807da32fd85fc93b191c251eba64c8dc12667f96a7712c674470e",
+  "query_kinds": [
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constant",
+    "enum",
+    "field",
+    "interface",
+    "method",
+    "module",
+    "type"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "gpr",
+  "aliases": [],
+  "extensions": [
+    "gpr"
+  ],
+  "grammar": "github.com/brownts/tree-sitter-gpr@cea857d3c18d1385d1f5b66cd09ea1e44173945c",
+  "queries_hash": "blake3:36de43d761f71176919dced051e5cd5de304562bdb7b25d9f67e384bb6fc1656",
+  "query_kinds": [
+    "highlights.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "module",
+    "type",
+    "variable"
+  ],
+  "status": "maintained"
+}

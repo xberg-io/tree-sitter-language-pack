@@ -1,0 +1,22 @@
+{
+  "name": "quint",
+  "aliases": [],
+  "extensions": [
+    "qnt"
+  ],
+  "grammar": "github.com/gruhn/tree-sitter-quint@228f411597d2001c8f1fefb25f692007e4b5ea77",
+  "queries_hash": "blake3:27d057d165ca188ebdbdc0a7eb6843104f53d73bb5bb7046a573d51423bcc765",
+  "query_kinds": [
+    "highlights.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "constant",
+    "function",
+    "module",
+    "type",
+    "variable"
+  ],
+  "status": "maintained"
+}

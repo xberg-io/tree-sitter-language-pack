@@ -1,0 +1,19 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/tree-sitter-grammars/tree-sitter-yaml",
+  "rev": "a1c4812a73ec5e089de8e441fdea3a921e8d5079",
+  "source_hash": "blake3:771cc28fbcbd9d5d1072c4ec61196c8e6fe18141c70cfc7370d6afefac2d1d8e",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [
+    {
+      "path": "patches/yaml/serialize-buffer-overflow.patch",
+      "blake3": "blake3:a4f98be8e21fc969c12a544fffa5bc01d2163d17fb6421398ab826e82a4d533d",
+      "base_rev": "a1c4812a73ec5e089de8e441fdea3a921e8d5079"
+    }
+  ],
+  "languages": [
+    "yaml"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "haskell_persistent",
+  "aliases": [],
+  "extensions": [],
+  "grammar": "github.com/MercuryTechnologies/tree-sitter-haskell-persistent@577259b4068b2c281c9ebf94c109bd50a74d5857",
+  "queries_hash": "blake3:8ea1c81a5ca0343a49f763d6a84834a3eb2be248403d988298294d8e647d7a6c",
+  "query_kinds": [
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constant",
+    "field"
+  ],
+  "status": "maintained"
+}

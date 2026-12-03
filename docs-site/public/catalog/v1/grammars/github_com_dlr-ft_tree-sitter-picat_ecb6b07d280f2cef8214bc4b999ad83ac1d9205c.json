@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/dlr-ft/tree-sitter-picat",
+  "rev": "ecb6b07d280f2cef8214bc4b999ad83ac1d9205c",
+  "source_hash": "blake3:955a1b0c6e2372ddf951083a80ee703c06c82679e970eae843ae20871810a935",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "picat"
+  ],
+  "status": "maintained"
+}

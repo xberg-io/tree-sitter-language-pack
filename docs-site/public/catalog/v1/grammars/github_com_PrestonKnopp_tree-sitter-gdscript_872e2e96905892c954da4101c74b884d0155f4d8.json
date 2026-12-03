@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/PrestonKnopp/tree-sitter-gdscript",
+  "rev": "872e2e96905892c954da4101c74b884d0155f4d8",
+  "source_hash": "blake3:d15512c716bba37e0ea29c30f83f5ce329c65c2bdd8b2a16aa2f659e425bc3d5",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "gdscript"
+  ],
+  "status": "maintained"
+}

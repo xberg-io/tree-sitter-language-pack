@@ -1,0 +1,19 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/usagi-coffee/tree-sitter-abl",
+  "rev": "0caa50726a3006eba419eabc30892d0d7944cd86",
+  "source_hash": "blake3:cc9a205a2b5c2dcea5015117b62ee84929c8597b9d1316694230c19c478eaeb2",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [
+    {
+      "path": "patches/abl/directive-keyword-spans.patch",
+      "blake3": "blake3:bec8f44702121e5bbef7f8319b24485bdc785ef111301e38a9157f430e81fa68",
+      "base_rev": "0caa50726a3006eba419eabc30892d0d7944cd86"
+    }
+  ],
+  "languages": [
+    "abl"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/Flakebi/tree-sitter-llvm-mir",
+  "rev": "d166ff8c5950f80b0a476956e7a0ad2f27c12505",
+  "source_hash": "blake3:c43e2796b3eb17192397c7008c0c497c385c73fd993960bf195813823586018b",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "llvm_mir"
+  ],
+  "status": "maintained"
+}

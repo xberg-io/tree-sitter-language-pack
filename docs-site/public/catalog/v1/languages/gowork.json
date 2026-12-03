@@ -1,0 +1,14 @@
+{
+  "name": "gowork",
+  "aliases": [],
+  "extensions": [],
+  "grammar": "github.com/omertuc/tree-sitter-go-work@949a8a470559543857a62102c84700d291fc984c",
+  "queries_hash": "blake3:ee4859205c3edea887cdc8f982e54ce3e984b7f88ed187594e789ba4253aefe7",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "go.work manifest; use and replace lines reference module directories rather than define symbols",
+  "tags_kinds": [],
+  "status": "maintained"
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/tree-sitter/tree-sitter-html",
+  "rev": "73a3947324f6efddf9e17c0ea58d454843590cc0",
+  "source_hash": "blake3:d60513a09e74f11a2482e63e5399ab1c4876121f4332297c55f146282ff37b00",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "html"
+  ],
+  "status": "maintained"
+}

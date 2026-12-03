@@ -1,0 +1,25 @@
+{
+  "name": "hlsl",
+  "aliases": [],
+  "extensions": [
+    "hlsl"
+  ],
+  "grammar": "github.com/theHamsta/tree-sitter-hlsl@bab9111922d53d43668fabb61869bec51bbcb915",
+  "queries_hash": "blake3:5d9a73d1ee0fdd0d3a210ccf96a948fb69cff86604d0c9d99036bddeca55421c",
+  "query_kinds": [
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constant",
+    "enum",
+    "function",
+    "macro",
+    "method",
+    "module",
+    "type",
+    "variable"
+  ],
+  "status": "maintained"
+}

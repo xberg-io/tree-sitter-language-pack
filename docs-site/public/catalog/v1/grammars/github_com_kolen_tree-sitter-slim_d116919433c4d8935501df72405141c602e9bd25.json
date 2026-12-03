@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/kolen/tree-sitter-slim",
+  "rev": "d116919433c4d8935501df72405141c602e9bd25",
+  "source_hash": "blake3:f1345da0f926b8cd313ab00c117757fb4868fa45a658432da6f28b225a42fe7a",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "slim"
+  ],
+  "status": "maintained"
+}

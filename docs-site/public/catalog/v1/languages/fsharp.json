@@ -1,0 +1,31 @@
+{
+  "name": "fsharp",
+  "aliases": [],
+  "extensions": [
+    "fs",
+    "fsx"
+  ],
+  "grammar": "github.com/ionide/tree-sitter-fsharp/fsharp@2e040feeae1044d9b763b592d83f829de5b4ec82",
+  "queries_hash": "blake3:70877d3c93a510c05173aa745f697f1356c82fd1b111697da11ae681a3d41a3d",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "indents.scm",
+    "injections.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constant",
+    "enum",
+    "field",
+    "function",
+    "interface",
+    "method",
+    "module",
+    "type"
+  ],
+  "status": "maintained"
+}

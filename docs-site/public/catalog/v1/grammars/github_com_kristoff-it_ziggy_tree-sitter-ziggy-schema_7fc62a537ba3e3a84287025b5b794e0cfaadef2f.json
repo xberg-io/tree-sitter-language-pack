@@ -1,0 +1,14 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/kristoff-it/ziggy",
+  "rev": "7fc62a537ba3e3a84287025b5b794e0cfaadef2f",
+  "directory": "tree-sitter-ziggy-schema",
+  "source_hash": "blake3:71b758b0f24681587846bdd8e7050c158fcf76ed5c376f087a924fab88fbcbb6",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "ziggy_schema"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "jsdoc",
+  "aliases": [],
+  "extensions": [],
+  "grammar": "github.com/tree-sitter/tree-sitter-jsdoc@658d18dcdddb75c760363faa4963427a7c6b52db",
+  "queries_hash": "blake3:d60092a65b1dba7b1410498891afa2dc6b04a2d2c67e148c12e72533d2552903",
+  "query_kinds": [
+    "highlights.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "type"
+  ],
+  "status": "maintained"
+}

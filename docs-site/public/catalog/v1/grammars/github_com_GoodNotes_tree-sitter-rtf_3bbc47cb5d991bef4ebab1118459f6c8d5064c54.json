@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/GoodNotes/tree-sitter-rtf",
+  "rev": "3bbc47cb5d991bef4ebab1118459f6c8d5064c54",
+  "source_hash": "blake3:a5a5648a5d5b321b79e23b1b13f02715568fe2ae81c392fa5eaeb5e0091fc858",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "rtf"
+  ],
+  "status": "maintained"
+}

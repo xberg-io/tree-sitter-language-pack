@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/Crary-Systems/tree-sitter-tsql",
+  "rev": "443d2bc774f1d779af7dcabcc99160fb24da96e6",
+  "source_hash": "blake3:24d4829a8688e61346c2d2010ed982174bba9d2eeb266c71c91b3ec0acb733d8",
+  "license": "BSD-2-Clause",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "tsql"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/rockorager/tree-sitter-scfg",
+  "rev": "d850fd470445d73de318a21d734d1e09e29b773c",
+  "source_hash": "blake3:f7e65d14188d3b95aa929ac7952d625b6c850d84f84de346dc5104ce65648ec4",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "scfg"
+  ],
+  "status": "maintained"
+}

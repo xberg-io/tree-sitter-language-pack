@@ -1,0 +1,23 @@
+{
+  "name": "uxntal",
+  "aliases": [],
+  "extensions": [
+    "tal"
+  ],
+  "grammar": "github.com/tree-sitter-grammars/tree-sitter-uxntal@ad9b638b914095320de85d59c49ab271603af048",
+  "queries_hash": "blake3:e6b3488298325e3db8358083fd2f6d359694c80d623ad95f7e7800e582606839",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "indents.scm",
+    "injections.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "label",
+    "macro"
+  ],
+  "status": "maintained"
+}

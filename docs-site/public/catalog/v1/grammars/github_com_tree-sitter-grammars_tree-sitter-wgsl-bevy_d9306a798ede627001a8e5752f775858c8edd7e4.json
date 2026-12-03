@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/tree-sitter-grammars/tree-sitter-wgsl-bevy",
+  "rev": "d9306a798ede627001a8e5752f775858c8edd7e4",
+  "source_hash": "blake3:3c285529a35dadacf73f80f2938842701d55bb3bcb68fcfcc082cb85ce07cd72",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "wgsl_bevy"
+  ],
+  "status": "maintained"
+}

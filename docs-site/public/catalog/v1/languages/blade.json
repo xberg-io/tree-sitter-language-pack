@@ -1,0 +1,17 @@
+{
+  "name": "blade",
+  "aliases": [],
+  "extensions": [
+    "blade"
+  ],
+  "grammar": "github.com/EmranMR/tree-sitter-blade@b5291d1ba207a8ebb8383b2ecb8a8a6535210a50",
+  "queries_hash": "blake3:014553aec6686ff52998380a60375017515cc8319ae49694be9b495265f4c66f",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm"
+  ],
+  "tags_status": "grammar-blocked",
+  "tags_reason": "section, yield and component names are `parameter` regex tokens that include the surrounding quotes (`@section('content')` yields \"'content'\"), with no child node holding the bare name",
+  "tags_kinds": [],
+  "status": "maintained"
+}

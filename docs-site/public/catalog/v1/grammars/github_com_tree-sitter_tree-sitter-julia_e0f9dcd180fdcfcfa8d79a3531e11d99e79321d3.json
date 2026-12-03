@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/tree-sitter/tree-sitter-julia",
+  "rev": "e0f9dcd180fdcfcfa8d79a3531e11d99e79321d3",
+  "source_hash": "blake3:cff6fc28065024d137f3a6d44b9771a7c48fc79d36ed42eba568df07777a9f87",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "julia"
+  ],
+  "status": "maintained"
+}

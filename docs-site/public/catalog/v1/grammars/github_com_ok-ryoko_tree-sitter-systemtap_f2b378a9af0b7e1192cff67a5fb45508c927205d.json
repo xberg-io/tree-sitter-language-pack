@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/ok-ryoko/tree-sitter-systemtap",
+  "rev": "f2b378a9af0b7e1192cff67a5fb45508c927205d",
+  "source_hash": "blake3:1009b874baff47b510b6b23d6c693f86d4d47824e4535d3c470749de8e221439",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "systemtap"
+  ],
+  "status": "maintained"
+}

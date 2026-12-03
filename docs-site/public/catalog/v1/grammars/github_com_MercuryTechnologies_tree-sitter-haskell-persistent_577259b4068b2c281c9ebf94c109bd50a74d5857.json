@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/MercuryTechnologies/tree-sitter-haskell-persistent",
+  "rev": "577259b4068b2c281c9ebf94c109bd50a74d5857",
+  "source_hash": "blake3:d6366fadfdf51a03e43e3e73fc914e22604ccc2366386571fdeb3c3ccb32c734",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "haskell_persistent"
+  ],
+  "status": "maintained"
+}

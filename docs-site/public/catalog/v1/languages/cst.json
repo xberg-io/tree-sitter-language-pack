@@ -1,0 +1,16 @@
+{
+  "name": "cst",
+  "aliases": [],
+  "extensions": [
+    "cst"
+  ],
+  "grammar": "github.com/tree-sitter-grammars/tree-sitter-cst@d58f8a6a4fb60789fab750e86b1976cffc1528e1",
+  "queries_hash": "blake3:31cd5c82ae7542d069f38dbd010cd4c668c15072db4206d4d8fc73c9bea16543",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "textual dump of a tree-sitter concrete syntax tree (node ranges and kinds); diagnostic output, not source",
+  "tags_kinds": [],
+  "status": "maintained"
+}
