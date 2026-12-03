@@ -3,7 +3,7 @@
 Trust model — read before running this against a grammar entry you have not reviewed.
 
 Every `rev` in `sources/language_definitions.json` is validated as a full 40-hex commit SHA
-against an allowlist of `github.com`/`gitlab.com` (`_vendor_sources.validate_rev` and
+against an allowlist of `github.com`/`gitlab.com`/`codeberg.org`/`git.sr.ht` (`_vendor_sources.validate_rev` and
 `validate_repo_url`), enforced both at load time and again in `clone_repository`. That makes a
 refresh *reproducible*: the same pins fetch the same bytes. It does not make it *safe*. A commit
 pinned by SHA can contain anything, and pinning is not review.
@@ -638,6 +638,43 @@ async def _run_generate_with_timeout(cmd: list[str], cwd: str) -> None:
         _generation_failed(returncode, cwd, stderr)
 
 
+def _tree_sitter_manifest_lacks_metadata(target_dir: Path) -> bool:
+    """Whether a grammar's `tree-sitter.json` fails the pinned CLI's schema.
+
+    The 0.27 CLI rejects a `tree-sitter.json` with no top-level `metadata` object, which older
+    grammars and several Codeberg/Sourcehut projects still ship. Without the manifest the CLI
+    falls back to `grammar.js`, so the file is set aside for the duration of `generate` and
+    restored afterwards: the cloned tree stays byte-identical and only the parser is kept.
+    """
+    manifest = target_dir / "tree-sitter.json"
+    if not manifest.is_file():
+        return False
+    try:
+        data = loads(manifest.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return True
+    return not isinstance(data, dict) or "metadata" not in data
+
+
+async def _npm_install_for_generate(language_name: str, npm_root: Path) -> None:
+    """Install a grammar's npm dependencies before `tree-sitter generate`.
+
+    `npm ci` installs exactly the committed lock file; `npm install` re-resolves semver
+    ranges, so the same pinned grammar rev could pull different transitive dependencies on
+    different days. Fall back only when upstream ships no lock file, where `ci` refuses to
+    run at all.
+    """
+    if not which("npm") or not (npm_root / "package.json").exists():
+        return
+    npm_subcommand = "ci" if (npm_root / "package-lock.json").exists() else "install"
+    npm_args = [npm_subcommand, "--no-audit", "--no-fund", "--ignore-scripts"]
+    npm_cmd = ["cmd", "/c", "npm", *npm_args] if platform.system() == "Windows" else ["npm", *npm_args]
+    try:
+        await run_process(npm_cmd, cwd=str(npm_root), check=False)
+    except Exception as e:
+        print(f"npm install for {language_name} failed (continuing): {e}")
+
+
 async def handle_generate(
     language_name: str,
     directory: str | None,
@@ -667,24 +704,18 @@ async def handle_generate(
 
     async with generate_semaphore:
         print(f"Generating {language_name} using tree-sitter-cli")
-        npm_root = vendor_directory / language_name
-        if which("npm") and (npm_root / "package.json").exists():
-            # ~keep `npm ci` installs exactly the committed lock file; `npm install` re-resolves
-            # ~keep semver ranges, so the same pinned grammar rev could pull different transitive
-            # ~keep dependencies on different days. Fall back only when upstream ships no lock
-            # ~keep file, where `ci` refuses to run at all.
-            npm_subcommand = "ci" if (npm_root / "package-lock.json").exists() else "install"
-            npm_args = [npm_subcommand, "--no-audit", "--no-fund", "--ignore-scripts"]
-            npm_cmd = ["cmd", "/c", "npm", *npm_args] if platform.system() == "Windows" else ["npm", *npm_args]
-            try:
-                await run_process(npm_cmd, cwd=str(npm_root), check=False)
-            except Exception as e:
-                print(f"npm install for {language_name} failed (continuing): {e}")
+        await _npm_install_for_generate(language_name, vendor_directory / language_name)
 
         if platform.system() == "Windows":
             cmd = ["cmd", "/c", str(tree_sitter_cli), "generate", "--abi", str(abi_version)]
         else:
             cmd = [str(tree_sitter_cli), "generate", "--abi", str(abi_version)]
+
+        manifest = target_dir / "tree-sitter.json"
+        stashed_manifest: Path | None = None
+        if _tree_sitter_manifest_lacks_metadata(target_dir):
+            stashed_manifest = manifest.with_name("tree-sitter.json.tslp-stash")
+            manifest.rename(stashed_manifest)
 
         try:
             await _run_generate_with_timeout(cmd, str(target_dir))
@@ -718,6 +749,11 @@ async def handle_generate(
                 ) from None
         except Exception as e:
             raise RuntimeError(f"failed to generate {language_name} due to an exception: {e}") from e
+        finally:
+            if stashed_manifest is not None and stashed_manifest.exists():
+                with suppress(OSError):
+                    manifest.unlink()
+                stashed_manifest.rename(manifest)
 
 
 async def _discover_and_copy_queries(

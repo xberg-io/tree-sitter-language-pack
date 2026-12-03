@@ -1,0 +1,24 @@
+{
+  "id": "smoke_gemini",
+  "description": "Smoke test: load gemini and parse a gemtext document",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "# Heading\nHello world.\n=> gemini://example.com/about About\n",
+    "config": {
+      "language": "gemini"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_gemini",
+    "title": "Smoke test: load gemini and parse a gemtext document"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "smoke_lua_format_string",
+  "description": "Smoke test: load lua_format_string and parse Lua string.format syntax",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "widget %s has %d items (%.2f%%) and %q\n",
+    "config": {
+      "language": "lua_format_string"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_lua_format_string",
+    "title": "Smoke test: load lua_format_string and parse Lua string.format syntax"
+  }
+}

@@ -1,0 +1,7 @@
+.version 6
+.target sm_75
+.address_size 64
+.global u32 [counter]
+.const u32 [limit]
+.visible .entry add_one(u64 input) : b32 r done: ret
+.func helper(u64 x) : u32 y

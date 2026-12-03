@@ -674,6 +674,12 @@
     "repo": "https://github.com/shunsambongi/tree-sitter-gitignore",
     "rev": "f4685bf11ac466dd278449bcfe5fd014e94aa504"
   },
+  "gemini": {
+    "license": "MIT",
+    "extensions": ["gmi"],
+    "repo": "https://git.sr.ht/~nbsp/tree-sitter-gemini",
+    "rev": "b60a42df3f76bd4e8f988465309d705a007dc506"
+  },
   "gherkin": {
     "extensions": ["feature"],
     "repo": "https://github.com/SamyAB/tree-sitter-gherkin",
@@ -718,6 +724,11 @@
     "generate": true,
     "repo": "https://github.com/tree-sitter/tree-sitter-go",
     "rev": "2346a3ab1bb3857b48b29d779a1ef9799a248cd7"
+  },
+  "go_format_string": {
+    "license": "MIT",
+    "repo": "https://codeberg.org/kpbaks/tree-sitter-go-format-string",
+    "rev": "06587ea641155db638f46a32c959d68796cd36bb"
   },
   "goctl": {
     "repo": "https://github.com/chaozwn/tree-sitter-goctl",
@@ -1099,6 +1110,11 @@
     "repo": "https://github.com/MunifTanjim/tree-sitter-lua",
     "rev": "4fbec840c34149b7d5fe10097c93a320ee4af053"
   },
+  "lua_format_string": {
+    "license": "MIT",
+    "repo": "https://codeberg.org/kpbaks/tree-sitter-lua-format-string",
+    "rev": "b275a217e651a71b0b90816ed8eb1e99bf6fdd25"
+  },
   "luadoc": {
     "extensions": [],
     "repo": "https://github.com/tree-sitter-grammars/tree-sitter-luadoc",
@@ -1119,6 +1135,12 @@
     "generate": true,
     "repo": "https://github.com/krn-robin/tree-sitter-magik",
     "rev": "ed72470ac75542bf4b6e6ba683a3f4489d75c647"
+  },
+  "mail": {
+    "license": "MIT",
+    "extensions": ["eml"],
+    "repo": "https://codeberg.org/ficd/tree-sitter-mail",
+    "rev": "5eddbfdbec4c893182c79047499901c196332e78"
   },
   "make": {
     "extensions": ["mk", "makefile"],
@@ -1168,6 +1190,12 @@
     "generate": true,
     "repo": "https://github.com/Decodetalkers/tree-sitter-meson",
     "rev": "3c4304db4aca0498c5c6e238b5e1c0050bd986da"
+  },
+  "metamath": {
+    "license": "CC0-1.0",
+    "extensions": ["mm"],
+    "repo": "https://git.sr.ht/~m4dh0rs3/tree-sitter-metamath",
+    "rev": "f42e2e0242b0a98ffd57acdfa8f96c0fe9a9c03e"
   },
   "mlir": {
     "abi_version": 14,
@@ -1437,6 +1465,12 @@
     "repo": "https://github.com/coder3101/tree-sitter-proto",
     "rev": "68a898a1715f1b0fce0d21ae6d1f4e24c60fcb2c"
   },
+  "proverif": {
+    "license": "0BSD",
+    "extensions": ["pv"],
+    "repo": "https://codeberg.org/maribu/tree-sitter-proverif",
+    "rev": "7741807092c4009c1fe4c3648da60ca72b1b80f1"
+  },
   "prql": {
     "extensions": ["prql"],
     "repo": "https://github.com/PRQL/tree-sitter-prql",
@@ -1450,6 +1484,12 @@
     "generate": true,
     "repo": "https://github.com/amaanq/tree-sitter-csv",
     "rev": "f6bf6e35eb0b95fbadea4bb39cb9709507fcb181"
+  },
+  "ptx": {
+    "license": "MIT",
+    "extensions": ["ptx"],
+    "repo": "https://codeberg.org/jer-gremlin/tree-sitter-ptx",
+    "rev": "9b6684b808d64d3c96b6b925c9f11dc7fdaaf629"
   },
   "pug": {
     "extensions": ["pug"],
@@ -1506,6 +1546,13 @@
     "generate": true,
     "repo": "https://github.com/tree-sitter-grammars/tree-sitter-query",
     "rev": "8e9e223812ff30854fbc912adbec696ba5f0e023"
+  },
+  "quint": {
+    "license": "Apache-2.0",
+    "extensions": ["qnt"],
+    "generate": true,
+    "repo": "https://github.com/gruhn/tree-sitter-quint",
+    "rev": "228f411597d2001c8f1fefb25f692007e4b5ea77"
   },
   "r": {
     "extensions": ["r"],
@@ -1656,12 +1703,24 @@
     "repo": "https://github.com/lykahb/tree-sitter-sgf",
     "rev": "b7e0fb713b29495722e056fdc3dc4f889f6d6ed2"
   },
+  "shellcheckrc": {
+    "license": "MIT-0",
+    "extensions": ["shellcheckrc"],
+    "repo": "https://codeberg.org/kpbaks/tree-sitter-shellcheckrc",
+    "rev": "ad3da4e8f7fd72dcc5e93a6b89822c59a7cd10ff"
+  },
   "slang": {
     "abi_version": 14,
     "extensions": ["slang"],
     "generate": true,
     "repo": "https://github.com/tree-sitter-grammars/tree-sitter-slang",
     "rev": "1dbcc4abc7b3cdd663eb03d93031167d6ed19f56"
+  },
+  "slisp": {
+    "license": "BSD-2-Clause",
+    "extensions": ["sl"],
+    "repo": "https://git.sr.ht/~xguerin/tree-sitter-slisp",
+    "rev": "003be20670aa0da820b7d6fc2d2c7050df5b1454"
   },
   "smali": {
     "extensions": ["smali"],

@@ -5,14 +5,11 @@ from __future__ import annotations
 import asyncio
 import sys
 from pathlib import Path
-from typing import TYPE_CHECKING
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 import clone_vendors as vendor
-
-if TYPE_CHECKING:
-    import pytest
+import pytest
 
 BUILD_OUTPUTS = ["parser.o", "scanner.obj", "libx.a", "x.lib", "x.so", "x.dylib", "x.dll"]
 
@@ -35,3 +32,64 @@ def test_move_src_folder_drops_upstream_build_outputs(tmp_path: Path, monkeypatc
     target = tmp_path / "parsers" / "bitbake"
     remaining = sorted(path.relative_to(target).as_posix() for path in target.rglob("*") if path.is_file())
     assert remaining == ["LICENSE", "src/parser.c", "src/tree_sitter/parser.h"]
+
+
+def test_manifest_without_metadata_is_set_aside_during_generate(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    monkeypatch.setattr(vendor, "vendor_directory", tmp_path)
+    grammar = tmp_path / "quint"
+    grammar.mkdir()
+    manifest = grammar / "tree-sitter.json"
+    manifest.write_text('{"grammars": [{"scope": "source.quint"}]}\n')
+    observed: dict[str, bool] = {}
+
+    async def fake_install(*_args: object, **_kwargs: object) -> None:
+        return None
+
+    async def fake_generate(_cmd: list[str], cwd: str) -> None:
+        observed["manifest_present"] = (Path(cwd) / "tree-sitter.json").exists()
+        observed["stash_present"] = (Path(cwd) / "tree-sitter.json.tslp-stash").exists()
+
+    monkeypatch.setattr(vendor, "_npm_install_for_generate", fake_install)
+    monkeypatch.setattr(vendor, "_run_generate_with_timeout", fake_generate)
+
+    asyncio.run(vendor.handle_generate("quint", None, 14, asyncio.Semaphore(1), Path("/bin/true")))
+
+    assert observed == {"manifest_present": False, "stash_present": True}
+    assert manifest.read_text() == '{"grammars": [{"scope": "source.quint"}]}\n'
+    assert not (grammar / "tree-sitter.json.tslp-stash").exists()
+
+
+def test_manifest_is_restored_when_generate_fails(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    monkeypatch.setattr(vendor, "vendor_directory", tmp_path)
+    grammar = tmp_path / "quint"
+    grammar.mkdir()
+    manifest = grammar / "tree-sitter.json"
+    body = '{"grammars": [{"scope": "source.quint"}]}\n'
+    manifest.write_text(body)
+
+    async def fake_install(*_args: object, **_kwargs: object) -> None:
+        return None
+
+    async def failing_generate(_cmd: list[str], _cwd: str) -> None:
+        raise RuntimeError("generation failed")
+
+    monkeypatch.setattr(vendor, "_npm_install_for_generate", fake_install)
+    monkeypatch.setattr(vendor, "_run_generate_with_timeout", failing_generate)
+
+    with pytest.raises(RuntimeError, match="generation failed"):
+        asyncio.run(vendor.handle_generate("quint", None, 14, asyncio.Semaphore(1), Path("/bin/true")))
+
+    assert manifest.read_text() == body
+
+
+def test_manifest_metadata_detection(tmp_path: Path) -> None:
+    assert vendor._tree_sitter_manifest_lacks_metadata(tmp_path) is False
+    manifest = tmp_path / "tree-sitter.json"
+    manifest.write_text('{"metadata": {}}\n')
+    assert vendor._tree_sitter_manifest_lacks_metadata(tmp_path) is False
+    manifest.write_text('{"grammars": []}\n')
+    assert vendor._tree_sitter_manifest_lacks_metadata(tmp_path) is True
+    manifest.write_text("not json")
+    assert vendor._tree_sitter_manifest_lacks_metadata(tmp_path) is True

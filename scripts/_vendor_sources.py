@@ -14,11 +14,11 @@ from __future__ import annotations
 import re
 from typing import Any
 
-ALLOWED_REPO_HOSTS: tuple[str, ...] = ("github.com", "gitlab.com")
+ALLOWED_REPO_HOSTS: tuple[str, ...] = ("github.com", "gitlab.com", "codeberg.org", "git.sr.ht")
 """Forges grammar sources may be fetched from. Add a host here to allow it."""
 
 _REPO_URL_PATTERN = re.compile(
-    r"^https://(?:" + "|".join(re.escape(host) for host in ALLOWED_REPO_HOSTS) + r")/[\w.\-]+/[\w.\-]+$"
+    r"^https://(?:" + "|".join(re.escape(host) for host in ALLOWED_REPO_HOSTS) + r")/[\w.~\-]+/[\w.\-]+$"
 )
 _REV_PATTERN = re.compile(r"^[0-9a-f]{40}$")
 _BRANCH_PATTERN = re.compile(r"^[\w.\-/]+$")

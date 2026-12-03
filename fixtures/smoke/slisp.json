@@ -1,0 +1,24 @@
+{
+  "id": "smoke_slisp",
+  "description": "Smoke test: load slisp and parse s-expression definitions",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "(def main () (= 1 1))\n(def fact (n) (if (= n 0) 1 (* n (fact (- n 1)))))\n(mac m (x) `(+ ,x 1))\n(ext write '(c . fd_write) ((fd integer) (buf bytes)) \"Write.\" integer)\n",
+    "config": {
+      "language": "slisp"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_slisp",
+    "title": "Smoke test: load slisp and parse s-expression definitions"
+  }
+}

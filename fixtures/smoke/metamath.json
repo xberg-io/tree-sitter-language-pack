@@ -1,0 +1,24 @@
+{
+  "id": "smoke_metamath",
+  "description": "Smoke test: load metamath and parse a small database",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "$c wff |- ( ) -> $.\n$v ph ps $.\nwph $f wff ph $.\nmin $e |- ph $.\nax-1 $a |- ( ph -> ( ps -> ph ) ) $.\nmp2 $p |- ps $= wph min ax-1 $.\n",
+    "config": {
+      "language": "metamath"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_metamath",
+    "title": "Smoke test: load metamath and parse a small database"
+  }
+}

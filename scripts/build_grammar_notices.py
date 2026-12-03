@@ -56,6 +56,8 @@ MAX_WORKERS = 16
 _LICENSE_NAME_PREFIXES = ("LICENSE", "LICENCE", "COPYING", "COPYRIGHT", "NOTICE")
 _GITHUB_PREFIXES = ("https://github.com/", "http://github.com/", "git@github.com:")
 _GITLAB_PREFIXES = ("https://gitlab.com/", "http://gitlab.com/", "git@gitlab.com:")
+_CODEBERG_PREFIXES = ("https://codeberg.org/", "http://codeberg.org/")
+_SOURCEHUT_PREFIXES = ("https://git.sr.ht/", "http://git.sr.ht/")
 
 
 class NoticesError(RuntimeError):
@@ -81,14 +83,17 @@ def _strip_suffix(url: str) -> str:
 
 
 def _split_forge(url: str) -> tuple[str, str] | None:
-    """Return ``(forge, owner/repo)`` for a GitHub or GitLab repository URL."""
+    """Return ``(forge, owner/repo)`` for an allowlisted repository URL."""
     stripped = _strip_suffix(url)
-    for prefix in _GITHUB_PREFIXES:
-        if stripped.startswith(prefix):
-            return "github", stripped[len(prefix) :]
-    for prefix in _GITLAB_PREFIXES:
-        if stripped.startswith(prefix):
-            return "gitlab", stripped[len(prefix) :]
+    for forge, prefixes in (
+        ("github", _GITHUB_PREFIXES),
+        ("gitlab", _GITLAB_PREFIXES),
+        ("codeberg", _CODEBERG_PREFIXES),
+        ("srht", _SOURCEHUT_PREFIXES),
+    ):
+        for prefix in prefixes:
+            if stripped.startswith(prefix):
+                return forge, stripped[len(prefix) :]
     return None
 
 
@@ -204,12 +209,73 @@ def _gitlab_raw(owner_repo: str, path: str, rev: str) -> bytes | None:
         return None
 
 
+def _http_get(url: str) -> bytes | None:
+    try:
+        with urllib.request.urlopen(url, timeout=30) as response:
+            return response.read()
+    except (urllib.error.URLError, TimeoutError):
+        return None
+
+
+def _codeberg_list(owner_repo: str, directory: str | None, rev: str) -> list[str]:
+    path = f"/{urllib.parse.quote(directory, safe='')}" if directory else ""
+    url = f"https://codeberg.org/api/v1/repos/{owner_repo}/contents{path}?ref={rev}"
+    data = _http_get(url)
+    if data is None:
+        return []
+    try:
+        entries = json.loads(data.decode("utf-8"))
+    except (UnicodeDecodeError, json.JSONDecodeError):
+        return []
+    return [entry["name"] for entry in entries if isinstance(entry, dict) and "name" in entry]
+
+
+# Sourcehut has no unauthenticated tree API for a commit; probe the names a
+# redistributable project uses instead of listing the directory.
+_SOURCEHUT_LICENSE_CANDIDATES = (
+    "LICENSE",
+    "LICENSE.md",
+    "LICENSE.txt",
+    "COPYING",
+    "COPYING.md",
+    "COPYRIGHT",
+    "NOTICE",
+    "UNLICENSE",
+)
+
+
+def _sourcehut_list(_owner_repo: str, directory: str | None, _rev: str) -> list[str]:
+    return list(_SOURCEHUT_LICENSE_CANDIDATES) if directory is None else []
+
+
+def _codeberg_raw(owner_repo: str, path: str, rev: str) -> bytes | None:
+    return _http_get(f"https://codeberg.org/{owner_repo}/raw/commit/{rev}/{path}")
+
+
+def _sourcehut_raw(owner_repo: str, path: str, rev: str) -> bytes | None:
+    return _http_get(f"https://git.sr.ht/{owner_repo}/blob/{rev}/{path}")
+
+
+_FORGE_LISTERS = {
+    "github": _gh_list,
+    "gitlab": _gitlab_list,
+    "codeberg": _codeberg_list,
+    "srht": _sourcehut_list,
+}
+_FORGE_READERS = {
+    "github": _gh_raw,
+    "gitlab": _gitlab_raw,
+    "codeberg": _codeberg_raw,
+    "srht": _sourcehut_raw,
+}
+
+
 def _forge_list(forge: str, owner_repo: str, directory: str | None, rev: str) -> list[str]:
-    return _gh_list(owner_repo, directory, rev) if forge == "github" else _gitlab_list(owner_repo, directory, rev)
+    return _FORGE_LISTERS[forge](owner_repo, directory, rev)
 
 
 def _forge_raw(forge: str, owner_repo: str, path: str, rev: str) -> bytes | None:
-    return _gh_raw(owner_repo, path, rev) if forge == "github" else _gitlab_raw(owner_repo, path, rev)
+    return _FORGE_READERS[forge](owner_repo, path, rev)
 
 
 def _resolve_spdx(inline: str | None, text: str, owner_repo: str | None) -> tuple[str, str]:

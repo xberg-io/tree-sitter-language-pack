@@ -107,7 +107,12 @@
     "xml": "markup and data serialization; element names are vocabulary, not declarations (DTDs, which declare elements, are tagged by dtd)",
     "xtc": "Xena Traffic Configuration scripts: each line is a built-in parameter command (P_INDICES, C_PORT) with indices and arguments that change a session's runtime state; the parameter names are a fixed command vocabulary and the indices and values are data, so nothing is declared",
     "ziggy": "Ziggy data documents (a JSON-like serialization); their schema is tagged by ziggy_schema",
-    "debian": "Debian control file: stanzas of Field: value metadata (Package, Version, Depends) describe a package build; the values are data a tool interprets, not declarations of symbols"
+    "debian": "Debian control file: stanzas of Field: value metadata (Package, Version, Depends) describe a package build; the values are data a tool interprets, not declarations of symbols",
+    "gemini": "gemtext is prose with link lines and headings; its links and headings are text structure, not named declarations",
+    "go_format_string": "Go fmt/log format-string syntax injected inside a string literal; it declares nothing",
+    "lua_format_string": "Lua string.format syntax injected inside a string literal; it declares nothing",
+    "mail": "an RFC 5322 message: header fields and body text, where header names select metadata rather than declare symbols",
+    "shellcheckrc": "ShellCheck configuration: `key = value` assignments set built-in options, not declarations"
   },
   "grammar_blocked": {
     "baml": "the parser includes the whitespace after a keyword in identifiers (`class Resume` yields the name \" Resume\"), so every declaration name would carry a leading space",

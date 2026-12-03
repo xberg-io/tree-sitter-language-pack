@@ -1,0 +1,7 @@
+definition.variable	wph
+definition.variable	min
+definition.function	ax-1
+definition.function	mp2
+reference.call	wph
+reference.call	min
+reference.call	ax-1

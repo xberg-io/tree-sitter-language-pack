@@ -1,0 +1,7 @@
+definition.variable	counter
+definition.constant	limit
+definition.function	add_one
+definition.variable	r
+definition.label	done
+definition.function	helper
+definition.variable	y

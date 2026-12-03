@@ -1,0 +1,9 @@
+definition.class	key
+definition.constant	c
+definition.variable	signature
+definition.function	enc
+definition.function	Init
+definition.function	member
+definition.class	keys
+definition.function	salted_hash
+definition.function	foobar

@@ -1,0 +1,24 @@
+{
+  "id": "smoke_mail",
+  "description": "Smoke test: load mail and parse an RFC 5322 message",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "From: Example <example@example.com>\nTo: other@example.com\nSubject: Hello\nDate: Mon, 01 Jan 2024 00:00:00 +0000\n\nBody.\n",
+    "config": {
+      "language": "mail"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_mail",
+    "title": "Smoke test: load mail and parse an RFC 5322 message"
+  }
+}

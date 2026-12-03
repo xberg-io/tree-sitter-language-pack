@@ -1,0 +1,6 @@
+definition.module	counter
+definition.type	Count
+definition.constant	MAX
+definition.variable	count
+definition.function	inc
+definition.function	init

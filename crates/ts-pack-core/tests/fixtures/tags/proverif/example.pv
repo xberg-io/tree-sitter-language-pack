@@ -1,0 +1,10 @@
+type key.
+const c: channel.
+free signature: bitstring.
+fun enc(bitstring, key): bitstring.
+event Init(bitstring).
+pred member(key).
+table keys(key, bitstring).
+letfun salted_hash(x: bitstring) = x.
+let foobar(x: bitstring) = out(c, x).
+process out(c, signature)
