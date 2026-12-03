@@ -275,6 +275,11 @@
     "repo": "https://github.com/theHamsta/tree-sitter-commonlisp",
     "rev": "32323509b3d9fe96607d151c2da2c9009eb13a2f"
   },
+  "concerto": {
+    "extensions": ["cto"],
+    "repo": "https://github.com/accordproject/concerto-tree-sitter",
+    "rev": "920ba23ea93af56b19dfc38fcddf80b3ddc62685"
+  },
   "cooklang": {
     "extensions": ["cook"],
     "repo": "https://github.com/addcninblue/tree-sitter-cooklang",
@@ -991,6 +996,16 @@
     "repo": "https://github.com/latex-lsp/tree-sitter-latex",
     "rev": "fa8df448fc2c0192a8c2f8cfc97de53cb2b4ecb9"
   },
+  "ld": {
+    "extensions": ["ld"],
+    "repo": "https://github.com/mtoohey31/tree-sitter-ld",
+    "rev": "0e9695ae0ede47b8744a8e2ad44d4d40c5d4e4c9"
+  },
+  "ldif": {
+    "extensions": ["ldif"],
+    "repo": "https://github.com/kepet19/tree-sitter-ldif",
+    "rev": "0a917207f65ba3e3acfa9cda16142ee39c4c1aaa"
+  },
   "lean": {
     "abi_version": 14,
     "extensions": ["lean"],
@@ -1027,6 +1042,11 @@
     "generate": true,
     "repo": "https://github.com/benwilliamgraham/tree-sitter-llvm",
     "rev": "2914786ae6774d4c4e25a230f4afe16aa68fe1c1"
+  },
+  "log": {
+    "extensions": ["log"],
+    "repo": "https://github.com/Tudyx/tree-sitter-log",
+    "rev": "62cfe307e942af3417171243b599cc7deac5eab9"
   },
   "lua": {
     "extensions": ["lua"],
@@ -1661,6 +1681,11 @@
     "repo": "https://github.com/manueldiagostino/tree-sitter-strictdoc",
     "rev": "bba07bd4d41835e3e5f456a9603ce601b1be1937"
   },
+  "styx": {
+    "directory": "crates/tree-sitter-styx",
+    "repo": "https://github.com/bearcove/styx",
+    "rev": "5a8e4669562e560937c27308e2ece70de63e0ba8"
+  },
   "superhtml": {
     "directory": "tree-sitter-superhtml",
     "extensions": ["shtml"],
@@ -1944,6 +1969,12 @@
     "repo": "https://github.com/tree-sitter-grammars/tree-sitter-wgsl-bevy",
     "rev": "d9306a798ede627001a8e5752f775858c8edd7e4"
   },
+  "wikitext": {
+    "generate": true,
+    "extensions": ["wikitext"],
+    "repo": "https://github.com/santhoshtr/tree-sitter-wikitext",
+    "rev": "ed3827f9bde7ef77ab8ba71554d66ab2ba0b7fe2"
+  },
   "wit": {
     "abi_version": 14,
     "extensions": ["wit"],
@@ -2047,6 +2078,11 @@
     "extensions": ["bt"],
     "repo": "https://github.com/sgruszka/tree-sitter-bpftrace",
     "rev": "fbfd2612d3a8f56973672d978fe9facd7c33dbb4"
+  },
+  "cylc": {
+    "extensions": ["cylc", "rc"],
+    "repo": "https://github.com/elliotfontaine/tree-sitter-cylc",
+    "rev": "6d1d81137112299324b526477ce1db989ab58fb8"
   },
   "cypher": {
     "extensions": ["cypher", "cql"],

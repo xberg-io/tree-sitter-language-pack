@@ -1,0 +1,24 @@
+{
+  "id": "smoke_ld",
+  "description": "Smoke test: load ld and parse a simple linker script",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "ENTRY(_start)\n\nSECTIONS\n{\n  .text : { *(.text*) }\n}\n",
+    "config": {
+      "language": "ld"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_ld",
+    "title": "Smoke test: load ld and parse a simple linker script"
+  }
+}

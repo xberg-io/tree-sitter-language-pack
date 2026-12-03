@@ -1,0 +1,24 @@
+{
+  "id": "smoke_concerto",
+  "description": "Smoke test: load concerto and parse a simple model",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "concerto version \"1.0.0\"\nnamespace org.example.demo@1.0.0\n\nconcept Greeting {\n  o String message\n}\n",
+    "config": {
+      "language": "concerto"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_concerto",
+    "title": "Smoke test: load concerto and parse a simple model"
+  }
+}

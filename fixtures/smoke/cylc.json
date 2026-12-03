@@ -1,0 +1,24 @@
+{
+  "id": "smoke_cylc",
+  "description": "Smoke test: load cylc and parse a simple workflow",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "[scheduling]\n    [[graph]]\n        R1 = \"prep => publish\"\n\n[runtime]\n    [[prep]]\n        script = \"true\"\n",
+    "config": {
+      "language": "cylc"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_cylc",
+    "title": "Smoke test: load cylc and parse a simple workflow"
+  }
+}

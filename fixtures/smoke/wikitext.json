@@ -1,0 +1,24 @@
+{
+  "id": "smoke_wikitext",
+  "description": "Smoke test: load wikitext and parse a simple page",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "=Example=\n\nSee [[Target]] and [[Target#Section|the section]].\n",
+    "config": {
+      "language": "wikitext"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_wikitext",
+    "title": "Smoke test: load wikitext and parse a simple page"
+  }
+}

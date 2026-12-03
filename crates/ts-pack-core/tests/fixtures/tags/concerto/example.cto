@@ -1,0 +1,60 @@
+concerto version "1.0.0"
+namespace org.example.logistics@1.0.0
+
+import org.accordproject.money.{MonetaryAmount} from https://models.accordproject.org/money.cto
+
+enum Grade {
+  o HIGH
+  o LOW
+}
+
+scalar SSN extends String default="000-00-0000"
+
+concept Party identified by partyId {
+  o String partyId
+  o String name
+}
+
+concept Address {
+  o String street
+  o String city
+}
+
+map GradeIndex {
+  o Address
+  o Grade
+}
+
+map ShipmentIndex {
+  o Address
+  --> Shipment
+}
+
+participant Carrier identified by carrierId extends Party {
+  o String carrierId
+  o Boolean active
+  o Integer fleetSize
+  o Long mileage
+  o Double rating
+  o DateTime joined
+}
+
+event ShipmentDeparted identified by eventId {
+  o String eventId
+  o String carrierId
+}
+
+asset Shipment identified by shipmentId {
+  o String shipmentId
+  o Address destination
+  o Grade grade
+  o MonetaryAmount value
+  --> Carrier carrier
+}
+
+transaction Transfer identified by transferId {
+  o String transferId
+  --> Shipment shipment
+  --> Carrier from
+  --> Carrier to
+}

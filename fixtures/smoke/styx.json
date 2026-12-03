@@ -1,0 +1,24 @@
+{
+  "id": "smoke_styx",
+  "description": "Smoke test: load styx and parse a simple configuration",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "name \"checkout\"\nport 8080\n",
+    "config": {
+      "language": "styx"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_styx",
+    "title": "Smoke test: load styx and parse a simple configuration"
+  }
+}

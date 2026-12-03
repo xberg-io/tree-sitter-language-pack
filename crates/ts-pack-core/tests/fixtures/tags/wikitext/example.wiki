@@ -1,0 +1,22 @@
+{{Short description|English mathematician}}
+
+'''Ada Lovelace''' was an English mathematician, best known for her work on the [[Analytical Engine]].
+
+=Ada Lovelace=
+
+==Early life==
+She corresponded with [[Charles Babbage]] about the engine.
+
+===Work===
+Her notes describe an [[Analytical Engine#Note G|algorithm]] for computing Bernoulli numbers.
+
+====Legacy====
+The [[Ada (programming language)]] is named after her, and the [https://example.com archive] holds her papers.
+
+=====Honours=====
+Several institutions bear her name.
+
+======References======
+{{reflist}}
+
+[[Category:Mathematicians]]

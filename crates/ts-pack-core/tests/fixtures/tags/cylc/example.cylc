@@ -1,0 +1,25 @@
+[meta]
+    title = "Data processing workflow"
+
+[scheduler]
+    allow implicit tasks = True
+
+[scheduling]
+    initial cycle point = 2000-01-01T00:00Z
+    [[graph]]
+        P1D = """
+            prep => process<region> => publish
+            publish[-P1D] => prep
+        """
+    [[xtriggers]]
+        clock = wall_clock(offset=PT0S)
+
+[runtime]
+    [[root]]
+        script = "true"
+    [[prep]]
+        script = "fetch-data"
+    [[process<region>]]
+        script = "transform"
+    [[publish]]
+        script = "upload"

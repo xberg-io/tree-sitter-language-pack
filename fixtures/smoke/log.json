@@ -1,0 +1,24 @@
+{
+  "id": "smoke_log",
+  "description": "Smoke test: load log and parse simple log lines",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "2026-12-03T09:00:00Z INFO service started\n",
+    "config": {
+      "language": "log"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_log",
+    "title": "Smoke test: load log and parse simple log lines"
+  }
+}
