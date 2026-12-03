@@ -29,6 +29,35 @@ pub(crate) struct LanguageDefinition {
     pub(crate) c_symbol: Option<String>,
 }
 
+/// The resolved grammar lock, as much of it as the build needs to emit metadata.
+#[derive(Debug, Deserialize)]
+pub(crate) struct GrammarLockFile {
+    pub(crate) grammars: BTreeMap<String, GrammarLockEntry>,
+    pub(crate) languages: BTreeMap<String, LanguageLockEntry>,
+}
+
+#[derive(Debug, Deserialize)]
+pub(crate) struct GrammarLockEntry {
+    #[serde(default)]
+    pub(crate) repo: Option<String>,
+    #[serde(default)]
+    pub(crate) rev: Option<String>,
+    #[serde(default)]
+    pub(crate) directory: Option<String>,
+    #[allow(dead_code)]
+    #[serde(default)]
+    pub(crate) local: Option<String>,
+    pub(crate) source_hash: String,
+    pub(crate) license: String,
+    pub(crate) abi: u32,
+}
+
+#[derive(Debug, Deserialize)]
+pub(crate) struct LanguageLockEntry {
+    pub(crate) grammar: String,
+    pub(crate) queries_hash: String,
+}
+
 pub(crate) fn find_project_root() -> PathBuf {
     if let Ok(root) = env::var("PROJECT_ROOT") {
         return PathBuf::from(root);
@@ -213,4 +242,30 @@ pub(crate) fn load_definitions(project_root: &Path) -> BTreeMap<String, Language
     } else {
         BTreeMap::new()
     }
+}
+
+pub(crate) fn load_lock(project_root: &Path) -> GrammarLockFile {
+    // ~keep The lock travels with the published crate the same way the definitions do.
+    let manifest_dir = PathBuf::from(env::var("CARGO_MANIFEST_DIR").unwrap());
+    let crate_local = manifest_dir.join("grammars.lock.json");
+    let workspace_path = project_root.join("sources/grammars.lock.json");
+    let lock_path = if workspace_path.exists() {
+        if crate_local.parent().is_some_and(|p| p.exists()) {
+            let _ = fs::copy(&workspace_path, &crate_local);
+        }
+        workspace_path
+    } else {
+        crate_local
+    };
+
+    if !lock_path.exists() {
+        panic!(
+            "Grammar lock not found at {}. Run `cargo run -p ts-pack-xtask -- lock --update` and commit sources/grammars.lock.json.",
+            lock_path.display()
+        );
+    }
+    println!("cargo:rerun-if-changed={}", lock_path.display());
+    let lock_json =
+        fs::read_to_string(&lock_path).unwrap_or_else(|e| panic!("Failed to read {}: {e}", lock_path.display()));
+    serde_json::from_str(&lock_json).expect("Failed to parse grammars.lock.json")
 }

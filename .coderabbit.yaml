@@ -29,6 +29,8 @@ reviews:
     - "!docs-site/src/content/docs/reference/**"
     - "!docs-site/src/snippets/generated/**"
     - "!sources/grammars.lock.json"
+    - "!crates/ts-pack-core/grammars.lock.json"
+    - "!**/language_definitions.json"
     - "!sources/bundle_hashes.json"
     - "!**/Cargo.lock"
   path_instructions:

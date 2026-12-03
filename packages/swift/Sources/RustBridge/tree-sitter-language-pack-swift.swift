@@ -22,6 +22,12 @@ public func languageRegistryHasParser<GenericIntoRustString: IntoRustString>(_ c
 public func languageRegistryHasLanguage<GenericIntoRustString: IntoRustString>(_ client: LanguageRegistryRef, _ name: GenericIntoRustString) -> Bool {
     __swift_bridge__$language_registry_has_language(client.ptr, { let rustString = name.intoRustString(); rustString.isOwned = false; return rustString.ptr }())
 }
+public func languageRegistryLanguageSource<GenericIntoRustString: IntoRustString>(_ client: LanguageRegistryRef, _ name: GenericIntoRustString) throws -> GrammarSource {
+    try { let val = __swift_bridge__$language_registry_language_source(client.ptr, { let rustString = name.intoRustString(); rustString.isOwned = false; return rustString.ptr }()); if val.is_ok { return GrammarSource(ptr: val.ok_or_err!) } else { throw AlefBridgeError(ptr: val.ok_or_err!) } }()
+}
+public func __alef_owned_vec_language_registry_language_sources(_ client: LanguageRegistryRef) -> RustVec<GrammarSource> {
+    RustVec(ptr: __swift_bridge__$language_registry_language_sources(client.ptr))
+}
 public func languageRegistryLanguageCount(_ client: LanguageRegistryRef) -> UInt {
     __swift_bridge__$language_registry_language_count(client.ptr)
 }
@@ -205,6 +211,12 @@ public func hasLanguage<GenericIntoRustString: IntoRustString>(_ name: GenericIn
 public func languageCount() -> UInt {
     __swift_bridge__$language_count()
 }
+public func languageSource<GenericIntoRustString: IntoRustString>(_ name: GenericIntoRustString) throws -> GrammarSource {
+    try { let val = __swift_bridge__$language_source({ let rustString = name.intoRustString(); rustString.isOwned = false; return rustString.ptr }()); if val.is_ok { return GrammarSource(ptr: val.ok_or_err!) } else { throw AlefBridgeError(ptr: val.ok_or_err!) } }()
+}
+public func __alef_owned_vec_language_sources() -> RustVec<GrammarSource> {
+    RustVec(ptr: __swift_bridge__$language_sources())
+}
 public func process<GenericIntoRustString: IntoRustString>(_ source: GenericIntoRustString, _ config: ProcessConfig) throws -> ProcessResult {
     try { let val = __swift_bridge__$process({ let rustString = source.intoRustString(); rustString.isOwned = false; return rustString.ptr }(), {config.isOwned = false; return config.ptr;}()); if val.is_ok { return ProcessResult(ptr: val.ok_or_err!) } else { throw AlefBridgeError(ptr: val.ok_or_err!) } }()
 }
@@ -273,6 +285,9 @@ public func exportInfoFromJson<GenericIntoRustString: IntoRustString>(_ json: Ge
 }
 public func fileMetricsFromJson<GenericIntoRustString: IntoRustString>(_ json: GenericIntoRustString) throws -> FileMetrics {
     try { let val = __swift_bridge__$file_metrics_from_json({ let rustString = json.intoRustString(); rustString.isOwned = false; return rustString.ptr }()); if val.is_ok { return FileMetrics(ptr: val.ok_or_err!) } else { throw AlefBridgeError(ptr: val.ok_or_err!) } }()
+}
+public func grammarSourceFromJson<GenericIntoRustString: IntoRustString>(_ json: GenericIntoRustString) throws -> GrammarSource {
+    try { let val = __swift_bridge__$grammar_source_from_json({ let rustString = json.intoRustString(); rustString.isOwned = false; return rustString.ptr }()); if val.is_ok { return GrammarSource(ptr: val.ok_or_err!) } else { throw AlefBridgeError(ptr: val.ok_or_err!) } }()
 }
 public func importInfoFromJson<GenericIntoRustString: IntoRustString>(_ json: GenericIntoRustString) throws -> ImportInfo {
     try { let val = __swift_bridge__$import_info_from_json({ let rustString = json.intoRustString(); rustString.isOwned = false; return rustString.ptr }()); if val.is_ok { return ImportInfo(ptr: val.ok_or_err!) } else { throw AlefBridgeError(ptr: val.ok_or_err!) } }()
@@ -354,6 +369,9 @@ public func __alef_phantom_vec_export_info() -> RustVec<ExportInfo> {
 }
 public func __alef_phantom_vec_file_metrics() -> RustVec<FileMetrics> {
     RustVec(ptr: __swift_bridge__$__alef_phantom_vec_file_metrics())
+}
+public func __alef_phantom_vec_grammar_source() -> RustVec<GrammarSource> {
+    RustVec(ptr: __swift_bridge__$__alef_phantom_vec_grammar_source())
 }
 public func __alef_phantom_vec_import_info() -> RustVec<ImportInfo> {
     RustVec(ptr: __swift_bridge__$__alef_phantom_vec_import_info())
@@ -1695,6 +1713,118 @@ extension FileMetrics: Vectorizable {
 
     public static func vecOfSelfLen(vecPtr: UnsafeMutableRawPointer) -> UInt {
         __swift_bridge__$Vec_FileMetrics$len(vecPtr)
+    }
+}
+
+
+public class GrammarSource: GrammarSourceRefMut {
+    public var isOwned: Bool = true
+
+    public override init(ptr: UnsafeMutableRawPointer) {
+        super.init(ptr: ptr)
+    }
+
+    deinit {
+        if isOwned {
+            __swift_bridge__$GrammarSource$_free(ptr)
+        }
+    }
+}
+public class GrammarSourceRefMut: GrammarSourceRef {
+    public override init(ptr: UnsafeMutableRawPointer) {
+        super.init(ptr: ptr)
+    }
+}
+public class GrammarSourceRef {
+    public var ptr: UnsafeMutableRawPointer
+
+    public init(ptr: UnsafeMutableRawPointer) {
+        self.ptr = ptr
+    }
+}
+extension GrammarSourceRef {
+    public func language() -> RustString {
+        RustString(ptr: __swift_bridge__$GrammarSource$language(ptr))
+    }
+
+    public func grammarId() -> RustString {
+        RustString(ptr: __swift_bridge__$GrammarSource$grammar_id(ptr))
+    }
+
+    public func sourceHash() -> RustString {
+        RustString(ptr: __swift_bridge__$GrammarSource$source_hash(ptr))
+    }
+
+    public func queriesHash() -> RustString {
+        RustString(ptr: __swift_bridge__$GrammarSource$queries_hash(ptr))
+    }
+
+    public func repo() -> Optional<RustString> {
+        { let val = __swift_bridge__$GrammarSource$repo(ptr); if val != nil { return RustString(ptr: val!) } else { return nil } }()
+    }
+
+    public func rev() -> Optional<RustString> {
+        { let val = __swift_bridge__$GrammarSource$rev(ptr); if val != nil { return RustString(ptr: val!) } else { return nil } }()
+    }
+
+    public func directory() -> Optional<RustString> {
+        { let val = __swift_bridge__$GrammarSource$directory(ptr); if val != nil { return RustString(ptr: val!) } else { return nil } }()
+    }
+
+    public func license() -> Optional<RustString> {
+        { let val = __swift_bridge__$GrammarSource$license(ptr); if val != nil { return RustString(ptr: val!) } else { return nil } }()
+    }
+
+    public func abiVersion() -> Optional<UInt32> {
+        __swift_bridge__$GrammarSource$abi_version(ptr).intoSwiftRepr()
+    }
+}
+extension GrammarSource: Vectorizable {
+    public static func vecOfSelfNew() -> UnsafeMutableRawPointer {
+        __swift_bridge__$Vec_GrammarSource$new()
+    }
+
+    public static func vecOfSelfFree(vecPtr: UnsafeMutableRawPointer) {
+        __swift_bridge__$Vec_GrammarSource$drop(vecPtr)
+    }
+
+    public static func vecOfSelfPush(vecPtr: UnsafeMutableRawPointer, value: GrammarSource) {
+        __swift_bridge__$Vec_GrammarSource$push(vecPtr, {value.isOwned = false; return value.ptr;}())
+    }
+
+    public static func vecOfSelfPop(vecPtr: UnsafeMutableRawPointer) -> Optional<Self> {
+        let pointer = __swift_bridge__$Vec_GrammarSource$pop(vecPtr)
+        if pointer == nil {
+            return nil
+        } else {
+            return (GrammarSource(ptr: pointer!) as! Self)
+        }
+    }
+
+    public static func vecOfSelfGet(vecPtr: UnsafeMutableRawPointer, index: UInt) -> Optional<GrammarSourceRef> {
+        let pointer = __swift_bridge__$Vec_GrammarSource$get(vecPtr, index)
+        if pointer == nil {
+            return nil
+        } else {
+            return GrammarSourceRef(ptr: pointer!)
+        }
+    }
+
+    public static func vecOfSelfGetMut(vecPtr: UnsafeMutableRawPointer, index: UInt) -> Optional<GrammarSourceRefMut> {
+        let pointer = __swift_bridge__$Vec_GrammarSource$get_mut(vecPtr, index)
+        if pointer == nil {
+            return nil
+        } else {
+            return GrammarSourceRefMut(ptr: pointer!)
+        }
+    }
+
+    public static func vecOfSelfAsPtr(vecPtr: UnsafeMutableRawPointer) -> UnsafePointer<GrammarSourceRef> {
+        UnsafePointer<GrammarSourceRef>(OpaquePointer(__swift_bridge__$Vec_GrammarSource$as_ptr(vecPtr)))
+    }
+
+    public static func vecOfSelfLen(vecPtr: UnsafeMutableRawPointer) -> UInt {
+        __swift_bridge__$Vec_GrammarSource$len(vecPtr)
     }
 }
 

@@ -285,6 +285,14 @@ jobs:
           python-version: "3.14"
           install-command: "uv sync --no-install-project --no-install-workspace"
 
+      - name: Verify the grammar lock is current
+        run: |
+          set -euo pipefail
+          test -d parsers || { echo "::error::parsers/ not populated; lock check would be vacuous"; exit 1; }
+          test -f sources/grammars.lock.json || { echo "::error::grammar lock missing"; exit 1; }
+          test -f crates/ts-pack-core/grammars.lock.json || { echo "::error::crate-local grammar lock missing"; exit 1; }
+          cargo run --locked -p ts-pack-xtask -- lock
+
       # The queries half of this table is derived from live filesystem state —
       # `parsers/<lang>/queries/<type>.scm` presence and the LANGUAGE_VERSION
       # marker in each `parsers/<lang>/src/parser.c`. `parsers/` is gitignored, so
@@ -474,6 +482,32 @@ jobs:
             exit 1
           }
 
+  lock-determinism:
+    name: Grammar lock (macOS)
+    needs: [changes, clone-vendors]
+    if: needs.changes.outputs.core == 'true'
+    runs-on: macos-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+      - name: Download parsers
+        uses: actions/download-artifact@v8
+        with:
+          name: language-parsers
+          path: parsers
+      - name: Setup Rust
+        uses: xberg-io/actions/setup-rust@v1
+        with:
+          components: ""
+          use-sccache: "false"
+          install-llvm-cov: "false"
+      - name: Verify the lock is byte-identical on macOS
+        run: |
+          set -euo pipefail
+          test -d parsers || { echo "::error::parsers/ not populated; lock check would be vacuous"; exit 1; }
+          cargo run --locked -p ts-pack-xtask -- lock
+
   # Blocks PRs that introduce a grammar under a copyleft (GPL/AGPL/LGPL/MPL/EUPL/OSL)
   # licence, or one whose licence cannot be resolved at all. This job does NOT need
   # `parsers/`: the linter resolves every SPDX id from sources/language_definitions.json,
@@ -577,6 +611,7 @@ jobs:
           filters: |
             core:
               - 'crates/ts-pack-core/**'
+              - 'crates/ts-pack-xtask/**'
               - 'Cargo.toml'
               - 'Cargo.lock'
               - 'sources/**'

@@ -5,7 +5,9 @@ description: "How to contribute to tree-sitter-language-pack — adding language
 
 Contributions are welcome: adding a grammar, fixing a bug, improving a binding, or writing documentation.
 
-For CI/CD workflow details, see the [CI/CD reference](/contributing/ci/).
+For CI/CD workflow details, see the [CI/CD reference](/contributing/ci/). For the grammar
+manifest, the generated lock and the source-hash algorithm, see
+[Grammar manifest and lock](/contributing/grammar-lock/).
 
 ## Prerequisites
 

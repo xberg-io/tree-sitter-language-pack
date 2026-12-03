@@ -10,7 +10,7 @@ import 'package:freezed_annotation/freezed_annotation.dart' hide protected;
 part 'lib.freezed.dart';
 
 // These functions are ignored because they are not marked as `pub`: `try_convert_comment_kind_from_core`, `try_convert_data_node_kind_from_core`, `try_convert_diagnostic_severity_from_core`, `try_convert_docstring_format_from_core`, `try_convert_export_kind_from_core`, `try_convert_structure_kind_from_core`, `try_convert_symbol_kind_from_core`
-// These function are ignored because they are on traits that is not defined in current crate (put an empty `#[frb]` on it to unignore): `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `try_from`
+// These function are ignored because they are on traits that is not defined in current crate (put an empty `#[frb]` on it to unignore): `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `try_from`
 
 /// Detect language name from a file extension (without leading dot).
 ///
@@ -175,6 +175,23 @@ Future<String?> detectLanguage({required String path}) =>
 /// plus any configured aliases.
 Future<List<String>> availableLanguages() =>
     RustLib.instance.api.crateAvailableLanguages();
+
+/// Return the embedded grammar identity for a language.
+///
+/// The value is generated from `sources/grammars.lock.json` at build time, so it
+/// is identical for a downloaded grammar and one served from cache, and costs
+/// nothing at lookup. Use it as the grammar component of a cache key for syntax
+/// trees, chunks or embeddings.
+///
+/// **Errors:**
+///
+/// Returns `Error.LanguageNotFound` for an unknown name.
+Future<GrammarSource> languageSource({required String name}) =>
+    RustLib.instance.api.crateLanguageSource(name: name);
+
+/// Return the embedded grammar identity for every known language, sorted by name.
+Future<List<GrammarSource>> languageSources() =>
+    RustLib.instance.api.crateLanguageSources();
 
 /// Check if a language is available by name or alias.
 ///
@@ -367,6 +384,9 @@ Future<void> cleanCache() => RustLib.instance.api.crateCleanCache();
 /// back to the temporary directory for the latter case — see #101 H2.
 Future<String> cacheDir() => RustLib.instance.api.crateCacheDir();
 
+Future<GrammarSource> createGrammarSourceFromJson({required String json}) =>
+    RustLib.instance.api.crateCreateGrammarSourceFromJson(json: json);
+
 Future<DataAttribute> createDataAttributeFromJson({required String json}) =>
     RustLib.instance.api.crateCreateDataAttributeFromJson(json: json);
 
@@ -479,6 +499,10 @@ abstract class LanguageRegistry implements RustOpaqueInterface {
   Future<bool> hasParser({required String name});
 
   Future<PlatformInt64> languageCount();
+
+  Future<GrammarSource> languageSource({required String name});
+
+  Future<List<GrammarSource>> languageSources();
 
   // HINT: Make it `#[frb(sync)]` to let it become the default constructor of Dart class.
   static Future<LanguageRegistry> newInstance() =>
@@ -1260,6 +1284,81 @@ class FileMetrics {
           nodeCount == other.nodeCount &&
           errorCount == other.errorCount &&
           maxDepth == other.maxDepth;
+}
+
+/// A language's grammar identity, safe to use as a cache key component.
+///
+/// `source_hash` changes when the compiled grammar source, its patch set, or the
+/// generator's `parser.c` output changes. `queries_hash` changes independently
+/// when the bundled queries change. Neither changes with the pack version or the
+/// tree-sitter runtime version.
+class GrammarSource {
+  /// Canonical language name this identity belongs to.
+  final String language;
+
+  /// Stable id of the grammar build unit, shared by languages compiled from the
+  /// same source and patch set.
+  final String grammarId;
+
+  /// `blake3:<64 hex>` over the compiled source after patches.
+  final String sourceHash;
+
+  /// `blake3:<64 hex>` over the effective query set.
+  final String queriesHash;
+
+  /// Upstream repository, absent for a local grammar.
+  final String? repo;
+
+  /// Upstream commit, absent for a local grammar.
+  final String? rev;
+
+  /// Subdirectory inside the upstream repository, when the grammar lives in one.
+  final String? directory;
+
+  /// SPDX license identifier.
+  final String? license;
+
+  /// Parser ABI version the vendored source declares.
+  final PlatformInt64? abiVersion;
+
+  const GrammarSource({
+    required this.language,
+    required this.grammarId,
+    required this.sourceHash,
+    required this.queriesHash,
+    this.repo,
+    this.rev,
+    this.directory,
+    this.license,
+    this.abiVersion,
+  });
+
+  @override
+  int get hashCode =>
+      language.hashCode ^
+      grammarId.hashCode ^
+      sourceHash.hashCode ^
+      queriesHash.hashCode ^
+      repo.hashCode ^
+      rev.hashCode ^
+      directory.hashCode ^
+      license.hashCode ^
+      abiVersion.hashCode;
+
+  @override
+  bool operator ==(Object other) =>
+      identical(this, other) ||
+      other is GrammarSource &&
+          runtimeType == other.runtimeType &&
+          language == other.language &&
+          grammarId == other.grammarId &&
+          sourceHash == other.sourceHash &&
+          queriesHash == other.queriesHash &&
+          repo == other.repo &&
+          rev == other.rev &&
+          directory == other.directory &&
+          license == other.license &&
+          abiVersion == other.abiVersion;
 }
 
 /// An import statement extracted from source code.

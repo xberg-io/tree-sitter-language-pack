@@ -47,6 +47,7 @@ pub mod acquisition;
 /// Error types for tree-sitter language pack operations.
 pub mod error;
 pub(crate) mod extensions;
+pub mod grammar_source;
 pub(crate) mod intel;
 #[cfg(feature = "serde")]
 #[doc(hidden)]
@@ -77,6 +78,7 @@ pub use extensions::extension_ambiguity_json;
 pub use extensions::{
     detect_language_from_content, detect_language_from_extension, detect_language_from_path, extension_ambiguity,
 };
+pub use grammar_source::GrammarSource;
 pub use intel::types::{
     ChunkContext, CodeChunk, CommentInfo, CommentKind, DataAttribute, DataNode, DataNodeKind, Diagnostic,
     DiagnosticSeverity, DocSection, DocstringFormat, DocstringInfo, ExportInfo, ExportKind, FileMetrics, ImportInfo,
@@ -316,6 +318,46 @@ pub fn available_languages() -> Vec<String> {
     #[cfg(feature = "download")]
     let _ = ensure_cache_registered();
     REGISTRY.available_languages()
+}
+
+/// Return the embedded grammar identity for a language.
+///
+/// The value is generated from `sources/grammars.lock.json` at build time, so it
+/// is identical for a downloaded grammar and one served from cache, and costs
+/// nothing at lookup. Use it as the grammar component of a cache key for syntax
+/// trees, chunks or embeddings.
+///
+/// # Errors
+///
+/// Returns [`Error::LanguageNotFound`] for an unknown name.
+///
+/// # Example
+///
+/// ```
+/// use tree_sitter_language_pack::language_source;
+///
+/// let source = language_source("rust")?;
+/// assert_eq!(source.language, "rust");
+/// assert!(source.source_hash.starts_with("blake3:"));
+/// # Ok::<(), tree_sitter_language_pack::Error>(())
+/// ```
+pub fn language_source(name: &str) -> Result<GrammarSource, Error> {
+    REGISTRY.language_source(name)
+}
+
+/// Return the embedded grammar identity for every known language, sorted by name.
+///
+/// # Example
+///
+/// ```
+/// use tree_sitter_language_pack::language_sources;
+///
+/// let sources = language_sources();
+/// assert!(sources.windows(2).all(|pair| pair[0].language <= pair[1].language));
+/// # Ok::<(), tree_sitter_language_pack::Error>(())
+/// ```
+pub fn language_sources() -> Vec<GrammarSource> {
+    REGISTRY.language_sources()
 }
 
 /// Check whether this language can be parsed right now, without downloading.

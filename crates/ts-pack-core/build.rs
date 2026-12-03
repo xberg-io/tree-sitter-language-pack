@@ -26,7 +26,7 @@ mod wasm;
 
 use codegen::{generate_extensions_lookup, generate_queries_registry, generate_registry};
 use definitions::{
-    LanguageDefinition, find_project_root, load_definitions, selected_languages, validate_definition_keys,
+    LanguageDefinition, find_project_root, load_definitions, load_lock, selected_languages, validate_definition_keys,
 };
 use dynamic::compile_parser_dynamic;
 use patches::{apply_msvc_compat_patches, patch_grammar_sources};
@@ -253,6 +253,7 @@ fn main() {
 
     let definitions = load_definitions(&project_root);
     validate_definition_keys(&definitions);
+    let grammar_lock = load_lock(&project_root);
     let workspace_parsers_dir = project_root.join("parsers");
 
     let selected = selected_languages(&definitions);
@@ -294,6 +295,7 @@ fn main() {
         &outcome.static_compiled,
         &outcome.dynamic_compiled,
         &definitions,
+        &grammar_lock,
         &libs_dir,
         &out_dir,
     );

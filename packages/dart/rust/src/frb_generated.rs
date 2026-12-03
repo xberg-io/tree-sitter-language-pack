@@ -40,7 +40,7 @@ flutter_rust_bridge::frb_generated_boilerplate!(
     default_rust_auto_opaque = RustAutoOpaqueMoi,
 );
 pub(crate) const FLUTTER_RUST_BRIDGE_CODEGEN_VERSION: &str = "2.13.0";
-pub(crate) const FLUTTER_RUST_BRIDGE_CODEGEN_CONTENT_HASH: i32 = 2025784879;
+pub(crate) const FLUTTER_RUST_BRIDGE_CODEGEN_CONTENT_HASH: i32 = -1338907823;
 
 // Section: executor
 
@@ -436,6 +436,91 @@ fn wire__crate__LanguageRegistry_language_count_impl(
                     }
                     let api_that_guard = api_that_guard.unwrap();
                     let output_ok = Ok::<_, ()>(crate::LanguageRegistry::language_count(&*api_that_guard))?;
+                    std::result::Result::Ok(output_ok)
+                })())
+            }
+        },
+    )
+}
+fn wire__crate__LanguageRegistry_language_source_impl(
+    port_: flutter_rust_bridge::for_generated::MessagePort,
+    ptr_: flutter_rust_bridge::for_generated::PlatformGeneralizedUint8ListPtr,
+    rust_vec_len_: i32,
+    data_len_: i32,
+) {
+    FLUTTER_RUST_BRIDGE_HANDLER.wrap_normal::<flutter_rust_bridge::for_generated::SseCodec, _, _>(
+        flutter_rust_bridge::for_generated::TaskInfo {
+            debug_name: "LanguageRegistry_language_source",
+            port: Some(port_),
+            mode: flutter_rust_bridge::for_generated::FfiCallMode::Normal,
+        },
+        move || {
+            let message = unsafe {
+                flutter_rust_bridge::for_generated::Dart2RustMessageSse::from_wire(ptr_, rust_vec_len_, data_len_)
+            };
+            let mut deserializer = flutter_rust_bridge::for_generated::SseDeserializer::new(message);
+            let api_that =
+                <RustOpaqueMoi<flutter_rust_bridge::for_generated::RustAutoOpaqueInner<LanguageRegistry>>>::sse_decode(
+                    &mut deserializer,
+                );
+            let api_name = <String>::sse_decode(&mut deserializer);
+            deserializer.end();
+            move |context| {
+                transform_result_sse::<_, AlefBridgeError>((move || {
+                    let mut api_that_guard = None;
+                    let decode_indices_ = flutter_rust_bridge::for_generated::lockable_compute_decode_order(vec![
+                        flutter_rust_bridge::for_generated::LockableOrderInfo::new(&api_that, 0, false),
+                    ]);
+                    for i in decode_indices_ {
+                        match i {
+                            0 => api_that_guard = Some(api_that.lockable_decode_sync_ref()),
+                            _ => unreachable!(),
+                        }
+                    }
+                    let api_that_guard = api_that_guard.unwrap();
+                    let output_ok = crate::LanguageRegistry::language_source(&*api_that_guard, api_name)?;
+                    std::result::Result::Ok(output_ok)
+                })())
+            }
+        },
+    )
+}
+fn wire__crate__LanguageRegistry_language_sources_impl(
+    port_: flutter_rust_bridge::for_generated::MessagePort,
+    ptr_: flutter_rust_bridge::for_generated::PlatformGeneralizedUint8ListPtr,
+    rust_vec_len_: i32,
+    data_len_: i32,
+) {
+    FLUTTER_RUST_BRIDGE_HANDLER.wrap_normal::<flutter_rust_bridge::for_generated::SseCodec, _, _>(
+        flutter_rust_bridge::for_generated::TaskInfo {
+            debug_name: "LanguageRegistry_language_sources",
+            port: Some(port_),
+            mode: flutter_rust_bridge::for_generated::FfiCallMode::Normal,
+        },
+        move || {
+            let message = unsafe {
+                flutter_rust_bridge::for_generated::Dart2RustMessageSse::from_wire(ptr_, rust_vec_len_, data_len_)
+            };
+            let mut deserializer = flutter_rust_bridge::for_generated::SseDeserializer::new(message);
+            let api_that =
+                <RustOpaqueMoi<flutter_rust_bridge::for_generated::RustAutoOpaqueInner<LanguageRegistry>>>::sse_decode(
+                    &mut deserializer,
+                );
+            deserializer.end();
+            move |context| {
+                transform_result_sse::<_, ()>((move || {
+                    let mut api_that_guard = None;
+                    let decode_indices_ = flutter_rust_bridge::for_generated::lockable_compute_decode_order(vec![
+                        flutter_rust_bridge::for_generated::LockableOrderInfo::new(&api_that, 0, false),
+                    ]);
+                    for i in decode_indices_ {
+                        match i {
+                            0 => api_that_guard = Some(api_that.lockable_decode_sync_ref()),
+                            _ => unreachable!(),
+                        }
+                    }
+                    let api_that_guard = api_that_guard.unwrap();
+                    let output_ok = Ok::<_, ()>(crate::LanguageRegistry::language_sources(&*api_that_guard))?;
                     std::result::Result::Ok(output_ok)
                 })())
             }
@@ -2595,6 +2680,34 @@ fn wire__crate__create_file_metrics_from_json_impl(
         },
     )
 }
+fn wire__crate__create_grammar_source_from_json_impl(
+    port_: flutter_rust_bridge::for_generated::MessagePort,
+    ptr_: flutter_rust_bridge::for_generated::PlatformGeneralizedUint8ListPtr,
+    rust_vec_len_: i32,
+    data_len_: i32,
+) {
+    FLUTTER_RUST_BRIDGE_HANDLER.wrap_normal::<flutter_rust_bridge::for_generated::SseCodec, _, _>(
+        flutter_rust_bridge::for_generated::TaskInfo {
+            debug_name: "create_grammar_source_from_json",
+            port: Some(port_),
+            mode: flutter_rust_bridge::for_generated::FfiCallMode::Normal,
+        },
+        move || {
+            let message = unsafe {
+                flutter_rust_bridge::for_generated::Dart2RustMessageSse::from_wire(ptr_, rust_vec_len_, data_len_)
+            };
+            let mut deserializer = flutter_rust_bridge::for_generated::SseDeserializer::new(message);
+            let api_json = <String>::sse_decode(&mut deserializer);
+            deserializer.end();
+            move |context| {
+                transform_result_sse::<_, String>((move || {
+                    let output_ok = crate::create_grammar_source_from_json(api_json)?;
+                    std::result::Result::Ok(output_ok)
+                })())
+            }
+        },
+    )
+}
 fn wire__crate__create_import_info_from_json_impl(
     port_: flutter_rust_bridge::for_generated::MessagePort,
     ptr_: flutter_rust_bridge::for_generated::PlatformGeneralizedUint8ListPtr,
@@ -3494,6 +3607,61 @@ fn wire__crate__language_count_impl(
         },
     )
 }
+fn wire__crate__language_source_impl(
+    port_: flutter_rust_bridge::for_generated::MessagePort,
+    ptr_: flutter_rust_bridge::for_generated::PlatformGeneralizedUint8ListPtr,
+    rust_vec_len_: i32,
+    data_len_: i32,
+) {
+    FLUTTER_RUST_BRIDGE_HANDLER.wrap_normal::<flutter_rust_bridge::for_generated::SseCodec, _, _>(
+        flutter_rust_bridge::for_generated::TaskInfo {
+            debug_name: "language_source",
+            port: Some(port_),
+            mode: flutter_rust_bridge::for_generated::FfiCallMode::Normal,
+        },
+        move || {
+            let message = unsafe {
+                flutter_rust_bridge::for_generated::Dart2RustMessageSse::from_wire(ptr_, rust_vec_len_, data_len_)
+            };
+            let mut deserializer = flutter_rust_bridge::for_generated::SseDeserializer::new(message);
+            let api_name = <String>::sse_decode(&mut deserializer);
+            deserializer.end();
+            move |context| {
+                transform_result_sse::<_, AlefBridgeError>((move || {
+                    let output_ok = crate::language_source(api_name)?;
+                    std::result::Result::Ok(output_ok)
+                })())
+            }
+        },
+    )
+}
+fn wire__crate__language_sources_impl(
+    port_: flutter_rust_bridge::for_generated::MessagePort,
+    ptr_: flutter_rust_bridge::for_generated::PlatformGeneralizedUint8ListPtr,
+    rust_vec_len_: i32,
+    data_len_: i32,
+) {
+    FLUTTER_RUST_BRIDGE_HANDLER.wrap_normal::<flutter_rust_bridge::for_generated::SseCodec, _, _>(
+        flutter_rust_bridge::for_generated::TaskInfo {
+            debug_name: "language_sources",
+            port: Some(port_),
+            mode: flutter_rust_bridge::for_generated::FfiCallMode::Normal,
+        },
+        move || {
+            let message = unsafe {
+                flutter_rust_bridge::for_generated::Dart2RustMessageSse::from_wire(ptr_, rust_vec_len_, data_len_)
+            };
+            let mut deserializer = flutter_rust_bridge::for_generated::SseDeserializer::new(message);
+            deserializer.end();
+            move |context| {
+                transform_result_sse::<_, ()>((move || {
+                    let output_ok = Ok::<_, ()>(crate::language_sources())?;
+                    std::result::Result::Ok(output_ok)
+                })())
+            }
+        },
+    )
+}
 #[cfg(feature = "download")]
 fn wire__crate__manifest_groups_impl(
     port_: flutter_rust_bridge::for_generated::MessagePort,
@@ -3754,6 +3922,18 @@ const _: fn() = || {
         let _: i64 = FileMetrics.node_count;
         let _: i64 = FileMetrics.error_count;
         let _: i64 = FileMetrics.max_depth;
+    }
+    {
+        let GrammarSource = None::<crate::GrammarSource>.unwrap();
+        let _: String = GrammarSource.language;
+        let _: String = GrammarSource.grammar_id;
+        let _: String = GrammarSource.source_hash;
+        let _: String = GrammarSource.queries_hash;
+        let _: Option<String> = GrammarSource.repo;
+        let _: Option<String> = GrammarSource.rev;
+        let _: Option<String> = GrammarSource.directory;
+        let _: Option<String> = GrammarSource.license;
+        let _: Option<i64> = GrammarSource.abi_version;
     }
     {
         let ImportInfo = None::<crate::ImportInfo>.unwrap();
@@ -4427,6 +4607,32 @@ impl SseDecode for crate::FileMetrics {
     }
 }
 
+impl SseDecode for crate::GrammarSource {
+    // Codec=Sse (Serialization based), see doc to use other codecs
+    fn sse_decode(deserializer: &mut flutter_rust_bridge::for_generated::SseDeserializer) -> Self {
+        let mut var_language = <String>::sse_decode(deserializer);
+        let mut var_grammarId = <String>::sse_decode(deserializer);
+        let mut var_sourceHash = <String>::sse_decode(deserializer);
+        let mut var_queriesHash = <String>::sse_decode(deserializer);
+        let mut var_repo = <Option<String>>::sse_decode(deserializer);
+        let mut var_rev = <Option<String>>::sse_decode(deserializer);
+        let mut var_directory = <Option<String>>::sse_decode(deserializer);
+        let mut var_license = <Option<String>>::sse_decode(deserializer);
+        let mut var_abiVersion = <Option<i64>>::sse_decode(deserializer);
+        return crate::GrammarSource {
+            language: var_language,
+            grammar_id: var_grammarId,
+            source_hash: var_sourceHash,
+            queries_hash: var_queriesHash,
+            repo: var_repo,
+            rev: var_rev,
+            directory: var_directory,
+            license: var_license,
+            abi_version: var_abiVersion,
+        };
+    }
+}
+
 impl SseDecode for i32 {
     // Codec=Sse (Serialization based), see doc to use other codecs
     fn sse_decode(deserializer: &mut flutter_rust_bridge::for_generated::SseDeserializer) -> Self {
@@ -4582,6 +4788,18 @@ impl SseDecode for Vec<crate::ExportInfo> {
         let mut ans_ = Vec::with_capacity(len_ as usize);
         for idx_ in 0..len_ {
             ans_.push(<crate::ExportInfo>::sse_decode(deserializer));
+        }
+        return ans_;
+    }
+}
+
+impl SseDecode for Vec<crate::GrammarSource> {
+    // Codec=Sse (Serialization based), see doc to use other codecs
+    fn sse_decode(deserializer: &mut flutter_rust_bridge::for_generated::SseDeserializer) -> Self {
+        let mut len_ = <i32>::sse_decode(deserializer);
+        let mut ans_ = Vec::with_capacity(len_ as usize);
+        for idx_ in 0..len_ {
+            ans_.push(<crate::GrammarSource>::sse_decode(deserializer));
         }
         return ans_;
     }
@@ -5006,112 +5224,117 @@ fn pde_ffi_dispatcher_primary_impl(
         8 => wire__crate__LanguageRegistry_has_language_impl(port, ptr, rust_vec_len, data_len),
         9 => wire__crate__LanguageRegistry_has_parser_impl(port, ptr, rust_vec_len, data_len),
         10 => wire__crate__LanguageRegistry_language_count_impl(port, ptr, rust_vec_len, data_len),
-        11 => wire__crate__LanguageRegistry_new_impl(port, ptr, rust_vec_len, data_len),
-        12 => wire__crate__LanguageRegistry_process_impl(port, ptr, rust_vec_len, data_len),
-        13 => wire__crate__Node_byte_range_impl(port, ptr, rust_vec_len, data_len),
-        14 => wire__crate__Node_child_impl(port, ptr, rust_vec_len, data_len),
-        15 => wire__crate__Node_child_by_field_name_impl(port, ptr, rust_vec_len, data_len),
-        16 => wire__crate__Node_child_count_impl(port, ptr, rust_vec_len, data_len),
-        17 => wire__crate__Node_end_byte_impl(port, ptr, rust_vec_len, data_len),
-        18 => wire__crate__Node_end_position_impl(port, ptr, rust_vec_len, data_len),
-        19 => wire__crate__Node_has_error_impl(port, ptr, rust_vec_len, data_len),
-        20 => wire__crate__Node_is_error_impl(port, ptr, rust_vec_len, data_len),
-        21 => wire__crate__Node_is_extra_impl(port, ptr, rust_vec_len, data_len),
-        22 => wire__crate__Node_is_missing_impl(port, ptr, rust_vec_len, data_len),
-        23 => wire__crate__Node_is_named_impl(port, ptr, rust_vec_len, data_len),
-        24 => wire__crate__Node_kind_impl(port, ptr, rust_vec_len, data_len),
-        25 => wire__crate__Node_kind_id_impl(port, ptr, rust_vec_len, data_len),
-        26 => wire__crate__Node_named_child_impl(port, ptr, rust_vec_len, data_len),
-        27 => wire__crate__Node_named_child_count_impl(port, ptr, rust_vec_len, data_len),
-        28 => wire__crate__Node_parent_impl(port, ptr, rust_vec_len, data_len),
-        29 => wire__crate__Node_start_byte_impl(port, ptr, rust_vec_len, data_len),
-        30 => wire__crate__Node_start_position_impl(port, ptr, rust_vec_len, data_len),
-        31 => wire__crate__Node_to_sexp_impl(port, ptr, rust_vec_len, data_len),
-        32 => wire__crate__Node_walk_impl(port, ptr, rust_vec_len, data_len),
-        33 => wire__crate__Parser_default_impl(port, ptr, rust_vec_len, data_len),
-        34 => wire__crate__Parser_new_impl(port, ptr, rust_vec_len, data_len),
-        35 => wire__crate__Parser_parse_impl(port, ptr, rust_vec_len, data_len),
-        36 => wire__crate__Parser_parse_bytes_impl(port, ptr, rust_vec_len, data_len),
-        37 => wire__crate__Parser_parse_incremental_impl(port, ptr, rust_vec_len, data_len),
-        38 => wire__crate__Parser_reset_impl(port, ptr, rust_vec_len, data_len),
-        39 => wire__crate__Parser_set_language_impl(port, ptr, rust_vec_len, data_len),
-        40 => wire__crate__Parser_set_max_source_bytes_impl(port, ptr, rust_vec_len, data_len),
-        41 => wire__crate__Parser_set_parse_timeout_ms_impl(port, ptr, rust_vec_len, data_len),
-        42 => wire__crate__TreeCursor_field_name_impl(port, ptr, rust_vec_len, data_len),
-        43 => wire__crate__TreeCursor_goto_first_child_impl(port, ptr, rust_vec_len, data_len),
-        44 => wire__crate__TreeCursor_goto_next_sibling_impl(port, ptr, rust_vec_len, data_len),
-        45 => wire__crate__TreeCursor_goto_parent_impl(port, ptr, rust_vec_len, data_len),
-        46 => wire__crate__TreeCursor_node_impl(port, ptr, rust_vec_len, data_len),
-        47 => wire__crate__Tree_edited_impl(port, ptr, rust_vec_len, data_len),
-        48 => wire__crate__Tree_root_node_impl(port, ptr, rust_vec_len, data_len),
-        49 => wire__crate__Tree_walk_impl(port, ptr, rust_vec_len, data_len),
-        50 => wire__crate__available_languages_impl(port, ptr, rust_vec_len, data_len),
+        11 => wire__crate__LanguageRegistry_language_source_impl(port, ptr, rust_vec_len, data_len),
+        12 => wire__crate__LanguageRegistry_language_sources_impl(port, ptr, rust_vec_len, data_len),
+        13 => wire__crate__LanguageRegistry_new_impl(port, ptr, rust_vec_len, data_len),
+        14 => wire__crate__LanguageRegistry_process_impl(port, ptr, rust_vec_len, data_len),
+        15 => wire__crate__Node_byte_range_impl(port, ptr, rust_vec_len, data_len),
+        16 => wire__crate__Node_child_impl(port, ptr, rust_vec_len, data_len),
+        17 => wire__crate__Node_child_by_field_name_impl(port, ptr, rust_vec_len, data_len),
+        18 => wire__crate__Node_child_count_impl(port, ptr, rust_vec_len, data_len),
+        19 => wire__crate__Node_end_byte_impl(port, ptr, rust_vec_len, data_len),
+        20 => wire__crate__Node_end_position_impl(port, ptr, rust_vec_len, data_len),
+        21 => wire__crate__Node_has_error_impl(port, ptr, rust_vec_len, data_len),
+        22 => wire__crate__Node_is_error_impl(port, ptr, rust_vec_len, data_len),
+        23 => wire__crate__Node_is_extra_impl(port, ptr, rust_vec_len, data_len),
+        24 => wire__crate__Node_is_missing_impl(port, ptr, rust_vec_len, data_len),
+        25 => wire__crate__Node_is_named_impl(port, ptr, rust_vec_len, data_len),
+        26 => wire__crate__Node_kind_impl(port, ptr, rust_vec_len, data_len),
+        27 => wire__crate__Node_kind_id_impl(port, ptr, rust_vec_len, data_len),
+        28 => wire__crate__Node_named_child_impl(port, ptr, rust_vec_len, data_len),
+        29 => wire__crate__Node_named_child_count_impl(port, ptr, rust_vec_len, data_len),
+        30 => wire__crate__Node_parent_impl(port, ptr, rust_vec_len, data_len),
+        31 => wire__crate__Node_start_byte_impl(port, ptr, rust_vec_len, data_len),
+        32 => wire__crate__Node_start_position_impl(port, ptr, rust_vec_len, data_len),
+        33 => wire__crate__Node_to_sexp_impl(port, ptr, rust_vec_len, data_len),
+        34 => wire__crate__Node_walk_impl(port, ptr, rust_vec_len, data_len),
+        35 => wire__crate__Parser_default_impl(port, ptr, rust_vec_len, data_len),
+        36 => wire__crate__Parser_new_impl(port, ptr, rust_vec_len, data_len),
+        37 => wire__crate__Parser_parse_impl(port, ptr, rust_vec_len, data_len),
+        38 => wire__crate__Parser_parse_bytes_impl(port, ptr, rust_vec_len, data_len),
+        39 => wire__crate__Parser_parse_incremental_impl(port, ptr, rust_vec_len, data_len),
+        40 => wire__crate__Parser_reset_impl(port, ptr, rust_vec_len, data_len),
+        41 => wire__crate__Parser_set_language_impl(port, ptr, rust_vec_len, data_len),
+        42 => wire__crate__Parser_set_max_source_bytes_impl(port, ptr, rust_vec_len, data_len),
+        43 => wire__crate__Parser_set_parse_timeout_ms_impl(port, ptr, rust_vec_len, data_len),
+        44 => wire__crate__TreeCursor_field_name_impl(port, ptr, rust_vec_len, data_len),
+        45 => wire__crate__TreeCursor_goto_first_child_impl(port, ptr, rust_vec_len, data_len),
+        46 => wire__crate__TreeCursor_goto_next_sibling_impl(port, ptr, rust_vec_len, data_len),
+        47 => wire__crate__TreeCursor_goto_parent_impl(port, ptr, rust_vec_len, data_len),
+        48 => wire__crate__TreeCursor_node_impl(port, ptr, rust_vec_len, data_len),
+        49 => wire__crate__Tree_edited_impl(port, ptr, rust_vec_len, data_len),
+        50 => wire__crate__Tree_root_node_impl(port, ptr, rust_vec_len, data_len),
+        51 => wire__crate__Tree_walk_impl(port, ptr, rust_vec_len, data_len),
+        52 => wire__crate__available_languages_impl(port, ptr, rust_vec_len, data_len),
         #[cfg(feature = "download")]
-        51 => wire__crate__cache_dir_impl(port, ptr, rust_vec_len, data_len),
+        53 => wire__crate__cache_dir_impl(port, ptr, rust_vec_len, data_len),
         #[cfg(feature = "download")]
-        52 => wire__crate__clean_cache_impl(port, ptr, rust_vec_len, data_len),
+        54 => wire__crate__clean_cache_impl(port, ptr, rust_vec_len, data_len),
         #[cfg(feature = "download")]
-        53 => wire__crate__configure_impl(port, ptr, rust_vec_len, data_len),
-        54 => wire__crate__create_byte_range_from_json_impl(port, ptr, rust_vec_len, data_len),
-        55 => wire__crate__create_chunk_context_from_json_impl(port, ptr, rust_vec_len, data_len),
-        56 => wire__crate__create_code_chunk_from_json_impl(port, ptr, rust_vec_len, data_len),
-        57 => wire__crate__create_comment_info_from_json_impl(port, ptr, rust_vec_len, data_len),
-        58 => wire__crate__create_comment_kind_from_json_impl(port, ptr, rust_vec_len, data_len),
-        59 => wire__crate__create_data_attribute_from_json_impl(port, ptr, rust_vec_len, data_len),
-        60 => wire__crate__create_data_node_from_json_impl(port, ptr, rust_vec_len, data_len),
-        61 => wire__crate__create_data_node_kind_from_json_impl(port, ptr, rust_vec_len, data_len),
-        62 => wire__crate__create_diagnostic_from_json_impl(port, ptr, rust_vec_len, data_len),
-        63 => wire__crate__create_diagnostic_severity_from_json_impl(port, ptr, rust_vec_len, data_len),
-        64 => wire__crate__create_doc_section_from_json_impl(port, ptr, rust_vec_len, data_len),
-        65 => wire__crate__create_docstring_format_from_json_impl(port, ptr, rust_vec_len, data_len),
-        66 => wire__crate__create_docstring_info_from_json_impl(port, ptr, rust_vec_len, data_len),
-        67 => wire__crate__create_export_info_from_json_impl(port, ptr, rust_vec_len, data_len),
-        68 => wire__crate__create_export_kind_from_json_impl(port, ptr, rust_vec_len, data_len),
-        69 => wire__crate__create_file_metrics_from_json_impl(port, ptr, rust_vec_len, data_len),
-        70 => wire__crate__create_import_info_from_json_impl(port, ptr, rust_vec_len, data_len),
-        71 => wire__crate__create_input_edit_from_json_impl(port, ptr, rust_vec_len, data_len),
-        72 => wire__crate__create_pack_config_from_json_impl(port, ptr, rust_vec_len, data_len),
-        73 => wire__crate__create_point_from_json_impl(port, ptr, rust_vec_len, data_len),
-        74 => wire__crate__create_process_config_from_json_impl(port, ptr, rust_vec_len, data_len),
-        75 => wire__crate__create_process_result_from_json_impl(port, ptr, rust_vec_len, data_len),
-        76 => wire__crate__create_span_from_json_impl(port, ptr, rust_vec_len, data_len),
-        77 => wire__crate__create_structure_item_from_json_impl(port, ptr, rust_vec_len, data_len),
-        78 => wire__crate__create_structure_kind_from_json_impl(port, ptr, rust_vec_len, data_len),
-        79 => wire__crate__create_symbol_info_from_json_impl(port, ptr, rust_vec_len, data_len),
-        80 => wire__crate__create_symbol_kind_from_json_impl(port, ptr, rust_vec_len, data_len),
-        81 => wire__crate__detect_language_impl(port, ptr, rust_vec_len, data_len),
-        82 => wire__crate__detect_language_from_content_impl(port, ptr, rust_vec_len, data_len),
-        83 => wire__crate__detect_language_from_extension_impl(port, ptr, rust_vec_len, data_len),
-        84 => wire__crate__detect_language_from_path_impl(port, ptr, rust_vec_len, data_len),
+        55 => wire__crate__configure_impl(port, ptr, rust_vec_len, data_len),
+        56 => wire__crate__create_byte_range_from_json_impl(port, ptr, rust_vec_len, data_len),
+        57 => wire__crate__create_chunk_context_from_json_impl(port, ptr, rust_vec_len, data_len),
+        58 => wire__crate__create_code_chunk_from_json_impl(port, ptr, rust_vec_len, data_len),
+        59 => wire__crate__create_comment_info_from_json_impl(port, ptr, rust_vec_len, data_len),
+        60 => wire__crate__create_comment_kind_from_json_impl(port, ptr, rust_vec_len, data_len),
+        61 => wire__crate__create_data_attribute_from_json_impl(port, ptr, rust_vec_len, data_len),
+        62 => wire__crate__create_data_node_from_json_impl(port, ptr, rust_vec_len, data_len),
+        63 => wire__crate__create_data_node_kind_from_json_impl(port, ptr, rust_vec_len, data_len),
+        64 => wire__crate__create_diagnostic_from_json_impl(port, ptr, rust_vec_len, data_len),
+        65 => wire__crate__create_diagnostic_severity_from_json_impl(port, ptr, rust_vec_len, data_len),
+        66 => wire__crate__create_doc_section_from_json_impl(port, ptr, rust_vec_len, data_len),
+        67 => wire__crate__create_docstring_format_from_json_impl(port, ptr, rust_vec_len, data_len),
+        68 => wire__crate__create_docstring_info_from_json_impl(port, ptr, rust_vec_len, data_len),
+        69 => wire__crate__create_export_info_from_json_impl(port, ptr, rust_vec_len, data_len),
+        70 => wire__crate__create_export_kind_from_json_impl(port, ptr, rust_vec_len, data_len),
+        71 => wire__crate__create_file_metrics_from_json_impl(port, ptr, rust_vec_len, data_len),
+        72 => wire__crate__create_grammar_source_from_json_impl(port, ptr, rust_vec_len, data_len),
+        73 => wire__crate__create_import_info_from_json_impl(port, ptr, rust_vec_len, data_len),
+        74 => wire__crate__create_input_edit_from_json_impl(port, ptr, rust_vec_len, data_len),
+        75 => wire__crate__create_pack_config_from_json_impl(port, ptr, rust_vec_len, data_len),
+        76 => wire__crate__create_point_from_json_impl(port, ptr, rust_vec_len, data_len),
+        77 => wire__crate__create_process_config_from_json_impl(port, ptr, rust_vec_len, data_len),
+        78 => wire__crate__create_process_result_from_json_impl(port, ptr, rust_vec_len, data_len),
+        79 => wire__crate__create_span_from_json_impl(port, ptr, rust_vec_len, data_len),
+        80 => wire__crate__create_structure_item_from_json_impl(port, ptr, rust_vec_len, data_len),
+        81 => wire__crate__create_structure_kind_from_json_impl(port, ptr, rust_vec_len, data_len),
+        82 => wire__crate__create_symbol_info_from_json_impl(port, ptr, rust_vec_len, data_len),
+        83 => wire__crate__create_symbol_kind_from_json_impl(port, ptr, rust_vec_len, data_len),
+        84 => wire__crate__detect_language_impl(port, ptr, rust_vec_len, data_len),
+        85 => wire__crate__detect_language_from_content_impl(port, ptr, rust_vec_len, data_len),
+        86 => wire__crate__detect_language_from_extension_impl(port, ptr, rust_vec_len, data_len),
+        87 => wire__crate__detect_language_from_path_impl(port, ptr, rust_vec_len, data_len),
         #[cfg(feature = "download")]
-        85 => wire__crate__download_impl(port, ptr, rust_vec_len, data_len),
+        88 => wire__crate__download_impl(port, ptr, rust_vec_len, data_len),
         #[cfg(feature = "download")]
-        86 => wire__crate__download_all_impl(port, ptr, rust_vec_len, data_len),
+        89 => wire__crate__download_all_impl(port, ptr, rust_vec_len, data_len),
         #[cfg(feature = "download")]
-        87 => wire__crate__download_group_impl(port, ptr, rust_vec_len, data_len),
+        90 => wire__crate__download_group_impl(port, ptr, rust_vec_len, data_len),
         #[cfg(feature = "download")]
-        88 => wire__crate__downloaded_languages_impl(port, ptr, rust_vec_len, data_len),
-        89 => wire__crate__get_folds_query_impl(port, ptr, rust_vec_len, data_len),
-        90 => wire__crate__get_highlights_query_impl(port, ptr, rust_vec_len, data_len),
-        91 => wire__crate__get_indents_query_impl(port, ptr, rust_vec_len, data_len),
-        92 => wire__crate__get_injections_query_impl(port, ptr, rust_vec_len, data_len),
-        93 => wire__crate__get_language_impl(port, ptr, rust_vec_len, data_len),
-        94 => wire__crate__get_language_cache_only_impl(port, ptr, rust_vec_len, data_len),
-        95 => wire__crate__get_language_with_deadline_impl(port, ptr, rust_vec_len, data_len),
-        96 => wire__crate__get_locals_query_impl(port, ptr, rust_vec_len, data_len),
-        97 => wire__crate__get_parser_impl(port, ptr, rust_vec_len, data_len),
-        98 => wire__crate__get_tags_query_impl(port, ptr, rust_vec_len, data_len),
-        99 => wire__crate__has_language_impl(port, ptr, rust_vec_len, data_len),
+        91 => wire__crate__downloaded_languages_impl(port, ptr, rust_vec_len, data_len),
+        92 => wire__crate__get_folds_query_impl(port, ptr, rust_vec_len, data_len),
+        93 => wire__crate__get_highlights_query_impl(port, ptr, rust_vec_len, data_len),
+        94 => wire__crate__get_indents_query_impl(port, ptr, rust_vec_len, data_len),
+        95 => wire__crate__get_injections_query_impl(port, ptr, rust_vec_len, data_len),
+        96 => wire__crate__get_language_impl(port, ptr, rust_vec_len, data_len),
+        97 => wire__crate__get_language_cache_only_impl(port, ptr, rust_vec_len, data_len),
+        98 => wire__crate__get_language_with_deadline_impl(port, ptr, rust_vec_len, data_len),
+        99 => wire__crate__get_locals_query_impl(port, ptr, rust_vec_len, data_len),
+        100 => wire__crate__get_parser_impl(port, ptr, rust_vec_len, data_len),
+        101 => wire__crate__get_tags_query_impl(port, ptr, rust_vec_len, data_len),
+        102 => wire__crate__has_language_impl(port, ptr, rust_vec_len, data_len),
         #[cfg(feature = "download")]
-        100 => wire__crate__init_impl(port, ptr, rust_vec_len, data_len),
-        101 => wire__crate__language_count_impl(port, ptr, rust_vec_len, data_len),
+        103 => wire__crate__init_impl(port, ptr, rust_vec_len, data_len),
+        104 => wire__crate__language_count_impl(port, ptr, rust_vec_len, data_len),
+        105 => wire__crate__language_source_impl(port, ptr, rust_vec_len, data_len),
+        106 => wire__crate__language_sources_impl(port, ptr, rust_vec_len, data_len),
         #[cfg(feature = "download")]
-        102 => wire__crate__manifest_groups_impl(port, ptr, rust_vec_len, data_len),
+        107 => wire__crate__manifest_groups_impl(port, ptr, rust_vec_len, data_len),
         #[cfg(feature = "download")]
-        103 => wire__crate__manifest_languages_impl(port, ptr, rust_vec_len, data_len),
+        108 => wire__crate__manifest_languages_impl(port, ptr, rust_vec_len, data_len),
         #[cfg(any(feature = "download", not(feature = "download")))]
-        104 => wire__crate__prefetch_impl(port, ptr, rust_vec_len, data_len),
-        105 => wire__crate__process_impl(port, ptr, rust_vec_len, data_len),
+        109 => wire__crate__prefetch_impl(port, ptr, rust_vec_len, data_len),
+        110 => wire__crate__process_impl(port, ptr, rust_vec_len, data_len),
         _ => unreachable!(),
     }
 }
@@ -5605,6 +5828,29 @@ impl flutter_rust_bridge::IntoDart for FrbWrapper<crate::FileMetrics> {
 impl flutter_rust_bridge::for_generated::IntoDartExceptPrimitive for FrbWrapper<crate::FileMetrics> {}
 impl flutter_rust_bridge::IntoIntoDart<FrbWrapper<crate::FileMetrics>> for crate::FileMetrics {
     fn into_into_dart(self) -> FrbWrapper<crate::FileMetrics> {
+        self.into()
+    }
+}
+// Codec=Dco (DartCObject based), see doc to use other codecs
+impl flutter_rust_bridge::IntoDart for FrbWrapper<crate::GrammarSource> {
+    fn into_dart(self) -> flutter_rust_bridge::for_generated::DartAbi {
+        [
+            self.0.language.into_into_dart().into_dart(),
+            self.0.grammar_id.into_into_dart().into_dart(),
+            self.0.source_hash.into_into_dart().into_dart(),
+            self.0.queries_hash.into_into_dart().into_dart(),
+            self.0.repo.into_into_dart().into_dart(),
+            self.0.rev.into_into_dart().into_dart(),
+            self.0.directory.into_into_dart().into_dart(),
+            self.0.license.into_into_dart().into_dart(),
+            self.0.abi_version.into_into_dart().into_dart(),
+        ]
+        .into_dart()
+    }
+}
+impl flutter_rust_bridge::for_generated::IntoDartExceptPrimitive for FrbWrapper<crate::GrammarSource> {}
+impl flutter_rust_bridge::IntoIntoDart<FrbWrapper<crate::GrammarSource>> for crate::GrammarSource {
+    fn into_into_dart(self) -> FrbWrapper<crate::GrammarSource> {
         self.into()
     }
 }
@@ -6318,6 +6564,21 @@ impl SseEncode for crate::FileMetrics {
     }
 }
 
+impl SseEncode for crate::GrammarSource {
+    // Codec=Sse (Serialization based), see doc to use other codecs
+    fn sse_encode(self, serializer: &mut flutter_rust_bridge::for_generated::SseSerializer) {
+        <String>::sse_encode(self.language, serializer);
+        <String>::sse_encode(self.grammar_id, serializer);
+        <String>::sse_encode(self.source_hash, serializer);
+        <String>::sse_encode(self.queries_hash, serializer);
+        <Option<String>>::sse_encode(self.repo, serializer);
+        <Option<String>>::sse_encode(self.rev, serializer);
+        <Option<String>>::sse_encode(self.directory, serializer);
+        <Option<String>>::sse_encode(self.license, serializer);
+        <Option<i64>>::sse_encode(self.abi_version, serializer);
+    }
+}
+
 impl SseEncode for i32 {
     // Codec=Sse (Serialization based), see doc to use other codecs
     fn sse_encode(self, serializer: &mut flutter_rust_bridge::for_generated::SseSerializer) {
@@ -6441,6 +6702,16 @@ impl SseEncode for Vec<crate::ExportInfo> {
         <i32>::sse_encode(self.len() as _, serializer);
         for item in self {
             <crate::ExportInfo>::sse_encode(item, serializer);
+        }
+    }
+}
+
+impl SseEncode for Vec<crate::GrammarSource> {
+    // Codec=Sse (Serialization based), see doc to use other codecs
+    fn sse_encode(self, serializer: &mut flutter_rust_bridge::for_generated::SseSerializer) {
+        <i32>::sse_encode(self.len() as _, serializer);
+        for item in self {
+            <crate::GrammarSource>::sse_encode(item, serializer);
         }
     }
 }

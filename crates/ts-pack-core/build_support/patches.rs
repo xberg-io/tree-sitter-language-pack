@@ -116,7 +116,10 @@ fn apply_grammar_patches(
 }
 
 /// Apply every `*.patch` in `patch_dir` to `grammar_root`, panicking on failure.
-fn apply_language_patches(grammar_root: &Path, patch_dir: &Path, language: &str) {
+///
+/// Shared with `ts-pack-xtask` so the lock hashes exactly the source the build
+/// compiles, including query patches.
+pub(crate) fn apply_language_patches(grammar_root: &Path, patch_dir: &Path, language: &str) {
     let entries = fs::read_dir(patch_dir).unwrap_or_else(|e| panic!("Failed to read {}: {e}", patch_dir.display()));
     let mut patch_files: Vec<PathBuf> = entries
         .filter_map(|entry| entry.ok().map(|entry| entry.path()))

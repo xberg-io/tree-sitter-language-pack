@@ -7,6 +7,7 @@ use std::sync::{Arc, Mutex};
 use tree_sitter::Language;
 
 use crate::error::Error;
+use crate::grammar_source::{GrammarSource, LanguageMeta};
 
 include!(concat!(env!("OUT_DIR"), "/registry_generated.rs"));
 
@@ -744,6 +745,43 @@ impl LanguageRegistry {
         }
 
         false
+    }
+
+    /// Return the embedded grammar identity for a language.
+    ///
+    /// The identity is generated at build time from `sources/grammars.lock.json`;
+    /// no file is hashed and no library is loaded, so a downloaded grammar and a
+    /// cached one report the same value. Aliases resolve to their canonical
+    /// language.
+    ///
+    /// # Errors
+    ///
+    /// Returns [`Error::LanguageNotFound`] when the name is not a known language.
+    ///
+    /// # Example
+    ///
+    /// ```
+    /// use tree_sitter_language_pack::LanguageRegistry;
+    ///
+    /// let registry = LanguageRegistry::new();
+    /// let source = registry.language_source("shell")?;
+    /// assert_eq!(source.language, "bash");
+    /// assert!(source.source_hash.starts_with("blake3:"));
+    /// # Ok::<(), tree_sitter_language_pack::Error>(())
+    /// ```
+    pub fn language_source(&self, name: &str) -> Result<GrammarSource, Error> {
+        let name = resolve_alias(name);
+        match LANGUAGE_META.binary_search_by(|meta| meta.language.cmp(name)) {
+            Ok(index) => Ok(GrammarSource::from_meta(&LANGUAGE_META[index])),
+            Err(_) => Err(Error::LanguageNotFound(name.to_string())),
+        }
+    }
+
+    /// Return the embedded grammar identity for every known language, sorted by name.
+    ///
+    /// Does not depend on what is downloaded or compiled into this build.
+    pub fn language_sources(&self) -> Vec<GrammarSource> {
+        LANGUAGE_META.iter().map(GrammarSource::from_meta).collect()
     }
 
     /// Return the total number of available languages (including aliases).

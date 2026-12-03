@@ -8,6 +8,7 @@ include = [
     "/build.rs",
     "/build_support/**",
     "/language_definitions.json",
+    "/grammars.lock.json",
     "/third_party/utf8proc/**",
     "!/src/intel/legacy.rs",
     "!/src/intel/test_support.rs",
