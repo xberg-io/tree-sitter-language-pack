@@ -1,0 +1,12 @@
+{
+  "id": "smoke_rpmspec",
+  "description": "Smoke test: load rpmspec and parse a minimal spec",
+  "category": "smoke",
+  "tags": ["smoke"],
+  "input": {
+    "source_code": "Name: example\nVersion: 1.0\nRelease: 1\nSummary: Example\nLicense: MIT\n\n%description\nExample.\n\n%files\n%{_bindir}/example\n",
+    "config": { "language": "rpmspec" }
+  },
+  "assertions": [{ "type": "not_error" }],
+  "docs": { "topic": "smoke", "stem": "smoke_rpmspec", "title": "Smoke test: load rpmspec and parse a minimal spec" }
+}

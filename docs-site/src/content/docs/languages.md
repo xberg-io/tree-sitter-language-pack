@@ -1,9 +1,9 @@
 ---
 title: Supported Languages
-description: "The full list of 414 tree-sitter grammars bundled by tree-sitter-language-pack, with file extensions, source repository, and ABI version."
+description: "The full list of 416 tree-sitter grammars bundled by tree-sitter-language-pack, with file extensions, source repository, and ABI version."
 ---
 
-tree-sitter-language-pack supports **414** languages.
+tree-sitter-language-pack supports **416** languages.
 
 | Language | Extensions | Repository | ABI |
 |----------|------------|------------|-----|
@@ -76,6 +76,7 @@ tree-sitter-language-pack supports **414** languages.
 | D2 | `.d2` | [ravsii/tree-sitter-d2](https://github.com/ravsii/tree-sitter-d2) | 14 |
 | Dart | `.dart` | [UserNobody14/tree-sitter-dart](https://github.com/UserNobody14/tree-sitter-dart) | 14 |
 | Dbml | `.dbml` | [dynamotn/tree-sitter-dbml](https://github.com/dynamotn/tree-sitter-dbml) | 14 |
+| Debian | `.dsc`, `.changes` | [MggMuggins/tree-sitter-debian](https://gitlab.com/MggMuggins/tree-sitter-debian) | 14 |
 | Desktop | `.desktop` | [ValdezFOmar/tree-sitter-desktop](https://github.com/ValdezFOmar/tree-sitter-desktop) | 14 |
 | Devicetree | `.dts`, `.dtsi` | [joelspadin/tree-sitter-devicetree](https://github.com/joelspadin/tree-sitter-devicetree) | 14 |
 | Dhall | `.dhall` | [jbellerb/tree-sitter-dhall](https://github.com/jbellerb/tree-sitter-dhall) | 14 |
@@ -307,6 +308,7 @@ tree-sitter-language-pack supports **414** languages.
 | Robots Txt | `.robots` | [opa-oz/tree-sitter-robots-txt](https://github.com/opa-oz/tree-sitter-robots-txt) | 14 |
 | Roc | `.roc` | [faldor20/tree-sitter-roc](https://github.com/faldor20/tree-sitter-roc) | 14 |
 | Ron | `.ron` | [tree-sitter-grammars/tree-sitter-ron](https://github.com/tree-sitter-grammars/tree-sitter-ron) | 14 |
+| Rpmspec | `.spec` | [cryptomilk/tree-sitter-rpmspec](https://gitlab.com/cryptomilk/tree-sitter-rpmspec) | 15 |
 | Rshtml | — | [rshtml/tree-sitter-rshtml](https://github.com/rshtml/tree-sitter-rshtml) | 14 |
 | Rtf | `.rtf` | [GoodNotes/tree-sitter-rtf](https://github.com/GoodNotes/tree-sitter-rtf) | 14 |
 | Ruby | `.rb` | [tree-sitter/tree-sitter-ruby](https://github.com/tree-sitter/tree-sitter-ruby) | 14 |
@@ -441,6 +443,7 @@ The following grammars ship at a higher ABI because their committed `parser.c` i
 - Lean (ABI 15)
 - Postgres (ABI 15)
 - Razor (ABI 15)
+- Rpmspec (ABI 15)
 - Scala (ABI 15)
 - Slang (ABI 15)
 - Systemverilog (ABI 15)

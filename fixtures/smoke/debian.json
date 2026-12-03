@@ -1,0 +1,12 @@
+{
+  "id": "smoke_debian",
+  "description": "Smoke test: load debian and parse a control stanza",
+  "category": "smoke",
+  "tags": ["smoke"],
+  "input": {
+    "source_code": "Package: example\nVersion: 1.0-1\nArchitecture: all\nMaintainer: Example <example@example.com>\nDescription: Example package\n A longer description.\n",
+    "config": { "language": "debian" }
+  },
+  "assertions": [{ "type": "not_error" }],
+  "docs": { "topic": "smoke", "stem": "smoke_debian", "title": "Smoke test: load debian and parse a control stanza" }
+}

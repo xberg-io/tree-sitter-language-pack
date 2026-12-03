@@ -73,6 +73,7 @@
 | D2 | [ravsii/tree-sitter-d2](https://github.com/ravsii/tree-sitter-d2) | 14 | ✅ | ✅ | ✅ | ❌ | ✅ | n/a |
 | Dart | [UserNobody14/tree-sitter-dart](https://github.com/UserNobody14/tree-sitter-dart) | 14 | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ |
 | Dbml | [dynamotn/tree-sitter-dbml](https://github.com/dynamotn/tree-sitter-dbml) | 14 | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ |
+| Debian | [MggMuggins/tree-sitter-debian](https://gitlab.com/MggMuggins/tree-sitter-debian) | 14 | ✅ | ❌ | ❌ | ❌ | ❌ | n/a |
 | Desktop | [ValdezFOmar/tree-sitter-desktop](https://github.com/ValdezFOmar/tree-sitter-desktop) | 14 | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ |
 | Devicetree | [joelspadin/tree-sitter-devicetree](https://github.com/joelspadin/tree-sitter-devicetree) | 14 | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ |
 | Dhall | [jbellerb/tree-sitter-dhall](https://github.com/jbellerb/tree-sitter-dhall) | 14 | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ |
@@ -304,6 +305,7 @@
 | Robots Txt | [opa-oz/tree-sitter-robots-txt](https://github.com/opa-oz/tree-sitter-robots-txt) | 14 | ❌ | ✅ | ❌ | ❌ | ❌ | n/a |
 | Roc | [faldor20/tree-sitter-roc](https://github.com/faldor20/tree-sitter-roc) | 14 | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ |
 | Ron | [tree-sitter-grammars/tree-sitter-ron](https://github.com/tree-sitter-grammars/tree-sitter-ron) | 14 | ✅ | ✅ | ✅ | ✅ | ✅ | n/a |
+| Rpmspec | [cryptomilk/tree-sitter-rpmspec](https://gitlab.com/cryptomilk/tree-sitter-rpmspec) | 15 | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ |
 | Rshtml | [rshtml/tree-sitter-rshtml](https://github.com/rshtml/tree-sitter-rshtml) | 14 | ✅ | ✅ | ❌ | ❌ | ❌ | n/a |
 | Rtf | [GoodNotes/tree-sitter-rtf](https://github.com/GoodNotes/tree-sitter-rtf) | 14 | ❌ | ❌ | ❌ | ❌ | ❌ | n/a |
 | Ruby | [tree-sitter/tree-sitter-ruby](https://github.com/tree-sitter/tree-sitter-ruby) | 14 | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ |

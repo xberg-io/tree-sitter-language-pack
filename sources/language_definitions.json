@@ -375,6 +375,12 @@
     "repo": "https://github.com/dynamotn/tree-sitter-dbml",
     "rev": "5066af94a26dabceb2d71fd928ddb7a20f99b8a3"
   },
+  "debian": {
+    "license": "MIT",
+    "extensions": ["dsc", "changes"],
+    "repo": "https://gitlab.com/MggMuggins/tree-sitter-debian",
+    "rev": "9b3f4b78c45aab8a2f25a5f9e7bbc00995bc3dde"
+  },
   "desktop": {
     "abi_version": 14,
     "extensions": ["desktop"],
@@ -2344,6 +2350,13 @@
     "generate": true,
     "license": "MIT",
     "local": "grammars/reason"
+  },
+  "rpmspec": {
+    "license": "MIT",
+    "directory": "rpmspec",
+    "extensions": ["spec"],
+    "repo": "https://gitlab.com/cryptomilk/tree-sitter-rpmspec",
+    "rev": "ea82a3995d079055fa08133319a1f22aa68c5b4d"
   },
   "rshtml": {
     "extensions": [],

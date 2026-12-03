@@ -1,0 +1,5 @@
+definition.macro	debug_package
+reference.module	gcc
+reference.module	glibc
+definition.module	devel
+reference.module	example
