@@ -1590,16 +1590,83 @@ jobs:
 
       - uses: xberg-io/actions/install-alef@v1
 
-      - name: Build and package Go FFI library with alef
+      - name: Build the Go FFI library with alef
+        shell: bash
+        env:
+          # ~keep Go's cgo link step rejects archives carrying LTO bitcode (`.llvmbc`),
+          # ~keep which thin LTO leaves in the staticlib. Publishing one would break
+          # ~keep every Go 1.26 consumer, not just this job; see ADR-0012.
+          CARGO_PROFILE_RELEASE_LTO: "false"
+        run: |
+          set -euo pipefail
+          cargo build --release --locked --target ${{ matrix.target }} -p ts-pack-core-ffi
+          alef publish build --lang ffi --target ${{ matrix.target }}
+
+      # ~keep Strip the archive alef is about to package, not a copy made afterwards:
+      # ~keep `alef publish package` has already created the tarballs by then. A Rust
+      # ~keep staticlib carries precompiled std's bitcode even with LTO off; see ADR-0012.
+      - name: Strip LTO bitcode before packaging
         shell: bash
         run: |
           set -euo pipefail
-          # Build the FFI library for this target
-          cargo build --release --locked --target ${{ matrix.target }} -p ts-pack-core-ffi
+          release_dir="target/${{ matrix.target }}/release"
+          archives=()
+          while IFS= read -r -d '' archive; do
+            archives+=("$archive")
+          done < <(find "$release_dir" -maxdepth 1 -type f -name 'libts_pack_core_ffi.a' -print0)
+          if [ "${#archives[@]}" -eq 0 ]; then
+            case "${{ matrix.target }}" in
+              *windows*)
+                echo "::warning::${release_dir} has no libts_pack_core_ffi.a; Windows ships a COFF library, which is not stripped (ADR-0012, #254)"
+                exit 0
+                ;;
+              *)
+                echo "::error::${release_dir} has no libts_pack_core_ffi.a; a non-Windows package must ship the static archive Go links"
+                exit 1
+                ;;
+            esac
+          fi
+          bash scripts/strip_lto_bitcode.sh "${archives[@]}"
 
-          # Package with alef for distribution
-          alef publish build --lang ffi --target ${{ matrix.target }}
+      - name: Package the Go FFI library with alef
+        shell: bash
+        run: |
+          set -euo pipefail
           alef publish package --lang go --target ${{ matrix.target }} -o dist/go-ffi
+
+      # ~keep Prove the shipped bytes, not the build directory: extract every produced
+      # ~keep tarball and inspect the archives inside it.
+      - name: Verify the packaged Go archives carry no LTO bitcode
+        shell: bash
+        run: |
+          set -euo pipefail
+          shopt -s nullglob
+          tarballs=(dist/go-ffi/*.tar.gz)
+          if [ "${#tarballs[@]}" -eq 0 ]; then
+            echo "::error::alef produced no Go tarball; the verification below would be vacuous"
+            exit 1
+          fi
+          checked=0
+          for tarball in "${tarballs[@]}"; do
+            extracted="$(mktemp -d)"
+            tar -xzf "$tarball" -C "$extracted"
+            while IFS= read -r -d '' archive; do
+              bash scripts/strip_lto_bitcode.sh --check "$archive"
+              checked=$((checked + 1))
+            done < <(find "$extracted" -type f -name '*.a' -print0)
+            rm -rf "$extracted"
+          done
+          if [ "$checked" -eq 0 ]; then
+            case "${{ matrix.target }}" in
+              *windows*)
+                echo "::warning::the Go tarball ships a COFF library, which is not verified (ADR-0012, #254)"
+                ;;
+              *)
+                echo "::error::the Go tarball contains no static archive; a non-Windows package must ship the archive Go links"
+                exit 1
+                ;;
+            esac
+          fi
 
       - name: Fix macOS dylib install_name (Go FFI)
         if: runner.os == 'macOS'

@@ -2,8 +2,8 @@
 
 # The caller's TSLP_LINK_MODE and TSLP_LANGUAGES win over these defaults. ~keep
 ["go:build:ffi"]
-description = "Build FFI static library for Go"
-run = 'TSLP_LINK_MODE="${TSLP_LINK_MODE:-static}" TSLP_LANGUAGES="${TSLP_LANGUAGES:-{{vars.ffi_test_languages}}}" cargo build --locked -p ts-pack-core-ffi --release'
+description = "Build and stage the FFI static library for Go"
+run = 'TSLP_LANGUAGES="${TSLP_LANGUAGES:-{{vars.ffi_test_languages}}}" scripts/build_go_ffi.sh'
 
 ["go:test"]
 description = "Run Go unit tests"
