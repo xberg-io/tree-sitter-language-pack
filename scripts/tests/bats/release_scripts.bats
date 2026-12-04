@@ -95,7 +95,7 @@ PY
 	xberg_assert_trace "$base -p:PublishedRID=linux-x64 -o output"$'\n'"$base -p:PublishedRID=win-x64 -o output"
 }
 
-@test "Elixir checksums cover all sixteen target and NIF filename combinations" {
+@test "Elixir checksums cover all twelve target and NIF filename combinations" {
 	export NIF_FIXTURE="$XBERG_WORK/nif"
 	printf 'nif fixture\n' >"$NIF_FIXTURE"
 	xberg_stub curl 'while [ "$#" -gt 0 ]; do
@@ -107,11 +107,11 @@ cp "$NIF_FIXTURE" "$output"'
 	run env -u GH_TOKEN -u GITHUB_TOKEN /bin/bash "$ROOT/scripts/publish/elixir/generate_checksums.sh" 1.2.3
 	xberg_assert_status 0
 	target=packages/elixir/checksum-Elixir.TreeSitterLanguagePack.Native.exs
-	[ "$(grep -c '=> "sha256:' "$target")" -eq 16 ]
-	[ "$(sort -u "$XBERG_TRACE" | wc -l | tr -d ' ')" -eq 16 ]
+	[ "$(grep -c '=> "sha256:' "$target")" -eq 12 ]
+	[ "$(sort -u "$XBERG_TRACE" | wc -l | tr -d ' ')" -eq 12 ]
 	digest="$(shasum -a 256 "$NIF_FIXTURE" | cut -d' ' -f1)"
-	[ "$(grep -c "$digest" "$target")" -eq 16 ]
-	xberg_assert_output_contains 'Generated checksums for 16 files'
+	[ "$(grep -c "$digest" "$target")" -eq 12 ]
+	xberg_assert_output_contains 'Generated checksums for 12 files'
 }
 
 @test "Elixir checksums exhaust ten retries and reject incomplete publication" {

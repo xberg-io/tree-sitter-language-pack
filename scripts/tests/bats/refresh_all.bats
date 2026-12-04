@@ -35,11 +35,11 @@ setup() {
 		"ruby bundle outdated" \
 		"go go get -t ./..." \
 		"go go mod tidy" \
-		"go go install github.com/golangci/golangci-lint/v2/cmd/golangci-lint@v2.13.1" \
+		"go go install github.com/golangci/golangci-lint/v2/cmd/golangci-lint@v2.15.0" \
 		"java mvn $rules -DallowMajorUpdates=false versions:use-next-versions -DprocessDependencies=true -DprocessParent=false -DgenerateBackupPoms=false" \
 		"java mvn $rules -DallowMajorUpdates=false versions:update-properties -DgenerateBackupPoms=false" \
 		"java mvn $rules versions:display-dependency-updates" \
-		"csharp dotnet tool install --global dotnet-outdated-tool --version 4.8.1" \
+		"csharp dotnet tool install --global dotnet-outdated-tool --version 4.9.0" \
 		"csharp dotnet outdated $csproj --upgrade --version-lock Major" \
 		"csharp dotnet list $csproj package --outdated" \
 		"work composer update -w" \
@@ -72,12 +72,12 @@ setup() {
 		"ruby bundle outdated" \
 		"go go get -u -t ./..." \
 		"go go mod tidy" \
-		"go go install github.com/golangci/golangci-lint/v2/cmd/golangci-lint@v2.13.1" \
+		"go go install github.com/golangci/golangci-lint/v2/cmd/golangci-lint@v2.15.0" \
 		"java mvn $rules -DallowMajorUpdates=true versions:use-latest-releases -DprocessDependencies=true -DprocessParent=false -DgenerateBackupPoms=false" \
 		"java mvn $rules -DallowMajorUpdates=true versions:update-properties -DgenerateBackupPoms=false" \
 		"java mvn $rules versions:display-dependency-updates" \
 		"java mvn $rules versions:display-plugin-updates" \
-		"csharp dotnet tool install --global dotnet-outdated-tool --version 4.8.1" \
+		"csharp dotnet tool install --global dotnet-outdated-tool --version 4.9.0" \
 		"csharp dotnet outdated $csproj --upgrade" \
 		"csharp dotnet list $csproj package --outdated" \
 		"work composer update --with-all-dependencies" \
