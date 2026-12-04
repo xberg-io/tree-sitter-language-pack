@@ -35,20 +35,22 @@ extension Pack {
 
     /// Process source code with this pack.
     public func process(source: String, config: ProcessConfig) throws -> ProcessResult {
+        let rustSource = RustString(source)
         let rustConfig = try config.intoRust()
-        return try alefBridgedCall {
-            try RustBridge.packProcess(self, source, rustConfig)
+        let result = try alefBridgedCall {
+            try RustBridge.packProcess(self, rustSource, rustConfig)
         }
+        return try ProcessResult(result)
     }
 
     /// List all available language names.
     public func availableLanguages() -> [String] {
-        RustBridge.__alef_owned_vec_pack_available_languages(self).map { $0.toString() }
+        RustBridge.packAvailableLanguages(self).map { $0.toString() }
     }
 
     /// Return languages already downloaded and cached locally for this pack.
     public func downloadedLanguages() -> [String] {
-        RustBridge.__alef_owned_vec_pack_downloaded_languages(self).map { $0.toString() }
+        RustBridge.packDownloadedLanguages(self).map { $0.toString() }
     }
 
     /// Check whether this language can be parsed right now, without downloading.
@@ -93,13 +95,13 @@ extension Pack {
 
     /// Return all language names available in the remote manifest.
     public func manifestLanguages() throws -> [String] {
-        try alefBridgedCall { try RustBridge.__alef_owned_vec_pack_manifest_languages(self) }
+        try alefBridgedCall { try RustBridge.packManifestLanguages(self) }
             .map { $0.toString() }
     }
 
     /// Return the names of every language group the remote manifest defines.
     public func manifestGroups() throws -> [String] {
-        try alefBridgedCall { try RustBridge.__alef_owned_vec_pack_manifest_groups(self) }
+        try alefBridgedCall { try RustBridge.packManifestGroups(self) }
             .map { $0.toString() }
     }
 
@@ -117,7 +119,7 @@ extension Pack {
 
     /// Return the embedded grammar identity for every known language.
     public func languageSources() throws -> [GrammarSource] {
-        try RustBridge.__alef_owned_vec_pack_language_sources(self).map { try GrammarSource($0) }
+        try RustBridge.packLanguageSources(self).map { try GrammarSource($0) }
     }
 }
 
