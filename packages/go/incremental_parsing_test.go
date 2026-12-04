@@ -6,7 +6,9 @@ func TestIncrementalParseReusesEditedTree(t *testing.T) {
 	const before = "x = 'é'\ny = 1\n"
 	const after = "x = '🙂'\ny = 1\n"
 
-	parser, err := GetParser("python")
+	pack := PackNew()
+	defer pack.Free()
+	parser, err := pack.Parser("python")
 	if err != nil {
 		t.Fatal(err)
 	}

@@ -190,7 +190,7 @@ fn should_install_from_a_release_directory_without_network_access() {
 }
 
 #[test]
-fn should_refuse_an_offline_install_whose_bundle_the_embedded_table_rejects() {
+fn should_enforce_the_embedded_table_only_while_it_describes_this_version() {
     let temp_dir = temp_cache_dir();
     let manager = manager_for_version(&temp_dir, env!("CARGO_PKG_VERSION"));
     let filename = library_name(&manager);
@@ -212,33 +212,43 @@ fn should_refuse_an_offline_install_whose_bundle_the_embedded_table_rejects() {
         &digest,
     );
 
-    let error = manager
-        .install_from_dir(release_dir.path(), &["python"])
-        .expect_err("an archive the embedded table does not know must be refused");
     match crate::download::bundle_hashes::lookup(env!("CARGO_PKG_VERSION"), &platform) {
-        Ok(Some(_)) => assert!(
-            matches!(error, Error::UntrustedBundle { .. }),
-            "expected UntrustedBundle for a covered platform, got {error:?}"
-        ),
-        _ => tracing::warn!(
-            platform,
-            "platform is not in the embedded table; the refusal was the fail-closed missing-entry path"
-        ),
+        Ok(Some(expected)) => {
+            let error = manager
+                .install_from_dir(release_dir.path(), &["python"])
+                .expect_err("an archive the embedded table does not know must be refused");
+            assert!(
+                matches!(error, Error::UntrustedBundle { .. }),
+                "expected UntrustedBundle for a covered platform, got {error:?}"
+            );
+            assert_ne!(expected, digest);
+            assert!(
+                !manager.lib_path("python").exists(),
+                "a refused archive must not leave a library in the cache"
+            );
+            assert!(
+                !manager
+                    .version_cache_dir()
+                    .expect("version dir")
+                    .join("bundles")
+                    .read_dir()
+                    .map(|mut entries| entries.any(|entry| entry.is_ok()))
+                    .unwrap_or(false),
+                "a refused archive must not be cached either"
+            );
+        }
+        _ => {
+            // ~keep Between a version bump and the publish job that refreshes the table, the
+            // ~keep manifest is the only trust anchor. The install must still succeed.
+            manager
+                .install_from_dir(release_dir.path(), &["python"])
+                .expect("without an embedded entry the manifest is the sole trust anchor");
+            assert!(
+                manager.lib_path("python").exists(),
+                "an unanchored manifest should still install into the cache"
+            );
+        }
     }
-    assert!(
-        !manager.lib_path("python").exists(),
-        "a refused archive must not leave a library in the cache"
-    );
-    assert!(
-        !manager
-            .version_cache_dir()
-            .expect("version dir")
-            .join("bundles")
-            .read_dir()
-            .map(|mut entries| entries.any(|entry| entry.is_ok()))
-            .unwrap_or(false),
-        "a refused archive must not be cached either"
-    );
 }
 
 #[test]

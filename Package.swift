@@ -36,7 +36,7 @@ let package = Package(
     // sibling RustBridge target below and link against this binary.
     .binaryTarget(
       name: "RustBridgeBinary",
-      url: "https://github.com/xberg-io/tree-sitter-language-pack/releases/download/v1.29.0/TreeSitterLanguagePack-rs.artifactbundle.zip",
+      url: "https://github.com/xberg-io/tree-sitter-language-pack/releases/download/v2.0.0/TreeSitterLanguagePack-rs.artifactbundle.zip",
       checksum: "7d870b1b18af43f0928f5d75c3cb21c2f2ac799b8f0c9ff64041831927e46622"
     ),
     // RustBridge: Swift wrapper module owning the swift-bridge generated

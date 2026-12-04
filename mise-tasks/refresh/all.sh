@@ -55,7 +55,7 @@ refresh() {
       cd packages/go
       go get "${flags[@]}" ./...
       go mod tidy
-      go install github.com/golangci/golangci-lint/v2/cmd/golangci-lint@v2.13.1 || true
+      go install github.com/golangci/golangci-lint/v2/cmd/golangci-lint@v2.15.0 || true
     )
     ;;
   java:*) (cd packages/java && refresh_java) ;;

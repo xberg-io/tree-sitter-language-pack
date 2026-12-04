@@ -73,10 +73,14 @@ def test_go_readme_installation_uses_the_current_module() -> None:
     assert f'"{module}"' in readme
 
 
-def test_minor_release_preserves_the_existing_go_module() -> None:
+def test_release_module_matches_the_major_version() -> None:
     root = Path(__file__).resolve().parents[2]
     configuration = tomllib.loads((root / "alef.toml").read_text())["crates"][0]
+    version = tomllib.loads((root / "Cargo.toml").read_text())["workspace"]["package"]["version"]
+    major = int(version.split(".", 1)[0])
     module = "github.com/xberg-io/tree-sitter-language-pack/packages/go"
+    if major > 1:
+        module += f"/v{major}"
     assert configuration["go"]["module"] == module
     assert configuration["e2e"]["packages"]["go"]["module"] == module
     assert configuration["e2e"]["registry"]["packages"]["go"]["module"] == module

@@ -234,7 +234,7 @@ assert!(pack.has_language("python"));
 Requires Go 1.27+. The binding uses cgo and links against the pre-compiled C FFI library.
 
 ```bash
-go get github.com/xberg-io/tree-sitter-language-pack/packages/go
+go get github.com/xberg-io/tree-sitter-language-pack/packages/go/v2
 ```
 
 Verify:
@@ -243,7 +243,7 @@ Verify:
 import (
     "fmt"
 
-    tspack "github.com/xberg-io/tree-sitter-language-pack/packages/go"
+    tspack "github.com/xberg-io/tree-sitter-language-pack/packages/go/v2"
 )
 
 pack := tspack.PackNew()

@@ -6,7 +6,7 @@ name: tree-sitter-language-pack-extracting-code-structure
 <!--
 AI-RULEZ :: GENERATED FILE — DO NOT EDIT
 Content-Hash: blake3:37ca428dc02528dd6b80a436ec90fe52943873777bd349dda27ff5f5c01264c6
-Source-Hash: blake3:6362eef028ecc333abcd41073c90f8ad69be33413b6b3b532cfda970e76d2c58
+Source-Hash: blake3:38917712688e8ae32c9aec26bda5a55459a8c63862ba0cc1b92cb1c013ee4bce
 Schema-Version: v1
 -->
 

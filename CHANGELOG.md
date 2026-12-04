@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.0.0] - 2026-12-04
+
 ### Added
 
 - Embed the published parser-bundle hashes in the crate. A bundle must match both the release manifest and the digest compiled into the crate; a manifest that vouches for bytes the crate does not know is refused with `UntrustedBundle`, before anything reaches the cache. `DownloadManager::bundle_trust()` reports whether embedded verification applies, a checkout whose table lags the crate version, or a custom `TREE_SITTER_LANGUAGE_PACK_MANIFEST_URL`.

@@ -484,11 +484,21 @@ mod verified_cache {
 
     #[test]
     fn should_evict_a_verified_cache_library_modified_after_install() {
+        // ~keep A statically compiled grammar never consults the cache, so the eviction path
+        // ~keep only exists for a language this build loads dynamically.
+        let Some(language) = crate::registry::KNOWN_LANGUAGES
+            .iter()
+            .copied()
+            .find(|name| !crate::registry::is_statically_compiled(name))
+        else {
+            tracing::warn!("every known grammar is statically compiled; skipping the cache eviction test");
+            return;
+        };
         let dir = tempfile::Builder::new()
             .prefix("tslp-verified-cache-")
             .tempdir()
             .expect("temporary cache directory should be created");
-        let library = lib_path_in(dir.path(), "python");
+        let library = lib_path_in(dir.path(), language);
         std::fs::write(&library, b"installed-bytes").expect("stub library");
         std::fs::write(
             sidecar_path(&library),
@@ -504,7 +514,7 @@ mod verified_cache {
         std::fs::write(&library, b"tampered-bytes").expect("tamper with the cached library");
 
         let error = registry
-            .get_language("python")
+            .get_language(language)
             .expect_err("a cached library that changed after install must be refused");
         assert!(
             matches!(error, Error::UntrustedLibrary { .. }),
