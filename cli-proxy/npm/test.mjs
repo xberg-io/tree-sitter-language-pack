@@ -147,7 +147,7 @@ test("bundledPackageName maps each release platform and is null for unknown ones
   assert.equal(bundledPackageName("linux", "x64"), `${scope}-linux-x64-gnu`);
   assert.equal(bundledPackageName("linux", "arm64"), `${scope}-linux-arm64-gnu`);
   assert.equal(bundledPackageName("darwin", "arm64"), `${scope}-darwin-arm64`);
-  assert.equal(bundledPackageName("darwin", "x64"), `${scope}-darwin-x64`);
+  assert.equal(bundledPackageName("darwin", "x64"), null);
   assert.equal(bundledPackageName("win32", "x64"), `${scope}-win32-x64`);
   assert.equal(bundledPackageName("win32", "arm64"), `${scope}-win32-arm64`);
   assert.equal(bundledPackageName("freebsd", "x64"), null);

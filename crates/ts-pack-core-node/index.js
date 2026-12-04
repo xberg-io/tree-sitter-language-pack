@@ -68,7 +68,6 @@ const tryLoadBinding = () => {
       "./ts-pack-core-node.linux-arm64-musl.node",
       "@xberg-io/tree-sitter-language-pack-linux-arm64-musl",
     ],
-    ["darwin", "x64", null, "./ts-pack-core-node.darwin-x64.node", "@xberg-io/tree-sitter-language-pack-darwin-x64"],
     [
       "darwin",
       "arm64",

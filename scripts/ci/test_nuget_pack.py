@@ -67,7 +67,7 @@ class NugetPackWorkflowTests(unittest.TestCase):
         ]
         expected.append(["pack", MANAGED, "-c", "Release", "--output", OUTPUT])
         assert calls == expected
-        assert len(self.rids) == 6
+        assert len(self.rids) == 5
 
     def test_runtime_pack_failure_stops_before_managed_package(self) -> None:
         result, calls = self.run_pack(self.rids[0])

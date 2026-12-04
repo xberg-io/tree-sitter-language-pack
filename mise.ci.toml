@@ -4,8 +4,6 @@
 # 3.5.0-preview1 ABI has no precompiled build, so its gem steps keep setup-ruby. java: e2e/kotlin_android
 # builds with the JDK 17 the Android Gradle plugin targets. zig: the musl Node.js builds link through
 # cargo-zigbuild on Zig 0.14.1. ~keep
-# mise.ci.lock also carries macos-x64 Ruby source-tarball entries: mise locks every lockfile platform
-# per tool, though the macos-26-intel gem leg installs Ruby with setup-ruby instead. ~keep
 [tools]
 python = ["3.15.2", "3.11.18", "3.14.10"]
 ruby = ["4.0.9", "3.2.11", "3.3.13", "3.4.12"]

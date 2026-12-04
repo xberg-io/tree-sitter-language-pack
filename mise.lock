@@ -25,12 +25,6 @@ url = "https://github.com/rhysd/actionlint/releases/download/v1.7.12/actionlint_
 url_api = "https://api.github.com/repos/rhysd/actionlint/releases/assets/384924893"
 provenance = "github-attestations"
 
-[tools.actionlint."platforms.macos-x64"]
-checksum = "sha256:5b44c3bc2255115c9b69e30efc0fecdf498fdb63c5d58e17084fd5f16324c644"
-url = "https://github.com/rhysd/actionlint/releases/download/v1.7.12/actionlint_1.7.12_darwin_amd64.tar.gz"
-url_api = "https://api.github.com/repos/rhysd/actionlint/releases/assets/384924880"
-provenance = "github-attestations"
-
 [tools.actionlint."platforms.windows-x64"]
 checksum = "sha256:6e7241b51e6817ea6a047693d8e6fed13b31819c9a0dd6c5a726e1592d22f6e9"
 url = "https://github.com/rhysd/actionlint/releases/download/v1.7.12/actionlint_1.7.12_windows_amd64.zip"
@@ -41,6 +35,7 @@ provenance = "github-attestations"
 version = "1.14.0"
 backend = "aqua:bats-core/bats-core"
 specifiers = ["1.14.0"]
+unsupported_platforms = ["windows-x64"]
 
 [tools.bats."platforms.linux-arm64"]
 checksum = "sha256:bb537b70b15b732f6d8827dd6578e3d8ce166636ce1f18ea9a074184fcce9177"
@@ -53,11 +48,6 @@ url = "https://github.com/bats-core/bats-core/archive/refs/tags/v1.14.0.tar.gz"
 url_api = "https://api.github.com/repos/bats-core/bats-core/tarball/v1.14.0"
 
 [tools.bats."platforms.macos-arm64"]
-checksum = "sha256:bb537b70b15b732f6d8827dd6578e3d8ce166636ce1f18ea9a074184fcce9177"
-url = "https://github.com/bats-core/bats-core/archive/refs/tags/v1.14.0.tar.gz"
-url_api = "https://api.github.com/repos/bats-core/bats-core/tarball/v1.14.0"
-
-[tools.bats."platforms.macos-x64"]
 checksum = "sha256:bb537b70b15b732f6d8827dd6578e3d8ce166636ce1f18ea9a074184fcce9177"
 url = "https://github.com/bats-core/bats-core/archive/refs/tags/v1.14.0.tar.gz"
 url_api = "https://api.github.com/repos/bats-core/bats-core/tarball/v1.14.0"
@@ -95,12 +85,6 @@ url = "https://github.com/cli/cli/releases/download/v2.105.0/gh_2.105.0_macOS_ar
 url_api = "https://api.github.com/repos/cli/cli/releases/assets/761188673"
 provenance = "github-attestations"
 
-[tools.gh."platforms.macos-x64"]
-checksum = "sha256:23602cbccbbdc6285a8520745b714cb927ce2ca621779373c2a20cd8e33fda66"
-url = "https://github.com/cli/cli/releases/download/v2.105.0/gh_2.105.0_macOS_amd64.zip"
-url_api = "https://api.github.com/repos/cli/cli/releases/assets/761188667"
-provenance = "github-attestations"
-
 [tools.gh."platforms.windows-x64"]
 checksum = "sha256:8813a72c899900afaa10e3fec8fbc64b908c89dbfe837e95ed2fa500fc140627"
 url = "https://github.com/cli/cli/releases/download/v2.105.0/gh_2.105.0_windows_amd64.zip"
@@ -129,12 +113,6 @@ checksum = "sha256:7e60c3cee2da5b41347ff94a43c4c97ec3327043005d7a84fcfdfe2da17a2
 checksum_source = "mise-versions"
 url = "https://github.com/Goldziher/adrlint/releases/download/v0.5.2/adrlint-aarch64-apple-darwin.tar.gz"
 url_api = "https://api.github.com/repos/Goldziher/adrlint/releases/assets/755180685"
-
-[tools."github:Goldziher/adrlint"."platforms.macos-x64"]
-checksum = "sha256:9c3b2fbf146a3b8109124c2fda22c556804b7ae34fed48539e6a3912c5501edb"
-checksum_source = "mise-versions"
-url = "https://github.com/Goldziher/adrlint/releases/download/v0.5.2/adrlint-x86_64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/Goldziher/adrlint/releases/assets/755182714"
 
 [tools."github:Goldziher/adrlint"."platforms.windows-x64"]
 checksum = "sha256:eb602dc0f13b3d1f50009bbad3cf7b4dde54c26ab0e08c90bf2408f08714792b"
@@ -165,12 +143,6 @@ checksum_source = "mise-versions"
 url = "https://github.com/Goldziher/gh-actions-updater/releases/download/v0.4.0/gh-actions-updater-aarch64-apple-darwin.tar.gz"
 url_api = "https://api.github.com/repos/Goldziher/gh-actions-updater/releases/assets/697252581"
 
-[tools."github:Goldziher/gh-actions-updater"."platforms.macos-x64"]
-checksum = "sha256:94a5d8691930f229f8dae21ef4c21788a02afb5bafe953f2a5789cd95cbc3fbb"
-checksum_source = "mise-versions"
-url = "https://github.com/Goldziher/gh-actions-updater/releases/download/v0.4.0/gh-actions-updater-x86_64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/Goldziher/gh-actions-updater/releases/assets/697255643"
-
 [tools."github:Goldziher/gh-actions-updater"."platforms.windows-x64"]
 checksum = "sha256:bff713ac247d2b0d3308bfba994715a4c4ecce137fb0bb3db4b0d5704ae42c13"
 checksum_source = "mise-versions"
@@ -199,12 +171,6 @@ checksum = "sha256:f79ef96f69ca3c3a9e0f9c1543d5278ec138648fda6032e19c5d5ebeb5b8f
 url = "https://github.com/Goldziher/poly/releases/download/v0.36.1/poly-0.36.1-aarch64-apple-darwin.tar.gz"
 url_api = "https://api.github.com/repos/Goldziher/poly/releases/assets/768081508"
 provenance = "github-attestations"
-
-[tools."github:Goldziher/poly"."platforms.macos-x64"]
-checksum = "sha256:dec8cc996f8e336feaf09e1bcb5d909e7f7e3d7cde80756ded94f2a505b353a2"
-checksum_source = "mise-versions"
-url = "https://github.com/Goldziher/poly/releases/download/v0.36.1/poly-plugins-v0.36.1.tar.gz"
-url_api = "https://api.github.com/repos/Goldziher/poly/releases/assets/768098883"
 
 [tools."github:Goldziher/poly"."platforms.windows-x64"]
 checksum = "sha256:716c0003a98ab8ef88d49bff610176b7b3e79ae548ccb92043461ed1bfbe8e6c"
@@ -235,12 +201,6 @@ checksum_source = "mise-versions"
 url = "https://github.com/bnjbvr/cargo-machete/releases/download/v0.10.1/cargo-machete-v0.10.1-aarch64-apple-darwin.tar.gz"
 url_api = "https://api.github.com/repos/bnjbvr/cargo-machete/releases/assets/752038849"
 
-[tools."github:bnjbvr/cargo-machete"."platforms.macos-x64"]
-checksum = "sha256:19c7384d636a27032ff0b4695b67e79b75a366e5c0573b220bd12bc71b59b435"
-checksum_source = "mise-versions"
-url = "https://github.com/bnjbvr/cargo-machete/releases/download/v0.10.1/cargo-machete-v0.10.1-x86_64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/bnjbvr/cargo-machete/releases/assets/752039360"
-
 [tools."github:bnjbvr/cargo-machete"."platforms.windows-x64"]
 checksum = "sha256:64bd4ceae7680af1d1468cc1edbe09c9bea6221f4f525231c8213666eb01fa5a"
 checksum_source = "mise-versions"
@@ -270,12 +230,6 @@ checksum_source = "mise-versions"
 url = "https://github.com/rust-cross/cargo-zigbuild/releases/download/v0.24.1/cargo-zigbuild-aarch64-apple-darwin.tar.xz"
 url_api = "https://api.github.com/repos/rust-cross/cargo-zigbuild/releases/assets/709674719"
 
-[tools."github:rust-cross/cargo-zigbuild"."platforms.macos-x64"]
-checksum = "sha256:9f047b1a0f97efbfef64919d7c25e33304a4448b832cde12f6588c4f11489877"
-checksum_source = "mise-versions"
-url = "https://github.com/rust-cross/cargo-zigbuild/releases/download/v0.24.1/cargo-zigbuild-x86_64-apple-darwin.tar.xz"
-url_api = "https://api.github.com/repos/rust-cross/cargo-zigbuild/releases/assets/709674794"
-
 [tools."github:rust-cross/cargo-zigbuild"."platforms.windows-x64"]
 checksum = "sha256:7f660482f8dada6dfcd495bfc52a4c4f0cf6b2e01ac9740811855a1de7c4f60a"
 checksum_source = "mise-versions"
@@ -303,12 +257,6 @@ provenance = "github-attestations"
 checksum = "sha256:bcaf2a418ae39c874b072ea122fec58e11970862cbd8fd4eca2f00a17f76c536"
 url = "https://github.com/rustwasm/wasm-pack/releases/download/v0.15.1/wasm-pack-v0.15.1-aarch64-apple-darwin.tar.gz"
 url_api = "https://api.github.com/repos/rustwasm/wasm-pack/releases/assets/691077688"
-provenance = "github-attestations"
-
-[tools."github:rustwasm/wasm-pack"."platforms.macos-x64"]
-checksum = "sha256:9387715ad345a1fe58751d60c80f49d9139957540728bafd0668d005a37cef62"
-url = "https://github.com/rustwasm/wasm-pack/releases/download/v0.15.1/wasm-pack-v0.15.1-x86_64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/rustwasm/wasm-pack/releases/assets/691077649"
 provenance = "github-attestations"
 
 [tools."github:rustwasm/wasm-pack"."platforms.windows-x64"]
@@ -340,12 +288,6 @@ checksum_source = "mise-versions"
 url = "https://github.com/xberg-io/alef/releases/download/v0.132.8/alef-aarch64-apple-darwin.tar.gz"
 url_api = "https://api.github.com/repos/xberg-io/alef/releases/assets/800854317"
 
-[tools."github:xberg-io/alef"."platforms.macos-x64"]
-checksum = "sha256:950a6a2e9c247fac266e5d50185cb11dc56dac28efc3b74329d8cff8a9c04c86"
-checksum_source = "mise-versions"
-url = "https://github.com/xberg-io/alef/releases/download/v0.132.8/alef-x86_64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/xberg-io/alef/releases/assets/800854534"
-
 [tools."github:xberg-io/alef"."platforms.windows-x64"]
 checksum = "sha256:ec4aa5fa2d9c9140be3feee6bf484631e2d00d101c7d0a6d6c18c707499fbd4f"
 checksum_source = "mise-versions"
@@ -368,10 +310,6 @@ url = "https://dl.google.com/go/go1.27.4.linux-amd64.tar.gz"
 [tools.go."platforms.macos-arm64"]
 checksum = "sha256:91a44a2b8a716600ad94a4f143e156116620db8828086a6e3602291be9bd0bb4"
 url = "https://dl.google.com/go/go1.27.4.darwin-arm64.tar.gz"
-
-[tools.go."platforms.macos-x64"]
-checksum = "sha256:2b799377704ef12db39bd254995d5c348c9cc8d86562ca817724390e56c38f43"
-url = "https://dl.google.com/go/go1.27.4.darwin-amd64.tar.gz"
 
 [tools.go."platforms.windows-x64"]
 checksum = "sha256:178ab98950ac69ab25069307dc6ade79f3816e414cce95b4da166a115cde1e7e"
@@ -400,12 +338,6 @@ checksum_source = "mise-versions"
 url = "https://github.com/gradle/gradle-distributions/releases/download/v9.9.1/gradle-9.9.1-bin.zip"
 url_api = "https://api.github.com/repos/gradle/gradle-distributions/releases/assets/732145113"
 
-[tools.gradle."platforms.macos-x64"]
-checksum = "sha256:d8a18a7a841dd5df825d35a685fad6f2d7f12ac0c280e57b67c27b4a520ba228"
-checksum_source = "mise-versions"
-url = "https://github.com/gradle/gradle-distributions/releases/download/v9.9.1/gradle-9.9.1-bin.zip"
-url_api = "https://api.github.com/repos/gradle/gradle-distributions/releases/assets/732145113"
-
 [tools.gradle."platforms.windows-x64"]
 checksum = "sha256:d8a18a7a841dd5df825d35a685fad6f2d7f12ac0c280e57b67c27b4a520ba228"
 checksum_source = "mise-versions"
@@ -428,10 +360,6 @@ url = "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0
 [tools.java."platforms.macos-arm64"]
 checksum = "sha256:36dc14d797aaff6d89aab302cd053fdba6207dfdcf772052fa7b023a94b0e857"
 url = "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.5%2B8/OpenJDK25U-jdk_aarch64_mac_hotspot_25.0.5_8.tar.gz"
-
-[tools.java."platforms.macos-x64"]
-checksum = "sha256:32cd4d2151c91aa00d0fc911edfd05245ed40fa6b1aa894d5f35c928cd67a59d"
-url = "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.5%2B8/OpenJDK25U-jdk_x64_mac_hotspot_25.0.5_8.tar.gz"
 
 [tools.java."platforms.windows-x64"]
 checksum = "sha256:636bdc13dc649ddc7d5921c5c7d23cca6e44fd19d662b45cc9c02135a6c96c42"
@@ -458,12 +386,6 @@ provenance = "github-attestations"
 checksum = "sha256:2d75340ba57a4b4b4c8708a21c2dc8e958a48aaa8bba13b27f77f6e4c0eca07e"
 url = "https://github.com/jqlang/jq/releases/download/jq-1.8.2/jq-macos-arm64"
 url_api = "https://api.github.com/repos/jqlang/jq/releases/assets/453012783"
-provenance = "github-attestations"
-
-[tools.jq."platforms.macos-x64"]
-checksum = "sha256:e94b266e3c26690550006abe63152b782280f4e14374accdf04cbde844f00bc0"
-url = "https://github.com/jqlang/jq/releases/download/jq-1.8.2/jq-macos-amd64"
-url_api = "https://api.github.com/repos/jqlang/jq/releases/assets/453012782"
 provenance = "github-attestations"
 
 [tools.jq."platforms.windows-x64"]
@@ -495,12 +417,6 @@ checksum_source = "mise-versions"
 url = "https://github.com/lycheeverse/lychee/releases/download/lychee-v0.24.2/lychee-aarch64-apple-darwin.tar.gz"
 url_api = "https://api.github.com/repos/lycheeverse/lychee/releases/assets/409957951"
 
-[tools.lychee."platforms.macos-x64"]
-checksum = "sha256:887503a9cff667d322b8d0892b40bf49976eb9507af8483220a3706cdad55978"
-checksum_source = "mise-versions"
-url = "https://github.com/lycheeverse/lychee/releases/download/lychee-v0.24.2/lychee-x86_64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/lycheeverse/lychee/releases/assets/409957687"
-
 [tools.lychee."platforms.windows-x64"]
 checksum = "sha256:32975d1493ee1a975d6bb41e4fb56fe419cb442ded628bb772ba2e614acfacad"
 checksum_source = "mise-versions"
@@ -524,10 +440,6 @@ url = "https://archive.apache.org/dist/maven/maven-3/3.10.1/binaries/apache-mave
 checksum = "sha512:8af2fcc48ee6b8f8fc0b21054226e14404b88500df6483cdeb3ae603408f6de27b1397ac591a9fb0d98fee64f4f624fee1383efd25b8998786cda1598fb9ea39"
 url = "https://archive.apache.org/dist/maven/maven-3/3.10.1/binaries/apache-maven-3.10.1-bin.tar.gz"
 
-[tools.maven."platforms.macos-x64"]
-checksum = "sha512:8af2fcc48ee6b8f8fc0b21054226e14404b88500df6483cdeb3ae603408f6de27b1397ac591a9fb0d98fee64f4f624fee1383efd25b8998786cda1598fb9ea39"
-url = "https://archive.apache.org/dist/maven/maven-3/3.10.1/binaries/apache-maven-3.10.1-bin.tar.gz"
-
 [tools.maven."platforms.windows-x64"]
 checksum = "sha512:8af2fcc48ee6b8f8fc0b21054226e14404b88500df6483cdeb3ae603408f6de27b1397ac591a9fb0d98fee64f4f624fee1383efd25b8998786cda1598fb9ea39"
 url = "https://archive.apache.org/dist/maven/maven-3/3.10.1/binaries/apache-maven-3.10.1-bin.tar.gz"
@@ -548,10 +460,6 @@ url = "https://nodejs.org/dist/v26.13.1/node-v26.13.1-linux-x64.tar.gz"
 [tools.node."platforms.macos-arm64"]
 checksum = "sha256:aec2514ea1ceb2ba52455e9ec65986f6749a06dd759e5db2a72e6889668c9735"
 url = "https://nodejs.org/dist/v26.13.1/node-v26.13.1-darwin-arm64.tar.gz"
-
-[tools.node."platforms.macos-x64"]
-checksum = "sha256:82bb96078a24ca50b9c9a38f2379e6be6d87171fcd400fc14c8934b3bce96e2f"
-url = "https://nodejs.org/dist/v26.13.1/node-v26.13.1-darwin-x64.tar.gz"
 
 [tools.node."platforms.windows-x64"]
 checksum = "sha256:e2edda75bfb089654705cf65a13b58933bfd5f57148e8ebda916f58a2474f1f7"
@@ -580,12 +488,6 @@ url = "https://github.com/pnpm/pnpm/releases/download/v12.21.0/pnpm-darwin-arm64
 url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/744357270"
 provenance = "github-attestations"
 
-[tools.pnpm."platforms.macos-x64"]
-checksum = "sha256:415c05ae4262c89b8f24ca58c693be5d969856ae909c086aa06996951fca30ea"
-url = "https://github.com/pnpm/pnpm/releases/download/v12.21.0/pnpm-darwin-x64.tar.gz"
-url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/744357251"
-provenance = "github-attestations"
-
 [tools.pnpm."platforms.windows-x64"]
 checksum = "sha256:4fb64bb37e46c788309e0fd4ea93beb512546fdc7348121194fb704fbb72c09c"
 url = "https://github.com/pnpm/pnpm/releases/download/v12.21.0/pnpm-win32-x64.zip"
@@ -610,11 +512,6 @@ provenance = "github-attestations"
 [tools.python."platforms.macos-arm64"]
 checksum = "sha256:1b1b03fca8aa351698403f3d100ee83db7a5d99748fc7707681ac31a6a846ad9"
 url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261026/cpython-3.15.2+20261026-aarch64-apple-darwin-install_only_stripped.tar.gz"
-provenance = "github-attestations"
-
-[tools.python."platforms.macos-x64"]
-checksum = "sha256:6ec04346b578656b5d5597144cbe0f4773acea6af6048cb8fe0cac3e92c702ac"
-url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261026/cpython-3.15.2+20261026-x86_64-apple-darwin-install_only_stripped.tar.gz"
 provenance = "github-attestations"
 
 [tools.python."platforms.windows-x64"]
@@ -648,10 +545,6 @@ checksum = "sha256:6eca5d2aaf6bb6c805daa31b4139a3c974526f41dae990ab0cef0ee3db8ea
 url = "https://github.com/jdx/ruby/releases/download/4.0.9-1/ruby-4.0.9.macos.tar.gz"
 provenance = "github-attestations"
 
-[tools.ruby."platforms.macos-x64"]
-checksum = "sha256:c35350682ff050b79702d57ade4516e7336063f510155d19fb2fb5b3f3909511"
-url = "https://cache.ruby-lang.org/pub/ruby/4.0/ruby-4.0.9.tar.gz"
-
 [[tools.ruby]]
 version = "4.0.9"
 backend = "core:ruby"
@@ -684,12 +577,6 @@ url = "https://github.com/tree-sitter/tree-sitter/releases/download/v0.27.1/tree
 url_api = "https://api.github.com/repos/tree-sitter/tree-sitter/releases/assets/622546827"
 provenance = "github-attestations"
 
-[tools.tree-sitter."platforms.macos-x64"]
-checksum = "sha256:b740262cb0f35be64e39b50ad68b020433924a7bcee5ae5c8e40e68d71215647"
-url = "https://github.com/tree-sitter/tree-sitter/releases/download/v0.27.1/tree-sitter-macos-x64.gz"
-url_api = "https://api.github.com/repos/tree-sitter/tree-sitter/releases/assets/622546842"
-provenance = "github-attestations"
-
 [tools.tree-sitter."platforms.windows-x64"]
 checksum = "sha256:e21184878f908f91c753b78a76a0766e61954e06627b46088d70d66233424531"
 url = "https://github.com/tree-sitter/tree-sitter/releases/download/v0.27.1/tree-sitter-windows-x64.gz"
@@ -719,12 +606,6 @@ url = "https://github.com/astral-sh/uv/releases/download/0.13.9/uv-aarch64-apple
 url_api = "https://api.github.com/repos/astral-sh/uv/releases/assets/758513631"
 provenance = "github-attestations"
 
-[tools.uv."platforms.macos-x64"]
-checksum = "sha256:617a3211261b0fc739562f0071aa34e9739797c510208ede8e2977c30903d041"
-url = "https://github.com/astral-sh/uv/releases/download/0.13.9/uv-x86_64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/astral-sh/uv/releases/assets/758513912"
-provenance = "github-attestations"
-
 [tools.uv."platforms.windows-x64"]
 checksum = "sha256:edd61f7f5728a56cc62455386661860bdfc7bab65872f39b0c25bdcc1d8e1beb"
 url = "https://github.com/astral-sh/uv/releases/download/0.13.9/uv-x86_64-pc-windows-msvc.zip"
@@ -747,10 +628,6 @@ url = "https://ziglang.org/download/0.16.0/zig-x86_64-linux-0.16.0.tar.xz"
 [tools.zig."platforms.macos-arm64"]
 checksum = "sha256:b23d70deaa879b5c2d486ed3316f7eaa53e84acf6fc9cc747de152450d401489"
 url = "https://ziglang.org/download/0.16.0/zig-aarch64-macos-0.16.0.tar.xz"
-
-[tools.zig."platforms.macos-x64"]
-checksum = "sha256:0387557ed1877bc6a2e1802c8391953baddba76081876301c522f52977b52ba7"
-url = "https://ziglang.org/download/0.16.0/zig-x86_64-macos-0.16.0.tar.xz"
 
 [tools.zig."platforms.windows-x64"]
 checksum = "sha256:68659eb5f1e4eb1437a722f1dd889c5a322c9954607f5edcf337bc3684a75a7e"

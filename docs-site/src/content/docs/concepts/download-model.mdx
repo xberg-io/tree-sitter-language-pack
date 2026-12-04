@@ -105,7 +105,7 @@ The manifest is a JSON file (`parsers.json`) hosted on each GitHub release. It h
 
 Platform keys are `{os}-{arch}`, where `os` is `linux`, `macos`, or `windows` and `arch` is
 the Rust target arch name (`x86_64`, `aarch64`) — except on macOS, where `aarch64` is spelled
-`arm64`.
+`arm64`. Intel macOS (`macos-x86_64`) is not published.
 
 ```json
 {
@@ -118,11 +118,6 @@ the Rust target arch name (`x86_64`, `aarch64`) — except on macOS, where `aarc
     },
     "linux-aarch64": {
       "url": "https://github.com/.../parsers-linux-aarch64.tar.zst",
-      "sha256": "…",
-      "size": 12345678
-    },
-    "macos-x86_64": {
-      "url": "https://github.com/.../parsers-macos-x86_64.tar.zst",
       "sha256": "…",
       "size": 12345678
     },

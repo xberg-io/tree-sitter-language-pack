@@ -13,6 +13,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Record each unpacked library's SHA-256 in a sidecar and re-check it before `dlopen`. A cached library that changed after install is removed and re-downloaded, or reported as `CacheMiss` for cache-only callers.
 - Add `DownloadManager::install_from_dir` for air-gapped installs from a release directory, verified against the manifest and the embedded table.
 
+### Removed
+
+- **Breaking:** Drop Intel macOS (`x86_64-apple-darwin`). Apple Silicon (`aarch64-apple-darwin`) remains the only macOS target: the release no longer builds or publishes parser bundles, CLI, FFI, Python wheels, the `darwin-x64` npm package, the `x86_64-darwin` Ruby gem, the `macos-x86_64` Java classifier, the `osx-x64` NuGet runtime, Elixir and Dart natives, the Zig package or the Homebrew Intel bottle. The CLI proxies fail on an Intel host with an explicit unsupported error, and the Homebrew formulas require arm64 on macOS. Microsoft's last x86_64 macOS ONNX Runtime is 1.23.2, so staying on Intel would pin the org to it.
+
 ## [1.29.0] - 2026-12-03
 
 ### Added

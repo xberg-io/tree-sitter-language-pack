@@ -748,8 +748,6 @@ jobs:
             label: linux-aarch64
           - os: macos-26
             label: macos-arm64
-          - os: macos-26-intel
-            label: macos-x86_64
           - os: windows-latest
             label: windows-x86_64
           - os: windows-11-arm
@@ -872,8 +870,6 @@ jobs:
             label: linux-aarch64
           - os: macos-26
             label: macos-arm64
-          - os: macos-26-intel
-            label: macos-x86_64
           - os: windows-latest
             label: windows-x86_64
           - os: windows-11-arm
@@ -1067,9 +1063,6 @@ jobs:
           - os: macos-26
             label: darwin-arm64
             napi_target: aarch64-apple-darwin
-          - os: macos-26-intel
-            label: darwin-x64
-            napi_target: x86_64-apple-darwin
           - os: windows-latest
             label: win32-x64-msvc
             napi_target: x86_64-pc-windows-msvc
@@ -1172,9 +1165,6 @@ jobs:
           - os: macos-26
             label: macos-arm64
             ruby_platform: arm64-darwin
-          - os: macos-26-intel
-            label: macos-x86_64
-            ruby_platform: x86_64-darwin
     steps:
       - name: Checkout
         uses: actions/checkout@v7
@@ -1212,21 +1202,12 @@ jobs:
         with:
           lang: ruby
 
-      # ~keep macos-26-intel keeps setup-ruby: no precompiled macOS x86_64 Ruby for mise.
       - name: Setup Ruby 3.3
-        if: matrix.os != 'macos-26-intel'
         uses: xberg-io/actions/setup-mise@v1
         with:
           tools: ruby=3.3
           mise-env: ci
           config-ref: ${{ github.sha }}
-      - name: Setup Ruby 3.3 (macos-26-intel)
-        if: matrix.os == 'macos-26-intel'
-        uses: ruby/setup-ruby@v1
-        with:
-          ruby-version: "3.3"
-          bundler: none
-          bundler-cache: false
 
       - name: Stage Ruby 3.3 native extension
         run: |
@@ -1236,22 +1217,13 @@ jobs:
           PROJECT_ROOT: ${{ github.workspace }}
           CARGO_TARGET_DIR: ${{ github.workspace }}/packages/ruby/target
 
-      # ~keep macos-26-intel keeps setup-ruby: no precompiled macOS x86_64 Ruby for mise.
       - name: Setup Ruby 3.4
-        if: matrix.os != 'macos-26-intel'
         uses: xberg-io/actions/setup-mise@v1
         with:
           tools: ruby=3.4
           mise-env: ci
           config-ref: ${{ github.sha }}
           cache: "false"
-      - name: Setup Ruby 3.4 (macos-26-intel)
-        if: matrix.os == 'macos-26-intel'
-        uses: ruby/setup-ruby@v1
-        with:
-          ruby-version: "3.4"
-          bundler: none
-          bundler-cache: false
 
       - name: Stage Ruby 3.4 native extension
         run: |
@@ -1277,22 +1249,13 @@ jobs:
           PROJECT_ROOT: ${{ github.workspace }}
           CARGO_TARGET_DIR: ${{ github.workspace }}/packages/ruby/target
 
-      # ~keep macos-26-intel keeps setup-ruby: no precompiled macOS x86_64 Ruby for mise.
       - name: Setup Ruby 4.0
-        if: matrix.os != 'macos-26-intel'
         uses: xberg-io/actions/setup-mise@v1
         with:
           tools: ruby=4.0
           mise-env: ci
           config-ref: ${{ github.sha }}
           cache: "false"
-      - name: Setup Ruby 4.0 (macos-26-intel)
-        if: matrix.os == 'macos-26-intel'
-        uses: ruby/setup-ruby@v1
-        with:
-          ruby-version: "4.0"
-          bundler: none
-          bundler-cache: false
 
       - name: Stage Ruby 4.0 native extension
         run: |
@@ -1327,44 +1290,26 @@ jobs:
           gem install packages/ruby/tree_sitter_language_pack-*.gem --no-document
           ruby -e 'require "tree_sitter_language_pack"; abort("parse failed") unless TreeSitterLanguagePack.get_parser("json").parse("{}").root_node.kind == "document"'
 
-      # ~keep macos-26-intel keeps setup-ruby: no precompiled macOS x86_64 Ruby for mise.
       - name: Setup Ruby 3.4 for platform gem verification
-        if: matrix.os != 'macos-26-intel'
         uses: xberg-io/actions/setup-mise@v1
         with:
           tools: ruby=3.4
           mise-env: ci
           config-ref: ${{ github.sha }}
           cache: "false"
-      - name: Setup Ruby 3.4 for platform gem verification (macos-26-intel)
-        if: matrix.os == 'macos-26-intel'
-        uses: ruby/setup-ruby@v1
-        with:
-          ruby-version: "3.4"
-          bundler: none
-          bundler-cache: false
 
       - name: Verify platform gem on Ruby 3.4
         run: |
           gem install packages/ruby/tree_sitter_language_pack-*.gem --no-document
           ruby -e 'require "tree_sitter_language_pack"; abort("parse failed") unless TreeSitterLanguagePack.get_parser("json").parse("{}").root_node.kind == "document"'
 
-      # ~keep macos-26-intel keeps setup-ruby: no precompiled macOS x86_64 Ruby for mise.
       - name: Setup Ruby 3.3 for platform gem verification
-        if: matrix.os != 'macos-26-intel'
         uses: xberg-io/actions/setup-mise@v1
         with:
           tools: ruby=3.3
           mise-env: ci
           config-ref: ${{ github.sha }}
           cache: "false"
-      - name: Setup Ruby 3.3 for platform gem verification (macos-26-intel)
-        if: matrix.os == 'macos-26-intel'
-        uses: ruby/setup-ruby@v1
-        with:
-          ruby-version: "3.3"
-          bundler: none
-          bundler-cache: false
 
       - name: Verify platform gem on Ruby 3.3
         run: |
@@ -1558,9 +1503,6 @@ jobs:
           - os: macos-26
             label: macos-arm64
             target: aarch64-apple-darwin
-          - os: macos-26-intel
-            label: macos-x86_64
-            target: x86_64-apple-darwin
           - os: windows-latest
             label: windows-x86_64
             target: x86_64-pc-windows-msvc
@@ -1723,10 +1665,6 @@ jobs:
             label: macos-arm64
             target: aarch64-apple-darwin
             platform: macos-arm64
-          - os: macos-26-intel
-            label: macos-x86_64
-            target: x86_64-apple-darwin
-            platform: macos-x86_64
           - os: windows-latest
             label: windows-x86_64
             target: x86_64-pc-windows-msvc
@@ -1806,7 +1744,7 @@ jobs:
         with:
           artifacts-dir: artifacts/java-natives
           resources-dir: packages/java/src/main/resources/natives
-          required-classifiers: linux-x86_64 linux-aarch64 macos-arm64 macos-x86_64 windows-x86_64 windows-aarch64
+          required-classifiers: linux-x86_64 linux-aarch64 macos-arm64 windows-x86_64 windows-aarch64
           lib-name: ts_pack_core_ffi
 
       - name: Build and package
@@ -1835,7 +1773,7 @@ jobs:
           # because the re-stage loop walked one dirname too far. Require each
           # expected classifier directory to be present individually so the
           # collapse-to-`native` regression cannot ship again.
-          REQUIRED_CLASSIFIERS="linux-x86_64 linux-aarch64 macos-arm64 macos-x86_64 windows-x86_64 windows-aarch64"
+          REQUIRED_CLASSIFIERS="linux-x86_64 linux-aarch64 macos-arm64 windows-x86_64 windows-aarch64"
           missing=()
           for c in $REQUIRED_CLASSIFIERS; do
             if ! echo "$ENTRIES" | grep -qE "^natives/$c/(lib)?ts_pack_core_ffi\.(so|dll|dylib)$"; then
@@ -1878,9 +1816,6 @@ jobs:
           - os: macos-26
             label: macos-arm64
             target: aarch64-apple-darwin
-          - os: macos-26-intel
-            label: macos-x86_64
-            target: x86_64-apple-darwin
     steps:
       - name: Checkout
         uses: actions/checkout@v7
@@ -2034,9 +1969,6 @@ jobs:
           - os: macos-26
             label: macos-arm64
             target: aarch64-apple-darwin
-          - os: macos-26-intel
-            label: macos-x86_64
-            target: x86_64-apple-darwin
           - os: windows-latest
             label: windows-x86_64
             target: x86_64-pc-windows-msvc
@@ -2155,9 +2087,6 @@ jobs:
           - os: macos-26
             label: macos-arm64
             target: aarch64-apple-darwin
-          - os: macos-26-intel
-            label: macos-x86_64
-            target: x86_64-apple-darwin
           - os: windows-latest
             label: windows-x86_64
             target: x86_64-pc-windows-msvc
@@ -2183,17 +2112,9 @@ jobs:
 
       # ~keep PHP stays on its setup action (org toolchain policy).
       - name: Setup PHP
-        if: matrix.platform.label != 'macos-x86_64' || matrix.php == '8.5'
         uses: xberg-io/actions/setup-php@v1
         with:
           php-version: ${{ matrix.php }}
-
-      - name: Build PHP development tools on Intel macOS
-        if: matrix.platform.label == 'macos-x86_64' && matrix.php != '8.5'
-        shell: bash
-        env:
-          PHP_SERIES: ${{ matrix.php }}
-        run: bash scripts/ci/build-php-source.sh "$PHP_SERIES" "$RUNNER_TEMP/php-$PHP_SERIES"
 
       # ~keep rust is a mise lock gap (rustup script install); rust-toolchain.toml pins it.
       - name: Setup Rust
@@ -2284,10 +2205,6 @@ jobs:
             label: macos-arm64
             target: aarch64-apple-darwin
             rid: osx-arm64
-          - os: macos-26-intel
-            label: macos-x86_64
-            target: x86_64-apple-darwin
-            rid: osx-x64
           - os: windows-latest
             label: windows-x86_64
             target: x86_64-pc-windows-msvc
@@ -3759,7 +3676,7 @@ jobs:
         run: |
           ARTIFACTS_DIR="artifacts/java-natives"
           RESOURCES_DIR="packages/java/src/main/resources/natives"
-          REQUIRED_CLASSIFIERS="linux-x86_64 linux-aarch64 macos-arm64 macos-x86_64 windows-x86_64 windows-aarch64"
+          REQUIRED_CLASSIFIERS="linux-x86_64 linux-aarch64 macos-arm64 windows-x86_64 windows-aarch64"
           mkdir -p "$RESOURCES_DIR"
           # build-java-natives@v1 stages each lib at
           # `{output-dir}/native/{classifier}/{libfile}` and uploads that tree as
@@ -4040,9 +3957,6 @@ jobs:
           - os: macos-26
             label: macos-arm64
             target: aarch64-apple-darwin
-          - os: macos-26-intel
-            label: macos-x64
-            target: x86_64-apple-darwin
           - os: windows-latest
             label: windows-x64
             target: x86_64-pc-windows-msvc
@@ -4151,7 +4065,7 @@ jobs:
             artifact_dir="$(basename "$(dirname "$f")")"
             rid="${artifact_dir#dart-native-}"
             case "$rid" in
-              linux-x64|linux-arm64|macos-arm64|macos-x64|windows-x64|windows-arm64) ;;
+              linux-x64|linux-arm64|macos-arm64|windows-x64|windows-arm64) ;;
               *)
                 echo "Warning: unrecognized rid '$rid' (from artifact '$artifact_dir') for $f; skipping"
                 continue
@@ -4393,9 +4307,6 @@ jobs:
           - os: macos-26
             label: macos-arm64
             target: aarch64-apple-darwin
-          - os: macos-26-intel
-            label: macos-x64
-            target: x86_64-apple-darwin
           - os: windows-latest
             label: windows-x64
             target: x86_64-pc-windows-msvc
@@ -4950,10 +4861,6 @@ jobs:
             label: macos-arm64
             target: aarch64-apple-darwin
             artifact: ts-pack-aarch64-apple-darwin
-          - os: macos-26-intel
-            label: macos-x86_64
-            target: x86_64-apple-darwin
-            artifact: ts-pack-x86_64-apple-darwin
           - os: windows-latest
             label: windows-x86_64
             target: x86_64-pc-windows-msvc
@@ -5479,7 +5386,6 @@ jobs:
             [linux-x86_64]="linux-x86_64"
             [linux-aarch64]="linux-aarch64"
             [macos-arm64]="macos-arm64"
-            [macos-x86_64]="macos-x86_64"
             [windows-x86_64]="windows-x86_64"
             [windows-aarch64]="windows-aarch64"
           )
@@ -6083,7 +5989,6 @@ jobs:
         target:
           - aarch64-apple-darwin
           - aarch64-unknown-linux-gnu
-          - x86_64-apple-darwin
           - x86_64-pc-windows-msvc
           - x86_64-unknown-linux-gnu
     steps:
