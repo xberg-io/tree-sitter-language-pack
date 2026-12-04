@@ -18,8 +18,12 @@ task_sets = [
 ]
 
 [overrides."github:xberg-io/alef"]
-version = "0.132.8"
-reason = "alef.toml pins alef_version 0.132.8 and the committed bindings are generated with it; alef moves with a regeneration, not with the baseline"
+version = "0.134.0"
+reason = "alef.toml pins alef_version 0.134.0 and the committed bindings are generated with it; alef moves with a regeneration, not with the baseline"
+
+[overrides.pnpm]
+version = "12.26.0"
+reason = "Node 26's packageManager and the committed workspace lockfiles are generated with pnpm 12.26; CI and the docs build install with that version"
 
 [overrides.zig]
 version = "0.16.0"
