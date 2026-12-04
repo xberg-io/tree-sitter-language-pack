@@ -5,7 +5,8 @@ namespace TreeSitterLanguagePack;
 public class IncrementalParsingTests {
     [Fact]
     public void ReusesEditedTreeAcrossParses() {
-        using var parser = TreeSitterLanguagePackConverter.GetParser("python");
+        using var pack = Pack.New();
+        using var parser = pack.Parser("python");
         using var original = Assert.IsType<Tree>(parser.Parse("x = 1\n"));
         using var edited = original.Edited(new InputEdit {
             StartByte = 4,

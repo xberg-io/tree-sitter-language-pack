@@ -1472,7 +1472,7 @@ jobs:
       - name: Verify go.mod placement
         run: |
           test -f packages/go/go.mod || (echo "ERROR: go.mod missing at packages/go/go.mod" && exit 1)
-          grep -q 'module github.com/xberg-io/tree-sitter-language-pack/packages/go$' packages/go/go.mod \
+          grep -q 'module github.com/xberg-io/tree-sitter-language-pack/packages/go/v2$' packages/go/go.mod \
             || (echo "ERROR: module path in go.mod is wrong" && exit 1)
 
       - name: Setup Go

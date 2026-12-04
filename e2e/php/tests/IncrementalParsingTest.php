@@ -12,7 +12,7 @@ final class IncrementalParsingTest extends TestCase
 {
     public function testReusesEditedTreeAcrossParses(): void
     {
-        $parser = TreeSitterLanguagePack::getParser('python');
+        $parser = TreeSitterLanguagePack::packWithConfig()->parser('python');
         $original = $parser->parse("x = 'é'\n");
         self::assertNotNull($original);
 

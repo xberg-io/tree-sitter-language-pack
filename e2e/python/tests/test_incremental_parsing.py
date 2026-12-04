@@ -1,10 +1,10 @@
-from tree_sitter_language_pack import get_parser
+from tree_sitter_language_pack import pack_with_config
 
 
 def test_native_parser_reuses_edited_tree_with_utf8_coordinates() -> None:
     before = "x = 'é'\ny = 1\n".encode()
     after = "x = '🙂'\ny = 1\n".encode()
-    parser = get_parser("python")
+    parser = pack_with_config().parser("python")
     original = parser.parse(before)
     edited = original.copy()
     edited.edit(

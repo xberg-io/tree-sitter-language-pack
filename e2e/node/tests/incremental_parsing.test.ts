@@ -1,10 +1,10 @@
-import { getParser } from "@xberg-io/tree-sitter-language-pack";
+import { Pack } from "@xberg-io/tree-sitter-language-pack";
 import { expect, it } from "vitest";
 
 it("reuses an edited tree with UTF-8 coordinates and preserves the original", () => {
   const before = "x = 'é'\ny = 1\n";
   const after = "x = '🙂'\ny = 1\n";
-  const parser = getParser("python");
+  const parser = Pack.new().parser("python");
   const original = parser.parse(before);
   if (!original) throw new Error("Initial parse failed");
   const originalRoot = original.rootNode();

@@ -1,11 +1,12 @@
 defmodule E2e.IncrementalParsingTest do
   use ExUnit.Case, async: true
 
-  alias TreeSitterLanguagePack, as: Pack
-  alias TreeSitterLanguagePack.{InputEdit, Parser, Point, Tree}
+  alias TreeSitterLanguagePack, as: Tslp
+  alias TreeSitterLanguagePack.{InputEdit, Pack, Parser, Point, Tree}
 
   test "reuses edited trees through both public parser interfaces" do
-    {:ok, parser} = Pack.get_parser("python")
+    {:ok, pack} = Tslp.pack_with_config()
+    {:ok, parser} = Pack.parser(pack, "python")
     original = Parser.parse(parser, "x = 'é'\n")
 
     {:ok, edited} =
@@ -19,10 +20,10 @@ defmodule E2e.IncrementalParsingTest do
       })
 
     source = "x = '🙂'\n"
-    expected = parser |> Pack.parser_parse(source) |> sexp()
+    expected = parser |> Tslp.parser_parse(source) |> sexp()
     assert parser |> Parser.parse_incremental(source, edited) |> sexp() == expected
-    assert parser |> Pack.parser_parse_incremental(source, edited) |> sexp() == expected
+    assert parser |> Tslp.parser_parse_incremental(source, edited) |> sexp() == expected
   end
 
-  defp sexp(tree), do: tree |> Pack.tree_root_node() |> Pack.node_to_sexp()
+  defp sexp(tree), do: tree |> Tslp.tree_root_node() |> Tslp.node_to_sexp()
 end

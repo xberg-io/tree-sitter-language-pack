@@ -4,7 +4,7 @@ require "tree_sitter_language_pack"
 
 RSpec.describe TreeSitterLanguagePack::Parser do
   it "reuses the same edited tree across parses" do
-    parser = TreeSitterLanguagePack.get_parser("python")
+    parser = TreeSitterLanguagePack.pack_with_config({}).parser("python")
     original = parser.parse("x = 'é'\n")
     point = -> (column) { TreeSitterLanguagePack::Point.new(row: 0, column:) }
     edited = original.edited(

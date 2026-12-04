@@ -6,7 +6,8 @@ void main() {
   tearDownAll(RustLib.dispose);
 
   test('reuses an edited tree across parses', () async {
-    final parser = await TreeSitterLanguagePackBridge.getParser('python');
+    final pack = await TreeSitterLanguagePack.packWithConfig();
+    final parser = await pack.parser(name: 'python');
     final original = (await parser.parse(source: "x = 'é'\n"))!;
     final edited = await original.edited(
       edit: const InputEdit(
