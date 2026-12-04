@@ -8,13 +8,17 @@
 # with `lto = false` and `-C embed-bitcode=no`, so the sections must be removed after the
 # archive is built. See ADR-0012.
 #
-# Windows/COFF archives are not rewritten: neither LLVM objcopy nor GNU objcopy can strip
-# a mixed MSVC archive in place. That gap is tracked separately.
+# Windows/COFF archives are mixed MSVC archives, which neither LLVM nor GNU objcopy can
+# rewrite in place. `strip_coff_bitcode.py` renames each object's bitcode sections and
+# marks them `IMAGE_SCN_LNK_REMOVE` in place, so member offsets and the archive symbol
+# table stay valid while no `.llvmbc` section remains.
 #
 # Usage:
 #   strip_lto_bitcode.sh <archive> [archive...]   strip, then verify
 #   strip_lto_bitcode.sh --check <archive> [...]  verify only
 set -euo pipefail
+
+SCRIPT_DIR="$(CDPATH='' cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
 
 mode="strip"
 if [ "${1:-}" = "--check" ]; then
@@ -81,14 +85,18 @@ find_objcopy() {
 }
 
 # Print the inspector invocation that can read this archive, one word per argument.
+find_python() {
+  for candidate in python3 python; do
+    if command -v "$candidate" >/dev/null 2>&1; then
+      command -v "$candidate"
+      return 0
+    fi
+  done
+  return 1
+}
+
 find_inspector() {
   local archive="$1"
-  case "$archive" in
-  *.lib)
-    # COFF archives are not rewritten by this script; no inspector is needed.
-    return 0
-    ;;
-  esac
   if command -v otool >/dev/null 2>&1 && otool -l "$archive" >/dev/null 2>&1; then
     echo "otool -l"
     return 0
@@ -105,15 +113,20 @@ find_inspector() {
 }
 
 objcopy=""
-if [ "$mode" = strip ]; then
-  objcopy="$(find_objcopy)" || fail "neither llvm-objcopy nor objcopy is available; cannot strip LTO bitcode"
-fi
+python=""
 
 for archive in "$@"; do
   [ -f "$archive" ] || fail "$archive does not exist"
   case "$archive" in
   *.lib)
-    echo "skipped COFF archive ${archive}: in-place stripping of MSVC archives is unsupported"
+    if [ -z "$python" ]; then
+      python="$(find_python)" || fail "python3 or python is required to strip an MSVC archive"
+    fi
+    if [ "$mode" = strip ]; then
+      "$python" "${SCRIPT_DIR}/strip_coff_bitcode.py" "$archive"
+    else
+      "$python" "${SCRIPT_DIR}/strip_coff_bitcode.py" --check "$archive"
+    fi
     continue
     ;;
   esac
@@ -121,6 +134,9 @@ for archive in "$@"; do
   inspector="$(find_inspector "$archive")" || fail "no section inspector (otool, llvm-objdump or objdump) can read ${archive}"
 
   if [ "$mode" = strip ]; then
+    if [ -z "$objcopy" ]; then
+      objcopy="$(find_objcopy)" || fail "neither llvm-objcopy nor objcopy is available; cannot strip LTO bitcode"
+    fi
     "$objcopy" \
       --remove-section=.llvmbc \
       --remove-section=.llvm.lto \

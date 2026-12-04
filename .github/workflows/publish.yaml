@@ -1599,18 +1599,10 @@ jobs:
           archives=()
           while IFS= read -r -d '' archive; do
             archives+=("$archive")
-          done < <(find "$release_dir" -maxdepth 1 -type f -name 'libts_pack_core_ffi.a' -print0)
+          done < <(find "$release_dir" -maxdepth 1 -type f \( -name 'libts_pack_core_ffi.a' -o -name 'ts_pack_core_ffi.lib' \) -print0)
           if [ "${#archives[@]}" -eq 0 ]; then
-            case "${{ matrix.target }}" in
-              *windows*)
-                echo "::warning::${release_dir} has no libts_pack_core_ffi.a; Windows ships a COFF library, which is not stripped (ADR-0012, #254)"
-                exit 0
-                ;;
-              *)
-                echo "::error::${release_dir} has no libts_pack_core_ffi.a; a non-Windows package must ship the static archive Go links"
-                exit 1
-                ;;
-            esac
+            echo "::error::${release_dir} has no ts-pack-core-ffi archive; the package must ship the archive Go links"
+            exit 1
           fi
           bash scripts/strip_lto_bitcode.sh "${archives[@]}"
 
@@ -1639,19 +1631,12 @@ jobs:
             while IFS= read -r -d '' archive; do
               bash scripts/strip_lto_bitcode.sh --check "$archive"
               checked=$((checked + 1))
-            done < <(find "$extracted" -type f -name '*.a' -print0)
+            done < <(find "$extracted" -type f \( -name '*.a' -o -name '*.lib' \) -print0)
             rm -rf "$extracted"
           done
           if [ "$checked" -eq 0 ]; then
-            case "${{ matrix.target }}" in
-              *windows*)
-                echo "::warning::the Go tarball ships a COFF library, which is not verified (ADR-0012, #254)"
-                ;;
-              *)
-                echo "::error::the Go tarball contains no static archive; a non-Windows package must ship the archive Go links"
-                exit 1
-                ;;
-            esac
+            echo "::error::the Go tarball contains no static archive; the package must ship the archive Go links"
+            exit 1
           fi
 
       - name: Fix macOS dylib install_name (Go FFI)
