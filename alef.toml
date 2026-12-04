@@ -1,5 +1,5 @@
 [workspace]
-alef_version = "0.133.1"
+alef_version = "0.134.0"
 languages = [
   "python",
   "node",
