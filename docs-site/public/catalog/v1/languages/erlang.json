@@ -1,0 +1,28 @@
+{
+  "name": "erlang",
+  "aliases": [],
+  "extensions": [
+    "erl",
+    "hrl"
+  ],
+  "grammar": "github.com/WhatsApp/tree-sitter-erlang@d40106aa0d6077beea08c5e14b901d98ab79d224",
+  "grammars": [
+    "github.com/WhatsApp/tree-sitter-erlang@d40106aa0d6077beea08c5e14b901d98ab79d224"
+  ],
+  "queries_hash": "blake3:d901fa1226630ab9e0a37be4da3ccc843da49fa885521e28f51450b91eb8c05a",
+  "query_kinds": [
+    "highlights.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "field",
+    "function",
+    "macro",
+    "method",
+    "module",
+    "type"
+  ],
+  "status": "maintained"
+}

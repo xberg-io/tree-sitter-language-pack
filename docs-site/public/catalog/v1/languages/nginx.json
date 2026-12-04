@@ -1,0 +1,25 @@
+{
+  "name": "nginx",
+  "aliases": [],
+  "extensions": [
+    "conf",
+    "nginx"
+  ],
+  "grammar": "github.com/opa-oz/tree-sitter-nginx@7cdf006ed1addef698fc680ae31721950f85e5e9",
+  "grammars": [
+    "github.com/opa-oz/tree-sitter-nginx@7cdf006ed1addef698fc680ae31721950f85e5e9"
+  ],
+  "queries_hash": "blake3:cd4b45a6a8c02e6bcf89057768eeac8b53e7464fc5e8d87246894b9d51a72622",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "injections.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "module",
+    "variable"
+  ],
+  "status": "maintained"
+}

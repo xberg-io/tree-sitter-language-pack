@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/ValdezFOmar/tree-sitter-xresources",
+  "rev": "09ba29084c5806adde4208e71ebb5ed165afaf56",
+  "source_hash": "blake3:17f70395d80bb5ae6bec017c52540153960f6509a084778a6e3ff563d47e090a",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "xresources"
+  ],
+  "status": "maintained"
+}

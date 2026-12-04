@@ -1,0 +1,12 @@
+{
+  "kind": "local",
+  "local": "grammars/graphql",
+  "source_hash": "blake3:e3486dc0e87cbe334c615ba3dc14bdd089f0091667bfc039633a4b3353a758b8",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "graphql"
+  ],
+  "status": "maintained"
+}

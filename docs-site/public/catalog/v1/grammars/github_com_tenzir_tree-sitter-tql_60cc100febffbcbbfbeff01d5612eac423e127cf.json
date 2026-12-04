@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/tenzir/tree-sitter-tql",
+  "rev": "60cc100febffbcbbfbeff01d5612eac423e127cf",
+  "source_hash": "blake3:8fd9d29d330b278fa76383b70c2802d66d17bacb99971a92ef4ef49fc92040e6",
+  "license": "Apache-2.0",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "tql"
+  ],
+  "status": "maintained"
+}

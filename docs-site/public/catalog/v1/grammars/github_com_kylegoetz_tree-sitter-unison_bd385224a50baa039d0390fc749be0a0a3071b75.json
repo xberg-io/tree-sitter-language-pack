@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/kylegoetz/tree-sitter-unison",
+  "rev": "bd385224a50baa039d0390fc749be0a0a3071b75",
+  "source_hash": "blake3:88c572789c9cad8b107f87b367e5461c9bf28319bc659c7935a5776379329f46",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "unison"
+  ],
+  "status": "maintained"
+}

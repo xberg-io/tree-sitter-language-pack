@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/GrayJack/tree-sitter-janet",
+  "rev": "64db751b233ba44ce06fa6c729701bdf87779011",
+  "source_hash": "blake3:7541e322c824b019079803edff9de200d72a6562bde7929284e26b0e939fb90f",
+  "license": "BSD-3-Clause",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "janet"
+  ],
+  "status": "maintained"
+}

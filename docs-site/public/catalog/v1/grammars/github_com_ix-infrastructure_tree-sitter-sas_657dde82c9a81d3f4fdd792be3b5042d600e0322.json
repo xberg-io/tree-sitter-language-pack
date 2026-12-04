@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/ix-infrastructure/tree-sitter-sas",
+  "rev": "657dde82c9a81d3f4fdd792be3b5042d600e0322",
+  "source_hash": "blake3:1a87ff6c46a85554173684140f899efb7ac29fb83d59e7c8b1ffa996393343da",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "sas"
+  ],
+  "status": "maintained"
+}

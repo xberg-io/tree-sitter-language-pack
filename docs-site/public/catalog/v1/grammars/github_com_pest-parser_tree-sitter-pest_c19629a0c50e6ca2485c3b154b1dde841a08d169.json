@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/pest-parser/tree-sitter-pest",
+  "rev": "c19629a0c50e6ca2485c3b154b1dde841a08d169",
+  "source_hash": "blake3:d868347fa7b4257872082a7d946a1a6ba07ee89c2a99a8ed683294a5b0484b2c",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "pest"
+  ],
+  "status": "maintained"
+}

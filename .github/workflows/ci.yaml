@@ -15,6 +15,7 @@ on:
       - "scripts/**"
       - "docs-site/src/snippets/**"
       - "docs-site/src/content/docs/reference/**"
+      - "docs-site/public/catalog/**"
       - "adrs/**"
       - ".adrlint.toml"
       - ".github/workflows/ci.yaml"
@@ -292,6 +293,13 @@ jobs:
           test -f sources/grammars.lock.json || { echo "::error::grammar lock missing"; exit 1; }
           test -f crates/ts-pack-core/grammars.lock.json || { echo "::error::crate-local grammar lock missing"; exit 1; }
           cargo run --locked -p ts-pack-xtask -- lock
+
+      - name: Verify the catalog is current
+        run: |
+          set -euo pipefail
+          cargo run --locked -p ts-pack-xtask -- catalog
+      - name: Validate the catalog against its schemas
+        run: uv run --no-sync python scripts/ci/check_catalog_schema.py
 
       # The queries half of this table is derived from live filesystem state —
       # `parsers/<lang>/queries/<type>.scm` presence and the LANGUAGE_VERSION

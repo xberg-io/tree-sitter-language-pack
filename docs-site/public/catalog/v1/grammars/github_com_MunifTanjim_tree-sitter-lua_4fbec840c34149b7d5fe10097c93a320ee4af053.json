@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/MunifTanjim/tree-sitter-lua",
+  "rev": "4fbec840c34149b7d5fe10097c93a320ee4af053",
+  "source_hash": "blake3:eee11914c3722494d2b4bf933f60547c7ba3b586c5f8048691cb4da197ca469a",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "lua"
+  ],
+  "status": "maintained"
+}

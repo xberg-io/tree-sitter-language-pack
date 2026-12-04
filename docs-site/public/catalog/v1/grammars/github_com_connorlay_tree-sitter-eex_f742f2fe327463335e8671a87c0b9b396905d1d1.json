@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/connorlay/tree-sitter-eex",
+  "rev": "f742f2fe327463335e8671a87c0b9b396905d1d1",
+  "source_hash": "blake3:8207184408f7868caea356e468a2011945e6ed450c8c204802bcb4c768bfdfd0",
+  "license": "MIT",
+  "abi": 13,
+  "patches": [],
+  "languages": [
+    "eex"
+  ],
+  "status": "maintained"
+}

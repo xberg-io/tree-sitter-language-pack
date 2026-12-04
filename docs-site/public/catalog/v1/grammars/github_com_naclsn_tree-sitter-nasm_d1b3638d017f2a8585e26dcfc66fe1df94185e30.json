@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/naclsn/tree-sitter-nasm",
+  "rev": "d1b3638d017f2a8585e26dcfc66fe1df94185e30",
+  "source_hash": "blake3:6d019229de76afbc0b3d1f78c95d3a43094edecce364be98abc9badd5138c19d",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "nasm"
+  ],
+  "status": "maintained"
+}

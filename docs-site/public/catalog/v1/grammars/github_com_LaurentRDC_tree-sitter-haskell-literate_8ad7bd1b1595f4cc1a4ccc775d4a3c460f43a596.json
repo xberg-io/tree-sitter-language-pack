@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/LaurentRDC/tree-sitter-haskell-literate",
+  "rev": "8ad7bd1b1595f4cc1a4ccc775d4a3c460f43a596",
+  "source_hash": "blake3:1f816e3e8068a5e92df7fc1d64c5fac339fa63a5679399e8b005a0b32b513182",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "haskell_literate"
+  ],
+  "status": "maintained"
+}

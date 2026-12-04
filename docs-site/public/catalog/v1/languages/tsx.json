@@ -1,0 +1,32 @@
+{
+  "name": "tsx",
+  "aliases": [],
+  "extensions": [
+    "tsx"
+  ],
+  "grammar": "github.com/tree-sitter/tree-sitter-typescript/tsx@75b3874edb2dc714fb1fd77a32013d0f8699989f",
+  "grammars": [
+    "github.com/tree-sitter/tree-sitter-typescript/tsx@75b3874edb2dc714fb1fd77a32013d0f8699989f"
+  ],
+  "queries_hash": "blake3:3e841c04e1f43521b92bacd63ccadb669150b79f60bf42610070fbc788240a55",
+  "query_kinds": [
+    "highlights.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constant",
+    "constructor",
+    "enum",
+    "field",
+    "function",
+    "interface",
+    "method",
+    "module",
+    "type",
+    "variable"
+  ],
+  "status": "maintained"
+}

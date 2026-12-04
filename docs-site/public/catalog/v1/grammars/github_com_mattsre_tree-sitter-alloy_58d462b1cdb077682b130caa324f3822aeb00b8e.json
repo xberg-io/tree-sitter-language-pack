@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/mattsre/tree-sitter-alloy",
+  "rev": "58d462b1cdb077682b130caa324f3822aeb00b8e",
+  "source_hash": "blake3:56c1f79055d421d968a869c0004b774a168c36895e24ce9bdf89996a64edf214",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "alloy"
+  ],
+  "status": "maintained"
+}

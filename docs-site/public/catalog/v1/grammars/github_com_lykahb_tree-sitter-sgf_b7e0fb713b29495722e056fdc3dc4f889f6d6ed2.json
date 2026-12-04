@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/lykahb/tree-sitter-sgf",
+  "rev": "b7e0fb713b29495722e056fdc3dc4f889f6d6ed2",
+  "source_hash": "blake3:d1f5bcbb61bab21a835f01a3ed0b0ea7229b7682e24394330193a5d8d21f011b",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "sgf"
+  ],
+  "status": "maintained"
+}

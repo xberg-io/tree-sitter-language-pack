@@ -1,0 +1,20 @@
+{
+  "name": "markdoc",
+  "aliases": [],
+  "extensions": [
+    "markdoc"
+  ],
+  "grammar": "github.com/markdoc-extra/tree-sitter-markdoc@e4211fe541a13350275e4684de79adfebe9a91f8",
+  "grammars": [
+    "github.com/markdoc-extra/tree-sitter-markdoc@e4211fe541a13350275e4684de79adfebe9a91f8"
+  ],
+  "queries_hash": "blake3:9fd1ea99b72401901151b0b9ca7c7848743e588b5e48f5ddbc31a73d448c2909",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "Markdoc inline tag syntax: `{% tag %}` invocations, attributes, variables and function calls resolve against a schema configured in JavaScript, and the grammar parses the surrounding document text as one opaque `markdown` token (no heading or link nodes), so a Markdoc file declares nothing",
+  "tags_kinds": [],
+  "status": "maintained"
+}

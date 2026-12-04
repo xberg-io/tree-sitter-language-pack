@@ -1,0 +1,30 @@
+{
+  "name": "sysml",
+  "aliases": [],
+  "extensions": [
+    "sysml"
+  ],
+  "grammar": "gitlab.com/nomograph/tree-sitter-sysml@a1aebaae2a5da123830152a37ebeeff02f9e8d3b",
+  "grammars": [
+    "gitlab.com/nomograph/tree-sitter-sysml@a1aebaae2a5da123830152a37ebeeff02f9e8d3b"
+  ],
+  "queries_hash": "blake3:88a9087bbdc68a7db4a2444878bce9ddeff527ea268fe3f4d80f24391ddfa2e8",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "indents.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "enum",
+    "field",
+    "function",
+    "interface",
+    "method",
+    "module"
+  ],
+  "status": "maintained"
+}

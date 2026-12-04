@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/Willem-J-an/tree-sitter-kusto",
+  "rev": "8353a1296607d6ba33db7c7e312226e5fc83e8ce",
+  "source_hash": "blake3:3133b1e53da584821e49aa2af02c6455f10045a27d438232ac1f229c8164a792",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "kusto"
+  ],
+  "status": "maintained"
+}

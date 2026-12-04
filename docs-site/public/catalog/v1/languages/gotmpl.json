@@ -1,0 +1,19 @@
+{
+  "name": "gotmpl",
+  "aliases": [],
+  "extensions": [
+    "gotmpl"
+  ],
+  "grammar": "github.com/ngalaiko/tree-sitter-go-template@06b2fd2ac32a7be71cdcf925eeeb868a68e2acde",
+  "grammars": [
+    "github.com/ngalaiko/tree-sitter-go-template@06b2fd2ac32a7be71cdcf925eeeb868a68e2acde"
+  ],
+  "queries_hash": "blake3:e047c9a4e9f9308e75130a8e165ddc2632c6dda28648b83429fc63834fa3572c",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "grammar-blocked",
+  "tags_reason": "`define`, `block` and `template` name a template with a string literal whose content is a hidden token, so the only capturable node keeps its quotes or backticks",
+  "tags_kinds": [],
+  "status": "maintained"
+}

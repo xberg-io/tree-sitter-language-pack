@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/tree-sitter-grammars/tree-sitter-gstlaunch",
+  "rev": "549aef253fd38a53995cda1bf55c501174372bf7",
+  "source_hash": "blake3:e22ab873aa54bdc2e73ee0fe9ebc7552fdbca08a71af09edcfc553140253d6d8",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "gstlaunch"
+  ],
+  "status": "maintained"
+}

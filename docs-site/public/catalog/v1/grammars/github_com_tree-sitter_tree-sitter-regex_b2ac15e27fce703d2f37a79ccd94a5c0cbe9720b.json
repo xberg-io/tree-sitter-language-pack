@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/tree-sitter/tree-sitter-regex",
+  "rev": "b2ac15e27fce703d2f37a79ccd94a5c0cbe9720b",
+  "source_hash": "blake3:638c2440d77488161944974d5f388a0257264858008468037f58de1a26024af5",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "regex"
+  ],
+  "status": "maintained"
+}

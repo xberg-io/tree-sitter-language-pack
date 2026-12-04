@@ -1,0 +1,19 @@
+{
+  "name": "json",
+  "aliases": [],
+  "extensions": [
+    "json"
+  ],
+  "grammar": "github.com/tree-sitter/tree-sitter-json@254c42a6476413b776221e03982ac8ae159eeb72",
+  "grammars": [
+    "github.com/tree-sitter/tree-sitter-json@254c42a6476413b776221e03982ac8ae159eeb72"
+  ],
+  "queries_hash": "blake3:270830df9082043f9b242a616aa223dd10cf8647ffbfd6ed11a394e8b7217615",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "data serialization; keys are data, not declarations",
+  "tags_kinds": [],
+  "status": "maintained"
+}

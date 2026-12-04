@@ -1,0 +1,23 @@
+{
+  "name": "vrl",
+  "aliases": [],
+  "extensions": [
+    "vrl"
+  ],
+  "grammar": "github.com/belltoy/tree-sitter-vrl@8cf3be35891e366087c01bef55d3fe96750997a5",
+  "grammars": [
+    "github.com/belltoy/tree-sitter-vrl@8cf3be35891e366087c01bef55d3fe96750997a5"
+  ],
+  "queries_hash": "blake3:c39bd0280714d05e1889762c2452d82c7fdc87a0cbb93808dd7139b46a3900fc",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "indents.scm",
+    "injections.scm",
+    "locals.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "Vector Remap Language event-transform scripts; there are no user-defined functions, and assignments target event fields or short-lived locals",
+  "tags_kinds": [],
+  "status": "maintained"
+}

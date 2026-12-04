@@ -1,0 +1,28 @@
+{
+  "name": "gleam",
+  "aliases": [],
+  "extensions": [
+    "gleam"
+  ],
+  "grammar": "github.com/gleam-lang/tree-sitter-gleam@fa6d0d94804f1b342e175865a3dbeb316ee5115e",
+  "grammars": [
+    "github.com/gleam-lang/tree-sitter-gleam@fa6d0d94804f1b342e175865a3dbeb316ee5115e"
+  ],
+  "queries_hash": "blake3:8e14dbebc9757a370f201f489da4e15ae2c19c68ce5f81d357dfd8537d88c0db",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constant",
+    "enum",
+    "field",
+    "function",
+    "type"
+  ],
+  "status": "maintained"
+}

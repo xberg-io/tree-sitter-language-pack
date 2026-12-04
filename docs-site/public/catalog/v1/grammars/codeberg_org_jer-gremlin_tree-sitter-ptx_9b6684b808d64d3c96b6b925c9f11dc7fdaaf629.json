@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://codeberg.org/jer-gremlin/tree-sitter-ptx",
+  "rev": "9b6684b808d64d3c96b6b925c9f11dc7fdaaf629",
+  "source_hash": "blake3:b15d0c411a2e79864d44d5913272fad79f6cc2ef801d69d3c060421afc29a796",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "ptx"
+  ],
+  "status": "maintained"
+}

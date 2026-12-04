@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/tree-sitter-grammars/tree-sitter-kdl",
+  "rev": "e8ff98a113e175b84b92ec2096820517c1e10a66",
+  "source_hash": "blake3:5e73767cbf5214ffa4099fcec705531251dd4a163bbe9ff0af6aa93b7ce0ae8f",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "kdl"
+  ],
+  "status": "maintained"
+}

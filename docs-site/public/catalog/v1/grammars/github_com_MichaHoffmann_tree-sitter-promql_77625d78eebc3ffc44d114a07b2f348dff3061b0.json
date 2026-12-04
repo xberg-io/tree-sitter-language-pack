@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/MichaHoffmann/tree-sitter-promql",
+  "rev": "77625d78eebc3ffc44d114a07b2f348dff3061b0",
+  "source_hash": "blake3:a8b39cf5219b6cc15882c4f9cd3ddf8d86d722de4add10696caf2dd4b745aee5",
+  "license": "Apache-2.0",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "promql"
+  ],
+  "status": "maintained"
+}

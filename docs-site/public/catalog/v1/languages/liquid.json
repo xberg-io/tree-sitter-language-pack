@@ -1,0 +1,20 @@
+{
+  "name": "liquid",
+  "aliases": [],
+  "extensions": [
+    "liquid"
+  ],
+  "grammar": "github.com/hankthetank27/tree-sitter-liquid@e45dbac8c5fa95b1f0e00e7e0c04bc8855823391",
+  "grammars": [
+    "github.com/hankthetank27/tree-sitter-liquid@e45dbac8c5fa95b1f0e00e7e0c04bc8855823391"
+  ],
+  "queries_hash": "blake3:80a6b4beb081155a81ee48a52bf03dc5d1f9987173804617e5e358cfd9146f08",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "Liquid template layer; it has no macros or named blocks, and assign/capture only bind render-time locals",
+  "tags_kinds": [],
+  "status": "maintained"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "sas",
+  "aliases": [],
+  "extensions": [
+    "sas"
+  ],
+  "grammar": "github.com/ix-infrastructure/tree-sitter-sas@657dde82c9a81d3f4fdd792be3b5042d600e0322",
+  "grammars": [
+    "github.com/ix-infrastructure/tree-sitter-sas@657dde82c9a81d3f4fdd792be3b5042d600e0322"
+  ],
+  "queries_hash": "blake3:b6bd7ef2a1f87ba415465572ac6de6149a6f377b34880d9e81d7e07fe67cb993",
+  "query_kinds": [
+    "highlights.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "macro",
+    "module",
+    "variable"
+  ],
+  "status": "maintained"
+}

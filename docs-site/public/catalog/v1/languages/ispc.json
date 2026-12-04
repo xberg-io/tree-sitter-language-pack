@@ -1,0 +1,28 @@
+{
+  "name": "ispc",
+  "aliases": [],
+  "extensions": [
+    "ispc"
+  ],
+  "grammar": "github.com/tree-sitter-grammars/tree-sitter-ispc@ba1bb38ac8ddfa6aa7571cbfe9b4d029f7f77447",
+  "grammars": [
+    "github.com/tree-sitter-grammars/tree-sitter-ispc@ba1bb38ac8ddfa6aa7571cbfe9b4d029f7f77447"
+  ],
+  "queries_hash": "blake3:380abe250a11b135859c267c5ca7fd2da507f7ef069bc873ec89e6cc88c86f5b",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constant",
+    "enum",
+    "function",
+    "macro",
+    "type",
+    "variable"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "yul",
+  "aliases": [],
+  "extensions": [
+    "yul"
+  ],
+  "grammar": "local:grammars/yul",
+  "grammars": [
+    "local:grammars/yul"
+  ],
+  "queries_hash": "blake3:49cbe675f7a397ba0fcb39820e1c66955d783973a8595869b4aec24a1c063521",
+  "query_kinds": [
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "function"
+  ],
+  "status": "maintained"
+}

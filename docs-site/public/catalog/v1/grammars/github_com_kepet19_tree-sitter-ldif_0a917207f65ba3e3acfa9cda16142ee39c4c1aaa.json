@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/kepet19/tree-sitter-ldif",
+  "rev": "0a917207f65ba3e3acfa9cda16142ee39c4c1aaa",
+  "source_hash": "blake3:5e4f1c7127204fecd8234aa8e37ec50ef8daa56b6f5a381ad6732e798da0bd96",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "ldif"
+  ],
+  "status": "maintained"
+}

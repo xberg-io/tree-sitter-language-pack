@@ -1,0 +1,24 @@
+{
+  "name": "circom",
+  "aliases": [],
+  "extensions": [
+    "circom"
+  ],
+  "grammar": "github.com/Decurity/tree-sitter-circom@2b08e767722ba5474f5ae1d10158f78956602e2a",
+  "grammars": [
+    "github.com/Decurity/tree-sitter-circom@2b08e767722ba5474f5ae1d10158f78956602e2a"
+  ],
+  "queries_hash": "blake3:caf25582932f5cdd1698e0242f5f47779bc9ff21ca29bdc533d1930b29bab105",
+  "query_kinds": [
+    "highlights.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "field",
+    "function"
+  ],
+  "status": "maintained"
+}

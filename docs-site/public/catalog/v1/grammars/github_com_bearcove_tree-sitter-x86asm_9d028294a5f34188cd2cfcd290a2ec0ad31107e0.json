@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/bearcove/tree-sitter-x86asm",
+  "rev": "9d028294a5f34188cd2cfcd290a2ec0ad31107e0",
+  "source_hash": "blake3:1a44b25b3e1354e83965d2d50bbd11941ba3e76df817812d602b7c7ee57fc096",
+  "license": "Apache-2.0",
+  "abi": 13,
+  "patches": [],
+  "languages": [
+    "x86asm"
+  ],
+  "status": "maintained"
+}

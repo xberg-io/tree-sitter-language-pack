@@ -1,0 +1,12 @@
+{
+  "kind": "local",
+  "local": "grammars/xquery",
+  "source_hash": "blake3:1d705c332eb409ec0aef5b55569c3364281dcbc61631efb9c04d8451eeed3089",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "xquery"
+  ],
+  "status": "maintained"
+}

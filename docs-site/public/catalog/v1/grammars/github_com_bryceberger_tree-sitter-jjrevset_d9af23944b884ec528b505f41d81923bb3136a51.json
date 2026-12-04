@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/bryceberger/tree-sitter-jjrevset",
+  "rev": "d9af23944b884ec528b505f41d81923bb3136a51",
+  "source_hash": "blake3:26f61a36473a212a97bdfdc93224e212f5540322320597ce8602d09022ebd221",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "jjrevset"
+  ],
+  "status": "maintained"
+}

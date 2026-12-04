@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/tris203/tree-sitter-razor",
+  "rev": "d4664e409caaea12f73c9525484e3cf88b1cf718",
+  "source_hash": "blake3:9133d315b3069b2194e7788ff2102164d2754a2e43f86d50d4ac0f1ddebb40be",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "razor"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/rest-nvim/tree-sitter-http",
+  "rev": "db8b4398de90b6d0b6c780aba96aaa2cd8e9202c",
+  "source_hash": "blake3:e31dab7173d30a36264a033317001179f2b036e71960daa26806405784f409d3",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "http"
+  ],
+  "status": "maintained"
+}

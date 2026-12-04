@@ -1,0 +1,20 @@
+{
+  "name": "jq",
+  "aliases": [],
+  "extensions": [
+    "jq"
+  ],
+  "grammar": "github.com/flurie/tree-sitter-jq@c204e36d2c3c6fce1f57950b12cabcc24e5cc4d9",
+  "grammars": [
+    "github.com/flurie/tree-sitter-jq@c204e36d2c3c6fce1f57950b12cabcc24e5cc4d9"
+  ],
+  "queries_hash": "blake3:d93d4eb346d5be050315d58d6c4b00641e2e3743a70aeb206bce65ed0a56c3d2",
+  "query_kinds": [
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "function"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "cooklang",
+  "aliases": [],
+  "extensions": [
+    "cook"
+  ],
+  "grammar": "github.com/addcninblue/tree-sitter-cooklang@4ebe237c1cf64cf3826fc249e9ec0988fe07e58e",
+  "grammars": [
+    "github.com/addcninblue/tree-sitter-cooklang@4ebe237c1cf64cf3826fc249e9ec0988fe07e58e"
+  ],
+  "queries_hash": "blake3:af1349b9f5f9a1a6a0404dea36dcc9499bcb25c9adc112b7cc9a93cae41f3262",
+  "query_kinds": [],
+  "tags_status": "not-applicable",
+  "tags_reason": "recipe text whose @ingredients, #cookware and ~timers are inline mentions, not named declarations",
+  "tags_kinds": [],
+  "status": "maintained"
+}

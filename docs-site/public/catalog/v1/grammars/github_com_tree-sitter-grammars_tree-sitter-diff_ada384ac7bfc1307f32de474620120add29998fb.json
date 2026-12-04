@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/tree-sitter-grammars/tree-sitter-diff",
+  "rev": "ada384ac7bfc1307f32de474620120add29998fb",
+  "source_hash": "blake3:b9a01a913b783bc0feae2a03942eb028c37c0f863a8efce7ad01b6f8695c6e5e",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "diff"
+  ],
+  "status": "maintained"
+}

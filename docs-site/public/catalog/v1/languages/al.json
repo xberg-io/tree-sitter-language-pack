@@ -1,0 +1,32 @@
+{
+  "name": "al",
+  "aliases": [],
+  "extensions": [
+    "al"
+  ],
+  "grammar": "github.com/SShadowS/tree-sitter-al@431b9615efb58dfa2e3d8b14f05b9f75365bfbdc",
+  "grammars": [
+    "github.com/SShadowS/tree-sitter-al@431b9615efb58dfa2e3d8b14f05b9f75365bfbdc"
+  ],
+  "queries_hash": "blake3:f1b18deb7a2ec6a827c75cc7edcdd406cb983f2d41c83747dcd4d80e739bf15c",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "indents.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constant",
+    "enum",
+    "field",
+    "function",
+    "interface",
+    "method",
+    "module",
+    "variable"
+  ],
+  "status": "maintained"
+}

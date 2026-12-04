@@ -1,0 +1,23 @@
+{
+  "name": "less",
+  "aliases": [],
+  "extensions": [
+    "less"
+  ],
+  "grammar": "github.com/rhino1998/tree-sitter-less@2bd739e106a3485bca210cf7b6d25ba09fd10dff",
+  "grammars": [
+    "github.com/rhino1998/tree-sitter-less@2bd739e106a3485bca210cf7b6d25ba09fd10dff"
+  ],
+  "queries_hash": "blake3:ffa08f25d1a94195ed961110a4b1d36afe2a20349b19901b75cbc0487f77d477",
+  "query_kinds": [
+    "highlights.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "constant",
+    "macro",
+    "variable"
+  ],
+  "status": "maintained"
+}

@@ -15,6 +15,7 @@ mod definitions;
 #[path = "../../ts-pack-core/build_support/patches.rs"]
 mod patches;
 
+mod catalog;
 mod hash;
 mod lock;
 mod manifest;
@@ -38,6 +39,12 @@ enum Command {
         #[arg(long)]
         update: bool,
     },
+    /// Generate or verify the published catalog.
+    Catalog {
+        /// Rewrite the catalog instead of checking it.
+        #[arg(long)]
+        update: bool,
+    },
 }
 
 fn main() -> Result<()> {
@@ -58,6 +65,29 @@ fn main() -> Result<()> {
                 lock::check(&root, &generated)?;
                 println!(
                     "lock is current: {} language(s), {} grammar(s)",
+                    generated.languages.len(),
+                    generated.grammars.len()
+                );
+            }
+        }
+        Command::Catalog { update } => {
+            let root = project::find_project_root()?;
+            let manifest = manifest::load(&root.join("sources/language_definitions.json"))?;
+            let lock = lock::load(&root)?;
+            let generated = catalog::build(&root, &manifest, &lock)?;
+            let files = catalog::render(&generated)?;
+            if update {
+                catalog::write(&root, &files)?;
+                println!(
+                    "wrote catalog: {} language(s), {} grammar(s), {} file(s)",
+                    generated.languages.len(),
+                    generated.grammars.len(),
+                    files.len()
+                );
+            } else {
+                catalog::check(&root, &files)?;
+                println!(
+                    "catalog is current: {} language(s), {} grammar(s)",
                     generated.languages.len(),
                     generated.grammars.len()
                 );

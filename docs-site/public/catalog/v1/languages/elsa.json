@@ -1,0 +1,25 @@
+{
+  "name": "elsa",
+  "aliases": [],
+  "extensions": [
+    "lc"
+  ],
+  "grammar": "github.com/glapa-grossklag/tree-sitter-elsa@0a66b2b3f3c1915e67ad2ef9f7dbd2a84820d9d7",
+  "grammars": [
+    "github.com/glapa-grossklag/tree-sitter-elsa@0a66b2b3f3c1915e67ad2ef9f7dbd2a84820d9d7"
+  ],
+  "queries_hash": "blake3:2e7de0e1e21535720ae6a96579c3c6eee16ef9b99d37f7de3cde22c06d07fcd1",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "indents.scm",
+    "injections.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "function"
+  ],
+  "status": "maintained"
+}

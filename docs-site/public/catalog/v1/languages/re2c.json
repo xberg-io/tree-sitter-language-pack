@@ -1,0 +1,26 @@
+{
+  "name": "re2c",
+  "aliases": [],
+  "extensions": [
+    "re"
+  ],
+  "grammar": "github.com/tree-sitter-grammars/tree-sitter-re2c@c18a3c2f4b6665e35b7e50d6048ea3cff770c572",
+  "grammars": [
+    "github.com/tree-sitter-grammars/tree-sitter-re2c@c18a3c2f4b6665e35b7e50d6048ea3cff770c572"
+  ],
+  "queries_hash": "blake3:3ee9eed0716fda806544c2d2b6a458348bd098059ad401d43e01058a1622e0e2",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "indents.scm",
+    "injections.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "module",
+    "variable"
+  ],
+  "status": "maintained"
+}

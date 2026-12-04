@@ -1,0 +1,24 @@
+{
+  "name": "typst",
+  "aliases": [],
+  "extensions": [
+    "typst"
+  ],
+  "grammar": "github.com/uben0/tree-sitter-typst@46cf4ded12ee974a70bf8457263b67ad7ee0379d#patches:7be5db92e0c0",
+  "grammars": [
+    "github.com/uben0/tree-sitter-typst@46cf4ded12ee974a70bf8457263b67ad7ee0379d#patches:7be5db92e0c0"
+  ],
+  "queries_hash": "blake3:18fc1112aea7c54fed80b741824994e75aaecddfad757adb6a1babd36d68c493",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "function",
+    "section",
+    "variable"
+  ],
+  "status": "maintained"
+}

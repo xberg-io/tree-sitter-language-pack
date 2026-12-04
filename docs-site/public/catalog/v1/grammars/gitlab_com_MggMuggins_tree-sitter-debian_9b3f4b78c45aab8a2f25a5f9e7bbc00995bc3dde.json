@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://gitlab.com/MggMuggins/tree-sitter-debian",
+  "rev": "9b3f4b78c45aab8a2f25a5f9e7bbc00995bc3dde",
+  "source_hash": "blake3:2d0a20e558f709671c4d703f419fcf0f88b101825966436f1cb05e5c54aae6a1",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "debian"
+  ],
+  "status": "maintained"
+}

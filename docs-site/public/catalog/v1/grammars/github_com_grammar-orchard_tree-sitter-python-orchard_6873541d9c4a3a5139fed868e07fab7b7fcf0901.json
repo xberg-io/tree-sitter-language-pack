@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-orchard/tree-sitter-python-orchard",
+  "rev": "6873541d9c4a3a5139fed868e07fab7b7fcf0901",
+  "source_hash": "blake3:ba6b1bdb84e3aa40d4e5f9947b91133bb9735944047313802badaeac63d225c5",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "python"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,30 @@
+{
+  "name": "thrift",
+  "aliases": [],
+  "extensions": [
+    "thrift"
+  ],
+  "grammar": "github.com/tree-sitter-grammars/tree-sitter-thrift@68fd0d80943a828d9e6f49c58a74be1e9ca142cf",
+  "grammars": [
+    "github.com/tree-sitter-grammars/tree-sitter-thrift@68fd0d80943a828d9e6f49c58a74be1e9ca142cf"
+  ],
+  "queries_hash": "blake3:f62db96171209e845b2eca487bbdce93a597c8c8cebb6cc7993517e188db6d29",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "indents.scm",
+    "injections.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constant",
+    "enum",
+    "interface",
+    "method",
+    "type"
+  ],
+  "status": "maintained"
+}

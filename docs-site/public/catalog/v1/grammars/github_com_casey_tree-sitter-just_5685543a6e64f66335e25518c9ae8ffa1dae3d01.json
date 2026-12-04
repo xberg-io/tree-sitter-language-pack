@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/casey/tree-sitter-just",
+  "rev": "5685543a6e64f66335e25518c9ae8ffa1dae3d01",
+  "source_hash": "blake3:98823f345980eaa666da544b3c2e6a678283bc46e12fe6c1533e079885d50346",
+  "license": "Apache-2.0",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "just"
+  ],
+  "status": "maintained"
+}

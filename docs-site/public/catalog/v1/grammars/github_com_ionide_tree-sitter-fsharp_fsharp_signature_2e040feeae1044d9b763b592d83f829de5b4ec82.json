@@ -1,0 +1,14 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/ionide/tree-sitter-fsharp",
+  "rev": "2e040feeae1044d9b763b592d83f829de5b4ec82",
+  "directory": "fsharp_signature",
+  "source_hash": "blake3:854e66599046d7eef0a9f618a7ca739096c1c72bae299ca0154d680c255e660e",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "fsharp_signature"
+  ],
+  "status": "maintained"
+}

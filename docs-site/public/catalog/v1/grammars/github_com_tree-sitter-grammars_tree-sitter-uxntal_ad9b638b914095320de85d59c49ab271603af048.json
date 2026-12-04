@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/tree-sitter-grammars/tree-sitter-uxntal",
+  "rev": "ad9b638b914095320de85d59c49ab271603af048",
+  "source_hash": "blake3:d38d3026c83a3c356a7c3a751bf26689109cc7da4e1f21e8be76dc416d0fbde7",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "uxntal"
+  ],
+  "status": "maintained"
+}

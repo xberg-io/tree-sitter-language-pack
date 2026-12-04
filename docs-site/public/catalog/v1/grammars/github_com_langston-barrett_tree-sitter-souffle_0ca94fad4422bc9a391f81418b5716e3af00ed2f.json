@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/langston-barrett/tree-sitter-souffle",
+  "rev": "0ca94fad4422bc9a391f81418b5716e3af00ed2f",
+  "source_hash": "blake3:0dfb826a3d0d11d9b7eaa9bb71807b5c10cc01f9bfec47049be5a0b35ae3d64c",
+  "license": "MIT",
+  "abi": 13,
+  "patches": [],
+  "languages": [
+    "souffle"
+  ],
+  "status": "maintained"
+}

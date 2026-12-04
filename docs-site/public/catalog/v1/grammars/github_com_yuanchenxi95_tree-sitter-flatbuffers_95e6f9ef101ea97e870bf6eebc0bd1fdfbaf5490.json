@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/yuanchenxi95/tree-sitter-flatbuffers",
+  "rev": "95e6f9ef101ea97e870bf6eebc0bd1fdfbaf5490",
+  "source_hash": "blake3:7f65eaa334a35ccc9a7bf9c58f071f6aa619a3065c5cfcce334a118437b5a3e2",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "flatbuffers"
+  ],
+  "status": "maintained"
+}

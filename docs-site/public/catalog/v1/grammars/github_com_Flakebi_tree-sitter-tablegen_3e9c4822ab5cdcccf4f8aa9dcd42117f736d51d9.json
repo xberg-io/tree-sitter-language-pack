@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/Flakebi/tree-sitter-tablegen",
+  "rev": "3e9c4822ab5cdcccf4f8aa9dcd42117f736d51d9",
+  "source_hash": "blake3:4b4eab2f6782bb8b2015347d4ac0bbc1e8b9ccc469b81aeee23bf832fb1923ee",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "tablegen"
+  ],
+  "status": "maintained"
+}

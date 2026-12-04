@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/MatthewFluet/tree-sitter-sml",
+  "rev": "fd4b4955bb998262840ab8119885b3edf20ea75a",
+  "source_hash": "blake3:df5048626f5f59673a2608e13e4c709d0e7c4450f4b641bcfeeec68c853e017f",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "sml"
+  ],
+  "status": "maintained"
+}

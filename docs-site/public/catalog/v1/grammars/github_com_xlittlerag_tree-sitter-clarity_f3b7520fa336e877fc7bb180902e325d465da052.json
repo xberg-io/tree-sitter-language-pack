@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/xlittlerag/tree-sitter-clarity",
+  "rev": "f3b7520fa336e877fc7bb180902e325d465da052",
+  "source_hash": "blake3:0711fba2bb25f45e95ab36502bd64ba7a1f6e1a58ee1ef0be5cf227fb4034a4e",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "clarity"
+  ],
+  "status": "maintained"
+}

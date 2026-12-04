@@ -1,0 +1,19 @@
+{
+  "name": "psv",
+  "aliases": [],
+  "extensions": [
+    "psv"
+  ],
+  "grammar": "github.com/amaanq/tree-sitter-csv/psv@f6bf6e35eb0b95fbadea4bb39cb9709507fcb181",
+  "grammars": [
+    "github.com/amaanq/tree-sitter-csv/psv@f6bf6e35eb0b95fbadea4bb39cb9709507fcb181"
+  ],
+  "queries_hash": "blake3:cb107f053bdc1b7c5c29dcd4346dfd1dcaacb27daf50fea1e4ea6f81f9b21537",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "pipe-separated tabular data; rows and fields have no names to index",
+  "tags_kinds": [],
+  "status": "maintained"
+}

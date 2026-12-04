@@ -1,0 +1,28 @@
+{
+  "name": "facility",
+  "aliases": [],
+  "extensions": [
+    "fsd"
+  ],
+  "grammar": "github.com/FacilityApi/tree-sitter-facility@e4bfd3e960de9f4b4648acb1c92e9b95b47d8cfb",
+  "grammars": [
+    "github.com/FacilityApi/tree-sitter-facility@e4bfd3e960de9f4b4648acb1c92e9b95b47d8cfb"
+  ],
+  "queries_hash": "blake3:303a54c884bff53bbca1d70dfe2a57baa444f5387c971de5ae1d081c2396d377",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "indents.scm",
+    "injections.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constant",
+    "enum",
+    "interface",
+    "method"
+  ],
+  "status": "maintained"
+}

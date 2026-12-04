@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/fwcd/tree-sitter-kotlin",
+  "rev": "d6af96d2e23ef0a8ff5ab512864378cf08fba311",
+  "source_hash": "blake3:c4d24bea740f5f5da2208c77274a3e833e27e5427d28cc0e891e370448929612",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "kotlin"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "vhs",
+  "aliases": [],
+  "extensions": [
+    "tape"
+  ],
+  "grammar": "github.com/charmbracelet/tree-sitter-vhs@0c6fae9d2cfc5b217bfd1fe84a7678f5917116db",
+  "grammars": [
+    "github.com/charmbracelet/tree-sitter-vhs@0c6fae9d2cfc5b217bfd1fe84a7678f5917116db"
+  ],
+  "queries_hash": "blake3:5b96d11819e4a28504c535586f9a868f16da34dd69cfb27b8743c8fcedbc652b",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "linear list of VHS terminal-recording commands (Type, Sleep, Set); no named definitions",
+  "tags_kinds": [],
+  "status": "maintained"
+}

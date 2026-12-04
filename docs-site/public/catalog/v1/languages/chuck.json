@@ -1,0 +1,24 @@
+{
+  "name": "chuck",
+  "aliases": [],
+  "extensions": [
+    "ck"
+  ],
+  "grammar": "github.com/tymbalodeon/tree-sitter-chuck@68fb7bdba480915d87177feaa5593a666c0bb602",
+  "grammars": [
+    "github.com/tymbalodeon/tree-sitter-chuck@68fb7bdba480915d87177feaa5593a666c0bb602"
+  ],
+  "queries_hash": "blake3:4f5812dd8a05e24778095716752dcddfea8488e8bbbb1df7b5b6869fa4da63da",
+  "query_kinds": [
+    "highlights.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "function",
+    "method",
+    "variable"
+  ],
+  "status": "maintained"
+}

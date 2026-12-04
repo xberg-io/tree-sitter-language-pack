@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/virchau13/tree-sitter-astro",
+  "rev": "213f6e6973d9b456c6e50e86f19f66877e7ef0ee",
+  "source_hash": "blake3:b029b6e9db0e1d0b738fab0475baa435a483dbae788b0d8f3e25e95976deafdc",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "astro"
+  ],
+  "status": "maintained"
+}

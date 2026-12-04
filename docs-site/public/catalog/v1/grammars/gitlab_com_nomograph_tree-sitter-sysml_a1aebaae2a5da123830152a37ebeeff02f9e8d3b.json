@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://gitlab.com/nomograph/tree-sitter-sysml",
+  "rev": "a1aebaae2a5da123830152a37ebeeff02f9e8d3b",
+  "source_hash": "blake3:7e63c57e214009da835e78a456afdb4831b60db1a934b5954a6324d811f854ad",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "sysml"
+  ],
+  "status": "maintained"
+}

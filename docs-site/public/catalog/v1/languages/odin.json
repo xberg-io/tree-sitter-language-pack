@@ -1,0 +1,32 @@
+{
+  "name": "odin",
+  "aliases": [],
+  "extensions": [
+    "odin"
+  ],
+  "grammar": "github.com/tree-sitter-grammars/tree-sitter-odin@d2ca8efb4487e156a60d5bd6db2598b872629403",
+  "grammars": [
+    "github.com/tree-sitter-grammars/tree-sitter-odin@d2ca8efb4487e156a60d5bd6db2598b872629403"
+  ],
+  "queries_hash": "blake3:c699c5bb870ce52c68cd842f2adab59dc40ce00e108a9e7ba659b73accfc60ce",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "indents.scm",
+    "injections.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constant",
+    "enum",
+    "field",
+    "function",
+    "module",
+    "type",
+    "variable"
+  ],
+  "status": "maintained"
+}

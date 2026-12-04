@@ -1,0 +1,27 @@
+{
+  "name": "avro",
+  "aliases": [],
+  "extensions": [
+    "avdl"
+  ],
+  "grammar": "github.com/victorhqc/tree-sitter-apache-avro@9935af1fb3447c7eb07f71e16023fda95beafd08",
+  "grammars": [
+    "github.com/victorhqc/tree-sitter-apache-avro@9935af1fb3447c7eb07f71e16023fda95beafd08"
+  ],
+  "queries_hash": "blake3:75f03b7d9237a2007d776e84046ad41be01e24284d5c8f6b55e55e907e8f70c6",
+  "query_kinds": [
+    "highlights.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constant",
+    "enum",
+    "method",
+    "module",
+    "type"
+  ],
+  "status": "maintained"
+}

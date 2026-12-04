@@ -1,0 +1,20 @@
+{
+  "name": "mermaid",
+  "aliases": [],
+  "extensions": [
+    "mmd",
+    "mermaid"
+  ],
+  "grammar": "github.com/monaqa/tree-sitter-mermaid@90ae195b31933ceb9d079abfa8a3ad0a36fee4cc",
+  "grammars": [
+    "github.com/monaqa/tree-sitter-mermaid@90ae195b31933ceb9d079abfa8a3ad0a36fee4cc"
+  ],
+  "queries_hash": "blake3:c57c677ff84b35abd195391f8475319ad509f517474417d6da0eb98f00c5f429",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "diagram description: flowchart vertex ids, sequence participants, class-diagram classes and members, ER entities and state ids are labels local to the one diagram that draws them; no source file defines or references them, so indexing them finds nothing to navigate to",
+  "tags_kinds": [],
+  "status": "maintained"
+}

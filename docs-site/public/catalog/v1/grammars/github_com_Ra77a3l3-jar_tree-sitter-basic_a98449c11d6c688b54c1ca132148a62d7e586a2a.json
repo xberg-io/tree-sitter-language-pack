@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/Ra77a3l3-jar/tree-sitter-basic",
+  "rev": "a98449c11d6c688b54c1ca132148a62d7e586a2a",
+  "source_hash": "blake3:f66f7a62f4938dd9e590f60a495d855b2555670fbe7d8863c13eb373364a7383",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "basic"
+  ],
+  "status": "maintained"
+}

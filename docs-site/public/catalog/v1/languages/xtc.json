@@ -1,0 +1,20 @@
+{
+  "name": "xtc",
+  "aliases": [],
+  "extensions": [
+    "xpc",
+    "xtc"
+  ],
+  "grammar": "github.com/Alexis-Lapierre/tree-sitter-xtc@7bc11b736250c45e25cfb0215db2f8393779957e",
+  "grammars": [
+    "github.com/Alexis-Lapierre/tree-sitter-xtc@7bc11b736250c45e25cfb0215db2f8393779957e"
+  ],
+  "queries_hash": "blake3:fca8b62ef372a90541e1a294a1b7e7a65d1a324ab5c7516b564d8c705e65ffe1",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "Xena Traffic Configuration scripts: each line is a built-in parameter command (P_INDICES, C_PORT) with indices and arguments that change a session's runtime state; the parameter names are a fixed command vocabulary and the indices and values are data, so nothing is declared",
+  "tags_kinds": [],
+  "status": "maintained"
+}

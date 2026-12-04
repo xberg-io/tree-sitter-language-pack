@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/TheAuditorTool/tree-sitter-dockerfile",
+  "rev": "33df056e1e6652b1f3e9b7636f40da0d3b1b0949",
+  "source_hash": "blake3:867d0a348c4a06c0741adebe1a580ef7888a097c2be0b04160ae45c1228b3118",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "dockerfile"
+  ],
+  "status": "maintained"
+}

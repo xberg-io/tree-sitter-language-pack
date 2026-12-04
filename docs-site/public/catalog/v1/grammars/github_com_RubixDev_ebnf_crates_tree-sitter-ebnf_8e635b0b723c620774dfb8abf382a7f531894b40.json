@@ -1,0 +1,14 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/RubixDev/ebnf",
+  "rev": "8e635b0b723c620774dfb8abf382a7f531894b40",
+  "directory": "crates/tree-sitter-ebnf",
+  "source_hash": "blake3:1d0ec100ecb73d90f4fed82c32eb9f008760de56809a5775ebcb00a3b77daf15",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "ebnf"
+  ],
+  "status": "maintained"
+}

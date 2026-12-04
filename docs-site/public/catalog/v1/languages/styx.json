@@ -1,0 +1,19 @@
+{
+  "name": "styx",
+  "aliases": [],
+  "extensions": [],
+  "grammar": "github.com/bearcove/styx/crates/tree-sitter-styx@5a8e4669562e560937c27308e2ece70de63e0ba8",
+  "grammars": [
+    "github.com/bearcove/styx/crates/tree-sitter-styx@5a8e4669562e560937c27308e2ece70de63e0ba8"
+  ],
+  "queries_hash": "blake3:aacf1d7b715b7cce148fa109ddfb25a7f6da108a6cdc570008baf34f466e76a9",
+  "query_kinds": [
+    "highlights.scm",
+    "indents.scm",
+    "injections.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "Styx configuration documents: entries are key/value data (with objects, sequences, tagged units and heredocs) scoped to their parent object; keys are configuration data a consumer interprets, not declarations of symbols",
+  "tags_kinds": [],
+  "status": "maintained"
+}

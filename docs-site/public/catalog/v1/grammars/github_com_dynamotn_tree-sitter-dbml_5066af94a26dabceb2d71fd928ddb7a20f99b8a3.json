@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/dynamotn/tree-sitter-dbml",
+  "rev": "5066af94a26dabceb2d71fd928ddb7a20f99b8a3",
+  "source_hash": "blake3:2e3b963df65269ec0903f4906d4118944b6e08edf9d7462ded2041571f55d55c",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "dbml"
+  ],
+  "status": "maintained"
+}

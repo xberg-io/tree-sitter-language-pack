@@ -1,0 +1,19 @@
+{
+  "name": "log",
+  "aliases": [],
+  "extensions": [
+    "log"
+  ],
+  "grammar": "github.com/Tudyx/tree-sitter-log@62cfe307e942af3417171243b599cc7deac5eab9",
+  "grammars": [
+    "github.com/Tudyx/tree-sitter-log@62cfe307e942af3417171243b599cc7deac5eab9"
+  ],
+  "queries_hash": "blake3:b9513c28f8528eef0b8bf13f0eb37bc80fd47428f0ad05f1801e40b0c18782b9",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "log file lines of timestamps, levels and message text from a running process; runtime output, not source that declares names",
+  "tags_kinds": [],
+  "status": "maintained"
+}

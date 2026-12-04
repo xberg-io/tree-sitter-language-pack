@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/omertuc/tree-sitter-go-work",
+  "rev": "949a8a470559543857a62102c84700d291fc984c",
+  "source_hash": "blake3:ba6da35331c0a95c148877bef8abeedd5cb2f981a0c6b5198d554a30e615a0f2",
+  "license": "MIT",
+  "abi": 13,
+  "patches": [],
+  "languages": [
+    "gowork"
+  ],
+  "status": "maintained"
+}

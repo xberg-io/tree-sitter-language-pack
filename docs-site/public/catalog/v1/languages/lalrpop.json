@@ -1,0 +1,23 @@
+{
+  "name": "lalrpop",
+  "aliases": [],
+  "extensions": [
+    "lalrpop"
+  ],
+  "grammar": "github.com/traxys/tree-sitter-lalrpop@27b0f7bb55b4cabd8f01a933d9ee6a49dbfc2192",
+  "grammars": [
+    "github.com/traxys/tree-sitter-lalrpop@27b0f7bb55b4cabd8f01a933d9ee6a49dbfc2192"
+  ],
+  "queries_hash": "blake3:6ff89330636df7547226efcf46c860d7882a90d40eeb0548cdbd1d34b25eb3c3",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "function"
+  ],
+  "status": "maintained"
+}

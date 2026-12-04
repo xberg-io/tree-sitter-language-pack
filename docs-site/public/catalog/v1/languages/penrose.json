@@ -1,0 +1,27 @@
+{
+  "name": "penrose",
+  "aliases": [],
+  "extensions": [
+    "style",
+    "substance",
+    "domain"
+  ],
+  "grammar": "github.com/klukaszek/tree-sitter-penrose@d9368ff7f743b2ac2145a3342db13b1ad950cba5",
+  "grammars": [
+    "github.com/klukaszek/tree-sitter-penrose@d9368ff7f743b2ac2145a3342db13b1ad950cba5"
+  ],
+  "queries_hash": "blake3:31bf9d90c36761b62a5dd9af14f5eda868f70178120b87cee8eb73559b1c4966",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "injections.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "function",
+    "type",
+    "variable"
+  ],
+  "status": "maintained"
+}

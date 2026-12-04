@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/arnarg/tree-sitter-todotxt",
+  "rev": "3937c5cd105ec4127448651a21aef45f52d19609",
+  "source_hash": "blake3:eefd71ed2f0a6f1b4d26b4d63e4d2f2123d52135f80c22557bdb61ceb7f6a2b4",
+  "license": "MIT",
+  "abi": 13,
+  "patches": [],
+  "languages": [
+    "todotxt"
+  ],
+  "status": "maintained"
+}

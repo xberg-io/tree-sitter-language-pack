@@ -1,0 +1,14 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/gmr/tree-sitter-postgres",
+  "rev": "efc03235e040e23a9d919ebec9dc38dabe003f3f",
+  "directory": "postgres",
+  "source_hash": "blake3:71cbd9dfd44ea8a5e6d8867e325666e611bee6894e7b1260a6917200ba199d35",
+  "license": "BSD-3-Clause",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "postgres"
+  ],
+  "status": "maintained"
+}

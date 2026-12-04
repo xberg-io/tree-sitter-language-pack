@@ -1,0 +1,36 @@
+{
+  "name": "cpp",
+  "aliases": [],
+  "extensions": [
+    "cpp",
+    "cxx",
+    "cc",
+    "hpp",
+    "hxx"
+  ],
+  "grammar": "github.com/tree-sitter/tree-sitter-cpp@c009222808634c1014f82438d4883753516a2c24",
+  "grammars": [
+    "github.com/tree-sitter/tree-sitter-cpp@c009222808634c1014f82438d4883753516a2c24"
+  ],
+  "queries_hash": "blake3:2df23000146be39bcab63c6d3eb32f37909aef981df1b9cdfbf652663e7e706f",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constant",
+    "constructor",
+    "enum",
+    "field",
+    "function",
+    "macro",
+    "method",
+    "module",
+    "type",
+    "variable"
+  ],
+  "status": "maintained"
+}

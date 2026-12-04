@@ -1,0 +1,20 @@
+{
+  "name": "baml",
+  "aliases": [],
+  "extensions": [
+    "baml"
+  ],
+  "grammar": "github.com/BoundaryML/baml/typescript2/pkg-grammar-treesitter@029ca5d1ad42566cb5201165c3511cdc399a4ff2",
+  "grammars": [
+    "github.com/BoundaryML/baml/typescript2/pkg-grammar-treesitter@029ca5d1ad42566cb5201165c3511cdc399a4ff2"
+  ],
+  "queries_hash": "blake3:0a35f3d9f24546943a5b8c26ebe6b3fd873551a445c04750d6ea461bc832967b",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm"
+  ],
+  "tags_status": "grammar-blocked",
+  "tags_reason": "the parser includes the whitespace after a keyword in identifiers (`class Resume` yields the name \" Resume\"), so every declaration name would carry a leading space",
+  "tags_kinds": [],
+  "status": "maintained"
+}

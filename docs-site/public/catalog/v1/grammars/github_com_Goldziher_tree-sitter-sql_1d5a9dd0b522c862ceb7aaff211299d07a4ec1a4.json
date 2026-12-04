@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/Goldziher/tree-sitter-sql",
+  "rev": "1d5a9dd0b522c862ceb7aaff211299d07a4ec1a4",
+  "source_hash": "blake3:b805c4e0ec6cf60fe1c26e8ae6ea5dd3152c648ed70901d23e3bf0a188cbf93e",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "sql"
+  ],
+  "status": "maintained"
+}

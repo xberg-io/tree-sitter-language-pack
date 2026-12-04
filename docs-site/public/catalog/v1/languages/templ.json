@@ -1,0 +1,32 @@
+{
+  "name": "templ",
+  "aliases": [],
+  "extensions": [
+    "templ"
+  ],
+  "grammar": "github.com/vrischmann/tree-sitter-templ@a9f01903f715432c289065fd608806f53523ec3e",
+  "grammars": [
+    "github.com/vrischmann/tree-sitter-templ@a9f01903f715432c289065fd608806f53523ec3e"
+  ],
+  "queries_hash": "blake3:42e2f2acca331226f68c2d09ab9da5dbb1f6365012e94a194b64568015979d56",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "indents.scm",
+    "injections.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constant",
+    "field",
+    "function",
+    "interface",
+    "method",
+    "module",
+    "type",
+    "variable"
+  ],
+  "status": "maintained"
+}

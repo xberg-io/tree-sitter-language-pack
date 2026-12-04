@@ -1,0 +1,23 @@
+{
+  "name": "hcl",
+  "aliases": [],
+  "extensions": [
+    "hcl"
+  ],
+  "grammar": "github.com/MichaHoffmann/tree-sitter-hcl@64ad62785d442eb4d45df3a1764962dafd5bc98b",
+  "grammars": [
+    "github.com/MichaHoffmann/tree-sitter-hcl@64ad62785d442eb4d45df3a1764962dafd5bc98b"
+  ],
+  "queries_hash": "blake3:8cf7defde97b327cf5388d01db200266cdd5113c890565c3f2fd476c77a46a01",
+  "query_kinds": [
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constant",
+    "module",
+    "variable"
+  ],
+  "status": "maintained"
+}

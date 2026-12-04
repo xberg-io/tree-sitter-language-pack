@@ -1,0 +1,31 @@
+{
+  "name": "ocaml_interface",
+  "aliases": [],
+  "extensions": [
+    "mli"
+  ],
+  "grammar": "github.com/tree-sitter/tree-sitter-ocaml/grammars/interface@a1c562e73ab787dcc69fdc2e5510c53bbce5364f",
+  "grammars": [
+    "github.com/tree-sitter/tree-sitter-ocaml/grammars/interface@a1c562e73ab787dcc69fdc2e5510c53bbce5364f"
+  ],
+  "queries_hash": "blake3:bfa7405ef9e5ccb30ee6823a3ebe6f9efe899bfb30c67ad4e755731bd4bb7b9c",
+  "query_kinds": [
+    "highlights.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constant",
+    "enum",
+    "field",
+    "function",
+    "interface",
+    "method",
+    "module",
+    "type",
+    "variable"
+  ],
+  "status": "maintained"
+}

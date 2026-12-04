@@ -1,0 +1,22 @@
+{
+  "name": "earthfile",
+  "aliases": [],
+  "extensions": [],
+  "grammar": "github.com/glehmann/tree-sitter-earthfile@5baef88717ad0156fd29a8b12d0d8245bb1096a8",
+  "grammars": [
+    "github.com/glehmann/tree-sitter-earthfile@5baef88717ad0156fd29a8b12d0d8245bb1096a8"
+  ],
+  "queries_hash": "blake3:70796bb4fa31abf2d6226c3f886504862a84e8d290de7e7b3800d360d293619e",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "function",
+    "module",
+    "variable"
+  ],
+  "status": "maintained"
+}

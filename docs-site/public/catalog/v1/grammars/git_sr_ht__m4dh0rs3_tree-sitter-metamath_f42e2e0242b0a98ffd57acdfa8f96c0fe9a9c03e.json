@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://git.sr.ht/~m4dh0rs3/tree-sitter-metamath",
+  "rev": "f42e2e0242b0a98ffd57acdfa8f96c0fe9a9c03e",
+  "source_hash": "blake3:e58a016a3ba65f77cc0a20fa49227e05e5345f1138b2064b6870bc72e7e638aa",
+  "license": "CC0-1.0",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "metamath"
+  ],
+  "status": "maintained"
+}

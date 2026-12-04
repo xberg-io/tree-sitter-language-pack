@@ -1,0 +1,19 @@
+{
+  "name": "gemini",
+  "aliases": [],
+  "extensions": [
+    "gmi"
+  ],
+  "grammar": "git.sr.ht/~nbsp/tree-sitter-gemini@b60a42df3f76bd4e8f988465309d705a007dc506",
+  "grammars": [
+    "git.sr.ht/~nbsp/tree-sitter-gemini@b60a42df3f76bd4e8f988465309d705a007dc506"
+  ],
+  "queries_hash": "blake3:78749cda6cad18219cfdb0c7cae44b52ac295c2dd5adc5b6062cba36c96f9607",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "gemtext is prose with link lines and headings; its links and headings are text structure, not named declarations",
+  "tags_kinds": [],
+  "status": "maintained"
+}

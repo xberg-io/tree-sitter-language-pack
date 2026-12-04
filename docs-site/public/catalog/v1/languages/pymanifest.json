@@ -1,0 +1,17 @@
+{
+  "name": "pymanifest",
+  "aliases": [],
+  "extensions": [],
+  "grammar": "github.com/tree-sitter-grammars/tree-sitter-pymanifest@debbdb83fe6356adc7261c41c69b45ba49c97294",
+  "grammars": [
+    "github.com/tree-sitter-grammars/tree-sitter-pymanifest@debbdb83fe6356adc7261c41c69b45ba49c97294"
+  ],
+  "queries_hash": "blake3:cde287eb38576c47a84050c1908b7e0982086067161ace94e8e7736322f7fe0e",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "MANIFEST.in include/exclude directives over file patterns; no declarations",
+  "tags_kinds": [],
+  "status": "maintained"
+}

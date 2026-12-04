@@ -1,0 +1,12 @@
+{
+  "kind": "local",
+  "local": "grammars/motoko",
+  "source_hash": "blake3:86d3995611713ea2377809e13015431c528124afef2a54ae341fbd7ca4349dc0",
+  "license": "Apache-2.0",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "motoko"
+  ],
+  "status": "maintained"
+}

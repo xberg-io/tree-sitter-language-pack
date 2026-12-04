@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/briot/tree-sitter-ada",
+  "rev": "b1d2035a83c43c0c66bf249ef8188ddfd12b9ca0",
+  "source_hash": "blake3:71b91573d40d3a6f236ef88113208f57728b7efd3dba2b964cc13d8f7ace26fc",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "ada"
+  ],
+  "status": "maintained"
+}

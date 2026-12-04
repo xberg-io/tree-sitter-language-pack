@@ -1,0 +1,21 @@
+{
+  "name": "gaptst",
+  "aliases": [],
+  "extensions": [
+    "tst"
+  ],
+  "grammar": "github.com/gap-system/tree-sitter-gaptst@69086d7627c03e1f4baf766bcef14c60d9e92331",
+  "grammars": [
+    "github.com/gap-system/tree-sitter-gaptst@69086d7627c03e1f4baf766bcef14c60d9e92331"
+  ],
+  "queries_hash": "blake3:8b0d127d851707cf36ef785f9e9647e8463d2c5c879c5ad4f89c2b1acad9aa2c",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "injections.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "GAP test-input file: `gap>` prompts and expected output lines are opaque `gap_expression` tokens, and the `#@local`, `#@exec` and `#@if` control lines select what the session runs rather than declare indexable symbols",
+  "tags_kinds": [],
+  "status": "maintained"
+}

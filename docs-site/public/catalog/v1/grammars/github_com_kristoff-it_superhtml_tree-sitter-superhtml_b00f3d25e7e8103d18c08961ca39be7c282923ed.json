@@ -1,0 +1,14 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/kristoff-it/superhtml",
+  "rev": "b00f3d25e7e8103d18c08961ca39be7c282923ed",
+  "directory": "tree-sitter-superhtml",
+  "source_hash": "blake3:3d07b3bcf980b0b92c633715eee824c86ca7acf2973f1afba96d6bb275bdbe4d",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "superhtml"
+  ],
+  "status": "maintained"
+}

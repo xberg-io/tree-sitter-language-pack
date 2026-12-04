@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/claytonrcarter/tree-sitter-phpdoc",
+  "rev": "12d50307e6c02e5f4f876fa6cf2edea1f7808c0d",
+  "source_hash": "blake3:12d2ef212b515345c4cfa822cf9333a9a13aa4f6b0365159b8d4c3e290de7e71",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "phpdoc"
+  ],
+  "status": "maintained"
+}

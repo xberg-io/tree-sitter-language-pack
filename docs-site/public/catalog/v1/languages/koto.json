@@ -1,0 +1,26 @@
+{
+  "name": "koto",
+  "aliases": [],
+  "extensions": [
+    "koto"
+  ],
+  "grammar": "github.com/koto-lang/tree-sitter-koto@e8d41cbaca867aa1b0213e1fc1caeaf593da7bf7#patches:21fa75dcf3ce",
+  "grammars": [
+    "github.com/koto-lang/tree-sitter-koto@e8d41cbaca867aa1b0213e1fc1caeaf593da7bf7#patches:21fa75dcf3ce"
+  ],
+  "queries_hash": "blake3:cf5ea47c56b24e6bb526bb80bafb0db6cd6c8e639bea5af48ccc4dab00a9e31f",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "injections.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "function",
+    "method",
+    "variable"
+  ],
+  "status": "maintained"
+}

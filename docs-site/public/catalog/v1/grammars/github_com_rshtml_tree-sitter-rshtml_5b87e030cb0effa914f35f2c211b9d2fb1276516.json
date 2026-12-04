@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/rshtml/tree-sitter-rshtml",
+  "rev": "5b87e030cb0effa914f35f2c211b9d2fb1276516",
+  "source_hash": "blake3:a7c2ec5838197ec357e8bbeb772bfa1d81702865617fa7f9d293694fd903b510",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "rshtml"
+  ],
+  "status": "maintained"
+}

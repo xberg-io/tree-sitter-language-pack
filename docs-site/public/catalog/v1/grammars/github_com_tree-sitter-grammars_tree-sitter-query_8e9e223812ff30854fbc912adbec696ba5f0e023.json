@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/tree-sitter-grammars/tree-sitter-query",
+  "rev": "8e9e223812ff30854fbc912adbec696ba5f0e023",
+  "source_hash": "blake3:961b3e819359f26306570a925d77501816fbb84babe80d8e8793333d2aba54a8",
+  "license": "Apache-2.0",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "query"
+  ],
+  "status": "maintained"
+}

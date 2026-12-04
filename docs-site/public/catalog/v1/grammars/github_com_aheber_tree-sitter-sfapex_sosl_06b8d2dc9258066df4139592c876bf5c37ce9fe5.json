@@ -1,0 +1,14 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/aheber/tree-sitter-sfapex",
+  "rev": "06b8d2dc9258066df4139592c876bf5c37ce9fe5",
+  "directory": "sosl",
+  "source_hash": "blake3:02ee9468996b04983fa0df20319e35d5e03d5c72906761cad85d6ae90bb4656b",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "sosl"
+  ],
+  "status": "maintained"
+}

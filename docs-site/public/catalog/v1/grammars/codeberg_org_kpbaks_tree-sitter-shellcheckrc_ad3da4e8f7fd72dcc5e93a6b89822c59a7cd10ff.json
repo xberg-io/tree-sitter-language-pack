@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://codeberg.org/kpbaks/tree-sitter-shellcheckrc",
+  "rev": "ad3da4e8f7fd72dcc5e93a6b89822c59a7cd10ff",
+  "source_hash": "blake3:547eaad000b5ca99ad75f6a94f6f4836d4c9b42b9e305fc7b4998ada70e52ff9",
+  "license": "MIT-0",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "shellcheckrc"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/FallenAngel97/tree-sitter-rego",
+  "rev": "da2a1f63cd877efb05d56de61fe516e90012b9a7",
+  "source_hash": "blake3:db0757bdd9b6a62ddc275dbd21bd0578def96beca2e141d00587f40d8c176e89",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "rego"
+  ],
+  "status": "maintained"
+}

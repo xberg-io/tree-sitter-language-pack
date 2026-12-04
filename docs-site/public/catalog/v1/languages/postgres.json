@@ -1,0 +1,29 @@
+{
+  "name": "postgres",
+  "aliases": [],
+  "extensions": [
+    "psql",
+    "pgsql"
+  ],
+  "grammar": "github.com/gmr/tree-sitter-postgres/postgres@efc03235e040e23a9d919ebec9dc38dabe003f3f",
+  "grammars": [
+    "github.com/gmr/tree-sitter-postgres/postgres@efc03235e040e23a9d919ebec9dc38dabe003f3f"
+  ],
+  "queries_hash": "blake3:61262e0623e2078267668e6ce5c01092e9d170660d224c9af18181e1ce11fd2d",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "enum",
+    "field",
+    "function",
+    "module",
+    "type",
+    "variable"
+  ],
+  "status": "maintained"
+}

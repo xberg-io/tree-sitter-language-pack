@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/PrestonKnopp/tree-sitter-godot-resource",
+  "rev": "302c1895f54bf74d53a08572f7b26a6614209adc",
+  "source_hash": "blake3:d1c996b768f383fea6785b83ac642dff39e0f15ce37bb1c948f5e216afda7204",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "godot_resource"
+  ],
+  "status": "maintained"
+}

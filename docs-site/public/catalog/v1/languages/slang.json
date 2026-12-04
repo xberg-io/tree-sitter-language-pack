@@ -1,0 +1,28 @@
+{
+  "name": "slang",
+  "aliases": [],
+  "extensions": [
+    "slang"
+  ],
+  "grammar": "github.com/tree-sitter-grammars/tree-sitter-slang@1dbcc4abc7b3cdd663eb03d93031167d6ed19f56",
+  "grammars": [
+    "github.com/tree-sitter-grammars/tree-sitter-slang@1dbcc4abc7b3cdd663eb03d93031167d6ed19f56"
+  ],
+  "queries_hash": "blake3:f35074e388f1d9fea7f4f71e42b4d98c0d1517549b3b186428c67e3c58e92a13",
+  "query_kinds": [
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "enum",
+    "function",
+    "interface",
+    "macro",
+    "method",
+    "module",
+    "type",
+    "variable"
+  ],
+  "status": "maintained"
+}

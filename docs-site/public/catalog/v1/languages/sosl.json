@@ -1,0 +1,19 @@
+{
+  "name": "sosl",
+  "aliases": [],
+  "extensions": [
+    "sosl"
+  ],
+  "grammar": "github.com/aheber/tree-sitter-sfapex/sosl@06b8d2dc9258066df4139592c876bf5c37ce9fe5",
+  "grammars": [
+    "github.com/aheber/tree-sitter-sfapex/sosl@06b8d2dc9258066df4139592c876bf5c37ce9fe5"
+  ],
+  "queries_hash": "blake3:3ac827217f2ddb682d68ef9290f14b16109807610daa5081a412e50e947cd68c",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "a single Salesforce search query; no declarations",
+  "tags_kinds": [],
+  "status": "maintained"
+}

@@ -1,0 +1,22 @@
+{
+  "name": "hurl",
+  "aliases": [],
+  "extensions": [
+    "hurl"
+  ],
+  "grammar": "github.com/pfeiferj/tree-sitter-hurl@83defb6c6577442ffdf313f0e464e1524094ea01",
+  "grammars": [
+    "github.com/pfeiferj/tree-sitter-hurl@83defb6c6577442ffdf313f0e464e1524094ea01"
+  ],
+  "queries_hash": "blake3:981544f2183059ffc16b35fc6a94e3f1c2fcc519b146411f5ee4edd0abaf20d1",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "indents.scm",
+    "injections.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "sequence of HTTP request/response entries; captures are runtime extractions from responses, not declarations",
+  "tags_kinds": [],
+  "status": "maintained"
+}

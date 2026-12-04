@@ -1,0 +1,24 @@
+{
+  "name": "sql_bigquery",
+  "aliases": [],
+  "extensions": [
+    "bq"
+  ],
+  "grammar": "github.com/takegue/tree-sitter-sql-bigquery@c0c4f0ed7b87846cb1be19df5d638ca227a9fe41",
+  "grammars": [
+    "github.com/takegue/tree-sitter-sql-bigquery@c0c4f0ed7b87846cb1be19df5d638ca227a9fe41"
+  ],
+  "queries_hash": "blake3:587aff5a945e0eadaab1927fe4cd507b81c5656b5734049616a228de4d211585",
+  "query_kinds": [
+    "highlights.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "field",
+    "function",
+    "module"
+  ],
+  "status": "maintained"
+}

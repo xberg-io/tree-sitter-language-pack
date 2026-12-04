@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/georgeharker/tree-sitter-zsh",
+  "rev": "77eee01fa3226133e7ae49c2297de558ebb75df0",
+  "source_hash": "blake3:f6e79ec9c8424c2a4c733c216923f5a0e2f2a5a83ff68bac012507c644309a07",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "zsh"
+  ],
+  "status": "maintained"
+}

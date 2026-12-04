@@ -1,0 +1,29 @@
+{
+  "name": "csharp",
+  "aliases": [],
+  "extensions": [
+    "cs"
+  ],
+  "grammar": "github.com/tree-sitter/tree-sitter-c-sharp@e3971fcb53bf5573a7e0d4ff6db46d2a77a4bf71",
+  "grammars": [
+    "github.com/tree-sitter/tree-sitter-c-sharp@e3971fcb53bf5573a7e0d4ff6db46d2a77a4bf71"
+  ],
+  "queries_hash": "blake3:35b749aa40828a0e781b884eeacc0be42680e19488e29e3e6c7d4adbe7d18272",
+  "query_kinds": [
+    "highlights.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constant",
+    "constructor",
+    "enum",
+    "field",
+    "interface",
+    "method",
+    "module",
+    "type"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/chaozwn/tree-sitter-goctl",
+  "rev": "49c43532689fe1f53e8b9e009d0521cab02c432b",
+  "source_hash": "blake3:cb0e846d091de7f9ca465fff7dae09a24f0466f2e38f68ceefaa285c06a83a71",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "goctl"
+  ],
+  "status": "maintained"
+}

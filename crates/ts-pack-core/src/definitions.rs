@@ -18,6 +18,9 @@ pub struct LanguageDefinition {
     pub abi_version: Option<u32>,
     #[serde(default)]
     pub extensions: Vec<String>,
+    /// Alternative names that resolve to this language.
+    #[serde(default)]
+    pub aliases: Vec<String>,
     /// Override for the C symbol name when it differs from the language name.
     #[serde(default)]
     pub c_symbol: Option<String>,

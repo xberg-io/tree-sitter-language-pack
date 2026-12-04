@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/elliotfontaine/tree-sitter-cylc",
+  "rev": "6d1d81137112299324b526477ce1db989ab58fb8",
+  "source_hash": "blake3:9c73c9cb51a520a7da24554d2156c442aeee3aba3dc07e6ecd457b8b163aea6c",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "cylc"
+  ],
+  "status": "maintained"
+}

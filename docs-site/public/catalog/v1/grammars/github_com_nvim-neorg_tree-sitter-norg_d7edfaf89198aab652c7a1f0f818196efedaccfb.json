@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/nvim-neorg/tree-sitter-norg",
+  "rev": "d7edfaf89198aab652c7a1f0f818196efedaccfb",
+  "source_hash": "blake3:d412c6b565ad471eba2b8e0bb13210603ac6de468cd0bf248dae4bb4d06c7ead",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "norg"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/TheAuditorTool/tree-sitter-bash",
+  "rev": "05144cb2adad0c232ff4e525c5084d17a693e9fb",
+  "source_hash": "blake3:7bb9e9056b80f9c18de75bcd3f9cab50c66ba036575e108f5d1661b7b2fc6323",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "bash"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,14 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/WardBrian/tree-sitter-stan",
+  "rev": "5cb0af258b56a422da16eb372b1bbe422f136e52",
+  "directory": "grammars/stan",
+  "source_hash": "blake3:e526e0fba7863e3d1de5f9cec153701818f11f9a84bf6f284f7e2c07fca8f163",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "stan"
+  ],
+  "status": "maintained"
+}

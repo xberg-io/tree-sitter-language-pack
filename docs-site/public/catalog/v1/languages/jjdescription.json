@@ -1,0 +1,20 @@
+{
+  "name": "jjdescription",
+  "aliases": [],
+  "extensions": [
+    "jjdescription"
+  ],
+  "grammar": "github.com/ribru17/tree-sitter-jjdescription@ec8fd0aa193353f4089f76cf2968f70ff6ccf0b0",
+  "grammars": [
+    "github.com/ribru17/tree-sitter-jjdescription@ec8fd0aa193353f4089f76cf2968f70ff6ccf0b0"
+  ],
+  "queries_hash": "blake3:20e1a61ca72b893816baf8977d908874279a3dc8efc5dcc837e6ad625e734e7f",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "Jujutsu change description (commit message) text; no declarations",
+  "tags_kinds": [],
+  "status": "maintained"
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/tree-sitter-grammars/tree-sitter-printf",
+  "rev": "ec4e5674573d5554fccb87a887c97d4aec489da7",
+  "source_hash": "blake3:973e37b15a7fac00274f867be02a45d729a29c69ad7b5e1abee7e7a287d76e48",
+  "license": "ISC",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "printf"
+  ],
+  "status": "maintained"
+}

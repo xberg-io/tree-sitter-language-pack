@@ -1,0 +1,17 @@
+{
+  "name": "printf",
+  "aliases": [],
+  "extensions": [],
+  "grammar": "github.com/tree-sitter-grammars/tree-sitter-printf@ec4e5674573d5554fccb87a887c97d4aec489da7",
+  "grammars": [
+    "github.com/tree-sitter-grammars/tree-sitter-printf@ec4e5674573d5554fccb87a887c97d4aec489da7"
+  ],
+  "queries_hash": "blake3:5e4a2a00cf55e2f97abb83a8de2abc503327ccac1f72b8921816c1988dc124d8",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "printf-style format strings; no declarations",
+  "tags_kinds": [],
+  "status": "maintained"
+}

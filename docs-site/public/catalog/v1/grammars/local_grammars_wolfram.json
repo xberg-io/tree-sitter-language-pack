@@ -1,0 +1,12 @@
+{
+  "kind": "local",
+  "local": "grammars/wolfram",
+  "source_hash": "blake3:5cd6375621e25b5239deff0ad9763e9d67ed17edc4ccd707f2b222f26222f8bf",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "wolfram"
+  ],
+  "status": "maintained"
+}

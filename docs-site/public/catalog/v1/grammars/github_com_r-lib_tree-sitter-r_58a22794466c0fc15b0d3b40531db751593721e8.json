@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/r-lib/tree-sitter-r",
+  "rev": "58a22794466c0fc15b0d3b40531db751593721e8",
+  "source_hash": "blake3:db5d8ed3ee515b6af90d2b76ee739e1b7fd4b08ad859d92f687c886bac65c8d8",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "r"
+  ],
+  "status": "maintained"
+}

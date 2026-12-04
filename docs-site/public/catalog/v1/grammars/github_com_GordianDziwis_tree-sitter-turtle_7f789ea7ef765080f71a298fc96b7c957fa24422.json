@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/GordianDziwis/tree-sitter-turtle",
+  "rev": "7f789ea7ef765080f71a298fc96b7c957fa24422",
+  "source_hash": "blake3:3483e59ca1e20bb403a60377c347285c015df78ea6210d2aad0a8a0518600186",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "turtle"
+  ],
+  "status": "maintained"
+}

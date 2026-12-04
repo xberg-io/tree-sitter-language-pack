@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/c3lang/tree-sitter-c3",
+  "rev": "a279a2fe3c3ed07b40ded315cf72de8a76236dae",
+  "source_hash": "blake3:af475b4b8727dd81d7e14bd023711f078ef5900538b22f282bd773e4135134a5",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "c3"
+  ],
+  "status": "maintained"
+}

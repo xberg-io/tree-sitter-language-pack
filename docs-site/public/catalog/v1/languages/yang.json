@@ -1,0 +1,29 @@
+{
+  "name": "yang",
+  "aliases": [],
+  "extensions": [
+    "yang"
+  ],
+  "grammar": "github.com/Hubro/tree-sitter-yang@2c0e6be8dd4dcb961c345fa35c309ad4f5bd3502",
+  "grammars": [
+    "github.com/Hubro/tree-sitter-yang@2c0e6be8dd4dcb961c345fa35c309ad4f5bd3502"
+  ],
+  "queries_hash": "blake3:68d6092066ed5dd7793e67b5380282ab6e4e83cd426d310947bad8bb9cf8ba5d",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "indents.scm",
+    "injections.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constant",
+    "field",
+    "method",
+    "module",
+    "type"
+  ],
+  "status": "maintained"
+}

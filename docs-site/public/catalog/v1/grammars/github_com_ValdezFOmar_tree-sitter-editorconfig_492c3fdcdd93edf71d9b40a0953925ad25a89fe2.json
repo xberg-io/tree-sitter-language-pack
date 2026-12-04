@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/ValdezFOmar/tree-sitter-editorconfig",
+  "rev": "492c3fdcdd93edf71d9b40a0953925ad25a89fe2",
+  "source_hash": "blake3:c57d7e49557749fe6228a9fed0811d36417211ccf154471a67905d942c464a49",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "editorconfig"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/Ra77a3l3-jar/tree-sitter-freebasic",
+  "rev": "dbf696adb4c0b9c020074e75043c90592981ee7f",
+  "source_hash": "blake3:bc1f1ce7632d3237715ae6694d68d518216b18750c18705a4bae843cf7f24a85",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "freebasic"
+  ],
+  "status": "maintained"
+}

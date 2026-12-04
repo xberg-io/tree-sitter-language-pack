@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/FacilityApi/tree-sitter-facility",
+  "rev": "e4bfd3e960de9f4b4648acb1c92e9b95b47d8cfb",
+  "source_hash": "blake3:ccaf4d1059dfd4854d69abfe0dd3b71518b66a364dbc99828d85449fea72384c",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "facility"
+  ],
+  "status": "maintained"
+}

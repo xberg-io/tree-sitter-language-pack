@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/ChocolateNao/tree-sitter-gcode",
+  "rev": "da768871465f38eab6264495ca22779e99986ac7",
+  "source_hash": "blake3:9e78bd7af8443fd05f0180eadca1631f730f855a6c7f232473f736bfe4814009",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "gcode"
+  ],
+  "status": "maintained"
+}

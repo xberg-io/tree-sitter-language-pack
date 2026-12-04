@@ -1,0 +1,12 @@
+{
+  "kind": "local",
+  "local": "grammars/postscript",
+  "source_hash": "blake3:281296a81a7b2fdff3daa931048fa8e5aa0a4fe985ff0cfc4b6c0445af4593df",
+  "license": "BSD-2-Clause",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "postscript"
+  ],
+  "status": "maintained"
+}

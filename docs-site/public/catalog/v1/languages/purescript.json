@@ -1,0 +1,28 @@
+{
+  "name": "purescript",
+  "aliases": [],
+  "extensions": [
+    "purs"
+  ],
+  "grammar": "github.com/postsolar/tree-sitter-purescript@f541f95ffd6852fbbe88636317c613285bc105af",
+  "grammars": [
+    "github.com/postsolar/tree-sitter-purescript@f541f95ffd6852fbbe88636317c613285bc105af"
+  ],
+  "queries_hash": "blake3:eddd23bc54b993570fd0a3e320f08b20de155855ebaa1a7560d71e2396a59156",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "constructor",
+    "function",
+    "interface",
+    "method",
+    "module",
+    "type"
+  ],
+  "status": "maintained"
+}

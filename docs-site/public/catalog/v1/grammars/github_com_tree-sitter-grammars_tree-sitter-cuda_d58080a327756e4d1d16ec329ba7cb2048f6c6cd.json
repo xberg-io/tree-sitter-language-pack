@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/tree-sitter-grammars/tree-sitter-cuda",
+  "rev": "d58080a327756e4d1d16ec329ba7cb2048f6c6cd",
+  "source_hash": "blake3:96b86581c9b5ec412216d23ce46094899fa9b8afaef529379620ab437b0f40c3",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "cuda"
+  ],
+  "status": "maintained"
+}

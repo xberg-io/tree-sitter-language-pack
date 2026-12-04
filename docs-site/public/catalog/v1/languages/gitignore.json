@@ -1,0 +1,19 @@
+{
+  "name": "gitignore",
+  "aliases": [
+    "ignorefile"
+  ],
+  "extensions": [
+    "gitignore"
+  ],
+  "grammar": "github.com/shunsambongi/tree-sitter-gitignore@f4685bf11ac466dd278449bcfe5fd014e94aa504",
+  "grammars": [
+    "github.com/shunsambongi/tree-sitter-gitignore@f4685bf11ac466dd278449bcfe5fd014e94aa504"
+  ],
+  "queries_hash": "blake3:af1349b9f5f9a1a6a0404dea36dcc9499bcb25c9adc112b7cc9a93cae41f3262",
+  "query_kinds": [],
+  "tags_status": "not-applicable",
+  "tags_reason": "list of path patterns to ignore; patterns select files and declare nothing",
+  "tags_kinds": [],
+  "status": "maintained"
+}

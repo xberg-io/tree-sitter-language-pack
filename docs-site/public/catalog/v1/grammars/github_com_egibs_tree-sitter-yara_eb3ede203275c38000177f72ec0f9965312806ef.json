@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/egibs/tree-sitter-yara",
+  "rev": "eb3ede203275c38000177f72ec0f9965312806ef",
+  "source_hash": "blake3:601335a6f8ff4260dca771bdb78bf936d33f897d059b88bb736d9521a4f4ee00",
+  "license": "Apache-2.0",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "yara"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "gomod",
+  "aliases": [],
+  "extensions": [
+    "mod"
+  ],
+  "grammar": "github.com/camdencheek/tree-sitter-go-mod@2e886870578eeba1927a2dc4bd2e2b3f598c5f9a",
+  "grammars": [
+    "github.com/camdencheek/tree-sitter-go-mod@2e886870578eeba1927a2dc4bd2e2b3f598c5f9a"
+  ],
+  "queries_hash": "blake3:768952923c03f2cbe21a9a783ac10cbd91078973e044e0eca2b63391dcd7e38f",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "dependency manifest; module, require and replace lines reference other modules rather than define symbols",
+  "tags_kinds": [],
+  "status": "maintained"
+}

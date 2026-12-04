@@ -1,0 +1,27 @@
+{
+  "name": "ruby",
+  "aliases": [],
+  "extensions": [
+    "rb"
+  ],
+  "grammar": "github.com/tree-sitter/tree-sitter-ruby@ad907a69da0c8a4f7a943a7fe012712208da6dee",
+  "grammars": [
+    "github.com/tree-sitter/tree-sitter-ruby@ad907a69da0c8a4f7a943a7fe012712208da6dee"
+  ],
+  "queries_hash": "blake3:5cc488a637aa40af662748c190c79fa2d59bd59311cf7e56b406c0297a9f82aa",
+  "query_kinds": [
+    "highlights.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constant",
+    "field",
+    "method",
+    "module",
+    "variable"
+  ],
+  "status": "maintained"
+}

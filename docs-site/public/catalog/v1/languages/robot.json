@@ -1,0 +1,24 @@
+{
+  "name": "robot",
+  "aliases": [],
+  "extensions": [
+    "robot"
+  ],
+  "grammar": "github.com/Hubro/tree-sitter-robot@85c0bf63b7146292404974e6b01d3f5cb2c80708",
+  "grammars": [
+    "github.com/Hubro/tree-sitter-robot@85c0bf63b7146292404974e6b01d3f5cb2c80708"
+  ],
+  "queries_hash": "blake3:a37eb7415335218e33d02ab9b7fb9c34ded1a3db267f39dce0443812f0b4a3c5",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "indents.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "function",
+    "variable"
+  ],
+  "status": "maintained"
+}

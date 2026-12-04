@@ -1,0 +1,12 @@
+{
+  "kind": "local",
+  "local": "grammars/yul",
+  "source_hash": "blake3:53d6d0a3f464e69450e427f20d3150b11d4cdbd99fce80ec6a10b01375a6367e",
+  "license": "ISC",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "yul"
+  ],
+  "status": "maintained"
+}

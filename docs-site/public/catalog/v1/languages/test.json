@@ -1,0 +1,18 @@
+{
+  "name": "test",
+  "aliases": [],
+  "extensions": [],
+  "grammar": "github.com/tree-sitter-grammars/tree-sitter-test@76b419f178da018c29d3004fcbf14f755649eb58",
+  "grammars": [
+    "github.com/tree-sitter-grammars/tree-sitter-test@76b419f178da018c29d3004fcbf14f755649eb58"
+  ],
+  "queries_hash": "blake3:0dfe6d3dcebbe46a685e6b14785e849aa2aeef6f65f11936bcaf32e42db15bfe",
+  "query_kinds": [
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "function"
+  ],
+  "status": "maintained"
+}

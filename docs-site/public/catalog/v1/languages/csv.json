@@ -1,0 +1,19 @@
+{
+  "name": "csv",
+  "aliases": [],
+  "extensions": [
+    "csv"
+  ],
+  "grammar": "github.com/amaanq/tree-sitter-csv/csv@f6bf6e35eb0b95fbadea4bb39cb9709507fcb181",
+  "grammars": [
+    "github.com/amaanq/tree-sitter-csv/csv@f6bf6e35eb0b95fbadea4bb39cb9709507fcb181"
+  ],
+  "queries_hash": "blake3:e6f66181622369b8fb52d5dc031b00e6d89fed878cba04b99f11f7b88e994e44",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "comma-separated tabular data; rows and fields have no names to index",
+  "tags_kinds": [],
+  "status": "maintained"
+}

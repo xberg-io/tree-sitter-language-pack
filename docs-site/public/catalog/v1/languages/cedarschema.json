@@ -1,0 +1,26 @@
+{
+  "name": "cedarschema",
+  "aliases": [],
+  "extensions": [
+    "cedarschema"
+  ],
+  "grammar": "github.com/DuskSystems/tree-sitter-cedar/cedarschema@2e9f10824728b13d4c019774b32ca0a883e97f96",
+  "grammars": [
+    "github.com/DuskSystems/tree-sitter-cedar/cedarschema@2e9f10824728b13d4c019774b32ca0a883e97f96"
+  ],
+  "queries_hash": "blake3:fe7cec14283bfcad1d49503cf1528a597a0d6ff7fd1b26851971e09bf7576d0a",
+  "query_kinds": [
+    "highlights.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "enum",
+    "field",
+    "function",
+    "module",
+    "type"
+  ],
+  "status": "maintained"
+}

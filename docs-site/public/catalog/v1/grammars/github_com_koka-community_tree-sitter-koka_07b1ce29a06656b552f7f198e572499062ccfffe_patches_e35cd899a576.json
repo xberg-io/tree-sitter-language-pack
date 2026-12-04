@@ -1,0 +1,19 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/koka-community/tree-sitter-koka",
+  "rev": "07b1ce29a06656b552f7f198e572499062ccfffe",
+  "source_hash": "blake3:71f2fb970142bd28f80a18f354c031c66591affc7d3ece01b5ecffe99a378680",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [
+    {
+      "path": "patches/koka/serialize-buffer-overflow.patch",
+      "blake3": "blake3:38e2244859e043b584bbe16406cd567eaedb4da40f6f655e6fc1cd226f0ee665",
+      "base_rev": "07b1ce29a06656b552f7f198e572499062ccfffe"
+    }
+  ],
+  "languages": [
+    "koka"
+  ],
+  "status": "maintained"
+}

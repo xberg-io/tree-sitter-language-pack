@@ -1,0 +1,31 @@
+{
+  "name": "abl",
+  "aliases": [],
+  "extensions": [
+    "p",
+    "cls",
+    "w"
+  ],
+  "grammar": "github.com/usagi-coffee/tree-sitter-abl@0caa50726a3006eba419eabc30892d0d7944cd86#patches:e3d62aeafd04",
+  "grammars": [
+    "github.com/usagi-coffee/tree-sitter-abl@0caa50726a3006eba419eabc30892d0d7944cd86#patches:e3d62aeafd04"
+  ],
+  "queries_hash": "blake3:45ce6345545a45e80e1ddfba83f229c0fd5c5f4422d546cc611e51d1ea41e48a",
+  "query_kinds": [
+    "highlights.scm",
+    "indents.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constant",
+    "constructor",
+    "enum",
+    "field",
+    "function",
+    "interface",
+    "method"
+  ],
+  "status": "maintained"
+}

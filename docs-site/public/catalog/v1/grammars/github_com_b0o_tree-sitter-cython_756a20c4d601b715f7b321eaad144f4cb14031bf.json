@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/b0o/tree-sitter-cython",
+  "rev": "756a20c4d601b715f7b321eaad144f4cb14031bf",
+  "source_hash": "blake3:ad4ad3d5417877892def80e1e1fd68ca2ae3b7dae5083c875bb9b678aad0faef",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "cython"
+  ],
+  "status": "maintained"
+}

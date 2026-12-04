@@ -1,0 +1,19 @@
+{
+  "name": "poe_filter",
+  "aliases": [],
+  "extensions": [
+    "filter"
+  ],
+  "grammar": "github.com/tree-sitter-grammars/tree-sitter-poe-filter@205a7d576984feb38a9fc2d8cfe729617f9e0548",
+  "grammars": [
+    "github.com/tree-sitter-grammars/tree-sitter-poe-filter@205a7d576984feb38a9fc2d8cfe729617f9e0548"
+  ],
+  "queries_hash": "blake3:05638cb17be37f50a44dcce3cedea8c4f908fa06c00a875bc46ff1ee486ce4a0",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "Path of Exile loot filter of anonymous Show/Hide condition blocks; nothing is named",
+  "tags_kinds": [],
+  "status": "maintained"
+}

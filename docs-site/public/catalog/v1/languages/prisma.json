@@ -1,0 +1,25 @@
+{
+  "name": "prisma",
+  "aliases": [],
+  "extensions": [
+    "prisma"
+  ],
+  "grammar": "github.com/LumaKernel/tree-sitter-prisma@f1c30d82a5bf0b70ce33ef431f4acd7fd69968a3",
+  "grammars": [
+    "github.com/LumaKernel/tree-sitter-prisma@f1c30d82a5bf0b70ce33ef431f4acd7fd69968a3"
+  ],
+  "queries_hash": "blake3:26598a9dbc9ff31886785ece86a85008fa97a2236fe8b8d36266a30777694ae5",
+  "query_kinds": [
+    "highlights.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constant",
+    "enum",
+    "field",
+    "module"
+  ],
+  "status": "maintained"
+}

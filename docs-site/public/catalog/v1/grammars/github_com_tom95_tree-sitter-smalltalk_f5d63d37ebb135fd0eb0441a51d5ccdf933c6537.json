@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/tom95/tree-sitter-smalltalk",
+  "rev": "f5d63d37ebb135fd0eb0441a51d5ccdf933c6537",
+  "source_hash": "blake3:321f855c727eb000caca46476462618b2c60801becc1ac2e7131a79a4a52a737",
+  "license": "MIT",
+  "abi": 13,
+  "patches": [],
+  "languages": [
+    "smalltalk"
+  ],
+  "status": "maintained"
+}

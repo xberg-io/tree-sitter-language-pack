@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/ajdelcimmuto/tree-sitter-brightscript",
+  "rev": "0c534d56bb04778d0a3510bed5e720d1fe15cb76",
+  "source_hash": "blake3:90858dd816546e2db0f77274fa3cf930796d873d72446a2147f5c4498116fcb0",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "brightscript"
+  ],
+  "status": "maintained"
+}

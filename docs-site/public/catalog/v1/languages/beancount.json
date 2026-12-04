@@ -1,0 +1,24 @@
+{
+  "name": "beancount",
+  "aliases": [],
+  "extensions": [
+    "beancount"
+  ],
+  "grammar": "github.com/polarmutex/tree-sitter-beancount@97e38a1f9a20ec3d34ea9381bb45f2ba988c0de0#patches:1266f349689d",
+  "grammars": [
+    "github.com/polarmutex/tree-sitter-beancount@97e38a1f9a20ec3d34ea9381bb45f2ba988c0de0#patches:1266f349689d"
+  ],
+  "queries_hash": "blake3:2bdb50c50a53136ec4f14c3e1ff83202972dcd8e97c488dbbc938ef01d8c093c",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "indents.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "type"
+  ],
+  "status": "maintained"
+}

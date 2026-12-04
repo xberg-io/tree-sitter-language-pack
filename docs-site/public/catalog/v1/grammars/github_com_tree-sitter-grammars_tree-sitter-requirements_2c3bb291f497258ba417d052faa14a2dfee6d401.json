@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/tree-sitter-grammars/tree-sitter-requirements",
+  "rev": "2c3bb291f497258ba417d052faa14a2dfee6d401",
+  "source_hash": "blake3:7a122cfbad818167c02812cf3bf56c2f5eee6698e74dfff2d0a6cf11233abc2b",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "requirements"
+  ],
+  "status": "maintained"
+}

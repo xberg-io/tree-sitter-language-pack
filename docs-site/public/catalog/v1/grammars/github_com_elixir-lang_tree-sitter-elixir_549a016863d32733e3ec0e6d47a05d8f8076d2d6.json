@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/elixir-lang/tree-sitter-elixir",
+  "rev": "549a016863d32733e3ec0e6d47a05d8f8076d2d6",
+  "source_hash": "blake3:ea3b8f96cd93e33585dd91e3b8a79ca8950d924928853f40b613284760ecf0ad",
+  "license": "Apache-2.0",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "elixir"
+  ],
+  "status": "maintained"
+}

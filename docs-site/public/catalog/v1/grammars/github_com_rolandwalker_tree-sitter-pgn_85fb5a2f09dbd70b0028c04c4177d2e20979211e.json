@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/rolandwalker/tree-sitter-pgn",
+  "rev": "85fb5a2f09dbd70b0028c04c4177d2e20979211e",
+  "source_hash": "blake3:f8b9294389485569581d5697c884b5c6f63d02a011606fa45ad4d2c0a1d6d6b9",
+  "license": "BSD-2-Clause",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "pgn"
+  ],
+  "status": "maintained"
+}

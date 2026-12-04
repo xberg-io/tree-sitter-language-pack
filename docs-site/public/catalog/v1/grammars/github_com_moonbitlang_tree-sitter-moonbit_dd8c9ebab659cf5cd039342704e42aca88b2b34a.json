@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/moonbitlang/tree-sitter-moonbit",
+  "rev": "dd8c9ebab659cf5cd039342704e42aca88b2b34a",
+  "source_hash": "blake3:ffbe7eb30b709f5491835c88a66db3f2593370f8c792ef29916005180ac9f276",
+  "license": "Apache-2.0",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "moonbit"
+  ],
+  "status": "maintained"
+}

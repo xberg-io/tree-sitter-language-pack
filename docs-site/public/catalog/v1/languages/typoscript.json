@@ -1,0 +1,25 @@
+{
+  "name": "typoscript",
+  "aliases": [],
+  "extensions": [
+    "typoscript",
+    "tsconfig"
+  ],
+  "grammar": "github.com/Teddytrombone/tree-sitter-typoscript@b5d0162b328ec52cf300054a8a23d47f84f55cb4",
+  "grammars": [
+    "github.com/Teddytrombone/tree-sitter-typoscript@b5d0162b328ec52cf300054a8a23d47f84f55cb4"
+  ],
+  "queries_hash": "blake3:495bc96a41996ca8f5ea66e633221be88242f8fa0d8d5e23d2dd55e21e07a7d9",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "indents.scm",
+    "injections.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "variable"
+  ],
+  "status": "maintained"
+}

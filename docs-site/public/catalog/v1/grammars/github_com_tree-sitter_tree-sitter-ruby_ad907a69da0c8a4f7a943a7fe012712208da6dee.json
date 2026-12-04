@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/tree-sitter/tree-sitter-ruby",
+  "rev": "ad907a69da0c8a4f7a943a7fe012712208da6dee",
+  "source_hash": "blake3:68f6a8d09aa334b9964f16a1ba0c1cccb8475a1158d115d016ec6c6ef9bcf36a",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "ruby"
+  ],
+  "status": "maintained"
+}

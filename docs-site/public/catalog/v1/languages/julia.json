@@ -1,0 +1,28 @@
+{
+  "name": "julia",
+  "aliases": [],
+  "extensions": [
+    "jl"
+  ],
+  "grammar": "github.com/tree-sitter/tree-sitter-julia@e0f9dcd180fdcfcfa8d79a3531e11d99e79321d3",
+  "grammars": [
+    "github.com/tree-sitter/tree-sitter-julia@e0f9dcd180fdcfcfa8d79a3531e11d99e79321d3"
+  ],
+  "queries_hash": "blake3:063fdf3a276628fa4aff1bbd323a19414e30672291d8828441fcab647fa28ff0",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constant",
+    "function",
+    "macro",
+    "module",
+    "type"
+  ],
+  "status": "maintained"
+}

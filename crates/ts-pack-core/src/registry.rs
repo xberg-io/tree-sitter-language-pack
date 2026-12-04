@@ -15,15 +15,8 @@ include!(concat!(env!("OUT_DIR"), "/registry_generated.rs"));
 #[cfg(feature = "dynamic-loading")]
 static LANGUAGE_LOAD_LOCK: Mutex<()> = Mutex::new(());
 
-/// Alternative names that resolve to an existing grammar.
-const LANGUAGE_ALIASES: &[(&str, &str)] = &[
-    ("bazel", "starlark"),
-    ("gradle", "groovy"),
-    ("ignorefile", "gitignore"),
-    ("lisp", "commonlisp"),
-    ("makefile", "make"),
-    ("shell", "bash"),
-];
+// ~keep LANGUAGE_ALIASES is generated from the manifest's per-language `aliases`
+// ~keep fields into registry_generated.rs, the same source the catalog reads.
 
 /// Resolve a language name to its C symbol name (e.g. "csharp" -> "c_sharp").
 /// Falls back to the language name itself if no override exists.

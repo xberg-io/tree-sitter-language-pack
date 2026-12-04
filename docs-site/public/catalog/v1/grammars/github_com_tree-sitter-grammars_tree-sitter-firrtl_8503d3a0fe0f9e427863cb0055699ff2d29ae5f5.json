@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/tree-sitter-grammars/tree-sitter-firrtl",
+  "rev": "8503d3a0fe0f9e427863cb0055699ff2d29ae5f5",
+  "source_hash": "blake3:d77a1a1da2ff25b8e18bce85d8a87852f470458f761d628f6030e06c82dca3c2",
+  "license": "Apache-2.0",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "firrtl"
+  ],
+  "status": "maintained"
+}

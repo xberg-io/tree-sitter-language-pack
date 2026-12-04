@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/addcninblue/tree-sitter-cooklang",
+  "rev": "4ebe237c1cf64cf3826fc249e9ec0988fe07e58e",
+  "source_hash": "blake3:262e37bd00224e8f69b7f5f79e70df23687c4880c17ed88fed64d51bb282439e",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "cooklang"
+  ],
+  "status": "maintained"
+}

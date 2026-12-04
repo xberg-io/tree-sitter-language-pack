@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/charmbracelet/tree-sitter-vhs",
+  "rev": "0c6fae9d2cfc5b217bfd1fe84a7678f5917116db",
+  "source_hash": "blake3:d3f72f781831450d04130cec5ab2dbe09316783e5ece618dbcee2801bb93a4bb",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "vhs"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "x86asm",
+  "aliases": [],
+  "extensions": [],
+  "grammar": "github.com/bearcove/tree-sitter-x86asm@9d028294a5f34188cd2cfcd290a2ec0ad31107e0",
+  "grammars": [
+    "github.com/bearcove/tree-sitter-x86asm@9d028294a5f34188cd2cfcd290a2ec0ad31107e0"
+  ],
+  "queries_hash": "blake3:c5a0379a1416857351bf769f12dcc4bb58676c880bf3e169841be205cf05551e",
+  "query_kinds": [
+    "highlights.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "label"
+  ],
+  "status": "maintained"
+}

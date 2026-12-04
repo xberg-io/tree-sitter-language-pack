@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/SystemRDL/tree-sitter-systemrdl",
+  "rev": "2c27e329f7724e39f40439e68e22133e285a3e3b",
+  "source_hash": "blake3:6f6e7983b68bba14b6cdb888e72fb66d9a8f818f9559cdebe7ca709960087721",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "systemrdl"
+  ],
+  "status": "maintained"
+}

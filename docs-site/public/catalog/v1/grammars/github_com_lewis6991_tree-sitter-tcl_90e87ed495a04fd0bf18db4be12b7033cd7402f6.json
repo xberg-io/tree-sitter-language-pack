@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/lewis6991/tree-sitter-tcl",
+  "rev": "90e87ed495a04fd0bf18db4be12b7033cd7402f6",
+  "source_hash": "blake3:31ef08efff7c7215819c4ab8fd7f432b210f4184e7677ef5b475e4f0f03c7c39",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "tcl"
+  ],
+  "status": "maintained"
+}

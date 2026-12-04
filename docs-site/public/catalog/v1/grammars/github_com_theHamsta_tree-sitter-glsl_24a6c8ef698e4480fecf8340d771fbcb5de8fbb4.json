@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/theHamsta/tree-sitter-glsl",
+  "rev": "24a6c8ef698e4480fecf8340d771fbcb5de8fbb4",
+  "source_hash": "blake3:0314b111bad59b13b743f7fdd13238be7ad495a226309a5fe0ad4fc19e16c3f9",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "glsl"
+  ],
+  "status": "maintained"
+}

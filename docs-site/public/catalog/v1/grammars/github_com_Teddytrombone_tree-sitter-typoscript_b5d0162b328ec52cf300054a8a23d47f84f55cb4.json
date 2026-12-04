@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/Teddytrombone/tree-sitter-typoscript",
+  "rev": "b5d0162b328ec52cf300054a8a23d47f84f55cb4",
+  "source_hash": "blake3:9f8e19b4b4147b8aed36d9087329718b4c3b2627ffedae1a43d36847e0ce0dc1",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "typoscript"
+  ],
+  "status": "maintained"
+}

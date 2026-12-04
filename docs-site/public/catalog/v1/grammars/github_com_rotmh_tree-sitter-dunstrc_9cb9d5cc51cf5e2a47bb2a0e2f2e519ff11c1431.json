@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/rotmh/tree-sitter-dunstrc",
+  "rev": "9cb9d5cc51cf5e2a47bb2a0e2f2e519ff11c1431",
+  "source_hash": "blake3:385d77641f36a8e5b72bdb3d57836a7648f0f89154ff20602c9aae04cbdaa39c",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "dunstrc"
+  ],
+  "status": "maintained"
+}

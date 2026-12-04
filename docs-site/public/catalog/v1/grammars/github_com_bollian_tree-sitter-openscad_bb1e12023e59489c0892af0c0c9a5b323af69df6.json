@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/bollian/tree-sitter-openscad",
+  "rev": "bb1e12023e59489c0892af0c0c9a5b323af69df6",
+  "source_hash": "blake3:38f5762a5bb4e03fd093fa58934414a5b388dbf11271870c3a7c79ac90388bff",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "openscad"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "eex",
+  "aliases": [],
+  "extensions": [
+    "eex",
+    "leex"
+  ],
+  "grammar": "github.com/connorlay/tree-sitter-eex@f742f2fe327463335e8671a87c0b9b396905d1d1",
+  "grammars": [
+    "github.com/connorlay/tree-sitter-eex@f742f2fe327463335e8671a87c0b9b396905d1d1"
+  ],
+  "queries_hash": "blake3:ce0cc57fb582e32d86f3df797efe511e909797fd19d02930e14545e53979aba8",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "EEx template layer; all definitions live in the injected Elixir",
+  "tags_kinds": [],
+  "status": "maintained"
+}

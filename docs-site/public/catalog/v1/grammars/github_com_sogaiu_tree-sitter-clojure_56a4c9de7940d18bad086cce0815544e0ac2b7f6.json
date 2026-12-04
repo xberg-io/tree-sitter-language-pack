@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/sogaiu/tree-sitter-clojure",
+  "rev": "56a4c9de7940d18bad086cce0815544e0ac2b7f6",
+  "source_hash": "blake3:c9ba4f3de649c646daca66c3fc6e586174f3649076740c11b508ac7f923f32a3",
+  "license": "CC0-1.0",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "clojure"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/tree-sitter-grammars/tree-sitter-doxygen",
+  "rev": "6069b1815b139080d6c562b5ff9ae2296cbc6602",
+  "source_hash": "blake3:25f6362f79cb0d5955712cf1d67dc7403bbfc8f0e1fa9e62da9acfcd9f4bb968",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "doxygen"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/the-mikedavis/tree-sitter-git-config",
+  "rev": "3a61756a81a86291a0f48e3eeeaa0692b9981aa9",
+  "source_hash": "blake3:4633580329c80b9396f6863f70d24628ed644a9185879048cbb471b6a0ca5fe3",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "git_config"
+  ],
+  "status": "maintained"
+}

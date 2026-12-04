@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/mtoohey31/tree-sitter-ld",
+  "rev": "0e9695ae0ede47b8744a8e2ad44d4d40c5d4e4c9",
+  "source_hash": "blake3:b8a160d5f0b1fc17d9f9956d1f131d75c4a786619705b536a2cde3525e63d200",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "ld"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/rush-rs/tree-sitter-asm",
+  "rev": "839741fef4dab5128952334624905c82b40c7133",
+  "source_hash": "blake3:b41d6b6bc50b1f0587ac6b16913072aea9320a19dc8143660164f9811fc14063",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "asm"
+  ],
+  "status": "maintained"
+}

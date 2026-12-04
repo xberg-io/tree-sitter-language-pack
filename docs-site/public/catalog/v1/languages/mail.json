@@ -1,0 +1,19 @@
+{
+  "name": "mail",
+  "aliases": [],
+  "extensions": [
+    "eml"
+  ],
+  "grammar": "codeberg.org/ficd/tree-sitter-mail@5eddbfdbec4c893182c79047499901c196332e78",
+  "grammars": [
+    "codeberg.org/ficd/tree-sitter-mail@5eddbfdbec4c893182c79047499901c196332e78"
+  ],
+  "queries_hash": "blake3:bf255d7259a9a4d064fcf9c85f7f857cec33fddcaeda46c66d2581b5c6a2c1f6",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "an RFC 5322 message: header fields and body text, where header names select metadata rather than declare symbols",
+  "tags_kinds": [],
+  "status": "maintained"
+}

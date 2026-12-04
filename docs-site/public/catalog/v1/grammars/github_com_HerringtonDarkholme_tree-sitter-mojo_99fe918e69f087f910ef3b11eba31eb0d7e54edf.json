@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/HerringtonDarkholme/tree-sitter-mojo",
+  "rev": "99fe918e69f087f910ef3b11eba31eb0d7e54edf",
+  "source_hash": "blake3:e0d03096a6edaeb348fa3ce91f6c4dc936c2fc13248079445272928f91704091",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "mojo"
+  ],
+  "status": "maintained"
+}

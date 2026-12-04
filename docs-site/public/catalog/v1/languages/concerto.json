@@ -1,0 +1,29 @@
+{
+  "name": "concerto",
+  "aliases": [],
+  "extensions": [
+    "cto"
+  ],
+  "grammar": "github.com/accordproject/concerto-tree-sitter@920ba23ea93af56b19dfc38fcddf80b3ddc62685",
+  "grammars": [
+    "github.com/accordproject/concerto-tree-sitter@920ba23ea93af56b19dfc38fcddf80b3ddc62685"
+  ],
+  "queries_hash": "blake3:12cdab98a0274800becd010b82c52951cf8f1ae5e765407cba5a4c0d81e08877",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "indents.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constant",
+    "enum",
+    "field",
+    "module",
+    "type"
+  ],
+  "status": "maintained"
+}

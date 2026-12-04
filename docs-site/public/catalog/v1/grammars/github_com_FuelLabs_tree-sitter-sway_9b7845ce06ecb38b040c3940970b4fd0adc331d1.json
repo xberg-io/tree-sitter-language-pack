@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/FuelLabs/tree-sitter-sway",
+  "rev": "9b7845ce06ecb38b040c3940970b4fd0adc331d1",
+  "source_hash": "blake3:9907666d4fad2cf830f5d3b7fc4863e4d93504f5bb2a6f8c9f7adc44fe250627",
+  "license": "Apache-2.0",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "sway"
+  ],
+  "status": "maintained"
+}

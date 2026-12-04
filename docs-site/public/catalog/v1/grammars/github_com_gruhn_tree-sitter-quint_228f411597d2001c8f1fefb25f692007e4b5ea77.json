@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/gruhn/tree-sitter-quint",
+  "rev": "228f411597d2001c8f1fefb25f692007e4b5ea77",
+  "source_hash": "blake3:d59f75b6c0e8a92f1a6eda0170156cdd6cdd24c60632ba0c9695e5919fb5819c",
+  "license": "Apache-2.0",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "quint"
+  ],
+  "status": "maintained"
+}

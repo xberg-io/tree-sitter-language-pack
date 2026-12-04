@@ -1,0 +1,28 @@
+{
+  "name": "puppet",
+  "aliases": [],
+  "extensions": [
+    "pp"
+  ],
+  "grammar": "github.com/tree-sitter-grammars/tree-sitter-puppet@15f192929b7d317f5914de2b4accd37b349182a6",
+  "grammars": [
+    "github.com/tree-sitter-grammars/tree-sitter-puppet@15f192929b7d317f5914de2b4accd37b349182a6"
+  ],
+  "queries_hash": "blake3:10ccd1f33485418feacce10186240845d4e85abc75075d97d2b412c80017c461",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "indents.scm",
+    "injections.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "function",
+    "module",
+    "type"
+  ],
+  "status": "maintained"
+}

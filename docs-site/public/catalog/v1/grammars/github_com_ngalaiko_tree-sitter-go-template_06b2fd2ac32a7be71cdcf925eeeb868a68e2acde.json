@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/ngalaiko/tree-sitter-go-template",
+  "rev": "06b2fd2ac32a7be71cdcf925eeeb868a68e2acde",
+  "source_hash": "blake3:a87af5f21ad32d47cd6d5cb9d2ff39d883426419706b51b0367d9aa24495b3ae",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "gotmpl"
+  ],
+  "status": "maintained"
+}

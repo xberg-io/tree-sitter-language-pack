@@ -1,0 +1,17 @@
+{
+  "name": "gpg",
+  "aliases": [],
+  "extensions": [],
+  "grammar": "github.com/tree-sitter-grammars/tree-sitter-gpg-config@4024eb268c59204280f8ac71ef146b8ff5e737f6",
+  "grammars": [
+    "github.com/tree-sitter-grammars/tree-sitter-gpg-config@4024eb268c59204280f8ac71ef146b8ff5e737f6"
+  ],
+  "queries_hash": "blake3:bb89c54aae0ae697dd7a9f91405df88e92c78f94e3d644df036b2286ffbbbb9b",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "gpg.conf option lines (keyword plus value); no named blocks or definitions",
+  "tags_kinds": [],
+  "status": "maintained"
+}

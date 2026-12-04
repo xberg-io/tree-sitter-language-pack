@@ -1,0 +1,29 @@
+{
+  "name": "clojure",
+  "aliases": [],
+  "extensions": [
+    "clj",
+    "cljs",
+    "cljc"
+  ],
+  "grammar": "github.com/sogaiu/tree-sitter-clojure@56a4c9de7940d18bad086cce0815544e0ac2b7f6",
+  "grammars": [
+    "github.com/sogaiu/tree-sitter-clojure@56a4c9de7940d18bad086cce0815544e0ac2b7f6"
+  ],
+  "queries_hash": "blake3:ad258cd16b58a34caafbc0a19ee9c4ed8645a8b204b7f815ace15eb11227738d",
+  "query_kinds": [
+    "highlights.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "function",
+    "interface",
+    "macro",
+    "method",
+    "module",
+    "variable"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,14 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/cathaysia/tree-sitter-asciidoc",
+  "rev": "882e43173427b831cd0d98ab3525501bed6ea214",
+  "directory": "tree-sitter-asciidoc",
+  "source_hash": "blake3:987fcceb408c8346d4a19ea9cca3d1c22faedaf386b16a724f45d7304b7facab",
+  "license": "Apache-2.0",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "asciidoc"
+  ],
+  "status": "maintained"
+}

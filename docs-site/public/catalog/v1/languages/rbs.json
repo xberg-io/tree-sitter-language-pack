@@ -1,0 +1,31 @@
+{
+  "name": "rbs",
+  "aliases": [],
+  "extensions": [
+    "rbs"
+  ],
+  "grammar": "github.com/joker1007/tree-sitter-rbs@ff2d91789c0edec421b5c51bad79f59a2abfa81e",
+  "grammars": [
+    "github.com/joker1007/tree-sitter-rbs@ff2d91789c0edec421b5c51bad79f59a2abfa81e"
+  ],
+  "queries_hash": "blake3:394eb012db9d7294b203457f5858249e17848c2cdbb8a11abbb225b3eea52fca",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "indents.scm",
+    "injections.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constant",
+    "field",
+    "interface",
+    "method",
+    "module",
+    "type",
+    "variable"
+  ],
+  "status": "maintained"
+}

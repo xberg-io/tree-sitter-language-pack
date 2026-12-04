@@ -1,0 +1,32 @@
+{
+  "name": "sourcepawn",
+  "aliases": [],
+  "extensions": [
+    "sp",
+    "inc"
+  ],
+  "grammar": "github.com/nilshelmig/tree-sitter-sourcepawn@2ef2d389c29b952f8b23909783f7d3c7972046f5",
+  "grammars": [
+    "github.com/nilshelmig/tree-sitter-sourcepawn@2ef2d389c29b952f8b23909783f7d3c7972046f5"
+  ],
+  "queries_hash": "blake3:1a0ba7b495cde68ac29162270b3cba73ba2571809e1b4c4589ea28380d2ffb96",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constant",
+    "constructor",
+    "enum",
+    "function",
+    "macro",
+    "method",
+    "type",
+    "variable"
+  ],
+  "status": "maintained"
+}

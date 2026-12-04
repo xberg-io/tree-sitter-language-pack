@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/tree-sitter/tree-sitter-verilog",
+  "rev": "227d277b6a1a5e2bf818d6206935722a7503de08",
+  "source_hash": "blake3:4a04634e09f0e197d48c0c16e3154ba4fc31d679611aedfd439ea69fa0328cd0",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "verilog"
+  ],
+  "status": "maintained"
+}

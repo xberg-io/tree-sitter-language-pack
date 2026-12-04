@@ -1,0 +1,29 @@
+{
+  "name": "apex",
+  "aliases": [],
+  "extensions": [
+    "trigger"
+  ],
+  "grammar": "github.com/aheber/tree-sitter-sfapex/apex@06b8d2dc9258066df4139592c876bf5c37ce9fe5",
+  "grammars": [
+    "github.com/aheber/tree-sitter-sfapex/apex@06b8d2dc9258066df4139592c876bf5c37ce9fe5"
+  ],
+  "queries_hash": "blake3:73ec10b8c9f62997516b2bbebd1f0c6d7ba1a5a5c4e67aff2f8ea39195c1839b",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constant",
+    "constructor",
+    "enum",
+    "field",
+    "interface",
+    "method"
+  ],
+  "status": "maintained"
+}

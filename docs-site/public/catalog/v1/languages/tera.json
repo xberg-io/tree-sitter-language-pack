@@ -1,0 +1,25 @@
+{
+  "name": "tera",
+  "aliases": [],
+  "extensions": [
+    "tera"
+  ],
+  "grammar": "github.com/uncenter/tree-sitter-tera@5fff1363a3e474765ee8dfd546630c2a8a7c6cc4",
+  "grammars": [
+    "github.com/uncenter/tree-sitter-tera@5fff1363a3e474765ee8dfd546630c2a8a7c6cc4"
+  ],
+  "queries_hash": "blake3:128c7447ffab18552f2813e48dd0e47e70ad4f4ff9d8ab3db0df5b4e7c84ae74",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "macro",
+    "section",
+    "variable"
+  ],
+  "status": "maintained"
+}

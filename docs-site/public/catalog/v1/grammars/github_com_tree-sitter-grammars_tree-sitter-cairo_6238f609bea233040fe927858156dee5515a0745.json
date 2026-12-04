@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/tree-sitter-grammars/tree-sitter-cairo",
+  "rev": "6238f609bea233040fe927858156dee5515a0745",
+  "source_hash": "blake3:f929a64333eff17beb8a3c2e5094163317bb9c056d7acb24841f4b26dc0f2eea",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "cairo"
+  ],
+  "status": "maintained"
+}

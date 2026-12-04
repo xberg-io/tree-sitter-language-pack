@@ -1,0 +1,29 @@
+{
+  "name": "haskell",
+  "aliases": [],
+  "extensions": [
+    "hs"
+  ],
+  "grammar": "github.com/tree-sitter/tree-sitter-haskell@97288e585b0bd44199720280d067fa35bacd81ff",
+  "grammars": [
+    "github.com/tree-sitter/tree-sitter-haskell@97288e585b0bd44199720280d067fa35bacd81ff"
+  ],
+  "queries_hash": "blake3:5de48d5c1ab494e7f361dc0696b4da2c855141e90c6824b1d9ab79b3c703a3b4",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "constructor",
+    "field",
+    "function",
+    "interface",
+    "method",
+    "module",
+    "type"
+  ],
+  "status": "maintained"
+}

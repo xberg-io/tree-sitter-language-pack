@@ -1,0 +1,32 @@
+{
+  "name": "rust",
+  "aliases": [],
+  "extensions": [
+    "rs"
+  ],
+  "grammar": "github.com/grammar-orchard/tree-sitter-rust-orchard@7d8120b8fd67c88f7fe0a3d45acf70f3d8080a53",
+  "grammars": [
+    "github.com/grammar-orchard/tree-sitter-rust-orchard@7d8120b8fd67c88f7fe0a3d45acf70f3d8080a53"
+  ],
+  "queries_hash": "blake3:3c85aaeee3f8a7af242055e9b0ebc9c55a76e9a6baa8c1f8346163924e2c2886",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constant",
+    "enum",
+    "field",
+    "function",
+    "interface",
+    "macro",
+    "method",
+    "module",
+    "type",
+    "variable"
+  ],
+  "status": "maintained"
+}

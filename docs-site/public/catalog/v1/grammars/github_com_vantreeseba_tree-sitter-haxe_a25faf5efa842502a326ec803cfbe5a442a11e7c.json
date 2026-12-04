@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/vantreeseba/tree-sitter-haxe",
+  "rev": "a25faf5efa842502a326ec803cfbe5a442a11e7c",
+  "source_hash": "blake3:e0309b6561ef152dbfccf1f46e3265890a2741123782da0337684fbc25b6e128",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "haxe"
+  ],
+  "status": "maintained"
+}

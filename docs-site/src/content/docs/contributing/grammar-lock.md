@@ -52,6 +52,13 @@ generated `src/tree_sitter/*.h` runtime headers because they participate in comp
 Both values are tagged `blake3:<64 hex>`. They do not change with the pack version or the
 tree-sitter runtime version.
 
+## Maintenance status
+
+`sources/grammar_status.json` records one status for every language: `maintained`,
+`archived`, `pinned-only`, or `replaced-by` with a `replaced_by` language. The catalog
+requires an entry for every manifest language; a missing entry is an error, not a default.
+A grammar shared by several languages must have the same status on each.
+
 ## Patches
 
 Every patch under `patches/<language>/` must begin with the pin it was authored against:

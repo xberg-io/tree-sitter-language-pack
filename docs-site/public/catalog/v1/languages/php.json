@@ -1,0 +1,30 @@
+{
+  "name": "php",
+  "aliases": [],
+  "extensions": [
+    "php"
+  ],
+  "grammar": "github.com/tree-sitter/tree-sitter-php/php@c1e13490bd656b8869cd47e6f74997ed46750a08",
+  "grammars": [
+    "github.com/tree-sitter/tree-sitter-php/php@c1e13490bd656b8869cd47e6f74997ed46750a08"
+  ],
+  "queries_hash": "blake3:9b8ea8e470df12e374677dd05f450a70fee74dc697e9082ba64cc822a2d48905",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constant",
+    "constructor",
+    "enum",
+    "field",
+    "function",
+    "interface",
+    "method",
+    "module"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/TravonteD/tree-sitter-fennel",
+  "rev": "36eb796a84b4f57bdf159d0a99267260d4960c89",
+  "source_hash": "blake3:22a1f397ed51bb7892a9f034ac9bed4f4e6fa527615b82b6d04f729db07640f1",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "fennel"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,29 @@
+{
+  "name": "pkl",
+  "aliases": [],
+  "extensions": [
+    "pkl"
+  ],
+  "grammar": "github.com/apple/tree-sitter-pkl@438dc0ddd3785ffa4d173a91fa956e193957d022",
+  "grammars": [
+    "github.com/apple/tree-sitter-pkl@438dc0ddd3785ffa4d173a91fa956e193957d022"
+  ],
+  "queries_hash": "blake3:e2eea5ef63fae624bbf60e6b3009c3fd00294a58fce15f8653ef8839ac4d7df0",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "field",
+    "function",
+    "method",
+    "module",
+    "type",
+    "variable"
+  ],
+  "status": "maintained"
+}

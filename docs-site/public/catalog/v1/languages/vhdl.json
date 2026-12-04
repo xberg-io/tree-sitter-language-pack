@@ -1,0 +1,28 @@
+{
+  "name": "vhdl",
+  "aliases": [],
+  "extensions": [
+    "vhdl",
+    "vhd"
+  ],
+  "grammar": "github.com/alemuller/tree-sitter-vhdl@a3b2d84990527c7f8f4ae219c332c00c33d2d8e5",
+  "grammars": [
+    "github.com/alemuller/tree-sitter-vhdl@a3b2d84990527c7f8f4ae219c332c00c33d2d8e5"
+  ],
+  "queries_hash": "blake3:b1816f11333edb5f5a68327346e2b548cf56b784cdbb9da611430b6a19d4f355",
+  "query_kinds": [
+    "highlights.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constant",
+    "function",
+    "interface",
+    "module",
+    "type",
+    "variable"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/antosha417/tree-sitter-hocon",
+  "rev": "c390f10519ae69fdb03b3e5764f5592fb6924bcc",
+  "source_hash": "blake3:3b972936d0679251cbfe5473392bedfa77edbebe2dec1cbd38fc87e0530efca5",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "hocon"
+  ],
+  "status": "maintained"
+}

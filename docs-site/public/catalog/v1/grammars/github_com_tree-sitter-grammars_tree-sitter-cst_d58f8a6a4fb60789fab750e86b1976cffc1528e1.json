@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/tree-sitter-grammars/tree-sitter-cst",
+  "rev": "d58f8a6a4fb60789fab750e86b1976cffc1528e1",
+  "source_hash": "blake3:0a01d8f976500fc6ef23f84a497a043ae3a5c488579e05a58b1b2d0939438863",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "cst"
+  ],
+  "status": "maintained"
+}

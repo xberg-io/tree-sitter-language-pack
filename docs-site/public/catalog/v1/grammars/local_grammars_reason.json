@@ -1,0 +1,12 @@
+{
+  "kind": "local",
+  "local": "grammars/reason",
+  "source_hash": "blake3:a72077087f619eb81e5b2a4ac6e2cd0e5b8e682d10f7cead66bc144c7fce3099",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "reason"
+  ],
+  "status": "maintained"
+}

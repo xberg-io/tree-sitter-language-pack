@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/krn-robin/tree-sitter-magik",
+  "rev": "ed72470ac75542bf4b6e6ba683a3f4489d75c647",
+  "source_hash": "blake3:87c19f6d3059a1d5ef653ade329a4a1e4f539a5d79e1a0442b3b0999ff615d3b",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "magik"
+  ],
+  "status": "maintained"
+}

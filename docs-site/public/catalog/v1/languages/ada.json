@@ -1,0 +1,32 @@
+{
+  "name": "ada",
+  "aliases": [],
+  "extensions": [
+    "ada",
+    "adb",
+    "ads"
+  ],
+  "grammar": "github.com/briot/tree-sitter-ada@b1d2035a83c43c0c66bf249ef8188ddfd12b9ca0",
+  "grammars": [
+    "github.com/briot/tree-sitter-ada@b1d2035a83c43c0c66bf249ef8188ddfd12b9ca0"
+  ],
+  "queries_hash": "blake3:5257ef479e124f1d162db518eaff97f2fc3524b70d18ced334d679d2518d4062",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constant",
+    "enum",
+    "function",
+    "interface",
+    "module",
+    "type",
+    "variable"
+  ],
+  "status": "maintained"
+}

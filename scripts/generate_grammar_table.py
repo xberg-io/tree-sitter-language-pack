@@ -1,7 +1,12 @@
 #!/usr/bin/env python3
-"""Generate a markdown table of all supported grammars from language_definitions.json.
+"""Generate the supported-language, query-bundle and tags coverage pages.
 
-Two modes are supported:
+The generated catalog at ``docs-site/public/catalog/v1/catalog.json`` is the
+source of truth for extensions, repository links, ABI and bundled query kinds.
+A checkout without a catalog falls back to ``language_definitions.json`` plus
+``parsers/`` so the script still runs before the catalog is generated.
+
+Three modes are supported:
 
 - ``languages`` (default): a ``Language | Extensions | Repository`` table written
   to ``docs-site/src/content/docs/languages.md``.
@@ -201,7 +206,11 @@ def _extensions_cell(extensions: list[str]) -> str:
     return ", ".join(f"`.{ext}`" for ext in extensions)
 
 
-def generate_table(project_root: Path, definitions: dict[str, dict[str, object]]) -> str:
+def generate_table(
+    project_root: Path,
+    definitions: dict[str, dict[str, object]],
+    catalog: dict[str, object] | None = None,
+) -> str:
     """Build the full markdown document content.
 
     Args:
@@ -236,12 +245,12 @@ def generate_table(project_root: Path, definitions: dict[str, dict[str, object]]
         ((lid, _display_name(lid)) for lid in definitions),
         key=lambda x: x[1].lower(),
     ):
-        entry = definitions[lang_id]
+        entry = catalog_entry(catalog, definitions, lang_id)
         raw_extensions = entry.get("extensions", [])
         extensions: list[str] = raw_extensions if isinstance(raw_extensions, list) else []
         ext_cell = _extensions_cell(extensions)
         repo_cell = _source_cell(entry)
-        abi = _grammar_abi(project_root, lang_id)
+        abi = int(entry["_abi"]) if catalog is not None else _grammar_abi(project_root, lang_id)
         if abi != DEFAULT_TARGET_ABI:
             abi_exceptions.append((name, abi))
         lines.append(f"| {name} | {ext_cell} | {repo_cell} | {abi} |")
@@ -259,34 +268,43 @@ def _abi_compatibility_section(abi_exceptions: list[tuple[str, int]]) -> list[st
             differs from DEFAULT_TARGET_ABI.
 
     Returns:
-        Markdown lines describing ABI compatibility and, if any, the list of
-        grammars that ship at a higher ABI.
+        Markdown lines describing ABI compatibility and, if any, the grammars
+        that ship below or above the default.
     """
     lines = [
         "## ABI Compatibility",
         "",
         (
-            f"The pack ships parsers at tree-sitter ABI {DEFAULT_TARGET_ABI}. These load on any "
-            "consumer tree-sitter runtime from 0.21 through 0.26, so `get_language` passthrough "
-            "works with a bring-your-own-runtime setup across that range."
+            f"The pack defaults to tree-sitter ABI {DEFAULT_TARGET_ABI}. A grammar can ship at a "
+            "different ABI when its vendored parser targets one; the catalog records the value."
         ),
         "",
     ]
 
-    if not abi_exceptions:
-        return lines
+    lower = [(name, abi) for name, abi in abi_exceptions if abi < DEFAULT_TARGET_ABI]
+    higher = [(name, abi) for name, abi in abi_exceptions if abi > DEFAULT_TARGET_ABI]
 
-    lines.extend(
-        [
-            (
-                "The following grammars ship at a higher ABI because their committed `parser.c` "
-                "is too large to regenerate. They require tree-sitter >=0.25:"
-            ),
-            "",
-        ]
-    )
-    lines.extend(f"- {name} (ABI {abi})" for name, abi in sorted(abi_exceptions, key=lambda item: item[0].lower()))
-    lines.append("")
+    if lower:
+        lines.extend(
+            [
+                f"The following grammars ship at a lower ABI than the default ({DEFAULT_TARGET_ABI}):",
+                "",
+            ]
+        )
+        lines.extend(f"- {name} (ABI {abi})" for name, abi in sorted(lower, key=lambda item: item[0].lower()))
+        lines.append("")
+    if higher:
+        lines.extend(
+            [
+                (
+                    f"The following grammars ship at a higher ABI than the default ({DEFAULT_TARGET_ABI}) "
+                    "and require a matching tree-sitter runtime:"
+                ),
+                "",
+            ]
+        )
+        lines.extend(f"- {name} (ABI {abi})" for name, abi in sorted(higher, key=lambda item: item[0].lower()))
+        lines.append("")
     return lines
 
 
@@ -409,7 +427,11 @@ def _bundled_query_types(project_root: Path, lang_id: str) -> set[str]:
     }
 
 
-def generate_query_table(project_root: Path, definitions: dict[str, dict[str, object]]) -> str:
+def generate_query_table(
+    project_root: Path,
+    definitions: dict[str, dict[str, object]],
+    catalog: dict[str, object] | None = None,
+) -> str:
     """Build the per-grammar query-bundle markdown partial.
 
     Args:
@@ -441,11 +463,15 @@ def generate_query_table(project_root: Path, definitions: dict[str, dict[str, ob
         ((lid, _display_name(lid)) for lid in definitions),
         key=lambda item: item[1].lower(),
     ):
-        entry = definitions[lang_id]
+        entry = catalog_entry(catalog, definitions, lang_id)
         repo_cell = _source_cell(entry)
-        abi_cell = str(_grammar_abi(project_root, lang_id))
+        abi_cell = str(int(entry["_abi"])) if catalog is not None else str(_grammar_abi(project_root, lang_id))
 
-        bundled = _bundled_query_types(project_root, lang_id)
+        if catalog is not None:
+            raw_kinds = entry.get("query_kinds", [])
+            bundled = {str(kind).removesuffix(".scm") for kind in raw_kinds} if isinstance(raw_kinds, list) else set()
+        else:
+            bundled = _bundled_query_types(project_root, lang_id)
         query_cells = [_PRESENT if query_type in bundled else _ABSENT for query_type in QUERY_TYPES]
         status = _tags_status(coverage, lang_id, "tags" in bundled)
         if status == _STATUS_NOT_APPLICABLE:
@@ -571,7 +597,11 @@ Each language has one status:
 """
 
 
-def generate_tags_page(project_root: Path, definitions: dict[str, dict[str, object]]) -> str:
+def generate_tags_page(
+    project_root: Path,
+    definitions: dict[str, dict[str, object]],
+    catalog: dict[str, object] | None = None,
+) -> str:
     """Build the tags coverage docs page.
 
     Args:
@@ -582,21 +612,41 @@ def generate_tags_page(project_root: Path, definitions: dict[str, dict[str, obje
         Complete markdown page: frontmatter, explanation, status counts and one row per
         language.
     """
-    coverage = load_tags_coverage(project_root)
+    coverage = load_tags_coverage(project_root) if catalog is None else None
     rows: list[str] = []
     counts: dict[str, int] = dict.fromkeys((_STATUS_TAGS, _STATUS_NOT_APPLICABLE, _STATUS_BLOCKED, _STATUS_MISSING), 0)
+    status_names = {
+        "tags": _STATUS_TAGS,
+        "not-applicable": _STATUS_NOT_APPLICABLE,
+        "grammar-blocked": _STATUS_BLOCKED,
+        "missing": _STATUS_MISSING,
+    }
     for lang_id, name in sorted(((lid, _display_name(lid)) for lid in definitions), key=lambda x: x[1].lower()):
-        query_path = _tags_query_path(project_root, lang_id)
-        status = _tags_status(coverage, lang_id, query_path is not None)
-        counts[status] += 1
-        if status == _STATUS_TAGS and query_path is not None:
-            detail = _tags_kinds(query_path)
-        elif status == _STATUS_NOT_APPLICABLE:
-            detail = coverage.not_applicable[lang_id]
-        elif status == _STATUS_BLOCKED:
-            detail = coverage.grammar_blocked[lang_id]
+        if catalog is not None:
+            entry = catalog_entry(catalog, definitions, lang_id)
+            status = status_names.get(str(entry.get("tags_status")), _STATUS_MISSING)
+            counts[status] += 1
+            if status == _STATUS_TAGS:
+                raw_kinds = entry.get("tags_kinds", [])
+                detail = (
+                    ", ".join(str(kind) for kind in raw_kinds) if isinstance(raw_kinds, list) and raw_kinds else "—"
+                )
+            elif status in (_STATUS_NOT_APPLICABLE, _STATUS_BLOCKED):
+                detail = str(entry.get("tags_reason") or "—")
+            else:
+                detail = "no tags.scm and no entry in sources/tags_coverage.json"
         else:
-            detail = "no tags.scm and no entry in sources/tags_coverage.json"
+            query_path = _tags_query_path(project_root, lang_id)
+            status = _tags_status(coverage, lang_id, query_path is not None)
+            counts[status] += 1
+            if status == _STATUS_TAGS and query_path is not None:
+                detail = _tags_kinds(query_path)
+            elif status == _STATUS_NOT_APPLICABLE:
+                detail = coverage.not_applicable[lang_id]
+            elif status == _STATUS_BLOCKED:
+                detail = coverage.grammar_blocked[lang_id]
+            else:
+                detail = "no tags.scm and no entry in sources/tags_coverage.json"
         rows.append(f"| {name} (`{lang_id}`) | {status} | {_table_cell(detail)} |")
 
     summary = ", ".join(f"{status.lower()}: **{count}**" for status, count in counts.items())
@@ -648,6 +698,56 @@ def load_definitions(project_root: Path) -> dict[str, dict[str, object]]:
     return data
 
 
+def load_catalog(project_root: Path) -> dict[str, object] | None:
+    """Load the published catalog, when it is present.
+
+    The catalog is the generated projection of the manifest, lock and status
+    file. Returning ``None`` keeps the old definitions/parsers path working in a
+    checkout that has not generated the catalog yet.
+    """
+    path = project_root / "docs-site" / "public" / "catalog" / "v1" / "catalog.json"
+    if not path.exists():
+        return None
+    with path.open(encoding="utf-8") as handle:
+        data = json.load(handle)
+    if (
+        not isinstance(data, dict)
+        or not isinstance(data.get("languages"), dict)
+        or not isinstance(data.get("grammars"), dict)
+    ):
+        raise ValueError(f"{path} is not a catalog document")
+    return data
+
+
+def catalog_entry(
+    catalog: dict[str, object] | None,
+    definitions: dict[str, dict[str, object]],
+    lang_id: str,
+) -> dict[str, object]:
+    """Return a definitions-shaped entry backed by the catalog when available."""
+    if catalog is None:
+        return definitions[lang_id]
+    languages = catalog["languages"]
+    grammars = catalog["grammars"]
+    if not isinstance(languages, dict) or not isinstance(grammars, dict):
+        raise ValueError("catalog languages and grammars must be objects")
+    language = languages[lang_id]
+    if not isinstance(language, dict):
+        raise ValueError(f"catalog language {lang_id} is not an object")
+    grammar_id = language.get("grammar")
+    grammar = grammars.get(grammar_id) if isinstance(grammar_id, str) else None
+    if not isinstance(grammar, dict):
+        raise ValueError(f"catalog grammar {grammar_id!r} for {lang_id} is missing")
+    return {
+        **language,
+        "repo": grammar.get("repo"),
+        "directory": grammar.get("directory"),
+        "local": grammar.get("local"),
+        "rev": grammar.get("rev"),
+        "_abi": grammar.get("abi"),
+    }
+
+
 def parse_args() -> argparse.Namespace:
     """Parse command-line arguments.
 
@@ -655,7 +755,7 @@ def parse_args() -> argparse.Namespace:
         Parsed argument namespace.
     """
     parser = argparse.ArgumentParser(
-        description="Generate supported languages documentation from language_definitions.json",
+        description="Generate the supported-language, query-bundle and tags coverage pages from the catalog",
         formatter_class=argparse.RawDescriptionHelpFormatter,
         epilog="""
 Examples:
@@ -728,15 +828,17 @@ def main() -> int:
     docs_dir = project_root / "docs-site" / "src" / "content" / "docs"
     try:
         definitions = load_definitions(project_root)
-        verify_parsers_present(project_root, definitions)
+        catalog = load_catalog(project_root)
+        if catalog is None:
+            verify_parsers_present(project_root, definitions)
         if args.mode == "queries":
-            content = generate_query_table(project_root, definitions)
+            content = generate_query_table(project_root, definitions, catalog)
             default_output = project_root / "templates" / "readme" / "partials" / "grammar_table.md"
         elif args.mode == "tags":
-            content = generate_tags_page(project_root, definitions)
+            content = generate_tags_page(project_root, definitions, catalog)
             default_output = docs_dir / "tags-coverage.md"
         else:
-            content = generate_table(project_root, definitions)
+            content = generate_table(project_root, definitions, catalog)
             default_output = docs_dir / "languages.md"
     except (FileNotFoundError, ValueError) as exc:
         print(f"Error: {exc}", file=sys.stderr)

@@ -1,0 +1,21 @@
+{
+  "name": "html",
+  "aliases": [],
+  "extensions": [
+    "html",
+    "htm"
+  ],
+  "grammar": "github.com/tree-sitter/tree-sitter-html@73a3947324f6efddf9e17c0ea58d454843590cc0",
+  "grammars": [
+    "github.com/tree-sitter/tree-sitter-html@73a3947324f6efddf9e17c0ea58d454843590cc0"
+  ],
+  "queries_hash": "blake3:6a163a042842976142ea2e16d039e3fa145cf0aa0d4300a952009933e4217cd4",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "document markup; ids are anchors and headings are ordinary elements with mixed inline content, while script and style blocks are injected languages tagged by their own grammars",
+  "tags_kinds": [],
+  "status": "maintained"
+}

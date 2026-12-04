@@ -1,0 +1,14 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/tree-sitter-grammars/tree-sitter-xml",
+  "rev": "5000ae8f22d11fbe93939b05c1e37cf21117162d",
+  "directory": "xml",
+  "source_hash": "blake3:a47a54d7c75d5039bf0f037806e7e55def53b71755777f908b0dcf8cb84c9025",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "xml"
+  ],
+  "status": "maintained"
+}

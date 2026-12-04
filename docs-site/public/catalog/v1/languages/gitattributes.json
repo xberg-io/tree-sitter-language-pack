@@ -1,0 +1,21 @@
+{
+  "name": "gitattributes",
+  "aliases": [],
+  "extensions": [
+    "gitattributes"
+  ],
+  "grammar": "github.com/ObserverOfTime/tree-sitter-gitattributes@8aa2846322d8d4f0711156418a51edcb149ff66a",
+  "grammars": [
+    "github.com/ObserverOfTime/tree-sitter-gitattributes@8aa2846322d8d4f0711156418a51edcb149ff66a"
+  ],
+  "queries_hash": "blake3:33cbf981c542f49fc3231ad108e7a77d3841a96fa9fe7f2e7f665707261667b4",
+  "query_kinds": [
+    "highlights.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "macro"
+  ],
+  "status": "maintained"
+}

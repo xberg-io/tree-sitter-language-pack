@@ -1,0 +1,18 @@
+{
+  "name": "gitcommit",
+  "aliases": [],
+  "extensions": [],
+  "grammar": "github.com/gbprod/tree-sitter-gitcommit@55a265cf763ec15d6e2d96bb206e3f5e30d82bae",
+  "grammars": [
+    "github.com/gbprod/tree-sitter-gitcommit@55a265cf763ec15d6e2d96bb206e3f5e30d82bae"
+  ],
+  "queries_hash": "blake3:2cf1134b0605cee2641c32083b62732d56fce2781963b48d1e1f1260f06b142e",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "commit message text plus git's generated status comments; no declarations",
+  "tags_kinds": [],
+  "status": "maintained"
+}

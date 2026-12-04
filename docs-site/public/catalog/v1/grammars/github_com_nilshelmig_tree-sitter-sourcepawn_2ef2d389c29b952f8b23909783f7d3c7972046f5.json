@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/nilshelmig/tree-sitter-sourcepawn",
+  "rev": "2ef2d389c29b952f8b23909783f7d3c7972046f5",
+  "source_hash": "blake3:5bdfca1971def646a8fbe6a2c625624fbb042ab448381c7d72fe978fc629f4cd",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "sourcepawn"
+  ],
+  "status": "maintained"
+}

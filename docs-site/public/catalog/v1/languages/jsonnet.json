@@ -1,0 +1,26 @@
+{
+  "name": "jsonnet",
+  "aliases": [],
+  "extensions": [
+    "jsonnet",
+    "libsonnet"
+  ],
+  "grammar": "github.com/sourcegraph/tree-sitter-jsonnet@ddd075f1939aed8147b7aa67f042eda3fce22790",
+  "grammars": [
+    "github.com/sourcegraph/tree-sitter-jsonnet@ddd075f1939aed8147b7aa67f042eda3fce22790"
+  ],
+  "queries_hash": "blake3:6ad6c436eb99f4cc0a190fc953ec5d0ef7c379505af974e3529419e4b4f96f89",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "function",
+    "method",
+    "variable"
+  ],
+  "status": "maintained"
+}

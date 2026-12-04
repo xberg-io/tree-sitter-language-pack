@@ -1,0 +1,12 @@
+{
+  "kind": "local",
+  "local": "grammars/plantuml",
+  "source_hash": "blake3:d6dc725b78c48958c05a6a24204b88a5f0726e76429166084d344973402d0093",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "plantuml"
+  ],
+  "status": "maintained"
+}

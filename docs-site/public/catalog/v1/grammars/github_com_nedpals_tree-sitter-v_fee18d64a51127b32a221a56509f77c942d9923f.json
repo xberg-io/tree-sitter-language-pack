@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/nedpals/tree-sitter-v",
+  "rev": "fee18d64a51127b32a221a56509f77c942d9923f",
+  "source_hash": "blake3:3f42ff7844dad9d5c04039dd27e80b7efee531faecadc701a247be8264091bf0",
+  "license": "MIT",
+  "abi": 13,
+  "patches": [],
+  "languages": [
+    "v"
+  ],
+  "status": "maintained"
+}

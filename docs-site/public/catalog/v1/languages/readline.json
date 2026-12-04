@@ -1,0 +1,19 @@
+{
+  "name": "readline",
+  "aliases": [],
+  "extensions": [],
+  "grammar": "github.com/tree-sitter-grammars/tree-sitter-readline@6b744c527aebd12e46a5ecb3aebdb8d621a8e83e",
+  "grammars": [
+    "github.com/tree-sitter-grammars/tree-sitter-readline@6b744c527aebd12e46a5ecb3aebdb8d621a8e83e"
+  ],
+  "queries_hash": "blake3:c249c44f19e56151e98acf0a04053377480bc2bd544eb6bfd25d533c8f2943ef",
+  "query_kinds": [
+    "highlights.scm",
+    "indents.scm",
+    "injections.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "inputrc key bindings and set-variable lines; no named blocks or definitions",
+  "tags_kinds": [],
+  "status": "maintained"
+}

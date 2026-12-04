@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/heshanpadmasiri/tree-sitter-ballerina",
+  "rev": "771a918fd214cd8759a715f4b2db032414022fc5",
+  "source_hash": "blake3:b486520564c75a0f088c452bf36d9755dddc9bbdf50365d35904cf9eef0f15da",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "ballerina"
+  ],
+  "status": "maintained"
+}

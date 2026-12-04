@@ -1,0 +1,26 @@
+{
+  "name": "bash",
+  "aliases": [
+    "shell"
+  ],
+  "extensions": [
+    "sh",
+    "bash"
+  ],
+  "grammar": "github.com/TheAuditorTool/tree-sitter-bash@05144cb2adad0c232ff4e525c5084d17a693e9fb",
+  "grammars": [
+    "github.com/TheAuditorTool/tree-sitter-bash@05144cb2adad0c232ff4e525c5084d17a693e9fb"
+  ],
+  "queries_hash": "blake3:12627cda537a2fcf51aac2c31923655727eb790aa723525835dbccec3889bf8c",
+  "query_kinds": [
+    "highlights.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "constant",
+    "function",
+    "variable"
+  ],
+  "status": "maintained"
+}

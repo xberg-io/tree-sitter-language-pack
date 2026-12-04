@@ -1,0 +1,26 @@
+{
+  "name": "openscad",
+  "aliases": [],
+  "extensions": [
+    "scad"
+  ],
+  "grammar": "github.com/bollian/tree-sitter-openscad@bb1e12023e59489c0892af0c0c9a5b323af69df6",
+  "grammars": [
+    "github.com/bollian/tree-sitter-openscad@bb1e12023e59489c0892af0c0c9a5b323af69df6"
+  ],
+  "queries_hash": "blake3:6e5e34a56de468c70c1c4fd1630d3ac33c3d24d4df23c6980eb40b57f8970429",
+  "query_kinds": [
+    "highlights.scm",
+    "indents.scm",
+    "injections.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "function",
+    "module",
+    "variable"
+  ],
+  "status": "maintained"
+}

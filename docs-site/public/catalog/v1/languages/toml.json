@@ -1,0 +1,21 @@
+{
+  "name": "toml",
+  "aliases": [],
+  "extensions": [
+    "toml"
+  ],
+  "grammar": "github.com/tree-sitter-grammars/tree-sitter-toml@64b56832c2cffe41758f28e05c756a3a98d16f41",
+  "grammars": [
+    "github.com/tree-sitter-grammars/tree-sitter-toml@64b56832c2cffe41758f28e05c756a3a98d16f41"
+  ],
+  "queries_hash": "blake3:b4e80f2580d912a234d9af44c43762d6434f59de26fbd9e29a1246da2ab58864",
+  "query_kinds": [
+    "highlights.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "module"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "ziggy_schema",
+  "aliases": [],
+  "extensions": [],
+  "grammar": "github.com/kristoff-it/ziggy/tree-sitter-ziggy-schema@7fc62a537ba3e3a84287025b5b794e0cfaadef2f",
+  "grammars": [
+    "github.com/kristoff-it/ziggy/tree-sitter-ziggy-schema@7fc62a537ba3e3a84287025b5b794e0cfaadef2f"
+  ],
+  "queries_hash": "blake3:54862ede90dabe5e0a995f97fb0c6c42cb3abe8133786345b066c666668f6d67",
+  "query_kinds": [
+    "highlights.scm",
+    "indents.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constant",
+    "field",
+    "type"
+  ],
+  "status": "maintained"
+}

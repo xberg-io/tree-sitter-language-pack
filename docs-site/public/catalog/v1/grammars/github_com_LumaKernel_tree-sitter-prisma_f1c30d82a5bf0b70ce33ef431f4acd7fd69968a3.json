@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/LumaKernel/tree-sitter-prisma",
+  "rev": "f1c30d82a5bf0b70ce33ef431f4acd7fd69968a3",
+  "source_hash": "blake3:2aa6182d6122a681d7e14452dcacd7a21d783d2d6c3c98bf934fbc9e681ce19c",
+  "license": "MIT",
+  "abi": 13,
+  "patches": [],
+  "languages": [
+    "prisma"
+  ],
+  "status": "maintained"
+}

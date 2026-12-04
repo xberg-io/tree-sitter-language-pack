@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/taekwombo/tree-sitter-cypher",
+  "rev": "8f156a9ef57843a4f37650b9237de09364e5a5ff",
+  "source_hash": "blake3:f2edc3ac5da14a448a0005e797302f1c2df17ae162a10a9e3386898aad48f1fc",
+  "license": "Unlicense",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "cypher"
+  ],
+  "status": "maintained"
+}

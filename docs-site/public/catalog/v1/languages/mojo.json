@@ -1,0 +1,23 @@
+{
+  "name": "mojo",
+  "aliases": [],
+  "extensions": [
+    "mojo"
+  ],
+  "grammar": "github.com/HerringtonDarkholme/tree-sitter-mojo@99fe918e69f087f910ef3b11eba31eb0d7e54edf",
+  "grammars": [
+    "github.com/HerringtonDarkholme/tree-sitter-mojo@99fe918e69f087f910ef3b11eba31eb0d7e54edf"
+  ],
+  "queries_hash": "blake3:8e604f366846af3cdc9c37e616667f1357e8261821cbe4edd03d080cc6eff494",
+  "query_kinds": [
+    "highlights.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "function",
+    "method"
+  ],
+  "status": "maintained"
+}

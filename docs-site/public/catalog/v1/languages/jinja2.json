@@ -1,0 +1,18 @@
+{
+  "name": "jinja2",
+  "aliases": [],
+  "extensions": [
+    "j2",
+    "jinja2"
+  ],
+  "grammar": "github.com/Goldziher/tree-sitter-jinja2@a4f8f18f3d58a0b7cfdcbd8b0a1845c9a85c640d",
+  "grammars": [
+    "github.com/Goldziher/tree-sitter-jinja2@a4f8f18f3d58a0b7cfdcbd8b0a1845c9a85c640d"
+  ],
+  "queries_hash": "blake3:af1349b9f5f9a1a6a0404dea36dcc9499bcb25c9adc112b7cc9a93cae41f3262",
+  "query_kinds": [],
+  "tags_status": "grammar-blocked",
+  "tags_reason": "the grammar parses every {% %} statement as one opaque token, with no macro, block, set or import nodes, so macro and block names cannot be captured",
+  "tags_kinds": [],
+  "status": "maintained"
+}

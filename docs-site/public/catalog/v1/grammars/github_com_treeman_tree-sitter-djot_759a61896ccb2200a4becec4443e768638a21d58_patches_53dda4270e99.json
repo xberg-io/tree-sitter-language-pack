@@ -1,0 +1,19 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/treeman/tree-sitter-djot",
+  "rev": "759a61896ccb2200a4becec4443e768638a21d58",
+  "source_hash": "blake3:521b4a04ad15a2c090fd87d6f89f52d0f18c698c14f6cbf843f10bfc0a769537",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [
+    {
+      "path": "patches/djot/serialize-buffer-overflow.patch",
+      "blake3": "blake3:a9d51cf9a9dbcf6a3bba69275512eb300142e2547bc3c2bea15175286601b8c7",
+      "base_rev": "759a61896ccb2200a4becec4443e768638a21d58"
+    }
+  ],
+  "languages": [
+    "djot"
+  ],
+  "status": "maintained"
+}

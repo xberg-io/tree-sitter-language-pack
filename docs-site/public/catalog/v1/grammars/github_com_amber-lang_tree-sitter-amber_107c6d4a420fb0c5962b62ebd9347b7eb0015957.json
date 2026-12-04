@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/amber-lang/tree-sitter-amber",
+  "rev": "107c6d4a420fb0c5962b62ebd9347b7eb0015957",
+  "source_hash": "blake3:79be508d4e3c82ab200c2a734a3329fb1b6885713ff20369b070237e9f9d1e29",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "amber"
+  ],
+  "status": "maintained"
+}

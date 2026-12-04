@@ -1,0 +1,31 @@
+{
+  "name": "hare",
+  "aliases": [],
+  "extensions": [
+    "hare"
+  ],
+  "grammar": "github.com/tree-sitter-grammars/tree-sitter-hare@eed7ddf6a66b596906aa8ca3d40521b8278adc6f",
+  "grammars": [
+    "github.com/tree-sitter-grammars/tree-sitter-hare@eed7ddf6a66b596906aa8ca3d40521b8278adc6f"
+  ],
+  "queries_hash": "blake3:4b3bc5bc74ae8879a2c78e372808183c2b41d30664f01971a62f95402b8929e4",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "indents.scm",
+    "injections.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constant",
+    "enum",
+    "field",
+    "function",
+    "type",
+    "variable"
+  ],
+  "status": "maintained"
+}

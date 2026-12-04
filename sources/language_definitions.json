@@ -90,6 +90,7 @@
   },
   "bash": {
     "abi_version": 14,
+    "aliases": ["shell"],
     "branch": "master",
     "extensions": ["sh", "bash"],
     "generate": true,
@@ -271,6 +272,7 @@
     "rev": "66272d2b6c73fb61157541b69dd0a7ce7b42a5ad"
   },
   "commonlisp": {
+    "aliases": ["lisp"],
     "ambiguous": {
       "cl": ["opencl"]
     },
@@ -670,6 +672,7 @@
     "rev": "55a265cf763ec15d6e2d96bb206e3f5e30d82bae"
   },
   "gitignore": {
+    "aliases": ["ignorefile"],
     "extensions": ["gitignore"],
     "repo": "https://github.com/shunsambongi/tree-sitter-gitignore",
     "rev": "f4685bf11ac466dd278449bcfe5fd014e94aa504"
@@ -793,6 +796,7 @@
     "rev": "cecd8ce9b18f1803d37682f33b6224978fd04d31"
   },
   "groovy": {
+    "aliases": ["gradle"],
     "branch": "master",
     "extensions": ["groovy", "gradle"],
     "generate": true,
@@ -1143,6 +1147,7 @@
     "rev": "5eddbfdbec4c893182c79047499901c196332e78"
   },
   "make": {
+    "aliases": ["makefile"],
     "extensions": ["mk", "makefile"],
     "repo": "https://github.com/alemuller/tree-sitter-make",
     "rev": "a4b9187417d6be349ee5fd4b6e77b4172c6827dd"
@@ -1804,6 +1809,7 @@
     "rev": "5cb0af258b56a422da16eb372b1bbe422f136e52"
   },
   "starlark": {
+    "aliases": ["bazel"],
     "extensions": ["star", "bzl"],
     "repo": "https://github.com/tree-sitter-grammars/tree-sitter-starlark",
     "rev": "5654e4512e83f3a3f7dfab3de80715c1e2eea4a4"

@@ -1,0 +1,24 @@
+{
+  "name": "scheme",
+  "aliases": [],
+  "extensions": [
+    "scm"
+  ],
+  "grammar": "github.com/6cdh/tree-sitter-scheme@45c72463ac4260ef6e07d1c0642ed43d4e9957b4",
+  "grammars": [
+    "github.com/6cdh/tree-sitter-scheme@45c72463ac4260ef6e07d1c0642ed43d4e9957b4"
+  ],
+  "queries_hash": "blake3:d59d46a01ac1ef7f89c0ec33b885799524caa62c19a25d41a1c42c2febee2b60",
+  "query_kinds": [
+    "highlights.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "function",
+    "macro",
+    "variable"
+  ],
+  "status": "maintained"
+}

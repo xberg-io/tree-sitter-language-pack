@@ -1,0 +1,27 @@
+{
+  "name": "crystal",
+  "aliases": [],
+  "extensions": [
+    "cr"
+  ],
+  "grammar": "github.com/keidax/tree-sitter-crystal@51ad1411de9414b4600227553bb70953c352a627#patches:f9f2279925f4",
+  "grammars": [
+    "github.com/keidax/tree-sitter-crystal@51ad1411de9414b4600227553bb70953c352a627#patches:f9f2279925f4"
+  ],
+  "queries_hash": "blake3:5a2cf60399a5b591e81bac020909e086c61d302248182d218cbd3986095536a0",
+  "query_kinds": [
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constant",
+    "enum",
+    "field",
+    "function",
+    "method",
+    "module",
+    "type"
+  ],
+  "status": "maintained"
+}

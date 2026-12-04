@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/bezhermoso/tree-sitter-ghostty",
+  "rev": "a2075c3761a41449bb4faf69794c902dfef6d70e",
+  "source_hash": "blake3:e8456927d67cbf07404ff5012c0ed0b12caac3d0de8dfcc16dbbf8fce4198d83",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "ghostty"
+  ],
+  "status": "maintained"
+}

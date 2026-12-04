@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/wgsl-tooling-wg/tree-sitter-wesl",
+  "rev": "b600a65818e4dd7f4d32407d1427643c27f3c389",
+  "source_hash": "blake3:90ee6fee6815ed176db7a9fb1ae35cfa0b3fdc476b4ceb28fe093a24205d138c",
+  "license": "Apache-2.0",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "wesl"
+  ],
+  "status": "maintained"
+}

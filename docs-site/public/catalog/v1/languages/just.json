@@ -1,0 +1,27 @@
+{
+  "name": "just",
+  "aliases": [],
+  "extensions": [
+    "just"
+  ],
+  "grammar": "github.com/casey/tree-sitter-just@5685543a6e64f66335e25518c9ae8ffa1dae3d01",
+  "grammars": [
+    "github.com/casey/tree-sitter-just@5685543a6e64f66335e25518c9ae8ffa1dae3d01"
+  ],
+  "queries_hash": "blake3:1edadb3236eef51b1d2393f7688b2b5ea2187641e5882067f6e1c421f8a27e5a",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "indents.scm",
+    "injections.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "function",
+    "module",
+    "variable"
+  ],
+  "status": "maintained"
+}

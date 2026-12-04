@@ -1,0 +1,30 @@
+{
+  "name": "powershell",
+  "aliases": [],
+  "extensions": [
+    "ps1",
+    "psm1",
+    "psd1"
+  ],
+  "grammar": "github.com/airbus-cert/tree-sitter-powershell@65ea6919e816a7ac142acec7ee72757f89db8439",
+  "grammars": [
+    "github.com/airbus-cert/tree-sitter-powershell@65ea6919e816a7ac142acec7ee72757f89db8439"
+  ],
+  "queries_hash": "blake3:e3e436156d10b18082f5f24bf9af9749a5dd4a1d89d9c04371c7cdd6939113f3",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constant",
+    "constructor",
+    "enum",
+    "function",
+    "method",
+    "variable"
+  ],
+  "status": "maintained"
+}

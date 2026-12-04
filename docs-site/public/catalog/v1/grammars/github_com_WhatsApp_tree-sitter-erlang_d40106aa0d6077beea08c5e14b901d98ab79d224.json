@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/WhatsApp/tree-sitter-erlang",
+  "rev": "d40106aa0d6077beea08c5e14b901d98ab79d224",
+  "source_hash": "blake3:05e89a2a812f601532e8224c06a3022540a173f4cecdbde671490a9699e0fba4",
+  "license": "Apache-2.0",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "erlang"
+  ],
+  "status": "maintained"
+}

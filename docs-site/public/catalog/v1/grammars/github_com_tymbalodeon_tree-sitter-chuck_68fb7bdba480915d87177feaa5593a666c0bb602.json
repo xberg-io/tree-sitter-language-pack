@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/tymbalodeon/tree-sitter-chuck",
+  "rev": "68fb7bdba480915d87177feaa5593a666c0bb602",
+  "source_hash": "blake3:0ddc1c8388555123f0e2f79822a4f919e589b6c197e7124ab5350972e88b4ab6",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "chuck"
+  ],
+  "status": "maintained"
+}

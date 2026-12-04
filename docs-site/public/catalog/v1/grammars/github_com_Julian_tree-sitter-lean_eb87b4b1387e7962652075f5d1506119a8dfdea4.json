@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/Julian/tree-sitter-lean",
+  "rev": "eb87b4b1387e7962652075f5d1506119a8dfdea4",
+  "source_hash": "blake3:d09733ee41265c110abe1325dc640733d272babadf9a15bda91dd281201d368f",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "lean"
+  ],
+  "status": "maintained"
+}

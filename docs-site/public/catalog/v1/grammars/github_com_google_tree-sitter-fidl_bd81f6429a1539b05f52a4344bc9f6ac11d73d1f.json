@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/google/tree-sitter-fidl",
+  "rev": "bd81f6429a1539b05f52a4344bc9f6ac11d73d1f",
+  "source_hash": "blake3:9fe4ed38094f2f639619acbc48a795fe3b1828619c75cf513b48adefa00414e6",
+  "license": "Apache-2.0",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "fidl"
+  ],
+  "status": "maintained"
+}

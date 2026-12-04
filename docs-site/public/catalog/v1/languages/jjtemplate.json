@@ -1,0 +1,17 @@
+{
+  "name": "jjtemplate",
+  "aliases": [],
+  "extensions": [
+    "jjtemplate"
+  ],
+  "grammar": "github.com/bryceberger/tree-sitter-jjtemplate@4313eda8ac31c60e550e3ad5841b100a0a686715",
+  "grammars": [
+    "github.com/bryceberger/tree-sitter-jjtemplate@4313eda8ac31c60e550e3ad5841b100a0a686715"
+  ],
+  "queries_hash": "blake3:af1349b9f5f9a1a6a0404dea36dcc9499bcb25c9adc112b7cc9a93cae41f3262",
+  "query_kinds": [],
+  "tags_status": "not-applicable",
+  "tags_reason": "Jujutsu template expression: functions such as `concat()` are builtin calls invoked with arguments, lambda parameters are locals, and the file declares nothing",
+  "tags_kinds": [],
+  "status": "maintained"
+}

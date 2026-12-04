@@ -1,0 +1,22 @@
+{
+  "name": "dockerfile",
+  "aliases": [],
+  "extensions": [
+    "dockerfile"
+  ],
+  "grammar": "github.com/TheAuditorTool/tree-sitter-dockerfile@33df056e1e6652b1f3e9b7636f40da0d3b1b0949",
+  "grammars": [
+    "github.com/TheAuditorTool/tree-sitter-dockerfile@33df056e1e6652b1f3e9b7636f40da0d3b1b0949"
+  ],
+  "queries_hash": "blake3:ea10e5afb6b8923d2f97ed44b2b0a8f9231917789b344cbb023716e60ec29a87",
+  "query_kinds": [
+    "highlights.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "module",
+    "variable"
+  ],
+  "status": "maintained"
+}

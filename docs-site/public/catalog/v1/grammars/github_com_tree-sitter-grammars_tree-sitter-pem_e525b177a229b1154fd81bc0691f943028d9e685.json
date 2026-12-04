@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/tree-sitter-grammars/tree-sitter-pem",
+  "rev": "e525b177a229b1154fd81bc0691f943028d9e685",
+  "source_hash": "blake3:8928ebeec4cc0f6ef7e196da9bddd922fc8052b13666655eac367a1872f8dd92",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "pem"
+  ],
+  "status": "maintained"
+}

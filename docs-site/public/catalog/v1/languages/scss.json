@@ -1,0 +1,24 @@
+{
+  "name": "scss",
+  "aliases": [],
+  "extensions": [
+    "scss"
+  ],
+  "grammar": "github.com/tree-sitter-grammars/tree-sitter-scss@5da5ba71a558b007b352c505bfcd9095ae337022",
+  "grammars": [
+    "github.com/tree-sitter-grammars/tree-sitter-scss@5da5ba71a558b007b352c505bfcd9095ae337022"
+  ],
+  "queries_hash": "blake3:c423ced319fa93283a5f95ef3a739d1f09c7282d6b3e321b0b8f5f770174b528",
+  "query_kinds": [
+    "highlights.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "function",
+    "macro",
+    "variable"
+  ],
+  "status": "maintained"
+}

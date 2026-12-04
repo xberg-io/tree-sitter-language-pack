@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/slackhq/tree-sitter-hack",
+  "rev": "1a7ded90288189746c54861ac144ede97df95081",
+  "source_hash": "blake3:825b2ac9fa756d9eb2fe34a1824a6044bc950d9c9d5aeabc5001dd414110e27e",
+  "license": "MIT",
+  "abi": 13,
+  "patches": [],
+  "languages": [
+    "hack"
+  ],
+  "status": "maintained"
+}

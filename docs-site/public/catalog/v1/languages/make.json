@@ -1,0 +1,26 @@
+{
+  "name": "make",
+  "aliases": [
+    "makefile"
+  ],
+  "extensions": [
+    "mk",
+    "makefile"
+  ],
+  "grammar": "github.com/alemuller/tree-sitter-make@a4b9187417d6be349ee5fd4b6e77b4172c6827dd",
+  "grammars": [
+    "github.com/alemuller/tree-sitter-make@a4b9187417d6be349ee5fd4b6e77b4172c6827dd"
+  ],
+  "queries_hash": "blake3:c2307a6e5395ef8dc303b5f614e547e4ff25274d7d05364f2b52713c81968765",
+  "query_kinds": [
+    "highlights.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "function",
+    "macro",
+    "variable"
+  ],
+  "status": "maintained"
+}

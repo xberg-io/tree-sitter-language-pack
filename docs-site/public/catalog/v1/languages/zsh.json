@@ -1,0 +1,25 @@
+{
+  "name": "zsh",
+  "aliases": [],
+  "extensions": [
+    "zsh"
+  ],
+  "grammar": "github.com/georgeharker/tree-sitter-zsh@77eee01fa3226133e7ae49c2297de558ebb75df0",
+  "grammars": [
+    "github.com/georgeharker/tree-sitter-zsh@77eee01fa3226133e7ae49c2297de558ebb75df0"
+  ],
+  "queries_hash": "blake3:b01ab4724b630360d840aa0521d21edb4f1941c353a3548d3cca7a2d1a038f19",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "injections.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "function",
+    "variable"
+  ],
+  "status": "maintained"
+}

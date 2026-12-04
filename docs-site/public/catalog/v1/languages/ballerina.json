@@ -1,0 +1,28 @@
+{
+  "name": "ballerina",
+  "aliases": [],
+  "extensions": [
+    "bal"
+  ],
+  "grammar": "github.com/heshanpadmasiri/tree-sitter-ballerina@771a918fd214cd8759a715f4b2db032414022fc5",
+  "grammars": [
+    "github.com/heshanpadmasiri/tree-sitter-ballerina@771a918fd214cd8759a715f4b2db032414022fc5"
+  ],
+  "queries_hash": "blake3:4e3747d74ba634a642843b5e937a9659e1a1580addb0d0b93bb5c8dc8ebb2bb7",
+  "query_kinds": [
+    "highlights.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constant",
+    "enum",
+    "field",
+    "function",
+    "method",
+    "type",
+    "variable"
+  ],
+  "status": "maintained"
+}

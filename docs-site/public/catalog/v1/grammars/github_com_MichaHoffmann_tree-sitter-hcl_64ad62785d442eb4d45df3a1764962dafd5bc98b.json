@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/MichaHoffmann/tree-sitter-hcl",
+  "rev": "64ad62785d442eb4d45df3a1764962dafd5bc98b",
+  "source_hash": "blake3:c6b2d8ad7d3627bf2f321f76c4b3a14497478d3d6bbbd4779609ebdbbca0e38d",
+  "license": "Apache-2.0",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "hcl"
+  ],
+  "status": "maintained"
+}

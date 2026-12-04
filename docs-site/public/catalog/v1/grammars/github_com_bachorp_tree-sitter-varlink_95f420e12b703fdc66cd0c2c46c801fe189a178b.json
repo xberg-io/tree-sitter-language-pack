@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/bachorp/tree-sitter-varlink",
+  "rev": "95f420e12b703fdc66cd0c2c46c801fe189a178b",
+  "source_hash": "blake3:d36b3197796a8d53abd08398fd8c6340c2ccab4275f4fdffef2b3dfd4d5e58bd",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "varlink"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "doxygen",
+  "aliases": [],
+  "extensions": [],
+  "grammar": "github.com/tree-sitter-grammars/tree-sitter-doxygen@6069b1815b139080d6c562b5ff9ae2296cbc6602",
+  "grammars": [
+    "github.com/tree-sitter-grammars/tree-sitter-doxygen@6069b1815b139080d6c562b5ff9ae2296cbc6602"
+  ],
+  "queries_hash": "blake3:04a911993616204819aac1f74e7125e6d5f18f415aa4c643b6eb958c6ca25243",
+  "query_kinds": [
+    "highlights.scm",
+    "indents.scm",
+    "injections.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "doc-comment markup injected into C/C++ comments; the documented symbols are tagged by the host language",
+  "tags_kinds": [],
+  "status": "maintained"
+}

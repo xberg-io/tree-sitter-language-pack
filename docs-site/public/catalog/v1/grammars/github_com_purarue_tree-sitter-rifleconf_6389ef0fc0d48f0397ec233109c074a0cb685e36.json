@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/purarue/tree-sitter-rifleconf",
+  "rev": "6389ef0fc0d48f0397ec233109c074a0cb685e36",
+  "source_hash": "blake3:35f1fa39aecd269ad7baf439b9b72522a55ba5972134bea8dbfd63a7e3a0db86",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "rifleconf"
+  ],
+  "status": "maintained"
+}

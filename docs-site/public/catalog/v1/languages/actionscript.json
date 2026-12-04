@@ -1,0 +1,28 @@
+{
+  "name": "actionscript",
+  "aliases": [],
+  "extensions": [
+    "as"
+  ],
+  "grammar": "github.com/Rileran/tree-sitter-actionscript@24919034fc78fdf9bedaac6616b6a60af20ab9b5",
+  "grammars": [
+    "github.com/Rileran/tree-sitter-actionscript@24919034fc78fdf9bedaac6616b6a60af20ab9b5"
+  ],
+  "queries_hash": "blake3:2a920416babfa157c9bc364dbfb92e83c422bcb27251484b4c1d84445fa3496d",
+  "query_kinds": [
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constant",
+    "constructor",
+    "field",
+    "function",
+    "interface",
+    "method",
+    "module",
+    "variable"
+  ],
+  "status": "maintained"
+}

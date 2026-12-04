@@ -110,6 +110,29 @@ fn write_definition_tables(f: &mut fs::File, definitions: &BTreeMap<String, Lang
         writeln!(f, "    \"{name}\",").unwrap();
     }
     writeln!(f, "];").unwrap();
+    writeln!(f).unwrap();
+
+    let mut aliases: BTreeMap<&str, &str> = BTreeMap::new();
+    for (name, definition) in definitions {
+        for alias in &definition.aliases {
+            assert!(
+                !definitions.contains_key(alias.as_str()),
+                "Alias '{alias}' for language '{name}' is also a language name; an alias must not shadow a grammar"
+            );
+            if let Some(existing) = aliases.insert(alias.as_str(), name.as_str()) {
+                panic!("Alias '{alias}' is declared by both '{existing}' and '{name}'");
+            }
+        }
+    }
+    writeln!(
+        f,
+        "#[allow(unused)]\npub(crate) static LANGUAGE_ALIASES: &[(&str, &str)] = &["
+    )
+    .unwrap();
+    for (alias, name) in aliases {
+        writeln!(f, "    ({alias:?}, {name:?}),").unwrap();
+    }
+    writeln!(f, "];").unwrap();
 }
 
 pub(crate) fn generate_registry(

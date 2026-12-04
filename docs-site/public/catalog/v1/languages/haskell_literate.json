@@ -1,0 +1,20 @@
+{
+  "name": "haskell_literate",
+  "aliases": [],
+  "extensions": [
+    "lhs"
+  ],
+  "grammar": "github.com/LaurentRDC/tree-sitter-haskell-literate@8ad7bd1b1595f4cc1a4ccc775d4a3c460f43a596",
+  "grammars": [
+    "github.com/LaurentRDC/tree-sitter-haskell-literate@8ad7bd1b1595f4cc1a4ccc775d4a3c460f43a596"
+  ],
+  "queries_hash": "blake3:ce662a36074c580456b48fb7b513dc0be14329d09525b0aa798e57d436270c87",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "literate Haskell document layer: code appears inside `haskell_code` blocks (bird lines and LaTeX/Markdown code blocks) injected as Haskell, and prose lines and LaTeX markup declare nothing, so declarations are tagged by the haskell grammar",
+  "tags_kinds": [],
+  "status": "maintained"
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/tree-sitter-grammars/tree-sitter-ron",
+  "rev": "78938553b93075e638035f624973083451b29055",
+  "source_hash": "blake3:72d0546f619a3443ab989eed3700ca77724477db8c2993cc61e092d378119c5c",
+  "license": "Apache-2.0",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "ron"
+  ],
+  "status": "maintained"
+}

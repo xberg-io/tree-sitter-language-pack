@@ -1,0 +1,20 @@
+{
+  "name": "ssh_config",
+  "aliases": [],
+  "extensions": [],
+  "grammar": "github.com/ObserverOfTime/tree-sitter-ssh-config@0c35b243392268f48fd096607da192d76c843398",
+  "grammars": [
+    "github.com/ObserverOfTime/tree-sitter-ssh-config@0c35b243392268f48fd096607da192d76c843398"
+  ],
+  "queries_hash": "blake3:eaec5541abb184a8156db32a5e036887b687198a0258ca9e9c8c440caded9f77",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "module"
+  ],
+  "status": "maintained"
+}

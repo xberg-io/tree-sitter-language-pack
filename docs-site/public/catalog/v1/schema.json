@@ -1,0 +1,238 @@
+{
+  "$defs": {
+    "GrammarEntry": {
+      "properties": {
+        "abi": {
+          "format": "uint32",
+          "minimum": 0,
+          "type": "integer"
+        },
+        "directory": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "kind": {
+          "type": "string"
+        },
+        "languages": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "license": {
+          "type": "string"
+        },
+        "local": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "patches": {
+          "items": {
+            "$ref": "#/$defs/PatchLock"
+          },
+          "type": "array"
+        },
+        "replaced_by": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "repo": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "rev": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source_hash": {
+          "type": "string"
+        },
+        "status": {
+          "$ref": "#/$defs/Status"
+        }
+      },
+      "required": [
+        "kind",
+        "source_hash",
+        "license",
+        "abi",
+        "patches",
+        "languages",
+        "status"
+      ],
+      "type": "object"
+    },
+    "LanguageEntry": {
+      "properties": {
+        "aliases": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "extensions": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "grammar": {
+          "description": "Default grammar used when a caller asks for this language.",
+          "type": "string"
+        },
+        "grammars": {
+          "description": "Every grammar that can serve this language, including the default. More\nthan one entry represents competing grammars for the same language.",
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "name": {
+          "type": "string"
+        },
+        "queries_hash": {
+          "type": "string"
+        },
+        "query_kinds": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "replaced_by": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "status": {
+          "$ref": "#/$defs/Status"
+        },
+        "tags_kinds": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "tags_reason": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "tags_status": {
+          "$ref": "#/$defs/TagsStatus"
+        }
+      },
+      "required": [
+        "name",
+        "aliases",
+        "extensions",
+        "grammar",
+        "grammars",
+        "queries_hash",
+        "query_kinds",
+        "tags_status",
+        "tags_kinds",
+        "status"
+      ],
+      "type": "object"
+    },
+    "PackInfo": {
+      "properties": {
+        "lock_schema": {
+          "type": "string"
+        },
+        "tree_sitter": {
+          "type": "string"
+        },
+        "version": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "version",
+        "lock_schema",
+        "tree_sitter"
+      ],
+      "type": "object"
+    },
+    "PatchLock": {
+      "properties": {
+        "base_rev": {
+          "type": "string"
+        },
+        "blake3": {
+          "type": "string"
+        },
+        "path": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "path",
+        "blake3",
+        "base_rev"
+      ],
+      "type": "object"
+    },
+    "Status": {
+      "enum": [
+        "maintained",
+        "archived",
+        "pinned-only",
+        "replaced-by"
+      ],
+      "type": "string"
+    },
+    "TagsStatus": {
+      "enum": [
+        "tags",
+        "not-applicable",
+        "grammar-blocked",
+        "missing"
+      ],
+      "type": "string"
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "properties": {
+    "grammars": {
+      "additionalProperties": {
+        "$ref": "#/$defs/GrammarEntry"
+      },
+      "type": "object"
+    },
+    "languages": {
+      "additionalProperties": {
+        "$ref": "#/$defs/LanguageEntry"
+      },
+      "type": "object"
+    },
+    "pack": {
+      "$ref": "#/$defs/PackInfo"
+    },
+    "schema": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema",
+    "pack",
+    "grammars",
+    "languages"
+  ],
+  "title": "Catalog",
+  "type": "object"
+}

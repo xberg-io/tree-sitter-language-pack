@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/EmranMR/tree-sitter-blade",
+  "rev": "b5291d1ba207a8ebb8383b2ecb8a8a6535210a50",
+  "source_hash": "blake3:82bccc9fef7874653989b6acead1bc6024e004a027de2ca5ed68c1eb588a8c97",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "blade"
+  ],
+  "status": "maintained"
+}

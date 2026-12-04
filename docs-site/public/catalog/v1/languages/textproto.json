@@ -1,0 +1,22 @@
+{
+  "name": "textproto",
+  "aliases": [],
+  "extensions": [
+    "textproto",
+    "pbtxt"
+  ],
+  "grammar": "github.com/PorterAtGoogle/tree-sitter-textproto@568471b80fd8793d37ed01865d8c2208a9fefd1b",
+  "grammars": [
+    "github.com/PorterAtGoogle/tree-sitter-textproto@568471b80fd8793d37ed01865d8c2208a9fefd1b"
+  ],
+  "queries_hash": "blake3:f4c6891cf00b34a6e770ce205fd04af15137fd8d79b9459e1fdb86957a839691",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "indents.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "protobuf text-format message data; field names refer to the .proto schema, which proto tags",
+  "tags_kinds": [],
+  "status": "maintained"
+}

@@ -1,0 +1,25 @@
+{
+  "name": "firrtl",
+  "aliases": [],
+  "extensions": [
+    "fir"
+  ],
+  "grammar": "github.com/tree-sitter-grammars/tree-sitter-firrtl@8503d3a0fe0f9e427863cb0055699ff2d29ae5f5",
+  "grammars": [
+    "github.com/tree-sitter-grammars/tree-sitter-firrtl@8503d3a0fe0f9e427863cb0055699ff2d29ae5f5"
+  ],
+  "queries_hash": "blake3:cb08690d487e0e54abf8c2aa38de8550ea60bc831abacfb137d1021eeb3bbd28",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "indents.scm",
+    "injections.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "module"
+  ],
+  "status": "maintained"
+}

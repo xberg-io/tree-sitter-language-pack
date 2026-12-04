@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/tree-sitter-grammars/tree-sitter-cpon",
+  "rev": "594289eadfec719198e560f9d7fd243c4db678d5",
+  "source_hash": "blake3:07b39683d4999aa56f9eb97da8242c640c3e6011a48f2197569acd2aebe93cc3",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "cpon"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "tablegen",
+  "aliases": [],
+  "extensions": [
+    "td"
+  ],
+  "grammar": "github.com/Flakebi/tree-sitter-tablegen@3e9c4822ab5cdcccf4f8aa9dcd42117f736d51d9",
+  "grammars": [
+    "github.com/Flakebi/tree-sitter-tablegen@3e9c4822ab5cdcccf4f8aa9dcd42117f736d51d9"
+  ],
+  "queries_hash": "blake3:7d76b4821cf90c4abfe6f1bee8a566f344cab23f47b3faef4797f5f8ca248539",
+  "query_kinds": [
+    "highlights.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constant",
+    "type",
+    "variable"
+  ],
+  "status": "maintained"
+}

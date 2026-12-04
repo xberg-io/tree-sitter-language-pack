@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/aiken-lang/tree-sitter-aiken",
+  "rev": "229c5fa484468e0fd13f6264710a7f6cbb7436f1",
+  "source_hash": "blake3:28b2b30021c2963198e853cc192590e4c68b71f5423f6fb2bc9a9fac52443477",
+  "license": "Apache-2.0",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "aiken"
+  ],
+  "status": "maintained"
+}

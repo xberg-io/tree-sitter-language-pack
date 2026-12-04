@@ -1,0 +1,12 @@
+{
+  "kind": "local",
+  "local": "grammars/promela",
+  "source_hash": "blake3:830cce1c63899ca5fcd6382f07e7b87ae23391c0f7dde96c7ea741a0d213a24d",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "promela"
+  ],
+  "status": "maintained"
+}

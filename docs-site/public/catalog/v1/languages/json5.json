@@ -1,0 +1,19 @@
+{
+  "name": "json5",
+  "aliases": [],
+  "extensions": [
+    "json5"
+  ],
+  "grammar": "github.com/Joakker/tree-sitter-json5@248b8564567087d7866be76569b182f6dd7e14e9",
+  "grammars": [
+    "github.com/Joakker/tree-sitter-json5@248b8564567087d7866be76569b182f6dd7e14e9"
+  ],
+  "queries_hash": "blake3:abc94465cb0baaa6d9550ab748e4f2f9e88e9ab28f8a69afe6caae331db0fb3e",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "JSON5 data serialization; keys are data, not declarations",
+  "tags_kinds": [],
+  "status": "maintained"
+}

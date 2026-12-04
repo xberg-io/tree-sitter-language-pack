@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/tree-sitter-grammars/tree-sitter-capnp",
+  "rev": "7b0883c03e5edd34ef7bcf703194204299d7099f",
+  "source_hash": "blake3:783a5489fd6848c92aa3e383f02aaf4954a7e2467f711653f43c6519db0612e6",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "capnp"
+  ],
+  "status": "maintained"
+}
