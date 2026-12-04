@@ -7,6 +7,9 @@
     "pxi"
   ],
   "grammar": "github.com/b0o/tree-sitter-cython@756a20c4d601b715f7b321eaad144f4cb14031bf",
+  "grammars": [
+    "github.com/b0o/tree-sitter-cython@756a20c4d601b715f7b321eaad144f4cb14031bf"
+  ],
   "queries_hash": "blake3:5872a9cb11c9ee999503eb6fd973a8bdd2cb7ab44989d88fb5ffc245e306eea5",
   "query_kinds": [
     "folds.scm",

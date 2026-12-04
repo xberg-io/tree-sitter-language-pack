@@ -3,6 +3,9 @@
   "aliases": [],
   "extensions": [],
   "grammar": "github.com/amber-lang/tree-sitter-amber@107c6d4a420fb0c5962b62ebd9347b7eb0015957",
+  "grammars": [
+    "github.com/amber-lang/tree-sitter-amber@107c6d4a420fb0c5962b62ebd9347b7eb0015957"
+  ],
   "queries_hash": "blake3:fa74c49fb5180cd9a55cfe93a9dc24629f41ad07929832837c34a12a7b5598a6",
   "query_kinds": [
     "tags.scm"

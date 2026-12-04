@@ -9,6 +9,9 @@
     "f"
   ],
   "grammar": "github.com/stadelmanma/tree-sitter-fortran@d05165a6f0bd044ba1f89865927a752dd5168e66",
+  "grammars": [
+    "github.com/stadelmanma/tree-sitter-fortran@d05165a6f0bd044ba1f89865927a752dd5168e66"
+  ],
   "queries_hash": "blake3:764f886d70acf85c3aeb9e67a5a43176c16959aeb95998c7ab6afb2e65becbef",
   "query_kinds": [
     "folds.scm",

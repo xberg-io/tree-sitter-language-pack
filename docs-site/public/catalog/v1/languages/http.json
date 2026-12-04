@@ -5,6 +5,9 @@
     "http"
   ],
   "grammar": "github.com/rest-nvim/tree-sitter-http@db8b4398de90b6d0b6c780aba96aaa2cd8e9202c",
+  "grammars": [
+    "github.com/rest-nvim/tree-sitter-http@db8b4398de90b6d0b6c780aba96aaa2cd8e9202c"
+  ],
   "queries_hash": "blake3:7956b230fd3928a92d7aed6529e99877f3462248c299c92a461517d19ebcb8c2",
   "query_kinds": [
     "highlights.scm",

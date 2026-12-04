@@ -3,6 +3,9 @@
   "aliases": [],
   "extensions": [],
   "grammar": "github.com/FoamScience/tree-sitter-foam@f72e493dadcca6a334c113b4cbaf864460541de4",
+  "grammars": [
+    "github.com/FoamScience/tree-sitter-foam@f72e493dadcca6a334c113b4cbaf864460541de4"
+  ],
   "queries_hash": "blake3:188a2d61ef96857ea6bedfadd5e6671b3fa5fea6d5f43513bd0712871e8f065a",
   "query_kinds": [
     "folds.scm",

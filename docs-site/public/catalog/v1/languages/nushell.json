@@ -5,6 +5,9 @@
     "nu"
   ],
   "grammar": "github.com/nushell/tree-sitter-nu@5a5f9c25f9c356f703a637bb3658248a29713684",
+  "grammars": [
+    "github.com/nushell/tree-sitter-nu@5a5f9c25f9c356f703a637bb3658248a29713684"
+  ],
   "queries_hash": "blake3:6a2e93b51277790d44013c71c643e5a310b9f1161b9faabed0069de4613abb69",
   "query_kinds": [
     "folds.scm",

@@ -5,6 +5,9 @@
     "mly"
   ],
   "grammar": "github.com/Kerl13/tree-sitter-menhir@be8866a6bcc2b563ab0de895af69daeffa88fe70",
+  "grammars": [
+    "github.com/Kerl13/tree-sitter-menhir@be8866a6bcc2b563ab0de895af69daeffa88fe70"
+  ],
   "queries_hash": "blake3:c94845ab63fc3f0342a05307ca165300d27e106ed10e6db409375bda8124ebdc",
   "query_kinds": [
     "tags.scm"

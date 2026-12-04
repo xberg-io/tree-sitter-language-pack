@@ -5,6 +5,9 @@
     "gdshader"
   ],
   "grammar": "github.com/airblast-dev/tree-sitter-gdshader@68268631c8b6dc093985f1246b099f81b30ea7d1",
+  "grammars": [
+    "github.com/airblast-dev/tree-sitter-gdshader@68268631c8b6dc093985f1246b099f81b30ea7d1"
+  ],
   "queries_hash": "blake3:4f74c753d2f99378a9d5d18243cf2b98d354228d8f2c10f896e6f772790c1c64",
   "query_kinds": [
     "highlights.scm",

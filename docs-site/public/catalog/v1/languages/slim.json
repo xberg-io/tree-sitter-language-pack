@@ -5,6 +5,9 @@
     "slim"
   ],
   "grammar": "github.com/kolen/tree-sitter-slim@d116919433c4d8935501df72405141c602e9bd25",
+  "grammars": [
+    "github.com/kolen/tree-sitter-slim@d116919433c4d8935501df72405141c602e9bd25"
+  ],
   "queries_hash": "blake3:6f2d7a9f61808c79b90fe3e34222a55c21b3969182ca94181cdced0a64b74a25",
   "query_kinds": [
     "highlights.scm",

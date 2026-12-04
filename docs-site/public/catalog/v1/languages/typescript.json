@@ -7,6 +7,9 @@
     "cts"
   ],
   "grammar": "github.com/tree-sitter/tree-sitter-typescript/typescript@75b3874edb2dc714fb1fd77a32013d0f8699989f",
+  "grammars": [
+    "github.com/tree-sitter/tree-sitter-typescript/typescript@75b3874edb2dc714fb1fd77a32013d0f8699989f"
+  ],
   "queries_hash": "blake3:88efa8b1f6bf555e3fbcb948b935392aeb977adb272fbb5d002e17f9b4374fcd",
   "query_kinds": [
     "highlights.scm",

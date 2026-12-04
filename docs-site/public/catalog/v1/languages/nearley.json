@@ -5,6 +5,9 @@
     "ne"
   ],
   "grammar": "github.com/mi2ebi/tree-sitter-nearley@12d01113e194c8e83f6341aab8c2a5f21db9cac9",
+  "grammars": [
+    "github.com/mi2ebi/tree-sitter-nearley@12d01113e194c8e83f6341aab8c2a5f21db9cac9"
+  ],
   "queries_hash": "blake3:941be4cefebade07834b9657a919da854dba5af620def4dc0d0380a7290f151a",
   "query_kinds": [
     "tags.scm"

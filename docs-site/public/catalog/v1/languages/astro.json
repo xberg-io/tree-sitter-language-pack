@@ -5,6 +5,9 @@
     "astro"
   ],
   "grammar": "github.com/virchau13/tree-sitter-astro@213f6e6973d9b456c6e50e86f19f66877e7ef0ee",
+  "grammars": [
+    "github.com/virchau13/tree-sitter-astro@213f6e6973d9b456c6e50e86f19f66877e7ef0ee"
+  ],
   "queries_hash": "blake3:44c93d6d29ed759019c79ec8f1ad9045f35f3981c5988346105841d4c0adbd3b",
   "query_kinds": [
     "highlights.scm",

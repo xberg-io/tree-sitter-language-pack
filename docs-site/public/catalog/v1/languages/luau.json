@@ -5,6 +5,9 @@
     "luau"
   ],
   "grammar": "github.com/tree-sitter-grammars/tree-sitter-luau@a8914d6c1fc5131f8e1c13f769fa704c9f5eb02f",
+  "grammars": [
+    "github.com/tree-sitter-grammars/tree-sitter-luau@a8914d6c1fc5131f8e1c13f769fa704c9f5eb02f"
+  ],
   "queries_hash": "blake3:27308da4ff3e9fd07db66eb7aff90af4f144f52036d980ca2e145027c583de01",
   "query_kinds": [
     "folds.scm",

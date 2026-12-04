@@ -5,6 +5,9 @@
     "leo"
   ],
   "grammar": "github.com/r001/tree-sitter-leo@6bc5564917edacd070afc4d33cf5e2e677831ea9",
+  "grammars": [
+    "github.com/r001/tree-sitter-leo@6bc5564917edacd070afc4d33cf5e2e677831ea9"
+  ],
   "queries_hash": "blake3:2e42dd6b8027e51b54bf2e6ce7bb05d0ba135a3c64f753d729f09d26612e0fcf",
   "query_kinds": [
     "highlights.scm",

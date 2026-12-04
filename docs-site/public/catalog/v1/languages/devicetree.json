@@ -6,6 +6,9 @@
     "dtsi"
   ],
   "grammar": "github.com/joelspadin/tree-sitter-devicetree@e78bf56f206cb47bee28a217423acb651e076848",
+  "grammars": [
+    "github.com/joelspadin/tree-sitter-devicetree@e78bf56f206cb47bee28a217423acb651e076848"
+  ],
   "queries_hash": "blake3:7e1cc7db2b7e098762c27f1c3e5d7007661e339eb3c56653842cb9ba3ed43eb2",
   "query_kinds": [
     "highlights.scm",

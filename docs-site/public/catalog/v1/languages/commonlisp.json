@@ -8,6 +8,9 @@
     "cl"
   ],
   "grammar": "github.com/theHamsta/tree-sitter-commonlisp@32323509b3d9fe96607d151c2da2c9009eb13a2f",
+  "grammars": [
+    "github.com/theHamsta/tree-sitter-commonlisp@32323509b3d9fe96607d151c2da2c9009eb13a2f"
+  ],
   "queries_hash": "blake3:4e45dd6785f50faa65589fd61363a8c9b99beec588645846a2c0da047854f2cc",
   "query_kinds": [
     "tags.scm"

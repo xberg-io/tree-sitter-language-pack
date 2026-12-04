@@ -5,6 +5,9 @@
     "wit"
   ],
   "grammar": "github.com/bytecodealliance/tree-sitter-wit@f777cdbe11281ccc68ffa30bd7ea34cdf4ddbec6",
+  "grammars": [
+    "github.com/bytecodealliance/tree-sitter-wit@f777cdbe11281ccc68ffa30bd7ea34cdf4ddbec6"
+  ],
   "queries_hash": "blake3:83bc5c149677659d990bdcc1cc86627361b88442741dcee35465039201e289ec",
   "query_kinds": [
     "folds.scm",

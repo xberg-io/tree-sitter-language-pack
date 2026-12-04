@@ -3,6 +3,9 @@
   "aliases": [],
   "extensions": [],
   "grammar": "github.com/tree-sitter-grammars/tree-sitter-xcompose@a51d6366f041dbefec4da39a7eb3168a9b1cbc0e",
+  "grammars": [
+    "github.com/tree-sitter-grammars/tree-sitter-xcompose@a51d6366f041dbefec4da39a7eb3168a9b1cbc0e"
+  ],
   "queries_hash": "blake3:160caf55abcc3d1186446e74f94c2e75c65fa68e71cad2e36a15056d3cf658b9",
   "query_kinds": [
     "highlights.scm"

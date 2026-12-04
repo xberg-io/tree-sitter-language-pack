@@ -3,6 +3,9 @@
   "aliases": [],
   "extensions": [],
   "grammar": "github.com/tree-sitter-grammars/tree-sitter-luadoc@4d04632a3a398b78af52e83be074883e722f40be",
+  "grammars": [
+    "github.com/tree-sitter-grammars/tree-sitter-luadoc@4d04632a3a398b78af52e83be074883e722f40be"
+  ],
   "queries_hash": "blake3:bff7b4c14908d6cb6c5f0b26eb4323a0c69f1fa207e52e030863d37adce92767",
   "query_kinds": [
     "highlights.scm",

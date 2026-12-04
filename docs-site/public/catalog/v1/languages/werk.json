@@ -5,6 +5,9 @@
     "werk"
   ],
   "grammar": "github.com/little-bonsai/tree-sitter-werk@92b0f7fe98465c4c435794a58e961306193d1c1e",
+  "grammars": [
+    "github.com/little-bonsai/tree-sitter-werk@92b0f7fe98465c4c435794a58e961306193d1c1e"
+  ],
   "queries_hash": "blake3:c66048935ed6aff1a9b5086949a3185edd08b70c7ab05a1b399683d97e81a62d",
   "query_kinds": [
     "highlights.scm",

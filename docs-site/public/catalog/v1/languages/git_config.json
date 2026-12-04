@@ -3,6 +3,9 @@
   "aliases": [],
   "extensions": [],
   "grammar": "github.com/the-mikedavis/tree-sitter-git-config@3a61756a81a86291a0f48e3eeeaa0692b9981aa9",
+  "grammars": [
+    "github.com/the-mikedavis/tree-sitter-git-config@3a61756a81a86291a0f48e3eeeaa0692b9981aa9"
+  ],
   "queries_hash": "blake3:420edf10b44941d290abf8d48c583e5363593ef5afe4165a8ce7a9018915483f",
   "query_kinds": [
     "highlights.scm",

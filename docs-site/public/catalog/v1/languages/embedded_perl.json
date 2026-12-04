@@ -5,6 +5,9 @@
     "ep"
   ],
   "grammar": "github.com/jobindex-open/tree-sitter-embedded-perl@5557a53f1f59a67cbd54c25bacd0c56d43158818",
+  "grammars": [
+    "github.com/jobindex-open/tree-sitter-embedded-perl@5557a53f1f59a67cbd54c25bacd0c56d43158818"
+  ],
   "queries_hash": "blake3:a50256f33024e18f1473240b987e833bd7dcc6d37a6f3daaab33e4c7d13d34ab",
   "query_kinds": [
     "highlights.scm",

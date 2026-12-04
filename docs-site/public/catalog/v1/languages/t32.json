@@ -7,6 +7,9 @@
     "t32"
   ],
   "grammar": "github.com/xasc/tree-sitter-t32@45b3830dfd4684e4764c1486bb966ab37ab869fe",
+  "grammars": [
+    "github.com/xasc/tree-sitter-t32@45b3830dfd4684e4764c1486bb966ab37ab869fe"
+  ],
   "queries_hash": "blake3:f45d9756aca62cf2dffdbe02493c19c6029372b05be647343e90ea98cb08670e",
   "query_kinds": [
     "folds.scm",

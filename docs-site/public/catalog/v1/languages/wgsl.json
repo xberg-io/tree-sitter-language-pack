@@ -5,6 +5,9 @@
     "wgsl"
   ],
   "grammar": "github.com/szebniok/tree-sitter-wgsl@40259f3c77ea856841a4e0c4c807705f3e4a2b65",
+  "grammars": [
+    "github.com/szebniok/tree-sitter-wgsl@40259f3c77ea856841a4e0c4c807705f3e4a2b65"
+  ],
   "queries_hash": "blake3:e2bf80909e3968633d99f9b8928ed515483a9e96d336786789a893852009591a",
   "query_kinds": [
     "folds.scm",

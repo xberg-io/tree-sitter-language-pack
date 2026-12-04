@@ -34,7 +34,15 @@
       "type": "array"
     },
     "grammar": {
+      "description": "Default grammar used when a caller asks for this language.",
       "type": "string"
+    },
+    "grammars": {
+      "description": "Every grammar that can serve this language, including the default. More\nthan one entry represents competing grammars for the same language.",
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
     },
     "name": {
       "type": "string"
@@ -78,6 +86,7 @@
     "aliases",
     "extensions",
     "grammar",
+    "grammars",
     "queries_hash",
     "query_kinds",
     "tags_status",

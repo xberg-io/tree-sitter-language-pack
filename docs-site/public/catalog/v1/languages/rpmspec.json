@@ -5,6 +5,9 @@
     "spec"
   ],
   "grammar": "gitlab.com/cryptomilk/tree-sitter-rpmspec/rpmspec@ea82a3995d079055fa08133319a1f22aa68c5b4d",
+  "grammars": [
+    "gitlab.com/cryptomilk/tree-sitter-rpmspec/rpmspec@ea82a3995d079055fa08133319a1f22aa68c5b4d"
+  ],
   "queries_hash": "blake3:84bc3e9ee3481bc308949e4600ab36311e5ba380351f23f164a82907cad5f551",
   "query_kinds": [
     "highlights.scm",

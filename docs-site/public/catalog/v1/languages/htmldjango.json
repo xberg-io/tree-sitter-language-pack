@@ -3,6 +3,9 @@
   "aliases": [],
   "extensions": [],
   "grammar": "github.com/interdependence/tree-sitter-htmldjango@a10318892603d9a0b925df7cc7771a840304b997",
+  "grammars": [
+    "github.com/interdependence/tree-sitter-htmldjango@a10318892603d9a0b925df7cc7771a840304b997"
+  ],
   "queries_hash": "blake3:18466194c8765a0b46b22490e1127110ebbf7310d927d05274d89b45c822a5c8",
   "query_kinds": [
     "highlights.scm",

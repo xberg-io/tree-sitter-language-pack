@@ -5,6 +5,9 @@
     "rst"
   ],
   "grammar": "github.com/stsewd/tree-sitter-rst@a60f1070b824cb8bb8409b4b6d7da0d07997c30e",
+  "grammars": [
+    "github.com/stsewd/tree-sitter-rst@a60f1070b824cb8bb8409b4b6d7da0d07997c30e"
+  ],
   "queries_hash": "blake3:bb05db6d25dd1b57888dd6e923467d14a36fd58c50a4dcbc5746ef3dc27e977d",
   "query_kinds": [
     "tags.scm"

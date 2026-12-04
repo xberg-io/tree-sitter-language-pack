@@ -5,6 +5,9 @@
     "fbs"
   ],
   "grammar": "github.com/yuanchenxi95/tree-sitter-flatbuffers@95e6f9ef101ea97e870bf6eebc0bd1fdfbaf5490",
+  "grammars": [
+    "github.com/yuanchenxi95/tree-sitter-flatbuffers@95e6f9ef101ea97e870bf6eebc0bd1fdfbaf5490"
+  ],
   "queries_hash": "blake3:24c5fe6988ca448dd0cddd99036747af0df365364f873b654b5a48893f70270b",
   "query_kinds": [
     "highlights.scm",

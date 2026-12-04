@@ -5,6 +5,9 @@
     "shtml"
   ],
   "grammar": "github.com/kristoff-it/superhtml/tree-sitter-superhtml@b00f3d25e7e8103d18c08961ca39be7c282923ed",
+  "grammars": [
+    "github.com/kristoff-it/superhtml/tree-sitter-superhtml@b00f3d25e7e8103d18c08961ca39be7c282923ed"
+  ],
   "queries_hash": "blake3:66d3d618b1952f3e75c67fe6bd34a4ce10a45fa3ca83f08ecf15f847d9ea6665",
   "query_kinds": [
     "highlights.scm",

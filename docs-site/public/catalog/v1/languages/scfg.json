@@ -5,6 +5,9 @@
     "scfg"
   ],
   "grammar": "github.com/rockorager/tree-sitter-scfg@d850fd470445d73de318a21d734d1e09e29b773c",
+  "grammars": [
+    "github.com/rockorager/tree-sitter-scfg@d850fd470445d73de318a21d734d1e09e29b773c"
+  ],
   "queries_hash": "blake3:6b182b2dd8ceb66c1f618f067f139006ae4588c3e17852ff24d7c0d145ddfaad",
   "query_kinds": [
     "highlights.scm"

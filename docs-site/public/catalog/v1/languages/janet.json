@@ -5,6 +5,9 @@
     "janet"
   ],
   "grammar": "github.com/GrayJack/tree-sitter-janet@64db751b233ba44ce06fa6c729701bdf87779011",
+  "grammars": [
+    "github.com/GrayJack/tree-sitter-janet@64db751b233ba44ce06fa6c729701bdf87779011"
+  ],
   "queries_hash": "blake3:612868a1b862690f6297c2c96e4142abf422ef4cce3193047613c57f249d3e33",
   "query_kinds": [
     "highlights.scm",

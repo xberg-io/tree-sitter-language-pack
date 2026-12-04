@@ -6,6 +6,9 @@
     "gni"
   ],
   "grammar": "github.com/tree-sitter-grammars/tree-sitter-gn@bc06955bc1e3c9ff8e9b2b2a55b38b94da923c05",
+  "grammars": [
+    "github.com/tree-sitter-grammars/tree-sitter-gn@bc06955bc1e3c9ff8e9b2b2a55b38b94da923c05"
+  ],
   "queries_hash": "blake3:45e1d054a68edaca8d7bbcf42f8ac103031a6527eae8b596bedb13319f49a38b",
   "query_kinds": [
     "folds.scm",

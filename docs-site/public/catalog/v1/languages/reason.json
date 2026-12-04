@@ -5,6 +5,9 @@
     "rei"
   ],
   "grammar": "local:grammars/reason",
+  "grammars": [
+    "local:grammars/reason"
+  ],
   "queries_hash": "blake3:32b654a9effa2b08a3ecc19fc3d65f5c7260fd74b30c1553fed28fd22896b29b",
   "query_kinds": [
     "highlights.scm",

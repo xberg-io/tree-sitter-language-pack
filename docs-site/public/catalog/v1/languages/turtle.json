@@ -5,6 +5,9 @@
     "ttl"
   ],
   "grammar": "github.com/GordianDziwis/tree-sitter-turtle@7f789ea7ef765080f71a298fc96b7c957fa24422",
+  "grammars": [
+    "github.com/GordianDziwis/tree-sitter-turtle@7f789ea7ef765080f71a298fc96b7c957fa24422"
+  ],
   "queries_hash": "blake3:af1349b9f5f9a1a6a0404dea36dcc9499bcb25c9adc112b7cc9a93cae41f3262",
   "query_kinds": [],
   "tags_status": "not-applicable",

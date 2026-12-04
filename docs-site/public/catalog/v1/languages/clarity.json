@@ -5,6 +5,9 @@
     "clar"
   ],
   "grammar": "github.com/xlittlerag/tree-sitter-clarity@f3b7520fa336e877fc7bb180902e325d465da052",
+  "grammars": [
+    "github.com/xlittlerag/tree-sitter-clarity@f3b7520fa336e877fc7bb180902e325d465da052"
+  ],
   "queries_hash": "blake3:449b9bc8345db4773eca0598585755243fe8ea5402ef6093e4f380de47f9caa1",
   "query_kinds": [
     "highlights.scm",

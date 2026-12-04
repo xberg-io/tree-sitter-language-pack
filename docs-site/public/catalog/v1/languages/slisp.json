@@ -5,6 +5,9 @@
     "sl"
   ],
   "grammar": "git.sr.ht/~xguerin/tree-sitter-slisp@003be20670aa0da820b7d6fc2d2c7050df5b1454",
+  "grammars": [
+    "git.sr.ht/~xguerin/tree-sitter-slisp@003be20670aa0da820b7d6fc2d2c7050df5b1454"
+  ],
   "queries_hash": "blake3:9603bc61cfc840cc90ad99c57d57dec19a624d3f90106ff2f81d824168ec19e2",
   "query_kinds": [
     "highlights.scm",

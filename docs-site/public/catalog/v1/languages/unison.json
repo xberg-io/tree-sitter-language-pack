@@ -5,6 +5,9 @@
     "u"
   ],
   "grammar": "github.com/kylegoetz/tree-sitter-unison@bd385224a50baa039d0390fc749be0a0a3071b75",
+  "grammars": [
+    "github.com/kylegoetz/tree-sitter-unison@bd385224a50baa039d0390fc749be0a0a3071b75"
+  ],
   "queries_hash": "blake3:c924831a81e4a4af10d946ae61278c702edf0fad69b9f2c5442c1e0c679a1d61",
   "query_kinds": [
     "highlights.scm",

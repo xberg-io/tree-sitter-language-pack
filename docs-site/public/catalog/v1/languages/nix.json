@@ -5,6 +5,9 @@
     "nix"
   ],
   "grammar": "github.com/nix-community/tree-sitter-nix@1633dacf24b23a966b5d136120360cf0c74bf895",
+  "grammars": [
+    "github.com/nix-community/tree-sitter-nix@1633dacf24b23a966b5d136120360cf0c74bf895"
+  ],
   "queries_hash": "blake3:fef7127eacea9a0b672749014010bca87dcea203621f0a8c2c46e66f582c8b2d",
   "query_kinds": [
     "highlights.scm",

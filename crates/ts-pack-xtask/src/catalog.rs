@@ -74,7 +74,11 @@ pub struct LanguageEntry {
     pub name: String,
     pub aliases: Vec<String>,
     pub extensions: Vec<String>,
+    /// Default grammar used when a caller asks for this language.
     pub grammar: String,
+    /// Every grammar that can serve this language, including the default. More
+    /// than one entry represents competing grammars for the same language.
+    pub grammars: Vec<String>,
     pub queries_hash: String,
     pub query_kinds: Vec<String>,
     pub tags_status: TagsStatus,
@@ -276,6 +280,7 @@ fn language_entry(
         aliases: entry.aliases.clone(),
         extensions: entry.extensions.clone(),
         grammar: language_lock.grammar.clone(),
+        grammars: vec![language_lock.grammar.clone()],
         queries_hash: language_lock.queries_hash.clone(),
         query_kinds: kinds,
         tags_status,
@@ -341,14 +346,14 @@ pub fn build(root: &Path, manifest: &Manifest, lock: &Lock) -> Result<Catalog> {
             .get(name)
             .with_context(|| format!("grammars.lock.json has no entry for '{name}'"))?;
         let status = statuses.get(name).expect("statuses covers every manifest language");
-        grammar_languages
-            .entry(language_lock.grammar.clone())
-            .or_default()
-            .push(name.clone());
-        languages.insert(
-            name.clone(),
-            language_entry(root, name, entry, language_lock, status, &coverage)?,
-        );
+        let language = language_entry(root, name, entry, language_lock, status, &coverage)?;
+        if language.grammars.is_empty() || !language.grammars.contains(&language.grammar) {
+            bail!("'{name}' must list its default grammar in `grammars`");
+        }
+        for grammar in &language.grammars {
+            grammar_languages.entry(grammar.clone()).or_default().push(name.clone());
+        }
+        languages.insert(name.clone(), language);
     }
     let grammars = grammar_entries(lock, grammar_languages, &statuses)?;
 

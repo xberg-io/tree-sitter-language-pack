@@ -5,6 +5,9 @@
     "matlab"
   ],
   "grammar": "github.com/acristoffers/tree-sitter-matlab@1bdb8cf5e73620892a199f659ceb9c06d02e4b2f",
+  "grammars": [
+    "github.com/acristoffers/tree-sitter-matlab@1bdb8cf5e73620892a199f659ceb9c06d02e4b2f"
+  ],
   "queries_hash": "blake3:cb9c686159461784c4421ee4f234ccdd6ce01bf7bc8170e7120fa81719084cf1",
   "query_kinds": [
     "folds.scm",

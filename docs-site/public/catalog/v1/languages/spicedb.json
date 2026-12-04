@@ -5,6 +5,9 @@
     "zed"
   ],
   "grammar": "github.com/jzelinskie/tree-sitter-spicedb@6bba27682a2f4e297a8f6fd19539f550d27009e2",
+  "grammars": [
+    "github.com/jzelinskie/tree-sitter-spicedb@6bba27682a2f4e297a8f6fd19539f550d27009e2"
+  ],
   "queries_hash": "blake3:c600ba19f0f3355827ed2d2772dd9316ed342d329b696c7028ef67bb16ddec3f",
   "query_kinds": [
     "highlights.scm",

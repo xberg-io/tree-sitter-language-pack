@@ -5,6 +5,9 @@
     "markdoc"
   ],
   "grammar": "github.com/markdoc-extra/tree-sitter-markdoc@e4211fe541a13350275e4684de79adfebe9a91f8",
+  "grammars": [
+    "github.com/markdoc-extra/tree-sitter-markdoc@e4211fe541a13350275e4684de79adfebe9a91f8"
+  ],
   "queries_hash": "blake3:9fd1ea99b72401901151b0b9ca7c7848743e588b5e48f5ddbc31a73d448c2909",
   "query_kinds": [
     "highlights.scm",

@@ -5,6 +5,9 @@
     "dart"
   ],
   "grammar": "github.com/UserNobody14/tree-sitter-dart@0038280b774b65c1b89ba7fec50624d8baed9fe1",
+  "grammars": [
+    "github.com/UserNobody14/tree-sitter-dart@0038280b774b65c1b89ba7fec50624d8baed9fe1"
+  ],
   "queries_hash": "blake3:2756a28604fd0acbaeeb00da37337fe0e0c28a4bc2238d7d5816704f4ab752ce",
   "query_kinds": [
     "highlights.scm",

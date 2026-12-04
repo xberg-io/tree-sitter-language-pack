@@ -5,6 +5,9 @@
     "ptx"
   ],
   "grammar": "codeberg.org/jer-gremlin/tree-sitter-ptx@9b6684b808d64d3c96b6b925c9f11dc7fdaaf629",
+  "grammars": [
+    "codeberg.org/jer-gremlin/tree-sitter-ptx@9b6684b808d64d3c96b6b925c9f11dc7fdaaf629"
+  ],
   "queries_hash": "blake3:255279dbd40b3914be88fb8775f73e89f43acc3819992d59ce3d5c051fa7c5b9",
   "query_kinds": [
     "highlights.scm",

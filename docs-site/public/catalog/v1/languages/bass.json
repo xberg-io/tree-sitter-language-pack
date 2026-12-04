@@ -3,6 +3,9 @@
   "aliases": [],
   "extensions": [],
   "grammar": "github.com/vito/tree-sitter-bass@28dc7059722be090d04cd751aed915b2fee2f89a",
+  "grammars": [
+    "github.com/vito/tree-sitter-bass@28dc7059722be090d04cd751aed915b2fee2f89a"
+  ],
   "queries_hash": "blake3:039c4c6677a3975d4e8fdb3547b0c38b84e3838c760676d50698503c7542fcfb",
   "query_kinds": [
     "highlights.scm",

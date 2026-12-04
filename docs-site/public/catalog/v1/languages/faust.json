@@ -5,6 +5,9 @@
     "dsp"
   ],
   "grammar": "github.com/khiner/tree-sitter-faust@598a393136ac393839a328e5690c4879d8e040d3",
+  "grammars": [
+    "github.com/khiner/tree-sitter-faust@598a393136ac393839a328e5690c4879d8e040d3"
+  ],
   "queries_hash": "blake3:600cdfc7be37d244066c5fbc0602eda0edba0f12fb3a5133b5f028b85d88e981",
   "query_kinds": [
     "highlights.scm",

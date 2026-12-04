@@ -5,6 +5,9 @@
     "qml"
   ],
   "grammar": "github.com/yuja/tree-sitter-qmljs@de96ed62abded51fcdfcbeaaa120e0dd0d20c697",
+  "grammars": [
+    "github.com/yuja/tree-sitter-qmljs@de96ed62abded51fcdfcbeaaa120e0dd0d20c697"
+  ],
   "queries_hash": "blake3:d4daf8584cce71395ef62cccdf68c9cd6b07262279786573a20974077041b7ba",
   "query_kinds": [
     "highlights.scm",

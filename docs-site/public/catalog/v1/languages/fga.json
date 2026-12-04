@@ -5,6 +5,9 @@
     "fga"
   ],
   "grammar": "github.com/matoous/tree-sitter-fga@b17d4593107baea124197bc8a034579c90e9ff12",
+  "grammars": [
+    "github.com/matoous/tree-sitter-fga@b17d4593107baea124197bc8a034579c90e9ff12"
+  ],
   "queries_hash": "blake3:52e72a1210e3d046a808857a7b42a5283a946034f716c6674c9fbcdc2ea409fd",
   "query_kinds": [
     "highlights.scm",

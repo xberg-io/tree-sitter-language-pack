@@ -5,6 +5,9 @@
     "pml"
   ],
   "grammar": "local:grammars/promela",
+  "grammars": [
+    "local:grammars/promela"
+  ],
   "queries_hash": "blake3:6027d5474c8b0dae7c2cfed97db7c16cdc3439a4098950f122e2e22e71f8b062",
   "query_kinds": [
     "highlights.scm",

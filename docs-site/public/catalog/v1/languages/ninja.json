@@ -5,6 +5,9 @@
     "ninja"
   ],
   "grammar": "github.com/alemuller/tree-sitter-ninja@0a95cfdc0745b6ae82f60d3a339b37f19b7b9267",
+  "grammars": [
+    "github.com/alemuller/tree-sitter-ninja@0a95cfdc0745b6ae82f60d3a339b37f19b7b9267"
+  ],
   "queries_hash": "blake3:efe2097fda9a894ebd4c3a91e2b4e9ac033d00fd75c0ee4046e842a944be8e30",
   "query_kinds": [
     "folds.scm",

@@ -5,6 +5,9 @@
     "dl"
   ],
   "grammar": "github.com/langston-barrett/tree-sitter-souffle@0ca94fad4422bc9a391f81418b5716e3af00ed2f",
+  "grammars": [
+    "github.com/langston-barrett/tree-sitter-souffle@0ca94fad4422bc9a391f81418b5716e3af00ed2f"
+  ],
   "queries_hash": "blake3:621468d7e8960517738c7699680368fc64a175cd9583b9f731c3ed74837e0133",
   "query_kinds": [
     "tags.scm"

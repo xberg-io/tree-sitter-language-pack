@@ -5,6 +5,9 @@
     "brs"
   ],
   "grammar": "github.com/ajdelcimmuto/tree-sitter-brightscript@0c534d56bb04778d0a3510bed5e720d1fe15cb76",
+  "grammars": [
+    "github.com/ajdelcimmuto/tree-sitter-brightscript@0c534d56bb04778d0a3510bed5e720d1fe15cb76"
+  ],
   "queries_hash": "blake3:610866b5bb3381a871081f80eee1946883024e0f93eb1f9094d7d502a5bd2033",
   "query_kinds": [
     "folds.scm",

@@ -5,6 +5,9 @@
     "d"
   ],
   "grammar": "github.com/gdamore/tree-sitter-d@64f27931b4e6fdd75af1102c79bacbca68a8dacc",
+  "grammars": [
+    "github.com/gdamore/tree-sitter-d@64f27931b4e6fdd75af1102c79bacbca68a8dacc"
+  ],
   "queries_hash": "blake3:13b0b69fe6040a9b47ef10222f8627042a4ca2e043c3cb1f801bb7426d8e5c85",
   "query_kinds": [
     "highlights.scm",

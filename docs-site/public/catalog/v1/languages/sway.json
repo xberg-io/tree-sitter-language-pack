@@ -5,6 +5,9 @@
     "sw"
   ],
   "grammar": "github.com/FuelLabs/tree-sitter-sway@9b7845ce06ecb38b040c3940970b4fd0adc331d1",
+  "grammars": [
+    "github.com/FuelLabs/tree-sitter-sway@9b7845ce06ecb38b040c3940970b4fd0adc331d1"
+  ],
   "queries_hash": "blake3:e757f196e9692359983e0a676a82e94e34f58138681f02f2568c6817a80fa485",
   "query_kinds": [
     "highlights.scm",

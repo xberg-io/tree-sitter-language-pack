@@ -5,6 +5,9 @@
     "roc"
   ],
   "grammar": "github.com/faldor20/tree-sitter-roc@19cc6243c82b2f706810ea71fb8d89000b68b335",
+  "grammars": [
+    "github.com/faldor20/tree-sitter-roc@19cc6243c82b2f706810ea71fb8d89000b68b335"
+  ],
   "queries_hash": "blake3:0700b9ac7e64540bf6ba7b98f93c440ec5af3adcba69a7da0681f5d2f110a2b3",
   "query_kinds": [
     "highlights.scm",

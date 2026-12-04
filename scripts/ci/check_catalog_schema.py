@@ -16,53 +16,67 @@ import argparse
 import json
 import sys
 from pathlib import Path
-from typing import TYPE_CHECKING
 
 from jsonschema import Draft202012Validator
-
-if TYPE_CHECKING:
-    from collections.abc import Iterable
 
 DEFAULT_ROOT = Path("docs-site/public/catalog/v1")
 
 
-def _load(path: Path) -> object:
+def _load(path: Path) -> tuple[object | None, str | None]:
     try:
-        return json.loads(path.read_text())
+        return json.loads(path.read_text(encoding="utf-8")), None
     except (OSError, json.JSONDecodeError) as error:
-        raise SystemExit(f"error: cannot read {path}: {error}") from error
+        return None, f"{path}: {error}"
 
 
 def _validate(path: Path, schema_path: Path) -> list[str]:
-    schema = _load(schema_path)
+    schema, error = _load(schema_path)
+    if error:
+        return [error]
     if not isinstance(schema, dict):
         return [f"{schema_path}: schema is not an object"]
+
+    document, error = _load(path)
+    if error:
+        return [error]
+
     validator = Draft202012Validator(schema)
     problems: list[str] = []
-    for error in sorted(validator.iter_errors(_load(path)), key=lambda item: list(item.path)):
-        location = "/".join(str(part) for part in error.absolute_path) or "<root>"
-        problems.append(f"{path}:{location}: {error.message}")
+    for validation_error in sorted(validator.iter_errors(document), key=lambda item: list(item.path)):
+        location = "/".join(str(part) for part in validation_error.absolute_path) or "<root>"
+        problems.append(f"{path}:{location}: {validation_error.message}")
     return problems
 
 
-def _entry_documents(root: Path, directory: str) -> Iterable[Path]:
+def _entry_documents(root: Path, directory: str) -> tuple[list[Path], str | None]:
     path = root / directory
     if not path.is_dir():
-        return []
-    return sorted(path.glob("*.json"))
+        return [], f"{path} is missing"
+    documents = sorted(path.glob("*.json"))
+    if not documents:
+        return [], f"{path} has no documents; the schema check would be vacuous"
+    return documents, None
 
 
-def check(root: Path) -> list[str]:
+def check(root: Path) -> tuple[list[str], int]:
+    """Return ``(problems, validated_document_count)``."""
     if not (root / "catalog.json").is_file():
-        return [f"{root}/catalog.json is missing; run `cargo run -p ts-pack-xtask -- catalog --update`"]
+        return [f"{root}/catalog.json is missing; run `cargo run -p ts-pack-xtask -- catalog --update`"], 0
 
     problems = _validate(root / "catalog.json", root / "schema.json")
     problems.extend(_validate(root / "index.json", root / "index.schema.json"))
-    for path in _entry_documents(root, "grammars"):
-        problems.extend(_validate(path, root / "grammar.schema.json"))
-    for path in _entry_documents(root, "languages"):
-        problems.extend(_validate(path, root / "language.schema.json"))
-    return problems
+    validated = 2
+
+    for directory, schema in (("grammars", "grammar.schema.json"), ("languages", "language.schema.json")):
+        documents, error = _entry_documents(root, directory)
+        if error:
+            problems.append(error)
+            continue
+        validated += len(documents)
+        for path in documents:
+            problems.extend(_validate(path, root / schema))
+
+    return problems, validated
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -70,13 +84,10 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--root", type=Path, default=DEFAULT_ROOT, help=f"catalog root (default: {DEFAULT_ROOT})")
     args = parser.parse_args(argv)
 
-    problems = check(args.root)
+    problems, validated = check(args.root)
     for problem in problems:
         print(f"error: {problem}", file=sys.stderr)
-    documents = (
-        2 + len(list(_entry_documents(args.root, "grammars"))) + len(list(_entry_documents(args.root, "languages")))
-    )
-    print(f"{args.root}: {documents} document(s), {len(problems)} problem(s)")
+    print(f"{args.root}: {validated} document(s), {len(problems)} problem(s)")
     return 1 if problems else 0
 
 

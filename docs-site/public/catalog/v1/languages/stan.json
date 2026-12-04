@@ -5,6 +5,9 @@
     "stan"
   ],
   "grammar": "github.com/WardBrian/tree-sitter-stan/grammars/stan@5cb0af258b56a422da16eb372b1bbe422f136e52",
+  "grammars": [
+    "github.com/WardBrian/tree-sitter-stan/grammars/stan@5cb0af258b56a422da16eb372b1bbe422f136e52"
+  ],
   "queries_hash": "blake3:50a6aefbf55a1010fdbc6683ef03bfa20e5b637637262d39b9a859c9c840cd78",
   "query_kinds": [
     "highlights.scm",

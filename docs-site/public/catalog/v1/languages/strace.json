@@ -5,6 +5,9 @@
     "strace"
   ],
   "grammar": "github.com/sigmaSd/tree-sitter-strace@ac874ddfcc08d689fee1f4533789e06d88388f29",
+  "grammars": [
+    "github.com/sigmaSd/tree-sitter-strace@ac874ddfcc08d689fee1f4533789e06d88388f29"
+  ],
   "queries_hash": "blake3:30b09508c61aea9331fb5e9c6c31328e9fe3c29120556ed095554b2a4145d26f",
   "query_kinds": [
     "highlights.scm"

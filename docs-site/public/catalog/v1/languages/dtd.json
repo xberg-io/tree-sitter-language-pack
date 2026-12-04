@@ -5,6 +5,9 @@
     "dtd"
   ],
   "grammar": "github.com/tree-sitter-grammars/tree-sitter-xml/dtd@5000ae8f22d11fbe93939b05c1e37cf21117162d",
+  "grammars": [
+    "github.com/tree-sitter-grammars/tree-sitter-xml/dtd@5000ae8f22d11fbe93939b05c1e37cf21117162d"
+  ],
   "queries_hash": "blake3:09429ec2fb2c4b18223e5132d1a8e1584d3684228a9d93685d6d55eb7888e44f",
   "query_kinds": [
     "highlights.scm",

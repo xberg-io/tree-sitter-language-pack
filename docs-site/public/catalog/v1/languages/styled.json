@@ -3,6 +3,9 @@
   "aliases": [],
   "extensions": [],
   "grammar": "github.com/mskelton/tree-sitter-styled@319cdcaa0346ba6db668a222d938e5c3569e2a51",
+  "grammars": [
+    "github.com/mskelton/tree-sitter-styled@319cdcaa0346ba6db668a222d938e5c3569e2a51"
+  ],
   "queries_hash": "blake3:af1349b9f5f9a1a6a0404dea36dcc9499bcb25c9adc112b7cc9a93cae41f3262",
   "query_kinds": [],
   "tags_status": "not-applicable",

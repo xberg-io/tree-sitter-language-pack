@@ -5,6 +5,9 @@
     "cmake"
   ],
   "grammar": "github.com/uyha/tree-sitter-cmake@a3ec2b2144daf7132e7ee824d8cab9610523d10f",
+  "grammars": [
+    "github.com/uyha/tree-sitter-cmake@a3ec2b2144daf7132e7ee824d8cab9610523d10f"
+  ],
   "queries_hash": "blake3:21d006ef99ca23fcbe2ea4748aebac0b1065121f9b8a723bacb7c6183ef9e77a",
   "query_kinds": [
     "folds.scm",

@@ -3,6 +3,9 @@
   "aliases": [],
   "extensions": [],
   "grammar": "github.com/tree-sitter-grammars/tree-sitter-wgsl-bevy@d9306a798ede627001a8e5752f775858c8edd7e4",
+  "grammars": [
+    "github.com/tree-sitter-grammars/tree-sitter-wgsl-bevy@d9306a798ede627001a8e5752f775858c8edd7e4"
+  ],
   "queries_hash": "blake3:16b43f8908a23725ad20983f65a4cdf086331329087a148566795c62d13b0db3",
   "query_kinds": [
     "tags.scm"

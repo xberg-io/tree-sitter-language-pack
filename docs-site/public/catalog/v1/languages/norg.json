@@ -5,6 +5,9 @@
     "norg"
   ],
   "grammar": "github.com/nvim-neorg/tree-sitter-norg@d7edfaf89198aab652c7a1f0f818196efedaccfb",
+  "grammars": [
+    "github.com/nvim-neorg/tree-sitter-norg@d7edfaf89198aab652c7a1f0f818196efedaccfb"
+  ],
   "queries_hash": "blake3:888a497dcc0c6e58860e26b1f4b6d914c762abbad3fd6087dccce2307ce9519e",
   "query_kinds": [
     "tags.scm"

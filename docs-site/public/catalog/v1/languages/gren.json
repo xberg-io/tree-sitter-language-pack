@@ -5,6 +5,9 @@
     "gren"
   ],
   "grammar": "github.com/gren-lang/tree-sitter-gren@cecd8ce9b18f1803d37682f33b6224978fd04d31",
+  "grammars": [
+    "github.com/gren-lang/tree-sitter-gren@cecd8ce9b18f1803d37682f33b6224978fd04d31"
+  ],
   "queries_hash": "blake3:145f881353be815d21752dff3c5d2dd188afa84dd884d78a1b868c73b74b13b0",
   "query_kinds": [
     "highlights.scm",

@@ -5,6 +5,9 @@
     "tql"
   ],
   "grammar": "github.com/tenzir/tree-sitter-tql@60cc100febffbcbbfbeff01d5612eac423e127cf",
+  "grammars": [
+    "github.com/tenzir/tree-sitter-tql@60cc100febffbcbbfbeff01d5612eac423e127cf"
+  ],
   "queries_hash": "blake3:6c2d9014beb2b8bf1d88c151e67a68315e1be61a1b9fc8b568ff03e438f53735",
   "query_kinds": [
     "folds.scm",

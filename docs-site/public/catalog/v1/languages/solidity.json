@@ -5,6 +5,9 @@
     "sol"
   ],
   "grammar": "github.com/JoranHonig/tree-sitter-solidity@048fe686cb1fde267243739b8bdbec8fc3a55272",
+  "grammars": [
+    "github.com/JoranHonig/tree-sitter-solidity@048fe686cb1fde267243739b8bdbec8fc3a55272"
+  ],
   "queries_hash": "blake3:a5f4f7f17248eb8a386863f62eba2506f39ddcc46deb9b0a1ba99723e4d8a889",
   "query_kinds": [
     "highlights.scm",

@@ -5,6 +5,9 @@
     "st"
   ],
   "grammar": "github.com/tom95/tree-sitter-smalltalk@f5d63d37ebb135fd0eb0441a51d5ccdf933c6537",
+  "grammars": [
+    "github.com/tom95/tree-sitter-smalltalk@f5d63d37ebb135fd0eb0441a51d5ccdf933c6537"
+  ],
   "queries_hash": "blake3:af21ad66bc5856ed3c5e9315e812692298f5f8a85aec0a29996435a0f8cdc8b4",
   "query_kinds": [
     "highlights.scm",

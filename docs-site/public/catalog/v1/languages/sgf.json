@@ -5,6 +5,9 @@
     "sgf"
   ],
   "grammar": "github.com/lykahb/tree-sitter-sgf@b7e0fb713b29495722e056fdc3dc4f889f6d6ed2",
+  "grammars": [
+    "github.com/lykahb/tree-sitter-sgf@b7e0fb713b29495722e056fdc3dc4f889f6d6ed2"
+  ],
   "queries_hash": "blake3:92c0492d6b0d72c176bad6848d8aec6b4fd942eb163271568d941aa4ecc44a72",
   "query_kinds": [
     "highlights.scm",

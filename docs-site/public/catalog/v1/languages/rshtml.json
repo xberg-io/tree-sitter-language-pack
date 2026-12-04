@@ -3,6 +3,9 @@
   "aliases": [],
   "extensions": [],
   "grammar": "github.com/rshtml/tree-sitter-rshtml@5b87e030cb0effa914f35f2c211b9d2fb1276516",
+  "grammars": [
+    "github.com/rshtml/tree-sitter-rshtml@5b87e030cb0effa914f35f2c211b9d2fb1276516"
+  ],
   "queries_hash": "blake3:0eba51651c3a29bf57e586dbb134e40293bad1c212d3ca455b94717cfe6ae3f7",
   "query_kinds": [
     "highlights.scm",

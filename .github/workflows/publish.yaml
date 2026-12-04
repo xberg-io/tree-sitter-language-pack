@@ -625,11 +625,14 @@ jobs:
           app-id: ${{ secrets.BOT_APP_ID }}
           private-key: ${{ secrets.BOT_APP_PRIVATE_KEY }}
           owner: xberg-io
+          repositories: tree-sitter-language-pack
+          permission-contents: write
 
       - name: Checkout
         uses: actions/checkout@v7
         with:
           ref: ${{ needs.prepare.outputs.checkout_ref }}
+          persist-credentials: false
 
       - name: Download parsers
         uses: actions/download-artifact@v8
@@ -644,10 +647,17 @@ jobs:
           use-sccache: "false"
           install-llvm-cov: "false"
 
+      - name: Setup Python environment
+        uses: xberg-io/actions/setup-python-env@v1
+        with:
+          python-version: "3.14"
+          install-command: "uv sync --no-install-project --no-install-workspace"
+
       - name: Verify the committed catalog
         run: |
           set -euo pipefail
           cargo run --locked -p ts-pack-xtask -- catalog
+          uv run --no-sync python scripts/ci/check_catalog_schema.py
           mkdir -p dist
           cp docs-site/public/catalog/v1/catalog.json "dist/catalog-v1-${{ needs.prepare.outputs.version }}.json"
           cp docs-site/public/catalog/v1/schema.json "dist/catalog-v1-${{ needs.prepare.outputs.version }}.schema.json"

@@ -6,6 +6,9 @@
     "changes"
   ],
   "grammar": "gitlab.com/MggMuggins/tree-sitter-debian@9b3f4b78c45aab8a2f25a5f9e7bbc00995bc3dde",
+  "grammars": [
+    "gitlab.com/MggMuggins/tree-sitter-debian@9b3f4b78c45aab8a2f25a5f9e7bbc00995bc3dde"
+  ],
   "queries_hash": "blake3:7b9433eaf47c6b115609f6cb079705e19c908e975cb46f8f9c34c7a430db8ae7",
   "query_kinds": [
     "highlights.scm"

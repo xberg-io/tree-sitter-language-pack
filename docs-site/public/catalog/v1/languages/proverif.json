@@ -5,6 +5,9 @@
     "pv"
   ],
   "grammar": "codeberg.org/maribu/tree-sitter-proverif@7741807092c4009c1fe4c3648da60ca72b1b80f1",
+  "grammars": [
+    "codeberg.org/maribu/tree-sitter-proverif@7741807092c4009c1fe4c3648da60ca72b1b80f1"
+  ],
   "queries_hash": "blake3:162b34c95c1da645ce8a3b38f88490151748427ae82ae3ea30078e79880d28da",
   "query_kinds": [
     "highlights.scm",

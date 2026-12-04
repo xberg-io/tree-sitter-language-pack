@@ -5,6 +5,9 @@
     "ohm"
   ],
   "grammar": "github.com/novusnota/tree-sitter-ohm@a1de3e748a185a335b446613aaeff1eb10e83cdf",
+  "grammars": [
+    "github.com/novusnota/tree-sitter-ohm@a1de3e748a185a335b446613aaeff1eb10e83cdf"
+  ],
   "queries_hash": "blake3:879a7dfd90d2b10feca1f558144d046c7b920820b3798dc2436a474a2e0167b7",
   "query_kinds": [
     "folds.scm",

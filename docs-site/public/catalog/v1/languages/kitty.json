@@ -3,6 +3,9 @@
   "aliases": [],
   "extensions": [],
   "grammar": "github.com/OXY2DEV/tree-sitter-kitty@0e3eca6e786356bd37b1633f5e8b5a1c864333c1",
+  "grammars": [
+    "github.com/OXY2DEV/tree-sitter-kitty@0e3eca6e786356bd37b1633f5e8b5a1c864333c1"
+  ],
   "queries_hash": "blake3:801ea621e9f8a16b4e545f725fa88cbed63e5548c77286924765075ef8415c67",
   "query_kinds": [
     "highlights.scm",

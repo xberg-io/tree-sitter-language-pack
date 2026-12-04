@@ -5,6 +5,9 @@
     "hdl"
   ],
   "grammar": "github.com/quantonganh/tree-sitter-hdl@2199fdf1d302100a53002ea2cf540999119836a0",
+  "grammars": [
+    "github.com/quantonganh/tree-sitter-hdl@2199fdf1d302100a53002ea2cf540999119836a0"
+  ],
   "queries_hash": "blake3:976f4d6b0d345e348b5096c0423fc8bec38ca3319db96f722a5750577db041d3",
   "query_kinds": [
     "tags.scm"

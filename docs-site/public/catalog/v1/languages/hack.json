@@ -5,6 +5,9 @@
     "hack"
   ],
   "grammar": "github.com/slackhq/tree-sitter-hack@1a7ded90288189746c54861ac144ede97df95081",
+  "grammars": [
+    "github.com/slackhq/tree-sitter-hack@1a7ded90288189746c54861ac144ede97df95081"
+  ],
   "queries_hash": "blake3:ddf2c99620f8978b9a1ac9dc2b0b6ce984acc541752368ffdcc20502a1f0eda6",
   "query_kinds": [
     "highlights.scm",

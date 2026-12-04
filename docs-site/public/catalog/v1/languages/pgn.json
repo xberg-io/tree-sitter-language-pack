@@ -5,6 +5,9 @@
     "pgn"
   ],
   "grammar": "github.com/rolandwalker/tree-sitter-pgn@85fb5a2f09dbd70b0028c04c4177d2e20979211e",
+  "grammars": [
+    "github.com/rolandwalker/tree-sitter-pgn@85fb5a2f09dbd70b0028c04c4177d2e20979211e"
+  ],
   "queries_hash": "blake3:cd7628b5d06a42dc0061d7a53bf4132f57fb13adadc3587e08a04e1d0d908fd5",
   "query_kinds": [
     "highlights.scm"

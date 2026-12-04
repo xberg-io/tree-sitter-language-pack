@@ -10,6 +10,9 @@
     "cnc"
   ],
   "grammar": "github.com/ChocolateNao/tree-sitter-gcode@da768871465f38eab6264495ca22779e99986ac7",
+  "grammars": [
+    "github.com/ChocolateNao/tree-sitter-gcode@da768871465f38eab6264495ca22779e99986ac7"
+  ],
   "queries_hash": "blake3:73aaabb88a1137393113510596053b6a807cb86572b89cfffe14b62cdb71db2f",
   "query_kinds": [
     "highlights.scm",

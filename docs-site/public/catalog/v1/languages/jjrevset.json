@@ -5,6 +5,9 @@
     "jjrevset"
   ],
   "grammar": "github.com/bryceberger/tree-sitter-jjrevset@d9af23944b884ec528b505f41d81923bb3136a51",
+  "grammars": [
+    "github.com/bryceberger/tree-sitter-jjrevset@d9af23944b884ec528b505f41d81923bb3136a51"
+  ],
   "queries_hash": "blake3:af1349b9f5f9a1a6a0404dea36dcc9499bcb25c9adc112b7cc9a93cae41f3262",
   "query_kinds": [],
   "tags_status": "not-applicable",

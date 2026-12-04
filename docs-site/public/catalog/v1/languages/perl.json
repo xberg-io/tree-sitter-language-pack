@@ -6,6 +6,9 @@
     "pm"
   ],
   "grammar": "github.com/tree-sitter-perl/tree-sitter-perl@42f05ca7d82fddc9ef3fb58b4d287bda46bebc96",
+  "grammars": [
+    "github.com/tree-sitter-perl/tree-sitter-perl@42f05ca7d82fddc9ef3fb58b4d287bda46bebc96"
+  ],
   "queries_hash": "blake3:d63536e3a0225eae92c8fbc2436905b8802e8bd15f4ccee69340960e83d648c6",
   "query_kinds": [
     "folds.scm",

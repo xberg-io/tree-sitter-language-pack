@@ -5,6 +5,9 @@
     "rdl"
   ],
   "grammar": "github.com/SystemRDL/tree-sitter-systemrdl@2c27e329f7724e39f40439e68e22133e285a3e3b",
+  "grammars": [
+    "github.com/SystemRDL/tree-sitter-systemrdl@2c27e329f7724e39f40439e68e22133e285a3e3b"
+  ],
   "queries_hash": "blake3:d3b36debe72c8ff3aa4e8e178955d6def56374963784636def515e7a07094a2f",
   "query_kinds": [
     "tags.scm"

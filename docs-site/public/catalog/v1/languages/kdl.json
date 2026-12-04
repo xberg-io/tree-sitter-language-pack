@@ -5,6 +5,9 @@
     "kdl"
   ],
   "grammar": "github.com/tree-sitter-grammars/tree-sitter-kdl@e8ff98a113e175b84b92ec2096820517c1e10a66",
+  "grammars": [
+    "github.com/tree-sitter-grammars/tree-sitter-kdl@e8ff98a113e175b84b92ec2096820517c1e10a66"
+  ],
   "queries_hash": "blake3:10523c3172d20f1ba83d8f40b681391993a16287dc04b30095567ab9b20c8acd",
   "query_kinds": [
     "folds.scm",

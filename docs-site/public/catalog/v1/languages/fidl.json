@@ -5,6 +5,9 @@
     "fidl"
   ],
   "grammar": "github.com/google/tree-sitter-fidl@bd81f6429a1539b05f52a4344bc9f6ac11d73d1f",
+  "grammars": [
+    "github.com/google/tree-sitter-fidl@bd81f6429a1539b05f52a4344bc9f6ac11d73d1f"
+  ],
   "queries_hash": "blake3:c4ba9c53261139f271f366dcb51b98cd42e6355dded60e9e37bf99d1ef53372f",
   "query_kinds": [
     "folds.scm",

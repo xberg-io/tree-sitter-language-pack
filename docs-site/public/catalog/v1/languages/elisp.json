@@ -5,6 +5,9 @@
     "el"
   ],
   "grammar": "github.com/Wilfred/tree-sitter-elisp@0cbf0906d9ee707c8c109422fba9cdd17ae13dcf",
+  "grammars": [
+    "github.com/Wilfred/tree-sitter-elisp@0cbf0906d9ee707c8c109422fba9cdd17ae13dcf"
+  ],
   "queries_hash": "blake3:993d34878d64c50ca1235ab240d966375ca579400bf97b9d6600c07eb85d9da5",
   "query_kinds": [
     "highlights.scm",

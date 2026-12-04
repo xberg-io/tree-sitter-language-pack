@@ -5,6 +5,9 @@
     "pro"
   ],
   "grammar": "github.com/Rukiza/tree-sitter-prolog@c246cf2bf36590a3cb4de380205376d3c46208e8",
+  "grammars": [
+    "github.com/Rukiza/tree-sitter-prolog@c246cf2bf36590a3cb4de380205376d3c46208e8"
+  ],
   "queries_hash": "blake3:fdf8b2b458fff54cec1fed02e55fe0ce050524ce81cfa365a8b2579858d39f21",
   "query_kinds": [
     "tags.scm"

@@ -5,6 +5,9 @@
     "kk"
   ],
   "grammar": "github.com/koka-community/tree-sitter-koka@07b1ce29a06656b552f7f198e572499062ccfffe#patches:e35cd899a576",
+  "grammars": [
+    "github.com/koka-community/tree-sitter-koka@07b1ce29a06656b552f7f198e572499062ccfffe#patches:e35cd899a576"
+  ],
   "queries_hash": "blake3:4229d9643b999794f680a69a95ac7eafdfbdf8a2a5eeb53dc9b6e5ce84436b3f",
   "query_kinds": [
     "highlights.scm",

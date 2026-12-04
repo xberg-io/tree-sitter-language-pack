@@ -5,6 +5,9 @@
     "haml"
   ],
   "grammar": "github.com/vitallium/tree-sitter-haml@3d6ebc9b228b7118d52ca8753af830b9d011d505",
+  "grammars": [
+    "github.com/vitallium/tree-sitter-haml@3d6ebc9b228b7118d52ca8753af830b9d011d505"
+  ],
   "queries_hash": "blake3:5e93e484c435ee262471a979dc830bcd4e29857dd19a4aba104801e7e8d3e050",
   "query_kinds": [
     "highlights.scm",

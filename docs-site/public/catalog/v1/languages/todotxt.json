@@ -5,6 +5,9 @@
     "todotxt"
   ],
   "grammar": "github.com/arnarg/tree-sitter-todotxt@3937c5cd105ec4127448651a21aef45f52d19609",
+  "grammars": [
+    "github.com/arnarg/tree-sitter-todotxt@3937c5cd105ec4127448651a21aef45f52d19609"
+  ],
   "queries_hash": "blake3:103a4f22c9d815fcbaab270a8d729c74ad6df9e41eb4da8795d49f66db4e4ae6",
   "query_kinds": [
     "highlights.scm"

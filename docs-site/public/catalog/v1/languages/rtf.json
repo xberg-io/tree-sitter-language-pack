@@ -5,6 +5,9 @@
     "rtf"
   ],
   "grammar": "github.com/GoodNotes/tree-sitter-rtf@3bbc47cb5d991bef4ebab1118459f6c8d5064c54",
+  "grammars": [
+    "github.com/GoodNotes/tree-sitter-rtf@3bbc47cb5d991bef4ebab1118459f6c8d5064c54"
+  ],
   "queries_hash": "blake3:af1349b9f5f9a1a6a0404dea36dcc9499bcb25c9adc112b7cc9a93cae41f3262",
   "query_kinds": [],
   "tags_status": "not-applicable",

@@ -3,6 +3,9 @@
   "aliases": [],
   "extensions": [],
   "grammar": "github.com/tree-sitter-grammars/tree-sitter-hyprlang@cecd6b748107d9da1f7b4ca03ef95f1f71d93b8f",
+  "grammars": [
+    "github.com/tree-sitter-grammars/tree-sitter-hyprlang@cecd6b748107d9da1f7b4ca03ef95f1f71d93b8f"
+  ],
   "queries_hash": "blake3:bb31778b4ce16f5809db04e0d9bcb5f22105613adbab362055841110acc9cb31",
   "query_kinds": [
     "folds.scm",

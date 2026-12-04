@@ -5,6 +5,9 @@
     "hx"
   ],
   "grammar": "github.com/vantreeseba/tree-sitter-haxe@a25faf5efa842502a326ec803cfbe5a442a11e7c",
+  "grammars": [
+    "github.com/vantreeseba/tree-sitter-haxe@a25faf5efa842502a326ec803cfbe5a442a11e7c"
+  ],
   "queries_hash": "blake3:3f9b9aa0cc0f77a4880f867b42ac33a1496b4152b42fae071d717d6d15051e8e",
   "query_kinds": [
     "folds.scm",

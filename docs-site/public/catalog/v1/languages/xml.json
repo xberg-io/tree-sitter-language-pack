@@ -7,6 +7,9 @@
     "xslt"
   ],
   "grammar": "github.com/tree-sitter-grammars/tree-sitter-xml/xml@5000ae8f22d11fbe93939b05c1e37cf21117162d",
+  "grammars": [
+    "github.com/tree-sitter-grammars/tree-sitter-xml/xml@5000ae8f22d11fbe93939b05c1e37cf21117162d"
+  ],
   "queries_hash": "blake3:493bbac0cd05d294bac608fdaaf16453ddb7a592ca9a3d3c6fb54e19a542f461",
   "query_kinds": [
     "highlights.scm"

@@ -5,6 +5,9 @@
     "blade"
   ],
   "grammar": "github.com/EmranMR/tree-sitter-blade@b5291d1ba207a8ebb8383b2ecb8a8a6535210a50",
+  "grammars": [
+    "github.com/EmranMR/tree-sitter-blade@b5291d1ba207a8ebb8383b2ecb8a8a6535210a50"
+  ],
   "queries_hash": "blake3:014553aec6686ff52998380a60375017515cc8319ae49694be9b495265f4c66f",
   "query_kinds": [
     "highlights.scm",

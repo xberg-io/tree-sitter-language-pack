@@ -130,7 +130,7 @@ fn write_definition_tables(f: &mut fs::File, definitions: &BTreeMap<String, Lang
     )
     .unwrap();
     for (alias, name) in aliases {
-        writeln!(f, "    (\"{alias}\", \"{name}\"),").unwrap();
+        writeln!(f, "    ({alias:?}, {name:?}),").unwrap();
     }
     writeln!(f, "];").unwrap();
 }

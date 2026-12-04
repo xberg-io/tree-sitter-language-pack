@@ -6,6 +6,9 @@
     "gql"
   ],
   "grammar": "local:grammars/graphql",
+  "grammars": [
+    "local:grammars/graphql"
+  ],
   "queries_hash": "blake3:0166a6c43ed6ce275b9c55b9599d403ce38d330cd57152ecae4a73222afb26bd",
   "query_kinds": [
     "highlights.scm",

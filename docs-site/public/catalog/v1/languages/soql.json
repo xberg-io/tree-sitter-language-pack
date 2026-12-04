@@ -5,6 +5,9 @@
     "soql"
   ],
   "grammar": "github.com/aheber/tree-sitter-sfapex/soql@06b8d2dc9258066df4139592c876bf5c37ce9fe5",
+  "grammars": [
+    "github.com/aheber/tree-sitter-sfapex/soql@06b8d2dc9258066df4139592c876bf5c37ce9fe5"
+  ],
   "queries_hash": "blake3:c45c361e0a8b885d918be7118ff350a9c2b82c9dc6ae9eb5b36107027c91826f",
   "query_kinds": [
     "highlights.scm"

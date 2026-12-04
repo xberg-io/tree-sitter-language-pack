@@ -3,6 +3,9 @@
   "aliases": [],
   "extensions": [],
   "grammar": "github.com/Ra77a3l3-jar/tree-sitter-basic@a98449c11d6c688b54c1ca132148a62d7e586a2a",
+  "grammars": [
+    "github.com/Ra77a3l3-jar/tree-sitter-basic@a98449c11d6c688b54c1ca132148a62d7e586a2a"
+  ],
   "queries_hash": "blake3:d399ad95fdc67669e5211fdb1288fae18197c73814763c033817c95b444bed18",
   "query_kinds": [
     "highlights.scm",

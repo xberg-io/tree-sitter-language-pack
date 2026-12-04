@@ -6,6 +6,9 @@
     "pot"
   ],
   "grammar": "github.com/tree-sitter-grammars/tree-sitter-po@bd860a0f57f697162bf28e576674be9c1500db5e",
+  "grammars": [
+    "github.com/tree-sitter-grammars/tree-sitter-po@bd860a0f57f697162bf28e576674be9c1500db5e"
+  ],
   "queries_hash": "blake3:967d2892ff20cfa71713454a2bc4cf731bcc08e4fb356511a493fe9ba59289cb",
   "query_kinds": [
     "folds.scm",

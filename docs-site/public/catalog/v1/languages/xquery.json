@@ -7,6 +7,9 @@
     "xquery"
   ],
   "grammar": "local:grammars/xquery",
+  "grammars": [
+    "local:grammars/xquery"
+  ],
   "queries_hash": "blake3:fdf7c19d7869cf1f60a2af8cf6e1ff617d5c606594f9dfe3a23a485c1f805d93",
   "query_kinds": [
     "highlights.scm",

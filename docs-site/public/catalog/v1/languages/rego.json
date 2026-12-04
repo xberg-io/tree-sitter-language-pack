@@ -5,6 +5,9 @@
     "rego"
   ],
   "grammar": "github.com/FallenAngel97/tree-sitter-rego@da2a1f63cd877efb05d56de61fe516e90012b9a7",
+  "grammars": [
+    "github.com/FallenAngel97/tree-sitter-rego@da2a1f63cd877efb05d56de61fe516e90012b9a7"
+  ],
   "queries_hash": "blake3:07246da308e629c6701007b73c250d05eef403fb0afbe9b102973c6f7aae4ad4",
   "query_kinds": [
     "highlights.scm",

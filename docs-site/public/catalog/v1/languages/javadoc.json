@@ -3,6 +3,9 @@
   "aliases": [],
   "extensions": [],
   "grammar": "github.com/rmuir/tree-sitter-javadoc@d2b4d375f354aa70cd61fad28c62e80dd84e3ad2",
+  "grammars": [
+    "github.com/rmuir/tree-sitter-javadoc@d2b4d375f354aa70cd61fad28c62e80dd84e3ad2"
+  ],
   "queries_hash": "blake3:9cce5519ab75ce740ed0fad0ccc2b98b8f9a084364cfdada5facb1a565a6fb4b",
   "query_kinds": [
     "highlights.scm",

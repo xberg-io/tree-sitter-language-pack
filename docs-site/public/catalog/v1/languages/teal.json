@@ -5,6 +5,9 @@
     "tl"
   ],
   "grammar": "github.com/euclidianAce/tree-sitter-teal@ac6b42ffb23d5d52b582c02508dd3524ac0ba3df",
+  "grammars": [
+    "github.com/euclidianAce/tree-sitter-teal@ac6b42ffb23d5d52b582c02508dd3524ac0ba3df"
+  ],
   "queries_hash": "blake3:ba5ecb45d889efd9ffc16ef9dab9f04c535124f1a39419e18125a6c3f8caac6b",
   "query_kinds": [
     "folds.scm",

@@ -3,6 +3,9 @@
   "aliases": [],
   "extensions": [],
   "grammar": "github.com/tree-sitter-grammars/tree-sitter-qmldir@c57e00865a1a6f1cca83340d6dad91f13df55479",
+  "grammars": [
+    "github.com/tree-sitter-grammars/tree-sitter-qmldir@c57e00865a1a6f1cca83340d6dad91f13df55479"
+  ],
   "queries_hash": "blake3:c37197c7f948991293a4f54607fc10b4c55242d1ff314567f72b93cd743e47ce",
   "query_kinds": [
     "highlights.scm",

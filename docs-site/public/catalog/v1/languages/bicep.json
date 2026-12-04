@@ -5,6 +5,9 @@
     "bicep"
   ],
   "grammar": "github.com/tree-sitter-grammars/tree-sitter-bicep@bff59884307c0ab009bd5e81afd9324b46a6c0f9",
+  "grammars": [
+    "github.com/tree-sitter-grammars/tree-sitter-bicep@bff59884307c0ab009bd5e81afd9324b46a6c0f9"
+  ],
   "queries_hash": "blake3:41cd66a0bbed25d94980fa660aaf378ac4c603c84944f4f02904fc1f0b1e52b0",
   "query_kinds": [
     "folds.scm",

@@ -5,6 +5,9 @@
     "edoc"
   ],
   "grammar": "github.com/the-mikedavis/tree-sitter-edoc@74774af7b45dd9cefbf9510328fc6ff2374afc50",
+  "grammars": [
+    "github.com/the-mikedavis/tree-sitter-edoc@74774af7b45dd9cefbf9510328fc6ff2374afc50"
+  ],
   "queries_hash": "blake3:af1349b9f5f9a1a6a0404dea36dcc9499bcb25c9adc112b7cc9a93cae41f3262",
   "query_kinds": [],
   "tags_status": "not-applicable",

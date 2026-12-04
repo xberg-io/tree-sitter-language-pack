@@ -6,6 +6,9 @@
     "bi"
   ],
   "grammar": "github.com/Ra77a3l3-jar/tree-sitter-freebasic@dbf696adb4c0b9c020074e75043c90592981ee7f",
+  "grammars": [
+    "github.com/Ra77a3l3-jar/tree-sitter-freebasic@dbf696adb4c0b9c020074e75043c90592981ee7f"
+  ],
   "queries_hash": "blake3:7d2beb0095e2c8f080dc366743c8470e9a4f36f61e8dd2f852eda82b5ceffda8",
   "query_kinds": [
     "highlights.scm",

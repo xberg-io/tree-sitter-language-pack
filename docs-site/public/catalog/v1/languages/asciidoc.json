@@ -6,6 +6,9 @@
     "asciidoc"
   ],
   "grammar": "github.com/cathaysia/tree-sitter-asciidoc/tree-sitter-asciidoc@882e43173427b831cd0d98ab3525501bed6ea214",
+  "grammars": [
+    "github.com/cathaysia/tree-sitter-asciidoc/tree-sitter-asciidoc@882e43173427b831cd0d98ab3525501bed6ea214"
+  ],
   "queries_hash": "blake3:ba7e02c7f2a0c72d2ffad168ef2e73b000b500edca6775af418e38beaefda285",
   "query_kinds": [
     "highlights.scm",

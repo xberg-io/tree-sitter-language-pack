@@ -5,6 +5,9 @@
     "zig"
   ],
   "grammar": "github.com/tree-sitter-grammars/tree-sitter-zig@6479aa13f32f701c383083d8b28360ebd682fb7d",
+  "grammars": [
+    "github.com/tree-sitter-grammars/tree-sitter-zig@6479aa13f32f701c383083d8b28360ebd682fb7d"
+  ],
   "queries_hash": "blake3:afe441998617d078adf0a20f5f84544f857ebf726be88adb8c0acbe07facea8c",
   "query_kinds": [
     "folds.scm",

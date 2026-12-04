@@ -5,6 +5,9 @@
     "capnp"
   ],
   "grammar": "github.com/tree-sitter-grammars/tree-sitter-capnp@7b0883c03e5edd34ef7bcf703194204299d7099f",
+  "grammars": [
+    "github.com/tree-sitter-grammars/tree-sitter-capnp@7b0883c03e5edd34ef7bcf703194204299d7099f"
+  ],
   "queries_hash": "blake3:0548140800cf88de9ce3ef86e97b87ea8fa58ed8cfd98edb2c50e2ecabdb51a4",
   "query_kinds": [
     "folds.scm",

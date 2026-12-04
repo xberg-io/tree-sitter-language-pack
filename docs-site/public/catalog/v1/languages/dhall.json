@@ -5,6 +5,9 @@
     "dhall"
   ],
   "grammar": "github.com/jbellerb/tree-sitter-dhall@62013259b26ac210d5de1abf64cf1b047ef88000",
+  "grammars": [
+    "github.com/jbellerb/tree-sitter-dhall@62013259b26ac210d5de1abf64cf1b047ef88000"
+  ],
   "queries_hash": "blake3:52f22ec94dbb560152c8c9993eb222e4e6449cf7ba8db8fe8c5b00f9cd2ccf97",
   "query_kinds": [
     "highlights.scm",

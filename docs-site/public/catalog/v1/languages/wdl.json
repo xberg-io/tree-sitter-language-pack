@@ -5,6 +5,9 @@
     "wdl"
   ],
   "grammar": "github.com/stjude-rust-labs/tree-sitter-wdl@9ccae12685d890383966baa5be1df17b3b407654",
+  "grammars": [
+    "github.com/stjude-rust-labs/tree-sitter-wdl@9ccae12685d890383966baa5be1df17b3b407654"
+  ],
   "queries_hash": "blake3:d345a810915f3059e3868398ce826615a8166727ec0fae79f6c8fd7cf4aaf0f1",
   "query_kinds": [
     "highlights.scm",

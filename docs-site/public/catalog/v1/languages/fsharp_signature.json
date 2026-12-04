@@ -5,6 +5,9 @@
     "fsi"
   ],
   "grammar": "github.com/ionide/tree-sitter-fsharp/fsharp_signature@2e040feeae1044d9b763b592d83f829de5b4ec82",
+  "grammars": [
+    "github.com/ionide/tree-sitter-fsharp/fsharp_signature@2e040feeae1044d9b763b592d83f829de5b4ec82"
+  ],
   "queries_hash": "blake3:3b59df77a681ab96c8edb825e5e11ab6c17969309b4ab92cf07a32b37c26a67e",
   "query_kinds": [
     "highlights.scm",

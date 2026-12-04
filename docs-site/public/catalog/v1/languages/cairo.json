@@ -5,6 +5,9 @@
     "cairo"
   ],
   "grammar": "github.com/tree-sitter-grammars/tree-sitter-cairo@6238f609bea233040fe927858156dee5515a0745",
+  "grammars": [
+    "github.com/tree-sitter-grammars/tree-sitter-cairo@6238f609bea233040fe927858156dee5515a0745"
+  ],
   "queries_hash": "blake3:99e21e3cb59f71738bb51ae735ba17fccb90ffc84458ebf36b890a08f3d877ab",
   "query_kinds": [
     "folds.scm",

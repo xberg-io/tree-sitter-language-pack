@@ -5,6 +5,9 @@
     "idl"
   ],
   "grammar": "github.com/cathaysia/tree-sitter-idl@bba2a7b82ee5a6619463da9871adf4bdc7ff08c6",
+  "grammars": [
+    "github.com/cathaysia/tree-sitter-idl@bba2a7b82ee5a6619463da9871adf4bdc7ff08c6"
+  ],
   "queries_hash": "blake3:82bdc0a618ce0f1af7d910f29ba9bcf609ffc596a0111303aa7174b16df490cd",
   "query_kinds": [
     "highlights.scm",

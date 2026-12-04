@@ -6,6 +6,9 @@
     "xdefaults"
   ],
   "grammar": "github.com/ValdezFOmar/tree-sitter-xresources@09ba29084c5806adde4208e71ebb5ed165afaf56",
+  "grammars": [
+    "github.com/ValdezFOmar/tree-sitter-xresources@09ba29084c5806adde4208e71ebb5ed165afaf56"
+  ],
   "queries_hash": "blake3:3f4048a48655e42e5a6aa5bb9f3dd76af81f2ef2120db7ca876c837c4ba97d33",
   "query_kinds": [
     "highlights.scm",

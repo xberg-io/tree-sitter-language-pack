@@ -5,6 +5,9 @@
     "varlink"
   ],
   "grammar": "github.com/bachorp/tree-sitter-varlink@95f420e12b703fdc66cd0c2c46c801fe189a178b",
+  "grammars": [
+    "github.com/bachorp/tree-sitter-varlink@95f420e12b703fdc66cd0c2c46c801fe189a178b"
+  ],
   "queries_hash": "blake3:0a912471619024919347aac6832cb43f5c65eb8702f2ae28a8af2e3ee4abe83d",
   "query_kinds": [
     "highlights.scm",

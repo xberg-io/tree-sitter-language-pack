@@ -3,6 +3,9 @@
   "aliases": [],
   "extensions": [],
   "grammar": "github.com/nvim-neorg/tree-sitter-norg-meta@729d4e54fb881ba0ddf0f925ec78401354c7c6db",
+  "grammars": [
+    "github.com/nvim-neorg/tree-sitter-norg-meta@729d4e54fb881ba0ddf0f925ec78401354c7c6db"
+  ],
   "queries_hash": "blake3:9308224aaaae30475fca73cc4c82cb247ee57c3883dee7d0f8abd0cf3b87476b",
   "query_kinds": [
     "highlights.scm"

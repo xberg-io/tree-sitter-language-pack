@@ -5,6 +5,9 @@
     "pem"
   ],
   "grammar": "github.com/tree-sitter-grammars/tree-sitter-pem@e525b177a229b1154fd81bc0691f943028d9e685",
+  "grammars": [
+    "github.com/tree-sitter-grammars/tree-sitter-pem@e525b177a229b1154fd81bc0691f943028d9e685"
+  ],
   "queries_hash": "blake3:68bba89e6b4629767e96ba37ec4a401b81eb872ec632d73550380dd0d7205bb6",
   "query_kinds": [
     "highlights.scm"

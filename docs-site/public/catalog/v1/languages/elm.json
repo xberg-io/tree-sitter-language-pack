@@ -5,6 +5,9 @@
     "elm"
   ],
   "grammar": "github.com/razzeee/tree-sitter-elm@e1e8fea161a1e66f3997855d316be2a43e4e956f",
+  "grammars": [
+    "github.com/razzeee/tree-sitter-elm@e1e8fea161a1e66f3997855d316be2a43e4e956f"
+  ],
   "queries_hash": "blake3:b752c5a2497b20d970a13387ae300a4d8e7a7e4716c34b1bb00a9e8b6681b8a1",
   "query_kinds": [
     "highlights.scm",

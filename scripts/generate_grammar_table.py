@@ -268,34 +268,43 @@ def _abi_compatibility_section(abi_exceptions: list[tuple[str, int]]) -> list[st
             differs from DEFAULT_TARGET_ABI.
 
     Returns:
-        Markdown lines describing ABI compatibility and, if any, the list of
-        grammars that ship at a higher ABI.
+        Markdown lines describing ABI compatibility and, if any, the grammars
+        that ship below or above the default.
     """
     lines = [
         "## ABI Compatibility",
         "",
         (
-            f"The pack ships parsers at tree-sitter ABI {DEFAULT_TARGET_ABI}. These load on any "
-            "consumer tree-sitter runtime from 0.21 through 0.26, so `get_language` passthrough "
-            "works with a bring-your-own-runtime setup across that range."
+            f"The pack defaults to tree-sitter ABI {DEFAULT_TARGET_ABI}. A grammar can ship at a "
+            "different ABI when its vendored parser targets one; the catalog records the value."
         ),
         "",
     ]
 
-    if not abi_exceptions:
-        return lines
+    lower = [(name, abi) for name, abi in abi_exceptions if abi < DEFAULT_TARGET_ABI]
+    higher = [(name, abi) for name, abi in abi_exceptions if abi > DEFAULT_TARGET_ABI]
 
-    lines.extend(
-        [
-            (
-                "The following grammars ship at a higher ABI because their committed `parser.c` "
-                "is too large to regenerate. They require tree-sitter >=0.25:"
-            ),
-            "",
-        ]
-    )
-    lines.extend(f"- {name} (ABI {abi})" for name, abi in sorted(abi_exceptions, key=lambda item: item[0].lower()))
-    lines.append("")
+    if lower:
+        lines.extend(
+            [
+                f"The following grammars ship at a lower ABI than the default ({DEFAULT_TARGET_ABI}):",
+                "",
+            ]
+        )
+        lines.extend(f"- {name} (ABI {abi})" for name, abi in sorted(lower, key=lambda item: item[0].lower()))
+        lines.append("")
+    if higher:
+        lines.extend(
+            [
+                (
+                    f"The following grammars ship at a higher ABI than the default ({DEFAULT_TARGET_ABI}) "
+                    "and require a matching tree-sitter runtime:"
+                ),
+                "",
+            ]
+        )
+        lines.extend(f"- {name} (ABI {abi})" for name, abi in sorted(higher, key=lambda item: item[0].lower()))
+        lines.append("")
     return lines
 
 

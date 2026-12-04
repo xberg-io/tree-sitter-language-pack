@@ -6,6 +6,9 @@
     "4th"
   ],
   "grammar": "github.com/AlexanderBrevig/tree-sitter-forth@7190f2173060d19a2174c96bfb5b7c6f9745512b",
+  "grammars": [
+    "github.com/AlexanderBrevig/tree-sitter-forth@7190f2173060d19a2174c96bfb5b7c6f9745512b"
+  ],
   "queries_hash": "blake3:899ea90100995ca4cdc7e66199bba00357e4e44aa2782eb32ecc89f0115ab7b8",
   "query_kinds": [
     "highlights.scm",

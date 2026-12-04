@@ -3,6 +3,9 @@
   "aliases": [],
   "extensions": [],
   "grammar": "github.com/bezhermoso/tree-sitter-ghostty@a2075c3761a41449bb4faf69794c902dfef6d70e",
+  "grammars": [
+    "github.com/bezhermoso/tree-sitter-ghostty@a2075c3761a41449bb4faf69794c902dfef6d70e"
+  ],
   "queries_hash": "blake3:0b8482056566b9daf7f53fe799ecdf2e1b4389e343a924ba09b6d2cc47563960",
   "query_kinds": [
     "highlights.scm"

@@ -5,6 +5,9 @@
     "wat"
   ],
   "grammar": "github.com/mkatychev/tree-sitter-wasm/wat@ec42b8446502783edad7f34cbfd0d9051ea672ee",
+  "grammars": [
+    "github.com/mkatychev/tree-sitter-wasm/wat@ec42b8446502783edad7f34cbfd0d9051ea672ee"
+  ],
   "queries_hash": "blake3:72ccdd97d03086f3ed25afebda4ade4c7db82fc5db594837ce6aed707690f352",
   "query_kinds": [
     "tags.scm"

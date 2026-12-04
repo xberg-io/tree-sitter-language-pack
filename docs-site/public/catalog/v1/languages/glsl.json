@@ -5,6 +5,9 @@
     "glsl"
   ],
   "grammar": "github.com/theHamsta/tree-sitter-glsl@24a6c8ef698e4480fecf8340d771fbcb5de8fbb4",
+  "grammars": [
+    "github.com/theHamsta/tree-sitter-glsl@24a6c8ef698e4480fecf8340d771fbcb5de8fbb4"
+  ],
   "queries_hash": "blake3:cc6e19f5ac343009541e563b8eaac2e38ca7d55901b5c2c809124eeb42a86d17",
   "query_kinds": [
     "highlights.scm",

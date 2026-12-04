@@ -5,6 +5,9 @@
     "ziggy"
   ],
   "grammar": "github.com/kristoff-it/ziggy/tree-sitter-ziggy@7fc62a537ba3e3a84287025b5b794e0cfaadef2f",
+  "grammars": [
+    "github.com/kristoff-it/ziggy/tree-sitter-ziggy@7fc62a537ba3e3a84287025b5b794e0cfaadef2f"
+  ],
   "queries_hash": "blake3:182093911a29f6653a884cfa131616e64d2ef296e9844d2398d5bd1fdac62a8b",
   "query_kinds": [
     "highlights.scm",

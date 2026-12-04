@@ -6,6 +6,9 @@
     "h"
   ],
   "grammar": "github.com/xberg-io/tree-sitter-c@b0031a28bac8cc3aa270727cf9588ee29ed17327",
+  "grammars": [
+    "github.com/xberg-io/tree-sitter-c@b0031a28bac8cc3aa270727cf9588ee29ed17327"
+  ],
   "queries_hash": "blake3:25f479d3d9a6775b414f2997a096db3cd40f606d7ab7d2768c1b4710328cb1fd",
   "query_kinds": [
     "highlights.scm",

@@ -5,6 +5,9 @@
     "sxhkdrc"
   ],
   "grammar": "github.com/RaafatTurki/tree-sitter-sxhkdrc@440d5f913d9465c9c776a1bd92334d32febcf065",
+  "grammars": [
+    "github.com/RaafatTurki/tree-sitter-sxhkdrc@440d5f913d9465c9c776a1bd92334d32febcf065"
+  ],
   "queries_hash": "blake3:af1349b9f5f9a1a6a0404dea36dcc9499bcb25c9adc112b7cc9a93cae41f3262",
   "query_kinds": [],
   "tags_status": "not-applicable",

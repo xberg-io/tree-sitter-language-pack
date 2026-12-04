@@ -5,6 +5,9 @@
     "ak"
   ],
   "grammar": "github.com/aiken-lang/tree-sitter-aiken@229c5fa484468e0fd13f6264710a7f6cbb7436f1",
+  "grammars": [
+    "github.com/aiken-lang/tree-sitter-aiken@229c5fa484468e0fd13f6264710a7f6cbb7436f1"
+  ],
   "queries_hash": "blake3:1c20e8193597ab7638485a26cf2a18d87298992244033eb20e4b693e0c29b77b",
   "query_kinds": [
     "highlights.scm",

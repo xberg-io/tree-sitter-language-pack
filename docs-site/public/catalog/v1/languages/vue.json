@@ -5,6 +5,9 @@
     "vue"
   ],
   "grammar": "github.com/tree-sitter-grammars/tree-sitter-vue@ce8011a414fdf8091f4e4071752efc376f4afb08",
+  "grammars": [
+    "github.com/tree-sitter-grammars/tree-sitter-vue@ce8011a414fdf8091f4e4071752efc376f4afb08"
+  ],
   "queries_hash": "blake3:f4b24387ff1a6ee5e6be0c03556b336e4576b9e06075421f171ace47cbcf46a4",
   "query_kinds": [
     "folds.scm",

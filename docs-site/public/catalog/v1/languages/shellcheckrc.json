@@ -5,6 +5,9 @@
     "shellcheckrc"
   ],
   "grammar": "codeberg.org/kpbaks/tree-sitter-shellcheckrc@ad3da4e8f7fd72dcc5e93a6b89822c59a7cd10ff",
+  "grammars": [
+    "codeberg.org/kpbaks/tree-sitter-shellcheckrc@ad3da4e8f7fd72dcc5e93a6b89822c59a7cd10ff"
+  ],
   "queries_hash": "blake3:68ceff2bd1cc26f5147ce9578dcc404d88f17481a13a772ad8958b97e354eb8a",
   "query_kinds": [
     "highlights.scm",

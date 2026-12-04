@@ -7,6 +7,9 @@
     "cbl"
   ],
   "grammar": "github.com/nolanlwin/tree-sitter-cobol@6f1a60ad52b52ccb5e794985454c6743531f17d7",
+  "grammars": [
+    "github.com/nolanlwin/tree-sitter-cobol@6f1a60ad52b52ccb5e794985454c6743531f17d7"
+  ],
   "queries_hash": "blake3:c6216a3ad4aa417d318aa3315b00439d61265bab4fb6b5f9df7e7a6677858a8c",
   "query_kinds": [
     "tags.scm"

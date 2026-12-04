@@ -5,6 +5,9 @@
     "alloy"
   ],
   "grammar": "github.com/mattsre/tree-sitter-alloy@58d462b1cdb077682b130caa324f3822aeb00b8e",
+  "grammars": [
+    "github.com/mattsre/tree-sitter-alloy@58d462b1cdb077682b130caa324f3822aeb00b8e"
+  ],
   "queries_hash": "blake3:64a7f2bf5d06ffeb31ecb0b71cb463de6f525cecdd3da46fa855bd5b35330cb2",
   "query_kinds": [
     "highlights.scm"

@@ -5,6 +5,9 @@
     "tcl"
   ],
   "grammar": "github.com/lewis6991/tree-sitter-tcl@90e87ed495a04fd0bf18db4be12b7033cd7402f6",
+  "grammars": [
+    "github.com/lewis6991/tree-sitter-tcl@90e87ed495a04fd0bf18db4be12b7033cd7402f6"
+  ],
   "queries_hash": "blake3:bf32f8d69d7bd3d1085a7bad460a8ae00ceb819f5d32d6423fea184cd4643338",
   "query_kinds": [
     "folds.scm",

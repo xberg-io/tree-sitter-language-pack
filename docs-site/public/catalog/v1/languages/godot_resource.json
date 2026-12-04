@@ -6,6 +6,9 @@
     "tscn"
   ],
   "grammar": "github.com/PrestonKnopp/tree-sitter-godot-resource@302c1895f54bf74d53a08572f7b26a6614209adc",
+  "grammars": [
+    "github.com/PrestonKnopp/tree-sitter-godot-resource@302c1895f54bf74d53a08572f7b26a6614209adc"
+  ],
   "queries_hash": "blake3:af1349b9f5f9a1a6a0404dea36dcc9499bcb25c9adc112b7cc9a93cae41f3262",
   "query_kinds": [],
   "tags_status": "not-applicable",

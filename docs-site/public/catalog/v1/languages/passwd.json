@@ -3,6 +3,9 @@
   "aliases": [],
   "extensions": [],
   "grammar": "github.com/ath3/tree-sitter-passwd@20239395eacdc2e0923a7e5683ad3605aee7b716",
+  "grammars": [
+    "github.com/ath3/tree-sitter-passwd@20239395eacdc2e0923a7e5683ad3605aee7b716"
+  ],
   "queries_hash": "blake3:af1349b9f5f9a1a6a0404dea36dcc9499bcb25c9adc112b7cc9a93cae41f3262",
   "query_kinds": [],
   "tags_status": "not-applicable",

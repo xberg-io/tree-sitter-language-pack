@@ -5,6 +5,9 @@
     "hoon"
   ],
   "grammar": "github.com/urbit-pilled/tree-sitter-hoon@1545137aadcc63660c47db9ad98d02fa602655d0",
+  "grammars": [
+    "github.com/urbit-pilled/tree-sitter-hoon@1545137aadcc63660c47db9ad98d02fa602655d0"
+  ],
   "queries_hash": "blake3:aba88f078861daa3d2a3ba347cec546bf494c91e258d70da296820d9087e1f2c",
   "query_kinds": [
     "highlights.scm",

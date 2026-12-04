@@ -5,6 +5,9 @@
     "smithy"
   ],
   "grammar": "github.com/indoorvivants/tree-sitter-smithy@ec4fe14586f2b0a1bc65d6db17f8d8acd8a90433",
+  "grammars": [
+    "github.com/indoorvivants/tree-sitter-smithy@ec4fe14586f2b0a1bc65d6db17f8d8acd8a90433"
+  ],
   "queries_hash": "blake3:f648af7aa750090cb1dcc03039b84f24b7e10bb14447ad953a72a9c3d02ac8e3",
   "query_kinds": [
     "highlights.scm",

@@ -6,6 +6,9 @@
     "cuda"
   ],
   "grammar": "github.com/tree-sitter-grammars/tree-sitter-cuda@d58080a327756e4d1d16ec329ba7cb2048f6c6cd",
+  "grammars": [
+    "github.com/tree-sitter-grammars/tree-sitter-cuda@d58080a327756e4d1d16ec329ba7cb2048f6c6cd"
+  ],
   "queries_hash": "blake3:6ee68430f66c1384c337cd45d12751c47252e2a3b67c30dd0c9cac768d0082d4",
   "query_kinds": [
     "highlights.scm",

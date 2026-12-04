@@ -6,6 +6,9 @@
     "stpm"
   ],
   "grammar": "github.com/ok-ryoko/tree-sitter-systemtap@f2b378a9af0b7e1192cff67a5fb45508c927205d",
+  "grammars": [
+    "github.com/ok-ryoko/tree-sitter-systemtap@f2b378a9af0b7e1192cff67a5fb45508c927205d"
+  ],
   "queries_hash": "blake3:d633fcc30ae1322af4c24bfce2f3d36414583d5bb1be1a4e2a444e38aaabe89a",
   "query_kinds": [
     "highlights.scm",

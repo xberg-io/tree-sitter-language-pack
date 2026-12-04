@@ -5,6 +5,9 @@
     "hbs"
   ],
   "grammar": "github.com/ember-tooling/tree-sitter-glimmer@c67a73679db2945a686ca45d3e5318d86138e72a",
+  "grammars": [
+    "github.com/ember-tooling/tree-sitter-glimmer@c67a73679db2945a686ca45d3e5318d86138e72a"
+  ],
   "queries_hash": "blake3:0f2eec25363f78dd423940cb70f692d3159ab6c4af659b90e6fc802e6d7b22cf",
   "query_kinds": [
     "folds.scm",

@@ -5,6 +5,9 @@
     "mo"
   ],
   "grammar": "local:grammars/motoko",
+  "grammars": [
+    "local:grammars/motoko"
+  ],
   "queries_hash": "blake3:e5dd73d95d1bce8254144bcadda9f86d00b2e55002febc73c411add49371a2ba",
   "query_kinds": [
     "highlights.scm",

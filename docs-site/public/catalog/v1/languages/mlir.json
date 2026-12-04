@@ -5,6 +5,9 @@
     "mlir"
   ],
   "grammar": "github.com/artagnon/tree-sitter-mlir@a07be11d7689880d6ad867c0dbe1d68e34ddc626",
+  "grammars": [
+    "github.com/artagnon/tree-sitter-mlir@a07be11d7689880d6ad867c0dbe1d68e34ddc626"
+  ],
   "queries_hash": "blake3:23271fdde3aa8ad9c313aedff9e24cbdf969cda085ede53790b032b1bba7fe51",
   "query_kinds": [
     "highlights.scm",

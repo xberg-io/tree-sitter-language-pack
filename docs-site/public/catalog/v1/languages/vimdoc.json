@@ -5,6 +5,9 @@
     "txt"
   ],
   "grammar": "github.com/neovim/tree-sitter-vimdoc@cf5f03718e699c0e37e4f26a4417fb744c714ba2",
+  "grammars": [
+    "github.com/neovim/tree-sitter-vimdoc@cf5f03718e699c0e37e4f26a4417fb744c714ba2"
+  ],
   "queries_hash": "blake3:c179dd6a28c3976d976b0739816efccf5a7ca4a5dd9b7f5735b208ae578755d3",
   "query_kinds": [
     "highlights.scm",
