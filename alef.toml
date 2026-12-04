@@ -1953,6 +1953,7 @@ version = "1.29.0"
 [crates.e2e.registry.packages.zig.platform_hashes]
 "aarch64-apple-darwin" = "tree_sitter_language_pack-1.29.0-jCz0Y4KtUwDdkccMU5xqEuixVOowcl93mgFxH0JRAUai"
 "aarch64-unknown-linux-gnu" = "tree_sitter_language_pack-1.29.0-jCz0Y3KFWAAzlY9AvNEOX00-E5bfJ7PK3HaYLCrj_vmN"
+"x86_64-apple-darwin" = "tree_sitter_language_pack-1.29.0-jCz0YxIbWACbP6CqR9pwZpc9rWmzbBRAp-wuOMRrbSIP"
 "x86_64-pc-windows-msvc" = "tree_sitter_language_pack-1.29.0-jCz0Y78aZwBDY0uSao-Pmt7gw7XfFJqc-FkwFq4CquVX"
 "x86_64-unknown-linux-gnu" = "tree_sitter_language_pack-1.29.0-jCz0Y4IwYQBMw-3CjMmYsUes9ecC5odhBAuX3WJLzqVy"
 
