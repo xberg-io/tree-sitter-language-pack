@@ -11,6 +11,6 @@ RSpec.describe TreeSitterLanguagePack do
   # binding returns a value of the mapped Ruby type. Create-only scaffold seed: alef never
   # regenerates over this file, so replace it with a real suite. ~keep
   it "calls the generated `language_count` module function" do
-    expect(described_class.language_count).to be_a(Integer)
+    expect(described_class.pack_with_config({}).language_count).to be_a(Integer)
   end
 end

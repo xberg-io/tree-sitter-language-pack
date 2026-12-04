@@ -19,18 +19,19 @@
 {% if language == "rust" %}
 
 ```rust
-use tree_sitter_language_pack::{ProcessConfig, get_parser, process};
+use tree_sitter_language_pack::{Pack, ProcessConfig};
 
 fn main() -> Result<(), tree_sitter_language_pack::Error> {
     // Parsers are downloaded on first use and cached for every later call.
+    let pack = Pack::new();
     let config = ProcessConfig::new("python").all();
-    let result = process("def hello():\n    print('world')\n", &config)?;
+    let result = pack.process("def hello():\n    print('world')\n", &config)?;
     println!("Language: {}", result.language);
     println!("Functions: {}", result.structure.len());
     println!("Lines: {}", result.metrics.total_lines);
 
     // Or drop down to the tree-sitter parser directly.
-    let mut parser = get_parser("python")?;
+    let mut parser = pack.parser("python")?;
     if let Some(tree) = parser.parse("def hello(): pass") {
         println!("{}", tree.root_node().to_sexp());
     }

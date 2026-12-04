@@ -90,26 +90,27 @@ cache_dir = ".cache/tree-sitter"
 <Tabs syncKey="lang">
 <TabItem label="Python">
 
-`init()` and `configure()` take a single optional `PackConfig`, not keyword arguments.
+A `Pack` owns its configuration and cache. Build one with `Pack.new()` where the binding exposes
+a default constructor, or with an explicit `PackConfig` through the binding's `pack_with_config`
+/ `packWithConfig` factory (Ruby, Kotlin and Swift use only the factory).
 
 ```python
-from tree_sitter_language_pack import PackConfig, configure, init
+from tree_sitter_language_pack import Pack, PackConfig, pack_with_config
 
-# Pre-download specific languages
-init(PackConfig(languages=["python", "javascript", "rust"]))
+# Default configuration and cache directory.
+pack = Pack.new()
 
-# Download by language group. manifest_groups() lists the names that exist;
-# the published manifest defines only "all".
-init(PackConfig(groups=["all"]))
+# Custom cache directory and a language list.
+config = PackConfig(
+    languages=["python", "javascript", "rust"],
+    cache_dir="/opt/ts-pack-cache",
+)
+pack = pack_with_config(config)
 
-# Combine languages and groups
-init(PackConfig(languages=["python"], groups=["all"]))
-
-# Set custom cache directory (call before first parse)
-configure(PackConfig(cache_dir="/opt/ts-pack-cache"))
-
-# With no argument, init() applies an empty PackConfig
-init()
+# Download what the config names. Groups come from the manifest; the published
+# manifest defines only "all".
+pack.download(config.languages or [])
+pack.download_group("all")
 ```
 
 :::note[TOML loading is Rust-only]
@@ -123,18 +124,21 @@ behalf.
 <TabItem label="Node.js">
 
 ```typescript
-import { init, configure, PackConfig } from "@xberg-io/tree-sitter-language-pack";
+import { Pack, packWithConfig } from "@xberg-io/tree-sitter-language-pack";
 
-init({ languages: ["python", "javascript", "rust"] });
-init({ groups: ["all"] }); // "all" is the only group the manifest defines
-configure({ cacheDir: "/opt/ts-pack-cache" });
+const pack = packWithConfig({
+  cacheDir: "/opt/ts-pack-cache",
+  languages: ["python", "javascript", "rust"],
+});
+pack.download(["python", "javascript", "rust"]);
+pack.downloadGroup("all"); // "all" is the only group the manifest defines
 ```
 
 </TabItem>
 <TabItem label="Rust">
 
 ```rust
-use tree_sitter_language_pack::PackConfig;
+use tree_sitter_language_pack::{Pack, PackConfig};
 use std::path::Path;
 
 // Programmatic configuration
@@ -143,6 +147,10 @@ let config = PackConfig {
     languages: Some(vec!["python".to_string(), "rust".to_string()]),
     groups: None,
 };
+
+// Build a pack with that configuration, then download what it names.
+let pack = Pack::with_config(config.clone())?;
+pack.download(config.languages.unwrap_or_default())?;
 
 // Load from file
 let config = PackConfig::from_toml_file(Path::new("language-pack.toml"))?;
@@ -165,6 +173,38 @@ match PackConfig::try_discover() {
 
 </TabItem>
 </Tabs>
+
+## Process configuration
+
+`ProcessConfig.features` selects which analysis passes `pack.process()` runs. `features = None`
+(the default) means `Feature.DEFAULT`: structure, imports, and exports. An empty list means no
+analysis; a non-empty list enables exactly those features.
+
+| `Feature` | Extracts |
+| --------- | -------- |
+| `structure` | Functions, classes, methods, structs, traits, enums |
+| `imports` | Import and require statements |
+| `exports` | Exported symbols |
+| `comments` | Comments with text and location |
+| `docstrings` | Docstrings and doc comments |
+| `symbols` | Deduplicated identifier list |
+| `diagnostics` | Syntax error nodes |
+| `data_extraction` | Hierarchical key/value tree for data formats |
+
+```python
+from tree_sitter_language_pack import Feature, Pack, ProcessConfig
+
+config = ProcessConfig(
+    language="python",
+    features=[Feature.STRUCTURE, Feature.IMPORTS, Feature.DOCSTRINGS],
+)
+result = Pack.new().process(source, config)
+```
+
+In Rust, the builders `ProcessConfig::new`, `all`, `minimal`, `with_chunking`,
+`with_data_extraction`, `with_max_source_bytes`, and `with_parse_timeout_ms` remain. Bindings
+set the `features` field directly. See [Code intelligence](/guides/intelligence/) for the
+result shape.
 
 ## Build-time environment variables
 
@@ -252,7 +292,7 @@ The downloader trusts the **host OS trust store** by default — the same set of
 Set `TREE_SITTER_LANGUAGE_PACK_TLS_ROOTS=webpki` to force the downloader to trust **only** the bundled Mozilla webpki roots (the historical pre-fix default). Use this on hosts whose platform trust store is intentionally narrowed or where you need byte-for-byte build reproducibility against a known root set:
 
 ```bash
-TREE_SITTER_LANGUAGE_PACK_TLS_ROOTS=webpki python -c "import tree_sitter_language_pack; tree_sitter_language_pack.get_parser('python')"
+TREE_SITTER_LANGUAGE_PACK_TLS_ROOTS=webpki python -c "from tree_sitter_language_pack import Pack; Pack.new().language('python')"
 ```
 
 Set `TREE_SITTER_LANGUAGE_PACK_TLS_ROOTS=platform` to make the default explicit. Any other value falls back to the default (no hard error).

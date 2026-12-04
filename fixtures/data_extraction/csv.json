@@ -11,7 +11,12 @@
       "source_code": "a,b,c\n1,2,3\n",
       "config": {
         "language": "csv",
-        "data_extraction": true
+        "features": [
+          "structure",
+          "imports",
+          "exports",
+          "data_extraction"
+        ]
       }
     },
     "assertions": [
@@ -51,7 +56,12 @@
       "source_code": "x,y,z\n",
       "config": {
         "language": "csv",
-        "data_extraction": true
+        "features": [
+          "structure",
+          "imports",
+          "exports",
+          "data_extraction"
+        ]
       }
     },
     "assertions": [

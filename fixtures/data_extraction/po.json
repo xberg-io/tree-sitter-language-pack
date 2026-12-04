@@ -11,7 +11,12 @@
       "source_code": "msgid \"Hello\"\nmsgstr \"Hallo\"\n",
       "config": {
         "language": "po",
-        "data_extraction": true
+        "features": [
+          "structure",
+          "imports",
+          "exports",
+          "data_extraction"
+        ]
       }
     },
     "assertions": [

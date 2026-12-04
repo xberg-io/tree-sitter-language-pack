@@ -68,7 +68,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - name: Extract structure
-        run: ts-pack process src/main.py --structure
+        run: ts-pack process src/main.py --features structure
 ```
 
 ## Build a smaller image with a parser subset

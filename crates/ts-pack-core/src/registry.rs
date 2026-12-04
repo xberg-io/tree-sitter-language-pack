@@ -7,7 +7,7 @@ use std::sync::{Arc, Mutex};
 use tree_sitter::Language;
 
 use crate::error::Error;
-use crate::grammar_source::{GrammarSource, LanguageMeta};
+use crate::grammar_source::LanguageMeta;
 
 include!(concat!(env!("OUT_DIR"), "/registry_generated.rs"));
 
@@ -437,25 +437,10 @@ pub(crate) struct LibraryDir {
 
 /// Thread-safe registry of tree-sitter language parsers.
 ///
-/// Manages both statically compiled and dynamically loaded language grammars.
-/// Use [`LanguageRegistry::new()`] for the default registry, or access the
-/// global instance via the module-level convenience functions
-/// ([`crate::get_language`], [`crate::available_languages`], etc.).
-///
-/// # Example
-///
-/// ```no_run
-/// use tree_sitter_language_pack::{LanguageRegistry, ProcessConfig};
-///
-/// let registry = LanguageRegistry::new();
-/// let langs = registry.available_languages();
-/// println!("Available: {:?}", langs);
-///
-/// let config = ProcessConfig::new("python").all();
-/// let result = registry.process("def hello(): pass", &config).unwrap();
-/// println!("Structure: {:?}", result.structure);
-/// ```
-pub struct LanguageRegistry {
+/// Internal to the crate: every public operation goes through [`crate::Pack`],
+/// which owns one registry. Manages both statically compiled and dynamically
+/// loaded language grammars.
+pub(crate) struct LanguageRegistry {
     static_lookup: AHashMap<&'static str, fn() -> Language>,
     #[cfg(feature = "dynamic-loading")]
     dynamic_loader: dynamic::DynamicLoader,
@@ -486,42 +471,6 @@ impl LanguageRegistry {
         }
     }
 
-    /// Create a registry with a custom directory for dynamic libraries.
-    ///
-    /// Overrides the default build-time library directory. Useful when
-    /// dynamic grammar shared libraries are stored in a non-standard location.
-    #[cfg_attr(alef, alef(skip))]
-    #[cfg(feature = "dynamic-loading")]
-    pub fn with_libs_dir(libs_dir: PathBuf) -> Self {
-        let mut reg = Self::new();
-        reg.dynamic_loader.libs_dir = libs_dir;
-        reg
-    }
-
-    /// Add an additional directory to search for dynamic libraries.
-    ///
-    /// When [`get_language`](Self::get_language) cannot find a grammar in the
-    /// primary library directory, it searches these extra directories in order.
-    /// Typically used by the download system to register its cache directory.
-    ///
-    /// Takes `&self` (not `&mut self`) because `extra_lib_dirs` uses interior
-    /// mutability via an `Arc<RwLock<...>>`, so the outer registry can remain
-    /// immutable while the directory list is updated.
-    ///
-    /// A poisoned lock is reported as a WARN and the directory is not registered.
-    /// Callers that must distinguish "registered" from "could not register" — the
-    /// download cache registration does, because recording success after a failed
-    /// registration hides the cache directory permanently — should use
-    /// [`Self::try_add_extra_libs_dir`] instead. This signature stays infallible to
-    /// keep the public API source-compatible. ~keep
-    #[cfg_attr(alef, alef(skip))]
-    #[cfg(feature = "dynamic-loading")]
-    pub fn add_extra_libs_dir(&self, dir: PathBuf) {
-        if let Err(error) = self.try_add_extra_libs_dir(dir) {
-            tracing::warn!(%error, "failed to register an extra library directory; it will not be searched");
-        }
-    }
-
     /// Add an additional directory to search for dynamic libraries, reporting failure.
     ///
     /// Registered directories keep the historical unverified behaviour: hand-built
@@ -535,7 +484,7 @@ impl LanguageRegistry {
     /// retry: a caller registering a directory needs to know registration did not
     /// happen, or it can silently believe a cache directory is searched when it
     /// never was. ~keep
-    #[cfg(feature = "dynamic-loading")]
+    #[cfg(all(feature = "dynamic-loading", test))]
     pub(crate) fn try_add_extra_libs_dir(&self, dir: PathBuf) -> Result<(), Error> {
         self.try_add_library_dir(LibraryDir {
             path: dir,
@@ -753,13 +702,13 @@ impl LanguageRegistry {
     /// cached process-wide, so repeat calls are cheap. ~keep
     ///
     /// ```no_run
-    /// use tree_sitter_language_pack::{detect_language_from_extension, LanguageRegistry};
+    /// use tree_sitter_language_pack::{Pack, detect_language_from_extension};
     ///
-    /// let registry = LanguageRegistry::new();
-    /// // Extension detection uses the static ext table for all 371 grammars.
+    /// let pack = Pack::new();
+    /// // Extension detection uses the static ext table for all 426 grammars.
     /// let lang = detect_language_from_extension("feature"); // always returns Some("gherkin")
     /// // Parser availability depends on what is compiled in or cached on disk.
-    /// let can_parse = lang.map(|name| registry.has_parser(name)).unwrap_or(false);
+    /// let can_parse = lang.map(|name| pack.has_parser(name)).unwrap_or(false);
     /// ```
     pub fn has_parser(&self, name: &str) -> bool {
         self.get_language(name).is_ok()
@@ -825,43 +774,6 @@ impl LanguageRegistry {
         }
 
         false
-    }
-
-    /// Return the embedded grammar identity for a language.
-    ///
-    /// The identity is generated at build time from `sources/grammars.lock.json`;
-    /// no file is hashed and no library is loaded, so a downloaded grammar and a
-    /// cached one report the same value. Aliases resolve to their canonical
-    /// language.
-    ///
-    /// # Errors
-    ///
-    /// Returns [`Error::LanguageNotFound`] when the name is not a known language.
-    ///
-    /// # Example
-    ///
-    /// ```
-    /// use tree_sitter_language_pack::LanguageRegistry;
-    ///
-    /// let registry = LanguageRegistry::new();
-    /// let source = registry.language_source("shell")?;
-    /// assert_eq!(source.language, "bash");
-    /// assert!(source.source_hash.starts_with("blake3:"));
-    /// # Ok::<(), tree_sitter_language_pack::Error>(())
-    /// ```
-    pub fn language_source(&self, name: &str) -> Result<GrammarSource, Error> {
-        let name = resolve_alias(name);
-        match LANGUAGE_META.binary_search_by(|meta| meta.language.cmp(name)) {
-            Ok(index) => Ok(GrammarSource::from_meta(&LANGUAGE_META[index])),
-            Err(_) => Err(Error::LanguageNotFound(name.to_string())),
-        }
-    }
-
-    /// Return the embedded grammar identity for every known language, sorted by name.
-    ///
-    /// Does not depend on what is downloaded or compiled into this build.
-    pub fn language_sources(&self) -> Vec<GrammarSource> {
-        LANGUAGE_META.iter().map(GrammarSource::from_meta).collect()
     }
 
     /// Return the total number of available languages (including aliases).

@@ -10,30 +10,6 @@ public func downloadManagerDownloadAllBestEffort(_ client: DownloadManagerRef) t
 public func downloadManagerCleanCache(_ client: DownloadManagerRef) throws -> () {
     try { let val = __swift_bridge__$download_manager_clean_cache(client.ptr); if val != nil { throw AlefBridgeError(ptr: val!) } else { return } }()
 }
-public func languageRegistryGetLanguage<GenericIntoRustString: IntoRustString>(_ client: LanguageRegistryRef, _ name: GenericIntoRustString) throws -> Language {
-    try { let val = __swift_bridge__$language_registry_get_language(client.ptr, { let rustString = name.intoRustString(); rustString.isOwned = false; return rustString.ptr }()); if val.is_ok { return Language(ptr: val.ok_or_err!) } else { throw AlefBridgeError(ptr: val.ok_or_err!) } }()
-}
-public func __alef_owned_vec_language_registry_available_languages(_ client: LanguageRegistryRef) -> RustVec<RustString> {
-    RustVec(ptr: __swift_bridge__$language_registry_available_languages(client.ptr))
-}
-public func languageRegistryHasParser<GenericIntoRustString: IntoRustString>(_ client: LanguageRegistryRef, _ name: GenericIntoRustString) -> Bool {
-    __swift_bridge__$language_registry_has_parser(client.ptr, { let rustString = name.intoRustString(); rustString.isOwned = false; return rustString.ptr }())
-}
-public func languageRegistryHasLanguage<GenericIntoRustString: IntoRustString>(_ client: LanguageRegistryRef, _ name: GenericIntoRustString) -> Bool {
-    __swift_bridge__$language_registry_has_language(client.ptr, { let rustString = name.intoRustString(); rustString.isOwned = false; return rustString.ptr }())
-}
-public func languageRegistryLanguageSource<GenericIntoRustString: IntoRustString>(_ client: LanguageRegistryRef, _ name: GenericIntoRustString) throws -> GrammarSource {
-    try { let val = __swift_bridge__$language_registry_language_source(client.ptr, { let rustString = name.intoRustString(); rustString.isOwned = false; return rustString.ptr }()); if val.is_ok { return GrammarSource(ptr: val.ok_or_err!) } else { throw AlefBridgeError(ptr: val.ok_or_err!) } }()
-}
-public func __alef_owned_vec_language_registry_language_sources(_ client: LanguageRegistryRef) -> RustVec<GrammarSource> {
-    RustVec(ptr: __swift_bridge__$language_registry_language_sources(client.ptr))
-}
-public func languageRegistryLanguageCount(_ client: LanguageRegistryRef) -> UInt {
-    __swift_bridge__$language_registry_language_count(client.ptr)
-}
-public func languageRegistryProcess<GenericIntoRustString: IntoRustString>(_ client: LanguageRegistryRef, _ source: GenericIntoRustString, _ config: ProcessConfigRef) throws -> ProcessResult {
-    try { let val = __swift_bridge__$language_registry_process(client.ptr, { let rustString = source.intoRustString(); rustString.isOwned = false; return rustString.ptr }(), config.ptr); if val.is_ok { return ProcessResult(ptr: val.ok_or_err!) } else { throw AlefBridgeError(ptr: val.ok_or_err!) } }()
-}
 public func nodeKind(_ client: NodeRef) -> RustString {
     RustString(ptr: __swift_bridge__$node_kind(client.ptr))
 }
@@ -93,6 +69,69 @@ public func nodeToSexp(_ client: NodeRef) -> RustString {
 }
 public func nodeWalk(_ client: NodeRef) -> TreeCursor {
     TreeCursor(ptr: __swift_bridge__$node_walk(client.ptr))
+}
+public func packConfiguration(_ client: PackRef) -> PackConfig {
+    PackConfig(ptr: __swift_bridge__$pack_configuration(client.ptr))
+}
+public func packLanguage<GenericIntoRustString: IntoRustString>(_ client: PackRef, _ name: GenericIntoRustString) throws -> Language {
+    try { let val = __swift_bridge__$pack_language(client.ptr, { let rustString = name.intoRustString(); rustString.isOwned = false; return rustString.ptr }()); if val.is_ok { return Language(ptr: val.ok_or_err!) } else { throw AlefBridgeError(ptr: val.ok_or_err!) } }()
+}
+public func packLanguageWithDeadline<GenericIntoRustString: IntoRustString>(_ client: PackRef, _ name: GenericIntoRustString, _ deadline_secs: Double) throws -> Language {
+    try { let val = __swift_bridge__$pack_language_with_deadline(client.ptr, { let rustString = name.intoRustString(); rustString.isOwned = false; return rustString.ptr }(), deadline_secs); if val.is_ok { return Language(ptr: val.ok_or_err!) } else { throw AlefBridgeError(ptr: val.ok_or_err!) } }()
+}
+public func packLanguageCacheOnly<GenericIntoRustString: IntoRustString>(_ client: PackRef, _ name: GenericIntoRustString) throws -> Language {
+    try { let val = __swift_bridge__$pack_language_cache_only(client.ptr, { let rustString = name.intoRustString(); rustString.isOwned = false; return rustString.ptr }()); if val.is_ok { return Language(ptr: val.ok_or_err!) } else { throw AlefBridgeError(ptr: val.ok_or_err!) } }()
+}
+public func packParser<GenericIntoRustString: IntoRustString>(_ client: PackRef, _ name: GenericIntoRustString) throws -> Parser {
+    try { let val = __swift_bridge__$pack_parser(client.ptr, { let rustString = name.intoRustString(); rustString.isOwned = false; return rustString.ptr }()); if val.is_ok { return Parser(ptr: val.ok_or_err!) } else { throw AlefBridgeError(ptr: val.ok_or_err!) } }()
+}
+public func packProcess<GenericIntoRustString: IntoRustString>(_ client: PackRef, _ source: GenericIntoRustString, _ config: ProcessConfigRef) throws -> ProcessResult {
+    try { let val = __swift_bridge__$pack_process(client.ptr, { let rustString = source.intoRustString(); rustString.isOwned = false; return rustString.ptr }(), config.ptr); if val.is_ok { return ProcessResult(ptr: val.ok_or_err!) } else { throw AlefBridgeError(ptr: val.ok_or_err!) } }()
+}
+public func __alef_owned_vec_pack_available_languages(_ client: PackRef) -> RustVec<RustString> {
+    RustVec(ptr: __swift_bridge__$pack_available_languages(client.ptr))
+}
+public func __alef_owned_vec_pack_downloaded_languages(_ client: PackRef) -> RustVec<RustString> {
+    RustVec(ptr: __swift_bridge__$pack_downloaded_languages(client.ptr))
+}
+public func packHasParser<GenericIntoRustString: IntoRustString>(_ client: PackRef, _ name: GenericIntoRustString) -> Bool {
+    __swift_bridge__$pack_has_parser(client.ptr, { let rustString = name.intoRustString(); rustString.isOwned = false; return rustString.ptr }())
+}
+public func packHasLanguage<GenericIntoRustString: IntoRustString>(_ client: PackRef, _ name: GenericIntoRustString) -> Bool {
+    __swift_bridge__$pack_has_language(client.ptr, { let rustString = name.intoRustString(); rustString.isOwned = false; return rustString.ptr }())
+}
+public func packLanguageCount(_ client: PackRef) -> UInt {
+    __swift_bridge__$pack_language_count(client.ptr)
+}
+public func packCacheDir(_ client: PackRef) throws -> RustString {
+    try { let val = __swift_bridge__$pack_cache_dir(client.ptr); if val.is_ok { return RustString(ptr: val.ok_or_err!) } else { throw AlefBridgeError(ptr: val.ok_or_err!) } }()
+}
+public func packDownload<GenericIntoRustString: IntoRustString>(_ client: PackRef, _ names: RustVec<GenericIntoRustString>) throws -> UInt {
+    try { let val = __swift_bridge__$pack_download(client.ptr, { let val = names; val.isOwned = false; return val.ptr }()); switch val.tag { case __swift_bridge__$ResultUIntAndAlefBridgeError$ResultOk: return val.payload.ok case __swift_bridge__$ResultUIntAndAlefBridgeError$ResultErr: throw AlefBridgeError(ptr: val.payload.err) default: fatalError() } }()
+}
+public func packPrefetch<GenericIntoRustString: IntoRustString>(_ client: PackRef, _ languages: RustVec<GenericIntoRustString>) throws -> () {
+    try { let val = __swift_bridge__$pack_prefetch(client.ptr, { let val = languages; val.isOwned = false; return val.ptr }()); if val != nil { throw AlefBridgeError(ptr: val!) } else { return } }()
+}
+public func packDownloadAll(_ client: PackRef) throws -> UInt {
+    try { let val = __swift_bridge__$pack_download_all(client.ptr); switch val.tag { case __swift_bridge__$ResultUIntAndAlefBridgeError$ResultOk: return val.payload.ok case __swift_bridge__$ResultUIntAndAlefBridgeError$ResultErr: throw AlefBridgeError(ptr: val.payload.err) default: fatalError() } }()
+}
+public func packDownloadGroup<GenericIntoRustString: IntoRustString>(_ client: PackRef, _ name: GenericIntoRustString) throws -> UInt {
+    try { let val = __swift_bridge__$pack_download_group(client.ptr, { let rustString = name.intoRustString(); rustString.isOwned = false; return rustString.ptr }()); switch val.tag { case __swift_bridge__$ResultUIntAndAlefBridgeError$ResultOk: return val.payload.ok case __swift_bridge__$ResultUIntAndAlefBridgeError$ResultErr: throw AlefBridgeError(ptr: val.payload.err) default: fatalError() } }()
+}
+public func __alef_owned_vec_pack_manifest_languages(_ client: PackRef) throws -> RustVec<RustString> {
+    try { let val = __swift_bridge__$pack_manifest_languages(client.ptr); if val.is_ok { return RustVec(ptr: val.ok_or_err!) } else { throw AlefBridgeError(ptr: val.ok_or_err!) } }()
+}
+public func __alef_owned_vec_pack_manifest_groups(_ client: PackRef) throws -> RustVec<RustString> {
+    try { let val = __swift_bridge__$pack_manifest_groups(client.ptr); if val.is_ok { return RustVec(ptr: val.ok_or_err!) } else { throw AlefBridgeError(ptr: val.ok_or_err!) } }()
+}
+public func packCleanCache(_ client: PackRef) throws -> () {
+    try { let val = __swift_bridge__$pack_clean_cache(client.ptr); if val != nil { throw AlefBridgeError(ptr: val!) } else { return } }()
+}
+public func packLanguageSource<GenericIntoRustString: IntoRustString>(_ client: PackRef, _ name: GenericIntoRustString) throws -> GrammarSource {
+    try { let val = __swift_bridge__$pack_language_source(client.ptr, { let rustString = name.intoRustString(); rustString.isOwned = false; return rustString.ptr }()); if val.is_ok { return GrammarSource(ptr: val.ok_or_err!) } else { throw AlefBridgeError(ptr: val.ok_or_err!) } }()
+}
+public func __alef_owned_vec_pack_language_sources(_ client: PackRef) -> RustVec<GrammarSource> {
+    RustVec(ptr: __swift_bridge__$pack_language_sources(client.ptr))
 }
 public func parserSetMaxSourceBytes(_ client: ParserRefMut, _ max_bytes: Optional<UInt>) -> () {
     __swift_bridge__$parser_set_max_source_bytes(client.ptr, max_bytes.intoFfiRepr())
@@ -163,9 +202,6 @@ public func treeCursorFieldName(_ client: TreeCursorRef) -> RustString {
 public func language_noop(_ client: LanguageRef) {
     __swift_bridge__$language_noop(client.ptr)
 }
-public func __alef_owned_vec_available_languages() -> RustVec<RustString> {
-    RustVec(ptr: __swift_bridge__$available_languages())
-}
 public func detectLanguage<GenericIntoRustString: IntoRustString>(_ path: GenericIntoRustString) -> RustString {
     RustString(ptr: __swift_bridge__$detect_language({ let rustString = path.intoRustString(); rustString.isOwned = false; return rustString.ptr }()))
 }
@@ -193,23 +229,11 @@ public func getInjectionsQuery<GenericIntoRustString: IntoRustString>(_ language
 public func getLanguage<GenericIntoRustString: IntoRustString>(_ name: GenericIntoRustString) -> UInt {
     __swift_bridge__$get_language({ let rustString = name.intoRustString(); rustString.isOwned = false; return rustString.ptr }())
 }
-public func getLanguageCacheOnly<GenericIntoRustString: IntoRustString>(_ name: GenericIntoRustString) -> UInt {
-    __swift_bridge__$get_language_cache_only({ let rustString = name.intoRustString(); rustString.isOwned = false; return rustString.ptr }())
-}
 public func getLocalsQuery<GenericIntoRustString: IntoRustString>(_ language: GenericIntoRustString) -> RustString {
     RustString(ptr: __swift_bridge__$get_locals_query({ let rustString = language.intoRustString(); rustString.isOwned = false; return rustString.ptr }()))
 }
-public func getParser<GenericIntoRustString: IntoRustString>(_ name: GenericIntoRustString) throws -> Parser {
-    try { let val = __swift_bridge__$get_parser({ let rustString = name.intoRustString(); rustString.isOwned = false; return rustString.ptr }()); if val.is_ok { return Parser(ptr: val.ok_or_err!) } else { throw AlefBridgeError(ptr: val.ok_or_err!) } }()
-}
 public func getTagsQuery<GenericIntoRustString: IntoRustString>(_ language: GenericIntoRustString) -> RustString {
     RustString(ptr: __swift_bridge__$get_tags_query({ let rustString = language.intoRustString(); rustString.isOwned = false; return rustString.ptr }()))
-}
-public func hasLanguage<GenericIntoRustString: IntoRustString>(_ name: GenericIntoRustString) -> Bool {
-    __swift_bridge__$has_language({ let rustString = name.intoRustString(); rustString.isOwned = false; return rustString.ptr }())
-}
-public func languageCount() -> UInt {
-    __swift_bridge__$language_count()
 }
 public func languageSource<GenericIntoRustString: IntoRustString>(_ name: GenericIntoRustString) throws -> GrammarSource {
     try { let val = __swift_bridge__$language_source({ let rustString = name.intoRustString(); rustString.isOwned = false; return rustString.ptr }()); if val.is_ok { return GrammarSource(ptr: val.ok_or_err!) } else { throw AlefBridgeError(ptr: val.ok_or_err!) } }()
@@ -217,35 +241,11 @@ public func languageSource<GenericIntoRustString: IntoRustString>(_ name: Generi
 public func __alef_owned_vec_language_sources() -> RustVec<GrammarSource> {
     RustVec(ptr: __swift_bridge__$language_sources())
 }
+public func packWithConfig(_ config: PackConfig) throws -> Pack {
+    try { let val = __swift_bridge__$pack_with_config({config.isOwned = false; return config.ptr;}()); if val.is_ok { return Pack(ptr: val.ok_or_err!) } else { throw AlefBridgeError(ptr: val.ok_or_err!) } }()
+}
 public func process<GenericIntoRustString: IntoRustString>(_ source: GenericIntoRustString, _ config: ProcessConfig) throws -> ProcessResult {
     try { let val = __swift_bridge__$process({ let rustString = source.intoRustString(); rustString.isOwned = false; return rustString.ptr }(), {config.isOwned = false; return config.ptr;}()); if val.is_ok { return ProcessResult(ptr: val.ok_or_err!) } else { throw AlefBridgeError(ptr: val.ok_or_err!) } }()
-}
-public func prefetch<GenericIntoRustString: IntoRustString>(_ languages: RustVec<GenericIntoRustString>) throws -> () {
-    try { let val = __swift_bridge__$prefetch({ let val = languages; val.isOwned = false; return val.ptr }()); if val != nil { throw AlefBridgeError(ptr: val!) } else { return } }()
-}
-public func cacheDir() throws -> RustString {
-    try { let val = __swift_bridge__$cache_dir(); if val.is_ok { return RustString(ptr: val.ok_or_err!) } else { throw AlefBridgeError(ptr: val.ok_or_err!) } }()
-}
-public func cleanCache() throws -> () {
-    try { let val = __swift_bridge__$clean_cache(); if val != nil { throw AlefBridgeError(ptr: val!) } else { return } }()
-}
-public func configure(_ config: PackConfig) throws -> () {
-    try { let val = __swift_bridge__$configure({config.isOwned = false; return config.ptr;}()); if val != nil { throw AlefBridgeError(ptr: val!) } else { return } }()
-}
-public func download<GenericIntoRustString: IntoRustString>(_ names: RustVec<GenericIntoRustString>) throws -> UInt {
-    try { let val = __swift_bridge__$download({ let val = names; val.isOwned = false; return val.ptr }()); switch val.tag { case __swift_bridge__$ResultUIntAndAlefBridgeError$ResultOk: return val.payload.ok case __swift_bridge__$ResultUIntAndAlefBridgeError$ResultErr: throw AlefBridgeError(ptr: val.payload.err) default: fatalError() } }()
-}
-public func downloadAll() throws -> UInt {
-    try { let val = __swift_bridge__$download_all(); switch val.tag { case __swift_bridge__$ResultUIntAndAlefBridgeError$ResultOk: return val.payload.ok case __swift_bridge__$ResultUIntAndAlefBridgeError$ResultErr: throw AlefBridgeError(ptr: val.payload.err) default: fatalError() } }()
-}
-public func downloadGroup<GenericIntoRustString: IntoRustString>(_ name: GenericIntoRustString) throws -> UInt {
-    try { let val = __swift_bridge__$download_group({ let rustString = name.intoRustString(); rustString.isOwned = false; return rustString.ptr }()); switch val.tag { case __swift_bridge__$ResultUIntAndAlefBridgeError$ResultOk: return val.payload.ok case __swift_bridge__$ResultUIntAndAlefBridgeError$ResultErr: throw AlefBridgeError(ptr: val.payload.err) default: fatalError() } }()
-}
-public func __alef_owned_vec_downloaded_languages() -> RustVec<RustString> {
-    RustVec(ptr: __swift_bridge__$downloaded_languages())
-}
-public func init_(_ config: PackConfig) throws -> () {
-    try { let val = __swift_bridge__$init_({config.isOwned = false; return config.ptr;}()); if val != nil { throw AlefBridgeError(ptr: val!) } else { return } }()
 }
 public func __alef_owned_vec_manifest_groups() throws -> RustVec<RustString> {
     try { let val = __swift_bridge__$manifest_groups(); if val.is_ok { return RustVec(ptr: val.ok_or_err!) } else { throw AlefBridgeError(ptr: val.ok_or_err!) } }()
@@ -331,6 +331,9 @@ public func docstringFormatFromJson<GenericIntoRustString: IntoRustString>(_ jso
 public func exportKindFromJson<GenericIntoRustString: IntoRustString>(_ json: GenericIntoRustString) throws -> ExportKind {
     try { let val = __swift_bridge__$export_kind_from_json({ let rustString = json.intoRustString(); rustString.isOwned = false; return rustString.ptr }()); if val.is_ok { return ExportKind(ptr: val.ok_or_err!) } else { throw AlefBridgeError(ptr: val.ok_or_err!) } }()
 }
+public func featureFromJson<GenericIntoRustString: IntoRustString>(_ json: GenericIntoRustString) throws -> Feature {
+    try { let val = __swift_bridge__$feature_from_json({ let rustString = json.intoRustString(); rustString.isOwned = false; return rustString.ptr }()); if val.is_ok { return Feature(ptr: val.ok_or_err!) } else { throw AlefBridgeError(ptr: val.ok_or_err!) } }()
+}
 public func structureKindFromJson<GenericIntoRustString: IntoRustString>(_ json: GenericIntoRustString) throws -> StructureKind {
     try { let val = __swift_bridge__$structure_kind_from_json({ let rustString = json.intoRustString(); rustString.isOwned = false; return rustString.ptr }()); if val.is_ok { return StructureKind(ptr: val.ok_or_err!) } else { throw AlefBridgeError(ptr: val.ok_or_err!) } }()
 }
@@ -382,11 +385,11 @@ public func __alef_phantom_vec_input_edit() -> RustVec<InputEdit> {
 public func __alef_phantom_vec_language() -> RustVec<Language> {
     RustVec(ptr: __swift_bridge__$__alef_phantom_vec_language())
 }
-public func __alef_phantom_vec_language_registry() -> RustVec<LanguageRegistry> {
-    RustVec(ptr: __swift_bridge__$__alef_phantom_vec_language_registry())
-}
 public func __alef_phantom_vec_node() -> RustVec<Node> {
     RustVec(ptr: __swift_bridge__$__alef_phantom_vec_node())
+}
+public func __alef_phantom_vec_pack() -> RustVec<Pack> {
+    RustVec(ptr: __swift_bridge__$__alef_phantom_vec_pack())
 }
 public func __alef_phantom_vec_pack_config() -> RustVec<PackConfig> {
     RustVec(ptr: __swift_bridge__$__alef_phantom_vec_pack_config())
@@ -432,6 +435,9 @@ public func __alef_phantom_vec_docstring_format() -> RustVec<DocstringFormat> {
 }
 public func __alef_phantom_vec_export_kind() -> RustVec<ExportKind> {
     RustVec(ptr: __swift_bridge__$__alef_phantom_vec_export_kind())
+}
+public func __alef_phantom_vec_feature() -> RustVec<Feature> {
+    RustVec(ptr: __swift_bridge__$__alef_phantom_vec_feature())
 }
 public func __alef_phantom_vec_structure_kind() -> RustVec<StructureKind> {
     RustVec(ptr: __swift_bridge__$__alef_phantom_vec_structure_kind())
@@ -2030,81 +2036,6 @@ extension InputEdit: Vectorizable {
 }
 
 
-public class LanguageRegistry: LanguageRegistryRefMut {
-    public var isOwned: Bool = true
-
-    public override init(ptr: UnsafeMutableRawPointer) {
-        super.init(ptr: ptr)
-    }
-
-    deinit {
-        if isOwned {
-            __swift_bridge__$LanguageRegistry$_free(ptr)
-        }
-    }
-}
-public class LanguageRegistryRefMut: LanguageRegistryRef {
-    public override init(ptr: UnsafeMutableRawPointer) {
-        super.init(ptr: ptr)
-    }
-}
-public class LanguageRegistryRef {
-    public var ptr: UnsafeMutableRawPointer
-
-    public init(ptr: UnsafeMutableRawPointer) {
-        self.ptr = ptr
-    }
-}
-extension LanguageRegistry: Vectorizable {
-    public static func vecOfSelfNew() -> UnsafeMutableRawPointer {
-        __swift_bridge__$Vec_LanguageRegistry$new()
-    }
-
-    public static func vecOfSelfFree(vecPtr: UnsafeMutableRawPointer) {
-        __swift_bridge__$Vec_LanguageRegistry$drop(vecPtr)
-    }
-
-    public static func vecOfSelfPush(vecPtr: UnsafeMutableRawPointer, value: LanguageRegistry) {
-        __swift_bridge__$Vec_LanguageRegistry$push(vecPtr, {value.isOwned = false; return value.ptr;}())
-    }
-
-    public static func vecOfSelfPop(vecPtr: UnsafeMutableRawPointer) -> Optional<Self> {
-        let pointer = __swift_bridge__$Vec_LanguageRegistry$pop(vecPtr)
-        if pointer == nil {
-            return nil
-        } else {
-            return (LanguageRegistry(ptr: pointer!) as! Self)
-        }
-    }
-
-    public static func vecOfSelfGet(vecPtr: UnsafeMutableRawPointer, index: UInt) -> Optional<LanguageRegistryRef> {
-        let pointer = __swift_bridge__$Vec_LanguageRegistry$get(vecPtr, index)
-        if pointer == nil {
-            return nil
-        } else {
-            return LanguageRegistryRef(ptr: pointer!)
-        }
-    }
-
-    public static func vecOfSelfGetMut(vecPtr: UnsafeMutableRawPointer, index: UInt) -> Optional<LanguageRegistryRefMut> {
-        let pointer = __swift_bridge__$Vec_LanguageRegistry$get_mut(vecPtr, index)
-        if pointer == nil {
-            return nil
-        } else {
-            return LanguageRegistryRefMut(ptr: pointer!)
-        }
-    }
-
-    public static func vecOfSelfAsPtr(vecPtr: UnsafeMutableRawPointer) -> UnsafePointer<LanguageRegistryRef> {
-        UnsafePointer<LanguageRegistryRef>(OpaquePointer(__swift_bridge__$Vec_LanguageRegistry$as_ptr(vecPtr)))
-    }
-
-    public static func vecOfSelfLen(vecPtr: UnsafeMutableRawPointer) -> UInt {
-        __swift_bridge__$Vec_LanguageRegistry$len(vecPtr)
-    }
-}
-
-
 public class Node: NodeRefMut {
     public var isOwned: Bool = true
 
@@ -2176,6 +2107,81 @@ extension Node: Vectorizable {
 
     public static func vecOfSelfLen(vecPtr: UnsafeMutableRawPointer) -> UInt {
         __swift_bridge__$Vec_Node$len(vecPtr)
+    }
+}
+
+
+public class Pack: PackRefMut {
+    public var isOwned: Bool = true
+
+    public override init(ptr: UnsafeMutableRawPointer) {
+        super.init(ptr: ptr)
+    }
+
+    deinit {
+        if isOwned {
+            __swift_bridge__$Pack$_free(ptr)
+        }
+    }
+}
+public class PackRefMut: PackRef {
+    public override init(ptr: UnsafeMutableRawPointer) {
+        super.init(ptr: ptr)
+    }
+}
+public class PackRef {
+    public var ptr: UnsafeMutableRawPointer
+
+    public init(ptr: UnsafeMutableRawPointer) {
+        self.ptr = ptr
+    }
+}
+extension Pack: Vectorizable {
+    public static func vecOfSelfNew() -> UnsafeMutableRawPointer {
+        __swift_bridge__$Vec_Pack$new()
+    }
+
+    public static func vecOfSelfFree(vecPtr: UnsafeMutableRawPointer) {
+        __swift_bridge__$Vec_Pack$drop(vecPtr)
+    }
+
+    public static func vecOfSelfPush(vecPtr: UnsafeMutableRawPointer, value: Pack) {
+        __swift_bridge__$Vec_Pack$push(vecPtr, {value.isOwned = false; return value.ptr;}())
+    }
+
+    public static func vecOfSelfPop(vecPtr: UnsafeMutableRawPointer) -> Optional<Self> {
+        let pointer = __swift_bridge__$Vec_Pack$pop(vecPtr)
+        if pointer == nil {
+            return nil
+        } else {
+            return (Pack(ptr: pointer!) as! Self)
+        }
+    }
+
+    public static func vecOfSelfGet(vecPtr: UnsafeMutableRawPointer, index: UInt) -> Optional<PackRef> {
+        let pointer = __swift_bridge__$Vec_Pack$get(vecPtr, index)
+        if pointer == nil {
+            return nil
+        } else {
+            return PackRef(ptr: pointer!)
+        }
+    }
+
+    public static func vecOfSelfGetMut(vecPtr: UnsafeMutableRawPointer, index: UInt) -> Optional<PackRefMut> {
+        let pointer = __swift_bridge__$Vec_Pack$get_mut(vecPtr, index)
+        if pointer == nil {
+            return nil
+        } else {
+            return PackRefMut(ptr: pointer!)
+        }
+    }
+
+    public static func vecOfSelfAsPtr(vecPtr: UnsafeMutableRawPointer) -> UnsafePointer<PackRef> {
+        UnsafePointer<PackRef>(OpaquePointer(__swift_bridge__$Vec_Pack$as_ptr(vecPtr)))
+    }
+
+    public static func vecOfSelfLen(vecPtr: UnsafeMutableRawPointer) -> UInt {
+        __swift_bridge__$Vec_Pack$len(vecPtr)
     }
 }
 
@@ -2445,11 +2451,6 @@ public class ProcessConfig: ProcessConfigRefMut {
         }
     }
 }
-extension ProcessConfig {
-    public convenience init<GenericIntoRustString: IntoRustString>(_ language: GenericIntoRustString, _ structure: Bool, _ imports: Bool, _ exports: Bool, _ comments: Bool, _ docstrings: Bool, _ symbols: Bool, _ diagnostics: Bool, _ chunk_max_size: Optional<UInt>, _ data_extraction: Bool, _ max_source_bytes: Optional<UInt>, _ parse_timeout_ms: Optional<UInt64>) {
-        self.init(ptr: __swift_bridge__$ProcessConfig$new({ let rustString = language.intoRustString(); rustString.isOwned = false; return rustString.ptr }(), structure, imports, exports, comments, docstrings, symbols, diagnostics, chunk_max_size.intoFfiRepr(), data_extraction, max_source_bytes.intoFfiRepr(), parse_timeout_ms.intoFfiRepr()))
-    }
-}
 public class ProcessConfigRefMut: ProcessConfigRef {
     public override init(ptr: UnsafeMutableRawPointer) {
         super.init(ptr: ptr)
@@ -2467,40 +2468,12 @@ extension ProcessConfigRef {
         RustString(ptr: __swift_bridge__$ProcessConfig$language(ptr))
     }
 
-    public func structure() -> Bool {
-        __swift_bridge__$ProcessConfig$structure(ptr)
-    }
-
-    public func imports() -> Bool {
-        __swift_bridge__$ProcessConfig$imports(ptr)
-    }
-
-    public func exports() -> Bool {
-        __swift_bridge__$ProcessConfig$exports(ptr)
-    }
-
-    public func comments() -> Bool {
-        __swift_bridge__$ProcessConfig$comments(ptr)
-    }
-
-    public func docstrings() -> Bool {
-        __swift_bridge__$ProcessConfig$docstrings(ptr)
-    }
-
-    public func symbols() -> Bool {
-        __swift_bridge__$ProcessConfig$symbols(ptr)
-    }
-
-    public func diagnostics() -> Bool {
-        __swift_bridge__$ProcessConfig$diagnostics(ptr)
+    public func features() -> RustString {
+        RustString(ptr: __swift_bridge__$ProcessConfig$features(ptr))
     }
 
     public func chunkMaxSize() -> Optional<UInt> {
         __swift_bridge__$ProcessConfig$chunk_max_size(ptr).intoSwiftRepr()
-    }
-
-    public func dataExtraction() -> Bool {
-        __swift_bridge__$ProcessConfig$data_extraction(ptr)
     }
 
     public func maxSourceBytes() -> Optional<UInt> {
@@ -3555,6 +3528,86 @@ extension ExportKind: Vectorizable {
 
     public static func vecOfSelfLen(vecPtr: UnsafeMutableRawPointer) -> UInt {
         __swift_bridge__$Vec_ExportKind$len(vecPtr)
+    }
+}
+
+
+public class Feature: FeatureRefMut {
+    public var isOwned: Bool = true
+
+    public override init(ptr: UnsafeMutableRawPointer) {
+        super.init(ptr: ptr)
+    }
+
+    deinit {
+        if isOwned {
+            __swift_bridge__$Feature$_free(ptr)
+        }
+    }
+}
+public class FeatureRefMut: FeatureRef {
+    public override init(ptr: UnsafeMutableRawPointer) {
+        super.init(ptr: ptr)
+    }
+}
+public class FeatureRef {
+    public var ptr: UnsafeMutableRawPointer
+
+    public init(ptr: UnsafeMutableRawPointer) {
+        self.ptr = ptr
+    }
+}
+extension FeatureRef {
+    public func to_string() -> RustString {
+        RustString(ptr: __swift_bridge__$Feature$to_string(ptr))
+    }
+}
+extension Feature: Vectorizable {
+    public static func vecOfSelfNew() -> UnsafeMutableRawPointer {
+        __swift_bridge__$Vec_Feature$new()
+    }
+
+    public static func vecOfSelfFree(vecPtr: UnsafeMutableRawPointer) {
+        __swift_bridge__$Vec_Feature$drop(vecPtr)
+    }
+
+    public static func vecOfSelfPush(vecPtr: UnsafeMutableRawPointer, value: Feature) {
+        __swift_bridge__$Vec_Feature$push(vecPtr, {value.isOwned = false; return value.ptr;}())
+    }
+
+    public static func vecOfSelfPop(vecPtr: UnsafeMutableRawPointer) -> Optional<Self> {
+        let pointer = __swift_bridge__$Vec_Feature$pop(vecPtr)
+        if pointer == nil {
+            return nil
+        } else {
+            return (Feature(ptr: pointer!) as! Self)
+        }
+    }
+
+    public static func vecOfSelfGet(vecPtr: UnsafeMutableRawPointer, index: UInt) -> Optional<FeatureRef> {
+        let pointer = __swift_bridge__$Vec_Feature$get(vecPtr, index)
+        if pointer == nil {
+            return nil
+        } else {
+            return FeatureRef(ptr: pointer!)
+        }
+    }
+
+    public static func vecOfSelfGetMut(vecPtr: UnsafeMutableRawPointer, index: UInt) -> Optional<FeatureRefMut> {
+        let pointer = __swift_bridge__$Vec_Feature$get_mut(vecPtr, index)
+        if pointer == nil {
+            return nil
+        } else {
+            return FeatureRefMut(ptr: pointer!)
+        }
+    }
+
+    public static func vecOfSelfAsPtr(vecPtr: UnsafeMutableRawPointer) -> UnsafePointer<FeatureRef> {
+        UnsafePointer<FeatureRef>(OpaquePointer(__swift_bridge__$Vec_Feature$as_ptr(vecPtr)))
+    }
+
+    public static func vecOfSelfLen(vecPtr: UnsafeMutableRawPointer) -> UInt {
+        __swift_bridge__$Vec_Feature$len(vecPtr)
     }
 }
 

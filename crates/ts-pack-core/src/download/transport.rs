@@ -41,8 +41,8 @@ pub(super) fn custom_manifest_url() -> bool {
 pub(super) fn read_file_url(url: &str) -> Result<String, Error> {
     let path = url
         .strip_prefix("file://")
-        .ok_or_else(|| Error::Download(format!("not a file:// URL: {url}")))?;
-    fs::read_to_string(path).map_err(|e| Error::Download(format!("Failed to read manifest from {url}: {e}")))
+        .ok_or_else(|| Error::download(format!("not a file:// URL: {url}")))?;
+    fs::read_to_string(path).map_err(|e| Error::download(format!("Failed to read manifest from {url}: {e}")))
 }
 
 /// Resolve which CA root set the downloader's TLS client should trust.
@@ -108,7 +108,7 @@ impl super::DownloadManager {
         {
             return deadline.timeout();
         }
-        Error::Download(format!("{context} {url}: {error}"))
+        Error::download(format!("{context} {url}: {error}"))
     }
 
     pub(super) fn map_body_error(&self, context: &str, error: std::io::Error) -> Error {
@@ -120,7 +120,7 @@ impl super::DownloadManager {
         {
             return deadline.timeout();
         }
-        Error::Download(format!("{context}: {error}"))
+        Error::download(format!("{context}: {error}"))
     }
 
     pub(super) fn map_ureq_body_error(&self, context: &str, error: &ureq::Error) -> Error {
@@ -129,6 +129,6 @@ impl super::DownloadManager {
         {
             return deadline.timeout();
         }
-        Error::Download(format!("{context}: {error}"))
+        Error::download(format!("{context}: {error}"))
     }
 }

@@ -11,7 +11,12 @@
       "source_code": "host = \"localhost\"\nport = 8080\n",
       "config": {
         "language": "hocon",
-        "data_extraction": true
+        "features": [
+          "structure",
+          "imports",
+          "exports",
+          "data_extraction"
+        ]
       }
     },
     "assertions": [

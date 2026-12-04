@@ -99,7 +99,7 @@ fn source_for(language: &str, kind: QueryKind) -> Option<&'static str> {
 /// compiled [`Query`] is shared via an `Arc` and lives for the process lifetime.
 ///
 /// Language aliases are resolved (e.g. `"shell"` → `"bash"`), consistent with
-/// [`crate::get_language`].
+/// [`crate::Pack::language`].
 ///
 /// # Errors
 ///
@@ -132,7 +132,7 @@ pub fn get_query(language: &str, kind: QueryKind) -> Result<Option<Arc<Query>>, 
     let compiled: Option<Arc<Query>> = match source_for(lang, kind) {
         None => None,
         Some(src) => {
-            let language = crate::get_language(lang)?;
+            let language = crate::Pack::new().language(lang)?;
             let query = Query::new(&language, src)
                 .map_err(|e| Error::QueryError(format!("failed to compile {kind:?} query for '{lang}': {e}")))?;
             Some(Arc::new(query))

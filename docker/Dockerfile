@@ -32,6 +32,14 @@ RUN LANGS=$(python3 -c "import json; d=json.load(open('sources/language_definiti
 
 FROM alpine:3.24
 
+LABEL org.opencontainers.image.title="tree-sitter-language-pack" \
+      org.opencontainers.image.description="Tree-sitter grammars and code intelligence for 371 languages" \
+      org.opencontainers.image.source="https://github.com/xberg-io/tree-sitter-language-pack" \
+      org.opencontainers.image.licenses="MIT"
+
+# MCP HTTP transport default port (`ts-pack mcp --transport http`).
+EXPOSE 8011
+
 SHELL ["/bin/ash", "-eo", "pipefail", "-c"]
 
 COPY --from=builder /build/target/release/ts-pack /usr/local/bin/ts-pack

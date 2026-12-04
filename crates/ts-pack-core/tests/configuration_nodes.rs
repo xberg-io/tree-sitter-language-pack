@@ -2,10 +2,11 @@
 #![allow(clippy::unwrap_used, clippy::expect_used)] // ~keep: a failed setup step in a test must abort loudly
 #![allow(clippy::print_stdout)] // ~keep: the deep-key probe reports to its parent process on stdout
 
-use tree_sitter_language_pack::{DataNode, DataNodeKind, ProcessConfig, process};
+use tree_sitter_language_pack::{DataNode, DataNodeKind, Pack, ProcessConfig};
 
 fn data(source: &str, language: &str) -> DataNode {
-    process(source, &ProcessConfig::new(language).with_data_extraction(true))
+    Pack::new()
+        .process(source, &ProcessConfig::new(language).with_data_extraction(true))
         .expect("real grammar required; build with TSLP_LANGUAGES=dotenv,hcl,json,terraform,toml,xml,yaml")
         .data
         .expect("supported configuration must expose data")
@@ -51,8 +52,9 @@ fn yaml_structured_keys_do_not_become_scalar_paths() {
 fn yaml_alias_keys_are_preserved() {
     let source =
         "name: &key value\n*key : retained\nbase: &shape {nested: 1}\n*shape : kept\nlist:\n- &item one\n- *item\n";
-    let result =
-        process(source, &ProcessConfig::new("yaml").with_data_extraction(true)).expect("alias keys are valid YAML");
+    let result = Pack::new()
+        .process(source, &ProcessConfig::new("yaml").with_data_extraction(true))
+        .expect("alias keys are valid YAML");
     assert_eq!(result.metrics.error_count, 0, "fixture must parse without recovery");
     let root = result.data.expect("yaml exposes data");
     let entries: Vec<_> = root
@@ -159,11 +161,12 @@ fn yaml_shorthand_flow_mappings_preserve_ordinals_and_keys() {
 #[test]
 fn json_multiple_roots_do_not_return_only_the_first() {
     assert_eq!(data("{\"a\":1}\n", "json").children[0].key.as_deref(), Some("a"));
-    let result = process(
-        "{\"a\":1}\n{\"b\":2}\n",
-        &ProcessConfig::new("json").with_data_extraction(true),
-    )
-    .expect("the grammar accepts multiple roots");
+    let result = Pack::new()
+        .process(
+            "{\"a\":1}\n{\"b\":2}\n",
+            &ProcessConfig::new("json").with_data_extraction(true),
+        )
+        .expect("the grammar accepts multiple roots");
     assert_eq!(result.metrics.error_count, 0);
     assert!(
         result.data.is_none(),

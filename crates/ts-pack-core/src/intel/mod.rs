@@ -23,7 +23,7 @@ pub(crate) mod walk;
 
 pub use types::*;
 
-use crate::process_config::ProcessConfig;
+use crate::process_config::{Feature, ProcessConfig};
 
 /// Process source code: parse once, extract intelligence based on config, and return it.
 ///
@@ -42,15 +42,15 @@ use crate::process_config::ProcessConfig;
     fields(
         language = %config.language,
         source_bytes = source.len(),
-        want_structure = config.structure,
-        want_imports = config.imports,
-        want_exports = config.exports,
-        want_comments = config.comments,
-        want_docstrings = config.docstrings,
-        want_symbols = config.symbols,
-        want_diagnostics = config.diagnostics,
+        want_structure = config.has(Feature::Structure),
+        want_imports = config.has(Feature::Imports),
+        want_exports = config.has(Feature::Exports),
+        want_comments = config.has(Feature::Comments),
+        want_docstrings = config.has(Feature::Docstrings),
+        want_symbols = config.has(Feature::Symbols),
+        want_diagnostics = config.has(Feature::Diagnostics),
         want_chunking = config.chunk_max_size.is_some(),
-        want_data_extraction = config.data_extraction
+        want_data_extraction = config.has(Feature::DataExtraction)
     )
 )]
 pub fn process(
@@ -84,20 +84,20 @@ pub fn process(
 
     // ~keep All enabled extractors share one depth-bounded walk; see `intel::extract`.
     let wanted = extract::Wanted {
-        structure: config.structure,
-        imports: config.imports,
-        exports: config.exports,
-        comments: config.comments,
-        docstrings: config.docstrings,
-        symbols: config.symbols,
-        diagnostics: config.diagnostics,
+        structure: config.has(Feature::Structure),
+        imports: config.has(Feature::Imports),
+        exports: config.has(Feature::Exports),
+        comments: config.has(Feature::Comments),
+        docstrings: config.has(Feature::Docstrings),
+        symbols: config.has(Feature::Symbols),
+        diagnostics: config.has(Feature::Diagnostics),
     };
     extract::extract_all(&root, source, &config.language, wanted, &mut result);
 
     if let Some(max_size) = config.chunk_max_size {
         result.chunks = chunking::chunk_source(source, &config.language, max_size, &lang, &tree);
     }
-    if config.data_extraction {
+    if config.has(Feature::DataExtraction) {
         result.data = data_extraction::extract_data(&root, source, &config.language);
     }
 

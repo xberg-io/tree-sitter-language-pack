@@ -5,8 +5,8 @@ name: tree-sitter-language-pack-using-the-mcp-server
 
 <!--
 AI-RULEZ :: GENERATED FILE — DO NOT EDIT
-Content-Hash: blake3:960979e594242c8f41e2584ab54ea961c5ce74fd323e5364f19162e834a10688
-Source-Hash: blake3:f122630bf1c1497f50ebde6ecd6ce1c1ec44de6c5006e2a3808dabbdfe99d240
+Content-Hash: blake3:b658cd3a2823b6fbe772c13ea4e37c11da49ea6641f8f1ac293b95fbc8143ff2
+Source-Hash: blake3:6362eef028ecc333abcd41073c90f8ad69be33413b6b3b532cfda970e76d2c58
 Schema-Version: v1
 -->
 
@@ -51,7 +51,7 @@ ts-pack mcp        # for Claude Code / Claude Desktop (stdio)
 - **parse** — syntax tree from `source`; requires an explicit `language`, with
   optional `format` (`sexp` or `json`). It does not detect language from a path —
   use `detect_language` first if you only have a path.
-- **process** — code intelligence: structure, imports, exports, symbols, docstrings, comments, diagnostics, chunks. Use `all` flag to enable all features.
+- **process** — code intelligence: structure, imports, exports, comments, docstrings, symbols, diagnostics, chunks. Pass `features` as a list of names, or `all: true` for every feature. With neither, it extracts structure, imports, and exports.
 - **detect_language** — identify language by `path` or `content` (those are
   the only two parameters; extension detection is implicit in `path`).
 
@@ -59,9 +59,10 @@ ts-pack mcp        # for Claude Code / Claude Desktop (stdio)
 
 - **list_languages** — available, downloaded, or manifest languages; optional filter by name.
 - **info** — show language availability and cache status.
-- **download** — prefetch parsers: specific languages, language groups, all, or fresh updates.
+- **language_source** — embedded grammar identity (grammar id, hashes, repo, rev, license).
+- **download** — prefetch parsers: specific languages, language groups, all, or fresh updates. Gated behind `--allow-mutations`.
 - **cache_dir** — return the cache directory path.
-- **clean_cache** — remove all cached parsers.
+- **clean_cache** — remove all cached parsers. Gated behind `--allow-mutations`.
 
 ## Resources
 

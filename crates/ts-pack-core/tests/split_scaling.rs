@@ -1,10 +1,10 @@
-//! Scaling and cross-build equivalence tests through the public `process()` API.
+//! Scaling and cross-build equivalence tests through the public `Pack::new().process()` API.
 //!
 //! - `process_scales_linearly_with_every_extractor_and_chunking_enabled` (ignored; run in release) is the regression
 //!   guard: each generated shape at 1x and 8x must grow far closer to 8x than to the 64x a
 //!   quadratic pass would. Ratios carry generous slack because CI machines are noisy.
 //! - `scaling_table` (ignored; `SPLIT_SHAPE=<name>` limits it to one shape) prints the 1x/2x/4x/8x timings for every shape and chunk size.
-//! - `dump_output_hashes` (ignored) writes a digest of the full `process()` output for the
+//! - `dump_output_hashes` (ignored) writes a digest of the full `Pack::new().process()` output for the
 //!   corpus and the generators to `$SPLIT_HASH_OUT`, so two builds can be diffed.
 //!
 //! Grammars that are not linked are reported as `SKIPPED` and the shape is skipped.
@@ -14,7 +14,7 @@
 use std::hash::{Hash, Hasher};
 use std::time::{Duration, Instant};
 
-use tree_sitter_language_pack::{ProcessConfig, process};
+use tree_sitter_language_pack::{Pack, ProcessConfig};
 
 #[path = "support/shapes.rs"]
 mod shapes;
@@ -30,7 +30,7 @@ fn config(lang: &str, chunk: usize) -> ProcessConfig {
 }
 
 fn available(lang: &str) -> bool {
-    if tree_sitter_language_pack::get_language(lang).is_ok() {
+    if tree_sitter_language_pack::Pack::new().language(lang).is_ok() {
         return true;
     }
     eprintln!("SKIPPED grammar '{lang}' is not available");
@@ -41,7 +41,7 @@ fn best_of(reps: usize, source: &str, cfg: &ProcessConfig) -> Duration {
     (0..reps)
         .map(|_| {
             let start = Instant::now();
-            let result = process(source, cfg).unwrap();
+            let result = Pack::new().process(source, cfg).unwrap();
             let elapsed = start.elapsed();
             std::hint::black_box(&result);
             elapsed
@@ -130,7 +130,7 @@ fn chunks_from_process_are_contiguous_and_consistent_with_the_source() {
         }
         let source = shapes::generate(shape, 24 * 1024);
         for &chunk in CHUNK_SIZES {
-            let result = process(&source, &config(shape.lang, chunk)).unwrap();
+            let result = Pack::new().process(&source, &config(shape.lang, chunk)).unwrap();
             let chunks = &result.chunks;
             assert_eq!(chunks.first().map(|c| c.start_byte), Some(0), "{}", shape.name);
             assert_eq!(chunks.last().map(|c| c.end_byte), Some(source.len()), "{}", shape.name);
@@ -189,7 +189,7 @@ fn dump_output_hashes() {
             return;
         }
         for &chunk in &[7usize, 20, 100, 1000, 8000] {
-            if let Ok(result) = process(source, &config(lang, chunk)) {
+            if let Ok(result) = Pack::new().process(source, &config(lang, chunk)) {
                 lines.push(format!(
                     "{label} chunk={chunk} {:016x}",
                     digest(&format!("{:?}", result.chunks))

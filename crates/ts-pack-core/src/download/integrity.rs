@@ -20,7 +20,7 @@ impl DownloadManager {
         let actual = sha256_hex(data);
         if actual != bundle.sha256 {
             return Err(Error::ChecksumMismatch {
-                file: bundle.url.clone(),
+                path: PathBuf::from(&bundle.url),
                 expected: bundle.sha256.clone(),
                 actual,
             });
@@ -29,7 +29,7 @@ impl DownloadManager {
         match self.bundle_trust()? {
             BundleTrust::Embedded { .. } => {
                 let embedded = bundle_hashes::lookup(&self.version, platform_key)?.ok_or_else(|| {
-                    Error::Download(format!(
+                    Error::download(format!(
                         "The parser-bundle hashes embedded in this build cover version {} but have no \
                          entry for platform '{platform_key}'. Downloads for this platform cannot be \
                          verified; this is a packaging defect in tree-sitter-language-pack.",
@@ -38,9 +38,13 @@ impl DownloadManager {
                 })?;
                 if actual != embedded {
                     return Err(Error::UntrustedBundle {
-                        platform: platform_key.to_string(),
-                        manifest: bundle.sha256.clone(),
-                        embedded: embedded.to_string(),
+                        path: PathBuf::from(&bundle.url),
+                        reason: format!(
+                            "the digest does not match the hash embedded in this build for platform \
+                             '{platform_key}'"
+                        ),
+                        expected: Some(embedded.to_string()),
+                        actual: Some(actual.clone()),
                     });
                 }
             }
@@ -93,14 +97,14 @@ impl DownloadManager {
     pub fn install_from_dir(&self, directory: &Path, names: &[&str]) -> Result<(), Error> {
         let manifest_path = directory.join("parsers.json");
         let text = fs::read_to_string(&manifest_path).map_err(|e| {
-            Error::Download(format!(
+            Error::download(format!(
                 "Failed to read the parser manifest {} for an offline install: {e}",
                 manifest_path.display()
             ))
         })?;
         let manifest: ParserManifest = serde_json::from_str(&text)?;
         if manifest.version != self.version {
-            return Err(Error::Download(format!(
+            return Err(Error::download(format!(
                 "The parser manifest in {} is for version {}, but this build installs {}; use the \
                  release directory that matches this crate",
                 directory.display(),
@@ -111,7 +115,7 @@ impl DownloadManager {
 
         let platform_key = Self::platform_key();
         let bundle = manifest.platforms.get(&platform_key).ok_or_else(|| {
-            Error::Download(format!(
+            Error::download(format!(
                 "No pre-built parsers for platform '{platform_key}' in {}; available: {:?}",
                 manifest_path.display(),
                 manifest.platforms.keys().collect::<Vec<_>>()
@@ -124,20 +128,20 @@ impl DownloadManager {
             .next()
             .filter(|name| !name.is_empty() && Path::new(name).file_name().is_some_and(|base| base == *name))
             .ok_or_else(|| {
-                Error::Download(format!(
+                Error::download(format!(
                     "The manifest names bundle '{}', which does not end in a plain filename",
                     bundle.url
                 ))
             })?;
         let archive_path = directory.join(archive_name);
         let archive_data = fs::read(&archive_path).map_err(|e| {
-            Error::Download(format!(
+            Error::download(format!(
                 "Failed to read the parser bundle {} for an offline install: {e}",
                 archive_path.display()
             ))
         })?;
         if archive_data.len() as u64 > bundle_read_cap(bundle.size) {
-            return Err(Error::Download(format!(
+            return Err(Error::download(format!(
                 "{} is larger than the {} bytes the manifest declares",
                 archive_path.display(),
                 bundle.size

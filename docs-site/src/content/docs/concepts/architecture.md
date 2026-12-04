@@ -115,7 +115,7 @@ Binding crates contain no parsing logic, no query definitions, and no chunking c
 
 Native packages do not compile the full parser set into the package. Instead:
 
-1. A `parsers.json` manifest (on GitHub releases) lists one bundle per target platform plus per-language metadata for all 371 grammars.
+1. A `parsers.json` manifest (on GitHub releases) lists one bundle per target platform plus per-language metadata for all 426 grammars.
 2. On first use, the matching platform bundle downloads and extracts to the local cache directory.
 3. The runtime opens the relevant grammar binary via `dlopen` / `LoadLibrary` and resolves the `tree_sitter_<language>` symbol.
 
@@ -143,7 +143,7 @@ ABI 14 is accepted by tree-sitter runtimes spanning versions 0.21 through 0.26, 
 - **Kotlin/Android**: `ktreesitter` 0.25.0+
 - **Swift**: `SwiftTreeSitter` 0.25.0+
 - **Zig**: `zig-tree-sitter` v0.26.0+
-- **C**: `libtree-sitter` (any ABI 14-compatible runtime; `get_language()` returns the bare `const TSLanguage *`)
+- **C**: `libtree-sitter` (any ABI 14-compatible runtime; `ts_pack_get_language()` returns the bare `const TSLanguage *`)
 
 This wide compatibility window ensures the language pack works across a broad ecosystem of tree-sitter consumers without requiring version pinning or ecosystem-specific grammar patches.
 

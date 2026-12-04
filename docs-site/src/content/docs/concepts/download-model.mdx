@@ -4,14 +4,6 @@ description: "How tree-sitter-language-pack downloads, caches, and manages parse
 ---
 
 import { Tabs, TabItem } from "@astrojs/starlight/components";
-import { Content as Snip_python_configure_cache_dir } from "../../../snippets/generated/python/download/download_configure_custom_dir.md";
-import { Content as Snip_typescript_configure_cache_dir } from "../../../snippets/generated/typescript/download/download_configure_custom_dir.md";
-import { Content as Snip_rust_configure_cache_dir } from "../../../snippets/generated/rust/download/download_configure_custom_dir.md";
-import { Content as Snip_python_download_multiple } from "../../../snippets/generated/python/download/download_multiple_languages.md";
-import { Content as Snip_typescript_download_multiple } from "../../../snippets/generated/typescript/download/download_multiple_languages.md";
-import { Content as Snip_rust_download_multiple } from "../../../snippets/generated/rust/download/download_multiple_languages.md";
-
-{/* Alef-generated corpus: docs-site/src/snippets/generated/`language`/download/`fixture-id`.md */}
 
 Native tree-sitter-language-pack runtimes fetch parsers on first use and cache them locally. This keeps install sizes small and gives you control over which languages are available.
 
@@ -28,7 +20,7 @@ sequenceDiagram
     participant Cache as Local Cache
     participant Remote as GitHub Releases
 
-    App->>Core: get_parser("python")
+    App->>Core: pack.parser("python")
     Core->>Cache: is "python" cached?
     alt cached
         Cache-->>Core: python.so
@@ -46,7 +38,7 @@ sequenceDiagram
 
 The flow in detail:
 
-1. Your code calls `get_parser("python")` (or `get_language`, or `process`).
+1. Your code calls `pack.parser("python")` (or `pack.language`, or `pack.process`).
 2. The core checks the local cache directory for the parser binary.
 3. If not cached, it fetches `parsers.json` from GitHub releases to find the correct download URL for the current platform.
 4. The binary downloads and writes to the cache directory.
@@ -75,17 +67,36 @@ You can override it programmatically:
 <Tabs syncKey="lang">
 <TabItem label="Python">
 
-<Snip_python_configure_cache_dir />
+```python
+from tree_sitter_language_pack import Pack, PackConfig, pack_with_config
+
+pack = pack_with_config(PackConfig(cache_dir="/opt/parsers"))
+print(pack.cache_dir())
+```
 
 </TabItem>
 <TabItem label="Node.js">
 
-<Snip_typescript_configure_cache_dir />
+```typescript
+import { packWithConfig } from "@xberg-io/tree-sitter-language-pack";
+
+const pack = packWithConfig({ cacheDir: "/opt/parsers" });
+console.log(pack.cacheDir());
+```
 
 </TabItem>
 <TabItem label="Rust">
 
-<Snip_rust_configure_cache_dir />
+```rust
+use std::path::Path;
+use tree_sitter_language_pack::{Pack, PackConfig};
+
+let pack = Pack::with_config(PackConfig {
+    cache_dir: Some(Path::new("/opt/parsers").to_path_buf()),
+    ..Default::default()
+})?;
+println!("{}", pack.cache_dir()?);
+```
 
 </TabItem>
 <TabItem label="CLI">
@@ -148,7 +159,7 @@ The manifest caches locally alongside the parser binaries and refreshes on versi
 :::caution[`all` is the only group the manifest defines]
 Group names are manifest data, not a constant of any binding. The published manifest emits a
 single group, `"all"`. Earlier revisions of this page advertised `web`, `systems`, and
-`scripting`, which the manifest has never contained — `download_group("web")` fails. Call
+`scripting`, which the manifest has never contained — `pack.download_group("web")` fails. Call
 `manifest_groups()` to enumerate the names that actually exist.
 :::
 
@@ -177,17 +188,33 @@ For production, CI, or offline environments, download parsers explicitly rather 
 <Tabs syncKey="lang">
 <TabItem label="Python">
 
-<Snip_python_download_multiple />
+```python
+from tree_sitter_language_pack import Pack
+
+Pack.new().download(["python", "javascript", "typescript", "rust"])
+```
 
 </TabItem>
 <TabItem label="Node.js">
 
-<Snip_typescript_download_multiple />
+```typescript
+import { Pack } from "@xberg-io/tree-sitter-language-pack";
+
+Pack.new().download(["python", "javascript", "typescript", "rust"]);
+```
 
 </TabItem>
 <TabItem label="Rust">
 
-<Snip_rust_download_multiple />
+```rust
+use tree_sitter_language_pack::Pack;
+
+Pack::new().download(
+    ["python", "javascript", "typescript", "rust"]
+        .map(String::from)
+        .to_vec(),
+)?;
+```
 
 </TabItem>
 <TabItem label="CLI">
@@ -214,14 +241,16 @@ ts-pack list --downloaded
 <TabItem label="Python">
 
 ```python
-from tree_sitter_language_pack import downloaded_languages, cache_dir, manifest_languages
+from tree_sitter_language_pack import Pack
+
+pack = Pack.new()
 
 # Languages available locally (no network needed)
-local = downloaded_languages()
-print(f"{len(local)} parsers cached at {cache_dir()}")
+local = pack.downloaded_languages()
+print(f"{len(local)} parsers cached at {pack.cache_dir()}")
 
 # All languages in the remote manifest
-remote = manifest_languages()
+remote = pack.manifest_languages()
 missing = set(remote) - set(local)
 print(f"{len(missing)} not yet downloaded")
 ```
@@ -251,9 +280,9 @@ ts-pack list --manifest
 <TabItem label="Python">
 
 ```python
-from tree_sitter_language_pack import clean_cache
+from tree_sitter_language_pack import Pack
 
-clean_cache()  # removes all cached parsers
+Pack.new().clean_cache()  # removes all cached parsers
 ```
 
 </TabItem>
@@ -279,7 +308,7 @@ FROM python:3.15-slim-trixie
 RUN pip install tree-sitter-language-pack
 
 # Pre-download the parsers your application uses
-RUN python -c "from tree_sitter_language_pack import download; download(['python', 'javascript', 'rust'])"
+RUN python -c "from tree_sitter_language_pack import Pack; Pack.new().download(['python', 'javascript', 'rust'])"
 
 COPY . /app
 WORKDIR /app
@@ -321,10 +350,14 @@ ts-pack download   # downloads all configured languages
 <TabItem label="Python">
 
 ```python
-from tree_sitter_language_pack import init
+from tree_sitter_language_pack import Pack
 
-# Reads language-pack.toml from current directory
-init()
+# Reads language-pack.toml from the current directory or its parents.
+pack = Pack.discover()
+if pack is None:
+    raise SystemExit("no language-pack.toml found")
+
+pack.download(pack.configuration().languages or [])
 ```
 
 </TabItem>

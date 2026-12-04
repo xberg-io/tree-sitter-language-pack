@@ -11,7 +11,12 @@
       "source_code": "{\n  host: \"localhost\",\n  port: 8080,\n}\n",
       "config": {
         "language": "json5",
-        "data_extraction": true
+        "features": [
+          "structure",
+          "imports",
+          "exports",
+          "data_extraction"
+        ]
       }
     },
     "assertions": [

@@ -28,7 +28,7 @@ ts-pack download python --fresh           # clean cache first, then download
 ```
 
 The manifest currently defines exactly one group, `all`. Group names are
-manifest data, not a fixed list — enumerate them with `manifest_groups()`
+manifest data, not a fixed list — enumerate them with `pack.manifest_groups()`
 rather than hardcoding. Run `download` in your CI setup step so later
 `parse`/`process` calls hit the cache instead of the network.
 

@@ -96,6 +96,7 @@ fn test_tool_router_has_all_tools() {
         "info",
         "download",
         "cache_dir",
+        "language_source",
         "clean_cache",
     ] {
         assert!(router.has_route(name), "Expected tool '{name}' to be registered");

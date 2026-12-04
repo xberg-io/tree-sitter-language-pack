@@ -9,7 +9,12 @@
     "source_code": "MY_CONST = 42\ndef helper(): pass\nclass Widget: pass\n",
     "config": {
       "language": "python",
-      "symbols": true
+      "features": [
+        "structure",
+        "imports",
+        "exports",
+        "symbols"
+      ]
     }
   },
   "assertions": [

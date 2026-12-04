@@ -116,19 +116,20 @@ pub struct Span {
 ///
 /// Contains metrics, structural analysis, imports/exports, comments,
 /// docstrings, symbols, diagnostics, and optionally chunked code segments.
-/// Fields are populated based on the [`crate::ProcessConfig`] flags.
+/// Fields are populated based on the [`crate::Feature`] values in
+/// [`crate::ProcessConfig::features`].
 ///
 /// # Fields
 ///
 /// - `language` - The language used for parsing
 /// - `metrics` - Always computed: line counts, byte sizes, error counts
-/// - `structure` - Functions, classes, structs (when `config.structure = true`)
-/// - `imports` - Import statements (when `config.imports = true`)
-/// - `exports` - Export statements (when `config.exports = true`)
-/// - `comments` - Comments (when `config.comments = true`)
-/// - `docstrings` - Docstrings (when `config.docstrings = true`)
-/// - `symbols` - Symbol definitions (when `config.symbols = true`)
-/// - `diagnostics` - Parse errors (when `config.diagnostics = true`)
+/// - `structure` - Functions, classes, structs (with [`crate::Feature::Structure`])
+/// - `imports` - Import statements (with [`crate::Feature::Imports`])
+/// - `exports` - Export statements (with [`crate::Feature::Exports`])
+/// - `comments` - Comments (with [`crate::Feature::Comments`])
+/// - `docstrings` - Docstrings (with [`crate::Feature::Docstrings`])
+/// - `symbols` - Symbol definitions (with [`crate::Feature::Symbols`])
+/// - `diagnostics` - Parse errors (with [`crate::Feature::Diagnostics`])
 /// - `chunks` - Chunked code segments (when `config.chunk_max_size` is set)
 #[derive(Debug, Clone, Default)]
 #[cfg_attr(feature = "serde", derive(serde::Serialize, serde::Deserialize))]

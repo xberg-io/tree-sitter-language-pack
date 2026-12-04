@@ -154,19 +154,21 @@ ts-pack mcp --transport http --host 127.0.0.1 --port 8011
 - `--host <addr>` -- bind address for HTTP transport (default: `127.0.0.1`)
 - `--port <u16>` -- port for HTTP transport (default: `8011`)
 - `--config <path>` -- optional language-pack.toml config file
+- `--allow-mutations` -- enable the cache-mutating `download` and `clean_cache` tools
 
 ### Tools
 
-The MCP server exposes 8 tools:
+The MCP server exposes 9 tools:
 
 - **`parse`** — render syntax tree as S-expression or JSON
-- **`process`** — extract code intelligence (structure, imports, exports, symbols, docstrings, comments, diagnostics, chunking)
+- **`process`** — extract code intelligence (structure, imports, exports, symbols, docstrings, comments, diagnostics, chunking; select features with `features` or `all`)
 - **`detect_language`** — identify language from file path or source code
 - **`list_languages`** — enumerate available, downloaded, or manifest languages with optional filtering
 - **`info`** — get status of a specific language (available, downloaded, etc.)
-- **`download`** — fetch parsers (list, groups, all, or fresh)
+- **`language_source`** — return a language's embedded grammar identity
+- **`download`** — fetch parsers (list, groups, all, or fresh); requires `--allow-mutations`
 - **`cache_dir`** — retrieve the local cache directory
-- **`clean_cache`** — delete cached parsers
+- **`clean_cache`** — delete cached parsers; requires `--allow-mutations`
 
 ### Resources
 

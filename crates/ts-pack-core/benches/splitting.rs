@@ -11,7 +11,7 @@
 use std::hint::black_box;
 
 use criterion::{BenchmarkId, Criterion, Throughput, criterion_group, criterion_main};
-use tree_sitter_language_pack::{ProcessConfig, get_language, process};
+use tree_sitter_language_pack::{Pack, ProcessConfig};
 
 #[path = "../tests/support/shapes.rs"]
 mod shapes;
@@ -21,8 +21,9 @@ const CHUNK_SIZES: &[usize] = &[20, 100, 1000];
 const SCALES: &[usize] = &[1, 2, 4, 8];
 
 fn bench_shapes(c: &mut Criterion) {
+    let pack = Pack::new();
     for shape in shapes::SHAPES {
-        if get_language(shape.lang).is_err() {
+        if pack.language(shape.lang).is_err() {
             eprintln!("SKIPPED grammar '{}' is not available", shape.lang);
             continue;
         }
@@ -34,7 +35,7 @@ fn bench_shapes(c: &mut Criterion) {
                 let source = shapes::generate(shape, BASE_BYTES * scale);
                 group.throughput(Throughput::Bytes(source.len() as u64));
                 group.bench_with_input(BenchmarkId::new(format!("chunk{chunk}"), scale), &source, |b, src| {
-                    b.iter(|| black_box(process(black_box(src), &cfg).unwrap()));
+                    b.iter(|| black_box(pack.process(black_box(src), &cfg).unwrap()));
                 });
             }
         }

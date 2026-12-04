@@ -72,7 +72,7 @@ static EMBEDDED: LazyLock<Result<EmbeddedTable, String>> = LazyLock::new(|| {
 fn embedded() -> Result<&'static EmbeddedTable, Error> {
     match &*EMBEDDED {
         Ok(table) => Ok(table),
-        Err(error) => Err(Error::Download(format!(
+        Err(error) => Err(Error::download(format!(
             "The parser-bundle hashes embedded in this build of tree-sitter-language-pack are unreadable: {error}"
         ))),
     }

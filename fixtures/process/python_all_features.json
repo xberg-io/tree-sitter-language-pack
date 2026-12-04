@@ -9,11 +9,14 @@
     "source_code": "import os\nfrom pathlib import Path\n\n# Configuration\nMY_CONST = 42\n\ndef process_file(path):\n    \"\"\"Process a file and return contents.\"\"\"\n    with open(path) as f:\n        return f.read()\n\nclass FileProcessor:\n    def __init__(self, base_dir):\n        self.base_dir = base_dir\n",
     "config": {
       "language": "python",
-      "structure": true,
-      "imports": true,
-      "comments": true,
-      "docstrings": true,
-      "symbols": true
+      "features": [
+        "structure",
+        "imports",
+        "exports",
+        "comments",
+        "docstrings",
+        "symbols"
+      ]
     }
   },
   "assertions": [

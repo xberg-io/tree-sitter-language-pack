@@ -14,6 +14,8 @@
 
 use std::sync::Arc;
 
+use tree_sitter::Language;
+
 use crate::error::Error;
 
 /// A source position — row + column, zero-indexed.
@@ -146,19 +148,31 @@ impl Parser {
 
     /// Configure the parser to use the language identified by name (e.g. `"python"`).
     ///
-    /// Resolves the language through the global registry — auto-downloading
-    /// if necessary, when the `download` feature is enabled.
+    /// This convenience method builds a default [`crate::Pack`] and resolves the
+    /// language through it — auto-downloading if necessary when the `download`
+    /// feature is enabled. Prefer [`crate::Pack::parser`] when you already own a
+    /// configured pack.
     ///
     /// # Errors
     ///
     /// Returns [`Error::LanguageNotFound`] if the language is not recognized,
     /// or [`Error::ParserSetup`] if the language ABI is incompatible.
     pub fn set_language(&mut self, name: &str) -> Result<(), Error> {
-        let language = crate::get_language(name)?;
-        self.inner
-            .set_language(&language)
-            .map_err(|e| Error::ParserSetup(format!("{e}")))?;
+        let language = crate::Pack::new().language(name)?;
+        self.set_language_object(&language)?;
         self.language_name = Some(name.to_string());
+        Ok(())
+    }
+
+    /// Apply an already-resolved [`Language`].
+    ///
+    /// # Errors
+    ///
+    /// Returns [`Error::ParserSetup`] if the language ABI is incompatible.
+    pub(crate) fn set_language_object(&mut self, language: &Language) -> Result<(), Error> {
+        self.inner
+            .set_language(language)
+            .map_err(|e| Error::ParserSetup(format!("{e}")))?;
         Ok(())
     }
 

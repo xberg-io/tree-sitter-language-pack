@@ -70,6 +70,30 @@ ts-pack mcp --config /path/to/language-pack.toml
 
 This sets default languages and download preferences for all tool calls.
 
+### Mutating tools
+
+`download` and `clean_cache` change the cache, so they are disabled unless you opt in:
+
+```bash
+ts-pack mcp --allow-mutations
+```
+
+Without the flag, both tools return an error explaining that the server must be restarted with
+`--allow-mutations`.
+
+### Docker
+
+The published image ships every parser statically linked, so the MCP server needs no runtime
+downloads. Run it with HTTP transport and publish the port:
+
+```bash
+docker run --rm -p 8011:8011 \
+  ghcr.io/xberg-io/tree-sitter-language-pack:latest \
+  mcp --transport http --host 0.0.0.0 --port 8011
+```
+
+Add `--allow-mutations` inside the container command if you want the cache-management tools.
+
 ## Registering with AI Tools
 
 ### Claude Desktop / Claude Code
@@ -162,7 +186,7 @@ and connect to its URL:
 
 ## Tools
 
-The MCP server exposes 8 tools for parsing, analysis, and management:
+The MCP server exposes 9 tools for parsing, analysis, and management:
 
 <Tabs syncKey="lang">
 <TabItem label="Parsing & Analysis">
@@ -185,15 +209,8 @@ Extract code intelligence: structure, imports, exports, symbols, docstrings, com
 |-----------|------|-------------|
 | `source` | string | Source code to analyze |
 | `language` | string | Language name |
-| `all` | boolean | Enable every analysis feature; overrides the individual flags when true |
-| `structure` | boolean | Extract structural items (default: true) |
-| `imports` | boolean | Extract import statements (default: true) |
-| `exports` | boolean | Extract export statements (default: true) |
-| `comments` | boolean | Extract comments (default: false) |
-| `symbols` | boolean | Extract symbol definitions (default: false) |
-| `docstrings` | boolean | Extract docstrings (default: false) |
-| `diagnostics` | boolean | Include parse diagnostics (default: false) |
-| `data_extraction` | boolean | Hierarchical data extraction for data formats (default: false) |
+| `all` | boolean | Enable every analysis feature; overrides `features` when true |
+| `features` | array of strings | Features to extract: `structure`, `imports`, `exports`, `comments`, `docstrings`, `symbols`, `diagnostics`, `data_extraction`. Defaults to structure, imports, and exports |
 | `chunk_max_size` | integer | Maximum chunk size in bytes; omit to disable chunking |
 
 There is no `chunk_overlap` parameter — chunks never overlap.
@@ -228,9 +245,18 @@ Get status of a specific language (known to this build, downloaded, cache direct
 |-----------|------|-------------|
 | `language` | string | Language name (e.g., `python`) |
 
+**`language_source`**
+
+Return a language's embedded grammar identity: grammar id, source hash, queries hash, repository,
+revision, and license.
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `language` | string | Language name; aliases resolve to their canonical language |
+
 **`download`**
 
-Fetch language parsers for offline use.
+Fetch language parsers for offline use. Requires `--allow-mutations`.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
@@ -250,7 +276,8 @@ Returns `{ "cache_dir": "<cache>/tree-sitter-language-pack/v{version}/libs" }`.
 
 **`clean_cache`**
 
-Delete **all** cached parsers. Takes no parameters — there is no per-language variant.
+Delete **all** cached parsers. Takes no parameters — there is no per-language variant. Requires
+`--allow-mutations`.
 
 Returns `{ "cache_dir": "…", "status": "cleared" }`.
 
@@ -261,7 +288,7 @@ Returns `{ "cache_dir": "…", "status": "cleared" }`.
 
 The MCP server provides read-only resources for browsing the language catalog:
 
-- **`ts-pack://languages`** — list of all 371 available languages with extensions and aliases
+- **`ts-pack://languages`** — list of all 426 available languages with extensions and aliases
 - **`ts-pack://languages/downloaded`** — list of user-downloaded languages
 - **`ts-pack://language/{name}`** — status of a specific language (template resource)
 

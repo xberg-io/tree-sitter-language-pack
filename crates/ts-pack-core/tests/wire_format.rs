@@ -16,8 +16,8 @@
 use insta::assert_json_snapshot;
 use tree_sitter_language_pack::{
     ChunkContext, CodeChunk, CommentInfo, CommentKind, DataAttribute, DataNode, DataNodeKind, Diagnostic,
-    DiagnosticSeverity, DocSection, DocstringFormat, DocstringInfo, ExportInfo, ExportKind, FileMetrics, ImportInfo,
-    ProcessConfig, ProcessResult, Span, StructureItem, StructureKind, SymbolInfo, SymbolKind,
+    DiagnosticSeverity, DocSection, DocstringFormat, DocstringInfo, ExportInfo, ExportKind, Feature, FileMetrics,
+    ImportInfo, ProcessConfig, ProcessResult, Span, StructureItem, StructureKind, SymbolInfo, SymbolKind,
 };
 
 fn span() -> Span {
@@ -266,15 +266,8 @@ fn code_chunk_shape() {
 fn process_config_shape() {
     assert_json_snapshot!(ProcessConfig {
         language: std::borrow::Cow::Borrowed("python"),
-        structure: true,
-        imports: true,
-        exports: true,
-        comments: false,
-        docstrings: false,
-        symbols: false,
-        diagnostics: false,
+        features: Some(vec![Feature::Structure, Feature::Imports, Feature::Exports]),
         chunk_max_size: None,
-        data_extraction: false,
         max_source_bytes: None,
         parse_timeout_ms: None,
     });

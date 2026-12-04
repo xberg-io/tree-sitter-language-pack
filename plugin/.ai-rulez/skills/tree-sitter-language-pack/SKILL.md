@@ -1,7 +1,7 @@
 ---
 type: Playbook
 title: Tree Sitter Language Pack
-description: Parse and extract code intelligence from 371 programming languages using tree-sitter grammars. Use when writing code that parses source, extracts structure/imports/exports/symbols/docstrings/comments, detects a language, runs syntax diagnostics, or produces syntax-aware chunks for LLMs — in Rust, Python, Node.js/TypeScript, or the ts-pack CLI. Covers installation, the CLI surface, the SDK surface, and parser-cache management.
+description: Parse and extract code intelligence from 426 programming languages using tree-sitter grammars. Use when writing code that parses source, extracts structure/imports/exports/symbols/docstrings/comments, detects a language, runs syntax diagnostics, or produces syntax-aware chunks for LLMs — in Rust, Python, Node.js/TypeScript, or the ts-pack CLI. Covers installation, the CLI surface, the SDK surface, and parser-cache management.
 x-ai-rulez:
   kind: skill
   id: tree-sitter-language-pack
@@ -20,12 +20,12 @@ tree-sitter-language-pack is a polyglot code parsing and analysis library
 with a high-performance Rust core and polyglot bindings for 15 languages —
 Python, Node.js/TypeScript, Ruby, Go, Java, C#, PHP, Elixir, Dart,
 Kotlin (Android), Swift, Zig, and WebAssembly, plus a C ABI and JNI. It
-compiles 371 tree-sitter grammars into efficient parsers and exposes code
+compiles 426 tree-sitter grammars into efficient parsers and exposes code
 intelligence on top of them.
 
 ## Capabilities
 
-- **Parse 371 languages** into concrete syntax trees (s-expression or JSON).
+- **Parse 426 languages** into concrete syntax trees (s-expression or JSON).
 - **Extract structure** — functions, classes, methods, modules with line
   and byte spans, child nesting, and visibility.
 - **Extract imports and exports** — statements, sources, exported kinds.
@@ -132,7 +132,7 @@ C#, PHP, Elixir, Dart, Kotlin (Android), Swift, Zig, and WebAssembly
 
 \* Language detection is implicit in `parse`/`process`. There is no
 `detect` or `validate` subcommand; diagnostics come from
-`process --diagnostics`.
+`process --features diagnostics`.
 
 ### Parse
 
@@ -145,11 +145,11 @@ ts-pack parse - --language python         # read from stdin, explicit language
 ### Process (code intelligence)
 
 ```bash
-# Defaults to structure + imports + exports when no feature flags are given:
+# Defaults to structure + imports + exports when no features are given:
 ts-pack process src/app.ts
 
 # Pick features explicitly:
-ts-pack process src/app.ts --structure --imports --symbols --docstrings
+ts-pack process src/app.ts --features structure,imports,symbols,docstrings
 
 # Everything:
 ts-pack process src/app.ts --all
@@ -158,7 +158,7 @@ ts-pack process src/app.ts --all
 ts-pack process src/app.ts --chunk-size 2000
 
 # Syntax diagnostics:
-ts-pack process src/app.ts --diagnostics
+ts-pack process src/app.ts --features diagnostics
 ```
 
 `process` always prints JSON. Top-level keys: `language`, `metrics`,
@@ -168,10 +168,16 @@ ts-pack process src/app.ts --diagnostics
 ### SDK quick start
 
 ```python
-from tree_sitter_language_pack import process, ProcessConfig, detect_language_from_path
+from tree_sitter_language_pack import (
+    Feature, Pack, ProcessConfig, detect_language_from_path,
+)
 
-config = ProcessConfig("python", symbols=True, docstrings=True)  # structure/imports/exports default to True
-result = process(source_code, config)
+config = ProcessConfig(
+    "python",
+    features=[Feature.STRUCTURE, Feature.IMPORTS, Feature.EXPORTS,
+              Feature.SYMBOLS, Feature.DOCSTRINGS],
+)
+result = Pack.new().process(source_code, config)
 for item in result.structure:                 # ProcessResult is an object, not a dict
     print(item.kind, item.name, item.span.start_line)
 
@@ -181,10 +187,13 @@ lang = detect_language_from_path("src/app.py")
 ```
 
 ```typescript
-import { process, detectLanguageFromPath } from "@xberg-io/tree-sitter-language-pack";
+import { detectLanguageFromPath, Feature, Pack } from "@xberg-io/tree-sitter-language-pack";
 
 const lang = detectLanguageFromPath("src/app.ts");
-const result = process(source, { language: lang ?? "typescript", structure: true, imports: true });
+const result = Pack.new().process(source, {
+  language: lang ?? "typescript",
+  features: [Feature.Structure, Feature.Imports],
+});
 ```
 
 ## Parser cache
@@ -195,7 +204,7 @@ locally. For offline or CI runs, prefetch:
 ```bash
 ts-pack download python rust typescript   # specific languages
 ts-pack download --all                    # everything
-ts-pack download --groups all             # by group (see manifest_groups())
+ts-pack download --groups all             # by group (see pack.manifest_groups())
 ts-pack list --downloaded                 # what is cached
 ts-pack cache-dir                         # where the cache lives
 ts-pack clean --force                     # wipe the cache

@@ -1,13 +1,14 @@
 #![allow(clippy::unwrap_used, clippy::expect_used)]
 
-use tree_sitter_language_pack::{ProcessConfig, detect_language, get_parser, process};
+use tree_sitter_language_pack::{Pack, ProcessConfig, detect_language};
 
 fn template_ast(source: &str) -> String {
-    let result = process(source, &ProcessConfig::new("jinja2"))
+    let result = Pack::new()
+        .process(source, &ProcessConfig::new("jinja2"))
         .expect("Jinja2 grammar required; build with TSLP_LANGUAGES=sql,jinja2");
     assert_eq!(result.language, "jinja2");
     assert_eq!(result.metrics.error_count, 0, "{source}");
-    let tree = get_parser("jinja2").unwrap().parse(source).unwrap();
+    let tree = Pack::new().parser("jinja2").unwrap().parse(source).unwrap();
     assert!(!tree.root_node().has_error(), "{source}");
     assert_eq!(tree.root_node().end_byte(), source.len());
     tree.root_node().to_sexp()
@@ -55,10 +56,11 @@ fn should_preserve_nested_calls_containers_and_literal_nodes() {
 #[test]
 fn should_report_errors_for_malformed_template_delimiters() {
     for source in ["{{ bucket", "{{ outer(bucket }}", "{{ [bucket, {'key': region] }}"] {
-        let result = process(source, &ProcessConfig::new("jinja2")).unwrap();
+        let result = Pack::new().process(source, &ProcessConfig::new("jinja2")).unwrap();
         assert!(result.metrics.error_count > 0, "{source}");
         assert!(
-            get_parser("jinja2")
+            Pack::new()
+                .parser("jinja2")
                 .unwrap()
                 .parse(source)
                 .unwrap()
@@ -71,7 +73,7 @@ fn should_report_errors_for_malformed_template_delimiters() {
 #[test]
 fn should_keep_unsupported_template_operators_visible_as_errors() {
     for source in ["{{ bucket + 2 }}", "{{ config.bucket }}", "{{ bucket | upper }}"] {
-        let result = process(source, &ProcessConfig::new("jinja2")).unwrap();
+        let result = Pack::new().process(source, &ProcessConfig::new("jinja2")).unwrap();
         assert!(result.metrics.error_count > 0, "{source}");
     }
 }

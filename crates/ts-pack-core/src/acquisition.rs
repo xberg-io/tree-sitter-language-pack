@@ -1,12 +1,11 @@
 use std::time::{Duration, Instant};
 
+use crate::Language;
 use crate::error::Error;
-use crate::{Language, REGISTRY};
+use crate::pack::Pack;
 
 #[cfg(feature = "download")]
 use crate::download::DownloadManager;
-#[cfg(feature = "download")]
-use crate::{DOWNLOAD_CACHE_LOCK, effective_cache_dir, ensure_cache_registered, recover_poisoned_lock};
 
 /// Upper bound on how long a wait loop sleeps before re-checking its deadline.
 ///
@@ -80,22 +79,23 @@ impl AcquisitionDeadline {
     pub(crate) fn timeout(self) -> Error {
         Error::AcquisitionTimeout {
             deadline_secs: self.secs,
+            phase: "language acquisition".to_string(),
         }
     }
 }
 
 /// Acquire a language from local state only, never touching the network.
 #[cfg(feature = "download")]
-pub(crate) fn cache_only_lookup(requested: &str, resolved: &str) -> Result<Language, Error> {
+pub(crate) fn cache_only_lookup(pack: &Pack, requested: &str, resolved: &str) -> Result<Language, Error> {
     // ~keep Static grammars are compiled into the binary and need no cache directory.
     if crate::registry::is_statically_compiled(resolved) {
-        return REGISTRY.get_language(resolved);
+        return pack.registry().get_language(resolved);
     }
 
     // ~keep Registration only adds the download cache to the registry's search path; it performs
     // ~keep no network I/O. Every lookup below is a local file read or an already-mapped library.
-    ensure_cache_registered()?;
-    match REGISTRY.get_language(resolved) {
+    pack.ensure_cache_registered()?;
+    match pack.registry().get_language(resolved) {
         Ok(language) => Ok(language),
         // ~keep A grammar present in the primary parser directory, or loaded earlier in this
         // ~keep process, still satisfies a cache-only lookup. Only an absent grammar is a miss.
@@ -119,72 +119,44 @@ pub(crate) fn cache_miss_or_not_found(name: &str) -> Error {
     }
 }
 
-/// Take the process-wide acquisition lock, honouring a deadline when one is set.
-///
-/// The uncontended path is a single atomic; a contended path polls with a short
-/// sleep so a caller-supplied budget can end the wait instead of blocking until
-/// the current holder finishes.
-#[cfg(feature = "download")]
-pub(crate) fn lock_download_cache(
-    deadline: Option<AcquisitionDeadline>,
-) -> Result<std::sync::MutexGuard<'static, ()>, Error> {
-    use std::sync::TryLockError;
-
-    let Some(deadline) = deadline else {
-        return Ok(DOWNLOAD_CACHE_LOCK
-            .lock()
-            .unwrap_or_else(|poisoned| recover_poisoned_lock("download_cache", poisoned)));
-    };
-
-    loop {
-        match DOWNLOAD_CACHE_LOCK.try_lock() {
-            Ok(guard) => return Ok(guard),
-            Err(TryLockError::Poisoned(poisoned)) => {
-                return Ok(recover_poisoned_lock("download_cache", poisoned));
-            }
-            Err(TryLockError::WouldBlock) => {
-                if deadline.is_expired() {
-                    return Err(deadline.timeout());
-                }
-                std::thread::sleep(deadline.poll_interval());
-            }
-        }
-    }
-}
-
 /// Shared implementation of the three public lookups.
-pub(crate) fn acquire_language(name: &str, deadline_secs: Option<f64>, cache_only: bool) -> Result<Language, Error> {
+pub(crate) fn acquire_language(
+    pack: &Pack,
+    name: &str,
+    deadline_secs: Option<f64>,
+    cache_only: bool,
+) -> Result<Language, Error> {
     let deadline = AcquisitionDeadline::from_option(deadline_secs)?;
 
     #[cfg(feature = "download")]
     {
         let resolved = crate::registry::resolve_alias(name);
         if cache_only {
-            return crate::acquisition::cache_only_lookup(name, resolved);
+            return cache_only_lookup(pack, name, resolved);
         }
 
-        // ~keep Lock-free probe first: only take the global download lock on an actual miss.
+        // ~keep Lock-free probe first: only take the pack download lock on an actual miss.
         // ~keep A cached library that failed verification was already removed by the loader;
         // ~keep remember that so a failed re-download can say why the language is gone.
         let mut evicted = false;
-        match REGISTRY.get_language(name) {
+        match pack.registry().get_language(name) {
             Ok(lang) => return Ok(lang),
             // ~keep Every other error is recovered by the acquisition below; only an evicted
             // ~keep cache entry changes how a failed re-download is reported.
             Err(error) => evicted |= matches!(error, Error::UntrustedLibrary { .. }),
         }
-        let _cache_guard = crate::acquisition::lock_download_cache(deadline)?;
+        let _cache_guard = pack.lock_download(deadline)?;
         // ~keep Double-check under the lock: another thread may have downloaded it.
-        match REGISTRY.get_language(name) {
+        match pack.registry().get_language(name) {
             Ok(lang) => return Ok(lang),
             Err(error) => evicted |= matches!(error, Error::UntrustedLibrary { .. }),
         }
-        ensure_cache_registered()?;
-        let cache_dir = effective_cache_dir()?;
-        let dm = DownloadManager::with_cache_dir_and_deadline(env!("CARGO_PKG_VERSION"), cache_dir, deadline);
-        if let Err(error) = dm.ensure_languages(&[resolved]) {
+        pack.ensure_cache_registered()?;
+        let cache_dir = pack.cache_dir_path()?;
+        let manager = DownloadManager::with_cache_dir_and_deadline(env!("CARGO_PKG_VERSION"), cache_dir, deadline);
+        if let Err(error) = manager.ensure_languages(&[resolved]) {
             return Err(if evicted {
-                Error::Download(format!(
+                Error::download(format!(
                     "Language '{resolved}' was removed from the parser cache because it failed its \
                      integrity check, and could not be downloaded again: {error}"
                 ))
@@ -192,21 +164,21 @@ pub(crate) fn acquire_language(name: &str, deadline_secs: Option<f64>, cache_onl
                 error
             });
         }
-        if let Ok(lang) = REGISTRY.get_language(resolved) {
+        if let Ok(lang) = pack.registry().get_language(resolved) {
             return Ok(lang);
         }
         // ~keep Retry once: concurrent cache cleanup can delete the file between extraction and registry lookup.
         // ~keep `ensure_languages` is idempotent and TOCTOU-safe, so the second pass can restore the cache.
-        dm.ensure_languages(&[resolved])?;
-        REGISTRY.get_language(resolved)
+        manager.ensure_languages(&[resolved])?;
+        pack.registry().get_language(resolved)
     }
 
     #[cfg(not(feature = "download"))]
     {
         let _ = deadline;
-        match REGISTRY.get_language(name) {
+        match pack.registry().get_language(name) {
             Ok(lang) => Ok(lang),
-            Err(Error::LanguageNotFound(_)) if cache_only => Err(crate::acquisition::cache_miss_or_not_found(name)),
+            Err(Error::LanguageNotFound(_)) if cache_only => Err(cache_miss_or_not_found(name)),
             Err(error) => Err(error),
         }
     }

@@ -11,7 +11,12 @@
       "source_code": "host \"localhost\"\nport 8080\n",
       "config": {
         "language": "kdl",
-        "data_extraction": true
+        "features": [
+          "structure",
+          "imports",
+          "exports",
+          "data_extraction"
+        ]
       }
     },
     "assertions": [
@@ -46,7 +51,12 @@
       "source_code": "server {\n  host \"localhost\"\n  port 8080\n}\n",
       "config": {
         "language": "kdl",
-        "data_extraction": true
+        "features": [
+          "structure",
+          "imports",
+          "exports",
+          "data_extraction"
+        ]
       }
     },
     "assertions": [

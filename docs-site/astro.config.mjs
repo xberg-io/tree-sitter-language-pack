@@ -97,6 +97,7 @@ export default defineConfig({
                   { label: "Extraction Queries", slug: "guides/extraction" },
                 ],
               },
+              { label: "Migrating to 2.0", slug: "guides/migrating-to-20" },
               { label: "CLI", slug: "guides/cli" },
               { label: "MCP Server", slug: "guides/mcp-server" },
               {

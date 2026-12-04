@@ -17,9 +17,51 @@ pub const RECOMMENDED_MAX_SOURCE_BYTES: usize = 16 * BYTES_PER_MIB;
 /// which is `None` (no timeout) so that existing callers are unaffected. ~keep
 pub const RECOMMENDED_PARSE_TIMEOUT_MS: u64 = 5_000;
 
-/// Configuration for the `process()` function.
+/// One analysis feature the [`crate::Pack::process`] pipeline can extract.
 ///
-/// Controls which analysis features are enabled and whether chunking is performed.
+/// A [`ProcessConfig`] carries the enabled set in [`ProcessConfig::features`].
+/// The default set is [`Feature::DEFAULT`]: [`Feature::Structure`],
+/// [`Feature::Imports`], and [`Feature::Exports`].
+#[cfg_attr(feature = "serde", derive(serde::Serialize, serde::Deserialize))]
+#[cfg_attr(feature = "serde", serde(rename_all = "snake_case"))]
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Hash)]
+pub enum Feature {
+    /// Structural items: functions, classes, structs, and so on.
+    Structure,
+    /// Import statements.
+    Imports,
+    /// Export statements.
+    Exports,
+    /// Comments.
+    Comments,
+    /// Docstrings and doc comments.
+    Docstrings,
+    /// Symbol definitions.
+    Symbols,
+    /// Parse diagnostics.
+    Diagnostics,
+    /// Hierarchical key/value data extraction for data-format files.
+    DataExtraction,
+}
+
+impl Feature {
+    /// The feature set used when [`ProcessConfig::features`] is `None`.
+    pub const DEFAULT: [Feature; 3] = [Feature::Structure, Feature::Imports, Feature::Exports];
+
+    /// Every feature, in pipeline order.
+    pub const ALL: [Feature; 8] = [
+        Feature::Structure,
+        Feature::Imports,
+        Feature::Exports,
+        Feature::Comments,
+        Feature::Docstrings,
+        Feature::Symbols,
+        Feature::Diagnostics,
+        Feature::DataExtraction,
+    ];
+}
+
+/// Configuration for [`crate::Pack::process`].
 ///
 /// # Examples
 ///
@@ -37,6 +79,11 @@ pub const RECOMMENDED_PARSE_TIMEOUT_MS: u64 = 5_000;
 /// ```
 #[derive(Debug, Clone)]
 #[cfg_attr(feature = "serde", derive(serde::Serialize, serde::Deserialize))]
+// ~keep Container-level default, not a field-level `default = "default_features"`: a field-level
+// ~keep default carrying the list of enum variants is rendered into the C# and WASM constructors
+// ~keep as bare/string literals, which does not compile. `#[serde(default)]` here still fills a
+// ~keep missing `features` from `ProcessConfig::default()`, so JSON callers keep the defaults.
+#[cfg_attr(feature = "serde", serde(default))]
 // ~keep `#[non_exhaustive]` belongs here but cannot land yet: it also forbids functional-record
 // ~keep update (`Self { .., ..Default::default() }`), which the Alef-generated bindings in
 // ~keep ts-pack-core-{py,php,wasm} and packages/{ruby,dart} emit. The generator template must
@@ -45,27 +92,16 @@ pub const RECOMMENDED_PARSE_TIMEOUT_MS: u64 = 5_000;
 pub struct ProcessConfig {
     /// Language name (required).
     pub language: Cow<'static, str>,
-    /// Extract structural items (functions, classes, etc.). Default: true.
-    #[cfg_attr(feature = "serde", serde(default = "default_true"))]
-    pub structure: bool,
-    /// Extract import statements. Default: true.
-    #[cfg_attr(feature = "serde", serde(default = "default_true"))]
-    pub imports: bool,
-    /// Extract export statements. Default: true.
-    #[cfg_attr(feature = "serde", serde(default = "default_true"))]
-    pub exports: bool,
-    /// Extract comments. Default: false.
+    /// Analysis features to extract.
+    ///
+    /// `None` (the default) uses [`Feature::DEFAULT`]: structure, imports, and exports.
+    /// `Some(vec![])` disables every feature, which is what [`ProcessConfig::minimal`]
+    /// produces. `Some(vec![...])` enables exactly the listed features.
+    // ~keep `None` rather than a concrete default list: a field-level `serde(default =
+    // ~keep "default_features")` carrying enum variants is emitted into the C# and WASM
+    // ~keep constructors as string or bare literals, which does not compile.
     #[cfg_attr(feature = "serde", serde(default))]
-    pub comments: bool,
-    /// Extract docstrings. Default: false.
-    #[cfg_attr(feature = "serde", serde(default))]
-    pub docstrings: bool,
-    /// Extract symbol definitions. Default: false.
-    #[cfg_attr(feature = "serde", serde(default))]
-    pub symbols: bool,
-    /// Include parse diagnostics. Default: false.
-    #[cfg_attr(feature = "serde", serde(default))]
-    pub diagnostics: bool,
+    pub features: Option<Vec<Feature>>,
     /// Maximum chunk size in bytes. `None` disables chunking.
     ///
     /// `Some(0)` is rejected by [`ProcessConfig::validate`] with
@@ -74,26 +110,6 @@ pub struct ProcessConfig {
     /// whole source; use `None` to mean "do not chunk". ~keep
     #[cfg_attr(feature = "serde", serde(default))]
     pub chunk_max_size: Option<usize>,
-    /// Extract hierarchical key/value data tree from data-format files. Default: false.
-    ///
-    /// When `true`, [`ProcessResult::data`](crate::ProcessResult::data) is populated
-    /// with a [`DataNode`](crate::DataNode) tree for supported languages: JSON, YAML,
-    /// TOML, `.properties`, HCL/HOCON, INI, editorconfig, KDL, CUE, CSV, PSV, PO,
-    /// nginx config, Caddy config, XML, and DTD.
-    ///
-    /// For languages outside this set the field is left as `None`.
-    ///
-    /// # Example
-    ///
-    /// ```no_run
-    /// use tree_sitter_language_pack::{ProcessConfig, process};
-    ///
-    /// let config = ProcessConfig::new("json").with_data_extraction(true);
-    /// let result = process(r#"{"host": "localhost"}"#, &config).unwrap();
-    /// assert!(result.data.is_some());
-    /// ```
-    #[cfg_attr(feature = "serde", serde(default))]
-    pub data_extraction: bool,
     /// Reject source longer than this many bytes instead of parsing it.
     /// Default: `None` (unbounded).
     ///
@@ -119,24 +135,15 @@ pub struct ProcessConfig {
     pub parse_timeout_ms: Option<u64>,
 }
 
-#[cfg(feature = "serde")]
-fn default_true() -> bool {
-    true
-}
-
 impl Default for ProcessConfig {
     fn default() -> Self {
         Self {
             language: Cow::Borrowed(""),
-            structure: true,
-            imports: true,
-            exports: true,
-            comments: false,
-            docstrings: false,
-            symbols: false,
-            diagnostics: false,
+            // `None` means `Feature::DEFAULT`, so a binding that omits the field and a
+            // Rust caller that builds `Default` both get the same set without a concrete
+            // enum-list default that C# and WASM cannot render. ~keep
+            features: None,
             chunk_max_size: None,
-            data_extraction: false,
             max_source_bytes: None,
             parse_timeout_ms: None,
         }
@@ -144,7 +151,7 @@ impl Default for ProcessConfig {
 }
 
 impl ProcessConfig {
-    /// Create a new config for the given language with default settings.
+    /// Create a new config for the given language with the default feature set.
     pub fn new(language: impl Into<String>) -> Self {
         Self {
             language: Cow::Owned(language.into()),
@@ -163,37 +170,52 @@ impl ProcessConfig {
     /// Chunking is not an analysis feature and stays off; enable it with
     /// [`with_chunking`](Self::with_chunking).
     pub fn all(mut self) -> Self {
-        self.structure = true;
-        self.imports = true;
-        self.exports = true;
-        self.comments = true;
-        self.docstrings = true;
-        self.symbols = true;
-        self.diagnostics = true;
-        self.data_extraction = true;
+        self.features = Some(Feature::ALL.to_vec());
         self
     }
 
     /// Disable all analysis features (only metrics computed).
     pub fn minimal(mut self) -> Self {
-        self.structure = false;
-        self.imports = false;
-        self.exports = false;
-        self.comments = false;
-        self.docstrings = false;
-        self.symbols = false;
-        self.diagnostics = false;
-        self.data_extraction = false;
+        self.features = Some(Vec::new());
+        self
+    }
+
+    /// Enable one analysis feature.
+    ///
+    /// Rust-only: alef cannot emit a delegatable method taking a fieldless enum by
+    /// value for every backend (the Swift facade fails to convert it). Bindings set
+    /// [`ProcessConfig::features`] directly or use [`ProcessConfig::with_features`].
+    #[cfg_attr(alef, alef(skip))]
+    pub fn with_feature(mut self, feature: Feature) -> Self {
+        let features = self.features.get_or_insert_with(|| Feature::DEFAULT.to_vec());
+        if !features.contains(&feature) {
+            features.push(feature);
+        }
+        self
+    }
+
+    /// Replace the enabled feature set.
+    ///
+    /// Rust-only for the same reason as [`ProcessConfig::with_feature`]; bindings
+    /// pass `features` to the generated constructor directly.
+    #[cfg_attr(alef, alef(skip))]
+    pub fn with_features(mut self, features: Vec<Feature>) -> Self {
+        self.features = Some(features);
         self
     }
 
     /// Enable or disable hierarchical data extraction for data-format files.
-    ///
-    /// When `true`, [`ProcessResult::data`](crate::ProcessResult::data) is
-    /// populated with a key/value tree for supported data-format languages.
-    pub fn with_data_extraction(mut self, enabled: bool) -> Self {
-        self.data_extraction = enabled;
-        self
+    pub fn with_data_extraction(self, enabled: bool) -> Self {
+        if enabled {
+            self.with_feature(Feature::DataExtraction)
+        } else {
+            let mut features = self.features.unwrap_or_else(|| Feature::DEFAULT.to_vec());
+            features.retain(|feature| *feature != Feature::DataExtraction);
+            Self {
+                features: Some(features),
+                ..self
+            }
+        }
     }
 
     /// Reject source longer than `max_bytes` instead of parsing it.
@@ -214,11 +236,22 @@ impl ProcessConfig {
         self
     }
 
+    /// Whether `feature` is enabled.
+    ///
+    /// Rust-only for the same reason as [`ProcessConfig::with_feature`]; bindings
+    /// inspect the [`ProcessConfig::features`] vector.
+    #[cfg_attr(alef, alef(skip))]
+    pub fn has(&self, feature: Feature) -> bool {
+        match &self.features {
+            Some(features) => features.contains(&feature),
+            None => Feature::DEFAULT.contains(&feature),
+        }
+    }
+
     /// Check that the configured limits are usable before they drive a parse.
     ///
-    /// Called by [`crate::process`] and
-    /// [`LanguageRegistry::process`](crate::LanguageRegistry::process); call it
-    /// directly to reject a bad configuration early.
+    /// Called by [`crate::Pack::process`]; call it directly to reject a bad
+    /// configuration early.
     ///
     /// # Errors
     ///

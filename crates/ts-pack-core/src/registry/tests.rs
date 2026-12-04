@@ -382,7 +382,7 @@ fn should_keep_loaded_libraries_present_after_the_owning_registry_is_dropped() {
 fn test_global_process_is_safe_from_multiple_threads() {
     let languages: Vec<String> = ["python", "rust", "javascript", "go"]
         .into_iter()
-        .filter(|name| crate::has_language(name))
+        .filter(|name| crate::Pack::new().has_language(name))
         .map(str::to_string)
         .collect();
     if languages.is_empty() {
@@ -394,7 +394,9 @@ fn test_global_process_is_safe_from_multiple_threads() {
             scope.spawn(move || {
                 for _ in 0..16 {
                     let config = ProcessConfig::new(language);
-                    let result = crate::process("x", &config).expect("process should be thread-safe");
+                    let result = crate::Pack::new()
+                        .process("x", &config)
+                        .expect("process should be thread-safe");
                     assert_eq!(result.language, *language);
                 }
             });

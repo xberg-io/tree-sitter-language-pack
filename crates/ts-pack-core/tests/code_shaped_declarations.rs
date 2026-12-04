@@ -7,10 +7,11 @@
 #![allow(clippy::unwrap_used, clippy::expect_used)] // ~keep: a failed setup step in a test must abort loudly
 #![allow(clippy::print_stdout)] // ~keep: the deep-declarator probe reports to its parent process on stdout
 
-use tree_sitter_language_pack::{ProcessConfig, ProcessResult, StructureItem, StructureKind, process};
+use tree_sitter_language_pack::{Pack, ProcessConfig, ProcessResult, StructureItem, StructureKind};
 
 fn extract(source: &str, language: &str) -> ProcessResult {
-    process(source, &ProcessConfig::new(language).all())
+    Pack::new()
+        .process(source, &ProcessConfig::new(language).all())
         .expect("real grammar required; build with TSLP_LANGUAGES=sql,just,dockerfile,c,cedar")
 }
 

@@ -11,7 +11,12 @@
       "source_code": "{\"host\": \"localhost\", \"port\": 8080}",
       "config": {
         "language": "json",
-        "data_extraction": true
+        "features": [
+          "structure",
+          "imports",
+          "exports",
+          "data_extraction"
+        ]
       }
     },
     "assertions": [
@@ -51,7 +56,12 @@
       "source_code": "{\"server\": {\"host\": \"x\", \"port\": 8080}}",
       "config": {
         "language": "json",
-        "data_extraction": true
+        "features": [
+          "structure",
+          "imports",
+          "exports",
+          "data_extraction"
+        ]
       }
     },
     "assertions": [
@@ -86,7 +96,12 @@
       "source_code": "[1, 2, 3]",
       "config": {
         "language": "json",
-        "data_extraction": true
+        "features": [
+          "structure",
+          "imports",
+          "exports",
+          "data_extraction"
+        ]
       }
     },
     "assertions": [
@@ -126,7 +141,12 @@
       "source_code": "{}",
       "config": {
         "language": "json",
-        "data_extraction": true
+        "features": [
+          "structure",
+          "imports",
+          "exports",
+          "data_extraction"
+        ]
       }
     },
     "assertions": [

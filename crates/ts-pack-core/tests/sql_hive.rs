@@ -1,15 +1,16 @@
 #![allow(clippy::unwrap_used, clippy::expect_used)]
 
-use tree_sitter_language_pack::{ProcessConfig, QueryKind, StructureKind, get_parser, get_query, process};
+use tree_sitter_language_pack::{Pack, ProcessConfig, QueryKind, StructureKind, get_query};
 
 const HIVE_DDL: &str = include_str!("fixtures/hive_template.sql");
 
 fn assert_valid_sql(source: &str) -> String {
-    let result = process(source, &ProcessConfig::new("sql"))
+    let result = Pack::new()
+        .process(source, &ProcessConfig::new("sql"))
         .expect("SQL grammar required; build with TSLP_LANGUAGES=sql,jinja2");
     assert_eq!(result.language, "sql");
     assert_eq!(result.metrics.error_count, 0, "{source}");
-    let tree = get_parser("sql").unwrap().parse(source).unwrap();
+    let tree = Pack::new().parser("sql").unwrap().parse(source).unwrap();
     assert!(!tree.root_node().has_error(), "{source}");
     assert_eq!(tree.root_node().end_byte(), source.len());
     tree.root_node().to_sexp()
@@ -18,7 +19,7 @@ fn assert_valid_sql(source: &str) -> String {
 #[test]
 fn should_parse_complete_hive_ddl_and_preserve_table_declaration() {
     assert_valid_sql(HIVE_DDL);
-    let result = process(HIVE_DDL, &ProcessConfig::new("sql")).unwrap();
+    let result = Pack::new().process(HIVE_DDL, &ProcessConfig::new("sql")).unwrap();
     assert_eq!(result.structure.len(), 1);
     assert_eq!(result.structure[0].name.as_deref(), Some("t"));
     assert_eq!(result.structure[0].kind, StructureKind::Struct);
@@ -62,10 +63,11 @@ fn should_report_errors_for_incomplete_hive_type_or_format() {
         "CREATE TABLE t(a array<>);",
         "CREATE TABLE t(a string) STORED AS INPUTFORMAT 'reader';",
     ] {
-        let result = process(source, &ProcessConfig::new("sql")).unwrap();
+        let result = Pack::new().process(source, &ProcessConfig::new("sql")).unwrap();
         assert!(result.metrics.error_count > 0, "{source}");
         assert!(
-            get_parser("sql")
+            Pack::new()
+                .parser("sql")
                 .unwrap()
                 .parse(source)
                 .unwrap()
@@ -86,7 +88,7 @@ fn should_compile_both_bundled_sql_queries() {
 fn should_preserve_external_table_declarations_without_hive_clauses() {
     for source in ["CREATE TABLE t(a string);", "CREATE EXTERNAL TABLE t(a string);"] {
         assert_valid_sql(source);
-        let result = process(source, &ProcessConfig::new("sql")).unwrap();
+        let result = Pack::new().process(source, &ProcessConfig::new("sql")).unwrap();
         assert_eq!(result.structure.len(), 1, "{source}");
         assert_eq!(result.structure[0].name.as_deref(), Some("t"));
         assert_eq!(result.structure[0].kind, StructureKind::Struct);

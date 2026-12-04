@@ -30,15 +30,15 @@ Set `chunk_max_size` in `ProcessConfig` to enable chunking:
 <TabItem label="Python">
 
 ```python
-from tree_sitter_language_pack import process, ProcessConfig
+from tree_sitter_language_pack import Feature, Pack, ProcessConfig
 
 with open("src/service.py") as f:
     source = f.read()
 
-result = process(source, ProcessConfig(
+result = Pack.new().process(source, ProcessConfig(
     language="python",
-    chunk_max_size=1000,   # max bytes per chunk
-    structure=True,        # include structure metadata
+    chunk_max_size=1000,          # max bytes per chunk
+    features=[Feature.STRUCTURE],  # include structure metadata
 ))
 
 for i, chunk in enumerate(result.chunks):
@@ -50,15 +50,15 @@ for i, chunk in enumerate(result.chunks):
 <TabItem label="Node.js">
 
 ```typescript
-import { process } from "@xberg-io/tree-sitter-language-pack";
+import { Feature, Pack } from "@xberg-io/tree-sitter-language-pack";
 import { readFileSync } from "fs";
 
 const source = readFileSync("src/service.ts", "utf8");
 
-const result = process(source, {
+const result = Pack.new().process(source, {
   language: "typescript",
   chunkMaxSize: 1000,
-  structure: true,
+  features: [Feature.Structure],
 });
 
 result.chunks.forEach((chunk, i) => {
@@ -70,12 +70,12 @@ result.chunks.forEach((chunk, i) => {
 <TabItem label="Rust">
 
 ```rust
-use tree_sitter_language_pack::{process, ProcessConfig};
+use tree_sitter_language_pack::{Feature, Pack, ProcessConfig};
 
-let mut config = ProcessConfig::new("rust").with_chunking(1000);
-config.structure = true;
-
-let result = process(&source, &config)?;
+let config = ProcessConfig::new("rust")
+    .with_chunking(1000)
+    .with_features(vec![Feature::Structure]);
+let result = Pack::new().process(&source, &config)?;
 
 for (i, chunk) in result.chunks.iter().enumerate() {
     println!("Chunk {}: lines {}-{} ({} bytes)",
@@ -125,16 +125,17 @@ The result: functions are never split unless they're individually too large, dec
 
 ## Structure metadata with chunks
 
-When `structure=True` is also set, each chunk's `metadata.node_types` field shows what kind of code it contains. This is useful for metadata-enriched vector store ingestion:
+When `Feature.STRUCTURE` is also enabled, each chunk's `metadata.node_types` field shows what kind of code it contains. This is useful for metadata-enriched vector store ingestion:
 
 ```python
+from tree_sitter_language_pack import Feature, Pack, ProcessConfig
+
 config = ProcessConfig(
     language="python",
     chunk_max_size=1000,
-    structure=True,
-    docstrings=True,
+    features=[Feature.STRUCTURE, Feature.DOCSTRINGS],
 )
-result = process(source, config)
+result = Pack.new().process(source, config)
 
 documents = []
 for chunk in result.chunks:
@@ -157,7 +158,7 @@ A complete example that walks a codebase and produces LLM-ready chunks:
 ```python
 import os
 from pathlib import Path
-from tree_sitter_language_pack import process, ProcessConfig, has_language
+from tree_sitter_language_pack import Feature, Pack, ProcessConfig, has_language
 
 LANGUAGE_MAP = {
     ".py": "python", ".js": "javascript", ".ts": "typescript",
@@ -168,11 +169,13 @@ LANGUAGE_MAP = {
 
 def chunk_repository(repo_path: str, chunk_size: int = 800) -> list[dict]:
     chunks = []
+    pack = Pack.new()
+    features = [Feature.STRUCTURE, Feature.IMPORTS, Feature.DOCSTRINGS]
     for root, _, files in os.walk(repo_path):
         for filename in files:
             ext = Path(filename).suffix
             language = LANGUAGE_MAP.get(ext)
-            if not language or not has_language(language):
+            if not language or not pack.has_language(language):
                 continue
 
             filepath = os.path.join(root, filename)
@@ -181,12 +184,10 @@ def chunk_repository(repo_path: str, chunk_size: int = 800) -> list[dict]:
             except OSError:
                 continue
 
-            result = process(source, ProcessConfig(
+            result = pack.process(source, ProcessConfig(
                 language=language,
                 chunk_max_size=chunk_size,
-                structure=True,
-                imports=True,
-                docstrings=True,
+                features=features,
             ))
 
             for chunk in result.chunks:

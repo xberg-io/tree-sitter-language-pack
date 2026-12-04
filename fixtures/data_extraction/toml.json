@@ -11,7 +11,12 @@
       "source_code": "host = \"localhost\"\nport = 8080\n",
       "config": {
         "language": "toml",
-        "data_extraction": true
+        "features": [
+          "structure",
+          "imports",
+          "exports",
+          "data_extraction"
+        ]
       }
     },
     "assertions": [
@@ -51,7 +56,12 @@
       "source_code": "[server]\nhost = \"localhost\"\nport = 8080\n",
       "config": {
         "language": "toml",
-        "data_extraction": true
+        "features": [
+          "structure",
+          "imports",
+          "exports",
+          "data_extraction"
+        ]
       }
     },
     "assertions": [
@@ -86,7 +96,12 @@
       "source_code": "ports = [8080, 8081, 8082]\n",
       "config": {
         "language": "toml",
-        "data_extraction": true
+        "features": [
+          "structure",
+          "imports",
+          "exports",
+          "data_extraction"
+        ]
       }
     },
     "assertions": [

@@ -74,7 +74,7 @@ ts-pack download [LANGUAGES...] [OPTIONS]
 
 | Flag                | Description                                                                                     |
 | ------------------- | ----------------------------------------------------------------------------------------------- |
-| `--all`             | Download all 371 parsers                                                                        |
+| `--all`             | Download all 426 parsers                                                                        |
 | `--groups <groups>` | Download by group (comma-separated). Only manifest-defined names are accepted; the published manifest defines exactly one, `all`. |
 | `--fresh`           | Clear the cache before downloading                                                              |
 
@@ -216,29 +216,23 @@ Use `-` as `FILE` to read from stdin. When reading from stdin, you must pass `--
 | ------------------------- | ------------------------------------------------------- |
 | `--language <lang>`, `-l` | Language name. Auto-detected from extension if omitted. |
 | `--all`                   | Enable all analysis features                            |
-| `--structure`             | Extract functions, classes, and methods                 |
-| `--imports`               | Extract import statements                               |
-| `--exports`               | Extract exported symbols                                |
-| `--comments`              | Extract comments                                        |
-| `--symbols`               | Extract all identifiers                                 |
-| `--docstrings`            | Extract docstrings                                      |
-| `--diagnostics`           | Report syntax errors                                    |
+| `--features <list>`       | Comma-separated features: `structure`, `imports`, `exports`, `comments`, `docstrings`, `symbols`, `diagnostics`, `data_extraction` |
 | `--chunk-size <n>`        | Split output into chunks of at most `n` bytes           |
 
-Without any feature flags, the default extracts structure, imports, and exports.
+Without `--features` or `--all`, the default extracts structure, imports, and exports.
 
 ```bash
 # Full analysis
 ts-pack process src/app.py --all
 
 # Structure only
-ts-pack process src/app.py --structure
+ts-pack process src/app.py --features structure
 
 # Chunk a large file for LLM ingestion
 ts-pack process large_module.py --chunk-size 800
 
 # From stdin
-cat src/main.go | ts-pack process - --language go --imports
+cat src/main.go | ts-pack process - --language go --features imports
 ```
 
 ---

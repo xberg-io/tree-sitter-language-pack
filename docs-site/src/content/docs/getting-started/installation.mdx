@@ -4,25 +4,11 @@ description: "Install tree-sitter-language-pack in Python, Node.js, Rust, Go, Ja
 ---
 
 import { Tabs, TabItem } from "@astrojs/starlight/components";
-import { Content as Verify_python } from "../../../snippets/generated/python/registry/registry_language_count.md";
-import { Content as Verify_typescript } from "../../../snippets/generated/typescript/registry/registry_language_count.md";
-import { Content as Verify_rust } from "../../../snippets/generated/rust/registry/registry_language_count.md";
-import { Content as Verify_go } from "../../../snippets/generated/go/registry/registry_language_count.md";
-import { Content as Verify_java } from "../../../snippets/generated/java/registry/registry_language_count.md";
-import { Content as Verify_csharp } from "../../../snippets/generated/csharp/registry/registry_language_count.md";
-import { Content as Verify_ruby } from "../../../snippets/generated/ruby/registry/registry_language_count.md";
-import { Content as Verify_elixir } from "../../../snippets/generated/elixir/registry/registry_language_count.md";
-import { Content as Verify_php } from "../../../snippets/generated/php/registry/registry_language_count.md";
-import { Content as Verify_dart } from "../../../snippets/generated/dart/registry/registry_language_count.md";
-import { Content as Verify_kotlin_android } from "../../../snippets/generated/kotlin-android/registry/registry_language_count.md";
-import { Content as Verify_swift } from "../../../snippets/generated/swift/registry/registry_language_count.md";
-import { Content as Verify_zig } from "../../../snippets/generated/zig/registry/registry_language_count.md";
-import { Content as Verify_wasm } from "../../../snippets/generated/wasm/registry/registry_language_count.md";
 
 ## Install using the CLI
 
 The `ts-pack` CLI allows you to manage parsers and run code analysis directly from your terminal.
-You can use it in CI pipelines, automation scripts, or to explore and experiment with **371 supported languages**.
+You can use it in CI pipelines, automation scripts, or to explore and experiment with **426 supported languages**.
 
 <div class="install-cli-hero" markdown>
 
@@ -69,13 +55,13 @@ ts-pack list           # language names, then a blank line and an "N language(s)
 `ts-pack list` reports the grammars this binary can parse right now — those compiled into it,
 plus any already in your download cache, plus their aliases. That differs by install method:
 
-- **Homebrew, Scoop, and `cargo binstall`** fetch the prebuilt release binary, which has all 371
-  grammars statically linked. `ts-pack list` prints 377 names (371 grammars + 6 aliases), so
+- **Homebrew, Scoop, and `cargo binstall`** fetch the prebuilt release binary, which has all 426
+  grammars statically linked. `ts-pack list` prints 432 names (426 grammars + 6 aliases), so
   `ts-pack list | wc -l` is 379 — the 377 names, a blank line, and the `377 language(s)` total.
 - **`cargo install ts-pack-cli`** compiles from source on your machine with no grammars linked
   in, so a fresh install prints `0 language(s)` until you run `ts-pack download --all`.
 
-`ts-pack list --manifest` lists all 371 downloadable grammars in either case, without touching
+`ts-pack list --manifest` lists all 426 downloadable grammars in either case, without touching
 the cache.
 :::
 
@@ -97,16 +83,16 @@ See the [MCP Server guide](/guides/mcp-server/) for integration with Claude Code
 
 Tree-sitter-language-pack is available for every major ecosystem. All packages share the same version and API surface.
 
-:::caution[What `language_count()` counts]
-`language_count()` returns the parsers **available to this process right now** — grammars
+:::caution[What `Pack.language_count()` counts]
+`Pack.language_count()` returns the parsers **available to this process right now** — grammars
 compiled into the build, grammars already in the download cache, and their aliases. It is not
-a constant `371`; that is the number of grammars in the remote manifest.
+a constant `426`; that is the number of grammars in the remote manifest.
 
 Most published packages (Python, Node.js, Go, Elixir, Zig) compile no grammars in and fetch
-them on demand, so `language_count()` starts at `0` and grows as you download. The C FFI and
-C# packages ship with all 371 linked in; the WebAssembly package ships a fixed 31-grammar
-subset and cannot download more. The verify snippets below confirm the native library loads
-and links — they are not a grammar count.
+them on demand, so `Pack.language_count()` starts at `0` and grows as you download. The C FFI and
+C# packages ship with all 426 linked in; the WebAssembly package ships a fixed 31-grammar
+subset and cannot download more. Each verify snippet below builds a `Pack`, reports its
+`language_count`, and checks that `python` is a known language name.
 :::
 
 <div class="lang-picker" markdown>
@@ -159,7 +145,13 @@ poetry add tree-sitter-language-pack
 
 Verify:
 
-<Verify_python />
+```python
+from tree_sitter_language_pack import Pack
+
+pack = Pack.new()
+print(pack.language_count())
+assert pack.has_language("python")
+```
 
 ---
 
@@ -193,7 +185,13 @@ yarn add @xberg-io/tree-sitter-language-pack
 
 Verify:
 
-<Verify_typescript />
+```typescript
+import { Pack } from "@xberg-io/tree-sitter-language-pack";
+
+const pack = Pack.new();
+console.log(pack.languageCount());
+console.log(pack.hasLanguage("python"));
+```
 
 ---
 
@@ -221,7 +219,13 @@ tree-sitter-language-pack = "1"
 
 Verify:
 
-<Verify_rust />
+```rust
+use tree_sitter_language_pack::Pack;
+
+let pack = Pack::new();
+println!("{}", pack.language_count());
+assert!(pack.has_language("python"));
+```
 
 ---
 
@@ -235,7 +239,17 @@ go get github.com/xberg-io/tree-sitter-language-pack/packages/go
 
 Verify:
 
-<Verify_go />
+```go
+import (
+    "fmt"
+
+    tspack "github.com/xberg-io/tree-sitter-language-pack/packages/go"
+)
+
+pack := tspack.PackNew()
+fmt.Println(pack.LanguageCount())
+fmt.Println(pack.HasLanguage("python"))
+```
 
 ---
 
@@ -277,7 +291,13 @@ dependencies {
 
 Verify:
 
-<Verify_java />
+```java
+import io.xberg.treesitterlanguagepack.Pack;
+
+Pack pack = Pack.create();
+System.out.println(pack.languageCount());
+System.out.println(pack.hasLanguage("python"));
+```
 
 ---
 
@@ -291,7 +311,13 @@ dotnet add package XbergIo.TreeSitterLanguagePack --version 1.14.3
 
 Verify:
 
-<Verify_csharp />
+```csharp
+using TreeSitterLanguagePack;
+
+var pack = Pack.New();
+Console.WriteLine(pack.LanguageCount());
+Console.WriteLine(pack.HasLanguage("python"));
+```
 
 The NuGet package includes native runtime assets for Windows, Linux, and macOS.
 
@@ -324,7 +350,13 @@ bundle install
 
 Verify:
 
-<Verify_ruby />
+```ruby
+require "tree_sitter_language_pack"
+
+pack = TreeSitterLanguagePack.pack_with_config({})
+puts pack.language_count
+puts pack.has_language("python")
+```
 
 ---
 
@@ -352,7 +384,11 @@ mix deps.get
 
 Verify:
 
-<Verify_elixir />
+```elixir
+pack = TreeSitterLanguagePack.Pack.new()
+IO.puts(TreeSitterLanguagePack.Pack.language_count(pack))
+IO.puts(TreeSitterLanguagePack.Pack.has_language(pack, "python"))
+```
 
 ---
 
@@ -390,7 +426,13 @@ composer require xberg-io/tree-sitter-language-pack
 
 Verify:
 
-<Verify_php />
+```php
+use Tree\Sitter\Language\Pack\Pack;
+
+$pack = Pack::new();
+echo $pack->languageCount(), "\n";
+var_dump($pack->hasLanguage("python"));
+```
 
 ---
 
@@ -404,7 +446,13 @@ dart pub add tree_sitter_language_pack
 
 Verify:
 
-<Verify_dart />
+```dart
+import 'package:tree_sitter_language_pack/tree_sitter_language_pack.dart';
+
+final pack = await Pack.newInstance();
+print(await pack.languageCount());
+print(await pack.hasLanguage(name: "python"));
+```
 
 ---
 
@@ -420,7 +468,14 @@ This is an Android AAR. Kotlin/JVM users should use the Java artifact.
 
 Verify:
 
-<Verify_kotlin_android />
+```kotlin
+import io.xberg.tslp.android.PackConfig
+import io.xberg.tslp.android.TreeSitterLanguagePack
+
+val pack = TreeSitterLanguagePack.packWithConfig(PackConfig())
+println(pack.languageCount())
+println(pack.hasLanguage("python"))
+```
 
 ---
 
@@ -437,7 +492,13 @@ Requires Swift 6.2+.
 
 Verify:
 
-<Verify_swift />
+```swift
+import TreeSitterLanguagePack
+
+let config = try processConfigFromJson("{\"language\":\"python\"}")
+let result = try process(source: "def greet(): pass", config: config)
+print(result.language)
+```
 
 ---
 
@@ -453,7 +514,13 @@ The package name is `tree_sitter_language_pack`.
 
 Verify:
 
-<Verify_zig />
+```zig
+const tsp = @import("tree_sitter_language_pack");
+
+var pack = try tsp.new_pack();
+std.debug.print("{d}\n", .{try pack.language_count()});
+std.debug.print("{any}\n", .{try pack.has_language("python")});
+```
 
 ---
 
@@ -479,8 +546,8 @@ npm install @xberg-io/tree-sitter-language-pack-wasm
 
 ```html
 <script type="module">
-  import { availableLanguages, languageCount } from "https://cdn.jsdelivr.net/npm/@xberg-io/tree-sitter-language-pack-wasm/+esm";
-  console.log(languageCount(), availableLanguages());
+  import { getLanguage } from "https://cdn.jsdelivr.net/npm/@xberg-io/tree-sitter-language-pack-wasm/+esm";
+  console.log(getLanguage("python") !== null);
 </script>
 ```
 
@@ -488,11 +555,9 @@ npm install @xberg-io/tree-sitter-language-pack-wasm
 <TabItem label="Deno">
 
 ```typescript
-import { availableLanguages, languageCount } from "npm:@xberg-io/tree-sitter-language-pack-wasm";
+import { getLanguage } from "npm:@xberg-io/tree-sitter-language-pack-wasm";
 
-{/* Verify snippets come from the alef-generated corpus (fixture `registry_language_count`).
-    Node.js reuses the TypeScript rendering; there is no generated corpus for the CLI. */}
-console.log(languageCount(), availableLanguages());
+console.log(getLanguage("python") !== null);
 ```
 
 </TabItem>
@@ -500,9 +565,14 @@ console.log(languageCount(), availableLanguages());
 
 Verify:
 
-<Verify_wasm />
+```typescript
+import { getLanguage } from "@xberg-io/tree-sitter-language-pack-wasm";
 
-The WASM package is a static curated subset of parsers compiled into the module. It does not expose the native download/cache helpers.
+const python = getLanguage("python");
+console.log(python);
+```
+
+The WASM package is a static curated subset of parsers compiled into the module. It does not expose a `Pack` handle or the native download/cache helpers.
 
 ---
 
@@ -511,4 +581,4 @@ The WASM package is a static curated subset of parsers compiled into the module.
 - [Quick Start](/getting-started/quickstart/) — parse your first file in 5 minutes
 - [Download parsers](/getting-started/quickstart/#2-download-parsers) — pre-download grammars for production, CI, or offline use
 - [Download model](/concepts/download-model/) — understand how parser caching works
-- [Languages](/languages/) — full list of 371 supported languages
+- [Languages](/languages/) — full list of 426 supported languages

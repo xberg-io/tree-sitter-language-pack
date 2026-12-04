@@ -48,7 +48,7 @@ use std::ops::Range;
 use std::path::{Path, PathBuf};
 
 use tree_sitter::{CaptureQuantifier, Parser, Query, QueryCursor, StreamingIterator};
-use tree_sitter_language_pack::{LanguageRegistry, QueryKind, get_query, get_tags_query};
+use tree_sitter_language_pack::{Pack, QueryKind, get_query, get_tags_query};
 
 const EXPECTED_FILE: &str = "expected.tags";
 
@@ -799,10 +799,10 @@ fn listed_language_problem(language: &str, section: &str) -> Option<String> {
 
 #[test]
 fn every_built_language_matches_its_tags_classification() {
-    let registry = LanguageRegistry::new();
+    let pack = Pack::new();
     let languages = all_languages();
     // ~keep available_languages() also lists aliases of built grammars; their targets are checked.
-    let built: Vec<String> = registry
+    let built: Vec<String> = pack
         .available_languages()
         .into_iter()
         .filter(|language| languages.contains(language))
@@ -830,8 +830,8 @@ fn every_built_language_matches_its_tags_classification() {
             }
             continue;
         }
-        let grammar = registry
-            .get_language(language)
+        let grammar = pack
+            .language(language)
             .unwrap_or_else(|e| panic!("{language} is listed as built but does not load: {e}"));
         let language_opt_outs = opt_outs.get(language).map_or(&[][..], Vec::as_slice);
         match check_required(language, &grammar, language_opt_outs, bless) {

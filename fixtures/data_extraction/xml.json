@@ -11,7 +11,12 @@
       "source_code": "<server id=\"main\"><host>localhost</host></server>",
       "config": {
         "language": "xml",
-        "data_extraction": true
+        "features": [
+          "structure",
+          "imports",
+          "exports",
+          "data_extraction"
+        ]
       }
     },
     "assertions": [
@@ -46,7 +51,12 @@
       "source_code": "<config><host>localhost</host><port>8080</port></config>",
       "config": {
         "language": "xml",
-        "data_extraction": true
+        "features": [
+          "structure",
+          "imports",
+          "exports",
+          "data_extraction"
+        ]
       }
     },
     "assertions": [
@@ -76,7 +86,12 @@
       "source_code": "<br/>",
       "config": {
         "language": "xml",
-        "data_extraction": true
+        "features": [
+          "structure",
+          "imports",
+          "exports",
+          "data_extraction"
+        ]
       }
     },
     "assertions": [

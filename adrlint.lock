@@ -70,3 +70,8 @@ blake3 = "2a286f93edf656bd72f853d9423e801b7383be2a81f1cdc172922767e64cc017"
 number = 14
 status = "accepted"
 blake3 = "a72b2b5a85c1497eff498c830c0e988ea44073ad42f1f29f42ce9efa31c5aac5"
+
+[adrs."adrs/0015-replace-the-global-api-with-an-explicit-pack-handle.md"]
+number = 15
+status = "accepted"
+blake3 = "c77d3886ffcdeae758782d20be7160315fa917776cf162cd61b1ab3a193fa6c1"

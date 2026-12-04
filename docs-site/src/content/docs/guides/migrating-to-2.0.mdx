@@ -1,0 +1,212 @@
+---
+title: "Migrating to 2.0"
+description: "Move from the process-global API to the Pack handle and from ProcessConfig booleans to the Feature enum."
+---
+
+Version 2.0 replaces the process-global API with an explicit `Pack` handle and replaces
+`ProcessConfig`'s boolean fields with a `Feature` enum. The free `get_language` and `process`
+functions remain as compatibility shims that build a default pack, but new code should own a
+`Pack`.
+
+## Constructors
+
+| Need | Rust | Bindings |
+| ---- | ---- | -------- |
+| Defaults where the binding exposes it | `Pack::new()` | `Pack.new()` (Python, Node, Elixir, C#), `Pack.New()` (C#), `Pack.create()` (Java), `PackNew()` (Go), `Pack.newInstance()` (Dart) |
+| Explicit `PackConfig` | `Pack::with_config(config)` | `pack_with_config(config)` / `packWithConfig`, or `pack_with_config({})` for a default Ruby/Kotlin/Swift pack |
+| `language-pack.toml` discovery | `Pack::discover()` | `Pack.discover()` where exposed; `PackDiscover()` in Go |
+
+Some bindings generate only the config factory, not a default constructor: Ruby uses
+`TreeSitterLanguagePack.pack_with_config({})`, Kotlin uses
+`TreeSitterLanguagePack.packWithConfig(PackConfig())`, and Swift uses
+`packWithConfig(config: try packConfigFromJson("{}"))`. The generated reference page for each
+binding is the source of truth.
+
+A `Pack` is `Send + Sync`; share one across threads instead of relying on global state. Two packs
+with different cache directories can coexist in one process.
+
+## Removed free functions and their replacements
+
+Every removed function is now a method on `Pack`, and downloads take an owned list.
+
+| Removed | Replacement |
+| ------- | ----------- |
+| `init(config)` | `Pack::with_config(config)` / `pack_with_config(config)`, then `pack.download(...)` |
+| `configure(config)` | `Pack::with_config(config)` / `pack_with_config(config)` |
+| `get_parser(name)` | `pack.parser(name)` |
+| `get_language_with_deadline(name, secs)` | `pack.language_with_deadline(name, secs)` |
+| `get_language_cache_only(name)` | `pack.language_cache_only(name)` |
+| `download(names)` | `pack.download(names)` |
+| `prefetch(languages)` | `pack.prefetch(languages)` |
+| `download_all()` | `pack.download_all()` |
+| `download_group(name)` | `pack.download_group(name)` |
+| `downloaded_languages()` | `pack.downloaded_languages()` |
+| `clean_cache()` | `pack.clean_cache()` |
+| `cache_dir()` | `pack.cache_dir()` |
+| `has_parser(name)` | `pack.has_parser(name)` |
+| `has_language(name)` | `pack.has_language(name)` |
+| `available_languages()` | `pack.available_languages()` |
+| `language_count()` | `pack.language_count()` |
+
+`get_language(name)` and `process(source, config)` still exist, but only as compatibility shims
+that construct a default `Pack` per call. Prefer `pack.language(name)` and
+`pack.process(source, config)`.
+
+## ProcessConfig: booleans to features
+
+The boolean fields `structure`, `imports`, `exports`, `comments`, `docstrings`, `symbols`,
+`diagnostics`, and `data_extraction` are gone. `ProcessConfig` now has `language`,
+`features: Option<Vec<Feature>>`, `chunk_max_size`, `max_source_bytes`, and `parse_timeout_ms`.
+
+`features = None` is the default set: structure, imports, and exports. An empty list disables all
+analysis. A non-empty list enables exactly those features.
+
+| Old field | New value |
+| --------- | --------- |
+| `structure = true` | `Feature::Structure` |
+| `imports = true` | `Feature::Imports` |
+| `exports = true` | `Feature::Exports` |
+| `comments = true` | `Feature::Comments` |
+| `docstrings = true` | `Feature::Docstrings` |
+| `symbols = true` | `Feature::Symbols` |
+| `diagnostics = true` | `Feature::Diagnostics` |
+| `data_extraction = true` | `Feature::DataExtraction` |
+
+The Rust builders `new`, `all`, `minimal`, `with_chunking`, `with_data_extraction`,
+`with_max_source_bytes`, and `with_parse_timeout_ms` remain. `with_feature` and `with_features`
+are Rust-only; bindings set the `features` field or array directly.
+
+### Rust
+
+Before:
+
+```rust
+use tree_sitter_language_pack::{get_parser, process, ProcessConfig};
+
+let mut config = ProcessConfig::new("python");
+config.structure = true;
+config.docstrings = true;
+let result = process(source, &config)?;
+let mut parser = get_parser("python")?;
+```
+
+After:
+
+```rust
+use tree_sitter_language_pack::{Feature, Pack, ProcessConfig};
+
+let pack = Pack::new();
+let config = ProcessConfig::new("python")
+    .with_features(vec![Feature::Structure, Feature::Docstrings]);
+let result = pack.process(source, &config)?;
+let mut parser = pack.parser("python")?;
+```
+
+### Python
+
+Before:
+
+```python
+from tree_sitter_language_pack import ProcessConfig, get_parser, process
+
+config = ProcessConfig(language="python", structure=True, docstrings=True)
+result = process(source, config)
+parser = get_parser("python")
+```
+
+After:
+
+```python
+from tree_sitter_language_pack import Feature, Pack, ProcessConfig
+
+pack = Pack.new()
+config = ProcessConfig(
+    language="python",
+    features=[Feature.STRUCTURE, Feature.DOCSTRINGS],
+)
+result = pack.process(source, config)
+parser = pack.parser("python")
+```
+
+### TypeScript / Node.js
+
+Before:
+
+```typescript
+import { getParser, process } from "@xberg-io/tree-sitter-language-pack";
+
+const result = process(source, {
+  language: "python",
+  structure: true,
+  docstrings: true,
+});
+const parser = getParser("python");
+```
+
+After:
+
+```typescript
+import { Feature, Pack } from "@xberg-io/tree-sitter-language-pack";
+
+const pack = Pack.new();
+const result = pack.process(source, {
+  language: "python",
+  features: [Feature.Structure, Feature.Docstrings],
+});
+const parser = pack.parser("python");
+```
+
+## Typed error payloads
+
+Error variants now carry structured fields instead of a flattened string. Match the variant in
+Rust, or catch the typed exception in a binding.
+
+| Variant | Payload | Python exception |
+| ------- | ------- | ---------------- |
+| `Download` | `message`, `url` | `DownloadError` (`.message`, `.url`) |
+| `ParseTimeout` | `timeout_ms` | `ParseTimeoutError` (`.timeout_ms`) |
+| `AcquisitionTimeout` | `deadline_secs`, `phase` | `AcquisitionTimeoutError` (`.deadline_secs`) |
+| `CacheMiss` | language name | `CacheMissError` |
+| `UntrustedBundle` | `path`, `reason`, optional digests | `UntrustedBundleError` |
+| `UntrustedLibrary` | `path`, `reason` | `UntrustedLibraryError` |
+
+```rust
+match pack.process(source, &config) {
+    Err(tree_sitter_language_pack::Error::ParseTimeout { timeout_ms }) => {
+        eprintln!("parse cancelled after {timeout_ms} ms");
+    }
+    other => other?,
+}
+```
+
+```python
+from tree_sitter_language_pack import ParseTimeoutError
+
+try:
+    result = pack.process(source, config)
+except ParseTimeoutError as exc:
+    print(f"parse cancelled after {exc.timeout_ms} ms")
+```
+
+## WebAssembly is the exception
+
+WASM intentionally does not expose `Pack` or `PackConfig`: alef cannot yet bridge
+`Pack::process` across the WASM boundary. It keeps the free `process(source, config)` and
+`getLanguage(name)` entry points, and `ProcessConfig.features` still selects the analysis
+features. Every other binding exposes `Pack`.
+
+## CLI and MCP
+
+The CLI replaces one boolean flag per feature with a single list:
+
+```bash
+# Before
+ts-pack process src/app.py --structure --imports
+
+# After
+ts-pack process src/app.py --features structure,imports
+```
+
+The MCP `process` tool takes `features: string[]` plus `all`, and its `download` and
+`clean_cache` tools require `ts-pack mcp --allow-mutations`. There is a new `language_source`
+tool, and the HTTP transport defaults to port 8011.

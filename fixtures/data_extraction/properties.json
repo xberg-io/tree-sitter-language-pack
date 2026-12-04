@@ -11,7 +11,12 @@
       "source_code": "host=localhost\nport=8080\n",
       "config": {
         "language": "properties",
-        "data_extraction": true
+        "features": [
+          "structure",
+          "imports",
+          "exports",
+          "data_extraction"
+        ]
       }
     },
     "assertions": [
@@ -51,7 +56,12 @@
       "source_code": "server.host=localhost\nserver.port=8080\n",
       "config": {
         "language": "properties",
-        "data_extraction": true
+        "features": [
+          "structure",
+          "imports",
+          "exports",
+          "data_extraction"
+        ]
       }
     },
     "assertions": [
@@ -86,7 +96,12 @@
       "source_code": "",
       "config": {
         "language": "properties",
-        "data_extraction": true
+        "features": [
+          "structure",
+          "imports",
+          "exports",
+          "data_extraction"
+        ]
       }
     },
     "assertions": [

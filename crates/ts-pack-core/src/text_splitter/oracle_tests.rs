@@ -28,7 +28,7 @@ fn shape_named(name: &str) -> &'static shapes::Shape {
 const MAX_SIZES: &[usize] = &[1, 4, 7, 20, 64, 100, 333, 1000, 4096];
 
 fn parse(lang: &str, src: &str) -> Option<tree_sitter::Tree> {
-    let language = match crate::get_language(lang) {
+    let language = match crate::Pack::new().language(lang) {
         Ok(language) => language,
         Err(error) => {
             eprintln!("SKIPPED grammar '{lang}' is not available: {error}");
@@ -254,7 +254,7 @@ fn line_of(newlines: &[usize], byte: usize) -> usize {
 fn chunk_line_numbers_agree_with_byte_offsets() {
     use crate::intel::chunking::chunk_source;
     for (name, lang, source) in inputs(12 * 1024) {
-        let Ok(language) = crate::get_language(lang) else {
+        let Ok(language) = crate::Pack::new().language(lang) else {
             continue;
         };
         let Some(tree) = parse(lang, &source) else { continue };
@@ -497,7 +497,7 @@ fn symbols_are_attributed_only_to_the_chunk_that_contains_the_definition() {
     ];
     for (shape_name, lang, prefix) in cases {
         let source = shapes::generate(shape_named(shape_name), 24 * 1024);
-        let Ok(language) = crate::get_language(lang) else {
+        let Ok(language) = crate::Pack::new().language(lang) else {
             continue;
         };
         let Some(tree) = parse(lang, &source) else { continue };
@@ -546,7 +546,7 @@ fn symbols_are_attributed_only_to_the_chunk_that_contains_the_definition() {
 fn comments_are_attributed_only_to_the_chunk_that_contains_them() {
     use crate::intel::chunking::chunk_source;
     let source = shapes::generate(shape_named("python_comments_docstrings"), 24 * 1024);
-    let Ok(language) = crate::get_language("python") else {
+    let Ok(language) = crate::Pack::new().language("python") else {
         return;
     };
     let Some(tree) = parse("python", &source) else { return };
@@ -579,7 +579,7 @@ fn comments_are_attributed_only_to_the_chunk_that_contains_them() {
 fn node_types_name_a_definition_only_for_chunks_that_hold_a_whole_one() {
     use crate::intel::chunking::chunk_source;
     let source = shapes::generate(shape_named("rust_many_fns"), 24 * 1024);
-    let Ok(language) = crate::get_language("rust") else {
+    let Ok(language) = crate::Pack::new().language("rust") else {
         return;
     };
     let Some(tree) = parse("rust", &source) else { return };
@@ -604,7 +604,7 @@ fn node_types_name_a_definition_only_for_chunks_that_hold_a_whole_one() {
 fn a_comment_spanning_a_chunk_boundary_is_attributed_to_the_chunk_containing_its_start() {
     use crate::intel::chunking::chunk_source;
     let source = "fn a() {}\n/* one long block comment that cannot fit in a single small chunk */\nfn b() {}\n";
-    let Ok(language) = crate::get_language("rust") else {
+    let Ok(language) = crate::Pack::new().language("rust") else {
         return;
     };
     let Some(tree) = parse("rust", source) else { return };
@@ -637,7 +637,7 @@ fn a_docstring_spanning_a_chunk_boundary_is_attributed_to_the_chunk_containing_i
     use crate::intel::chunking::chunk_source;
     let source =
         "def f():\n    \"\"\"A long docstring that cannot fit in a single small chunk at all.\"\"\"\n    return 1\n";
-    let Ok(language) = crate::get_language("python") else {
+    let Ok(language) = crate::Pack::new().language("python") else {
         return;
     };
     let Some(tree) = parse("python", source) else { return };
