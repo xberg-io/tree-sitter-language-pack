@@ -2,7 +2,7 @@
   "kind": "git",
   "repo": "https://github.com/flurie/tree-sitter-jq",
   "rev": "c204e36d2c3c6fce1f57950b12cabcc24e5cc4d9",
-  "source_hash": "blake3:fa07d2ed6ec6b2d7ce0a87086d99dd93291c562991249ee5d30d4f37c835a869",
+  "source_hash": "blake3:b753a6ded7b3f514717a67744c2589745a183907bcf4f3c1cbf64cdddf93b7d4",
   "license": "BSD-3-Clause",
   "abi": 14,
   "patches": [],

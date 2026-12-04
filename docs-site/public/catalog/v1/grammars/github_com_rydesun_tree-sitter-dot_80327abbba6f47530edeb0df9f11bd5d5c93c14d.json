@@ -2,7 +2,7 @@
   "kind": "git",
   "repo": "https://github.com/rydesun/tree-sitter-dot",
   "rev": "80327abbba6f47530edeb0df9f11bd5d5c93c14d",
-  "source_hash": "blake3:d20c1e0c3e31ab553cbd3b1a983f052e3609bea18831505f54b4374949bca51b",
+  "source_hash": "blake3:5b7c9e9cfc26f41769ae9a3d1cd12e4a86cc9baa063324c51bedbffbdaea9d3a",
   "license": "MIT",
   "abi": 14,
   "patches": [],

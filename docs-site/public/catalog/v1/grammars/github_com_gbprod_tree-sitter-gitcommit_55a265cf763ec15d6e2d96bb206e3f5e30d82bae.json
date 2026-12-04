@@ -2,7 +2,7 @@
   "kind": "git",
   "repo": "https://github.com/gbprod/tree-sitter-gitcommit",
   "rev": "55a265cf763ec15d6e2d96bb206e3f5e30d82bae",
-  "source_hash": "blake3:7e8bf375014b8489dd1c0ff972ecb18a47f22ac613b05ffba89527f4be5d55a1",
+  "source_hash": "blake3:fd8fd24176698b1277981e6ed98163e00813187f9605352b858a374c08c874e7",
   "license": "WTFPL",
   "abi": 14,
   "patches": [],

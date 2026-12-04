@@ -2,7 +2,7 @@
   "kind": "git",
   "repo": "https://github.com/tree-sitter-grammars/tree-sitter-udev",
   "rev": "2fcb563a4d56a6b8e8c129252325fc6335e4acbf",
-  "source_hash": "blake3:47ea1adb0e8c842d2f27e38690d59a8f741a2dd6b98c166b4c79a5349a0026e5",
+  "source_hash": "blake3:0e6ceed274a2a4e2f6d5e1f05061a27fc4f75732e7f218952da8e2c7aaa0e53e",
   "license": "MIT",
   "abi": 14,
   "patches": [],

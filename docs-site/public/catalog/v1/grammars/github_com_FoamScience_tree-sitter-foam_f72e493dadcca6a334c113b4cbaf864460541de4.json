@@ -2,7 +2,7 @@
   "kind": "git",
   "repo": "https://github.com/FoamScience/tree-sitter-foam",
   "rev": "f72e493dadcca6a334c113b4cbaf864460541de4",
-  "source_hash": "blake3:1b0656d157e794dda554d3da9a645646c55e305ef096bc1da35a9fd1bc4708de",
+  "source_hash": "blake3:9cb9a914f3ed2ed82a5ca8be21a437912bab8310fa67037752afd996f7014f86",
   "license": "MIT",
   "abi": 14,
   "patches": [],

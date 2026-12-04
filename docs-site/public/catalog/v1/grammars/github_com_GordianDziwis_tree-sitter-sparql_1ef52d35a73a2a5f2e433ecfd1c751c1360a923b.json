@@ -2,7 +2,7 @@
   "kind": "git",
   "repo": "https://github.com/GordianDziwis/tree-sitter-sparql",
   "rev": "1ef52d35a73a2a5f2e433ecfd1c751c1360a923b",
-  "source_hash": "blake3:1dd26a0604680173bf251127f14ff545a505f1604f100f2dd6776f08b961da6f",
+  "source_hash": "blake3:9ec5e84478dc408c6c18c4914ebf02a854b6322e7616381d9d01a1535018a160",
   "license": "MIT",
   "abi": 14,
   "patches": [],

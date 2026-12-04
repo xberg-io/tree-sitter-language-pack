@@ -8,7 +8,7 @@
   "grammars": [
     "github.com/alkoleft/tree-sitter-bsl/grammars/bsl@0276d95ff0e34e0df4c719243bd19ac1a9d92945"
   ],
-  "queries_hash": "blake3:fa8b1d5749b85bf9c0fde2ebe74dae98b0dc71bbc4d221b933e68add9b550dec",
+  "queries_hash": "blake3:7fb148ac719221fe67e74e81b5589f6ae3a32050af08862e5a66db8aeda272f8",
   "query_kinds": [
     "highlights.scm",
     "injections.scm",

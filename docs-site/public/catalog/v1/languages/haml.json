@@ -8,7 +8,7 @@
   "grammars": [
     "github.com/vitallium/tree-sitter-haml@3d6ebc9b228b7118d52ca8753af830b9d011d505"
   ],
-  "queries_hash": "blake3:5e93e484c435ee262471a979dc830bcd4e29857dd19a4aba104801e7e8d3e050",
+  "queries_hash": "blake3:44baf38d168e073e254cbe34191569dc31e34c8e140058eb493db438e721f690",
   "query_kinds": [
     "highlights.scm",
     "injections.scm"

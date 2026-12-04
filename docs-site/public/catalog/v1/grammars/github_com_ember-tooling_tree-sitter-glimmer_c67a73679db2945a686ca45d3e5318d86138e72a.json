@@ -2,7 +2,7 @@
   "kind": "git",
   "repo": "https://github.com/ember-tooling/tree-sitter-glimmer",
   "rev": "c67a73679db2945a686ca45d3e5318d86138e72a",
-  "source_hash": "blake3:ce64305a26dac258ab24abca5a77c5c6884e8d3d9c99df0f740bab067fa34401",
+  "source_hash": "blake3:6d402e1302ea719706605726807a9096a0e39e21bae6e1bb661a8d85b09a5be7",
   "license": "MIT",
   "abi": 14,
   "patches": [],

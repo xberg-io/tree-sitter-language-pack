@@ -2,7 +2,7 @@
   "kind": "git",
   "repo": "https://github.com/uyha/tree-sitter-cmake",
   "rev": "a3ec2b2144daf7132e7ee824d8cab9610523d10f",
-  "source_hash": "blake3:b844a8cdb001ca8b9ba55a2f61adcd2e7587e2f507aed62b5b15e8ddc6eceb15",
+  "source_hash": "blake3:209d3be725470c5d0de287fa29ba793599b3a1c4948870f3d258cc2feedc4429",
   "license": "MIT",
   "abi": 14,
   "patches": [],

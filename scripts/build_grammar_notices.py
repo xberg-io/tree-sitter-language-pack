@@ -35,6 +35,7 @@ import json
 import re
 import subprocess
 import sys
+import time
 import tomllib
 import urllib.error
 import urllib.parse
@@ -53,7 +54,7 @@ _CARGO_TOML = _PROJECT_ROOT / "Cargo.toml"
 SCHEMA = "tree-sitter-language-pack/grammar-notices/v1"
 MAX_WORKERS = 16
 
-_LICENSE_NAME_PREFIXES = ("LICENSE", "LICENCE", "COPYING", "COPYRIGHT", "NOTICE")
+_LICENSE_NAME_PREFIXES = ("LICENSE", "LICENCE", "COPYING", "COPYRIGHT", "NOTICE", "UNLICENSE")
 _GITHUB_PREFIXES = ("https://github.com/", "http://github.com/", "git@github.com:")
 _GITLAB_PREFIXES = ("https://gitlab.com/", "http://gitlab.com/", "git@gitlab.com:")
 _CODEBERG_PREFIXES = ("https://codeberg.org/", "http://codeberg.org/")
@@ -162,29 +163,46 @@ def _cache_hint(owner_repo: str | None) -> str | None:
     return value if isinstance(value, str) and value and value != "NOASSERTION" else None
 
 
-def _run_gh(args: list[str]) -> tuple[int, str]:
+def _run_gh(args: list[str]) -> tuple[int, str, str]:
     result = subprocess.run(["gh", *args], capture_output=True, text=True, check=False)
-    return result.returncode, result.stdout
+    return result.returncode, result.stdout, result.stderr
+
+
+def _gh_failure(owner_repo: str, args: list[str], stderr: str) -> None:
+    """Raise for a GitHub API failure that is not a genuinely missing path.
+
+    Returning an empty listing on a rate limit or an outage used to make
+    ``--update`` fall back to a manifest-only record with no licence text; a
+    degraded release notice is worse than a failed run. A 404 is the one failure
+    that means "this file does not exist", which callers handle as absence.
+    """
+    if "HTTP 404" in stderr:
+        return
+    raise NoticesError(f"gh api {' '.join(args)} failed for {owner_repo}: {stderr.strip()}")
 
 
 def _gh_list(owner_repo: str, directory: str | None, rev: str) -> list[str]:
     contents = f"contents/{directory}" if directory else "contents"
-    code, out = _run_gh(["api", f"repos/{owner_repo}/{contents}?ref={rev}", "--jq", ".[].name"])
+    args = ["api", f"repos/{owner_repo}/{contents}?ref={rev}", "--jq", ".[].name"]
+    code, out, err = _run_gh(args)
     if code != 0:
+        _gh_failure(owner_repo, args, err)
         return []
     return [line for line in out.splitlines() if line.strip()]
 
 
 def _gh_raw(owner_repo: str, path: str, rev: str) -> bytes | None:
-    code, out = _run_gh(
-        [
-            "api",
-            f"repos/{owner_repo}/contents/{path}?ref={rev}",
-            "-H",
-            "Accept: application/vnd.github.raw",
-        ]
-    )
-    return out.encode("utf-8") if code == 0 else None
+    args = [
+        "api",
+        f"repos/{owner_repo}/contents/{path}?ref={rev}",
+        "-H",
+        "Accept: application/vnd.github.raw",
+    ]
+    code, out, err = _run_gh(args)
+    if code != 0:
+        _gh_failure(owner_repo, args, err)
+        return None
+    return out.encode("utf-8")
 
 
 def _gitlab_list(owner_repo: str, directory: str | None, rev: str) -> list[str]:
@@ -192,29 +210,51 @@ def _gitlab_list(owner_repo: str, directory: str | None, rev: str) -> list[str]:
     url = f"https://gitlab.com/api/v4/projects/{project}/repository/tree?ref={rev}&per_page=100"
     if directory:
         url += f"&path={urllib.parse.quote(directory, safe='')}"
-    try:
-        with urllib.request.urlopen(url, timeout=30) as response:
-            entries = json.loads(response.read().decode("utf-8"))
-    except (urllib.error.URLError, TimeoutError, json.JSONDecodeError):
+    data = _http_get(url)
+    if data is None:
         return []
+    try:
+        entries = json.loads(data.decode("utf-8"))
+    except (UnicodeDecodeError, json.JSONDecodeError) as error:
+        raise NoticesError(f"{url}: unreadable JSON: {error}") from error
+    if not isinstance(entries, list):
+        raise NoticesError(f"{url}: expected a JSON list")
     return [entry["name"] for entry in entries if isinstance(entry, dict) and "name" in entry]
 
 
 def _gitlab_raw(owner_repo: str, path: str, rev: str) -> bytes | None:
-    url = f"https://gitlab.com/{owner_repo}/-/raw/{rev}/{path}"
-    try:
-        with urllib.request.urlopen(url, timeout=30) as response:
-            return response.read()
-    except (urllib.error.URLError, TimeoutError):
-        return None
+    return _http_get(f"https://gitlab.com/{owner_repo}/-/raw/{rev}/{path}")
+
+
+_RETRYABLE_HTTP_STATUSES = frozenset({429, 500, 502, 503, 504})
+_HTTP_RETRY_DELAYS = (1, 3, 8)
 
 
 def _http_get(url: str) -> bytes | None:
-    try:
-        with urllib.request.urlopen(url, timeout=30) as response:
-            return response.read()
-    except (urllib.error.URLError, TimeoutError):
-        return None
+    """Fetch a URL, returning ``None`` only when the server says it is missing.
+
+    A 404 is a legitimate absent candidate (a forge may have no ``COPYING``). Any
+    other status or transport failure is an outage or a rate limit, and silently
+    treating it as absence is what produced licence-free notices from a partially
+    failing ``--update``. Transient failures are retried before they abort the run,
+    so a brief forge hiccup does not force a manual re-run.
+    """
+    last_error: BaseException | None = None
+    for attempt in range(len(_HTTP_RETRY_DELAYS) + 1):
+        try:
+            with urllib.request.urlopen(url, timeout=30) as response:
+                return response.read()
+        except urllib.error.HTTPError as error:
+            if error.code == 404:
+                return None
+            if error.code not in _RETRYABLE_HTTP_STATUSES:
+                raise NoticesError(f"{url}: HTTP {error.code}") from error
+            last_error = error
+        except (urllib.error.URLError, TimeoutError) as error:
+            last_error = error
+        if attempt < len(_HTTP_RETRY_DELAYS):
+            time.sleep(_HTTP_RETRY_DELAYS[attempt])
+    raise NoticesError(f"{url}: {last_error}") from last_error
 
 
 def _codeberg_list(owner_repo: str, directory: str | None, rev: str) -> list[str]:
@@ -225,8 +265,10 @@ def _codeberg_list(owner_repo: str, directory: str | None, rev: str) -> list[str
         return []
     try:
         entries = json.loads(data.decode("utf-8"))
-    except (UnicodeDecodeError, json.JSONDecodeError):
-        return []
+    except (UnicodeDecodeError, json.JSONDecodeError) as error:
+        raise NoticesError(f"{url}: unreadable JSON: {error}") from error
+    if not isinstance(entries, list):
+        raise NoticesError(f"{url}: expected a JSON list")
     return [entry["name"] for entry in entries if isinstance(entry, dict) and "name" in entry]
 
 
@@ -323,14 +365,28 @@ def _manifest_license(forge: str, owner_repo: str, directory: str | None, rev: s
     return None
 
 
+def _listed_license_names(forge: str, owner_repo: str, directory: str | None, rev: str) -> list[str]:
+    """Names of licence candidates in one directory.
+
+    A forge listing can fail while the raw endpoint still serves the files (a
+    Codeberg contents call has returned 500 while ``raw`` worked). Falling back to
+    the standard licence names keeps ``--update`` able to recover the real text
+    instead of aborting or, worse, recording a manifest-only grant. A name that
+    does not exist is a 404 from the raw fetch, which is already handled as absence.
+    """
+    try:
+        names = _forge_list(forge, owner_repo, directory, rev)
+    except NoticesError:
+        names = list(_SOURCEHUT_LICENSE_CANDIDATES)
+    return [name for name in names if _is_license_name(name)]
+
+
 def _remote_license_files(forge: str, owner_repo: str, directory: str | None, rev: str) -> list[tuple[str, bytes]]:
     candidates: list[str] = []
     if directory:
-        candidates += [
-            f"{directory}/{name}" for name in _forge_list(forge, owner_repo, directory, rev) if _is_license_name(name)
-        ]
+        candidates += [f"{directory}/{name}" for name in _listed_license_names(forge, owner_repo, directory, rev)]
     # Root-level notices still apply to a grammar vendored from a subdirectory.
-    candidates += [name for name in _forge_list(forge, owner_repo, None, rev) if _is_license_name(name)]
+    candidates += _listed_license_names(forge, owner_repo, None, rev)
 
     files: list[tuple[str, bytes]] = []
     seen: set[str] = set()

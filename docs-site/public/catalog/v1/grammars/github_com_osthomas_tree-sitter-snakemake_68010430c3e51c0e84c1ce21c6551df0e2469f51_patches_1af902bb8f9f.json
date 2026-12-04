@@ -2,7 +2,7 @@
   "kind": "git",
   "repo": "https://github.com/osthomas/tree-sitter-snakemake",
   "rev": "68010430c3e51c0e84c1ce21c6551df0e2469f51",
-  "source_hash": "blake3:70cc16e98c1fc815be5ca6efdaf489170996e07b2de19cc1d57614274b7b5fcb",
+  "source_hash": "blake3:9d2c4230a9e547a7d035fa7721c78253196eeedc03d84c123747f6562710f4c2",
   "license": "MIT",
   "abi": 14,
   "patches": [

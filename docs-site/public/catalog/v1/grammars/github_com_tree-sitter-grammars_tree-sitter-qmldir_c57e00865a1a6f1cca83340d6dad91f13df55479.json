@@ -2,7 +2,7 @@
   "kind": "git",
   "repo": "https://github.com/tree-sitter-grammars/tree-sitter-qmldir",
   "rev": "c57e00865a1a6f1cca83340d6dad91f13df55479",
-  "source_hash": "blake3:1d0128b434db5a2aaa4bab417be4c12f818dd893db4247e0d631e11124f71478",
+  "source_hash": "blake3:6636c3e39b45bfc88525b720e6f8e1c3cee81798dfaf15b2897b4eae71e4731a",
   "license": "MIT",
   "abi": 14,
   "patches": [],

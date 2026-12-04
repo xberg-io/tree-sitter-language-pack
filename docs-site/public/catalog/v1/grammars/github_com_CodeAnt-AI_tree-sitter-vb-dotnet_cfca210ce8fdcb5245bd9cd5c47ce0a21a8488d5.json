@@ -2,7 +2,7 @@
   "kind": "git",
   "repo": "https://github.com/CodeAnt-AI/tree-sitter-vb-dotnet",
   "rev": "cfca210ce8fdcb5245bd9cd5c47ce0a21a8488d5",
-  "source_hash": "blake3:5790626bc7b6d1766f45ecaff8c9fed274b0a99f254859d6dee87e0200537eb8",
+  "source_hash": "blake3:05b1cd0e410f5f61c4d80e78df72f1596be572ceab95e765bfab196acd1a9c99",
   "license": "MIT",
   "abi": 14,
   "patches": [],

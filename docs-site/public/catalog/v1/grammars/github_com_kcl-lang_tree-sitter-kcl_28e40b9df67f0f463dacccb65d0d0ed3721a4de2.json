@@ -2,7 +2,7 @@
   "kind": "git",
   "repo": "https://github.com/kcl-lang/tree-sitter-kcl",
   "rev": "28e40b9df67f0f463dacccb65d0d0ed3721a4de2",
-  "source_hash": "blake3:b9b99287763c8bbdcc9d66d28b41c7de6d7e6fba775b5a6a69f81878e4231f88",
+  "source_hash": "blake3:0a228733d5b5b48643b5c11bcebecb1dfbf383d607d72333799916ea936b485f",
   "license": "Apache-2.0",
   "abi": 14,
   "patches": [],

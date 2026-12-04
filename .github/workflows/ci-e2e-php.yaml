@@ -21,7 +21,10 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-latest, macos-26]
+        # ~keep ubuntu-24.04, not ubuntu-latest: the 26.04 image ships clang 21, whose
+        # ~keep SSE headers make `ext-php-rs`'s bindgen build fail to generate bindings.
+        # ~keep Move back once ext-php-rs supports the newer system clang. ~keep
+        os: [ubuntu-24.04, macos-26]
     env:
       PROJECT_ROOT: ${{ github.workspace }}
       TSLP_LANGUAGES: "python,rust,javascript,typescript,go,html,css,json,gherkin"
@@ -29,7 +32,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v7
       - name: Wire e2e manifest
-        if: matrix.os == 'ubuntu-latest'
+        if: runner.os == 'Linux'
         uses: ./.github/actions/wire-e2e-manifest
         with:
           platform-label: linux-x86_64
@@ -83,7 +86,7 @@ jobs:
         run: cargo build --release --manifest-path crates/ts-pack-core-php/Cargo.toml
 
       - name: Run PHP E2E tests
-        if: matrix.os == 'ubuntu-latest'
+        if: runner.os == 'Linux'
         working-directory: e2e/php
         run: |
           composer install --no-progress --prefer-dist

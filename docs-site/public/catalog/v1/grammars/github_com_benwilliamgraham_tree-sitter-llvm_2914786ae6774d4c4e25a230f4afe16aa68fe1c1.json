@@ -2,7 +2,7 @@
   "kind": "git",
   "repo": "https://github.com/benwilliamgraham/tree-sitter-llvm",
   "rev": "2914786ae6774d4c4e25a230f4afe16aa68fe1c1",
-  "source_hash": "blake3:d8d074622d22d4e163b747e4f92a6b00e45d0bcd922e8a3fc680ae81e2cbbd63",
+  "source_hash": "blake3:3a946e92254e330cb4973e07a9855484cc6097f7ea0b7068777ab4621165a573",
   "license": "MIT",
   "abi": 14,
   "patches": [],

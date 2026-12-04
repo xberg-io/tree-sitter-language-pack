@@ -2,7 +2,7 @@
   "kind": "git",
   "repo": "https://github.com/dlvandenberg/tree-sitter-angular",
   "rev": "38a8014ed5452cd6b7cf1399c00177a1f5374256",
-  "source_hash": "blake3:41ac1790534c6e54b12e1f95346bb9df25dba7935dcab58e6082944e37c01660",
+  "source_hash": "blake3:a4213b49aeb9cf63f267bc04227b9caaff93a8ced8e1713e8ac31da2642245c9",
   "license": "MIT",
   "abi": 14,
   "patches": [],

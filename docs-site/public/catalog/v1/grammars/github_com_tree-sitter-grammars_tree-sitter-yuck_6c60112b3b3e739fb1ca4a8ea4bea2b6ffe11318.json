@@ -2,7 +2,7 @@
   "kind": "git",
   "repo": "https://github.com/tree-sitter-grammars/tree-sitter-yuck",
   "rev": "6c60112b3b3e739fb1ca4a8ea4bea2b6ffe11318",
-  "source_hash": "blake3:7d6b4d77438bb2cf426023e0fc1093e2cde38d22aaf41f28a0de5dad5bcab348",
+  "source_hash": "blake3:c4c4ed2c7b7a299dafee53cf7d4bd18c76b43a6a18eb9979283bd63cd97f51a0",
   "license": "MIT",
   "abi": 14,
   "patches": [],

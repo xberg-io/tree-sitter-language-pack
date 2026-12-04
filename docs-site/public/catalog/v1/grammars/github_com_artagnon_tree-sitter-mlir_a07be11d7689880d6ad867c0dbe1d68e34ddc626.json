@@ -2,7 +2,7 @@
   "kind": "git",
   "repo": "https://github.com/artagnon/tree-sitter-mlir",
   "rev": "a07be11d7689880d6ad867c0dbe1d68e34ddc626",
-  "source_hash": "blake3:8f641cf9eaaf04ae1b4dabcd3f4c2dd83dc05da198bd5042c1dd5e0fbd4b1dcc",
+  "source_hash": "blake3:44e23c430e3e1b096ef5802930bc5c47cca7863f1390899d0e49d21560ffb414",
   "license": "Apache-2.0",
   "abi": 14,
   "patches": [],

@@ -2,7 +2,7 @@
   "kind": "git",
   "repo": "https://github.com/Hubro/tree-sitter-yang",
   "rev": "2c0e6be8dd4dcb961c345fa35c309ad4f5bd3502",
-  "source_hash": "blake3:138c9505386f487cfd2c3eafa61af8408a625ac435c4eab4b102f3d679073bc4",
+  "source_hash": "blake3:b8a60d4323afc81c9da0f93a9747a84d2ea7267452ff65cce1ccad7eb1193bef",
   "license": "Apache-2.0",
   "abi": 14,
   "patches": [],

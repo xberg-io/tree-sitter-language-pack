@@ -2,7 +2,7 @@
   "kind": "git",
   "repo": "https://github.com/cbarrete/tree-sitter-ledger",
   "rev": "d5f3973cfe2d42f98819336ce6334ada75b7696f",
-  "source_hash": "blake3:242da8ed6b365967a03dbaa492559c0cd6ffca569e8f49861e381237db5d8d01",
+  "source_hash": "blake3:0104cebd971430f3af3a644f59b8b4c62de0e3e5b0e73f25ffc7447dc6122c1a",
   "license": "MIT",
   "abi": 14,
   "patches": [],

@@ -3,7 +3,7 @@
   "repo": "https://github.com/tree-sitter-grammars/tree-sitter-markdown",
   "rev": "41ff24a6c775492c543b09228aeb98d1cd2b3a0f",
   "directory": "tree-sitter-markdown",
-  "source_hash": "blake3:abc345733b6b40fb04e1b6e7ea4bcb2bc1472ad2874c9829b071147694196b38",
+  "source_hash": "blake3:5bc4a65e4fff8bc66c2fc82115ff9a3cc1d93af8de7565eb49b555707ed67f07",
   "license": "MIT",
   "abi": 14,
   "patches": [],

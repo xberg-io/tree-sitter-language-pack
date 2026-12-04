@@ -8,7 +8,7 @@
   "grammars": [
     "github.com/nushell/tree-sitter-nu@5a5f9c25f9c356f703a637bb3658248a29713684"
   ],
-  "queries_hash": "blake3:6a2e93b51277790d44013c71c643e5a310b9f1161b9faabed0069de4613abb69",
+  "queries_hash": "blake3:0f035367a865c2c4023a6c25f63a79d615526898a6d379c9e25bed340c2fe9b2",
   "query_kinds": [
     "folds.scm",
     "highlights.scm",

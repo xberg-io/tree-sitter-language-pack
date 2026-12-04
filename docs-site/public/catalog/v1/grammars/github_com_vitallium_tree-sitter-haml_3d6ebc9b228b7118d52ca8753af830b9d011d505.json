@@ -2,7 +2,7 @@
   "kind": "git",
   "repo": "https://github.com/vitallium/tree-sitter-haml",
   "rev": "3d6ebc9b228b7118d52ca8753af830b9d011d505",
-  "source_hash": "blake3:1ae2ff84328157da6c8b96db7210c8666ac1527ca1d854722014ec5e846e9734",
+  "source_hash": "blake3:e24acbaaa77fcd457768f1ea9f5c96dbde2177cb83ed0b954385c6dd56c37f55",
   "license": "MIT",
   "abi": 15,
   "patches": [],

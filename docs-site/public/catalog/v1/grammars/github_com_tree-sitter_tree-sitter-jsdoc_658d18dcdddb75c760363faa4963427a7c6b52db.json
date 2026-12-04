@@ -2,7 +2,7 @@
   "kind": "git",
   "repo": "https://github.com/tree-sitter/tree-sitter-jsdoc",
   "rev": "658d18dcdddb75c760363faa4963427a7c6b52db",
-  "source_hash": "blake3:9cf37c4d2eb6436e71df36e9904b63aeaaee4d50e866fe77253f14cc608081a0",
+  "source_hash": "blake3:99a95c4713cf657f89febeb7bf76ce7df0f8e453a0a881f1d08835e2ed431359",
   "license": "MIT",
   "abi": 14,
   "patches": [],

@@ -2,7 +2,7 @@
   "kind": "git",
   "repo": "https://github.com/Decodetalkers/tree-sitter-meson",
   "rev": "3c4304db4aca0498c5c6e238b5e1c0050bd986da",
-  "source_hash": "blake3:356e3fb2e6b6f6a781f5a722806ad3adf54f30c200aabd156610245deda4841b",
+  "source_hash": "blake3:abe63a50639ecdf33723bfdd7fe4f9a875c93b43baef1ec47deaf379e1d291e3",
   "license": "MIT",
   "abi": 14,
   "patches": [],

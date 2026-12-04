@@ -34,7 +34,7 @@ tree-sitter-language-pack supports **426** languages.
 | Beancount | `.beancount` | [polarmutex/tree-sitter-beancount](https://github.com/polarmutex/tree-sitter-beancount) | 14 |
 | Bibtex | `.bib` | [latex-lsp/tree-sitter-bibtex](https://github.com/latex-lsp/tree-sitter-bibtex) | 14 |
 | Bicep | `.bicep` | [tree-sitter-grammars/tree-sitter-bicep](https://github.com/tree-sitter-grammars/tree-sitter-bicep) | 14 |
-| Bitbake | `.bb`, `.bbappend`, `.bbclass` | [tree-sitter-grammars/tree-sitter-bitbake](https://github.com/tree-sitter-grammars/tree-sitter-bitbake) | 14 |
+| Bitbake | `.bb`, `.bbappend`, `.bbclass` | [tree-sitter-grammars/tree-sitter-bitbake](https://github.com/tree-sitter-grammars/tree-sitter-bitbake) | 15 |
 | Blade | `.blade` | [EmranMR/tree-sitter-blade](https://github.com/EmranMR/tree-sitter-blade) | 14 |
 | Bpftrace | `.bt` | [sgruszka/tree-sitter-bpftrace](https://github.com/sgruszka/tree-sitter-bpftrace) | 15 |
 | Brightscript | `.brs` | [ajdelcimmuto/tree-sitter-brightscript](https://github.com/ajdelcimmuto/tree-sitter-brightscript) | 14 |
@@ -90,7 +90,7 @@ tree-sitter-language-pack supports **426** languages.
 | Dunstrc | — | [rotmh/tree-sitter-dunstrc](https://github.com/rotmh/tree-sitter-dunstrc) | 14 |
 | Earthfile | — | [glehmann/tree-sitter-earthfile](https://github.com/glehmann/tree-sitter-earthfile) | 14 |
 | Ebnf | `.ebnf` | [RubixDev/ebnf](https://github.com/RubixDev/ebnf) | 14 |
-| Editorconfig | — | [ValdezFOmar/tree-sitter-editorconfig](https://github.com/ValdezFOmar/tree-sitter-editorconfig) | 15 |
+| Editorconfig | — | [ValdezFOmar/tree-sitter-editorconfig](https://github.com/ValdezFOmar/tree-sitter-editorconfig) | 14 |
 | Edoc | `.edoc` | [the-mikedavis/tree-sitter-edoc](https://github.com/the-mikedavis/tree-sitter-edoc) | 14 |
 | Eds | `.eds` | [uyha/tree-sitter-eds](https://github.com/uyha/tree-sitter-eds) | 14 |
 | Eex | `.eex`, `.leex` | [connorlay/tree-sitter-eex](https://github.com/connorlay/tree-sitter-eex) | 13 |
@@ -131,7 +131,7 @@ tree-sitter-language-pack supports **426** languages.
 | Ghostty | — | [bezhermoso/tree-sitter-ghostty](https://github.com/bezhermoso/tree-sitter-ghostty) | 15 |
 | Git Config | — | [the-mikedavis/tree-sitter-git-config](https://github.com/the-mikedavis/tree-sitter-git-config) | 14 |
 | Git Rebase | — | [the-mikedavis/tree-sitter-git-rebase](https://github.com/the-mikedavis/tree-sitter-git-rebase) | 14 |
-| gitattributes | `.gitattributes` | [ObserverOfTime/tree-sitter-gitattributes](https://github.com/ObserverOfTime/tree-sitter-gitattributes) | 14 |
+| gitattributes | `.gitattributes` | [ObserverOfTime/tree-sitter-gitattributes](https://github.com/ObserverOfTime/tree-sitter-gitattributes) | 15 |
 | gitcommit | — | [gbprod/tree-sitter-gitcommit](https://github.com/gbprod/tree-sitter-gitcommit) | 14 |
 | gitignore | `.gitignore` | [shunsambongi/tree-sitter-gitignore](https://github.com/shunsambongi/tree-sitter-gitignore) | 13 |
 | Gleam | `.gleam` | [gleam-lang/tree-sitter-gleam](https://github.com/gleam-lang/tree-sitter-gleam) | 14 |
@@ -464,6 +464,7 @@ The following grammars ship at a higher ABI than the default (14) and require a 
 - Applescript (ABI 15)
 - Avro (ABI 15)
 - Basic (ABI 15)
+- Bitbake (ABI 15)
 - Bpftrace (ABI 15)
 - Concerto (ABI 15)
 - Cpp (ABI 15)
@@ -474,7 +475,6 @@ The following grammars ship at a higher ABI than the default (14) and require a 
 - D2 (ABI 15)
 - Dotenv (ABI 15)
 - Doxygen (ABI 15)
-- Editorconfig (ABI 15)
 - Eiffel (ABI 15)
 - Embedded Perl (ABI 15)
 - Erlang (ABI 15)
@@ -485,6 +485,7 @@ The following grammars ship at a higher ABI than the default (14) and require a 
 - Freebasic (ABI 15)
 - Gcode (ABI 15)
 - Ghostty (ABI 15)
+- gitattributes (ABI 15)
 - gnuplot (ABI 15)
 - Go Format String (ABI 15)
 - Haml (ABI 15)
