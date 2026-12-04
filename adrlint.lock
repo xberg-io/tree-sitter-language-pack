@@ -65,3 +65,8 @@ blake3 = "bdf9ef3eaf5d8a6c3901f4490d16d1b5b44975f78786b32423528aa99dbfd732"
 number = 13
 status = "accepted"
 blake3 = "2a286f93edf656bd72f853d9423e801b7383be2a81f1cdc172922767e64cc017"
+
+[adrs."adrs/0014-strip-coff-llvm-bitcode-in-place-in-the-windows-go-archive.md"]
+number = 14
+status = "accepted"
+blake3 = "a72b2b5a85c1497eff498c830c0e988ea44073ad42f1f29f42ce9efa31c5aac5"

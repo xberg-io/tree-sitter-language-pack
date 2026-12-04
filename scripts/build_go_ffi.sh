@@ -72,8 +72,9 @@ if [ "$staged" -eq 0 ]; then
 fi
 
 # ~keep A Rust staticlib always carries std's LTO bitcode, and cgo refuses such an
-# ~keep archive; strip it from the staged copy Go actually links.
-for archive in "$DEST"/*.a; do
+# ~keep archive; strip it from the staged copy Go actually links. MSVC names the
+# ~keep archive `.lib`; the COFF path rewrites section headers in place.
+for archive in "$DEST"/*.a "$DEST"/*.lib; do
   [ -f "$archive" ] && "${ROOT}/scripts/strip_lto_bitcode.sh" "$archive"
 done
 
