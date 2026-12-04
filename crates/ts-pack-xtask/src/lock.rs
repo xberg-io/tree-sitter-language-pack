@@ -83,6 +83,12 @@ fn license_for(entry: &ManifestEntry, cache: &BTreeMap<String, String>) -> Resul
     if entry.local.is_some() {
         bail!("local grammar has no `license` in the manifest");
     }
+    let host = entry.repo_key()?.split('/').next().unwrap_or_default().to_string();
+    if !matches!(host.as_str(), "github.com" | "gitlab.com") {
+        bail!(
+            "{host} grammar has no explicit `license` in the manifest; cached lookups are only safe for GitHub and GitLab"
+        );
+    }
     let slug = entry.repo_slug()?;
     cache
         .get(&slug)

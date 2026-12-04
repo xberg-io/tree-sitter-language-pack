@@ -11,4 +11,4 @@
 # Do not hand-edit; it is rewritten by `alef generate`/`alef all` on every successful run.
 
 [crates]
-tree-sitter-language-pack = "baaef05b5ed791095d03164bd45519ae565821aed360a92ad9664c7b8ea45156"
+tree-sitter-language-pack = "82d0bf9bbb6f6b94e5c7c5674e650506bc8a656b80de0d96707bb8a07ce7e869"
