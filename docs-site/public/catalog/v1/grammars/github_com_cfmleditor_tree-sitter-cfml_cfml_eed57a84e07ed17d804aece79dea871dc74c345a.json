@@ -1,9 +1,9 @@
 {
   "kind": "git",
   "repo": "https://github.com/cfmleditor/tree-sitter-cfml",
-  "rev": "9d6502f83972dbc0f005c45be70c7f9d06d5b900",
+  "rev": "eed57a84e07ed17d804aece79dea871dc74c345a",
   "directory": "cfml",
-  "source_hash": "blake3:26d3b40647bc8cf3ba95e88ff24026d08cde213f776907d2d757145064b80ccb",
+  "source_hash": "blake3:30db42b410cdb1215b0640e64a3328c8e3fc7ca29b3a3915236a055a32c63e5f",
   "license": "MIT",
   "abi": 14,
   "patches": [],

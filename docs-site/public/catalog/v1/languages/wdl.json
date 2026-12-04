@@ -4,9 +4,9 @@
   "extensions": [
     "wdl"
   ],
-  "grammar": "github.com/stjude-rust-labs/tree-sitter-wdl@9ccae12685d890383966baa5be1df17b3b407654",
+  "grammar": "github.com/stjude-rust-labs/tree-sitter-wdl@5e2bca0cbe1e38c1ac334388f43c16fba5787f9b",
   "grammars": [
-    "github.com/stjude-rust-labs/tree-sitter-wdl@9ccae12685d890383966baa5be1df17b3b407654"
+    "github.com/stjude-rust-labs/tree-sitter-wdl@5e2bca0cbe1e38c1ac334388f43c16fba5787f9b"
   ],
   "queries_hash": "blake3:d345a810915f3059e3868398ce826615a8166727ec0fae79f6c8fd7cf4aaf0f1",
   "query_kinds": [

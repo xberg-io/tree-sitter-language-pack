@@ -1,5 +1,5 @@
 {
-  "definitions_sha256": "65e2aa2e600c72daa949ae46934ee59b25bd0d98638440dc7d14fa843ff897db",
+  "definitions_sha256": "f400d69725fc0af75109abf16a156fdea98d43bf98d01711f54ce3decf889bd1",
   "languages": {
     "abl": {
       "branch": null,
@@ -317,7 +317,7 @@
       "local": null,
       "repo": "https://github.com/BoundaryML/baml",
       "resolution": "github-license",
-      "rev": "029ca5d1ad42566cb5201165c3511cdc399a4ff2",
+      "rev": "13dcc70b5b09b9f328c36293bc5a53d86e5c237d",
       "spdx": "Apache-2.0",
       "spdx_source": "detected"
     },
@@ -661,7 +661,7 @@
       "local": null,
       "repo": "https://github.com/cfmleditor/tree-sitter-cfml",
       "resolution": "github-license",
-      "rev": "9d6502f83972dbc0f005c45be70c7f9d06d5b900",
+      "rev": "eed57a84e07ed17d804aece79dea871dc74c345a",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -1353,7 +1353,7 @@
       "local": null,
       "repo": "https://github.com/ValdezFOmar/tree-sitter-editorconfig",
       "resolution": "github-license",
-      "rev": "492c3fdcdd93edf71d9b40a0953925ad25a89fe2",
+      "rev": "fcbed283f6bf6f4f9f9f3390fc3454f2a25869f4",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -3837,7 +3837,7 @@
       "local": null,
       "repo": "https://github.com/nix-community/tree-sitter-nix",
       "resolution": "github-license",
-      "rev": "1633dacf24b23a966b5d136120360cf0c74bf895",
+      "rev": "c4262970275cba771895c4276324550de169a086",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -5689,7 +5689,7 @@
       "local": null,
       "repo": "https://github.com/alex-pinkus/tree-sitter-swift",
       "resolution": "github-license",
-      "rev": "a8bf5cf40bf3ff4588ebbfe40b71c7df5754681f",
+      "rev": "99bc1b38066cae6d5aeb7f8205519247fb2c1c3e",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -6041,7 +6041,7 @@
       "local": null,
       "repo": "https://github.com/tenzir/tree-sitter-tql",
       "resolution": "github-license",
-      "rev": "60cc100febffbcbbfbeff01d5612eac423e127cf",
+      "rev": "ee34f433e42dfe9222b26c9b75172fee18f8dfac",
       "spdx": "Apache-2.0",
       "spdx_source": "detected"
     },
@@ -6493,7 +6493,7 @@
       "local": null,
       "repo": "https://github.com/stjude-rust-labs/tree-sitter-wdl",
       "resolution": "github-license",
-      "rev": "9ccae12685d890383966baa5be1df17b3b407654",
+      "rev": "5e2bca0cbe1e38c1ac334388f43c16fba5787f9b",
       "spdx": "Apache-2.0",
       "spdx_source": "detected"
     },

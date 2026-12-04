@@ -64,7 +64,7 @@ refresh() {
     if [ "$mode" = update ]; then lock=(--version-lock Major); fi
     (
       cd packages/csharp
-      dotnet tool install --global dotnet-outdated-tool --version 4.8.1 || dotnet tool update --global dotnet-outdated-tool --version 4.8.1
+      dotnet tool install --global dotnet-outdated-tool --version 4.9.0 || dotnet tool update --global dotnet-outdated-tool --version 4.9.0
       dotnet outdated "$csharp_project" --upgrade ${lock[@]+"${lock[@]}"}
       dotnet list "$csharp_project" package --outdated || true
     )

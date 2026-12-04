@@ -222,7 +222,7 @@
     "extensions": ["cfc"],
     "generate": true,
     "repo": "https://github.com/cfmleditor/tree-sitter-cfml",
-    "rev": "9d6502f83972dbc0f005c45be70c7f9d06d5b900"
+    "rev": "eed57a84e07ed17d804aece79dea871dc74c345a"
   },
   "chatito": {
     "abi_version": 14,
@@ -461,7 +461,7 @@
     "extensions": [],
     "generate": true,
     "repo": "https://github.com/ValdezFOmar/tree-sitter-editorconfig",
-    "rev": "492c3fdcdd93edf71d9b40a0953925ad25a89fe2"
+    "rev": "fcbed283f6bf6f4f9f9f3390fc3454f2a25869f4"
   },
   "eds": {
     "extensions": ["eds"],
@@ -1269,7 +1269,7 @@
     "branch": "master",
     "extensions": ["nix"],
     "repo": "https://github.com/nix-community/tree-sitter-nix",
-    "rev": "1633dacf24b23a966b5d136120360cf0c74bf895"
+    "rev": "c4262970275cba771895c4276324550de169a086"
   },
   "norg": {
     "extensions": ["norg"],
@@ -1845,7 +1845,7 @@
     "extensions": ["swift"],
     "generate": true,
     "repo": "https://github.com/alex-pinkus/tree-sitter-swift",
-    "rev": "a8bf5cf40bf3ff4588ebbfe40b71c7df5754681f"
+    "rev": "99bc1b38066cae6d5aeb7f8205519247fb2c1c3e"
   },
   "systemrdl": {
     "extensions": ["rdl"],
@@ -1967,7 +1967,7 @@
   "tql": {
     "extensions": ["tql"],
     "repo": "https://github.com/tenzir/tree-sitter-tql",
-    "rev": "60cc100febffbcbbfbeff01d5612eac423e127cf"
+    "rev": "ee34f433e42dfe9222b26c9b75172fee18f8dfac"
   },
   "turtle": {
     "extensions": ["ttl"],
@@ -2225,7 +2225,7 @@
     "extensions": ["baml"],
     "generate": true,
     "repo": "https://github.com/BoundaryML/baml",
-    "rev": "029ca5d1ad42566cb5201165c3511cdc399a4ff2"
+    "rev": "13dcc70b5b09b9f328c36293bc5a53d86e5c237d"
   },
   "bpftrace": {
     "extensions": ["bt"],
@@ -2550,7 +2550,7 @@
   "wdl": {
     "extensions": ["wdl"],
     "repo": "https://github.com/stjude-rust-labs/tree-sitter-wdl",
-    "rev": "9ccae12685d890383966baa5be1df17b3b407654"
+    "rev": "5e2bca0cbe1e38c1ac334388f43c16fba5787f9b"
   },
   "wolfram": {
     "extensions": ["wl", "wls"],

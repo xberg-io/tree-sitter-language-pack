@@ -16,6 +16,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Record withdrawn grammars in `sources/removed_grammars.json`. The lock and catalog refuse a removal that is still in the manifest or reintroduced under another name, and the catalog lists every removal with its replacement.
 - Attest the parser-sources bundle and the release catalog with GitHub artifact provenance, and record the bundle digest in the catalog.
 
+### Changed
+
+- Update 7 grammars to their latest revisions: baml, cfml, editorconfig, nix, swift, tql and wdl. The lock, catalog, notices and catalog pages are regenerated from the new pins.
+- Refresh dependencies across every ecosystem (`mise run upgrade`): the Rust lockfile (`rmcp 3.12.1`, `rustls 0.23.48`, `cc 1.13`), Python, Node (pnpm 12.26, textlint 16), Ruby, Go, Java (jtreesitter 0.27), C#, PHP, Elixir, Dart, Swift and Zig. Kotlin Android stays on its current Gradle plugin set because the version plugin is incompatible with Gradle 9; ext-php-rs stays at 0.16.5 until alef fixes the PHP emitter's borrowed `FromZval` extraction ([xberg-io/alef#1025](https://github.com/xberg-io/alef/issues/1025)).
+
 ### Removed
 
 - **Breaking:** Drop Intel macOS (`x86_64-apple-darwin`). Apple Silicon (`aarch64-apple-darwin`) remains the only macOS target: the release no longer builds or publishes parser bundles, CLI, FFI, Python wheels, the `darwin-x64` npm package, the `x86_64-darwin` Ruby gem, the `macos-x86_64` Java classifier, the `osx-x64` NuGet runtime, Elixir and Dart natives, the Zig package or the Homebrew Intel bottle. The CLI proxies fail on an Intel host with an explicit unsupported error, and the Homebrew formulas require arm64 on macOS. Microsoft's last x86_64 macOS ONNX Runtime is 1.23.2, so staying on Intel would pin the org to it.
