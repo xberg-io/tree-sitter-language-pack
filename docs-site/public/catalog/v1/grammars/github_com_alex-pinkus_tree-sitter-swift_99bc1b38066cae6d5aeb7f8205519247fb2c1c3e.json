@@ -1,8 +1,8 @@
 {
   "kind": "git",
   "repo": "https://github.com/alex-pinkus/tree-sitter-swift",
-  "rev": "a8bf5cf40bf3ff4588ebbfe40b71c7df5754681f",
-  "source_hash": "blake3:b7f8dbe23bc34f3d8a849e7ecdfe135efb74ec4197bab7dfe5406f52ef308897",
+  "rev": "99bc1b38066cae6d5aeb7f8205519247fb2c1c3e",
+  "source_hash": "blake3:c2ea2b4adc24029200138d3d8490a46705ae5356a296151853475127f0b81f3b",
   "license": "MIT",
   "abi": 14,
   "patches": [],

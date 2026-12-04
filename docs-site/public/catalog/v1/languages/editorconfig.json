@@ -2,9 +2,9 @@
   "name": "editorconfig",
   "aliases": [],
   "extensions": [],
-  "grammar": "github.com/ValdezFOmar/tree-sitter-editorconfig@492c3fdcdd93edf71d9b40a0953925ad25a89fe2",
+  "grammar": "github.com/ValdezFOmar/tree-sitter-editorconfig@fcbed283f6bf6f4f9f9f3390fc3454f2a25869f4",
   "grammars": [
-    "github.com/ValdezFOmar/tree-sitter-editorconfig@492c3fdcdd93edf71d9b40a0953925ad25a89fe2"
+    "github.com/ValdezFOmar/tree-sitter-editorconfig@fcbed283f6bf6f4f9f9f3390fc3454f2a25869f4"
   ],
   "queries_hash": "blake3:cb38550f706a715c12589fee3569b831cb306b59c80aa36055535536151b4b9c",
   "query_kinds": [

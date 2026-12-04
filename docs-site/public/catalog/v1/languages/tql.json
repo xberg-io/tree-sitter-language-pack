@@ -4,9 +4,9 @@
   "extensions": [
     "tql"
   ],
-  "grammar": "github.com/tenzir/tree-sitter-tql@60cc100febffbcbbfbeff01d5612eac423e127cf",
+  "grammar": "github.com/tenzir/tree-sitter-tql@ee34f433e42dfe9222b26c9b75172fee18f8dfac",
   "grammars": [
-    "github.com/tenzir/tree-sitter-tql@60cc100febffbcbbfbeff01d5612eac423e127cf"
+    "github.com/tenzir/tree-sitter-tql@ee34f433e42dfe9222b26c9b75172fee18f8dfac"
   ],
   "queries_hash": "blake3:6c2d9014beb2b8bf1d88c151e67a68315e1be61a1b9fc8b568ff03e438f53735",
   "query_kinds": [

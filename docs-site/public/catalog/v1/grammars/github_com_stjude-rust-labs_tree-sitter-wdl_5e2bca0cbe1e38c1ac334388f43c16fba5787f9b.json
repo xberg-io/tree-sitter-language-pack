@@ -1,8 +1,8 @@
 {
   "kind": "git",
   "repo": "https://github.com/stjude-rust-labs/tree-sitter-wdl",
-  "rev": "9ccae12685d890383966baa5be1df17b3b407654",
-  "source_hash": "blake3:9b3d0cd3943a98a25b7965f31f99834943690ffc3a6f3549dbf7a093febb7b84",
+  "rev": "5e2bca0cbe1e38c1ac334388f43c16fba5787f9b",
+  "source_hash": "blake3:03813cd1cebee66a6df67282beba91d17c324759c2f2c934879ad9026978b326",
   "license": "Apache-2.0",
   "abi": 15,
   "patches": [],

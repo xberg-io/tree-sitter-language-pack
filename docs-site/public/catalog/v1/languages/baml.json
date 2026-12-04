@@ -4,11 +4,11 @@
   "extensions": [
     "baml"
   ],
-  "grammar": "github.com/BoundaryML/baml/typescript2/pkg-grammar-treesitter@029ca5d1ad42566cb5201165c3511cdc399a4ff2",
+  "grammar": "github.com/BoundaryML/baml/typescript2/pkg-grammar-treesitter@13dcc70b5b09b9f328c36293bc5a53d86e5c237d",
   "grammars": [
-    "github.com/BoundaryML/baml/typescript2/pkg-grammar-treesitter@029ca5d1ad42566cb5201165c3511cdc399a4ff2"
+    "github.com/BoundaryML/baml/typescript2/pkg-grammar-treesitter@13dcc70b5b09b9f328c36293bc5a53d86e5c237d"
   ],
-  "queries_hash": "blake3:0a35f3d9f24546943a5b8c26ebe6b3fd873551a445c04750d6ea461bc832967b",
+  "queries_hash": "blake3:15e7951f703631f9006b9997b524d1d1108daac360e16d3ceb033a2ed163a8e8",
   "query_kinds": [
     "highlights.scm",
     "injections.scm"

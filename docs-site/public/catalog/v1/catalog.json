@@ -201,12 +201,12 @@
       ],
       "status": "maintained"
     },
-    "github.com/BoundaryML/baml/typescript2/pkg-grammar-treesitter@029ca5d1ad42566cb5201165c3511cdc399a4ff2": {
+    "github.com/BoundaryML/baml/typescript2/pkg-grammar-treesitter@13dcc70b5b09b9f328c36293bc5a53d86e5c237d": {
       "kind": "git",
       "repo": "https://github.com/BoundaryML/baml",
-      "rev": "029ca5d1ad42566cb5201165c3511cdc399a4ff2",
+      "rev": "13dcc70b5b09b9f328c36293bc5a53d86e5c237d",
       "directory": "typescript2/pkg-grammar-treesitter",
-      "source_hash": "blake3:1d8b179d404549f8ff2947162cc14d0f5bf7094640054924e43e0db9c612b49c",
+      "source_hash": "blake3:768af24be221b2b5d6ce9d959d1e09764b927c128e33b31c68ce73daeeda1a5f",
       "license": "Apache-2.0",
       "abi": 14,
       "patches": [],
@@ -1063,10 +1063,10 @@
       ],
       "status": "maintained"
     },
-    "github.com/ValdezFOmar/tree-sitter-editorconfig@492c3fdcdd93edf71d9b40a0953925ad25a89fe2": {
+    "github.com/ValdezFOmar/tree-sitter-editorconfig@fcbed283f6bf6f4f9f9f3390fc3454f2a25869f4": {
       "kind": "git",
       "repo": "https://github.com/ValdezFOmar/tree-sitter-editorconfig",
-      "rev": "492c3fdcdd93edf71d9b40a0953925ad25a89fe2",
+      "rev": "fcbed283f6bf6f4f9f9f3390fc3454f2a25869f4",
       "source_hash": "blake3:52793ae5cb142bef13c652844c9dc788e481fbfdf32b9e16f64935e3c1066600",
       "license": "MIT",
       "abi": 14,
@@ -1354,11 +1354,11 @@
       ],
       "status": "maintained"
     },
-    "github.com/alex-pinkus/tree-sitter-swift@a8bf5cf40bf3ff4588ebbfe40b71c7df5754681f": {
+    "github.com/alex-pinkus/tree-sitter-swift@99bc1b38066cae6d5aeb7f8205519247fb2c1c3e": {
       "kind": "git",
       "repo": "https://github.com/alex-pinkus/tree-sitter-swift",
-      "rev": "a8bf5cf40bf3ff4588ebbfe40b71c7df5754681f",
-      "source_hash": "blake3:b7f8dbe23bc34f3d8a849e7ecdfe135efb74ec4197bab7dfe5406f52ef308897",
+      "rev": "99bc1b38066cae6d5aeb7f8205519247fb2c1c3e",
+      "source_hash": "blake3:c2ea2b4adc24029200138d3d8490a46705ae5356a296151853475127f0b81f3b",
       "license": "MIT",
       "abi": 14,
       "patches": [],
@@ -1802,12 +1802,12 @@
       ],
       "status": "maintained"
     },
-    "github.com/cfmleditor/tree-sitter-cfml/cfml@9d6502f83972dbc0f005c45be70c7f9d06d5b900": {
+    "github.com/cfmleditor/tree-sitter-cfml/cfml@eed57a84e07ed17d804aece79dea871dc74c345a": {
       "kind": "git",
       "repo": "https://github.com/cfmleditor/tree-sitter-cfml",
-      "rev": "9d6502f83972dbc0f005c45be70c7f9d06d5b900",
+      "rev": "eed57a84e07ed17d804aece79dea871dc74c345a",
       "directory": "cfml",
-      "source_hash": "blake3:26d3b40647bc8cf3ba95e88ff24026d08cde213f776907d2d757145064b80ccb",
+      "source_hash": "blake3:30db42b410cdb1215b0640e64a3328c8e3fc7ca29b3a3915236a055a32c63e5f",
       "license": "MIT",
       "abi": 14,
       "patches": [],
@@ -3116,10 +3116,10 @@
       ],
       "status": "maintained"
     },
-    "github.com/nix-community/tree-sitter-nix@1633dacf24b23a966b5d136120360cf0c74bf895": {
+    "github.com/nix-community/tree-sitter-nix@c4262970275cba771895c4276324550de169a086": {
       "kind": "git",
       "repo": "https://github.com/nix-community/tree-sitter-nix",
-      "rev": "1633dacf24b23a966b5d136120360cf0c74bf895",
+      "rev": "c4262970275cba771895c4276324550de169a086",
       "source_hash": "blake3:3e4863f25c3b7dcc423d6f25290a96800b1cf264c1ebfe69867794f542469353",
       "license": "MIT",
       "abi": 15,
@@ -3713,11 +3713,11 @@
       ],
       "status": "maintained"
     },
-    "github.com/stjude-rust-labs/tree-sitter-wdl@9ccae12685d890383966baa5be1df17b3b407654": {
+    "github.com/stjude-rust-labs/tree-sitter-wdl@5e2bca0cbe1e38c1ac334388f43c16fba5787f9b": {
       "kind": "git",
       "repo": "https://github.com/stjude-rust-labs/tree-sitter-wdl",
-      "rev": "9ccae12685d890383966baa5be1df17b3b407654",
-      "source_hash": "blake3:9b3d0cd3943a98a25b7965f31f99834943690ffc3a6f3549dbf7a093febb7b84",
+      "rev": "5e2bca0cbe1e38c1ac334388f43c16fba5787f9b",
+      "source_hash": "blake3:03813cd1cebee66a6df67282beba91d17c324759c2f2c934879ad9026978b326",
       "license": "Apache-2.0",
       "abi": 15,
       "patches": [],
@@ -3817,11 +3817,11 @@
       ],
       "status": "maintained"
     },
-    "github.com/tenzir/tree-sitter-tql@60cc100febffbcbbfbeff01d5612eac423e127cf": {
+    "github.com/tenzir/tree-sitter-tql@ee34f433e42dfe9222b26c9b75172fee18f8dfac": {
       "kind": "git",
       "repo": "https://github.com/tenzir/tree-sitter-tql",
-      "rev": "60cc100febffbcbbfbeff01d5612eac423e127cf",
-      "source_hash": "blake3:8fd9d29d330b278fa76383b70c2802d66d17bacb99971a92ef4ef49fc92040e6",
+      "rev": "ee34f433e42dfe9222b26c9b75172fee18f8dfac",
+      "source_hash": "blake3:0a99b43b4f3d59197a99fa11c49ae065297ae7018dc2022c6b7e39ac803b0ac0",
       "license": "Apache-2.0",
       "abi": 15,
       "patches": [],
@@ -6132,11 +6132,11 @@
       "extensions": [
         "baml"
       ],
-      "grammar": "github.com/BoundaryML/baml/typescript2/pkg-grammar-treesitter@029ca5d1ad42566cb5201165c3511cdc399a4ff2",
+      "grammar": "github.com/BoundaryML/baml/typescript2/pkg-grammar-treesitter@13dcc70b5b09b9f328c36293bc5a53d86e5c237d",
       "grammars": [
-        "github.com/BoundaryML/baml/typescript2/pkg-grammar-treesitter@029ca5d1ad42566cb5201165c3511cdc399a4ff2"
+        "github.com/BoundaryML/baml/typescript2/pkg-grammar-treesitter@13dcc70b5b09b9f328c36293bc5a53d86e5c237d"
       ],
-      "queries_hash": "blake3:0a35f3d9f24546943a5b8c26ebe6b3fd873551a445c04750d6ea461bc832967b",
+      "queries_hash": "blake3:15e7951f703631f9006b9997b524d1d1108daac360e16d3ceb033a2ed163a8e8",
       "query_kinds": [
         "highlights.scm",
         "injections.scm"
@@ -6657,9 +6657,9 @@
       "extensions": [
         "cfc"
       ],
-      "grammar": "github.com/cfmleditor/tree-sitter-cfml/cfml@9d6502f83972dbc0f005c45be70c7f9d06d5b900",
+      "grammar": "github.com/cfmleditor/tree-sitter-cfml/cfml@eed57a84e07ed17d804aece79dea871dc74c345a",
       "grammars": [
-        "github.com/cfmleditor/tree-sitter-cfml/cfml@9d6502f83972dbc0f005c45be70c7f9d06d5b900"
+        "github.com/cfmleditor/tree-sitter-cfml/cfml@eed57a84e07ed17d804aece79dea871dc74c345a"
       ],
       "queries_hash": "blake3:c27de5f32247e228137b08db8a7ca942957a4e57945c153ae37f335b587a0ce8",
       "query_kinds": [
@@ -7691,9 +7691,9 @@
       "name": "editorconfig",
       "aliases": [],
       "extensions": [],
-      "grammar": "github.com/ValdezFOmar/tree-sitter-editorconfig@492c3fdcdd93edf71d9b40a0953925ad25a89fe2",
+      "grammar": "github.com/ValdezFOmar/tree-sitter-editorconfig@fcbed283f6bf6f4f9f9f3390fc3454f2a25869f4",
       "grammars": [
-        "github.com/ValdezFOmar/tree-sitter-editorconfig@492c3fdcdd93edf71d9b40a0953925ad25a89fe2"
+        "github.com/ValdezFOmar/tree-sitter-editorconfig@fcbed283f6bf6f4f9f9f3390fc3454f2a25869f4"
       ],
       "queries_hash": "blake3:cb38550f706a715c12589fee3569b831cb306b59c80aa36055535536151b4b9c",
       "query_kinds": [
@@ -11315,9 +11315,9 @@
       "extensions": [
         "nix"
       ],
-      "grammar": "github.com/nix-community/tree-sitter-nix@1633dacf24b23a966b5d136120360cf0c74bf895",
+      "grammar": "github.com/nix-community/tree-sitter-nix@c4262970275cba771895c4276324550de169a086",
       "grammars": [
-        "github.com/nix-community/tree-sitter-nix@1633dacf24b23a966b5d136120360cf0c74bf895"
+        "github.com/nix-community/tree-sitter-nix@c4262970275cba771895c4276324550de169a086"
       ],
       "queries_hash": "blake3:fef7127eacea9a0b672749014010bca87dcea203621f0a8c2c46e66f582c8b2d",
       "query_kinds": [
@@ -14045,9 +14045,9 @@
       "extensions": [
         "swift"
       ],
-      "grammar": "github.com/alex-pinkus/tree-sitter-swift@a8bf5cf40bf3ff4588ebbfe40b71c7df5754681f",
+      "grammar": "github.com/alex-pinkus/tree-sitter-swift@99bc1b38066cae6d5aeb7f8205519247fb2c1c3e",
       "grammars": [
-        "github.com/alex-pinkus/tree-sitter-swift@a8bf5cf40bf3ff4588ebbfe40b71c7df5754681f"
+        "github.com/alex-pinkus/tree-sitter-swift@99bc1b38066cae6d5aeb7f8205519247fb2c1c3e"
       ],
       "queries_hash": "blake3:a7f56a5b27bb8c4d85cfaa70d281e5ebe1c6deb4b90fee8fa61b3b5471e12599",
       "query_kinds": [
@@ -14596,9 +14596,9 @@
       "extensions": [
         "tql"
       ],
-      "grammar": "github.com/tenzir/tree-sitter-tql@60cc100febffbcbbfbeff01d5612eac423e127cf",
+      "grammar": "github.com/tenzir/tree-sitter-tql@ee34f433e42dfe9222b26c9b75172fee18f8dfac",
       "grammars": [
-        "github.com/tenzir/tree-sitter-tql@60cc100febffbcbbfbeff01d5612eac423e127cf"
+        "github.com/tenzir/tree-sitter-tql@ee34f433e42dfe9222b26c9b75172fee18f8dfac"
       ],
       "queries_hash": "blake3:6c2d9014beb2b8bf1d88c151e67a68315e1be61a1b9fc8b568ff03e438f53735",
       "query_kinds": [
@@ -15282,9 +15282,9 @@
       "extensions": [
         "wdl"
       ],
-      "grammar": "github.com/stjude-rust-labs/tree-sitter-wdl@9ccae12685d890383966baa5be1df17b3b407654",
+      "grammar": "github.com/stjude-rust-labs/tree-sitter-wdl@5e2bca0cbe1e38c1ac334388f43c16fba5787f9b",
       "grammars": [
-        "github.com/stjude-rust-labs/tree-sitter-wdl@9ccae12685d890383966baa5be1df17b3b407654"
+        "github.com/stjude-rust-labs/tree-sitter-wdl@5e2bca0cbe1e38c1ac334388f43c16fba5787f9b"
       ],
       "queries_hash": "blake3:d345a810915f3059e3868398ce826615a8166727ec0fae79f6c8fd7cf4aaf0f1",
       "query_kinds": [
