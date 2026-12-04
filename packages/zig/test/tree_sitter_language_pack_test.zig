@@ -87,19 +87,22 @@ test "should_report_parser_unavailable_when_registry_queried_for_unknown_languag
 }
 
 test "should_not_return_a_language_when_getting_unknown_language" {
-    // ~keep `get_language` documents two failure modes for a name it cannot
+    // ~keep `Pack.language` documents two failure modes for a name it cannot
     // supply: `LanguageNotFound` when the manifest is readable and does not
     // list it, and `Download` when the manifest itself cannot be fetched --
     // which is what CI hits, because the release artifacts for the version
     // under test are not published while that version is being tested. Pinning
     // either one makes the assertion depend on network reachability, so this
     // asserts the only thing that is invariant: the call does not hand back a
-    // language. A `null` payload is the third shape of the same outcome.
+    // language. The binding returns `Error!Language`, so any success here is a
+    // bug rather than a null payload to check.
     var pack = try tslp.pack_with_config("{}");
     defer pack.free();
 
-    if (pack.language("this-language-definitely-does-not-exist-xyz")) |maybe_language| {
-        try std.testing.expect(maybe_language == null);
+    if (pack.language("this-language-definitely-does-not-exist-xyz")) |language| {
+        var resolved = language;
+        resolved.free();
+        return error.UnknownLanguageResolved;
     } else |err| switch (err) {
         tslp.Error.LanguageNotFound, tslp.Error.Download => {},
         else => return err,

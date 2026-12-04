@@ -76,24 +76,32 @@ final class BundledQueryTests: XCTestCase {
 /// Registry checks against "nim", which the Swift bridge build compiles in statically
 /// (TSLP_LANGUAGES=mojo,nim,norg), so these never touch the network.
 final class RegistryTests: XCTestCase {
-    func testHasLanguageIsTrueForStaticallyCompiledLanguage() {
+    private func makePack() throws -> Pack {
+        try TreeSitterLanguagePack.packWithConfig("{}")
+    }
+
+    func testHasLanguageIsTrueForStaticallyCompiledLanguage() throws {
+        let pack = try makePack()
         XCTAssertTrue(
-            TreeSitterLanguagePack.hasLanguage(name: "nim"),
+            pack.hasLanguage(name: "nim"),
             "nim is compiled in by the swift build task (TSLP_LANGUAGES=mojo,nim,norg)"
         )
     }
 
-    func testHasLanguageIsFalseForUnknownLanguage() {
-        XCTAssertFalse(TreeSitterLanguagePack.hasLanguage(name: "totally-bogus-language-name"))
+    func testHasLanguageIsFalseForUnknownLanguage() throws {
+        let pack = try makePack()
+        XCTAssertFalse(pack.hasLanguage(name: "totally-bogus-language-name"))
     }
 
-    func testAvailableLanguagesContainsStaticallyCompiledLanguage() {
-        XCTAssertTrue(TreeSitterLanguagePack.availableLanguages().contains("nim"))
+    func testAvailableLanguagesContainsStaticallyCompiledLanguage() throws {
+        let pack = try makePack()
+        XCTAssertTrue(pack.availableLanguages().contains("nim"))
     }
 
-    func testLanguageCountMatchesAvailableLanguagesCount() {
-        let count = TreeSitterLanguagePack.languageCount()
-        let names = TreeSitterLanguagePack.availableLanguages()
+    func testLanguageCountMatchesAvailableLanguagesCount() throws {
+        let pack = try makePack()
+        let count = pack.languageCount()
+        let names = pack.availableLanguages()
         XCTAssertEqual(
             count,
             UInt(names.count),
@@ -186,7 +194,8 @@ final class ErrorHandlingTests: XCTestCase {
 
 final class IncrementalParsingTests: XCTestCase {
     func testEditedTreeCanBeReusedWithoutTransferringOwnership() throws {
-        let parser = try TreeSitterLanguagePack.getParser(name: "nim")
+        let pack = try TreeSitterLanguagePack.packWithConfig("{}")
+        let parser = try pack.parser(name: "nim")
         let original = try XCTUnwrap(parser.parse("let x = 1\n"))
         let edited = try original.edited(
             TreeSitterLanguagePack.InputEdit(
