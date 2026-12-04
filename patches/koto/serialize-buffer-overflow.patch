@@ -1,3 +1,4 @@
+# tslp-base-rev: e8d41cbaca867aa1b0213e1fc1caeaf593da7bf7
 --- a/src/scanner.c
 +++ b/src/scanner.c
 @@ -408,16 +408,36 @@

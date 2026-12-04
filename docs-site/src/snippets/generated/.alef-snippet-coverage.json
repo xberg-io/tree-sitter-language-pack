@@ -146,6 +146,7 @@
     "c/registry/get_language_unknown.md",
     "c/registry/get_parser_python.md",
     "c/registry/get_parser_unknown.md",
+    "c/registry/language_source.md",
     "c/registry/registry_get_language_alias.md",
     "c/registry/registry_get_parser_alias.md",
     "c/registry/registry_has_language_alias.md",
@@ -724,6 +725,7 @@
     "csharp/registry/get_language_unknown.md",
     "csharp/registry/get_parser_python.md",
     "csharp/registry/get_parser_unknown.md",
+    "csharp/registry/language_source.md",
     "csharp/registry/registry_get_language_alias.md",
     "csharp/registry/registry_get_parser_alias.md",
     "csharp/registry/registry_has_language_alias.md",
@@ -1302,6 +1304,7 @@
     "dart/registry/get_language_unknown.md",
     "dart/registry/get_parser_python.md",
     "dart/registry/get_parser_unknown.md",
+    "dart/registry/language_source.md",
     "dart/registry/registry_get_language_alias.md",
     "dart/registry/registry_get_parser_alias.md",
     "dart/registry/registry_has_language_alias.md",
@@ -1880,6 +1883,7 @@
     "elixir/registry/get_language_unknown.md",
     "elixir/registry/get_parser_python.md",
     "elixir/registry/get_parser_unknown.md",
+    "elixir/registry/language_source.md",
     "elixir/registry/registry_get_language_alias.md",
     "elixir/registry/registry_get_parser_alias.md",
     "elixir/registry/registry_has_language_alias.md",
@@ -2458,6 +2462,7 @@
     "go/registry/get_language_unknown.md",
     "go/registry/get_parser_python.md",
     "go/registry/get_parser_unknown.md",
+    "go/registry/language_source.md",
     "go/registry/registry_get_language_alias.md",
     "go/registry/registry_get_parser_alias.md",
     "go/registry/registry_has_language_alias.md",
@@ -3036,6 +3041,7 @@
     "java/registry/get_language_unknown.md",
     "java/registry/get_parser_python.md",
     "java/registry/get_parser_unknown.md",
+    "java/registry/language_source.md",
     "java/registry/registry_get_language_alias.md",
     "java/registry/registry_get_parser_alias.md",
     "java/registry/registry_has_language_alias.md",
@@ -3604,6 +3610,7 @@
     "kotlin-android/registry/get_language_unknown.md",
     "kotlin-android/registry/get_parser_python.md",
     "kotlin-android/registry/get_parser_unknown.md",
+    "kotlin-android/registry/language_source.md",
     "kotlin-android/registry/registry_get_language_alias.md",
     "kotlin-android/registry/registry_get_parser_alias.md",
     "kotlin-android/registry/registry_has_language_alias.md",
@@ -4182,6 +4189,7 @@
     "php/registry/get_language_unknown.md",
     "php/registry/get_parser_python.md",
     "php/registry/get_parser_unknown.md",
+    "php/registry/language_source.md",
     "php/registry/registry_get_language_alias.md",
     "php/registry/registry_get_parser_alias.md",
     "php/registry/registry_has_language_alias.md",
@@ -4760,6 +4768,7 @@
     "python/registry/get_language_unknown.md",
     "python/registry/get_parser_python.md",
     "python/registry/get_parser_unknown.md",
+    "python/registry/language_source.md",
     "python/registry/registry_get_language_alias.md",
     "python/registry/registry_get_parser_alias.md",
     "python/registry/registry_has_language_alias.md",
@@ -5338,6 +5347,7 @@
     "ruby/registry/get_language_unknown.md",
     "ruby/registry/get_parser_python.md",
     "ruby/registry/get_parser_unknown.md",
+    "ruby/registry/language_source.md",
     "ruby/registry/registry_get_language_alias.md",
     "ruby/registry/registry_get_parser_alias.md",
     "ruby/registry/registry_has_language_alias.md",
@@ -5916,6 +5926,7 @@
     "rust/registry/get_language_unknown.md",
     "rust/registry/get_parser_python.md",
     "rust/registry/get_parser_unknown.md",
+    "rust/registry/language_source.md",
     "rust/registry/registry_get_language_alias.md",
     "rust/registry/registry_get_parser_alias.md",
     "rust/registry/registry_has_language_alias.md",
@@ -6494,6 +6505,7 @@
     "swift/registry/get_language_unknown.md",
     "swift/registry/get_parser_python.md",
     "swift/registry/get_parser_unknown.md",
+    "swift/registry/language_source.md",
     "swift/registry/registry_get_language_alias.md",
     "swift/registry/registry_get_parser_alias.md",
     "swift/registry/registry_has_language_alias.md",
@@ -7072,6 +7084,7 @@
     "typescript/registry/get_language_unknown.md",
     "typescript/registry/get_parser_python.md",
     "typescript/registry/get_parser_unknown.md",
+    "typescript/registry/language_source.md",
     "typescript/registry/registry_get_language_alias.md",
     "typescript/registry/registry_get_parser_alias.md",
     "typescript/registry/registry_has_language_alias.md",
@@ -7640,6 +7653,7 @@
     "wasm/registry/get_language_unknown.md",
     "wasm/registry/get_parser_python.md",
     "wasm/registry/get_parser_unknown.md",
+    "wasm/registry/language_source.md",
     "wasm/registry/registry_get_language_alias.md",
     "wasm/registry/registry_get_parser_alias.md",
     "wasm/registry/registry_has_language_alias.md",
@@ -8218,6 +8232,7 @@
     "zig/registry/get_language_unknown.md",
     "zig/registry/get_parser_python.md",
     "zig/registry/get_parser_unknown.md",
+    "zig/registry/language_source.md",
     "zig/registry/registry_get_language_alias.md",
     "zig/registry/registry_get_parser_alias.md",
     "zig/registry/registry_has_language_alias.md",
@@ -10387,6 +10402,18 @@
         "language": "ffi"
       },
       "path": "c/registry/get_parser_unknown.md",
+      "language": "c",
+      "target": "ffi",
+      "session": "ffi",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "registry_language_source",
+        "language": "ffi"
+      },
+      "path": "c/registry/language_source.md",
       "language": "c",
       "target": "ffi",
       "session": "ffi",
@@ -17331,6 +17358,18 @@
     },
     {
       "key": {
+        "fixture_id": "registry_language_source",
+        "language": "csharp"
+      },
+      "path": "csharp/registry/language_source.md",
+      "language": "csharp",
+      "target": "csharp",
+      "session": "csharp",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "registry_get_language_alias",
         "language": "csharp"
       },
@@ -24259,6 +24298,18 @@
         "language": "dart"
       },
       "path": "dart/registry/get_parser_unknown.md",
+      "language": "dart",
+      "target": "dart",
+      "session": "dart",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "registry_language_source",
+        "language": "dart"
+      },
+      "path": "dart/registry/language_source.md",
       "language": "dart",
       "target": "dart",
       "session": "dart",
@@ -31203,6 +31254,18 @@
     },
     {
       "key": {
+        "fixture_id": "registry_language_source",
+        "language": "elixir"
+      },
+      "path": "elixir/registry/language_source.md",
+      "language": "elixir",
+      "target": "elixir",
+      "session": "elixir",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "registry_get_language_alias",
         "language": "elixir"
       },
@@ -38131,6 +38194,18 @@
         "language": "go"
       },
       "path": "go/registry/get_parser_unknown.md",
+      "language": "go",
+      "target": "go",
+      "session": "go",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "registry_language_source",
+        "language": "go"
+      },
+      "path": "go/registry/language_source.md",
       "language": "go",
       "target": "go",
       "session": "go",
@@ -45075,6 +45150,18 @@
     },
     {
       "key": {
+        "fixture_id": "registry_language_source",
+        "language": "java"
+      },
+      "path": "java/registry/language_source.md",
+      "language": "java",
+      "target": "java",
+      "session": "java",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "registry_get_language_alias",
         "language": "java"
       },
@@ -51883,6 +51970,18 @@
         "language": "kotlin_android"
       },
       "path": "kotlin-android/registry/get_parser_unknown.md",
+      "language": "kotlin",
+      "target": "kotlin_android",
+      "session": "kotlin_android",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "registry_language_source",
+        "language": "kotlin_android"
+      },
+      "path": "kotlin-android/registry/language_source.md",
       "language": "kotlin",
       "target": "kotlin_android",
       "session": "kotlin_android",
@@ -58827,6 +58926,18 @@
     },
     {
       "key": {
+        "fixture_id": "registry_language_source",
+        "language": "php"
+      },
+      "path": "php/registry/language_source.md",
+      "language": "php",
+      "target": "php",
+      "session": "php",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "registry_get_language_alias",
         "language": "php"
       },
@@ -65763,6 +65874,18 @@
     },
     {
       "key": {
+        "fixture_id": "registry_language_source",
+        "language": "python"
+      },
+      "path": "python/registry/language_source.md",
+      "language": "python",
+      "target": "python",
+      "session": "python",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "registry_get_language_alias",
         "language": "python"
       },
@@ -72691,6 +72814,18 @@
         "language": "ruby"
       },
       "path": "ruby/registry/get_parser_unknown.md",
+      "language": "ruby",
+      "target": "ruby",
+      "session": "ruby",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "registry_language_source",
+        "language": "ruby"
+      },
+      "path": "ruby/registry/language_source.md",
       "language": "ruby",
       "target": "ruby",
       "session": "ruby",
@@ -79823,6 +79958,18 @@
         "language": "rust"
       },
       "path": "rust/registry/get_parser_unknown.md",
+      "language": "rust",
+      "target": "rust",
+      "session": "rust",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "registry_language_source",
+        "language": "rust"
+      },
+      "path": "rust/registry/language_source.md",
       "language": "rust",
       "target": "rust",
       "session": "rust",
@@ -87619,6 +87766,18 @@
     },
     {
       "key": {
+        "fixture_id": "registry_language_source",
+        "language": "swift"
+      },
+      "path": "swift/registry/language_source.md",
+      "language": "swift",
+      "target": "swift",
+      "session": "swift",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "registry_get_language_alias",
         "language": "swift"
       },
@@ -94555,6 +94714,18 @@
     },
     {
       "key": {
+        "fixture_id": "registry_language_source",
+        "language": "node"
+      },
+      "path": "typescript/registry/language_source.md",
+      "language": "typescript",
+      "target": "node",
+      "session": "node",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
         "fixture_id": "registry_get_language_alias",
         "language": "node"
       },
@@ -101363,6 +101534,18 @@
         "language": "wasm"
       },
       "path": "wasm/registry/get_parser_unknown.md",
+      "language": "typescript",
+      "target": "wasm",
+      "session": "wasm",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "registry_language_source",
+        "language": "wasm"
+      },
+      "path": "wasm/registry/language_source.md",
       "language": "typescript",
       "target": "wasm",
       "session": "wasm",
@@ -108299,6 +108482,18 @@
         "language": "zig"
       },
       "path": "zig/registry/get_parser_unknown.md",
+      "language": "zig",
+      "target": "zig",
+      "session": "zig",
+      "requires": [],
+      "side_effect": "safe"
+    },
+    {
+      "key": {
+        "fixture_id": "registry_language_source",
+        "language": "zig"
+      },
+      "path": "zig/registry/language_source.md",
       "language": "zig",
       "target": "zig",
       "session": "zig",
@@ -121881,6 +122076,66 @@
     },
     {
       "fixture_id": "registry_language_count",
+      "language": "zig"
+    },
+    {
+      "fixture_id": "registry_language_source",
+      "language": "csharp"
+    },
+    {
+      "fixture_id": "registry_language_source",
+      "language": "dart"
+    },
+    {
+      "fixture_id": "registry_language_source",
+      "language": "elixir"
+    },
+    {
+      "fixture_id": "registry_language_source",
+      "language": "ffi"
+    },
+    {
+      "fixture_id": "registry_language_source",
+      "language": "go"
+    },
+    {
+      "fixture_id": "registry_language_source",
+      "language": "java"
+    },
+    {
+      "fixture_id": "registry_language_source",
+      "language": "kotlin_android"
+    },
+    {
+      "fixture_id": "registry_language_source",
+      "language": "node"
+    },
+    {
+      "fixture_id": "registry_language_source",
+      "language": "php"
+    },
+    {
+      "fixture_id": "registry_language_source",
+      "language": "python"
+    },
+    {
+      "fixture_id": "registry_language_source",
+      "language": "ruby"
+    },
+    {
+      "fixture_id": "registry_language_source",
+      "language": "rust"
+    },
+    {
+      "fixture_id": "registry_language_source",
+      "language": "swift"
+    },
+    {
+      "fixture_id": "registry_language_source",
+      "language": "wasm"
+    },
+    {
+      "fixture_id": "registry_language_source",
       "language": "zig"
     },
     {
@@ -156483,6 +156738,66 @@
     },
     {
       "fixture_id": "registry_language_count",
+      "language": "zig"
+    },
+    {
+      "fixture_id": "registry_language_source",
+      "language": "csharp"
+    },
+    {
+      "fixture_id": "registry_language_source",
+      "language": "dart"
+    },
+    {
+      "fixture_id": "registry_language_source",
+      "language": "elixir"
+    },
+    {
+      "fixture_id": "registry_language_source",
+      "language": "ffi"
+    },
+    {
+      "fixture_id": "registry_language_source",
+      "language": "go"
+    },
+    {
+      "fixture_id": "registry_language_source",
+      "language": "java"
+    },
+    {
+      "fixture_id": "registry_language_source",
+      "language": "kotlin_android"
+    },
+    {
+      "fixture_id": "registry_language_source",
+      "language": "node"
+    },
+    {
+      "fixture_id": "registry_language_source",
+      "language": "php"
+    },
+    {
+      "fixture_id": "registry_language_source",
+      "language": "python"
+    },
+    {
+      "fixture_id": "registry_language_source",
+      "language": "ruby"
+    },
+    {
+      "fixture_id": "registry_language_source",
+      "language": "rust"
+    },
+    {
+      "fixture_id": "registry_language_source",
+      "language": "swift"
+    },
+    {
+      "fixture_id": "registry_language_source",
+      "language": "wasm"
+    },
+    {
+      "fixture_id": "registry_language_source",
       "language": "zig"
     },
     {

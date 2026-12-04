@@ -1,3 +1,4 @@
+# tslp-base-rev: e8d47a6987effe34d5595baf321d82d3519a8527
 --- a/src/scanner.c
 +++ b/src/scanner.c
 @@ -202,8 +202,18 @@ bool tree_sitter_agda_external_scanner_scan(void *payload, TSLexer *lexer,

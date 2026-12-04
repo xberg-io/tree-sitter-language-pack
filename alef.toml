@@ -1108,6 +1108,7 @@ types = [
   "ChunkContext",
   "Span",
   "PackConfig",
+  "GrammarSource",
   # The crate error enum (`ts_pack_core::Error`) is deliberately absent. alef extracts it
   # into `ApiSurface.errors`, a collection the include allowlist never filters, so listing
   # it here retained nothing; since 0.67.6 the include resolver only searches `types`/`enums`
@@ -1126,6 +1127,8 @@ functions = [
   "available_languages",
   "has_language",
   "language_count",
+  "language_source",
+  "language_sources",
   "get_language",
   "get_language_with_deadline",
   "get_language_cache_only",
@@ -1626,6 +1629,16 @@ args = [{ name = "name", field = "language", type = "string" }]
 [crates.e2e.calls.get_language.overrides.c]
 function = "ts_pack_get_language"
 result_type = "Language"
+
+[crates.e2e.calls.language_source]
+function = "language_source"
+module = "tree_sitter_language_pack"
+result_var = "source"
+returns_result = true
+args = [{ name = "name", field = "language", type = "string" }]
+
+[crates.e2e.calls.language_source.overrides.c]
+function = "ts_pack_language_source"
 
 [crates.e2e.calls.get_parser]
 function = "get_parser"

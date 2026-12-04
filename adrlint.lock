@@ -45,3 +45,13 @@ blake3 = "e05e98112263c49d704dfae791adc985224762132691a5b4cf426e4bc38fdd5e"
 number = 9
 status = "accepted"
 blake3 = "ada203ac1536c54a0fdf1bac45fc533ac2bfff7ae4761e297aaa292853b150be"
+
+[adrs."adrs/0010-separate-the-grammar-manifest-from-the-generated-lock.md"]
+number = 10
+status = "accepted"
+blake3 = "bdb6f3f84e5bc6dadb326d747154b495d4904a6bb3c453dcabf8931112595e6a"
+
+[adrs."adrs/0011-expose-grammar-source-identity-from-every-binding.md"]
+number = 11
+status = "accepted"
+blake3 = "ba6e8d17d81d7e766bc2eb318f23dec7d2cc54b4c4c75e8d59f29d166ee742ce"

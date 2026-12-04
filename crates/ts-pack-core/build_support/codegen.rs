@@ -1,4 +1,4 @@
-use crate::definitions::LanguageDefinition;
+use crate::definitions::{GrammarLockFile, LanguageDefinition};
 use std::collections::BTreeMap;
 use std::env;
 use std::fs;
@@ -116,6 +116,7 @@ pub(crate) fn generate_registry(
     static_langs: &[String],
     dynamic_langs: &[String],
     definitions: &BTreeMap<String, LanguageDefinition>,
+    grammar_lock: &GrammarLockFile,
     libs_dir: &Path,
     out_dir: &Path,
 ) {
@@ -134,6 +135,59 @@ pub(crate) fn generate_registry(
     write_dynamic_language_names(&mut f, dynamic_langs);
     write_libs_dir(&mut f, libs_dir);
     write_definition_tables(&mut f, definitions);
+    write_language_meta(&mut f, definitions, grammar_lock);
+}
+
+fn write_language_meta(
+    f: &mut fs::File,
+    definitions: &BTreeMap<String, LanguageDefinition>,
+    grammar_lock: &GrammarLockFile,
+) {
+    if grammar_lock.languages.len() != definitions.len() {
+        panic!(
+            "grammars.lock.json describes {} language(s) but language_definitions.json describes {}; regenerate the lock",
+            grammar_lock.languages.len(),
+            definitions.len()
+        );
+    }
+
+    writeln!(
+        f,
+        "// Grammar identity compiled in from sources/grammars.lock.json. Never computed at load time."
+    )
+    .unwrap();
+    writeln!(f, "#[allow(unused)]").unwrap();
+    writeln!(f, "pub(crate) static LANGUAGE_META: &[LanguageMeta] = &[").unwrap();
+    for language in definitions.keys() {
+        let language_lock = grammar_lock
+            .languages
+            .get(language)
+            .unwrap_or_else(|| panic!("grammars.lock.json has no language entry for '{language}'"));
+        let grammar = grammar_lock.grammars.get(&language_lock.grammar).unwrap_or_else(|| {
+            panic!(
+                "grammars.lock.json references unknown grammar '{}'",
+                language_lock.grammar
+            )
+        });
+        writeln!(f, "    LanguageMeta {{").unwrap();
+        writeln!(f, "        language: {language:?},").unwrap();
+        writeln!(f, "        grammar_id: {:?},", language_lock.grammar).unwrap();
+        writeln!(f, "        source_hash: {:?},", grammar.source_hash).unwrap();
+        writeln!(f, "        queries_hash: {:?},", language_lock.queries_hash).unwrap();
+        writeln!(f, "        repo: {},", rust_option(&grammar.repo)).unwrap();
+        writeln!(f, "        rev: {},", rust_option(&grammar.rev)).unwrap();
+        writeln!(f, "        directory: {},", rust_option(&grammar.directory)).unwrap();
+        writeln!(f, "        license: Some({:?}),", grammar.license).unwrap();
+        writeln!(f, "        abi: {},", grammar.abi).unwrap();
+        writeln!(f, "    }},").unwrap();
+    }
+    writeln!(f, "];").unwrap();
+}
+
+fn rust_option(value: &Option<String>) -> String {
+    value
+        .as_ref()
+        .map_or_else(|| "None".to_string(), |value| format!("Some({value:?})"))
 }
 
 fn validate_extension(lang_name: &str, ext: &str) {

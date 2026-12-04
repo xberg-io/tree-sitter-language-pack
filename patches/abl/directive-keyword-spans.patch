@@ -1,3 +1,4 @@
+# tslp-base-rev: 0caa50726a3006eba419eabc30892d0d7944cd86
 --- a/queries/highlights.scm
 +++ b/queries/highlights.scm
 @@ -820,8 +820,6 @@

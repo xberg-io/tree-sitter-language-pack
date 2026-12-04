@@ -139,6 +139,15 @@ typedef struct TS_PACKExportKind TS_PACKExportKind;
  */
 typedef struct TS_PACKFileMetrics TS_PACKFileMetrics;
 /**
+ * A language's grammar identity, safe to use as a cache key component.
+ *
+ * `source_hash` changes when the compiled grammar source, its patch set, or the
+ * generator's `parser.c` output changes. `queries_hash` changes independently
+ * when the bundled queries change. Neither changes with the pack version or the
+ * tree-sitter runtime version.
+ */
+typedef struct TS_PACKGrammarSource TS_PACKGrammarSource;
+/**
  * An import statement extracted from source code.
  */
 typedef struct TS_PACKImportInfo TS_PACKImportInfo;
@@ -1134,6 +1143,121 @@ uintptr_t ts_pack_file_metrics_error_count(TS_PACKAlefHandle handle);
 uintptr_t ts_pack_file_metrics_max_depth(TS_PACKAlefHandle handle);
 
 /**
+ * Create a `GrammarSource` from a JSON string. Returns null on failure.
+ * # Safety
+ * JSON string must be valid UTF-8 and null-terminated.
+ * Returned handle must be freed with `ts_pack_grammar_source_free`.
+ */
+TS_PACKAlefHandle ts_pack_grammar_source_from_json(const char *json);
+
+/**
+ * Serialize a `GrammarSource` to a JSON string. Returns null on failure.
+ * # Safety
+ * `handle` must be a valid, non-zero handle returned by a `ts_pack` function.
+ * The returned string must be freed with `ts_pack_free_string`.
+ */
+char *ts_pack_grammar_source_to_json(TS_PACKAlefHandle handle);
+
+/**
+ * Free a `GrammarSource` handle.
+ * # Safety
+ * Handle must have been returned by this library, or be zero.
+ */
+void ts_pack_grammar_source_free(TS_PACKAlefHandle handle);
+
+/**
+ * Get the `language` field from a `GrammarSource`.
+ * A non-null returned pointer is owned by the caller.
+ * It must be freed with `ts_pack_free_string`.
+ * # Safety
+ * Pointer must be a valid handle returned by this library.
+ */
+char *ts_pack_grammar_source_language(TS_PACKAlefHandle handle);
+
+/**
+ * Get the `grammar_id` field from a `GrammarSource`.
+ * A non-null returned pointer is owned by the caller.
+ * It must be freed with `ts_pack_free_string`.
+ * # Safety
+ * Pointer must be a valid handle returned by this library.
+ */
+char *ts_pack_grammar_source_grammar_id(TS_PACKAlefHandle handle);
+
+/**
+ * Get the `source_hash` field from a `GrammarSource`.
+ * A non-null returned pointer is owned by the caller.
+ * It must be freed with `ts_pack_free_string`.
+ * # Safety
+ * Pointer must be a valid handle returned by this library.
+ */
+char *ts_pack_grammar_source_source_hash(TS_PACKAlefHandle handle);
+
+/**
+ * Get the `queries_hash` field from a `GrammarSource`.
+ * A non-null returned pointer is owned by the caller.
+ * It must be freed with `ts_pack_free_string`.
+ * # Safety
+ * Pointer must be a valid handle returned by this library.
+ */
+char *ts_pack_grammar_source_queries_hash(TS_PACKAlefHandle handle);
+
+/**
+ * Get the `repo` field from a `GrammarSource`.
+ * A non-null returned pointer is owned by the caller.
+ * It must be freed with `ts_pack_free_string`.
+ * # Safety
+ * Pointer must be a valid handle returned by this library.
+ */
+char *ts_pack_grammar_source_repo(TS_PACKAlefHandle handle);
+
+/**
+ * Get the `rev` field from a `GrammarSource`.
+ * A non-null returned pointer is owned by the caller.
+ * It must be freed with `ts_pack_free_string`.
+ * # Safety
+ * Pointer must be a valid handle returned by this library.
+ */
+char *ts_pack_grammar_source_rev(TS_PACKAlefHandle handle);
+
+/**
+ * Get the `directory` field from a `GrammarSource`.
+ * A non-null returned pointer is owned by the caller.
+ * It must be freed with `ts_pack_free_string`.
+ * # Safety
+ * Pointer must be a valid handle returned by this library.
+ */
+char *ts_pack_grammar_source_directory(TS_PACKAlefHandle handle);
+
+/**
+ * Get the `license` field from a `GrammarSource`.
+ * A non-null returned pointer is owned by the caller.
+ * It must be freed with `ts_pack_free_string`.
+ * # Safety
+ * Pointer must be a valid handle returned by this library.
+ */
+char *ts_pack_grammar_source_license(TS_PACKAlefHandle handle);
+
+/**
+ * Get the `abi_version` field from a `GrammarSource`.
+ * # Safety
+ * Pointer must be a valid handle returned by this library.
+ */
+uint32_t ts_pack_grammar_source_abi_version(TS_PACKAlefHandle handle);
+
+/**
+ * Report whether the `abi_version` field on a `GrammarSource` is `Some`.
+ *
+ * `ts_pack_grammar_source_abi_version` cannot distinguish a `None` field from a
+ * legitimate zero-valued `Some` at the C ABI boundary -- there is no null representation for a
+ * numeric return, so both collapse to the same sentinel. Call this function first: `1` means
+ * the field getter's return value is meaningful, `0` means the field is absent and the getter's
+ * sentinel must be ignored, `-1` reports an invalid handle (see `ts_pack_last_error_code`).
+ * # Safety
+ * Pointer must be a valid handle returned by this library.
+ */
+int32_t ts_pack_grammar_source_has_abi_version(TS_PACKAlefHandle handle);
+
+/**
  * Create a `ImportInfo` from a JSON string. Returns null on failure.
  * # Safety
  * JSON string must be valid UTF-8 and null-terminated.
@@ -1365,6 +1489,37 @@ int32_t ts_pack_language_registry_has_parser(TS_PACKAlefHandle this_,
  */
 int32_t ts_pack_language_registry_has_language(TS_PACKAlefHandle this_,
                                                const char *name);
+
+/**
+ * Return the embedded grammar identity for a language.
+ *
+ * The identity is generated at build time from `sources/grammars.lock.json`;
+ * no file is hashed and no library is loaded, so a downloaded grammar and a
+ * cached one report the same value. Aliases resolve to their canonical
+ * language.
+ * \note Returns `Error.LanguageNotFound` when the name is not a known language.
+ * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
+ * freed with the appropriate free function.
+ * \code
+ * use tree_sitter_language_pack::LanguageRegistry;
+ *
+ * let registry = LanguageRegistry::new();
+ * let source = registry.language_source("shell")?;
+ * assert_eq!(source.language, "bash");
+ * assert!(source.source_hash.starts_with("blake3:"));
+ * \endcode
+ */
+TS_PACKAlefHandle ts_pack_language_registry_language_source(TS_PACKAlefHandle this_,
+                                                            const char *name);
+
+/**
+ * Return the embedded grammar identity for every known language, sorted by name.
+ *
+ * Does not depend on what is downloaded or compiled into this build.
+ * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
+ * freed with the appropriate free function.
+ */
+char *ts_pack_language_registry_language_sources(TS_PACKAlefHandle this_);
 
 /**
  * Return the total number of available languages (including aliases).
@@ -3356,6 +3511,48 @@ int32_t ts_pack_init(TS_PACKAlefHandle config);
  * \endcode
  */
 uintptr_t ts_pack_language_count(void);
+
+/**
+ * Return the embedded grammar identity for a language.
+ *
+ * The value is generated from `sources/grammars.lock.json` at build time, so it
+ * is identical for a downloaded grammar and one served from cache, and costs
+ * nothing at lookup. Use it as the grammar component of a cache key for syntax
+ * trees, chunks or embeddings.
+ * \note Returns `Error.LanguageNotFound` for an unknown name.
+ * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
+ * freed with the appropriate free function.
+ * \code
+ * use tree_sitter_language_pack::language_source;
+ *
+ * let source = language_source("rust")?;
+ * assert_eq!(source.language, "rust");
+ * assert!(source.source_hash.starts_with("blake3:"));
+ * \endcode
+ */
+TS_PACKAlefHandle ts_pack_language_source(const char *name);
+
+/**
+ * Return the embedded grammar identity for every known language, sorted by name.
+ * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
+ * freed with the appropriate free function.
+ * \code
+ * use tree_sitter_language_pack::language_sources;
+ *
+ * let sources = language_sources();
+ * assert!(sources.windows(2).all(|pair| pair[0].language <= pair[1].language));
+ * \endcode
+ */
+char *ts_pack_language_sources(void);
+
+/**
+ * Return the byte length of the C string most recently returned by `ts_pack_language_sources` on this
+ * thread. Returns 0 when the primary call returned null or failed before producing a string. Enables
+ * safe slice construction in Zig and Java FFM Panama without a NUL-scan.
+ * \note SAFETY: Pointer arguments are ignored and are present only to keep the companion ABI aligned
+ * with `ts_pack_language_sources`.
+ */
+uintptr_t ts_pack_language_sources_len(void);
 
 #if defined(TS_PACK_FEATURE_DOWNLOAD)
 /**

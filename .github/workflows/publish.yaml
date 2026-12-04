@@ -576,6 +576,7 @@ jobs:
             parsers
             sources
             patches
+            query-overlays
           excludes: |
             parsers/*/grammar.js
             parsers/*/grammar.json
@@ -916,6 +917,7 @@ jobs:
             parsers
             sources
             patches
+            query-overlays
           excludes: |
             parsers/*/grammar.js
             parsers/*/grammar.json

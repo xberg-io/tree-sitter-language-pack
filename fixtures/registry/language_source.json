@@ -1,0 +1,39 @@
+{
+  "id": "registry_language_source",
+  "description": "language_source('rust') returns the embedded grammar identity",
+  "category": "registry",
+  "tags": [
+    "registry",
+    "language_source"
+  ],
+  "call": "language_source",
+  "input": {
+    "language": "rust"
+  },
+  "docs": {
+    "topic": "registry",
+    "stem": "language_source",
+    "title": "language_source('rust') returns the embedded grammar identity"
+  },
+  "assertions": [
+    {
+      "type": "equals",
+      "field": "language",
+      "value": "rust"
+    },
+    {
+      "type": "starts_with",
+      "field": "source_hash",
+      "value": "blake3:"
+    },
+    {
+      "type": "starts_with",
+      "field": "queries_hash",
+      "value": "blake3:"
+    },
+    {
+      "type": "not_empty",
+      "field": "grammar_id"
+    }
+  ]
+}
