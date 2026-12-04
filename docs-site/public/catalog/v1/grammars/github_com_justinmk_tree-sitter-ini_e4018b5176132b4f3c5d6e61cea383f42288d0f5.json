@@ -2,7 +2,7 @@
   "kind": "git",
   "repo": "https://github.com/justinmk/tree-sitter-ini",
   "rev": "e4018b5176132b4f3c5d6e61cea383f42288d0f5",
-  "source_hash": "blake3:ee7c998f0e2cf86fcaf0f09daca253d00f8ba807a36c33341cf863a7b0122ce0",
+  "source_hash": "blake3:0b64ea0dd9dc6e08bf56f30258514b96476b2c88b664b7bbbadd02a0c39c1961",
   "license": "Apache-2.0",
   "abi": 14,
   "patches": [],

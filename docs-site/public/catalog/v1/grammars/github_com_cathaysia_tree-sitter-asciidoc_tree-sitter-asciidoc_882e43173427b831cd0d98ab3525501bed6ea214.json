@@ -3,7 +3,7 @@
   "repo": "https://github.com/cathaysia/tree-sitter-asciidoc",
   "rev": "882e43173427b831cd0d98ab3525501bed6ea214",
   "directory": "tree-sitter-asciidoc",
-  "source_hash": "blake3:987fcceb408c8346d4a19ea9cca3d1c22faedaf386b16a724f45d7304b7facab",
+  "source_hash": "blake3:efbcc41f501721c9eff18b504ee7d9d03455acba2ac9577156c6c5fecbcca885",
   "license": "Apache-2.0",
   "abi": 14,
   "patches": [],

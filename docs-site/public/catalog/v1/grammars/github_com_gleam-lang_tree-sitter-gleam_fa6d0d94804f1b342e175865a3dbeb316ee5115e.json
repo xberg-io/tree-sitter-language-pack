@@ -2,7 +2,7 @@
   "kind": "git",
   "repo": "https://github.com/gleam-lang/tree-sitter-gleam",
   "rev": "fa6d0d94804f1b342e175865a3dbeb316ee5115e",
-  "source_hash": "blake3:e4d6f0f4a82dd3b1a92ab1cd0f519a199d592ba4267e8608c9ea72f10ade76b4",
+  "source_hash": "blake3:04bf5e073ef15c9c5cc7d1dfea4e4ab9b4b7ea4e6534538cb7044d3b1341f983",
   "license": "Apache-2.0",
   "abi": 14,
   "patches": [],

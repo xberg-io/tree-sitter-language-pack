@@ -3,7 +3,7 @@
   "repo": "https://github.com/DuskSystems/tree-sitter-cedar",
   "rev": "2e9f10824728b13d4c019774b32ca0a883e97f96",
   "directory": "cedarschema",
-  "source_hash": "blake3:f8aad510e26f88f123c890482adbb87ebcda731954fee80de1a003d93cc33c38",
+  "source_hash": "blake3:4e95368cfdaa968b16191d5887b7d9e4800e355a42250bf4c2a858a7aec8f218",
   "license": "Apache-2.0",
   "abi": 14,
   "patches": [],

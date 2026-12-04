@@ -8,7 +8,7 @@
   "grammars": [
     "github.com/khiner/tree-sitter-faust@598a393136ac393839a328e5690c4879d8e040d3"
   ],
-  "queries_hash": "blake3:600cdfc7be37d244066c5fbc0602eda0edba0f12fb3a5133b5f028b85d88e981",
+  "queries_hash": "blake3:48a84eab54d159e88cbdb7b1ba65b717fe66cd9b1b1085ecaf6360f025bcfd2c",
   "query_kinds": [
     "highlights.scm",
     "injections.scm",

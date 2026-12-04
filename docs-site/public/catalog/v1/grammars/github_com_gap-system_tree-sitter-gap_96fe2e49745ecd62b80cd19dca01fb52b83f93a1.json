@@ -2,7 +2,7 @@
   "kind": "git",
   "repo": "https://github.com/gap-system/tree-sitter-gap",
   "rev": "96fe2e49745ecd62b80cd19dca01fb52b83f93a1",
-  "source_hash": "blake3:5bba7ebfe9ba0d1e0662e55d178acb7fc02df54de58853666801c859733dbc52",
+  "source_hash": "blake3:f87f9c5df7c6dc987d6901ba820d22b2126880c664b1adfa8398bc722659d945",
   "license": "MIT",
   "abi": 14,
   "patches": [],

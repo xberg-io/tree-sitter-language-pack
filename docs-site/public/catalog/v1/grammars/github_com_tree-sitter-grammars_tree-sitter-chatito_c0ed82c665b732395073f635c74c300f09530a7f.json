@@ -2,7 +2,7 @@
   "kind": "git",
   "repo": "https://github.com/tree-sitter-grammars/tree-sitter-chatito",
   "rev": "c0ed82c665b732395073f635c74c300f09530a7f",
-  "source_hash": "blake3:37fd79ecd2ba85df852baa72b47ab1120fcea85ff927b1d366e28776ade3993b",
+  "source_hash": "blake3:66e06beaea291771915c4e0ce7f98b6022cbcac63105dd9beaf1b938e39571d3",
   "license": "MIT",
   "abi": 14,
   "patches": [],

@@ -2,7 +2,7 @@
   "kind": "git",
   "repo": "https://github.com/belltoy/tree-sitter-vrl",
   "rev": "8cf3be35891e366087c01bef55d3fe96750997a5",
-  "source_hash": "blake3:be83336f02da54236b03c8e3f0779dd969e5fac318f02ee3745c72ca271bb4e5",
+  "source_hash": "blake3:3c7939b12ac9fe8dc07f4f724a8448b082682c439995ac0e5edac50a7ba98fe1",
   "license": "MIT",
   "abi": 15,
   "patches": [],

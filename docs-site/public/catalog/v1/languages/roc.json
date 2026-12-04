@@ -8,7 +8,7 @@
   "grammars": [
     "github.com/faldor20/tree-sitter-roc@19cc6243c82b2f706810ea71fb8d89000b68b335"
   ],
-  "queries_hash": "blake3:0700b9ac7e64540bf6ba7b98f93c440ec5af3adcba69a7da0681f5d2f110a2b3",
+  "queries_hash": "blake3:dfe110d4e1aa0cca51673cc359a431960994e25cfa7f755609639724f6c3ec3f",
   "query_kinds": [
     "highlights.scm",
     "indents.scm",

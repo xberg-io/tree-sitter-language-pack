@@ -2,7 +2,7 @@
   "kind": "git",
   "repo": "https://github.com/Fymyte/tree-sitter-rasi",
   "rev": "e735c6881d8b475aaa4ef8f0a2bdfd825b438143",
-  "source_hash": "blake3:66334e653b700a55fdcaebe159a91a401e172512879bc383a1c98355717d7feb",
+  "source_hash": "blake3:b58ab2c7f38a338835470368771d6721d843036ac95d674f026f4d110e960747",
   "license": "MIT",
   "abi": 14,
   "patches": [],

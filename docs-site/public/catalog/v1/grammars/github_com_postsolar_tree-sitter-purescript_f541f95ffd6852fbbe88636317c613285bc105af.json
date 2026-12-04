@@ -2,7 +2,7 @@
   "kind": "git",
   "repo": "https://github.com/postsolar/tree-sitter-purescript",
   "rev": "f541f95ffd6852fbbe88636317c613285bc105af",
-  "source_hash": "blake3:a936865179fefc1d90920b1c76234e34798619b4fe3e4b1e24e76280e98d263b",
+  "source_hash": "blake3:2158c3db50a742585aaeefe9111887f0743e8ab4bf7fdefea4a0bccf8e2b6d26",
   "license": "MIT",
   "abi": 14,
   "patches": [],

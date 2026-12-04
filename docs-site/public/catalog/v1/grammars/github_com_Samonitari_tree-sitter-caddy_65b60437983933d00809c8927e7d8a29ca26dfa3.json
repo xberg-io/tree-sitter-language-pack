@@ -2,7 +2,7 @@
   "kind": "git",
   "repo": "https://github.com/Samonitari/tree-sitter-caddy",
   "rev": "65b60437983933d00809c8927e7d8a29ca26dfa3",
-  "source_hash": "blake3:fcb14fe8b2ab36c7fb587ba99a7e45d0273d6eb11481a837c2ae9dc5c7f71776",
+  "source_hash": "blake3:a4a584d5e2816013d54ff057cd99df9df12000615b8a7d10361f83ffb26aabe4",
   "license": "MIT",
   "abi": 14,
   "patches": [],

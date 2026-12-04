@@ -2,7 +2,7 @@
   "kind": "git",
   "repo": "https://github.com/tree-sitter-grammars/tree-sitter-vue",
   "rev": "ce8011a414fdf8091f4e4071752efc376f4afb08",
-  "source_hash": "blake3:06c1176799f55ca734040a50be6d13072fd9198d62cda2c2cfb61efda5ce2d2e",
+  "source_hash": "blake3:659149b143c2c39a57b0071f203b4e4e795fc09e4ae249a2a4ecc6eadd5441b7",
   "license": "MIT",
   "abi": 14,
   "patches": [],

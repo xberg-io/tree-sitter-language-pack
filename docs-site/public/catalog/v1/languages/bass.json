@@ -6,10 +6,13 @@
   "grammars": [
     "github.com/vito/tree-sitter-bass@28dc7059722be090d04cd751aed915b2fee2f89a"
   ],
-  "queries_hash": "blake3:039c4c6677a3975d4e8fdb3547b0c38b84e3838c760676d50698503c7542fcfb",
+  "queries_hash": "blake3:a4018c65fc71231d3820e3534a8e989dddc1ac1c22d8d60ab512fc019a869246",
   "query_kinds": [
+    "folds.scm",
     "highlights.scm",
+    "indents.scm",
     "injections.scm",
+    "locals.scm",
     "tags.scm"
   ],
   "tags_status": "tags",

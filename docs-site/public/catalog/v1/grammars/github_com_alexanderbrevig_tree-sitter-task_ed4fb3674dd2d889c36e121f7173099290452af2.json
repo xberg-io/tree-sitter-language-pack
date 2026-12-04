@@ -2,7 +2,7 @@
   "kind": "git",
   "repo": "https://github.com/alexanderbrevig/tree-sitter-task",
   "rev": "ed4fb3674dd2d889c36e121f7173099290452af2",
-  "source_hash": "blake3:cd0a92417f29b83b3f9132196ca7a26e359fc5cbe3ce74826365ed2d45216512",
+  "source_hash": "blake3:5bfd58baca208d4e02131d3bfa85a7a5d389d902c8989e0cf21ce21baf768e8e",
   "license": "MIT",
   "abi": 14,
   "patches": [],

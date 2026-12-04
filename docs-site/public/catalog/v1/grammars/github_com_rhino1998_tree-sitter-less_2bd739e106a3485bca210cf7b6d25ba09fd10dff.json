@@ -2,7 +2,7 @@
   "kind": "git",
   "repo": "https://github.com/rhino1998/tree-sitter-less",
   "rev": "2bd739e106a3485bca210cf7b6d25ba09fd10dff",
-  "source_hash": "blake3:fcdb29f18e07d00c988abb25c2353b7ae735785a9e9c3ac2e0ce711ef35b8724",
+  "source_hash": "blake3:3fdca78eaedd588499091c26d7fdaa08054f77c6a867ed835689313fd6fd2f72",
   "license": "MIT",
   "abi": 14,
   "patches": [],

@@ -10,7 +10,7 @@
   "grammars": [
     "github.com/c3lang/tree-sitter-c3@a279a2fe3c3ed07b40ded315cf72de8a76236dae"
   ],
-  "queries_hash": "blake3:74f32344775365546a13e55b2ccb15bfee9e1f61a66e793d913fd53b21681614",
+  "queries_hash": "blake3:c171fefa42713b1ad111fa59d2588fb39e979d63435cd3ce9a16d93a22e0747d",
   "query_kinds": [
     "folds.scm",
     "highlights.scm",

@@ -2,7 +2,7 @@
   "kind": "git",
   "repo": "https://github.com/ObserverOfTime/tree-sitter-arduino",
   "rev": "11dd46c9ae25135c473c0003a133bb06a484af0c",
-  "source_hash": "blake3:9c2d7f659ab341ad0b29ea54180c17834aa1570b3c966e73954742e403bdb97f",
+  "source_hash": "blake3:83ee4fa3921d655290eb94591fed69aa39e9c0c27962c45019c167e30e038300",
   "license": "MIT",
   "abi": 14,
   "patches": [],

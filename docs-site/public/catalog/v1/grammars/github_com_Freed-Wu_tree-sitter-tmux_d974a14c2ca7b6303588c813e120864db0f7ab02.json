@@ -2,7 +2,7 @@
   "kind": "git",
   "repo": "https://github.com/Freed-Wu/tree-sitter-tmux",
   "rev": "d974a14c2ca7b6303588c813e120864db0f7ab02",
-  "source_hash": "blake3:948e55c2091556bf28be9d7112d24ba0808e7bc2ab9bfe1fee6d77bb8e75e508",
+  "source_hash": "blake3:ecdba4641bab3e84519b16ffb6f368695e567cbcf2e6d6005db67ada7f2aa490",
   "license": "MIT",
   "abi": 14,
   "patches": [],

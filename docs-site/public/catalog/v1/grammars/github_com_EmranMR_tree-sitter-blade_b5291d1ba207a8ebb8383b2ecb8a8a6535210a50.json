@@ -2,7 +2,7 @@
   "kind": "git",
   "repo": "https://github.com/EmranMR/tree-sitter-blade",
   "rev": "b5291d1ba207a8ebb8383b2ecb8a8a6535210a50",
-  "source_hash": "blake3:82bccc9fef7874653989b6acead1bc6024e004a027de2ca5ed68c1eb588a8c97",
+  "source_hash": "blake3:7261ff62ae7fb026369a4028b455c796c53cdeb111db0e2491eb2e92b83095d3",
   "license": "MIT",
   "abi": 14,
   "patches": [],

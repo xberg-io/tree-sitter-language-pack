@@ -2,7 +2,7 @@
   "kind": "git",
   "repo": "https://github.com/matbme/tree-sitter-vala",
   "rev": "31a08784cc74b61cb10c5d8314cf8a8aa98aa9a8",
-  "source_hash": "blake3:86fad5a4c438cd82295cd0f3710ad42c29141657c775312398d2a28d92ed9858",
+  "source_hash": "blake3:e1045e8905e285086b1dc745c6adbb9a46b7353cc6fcfcea76fa1b95eb99f209",
   "license": "MIT",
   "abi": 14,
   "patches": [],

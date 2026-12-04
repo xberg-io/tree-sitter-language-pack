@@ -2,7 +2,7 @@
   "kind": "git",
   "repo": "https://github.com/vrischmann/tree-sitter-templ",
   "rev": "a9f01903f715432c289065fd608806f53523ec3e",
-  "source_hash": "blake3:cc5e1b4cd018154d74121680c50b72c8e97c91ba1a6253e602c59308a5c0093e",
+  "source_hash": "blake3:a48f2fe132d10c8a894c5d5b1d6035cd4903a351290044a6341f93cc66e0691c",
   "license": "MIT",
   "abi": 14,
   "patches": [],

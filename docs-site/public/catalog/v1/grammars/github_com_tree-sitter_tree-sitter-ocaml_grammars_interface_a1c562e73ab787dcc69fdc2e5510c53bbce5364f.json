@@ -3,7 +3,7 @@
   "repo": "https://github.com/tree-sitter/tree-sitter-ocaml",
   "rev": "a1c562e73ab787dcc69fdc2e5510c53bbce5364f",
   "directory": "grammars/interface",
-  "source_hash": "blake3:afd0e96d86fcdfd6baedb140cf83d17d50bde10129ebc6d2e16cc77262f6ad73",
+  "source_hash": "blake3:7b9a5b2d6b5edb12957db645839e42770f75ab7451f20c60eaa8eaeeacd482ec",
   "license": "MIT",
   "abi": 14,
   "patches": [],

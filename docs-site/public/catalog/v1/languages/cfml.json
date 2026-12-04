@@ -8,7 +8,7 @@
   "grammars": [
     "github.com/cfmleditor/tree-sitter-cfml/cfml@9d6502f83972dbc0f005c45be70c7f9d06d5b900"
   ],
-  "queries_hash": "blake3:3fc150c54f435d822010b1b21d56a4faa85c920b2ebae1dd5d8f4e2b3d069f59",
+  "queries_hash": "blake3:c27de5f32247e228137b08db8a7ca942957a4e57945c153ae37f335b587a0ce8",
   "query_kinds": [
     "folds.scm",
     "highlights.scm",

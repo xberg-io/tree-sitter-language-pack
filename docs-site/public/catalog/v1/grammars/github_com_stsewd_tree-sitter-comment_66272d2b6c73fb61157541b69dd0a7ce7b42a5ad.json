@@ -2,7 +2,7 @@
   "kind": "git",
   "repo": "https://github.com/stsewd/tree-sitter-comment",
   "rev": "66272d2b6c73fb61157541b69dd0a7ce7b42a5ad",
-  "source_hash": "blake3:2e415a84c5fb604684415ef75dcf308f57bdec9db031dbd6b4aba7faa573720a",
+  "source_hash": "blake3:e3b3fbab5ae4c39bb46d20e2e6e461a2b72a807cc8d535e779b644e4ace4b8ed",
   "license": "MIT",
   "abi": 14,
   "patches": [],

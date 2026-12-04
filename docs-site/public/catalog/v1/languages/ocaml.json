@@ -8,7 +8,7 @@
   "grammars": [
     "github.com/tree-sitter/tree-sitter-ocaml/grammars/ocaml@a1c562e73ab787dcc69fdc2e5510c53bbce5364f"
   ],
-  "queries_hash": "blake3:eeab9a9f2007d5416da43c5946e32f3567cbab734fcb0f28b4a6e41dcbb78cdc",
+  "queries_hash": "blake3:2baf85fd93135838d8ba8fe4d2250637577f62e2fa8dacec7b060c7a15228ca6",
   "query_kinds": [
     "highlights.scm",
     "locals.scm",

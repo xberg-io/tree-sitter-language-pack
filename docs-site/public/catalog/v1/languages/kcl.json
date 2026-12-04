@@ -8,9 +8,11 @@
   "grammars": [
     "github.com/kcl-lang/tree-sitter-kcl@28e40b9df67f0f463dacccb65d0d0ed3721a4de2"
   ],
-  "queries_hash": "blake3:b1ad241097c3e9e580600308c371fd438e169d9bf9ca1624ab9a47db8b5fbebe",
+  "queries_hash": "blake3:dcf65bf1252c470ac5885a995a273dd62cb7ee67d5cad8282249868154c90dfc",
   "query_kinds": [
+    "folds.scm",
     "highlights.scm",
+    "injections.scm",
     "tags.scm"
   ],
   "tags_status": "tags",
