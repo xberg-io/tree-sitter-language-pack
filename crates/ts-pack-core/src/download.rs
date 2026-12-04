@@ -61,7 +61,7 @@ fn validate_sha256_hex(sha256: &str) -> Result<(), Error> {
     if sha256.len() == SHA256_HEX_LEN && sha256.bytes().all(|b| b.is_ascii_hexdigit()) {
         return Ok(());
     }
-    Err(Error::Download(format!(
+    Err(Error::download(format!(
         "Manifest sha256 '{sha256}' is not a well-formed {SHA256_HEX_LEN}-character hex digest"
     )))
 }
@@ -83,7 +83,7 @@ fn is_valid_version_char(c: char) -> bool {
 /// so this must fail closed rather than trust the input. See #101 M2. ~keep
 fn validate_version(version: &str) -> Result<(), Error> {
     if version.is_empty() || version.contains("..") || !version.chars().all(is_valid_version_char) {
-        return Err(Error::Download(format!(
+        return Err(Error::download(format!(
             "Invalid version '{version}': must be a non-empty string of ASCII alphanumerics, \
              '.', '-', or '+' only, and must not contain '..'"
         )));
@@ -249,7 +249,7 @@ impl DownloadManager {
     /// Derived from the on-disk cache filenames, one canonical name per file, plus
     /// every alias that resolves to it (via [`crate::registry::aliases_for`]) — so
     /// this list agrees with the user-facing
-    /// [`LanguageRegistry::available_languages`](crate::LanguageRegistry::available_languages)
+    /// [`Pack::available_languages`](crate::Pack::available_languages)
     /// about which names are "available"; both report `"shell"` once `bash` is
     /// cached, for example. A previous version reported canonical names only,
     /// which could never agree with `available_languages()`. See #107.
@@ -369,7 +369,7 @@ impl DownloadManager {
 
         for name in &missing {
             if !manifest.languages.contains_key(*name) {
-                return Err(Error::Download(format!(
+                return Err(Error::download(format!(
                     "Language '{}' is not in the download manifest, which lists {} language(s). \
                      Call `manifest_languages()` to enumerate the names that exist.",
                     name,
@@ -380,7 +380,7 @@ impl DownloadManager {
 
         let platform_key = Self::platform_key();
         let bundle = manifest.platforms.get(&platform_key).ok_or_else(|| {
-            Error::Download(format!(
+            Error::download(format!(
                 "No pre-built parsers available for platform '{}'. Available: {:?}",
                 platform_key,
                 manifest.platforms.keys().collect::<Vec<_>>()
@@ -475,7 +475,7 @@ impl DownloadManager {
             return Ok(None);
         }
         let data = fs::read_to_string(&manifest_path).map_err(|e| {
-            Error::Download(format!(
+            Error::download(format!(
                 "Failed to read cached manifest {}: {e}",
                 manifest_path.display()
             ))
@@ -565,7 +565,7 @@ impl DownloadManager {
             .groups
             .get(group)
             .ok_or_else(|| {
-                Error::Download(format!(
+                Error::download(format!(
                     "Group '{}' not found. Available: {:?}",
                     group,
                     manifest.groups.keys().collect::<Vec<_>>()
@@ -591,7 +591,7 @@ impl DownloadManager {
     fn version_cache_dir(&self) -> Result<&Path, Error> {
         self.cache_dir
             .parent()
-            .ok_or_else(|| Error::Download("Cache directory has no parent".to_string()))
+            .ok_or_else(|| Error::download("Cache directory has no parent"))
     }
 
     /// Load a verified platform bundle from cache, or download and cache it.
@@ -624,14 +624,14 @@ impl DownloadManager {
         }
 
         let data = fs::read(cache_path)
-            .map_err(|e| Error::Download(format!("Failed to read cached bundle {}: {e}", cache_path.display())))?;
+            .map_err(|e| Error::download(format!("Failed to read cached bundle {}: {e}", cache_path.display())))?;
         let actual_hash = sha256_hex(&data);
         if actual_hash == expected_sha256 {
             return Ok(Some(data));
         }
 
         fs::remove_file(cache_path).map_err(|e| {
-            Error::Download(format!(
+            Error::download(format!(
                 "Failed to remove corrupt cached bundle {}: {e}",
                 cache_path.display()
             ))
@@ -650,7 +650,7 @@ impl DownloadManager {
     /// #101 L1. ~keep
     fn download_bundle(&self, url: &str, expected_size: u64) -> Result<Vec<u8>, Error> {
         if let Some(path) = url.strip_prefix("file://") {
-            return fs::read(path).map_err(|e| Error::Download(format!("Failed to read bundle from {url}: {e}")));
+            return fs::read(path).map_err(|e| Error::download(format!("Failed to read bundle from {url}: {e}")));
         }
 
         tracing::info!(url, expected_size, "downloading parser bundle");
@@ -669,7 +669,7 @@ impl DownloadManager {
             .map_err(|e| self.map_body_error("Failed to read download body", e))?;
 
         if data.len() as u64 > cap {
-            return Err(Error::Download(format!(
+            return Err(Error::download(format!(
                 "Downloaded bundle from {url} exceeds the expected size of {cap} bytes; aborting"
             )));
         }
@@ -692,7 +692,7 @@ impl DownloadManager {
         ensure_secure_cache_dir(&self.cache_dir)?;
 
         let decoder = zstd::Decoder::new(archive_data)
-            .map_err(|e| Error::Download(format!("Failed to decompress archive: {}", e)))?;
+            .map_err(|e| Error::download(format!("Failed to decompress archive: {}", e)))?;
         let mut archive = tar::Archive::new(decoder);
 
         let mut expected_files: HashMap<String, &str> = HashMap::with_capacity(names.len());
@@ -700,7 +700,7 @@ impl DownloadManager {
             let path = self.lib_path(name);
             let filename = path
                 .file_name()
-                .ok_or_else(|| Error::Download(format!("lib_path for '{name}' has no filename")))?
+                .ok_or_else(|| Error::download(format!("lib_path for '{name}' has no filename")))?
                 .to_string_lossy()
                 .to_string();
             expected_files.insert(filename, name);
@@ -709,12 +709,12 @@ impl DownloadManager {
 
         for entry in archive
             .entries()
-            .map_err(|e| Error::Download(format!("Failed to read archive entries: {}", e)))?
+            .map_err(|e| Error::download(format!("Failed to read archive entries: {}", e)))?
         {
-            let mut entry = entry.map_err(|e| Error::Download(format!("Failed to read archive entry: {}", e)))?;
+            let mut entry = entry.map_err(|e| Error::download(format!("Failed to read archive entry: {}", e)))?;
             let path = entry
                 .path()
-                .map_err(|e| Error::Download(format!("Failed to read entry path: {}", e)))?;
+                .map_err(|e| Error::download(format!("Failed to read entry path: {}", e)))?;
 
             let filename = path
                 .file_name()
@@ -726,7 +726,7 @@ impl DownloadManager {
                 // ~keep Atomic copy makes concurrent readers see the complete library or nothing;
                 // ~keep the sidecar it writes is what the loader checks before `dlopen`.
                 atomic_copy_from_reader_with_digest(&dest, &mut entry)
-                    .map_err(|e| Error::Download(format!("Failed to extract {}: {}", filename, e)))?;
+                    .map_err(|e| Error::download(format!("Failed to extract {}: {}", filename, e)))?;
                 extracted_files.insert(filename);
             }
         }
@@ -751,7 +751,7 @@ impl DownloadManager {
         missing_languages.sort_unstable();
 
         if !missing_languages.is_empty() {
-            return Err(Error::Download(format!(
+            return Err(Error::download(format!(
                 "Downloaded archive did not contain parser libraries for: {}",
                 missing_languages.join(", ")
             )));
@@ -804,7 +804,7 @@ impl DownloadManager {
                 .ok_or_else(|| Error::LockPoisoned("manifest was not loaded after fetch".to_string()))?;
             let platform_key = Self::platform_key();
             let bundle = manifest.platforms.get(&platform_key).ok_or_else(|| {
-                Error::Download(format!(
+                Error::download(format!(
                     "No pre-built parsers available for platform '{}'. Available: {:?}",
                     platform_key,
                     manifest.platforms.keys().collect::<Vec<_>>()
@@ -841,17 +841,17 @@ impl DownloadManager {
         };
 
         let decoder = zstd::Decoder::new(archive_data)
-            .map_err(|e| Error::Download(format!("Failed to decompress archive: {}", e)))?;
+            .map_err(|e| Error::download(format!("Failed to decompress archive: {}", e)))?;
         let mut archive = tar::Archive::new(decoder);
 
         for entry in archive
             .entries()
-            .map_err(|e| Error::Download(format!("Failed to read archive entries: {}", e)))?
+            .map_err(|e| Error::download(format!("Failed to read archive entries: {}", e)))?
         {
-            let mut entry = entry.map_err(|e| Error::Download(format!("Failed to read archive entry: {}", e)))?;
+            let mut entry = entry.map_err(|e| Error::download(format!("Failed to read archive entry: {}", e)))?;
             let path = entry
                 .path()
-                .map_err(|e| Error::Download(format!("Failed to read entry path: {}", e)))?;
+                .map_err(|e| Error::download(format!("Failed to read entry path: {}", e)))?;
 
             let filename = path
                 .file_name()
@@ -868,14 +868,14 @@ impl DownloadManager {
                 if !(dest.exists() && sidecar_path(&dest).exists()) {
                     // ~keep Atomic copy makes concurrent readers see the complete library or nothing.
                     atomic_copy_from_reader_with_digest(&dest, &mut entry)
-                        .map_err(|e| Error::Download(format!("Failed to extract {}: {}", filename, e)))?;
+                        .map_err(|e| Error::download(format!("Failed to extract {}: {}", filename, e)))?;
                 }
             }
         }
 
         let count = fs::read_dir(&self.cache_dir)
             .map_err(|e| {
-                Error::Download(format!(
+                Error::download(format!(
                     "Extraction succeeded but failed to count cached libraries in {}: {e}",
                     self.cache_dir.display()
                 ))

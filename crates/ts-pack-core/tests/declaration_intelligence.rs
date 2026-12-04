@@ -1,10 +1,11 @@
 //! Regression coverage for declarations whose grammar shape differs from its name.
 #![allow(clippy::unwrap_used, clippy::expect_used)]
 
-use tree_sitter_language_pack::{ProcessConfig, ProcessResult, StructureKind, SymbolKind, process};
+use tree_sitter_language_pack::{Pack, ProcessConfig, ProcessResult, StructureKind, SymbolKind};
 
 fn extract(source: &str, language: &str) -> ProcessResult {
-    let result = process(source, &ProcessConfig::new(language).all())
+    let result = Pack::new()
+        .process(source, &ProcessConfig::new(language).all())
         .expect("real grammar required; build with TSLP_LANGUAGES=swift,typescript,tsx,javascript");
     assert_eq!(result.metrics.error_count, 0, "fixture must parse without recovery");
     result

@@ -13,7 +13,7 @@
 // ~keep allow, so the skip notice below needs its own opt-in to the workspace print_stderr deny.
 #![allow(clippy::print_stdout, clippy::print_stderr, clippy::dbg_macro)]
 
-use tree_sitter_language_pack::{LanguageRegistry, QueryKind, get_query};
+use tree_sitter_language_pack::{Pack, QueryKind, get_query};
 
 /// Languages with a hand-written `query-overlays/{lang}/tags.scm` that overrides the
 /// vendored file (see `crates/ts-pack-core/build_support/codegen.rs::effective_query_path`),
@@ -121,8 +121,8 @@ fn compile_all_kinds_for(language: &str, failures: &mut Vec<QueryFailure>, repai
 
 #[test]
 fn should_compile_every_bundled_query_for_every_language_built_into_this_binary() {
-    let registry = LanguageRegistry::new();
-    let languages = registry.available_languages();
+    let pack = Pack::new();
+    let languages = pack.available_languages();
 
     // ~keep The single most important assertion here: a build with zero grammars linked
     // ~keep (no TSLP_LANGUAGES, no download cache) makes every loop below a no-op, and a
@@ -171,14 +171,14 @@ fn should_compile_every_bundled_query_for_every_language_built_into_this_binary(
 
 #[test]
 fn should_compile_the_hand_written_tags_overlay_for_every_overlay_language_built_into_this_binary() {
-    let registry = LanguageRegistry::new();
+    let pack = Pack::new();
 
     let overlay_languages = overlay_tags_languages();
     let mut present_overlay_languages: Vec<&str> = Vec::new();
     let mut failures: Vec<QueryFailure> = Vec::new();
 
     for language in overlay_languages.iter().map(String::as_str) {
-        if registry.get_language(language).is_err() {
+        if pack.language(language).is_err() {
             // ~keep Not built in this run; matches the skip-per-entry convention used by
             // ~keep intel::tests::has_grammar for partial `TSLP_LANGUAGES` builds.
             continue;
@@ -223,7 +223,7 @@ fn should_compile_the_hand_written_tags_overlay_for_every_overlay_language_built
 fn should_capture_abl_directive_keywords_without_their_names_values_or_bodies() {
     use tree_sitter::{Parser, QueryCursor, StreamingIterator};
 
-    let Ok(language) = LanguageRegistry::new().get_language("abl") else {
+    let Ok(language) = Pack::new().language("abl") else {
         eprintln!("SKIPPED ABL directive captures: build with TSLP_LANGUAGES=abl");
         return;
     };

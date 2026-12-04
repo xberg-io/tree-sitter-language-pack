@@ -7,7 +7,7 @@ description: "Custom extraction queries are not part of the public API — use p
 
 Custom query execution helpers are not exported by the Rust crate or the generated language bindings.
 
-Use [`process()`](/guides/intelligence/) for supported code intelligence fields such as structure, imports, exports, comments, docstrings, symbols, diagnostics, metrics, and chunks. The implementation extracts these fields with manual AST traversal in the Rust core.
+Use [`pack.process()`](/guides/intelligence/) for supported code intelligence fields such as structure, imports, exports, comments, docstrings, symbols, diagnostics, metrics, and chunks. The implementation extracts these fields with manual AST traversal in the Rust core.
 
 Bundled query helper functions return query source strings only; they do not execute queries:
 
@@ -21,12 +21,12 @@ Bundled query helper functions return query source strings only; they do not exe
 | `get_folds_query(language)` | `folds.scm` source, when bundled |
 
 In Rust, `get_query(language, QueryKind::Tags)` (and the other `QueryKind`s) returns the query
-compiled and cached. `process()` does not run the tags query: its `symbols` and `structure`
+compiled and cached. `pack.process()` does not run the tags query: its `symbols` and `structure`
 fields come from the AST traversal above. [Tags coverage](/tags-coverage/) lists which languages
 bundle a `tags.scm` and why the others do not; for template languages (vue, astro, erb, ...) run
 the tags query of the injected language over each injected range.
 
-If you need custom extraction, call [`get_parser()`](/guides/parsing/), parse the source with `Parser.parse(&str)` or `Parser.parse_bytes(&[u8])`, then walk the tree manually or run tree-sitter query APIs in your host language.
+If you need custom extraction, call [`pack.parser()`](/guides/parsing/), parse the source with `Parser.parse(&str)` or `Parser.parse_bytes(&[u8])`, then walk the tree manually or run tree-sitter query APIs in your host language.
 
 ### Next steps
 

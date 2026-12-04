@@ -11,7 +11,12 @@
     "source_code": "def broken(\n    return\nclass",
     "config": {
       "language": "python",
-      "diagnostics": true
+      "features": [
+        "structure",
+        "imports",
+        "exports",
+        "diagnostics"
+      ]
     }
   },
   "assertions": [

@@ -9,5 +9,5 @@ echo "fn main() {}" | ts-pack parse - --language rust --format json
 ts-pack process src/app.py --language python --all
 
 # Structure + imports only
-ts-pack process src/app.py --structure --imports
+ts-pack process src/app.py --features structure,imports
 ```

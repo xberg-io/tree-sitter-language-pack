@@ -956,7 +956,7 @@ return untrustedLibrary(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function( String field0)?  languageNotFound,TResult Function( String field0)?  dynamicLoad,TResult Function( String field0)?  nullLanguagePointer,TResult Function( String field0)?  parserSetup,TResult Function( String field0)?  lockPoisoned,TResult Function( String field0)?  config,TResult Function()?  parseFailed,TResult Function( BigInt timeoutMs)?  parseTimeout,TResult Function( String field0)?  queryError,TResult Function( String field0)?  invalidRange,TResult Function( String field0)?  download,TResult Function( String file,  String expected,  String actual)?  checksumMismatch,TResult Function( String field0)?  cacheLock,TResult Function( double deadlineSecs)?  acquisitionTimeout,TResult Function( String field0)?  cacheMiss,TResult Function( String platform,  String manifest,  String embedded)?  untrustedBundle,TResult Function( String file,  String reason)?  untrustedLibrary,required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function( String field0)?  languageNotFound,TResult Function( String field0)?  dynamicLoad,TResult Function( String field0)?  nullLanguagePointer,TResult Function( String field0)?  parserSetup,TResult Function( String field0)?  lockPoisoned,TResult Function( String field0)?  config,TResult Function()?  parseFailed,TResult Function( BigInt timeoutMs)?  parseTimeout,TResult Function( String field0)?  queryError,TResult Function( String field0)?  invalidRange,TResult Function( String message,  String? url)?  download,TResult Function( String path,  String expected,  String actual)?  checksumMismatch,TResult Function( String field0)?  cacheLock,TResult Function( double deadlineSecs,  String phase)?  acquisitionTimeout,TResult Function( String field0)?  cacheMiss,TResult Function( String path,  String reason,  String? expected,  String? actual)?  untrustedBundle,TResult Function( String path,  String reason)?  untrustedLibrary,required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case Error_LanguageNotFound() when languageNotFound != null:
 return languageNotFound(_that.field0);case Error_DynamicLoad() when dynamicLoad != null:
@@ -969,13 +969,13 @@ return parseFailed();case Error_ParseTimeout() when parseTimeout != null:
 return parseTimeout(_that.timeoutMs);case Error_QueryError() when queryError != null:
 return queryError(_that.field0);case Error_InvalidRange() when invalidRange != null:
 return invalidRange(_that.field0);case Error_Download() when download != null:
-return download(_that.field0);case Error_ChecksumMismatch() when checksumMismatch != null:
-return checksumMismatch(_that.file,_that.expected,_that.actual);case Error_CacheLock() when cacheLock != null:
+return download(_that.message,_that.url);case Error_ChecksumMismatch() when checksumMismatch != null:
+return checksumMismatch(_that.path,_that.expected,_that.actual);case Error_CacheLock() when cacheLock != null:
 return cacheLock(_that.field0);case Error_AcquisitionTimeout() when acquisitionTimeout != null:
-return acquisitionTimeout(_that.deadlineSecs);case Error_CacheMiss() when cacheMiss != null:
+return acquisitionTimeout(_that.deadlineSecs,_that.phase);case Error_CacheMiss() when cacheMiss != null:
 return cacheMiss(_that.field0);case Error_UntrustedBundle() when untrustedBundle != null:
-return untrustedBundle(_that.platform,_that.manifest,_that.embedded);case Error_UntrustedLibrary() when untrustedLibrary != null:
-return untrustedLibrary(_that.file,_that.reason);case _:
+return untrustedBundle(_that.path,_that.reason,_that.expected,_that.actual);case Error_UntrustedLibrary() when untrustedLibrary != null:
+return untrustedLibrary(_that.path,_that.reason);case _:
   return orElse();
 
 }
@@ -993,7 +993,7 @@ return untrustedLibrary(_that.file,_that.reason);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function( String field0)  languageNotFound,required TResult Function( String field0)  dynamicLoad,required TResult Function( String field0)  nullLanguagePointer,required TResult Function( String field0)  parserSetup,required TResult Function( String field0)  lockPoisoned,required TResult Function( String field0)  config,required TResult Function()  parseFailed,required TResult Function( BigInt timeoutMs)  parseTimeout,required TResult Function( String field0)  queryError,required TResult Function( String field0)  invalidRange,required TResult Function( String field0)  download,required TResult Function( String file,  String expected,  String actual)  checksumMismatch,required TResult Function( String field0)  cacheLock,required TResult Function( double deadlineSecs)  acquisitionTimeout,required TResult Function( String field0)  cacheMiss,required TResult Function( String platform,  String manifest,  String embedded)  untrustedBundle,required TResult Function( String file,  String reason)  untrustedLibrary,}) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function( String field0)  languageNotFound,required TResult Function( String field0)  dynamicLoad,required TResult Function( String field0)  nullLanguagePointer,required TResult Function( String field0)  parserSetup,required TResult Function( String field0)  lockPoisoned,required TResult Function( String field0)  config,required TResult Function()  parseFailed,required TResult Function( BigInt timeoutMs)  parseTimeout,required TResult Function( String field0)  queryError,required TResult Function( String field0)  invalidRange,required TResult Function( String message,  String? url)  download,required TResult Function( String path,  String expected,  String actual)  checksumMismatch,required TResult Function( String field0)  cacheLock,required TResult Function( double deadlineSecs,  String phase)  acquisitionTimeout,required TResult Function( String field0)  cacheMiss,required TResult Function( String path,  String reason,  String? expected,  String? actual)  untrustedBundle,required TResult Function( String path,  String reason)  untrustedLibrary,}) {final _that = this;
 switch (_that) {
 case Error_LanguageNotFound():
 return languageNotFound(_that.field0);case Error_DynamicLoad():
@@ -1006,13 +1006,13 @@ return parseFailed();case Error_ParseTimeout():
 return parseTimeout(_that.timeoutMs);case Error_QueryError():
 return queryError(_that.field0);case Error_InvalidRange():
 return invalidRange(_that.field0);case Error_Download():
-return download(_that.field0);case Error_ChecksumMismatch():
-return checksumMismatch(_that.file,_that.expected,_that.actual);case Error_CacheLock():
+return download(_that.message,_that.url);case Error_ChecksumMismatch():
+return checksumMismatch(_that.path,_that.expected,_that.actual);case Error_CacheLock():
 return cacheLock(_that.field0);case Error_AcquisitionTimeout():
-return acquisitionTimeout(_that.deadlineSecs);case Error_CacheMiss():
+return acquisitionTimeout(_that.deadlineSecs,_that.phase);case Error_CacheMiss():
 return cacheMiss(_that.field0);case Error_UntrustedBundle():
-return untrustedBundle(_that.platform,_that.manifest,_that.embedded);case Error_UntrustedLibrary():
-return untrustedLibrary(_that.file,_that.reason);}
+return untrustedBundle(_that.path,_that.reason,_that.expected,_that.actual);case Error_UntrustedLibrary():
+return untrustedLibrary(_that.path,_that.reason);}
 }
 /// A variant of `when` that fallback to returning `null`
 ///
@@ -1026,7 +1026,7 @@ return untrustedLibrary(_that.file,_that.reason);}
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function( String field0)?  languageNotFound,TResult? Function( String field0)?  dynamicLoad,TResult? Function( String field0)?  nullLanguagePointer,TResult? Function( String field0)?  parserSetup,TResult? Function( String field0)?  lockPoisoned,TResult? Function( String field0)?  config,TResult? Function()?  parseFailed,TResult? Function( BigInt timeoutMs)?  parseTimeout,TResult? Function( String field0)?  queryError,TResult? Function( String field0)?  invalidRange,TResult? Function( String field0)?  download,TResult? Function( String file,  String expected,  String actual)?  checksumMismatch,TResult? Function( String field0)?  cacheLock,TResult? Function( double deadlineSecs)?  acquisitionTimeout,TResult? Function( String field0)?  cacheMiss,TResult? Function( String platform,  String manifest,  String embedded)?  untrustedBundle,TResult? Function( String file,  String reason)?  untrustedLibrary,}) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function( String field0)?  languageNotFound,TResult? Function( String field0)?  dynamicLoad,TResult? Function( String field0)?  nullLanguagePointer,TResult? Function( String field0)?  parserSetup,TResult? Function( String field0)?  lockPoisoned,TResult? Function( String field0)?  config,TResult? Function()?  parseFailed,TResult? Function( BigInt timeoutMs)?  parseTimeout,TResult? Function( String field0)?  queryError,TResult? Function( String field0)?  invalidRange,TResult? Function( String message,  String? url)?  download,TResult? Function( String path,  String expected,  String actual)?  checksumMismatch,TResult? Function( String field0)?  cacheLock,TResult? Function( double deadlineSecs,  String phase)?  acquisitionTimeout,TResult? Function( String field0)?  cacheMiss,TResult? Function( String path,  String reason,  String? expected,  String? actual)?  untrustedBundle,TResult? Function( String path,  String reason)?  untrustedLibrary,}) {final _that = this;
 switch (_that) {
 case Error_LanguageNotFound() when languageNotFound != null:
 return languageNotFound(_that.field0);case Error_DynamicLoad() when dynamicLoad != null:
@@ -1039,13 +1039,13 @@ return parseFailed();case Error_ParseTimeout() when parseTimeout != null:
 return parseTimeout(_that.timeoutMs);case Error_QueryError() when queryError != null:
 return queryError(_that.field0);case Error_InvalidRange() when invalidRange != null:
 return invalidRange(_that.field0);case Error_Download() when download != null:
-return download(_that.field0);case Error_ChecksumMismatch() when checksumMismatch != null:
-return checksumMismatch(_that.file,_that.expected,_that.actual);case Error_CacheLock() when cacheLock != null:
+return download(_that.message,_that.url);case Error_ChecksumMismatch() when checksumMismatch != null:
+return checksumMismatch(_that.path,_that.expected,_that.actual);case Error_CacheLock() when cacheLock != null:
 return cacheLock(_that.field0);case Error_AcquisitionTimeout() when acquisitionTimeout != null:
-return acquisitionTimeout(_that.deadlineSecs);case Error_CacheMiss() when cacheMiss != null:
+return acquisitionTimeout(_that.deadlineSecs,_that.phase);case Error_CacheMiss() when cacheMiss != null:
 return cacheMiss(_that.field0);case Error_UntrustedBundle() when untrustedBundle != null:
-return untrustedBundle(_that.platform,_that.manifest,_that.embedded);case Error_UntrustedLibrary() when untrustedLibrary != null:
-return untrustedLibrary(_that.file,_that.reason);case _:
+return untrustedBundle(_that.path,_that.reason,_that.expected,_that.actual);case Error_UntrustedLibrary() when untrustedLibrary != null:
+return untrustedLibrary(_that.path,_that.reason);case _:
   return null;
 
 }
@@ -1701,10 +1701,11 @@ as String,
 
 
 class Error_Download extends Error {
-  const Error_Download({required this.field0}): super._();
+  const Error_Download({required this.message, this.url}): super._();
 
 
- final  String field0;
+ final  String message;
+ final  String? url;
 
 /// Create a copy of Error
 /// with the given fields replaced by the non-null parameter values.
@@ -1716,18 +1717,18 @@ $Error_DownloadCopyWith<Error_Download> get copyWith => _$Error_DownloadCopyWith
 
 @override
 bool operator ==(Object other) {
-    return identical(this, other) || (other.runtimeType == runtimeType&&other is Error_Download&&(identical(other.field0, field0) || other.field0 == field0));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is Error_Download&&(identical(other.message, message) || other.message == message)&&(identical(other.url, url) || other.url == url));
 }
 
 
 @override
 int get hashCode {
-    return Object.hash(runtimeType,field0);
+    return Object.hash(runtimeType,message,url);
 }
 
 @override
 String toString() {
-  return "Download error: " + field0.toString() + "";
+  return "Download error: " + message.toString() + "";
 }
 
 
@@ -1738,7 +1739,7 @@ abstract mixin class $Error_DownloadCopyWith<$Res> implements $ErrorCopyWith<$Re
   factory $Error_DownloadCopyWith(Error_Download value, $Res Function(Error_Download) _then) = _$Error_DownloadCopyWithImpl;
 @useResult
 $Res call({
- String field0
+ String message, String? url
 });
 
 
@@ -1755,10 +1756,11 @@ class _$Error_DownloadCopyWithImpl<$Res>
 
 /// Create a copy of Error
 /// with the given fields replaced by the non-null parameter values.
-@pragma('vm:prefer-inline') $Res call({Object? field0 = null,}) {
+@pragma('vm:prefer-inline') $Res call({Object? message = null,Object? url = freezed,}) {
   return _then(Error_Download(
-field0: null == field0 ? _self.field0 : field0 // ignore: cast_nullable_to_non_nullable
-as String,
+message: null == message ? _self.message : message // ignore: cast_nullable_to_non_nullable
+as String,url: freezed == url ? _self.url : url // ignore: cast_nullable_to_non_nullable
+as String?,
   ));
 }
 
@@ -1769,10 +1771,10 @@ as String,
 
 
 class Error_ChecksumMismatch extends Error {
-  const Error_ChecksumMismatch({required this.file, required this.expected, required this.actual}): super._();
+  const Error_ChecksumMismatch({required this.path, required this.expected, required this.actual}): super._();
 
 
- final  String file;
+ final  String path;
  final  String expected;
  final  String actual;
 
@@ -1786,18 +1788,18 @@ $Error_ChecksumMismatchCopyWith<Error_ChecksumMismatch> get copyWith => _$Error_
 
 @override
 bool operator ==(Object other) {
-    return identical(this, other) || (other.runtimeType == runtimeType&&other is Error_ChecksumMismatch&&(identical(other.file, file) || other.file == file)&&(identical(other.expected, expected) || other.expected == expected)&&(identical(other.actual, actual) || other.actual == actual));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is Error_ChecksumMismatch&&(identical(other.path, path) || other.path == path)&&(identical(other.expected, expected) || other.expected == expected)&&(identical(other.actual, actual) || other.actual == actual));
 }
 
 
 @override
 int get hashCode {
-    return Object.hash(runtimeType,file,expected,actual);
+    return Object.hash(runtimeType,path,expected,actual);
 }
 
 @override
 String toString() {
-  return "Checksum mismatch for '" + file.toString() + "': expected " + expected.toString() + ", got " + actual.toString() + "";
+    return 'Error.checksumMismatch(path: $path, expected: $expected, actual: $actual)';
 }
 
 
@@ -1808,7 +1810,7 @@ abstract mixin class $Error_ChecksumMismatchCopyWith<$Res> implements $ErrorCopy
   factory $Error_ChecksumMismatchCopyWith(Error_ChecksumMismatch value, $Res Function(Error_ChecksumMismatch) _then) = _$Error_ChecksumMismatchCopyWithImpl;
 @useResult
 $Res call({
- String file, String expected, String actual
+ String path, String expected, String actual
 });
 
 
@@ -1825,9 +1827,9 @@ class _$Error_ChecksumMismatchCopyWithImpl<$Res>
 
 /// Create a copy of Error
 /// with the given fields replaced by the non-null parameter values.
-@pragma('vm:prefer-inline') $Res call({Object? file = null,Object? expected = null,Object? actual = null,}) {
+@pragma('vm:prefer-inline') $Res call({Object? path = null,Object? expected = null,Object? actual = null,}) {
   return _then(Error_ChecksumMismatch(
-file: null == file ? _self.file : file // ignore: cast_nullable_to_non_nullable
+path: null == path ? _self.path : path // ignore: cast_nullable_to_non_nullable
 as String,expected: null == expected ? _self.expected : expected // ignore: cast_nullable_to_non_nullable
 as String,actual: null == actual ? _self.actual : actual // ignore: cast_nullable_to_non_nullable
 as String,
@@ -1909,10 +1911,11 @@ as String,
 
 
 class Error_AcquisitionTimeout extends Error {
-  const Error_AcquisitionTimeout({required this.deadlineSecs}): super._();
+  const Error_AcquisitionTimeout({required this.deadlineSecs, required this.phase}): super._();
 
 
  final  double deadlineSecs;
+ final  String phase;
 
 /// Create a copy of Error
 /// with the given fields replaced by the non-null parameter values.
@@ -1924,18 +1927,18 @@ $Error_AcquisitionTimeoutCopyWith<Error_AcquisitionTimeout> get copyWith => _$Er
 
 @override
 bool operator ==(Object other) {
-    return identical(this, other) || (other.runtimeType == runtimeType&&other is Error_AcquisitionTimeout&&(identical(other.deadlineSecs, deadlineSecs) || other.deadlineSecs == deadlineSecs));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is Error_AcquisitionTimeout&&(identical(other.deadlineSecs, deadlineSecs) || other.deadlineSecs == deadlineSecs)&&(identical(other.phase, phase) || other.phase == phase));
 }
 
 
 @override
 int get hashCode {
-    return Object.hash(runtimeType,deadlineSecs);
+    return Object.hash(runtimeType,deadlineSecs,phase);
 }
 
 @override
 String toString() {
-  return "Language acquisition exceeded its configured deadline";
+    return 'Error.acquisitionTimeout(deadlineSecs: $deadlineSecs, phase: $phase)';
 }
 
 
@@ -1946,7 +1949,7 @@ abstract mixin class $Error_AcquisitionTimeoutCopyWith<$Res> implements $ErrorCo
   factory $Error_AcquisitionTimeoutCopyWith(Error_AcquisitionTimeout value, $Res Function(Error_AcquisitionTimeout) _then) = _$Error_AcquisitionTimeoutCopyWithImpl;
 @useResult
 $Res call({
- double deadlineSecs
+ double deadlineSecs, String phase
 });
 
 
@@ -1963,10 +1966,11 @@ class _$Error_AcquisitionTimeoutCopyWithImpl<$Res>
 
 /// Create a copy of Error
 /// with the given fields replaced by the non-null parameter values.
-@pragma('vm:prefer-inline') $Res call({Object? deadlineSecs = null,}) {
+@pragma('vm:prefer-inline') $Res call({Object? deadlineSecs = null,Object? phase = null,}) {
   return _then(Error_AcquisitionTimeout(
 deadlineSecs: null == deadlineSecs ? _self.deadlineSecs : deadlineSecs // ignore: cast_nullable_to_non_nullable
-as double,
+as double,phase: null == phase ? _self.phase : phase // ignore: cast_nullable_to_non_nullable
+as String,
   ));
 }
 
@@ -2045,12 +2049,13 @@ as String,
 
 
 class Error_UntrustedBundle extends Error {
-  const Error_UntrustedBundle({required this.platform, required this.manifest, required this.embedded}): super._();
+  const Error_UntrustedBundle({required this.path, required this.reason, this.expected, this.actual}): super._();
 
 
- final  String platform;
- final  String manifest;
- final  String embedded;
+ final  String path;
+ final  String reason;
+ final  String? expected;
+ final  String? actual;
 
 /// Create a copy of Error
 /// with the given fields replaced by the non-null parameter values.
@@ -2062,18 +2067,18 @@ $Error_UntrustedBundleCopyWith<Error_UntrustedBundle> get copyWith => _$Error_Un
 
 @override
 bool operator ==(Object other) {
-    return identical(this, other) || (other.runtimeType == runtimeType&&other is Error_UntrustedBundle&&(identical(other.platform, platform) || other.platform == platform)&&(identical(other.manifest, manifest) || other.manifest == manifest)&&(identical(other.embedded, embedded) || other.embedded == embedded));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is Error_UntrustedBundle&&(identical(other.path, path) || other.path == path)&&(identical(other.reason, reason) || other.reason == reason)&&(identical(other.expected, expected) || other.expected == expected)&&(identical(other.actual, actual) || other.actual == actual));
 }
 
 
 @override
 int get hashCode {
-    return Object.hash(runtimeType,platform,manifest,embedded);
+    return Object.hash(runtimeType,path,reason,expected,actual);
 }
 
 @override
 String toString() {
-  return "Parser bundle for platform '" + platform.toString() + "' does not match the hash embedded in this build: the manifest declares " + manifest.toString() + ", this crate embeds " + embedded.toString() + "";
+    return 'Error.untrustedBundle(path: $path, reason: $reason, expected: $expected, actual: $actual)';
 }
 
 
@@ -2084,7 +2089,7 @@ abstract mixin class $Error_UntrustedBundleCopyWith<$Res> implements $ErrorCopyW
   factory $Error_UntrustedBundleCopyWith(Error_UntrustedBundle value, $Res Function(Error_UntrustedBundle) _then) = _$Error_UntrustedBundleCopyWithImpl;
 @useResult
 $Res call({
- String platform, String manifest, String embedded
+ String path, String reason, String? expected, String? actual
 });
 
 
@@ -2101,12 +2106,13 @@ class _$Error_UntrustedBundleCopyWithImpl<$Res>
 
 /// Create a copy of Error
 /// with the given fields replaced by the non-null parameter values.
-@pragma('vm:prefer-inline') $Res call({Object? platform = null,Object? manifest = null,Object? embedded = null,}) {
+@pragma('vm:prefer-inline') $Res call({Object? path = null,Object? reason = null,Object? expected = freezed,Object? actual = freezed,}) {
   return _then(Error_UntrustedBundle(
-platform: null == platform ? _self.platform : platform // ignore: cast_nullable_to_non_nullable
-as String,manifest: null == manifest ? _self.manifest : manifest // ignore: cast_nullable_to_non_nullable
-as String,embedded: null == embedded ? _self.embedded : embedded // ignore: cast_nullable_to_non_nullable
-as String,
+path: null == path ? _self.path : path // ignore: cast_nullable_to_non_nullable
+as String,reason: null == reason ? _self.reason : reason // ignore: cast_nullable_to_non_nullable
+as String,expected: freezed == expected ? _self.expected : expected // ignore: cast_nullable_to_non_nullable
+as String?,actual: freezed == actual ? _self.actual : actual // ignore: cast_nullable_to_non_nullable
+as String?,
   ));
 }
 
@@ -2117,10 +2123,10 @@ as String,
 
 
 class Error_UntrustedLibrary extends Error {
-  const Error_UntrustedLibrary({required this.file, required this.reason}): super._();
+  const Error_UntrustedLibrary({required this.path, required this.reason}): super._();
 
 
- final  String file;
+ final  String path;
  final  String reason;
 
 /// Create a copy of Error
@@ -2133,18 +2139,18 @@ $Error_UntrustedLibraryCopyWith<Error_UntrustedLibrary> get copyWith => _$Error_
 
 @override
 bool operator ==(Object other) {
-    return identical(this, other) || (other.runtimeType == runtimeType&&other is Error_UntrustedLibrary&&(identical(other.file, file) || other.file == file)&&(identical(other.reason, reason) || other.reason == reason));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is Error_UntrustedLibrary&&(identical(other.path, path) || other.path == path)&&(identical(other.reason, reason) || other.reason == reason));
 }
 
 
 @override
 int get hashCode {
-    return Object.hash(runtimeType,file,reason);
+    return Object.hash(runtimeType,path,reason);
 }
 
 @override
 String toString() {
-  return "Cached parser library '" + file.toString() + "' failed verification: " + reason.toString() + "";
+    return 'Error.untrustedLibrary(path: $path, reason: $reason)';
 }
 
 
@@ -2155,7 +2161,7 @@ abstract mixin class $Error_UntrustedLibraryCopyWith<$Res> implements $ErrorCopy
   factory $Error_UntrustedLibraryCopyWith(Error_UntrustedLibrary value, $Res Function(Error_UntrustedLibrary) _then) = _$Error_UntrustedLibraryCopyWithImpl;
 @useResult
 $Res call({
- String file, String reason
+ String path, String reason
 });
 
 
@@ -2172,9 +2178,9 @@ class _$Error_UntrustedLibraryCopyWithImpl<$Res>
 
 /// Create a copy of Error
 /// with the given fields replaced by the non-null parameter values.
-@pragma('vm:prefer-inline') $Res call({Object? file = null,Object? reason = null,}) {
+@pragma('vm:prefer-inline') $Res call({Object? path = null,Object? reason = null,}) {
   return _then(Error_UntrustedLibrary(
-file: null == file ? _self.file : file // ignore: cast_nullable_to_non_nullable
+path: null == path ? _self.path : path // ignore: cast_nullable_to_non_nullable
 as String,reason: null == reason ? _self.reason : reason // ignore: cast_nullable_to_non_nullable
 as String,
   ));

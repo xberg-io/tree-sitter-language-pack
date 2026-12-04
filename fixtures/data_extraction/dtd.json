@@ -11,7 +11,12 @@
       "source_code": "<!ELEMENT server (host, port)>\n<!ELEMENT host (#PCDATA)>\n",
       "config": {
         "language": "dtd",
-        "data_extraction": true
+        "features": [
+          "structure",
+          "imports",
+          "exports",
+          "data_extraction"
+        ]
       }
     },
     "assertions": [

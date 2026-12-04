@@ -5,8 +5,8 @@ name: tree-sitter-language-pack-chunking-for-llms
 
 <!--
 AI-RULEZ :: GENERATED FILE — DO NOT EDIT
-Content-Hash: blake3:f73428c23ccd047c1e8d74065c6be1dcc21b97f1f3e235ebc2a6779317208188
-Source-Hash: blake3:f122630bf1c1497f50ebde6ecd6ce1c1ec44de6c5006e2a3808dabbdfe99d240
+Content-Hash: blake3:486f7c079b8d09bf90a58cadd7a2ca17bd67ab5e4e26a2b76d71527371807364
+Source-Hash: blake3:6362eef028ecc333abcd41073c90f8ad69be33413b6b3b532cfda970e76d2c58
 Schema-Version: v1
 -->
 
@@ -43,7 +43,7 @@ Chunking composes with the other `process` features, so you can attach
 structure metadata to each request:
 
 ```bash
-ts-pack process src/service.py --structure --chunk-size 3000 \
+ts-pack process src/service.py --features structure --chunk-size 3000 \
   | jq '{chunks: (.chunks | length), functions: (.structure | length)}'
 ```
 
@@ -67,10 +67,10 @@ CLI's `--chunk-size` flag sets. `ProcessConfig` is a frozen dataclass, so
 pass it to the constructor:
 
 ```python
-from tree_sitter_language_pack import process, ProcessConfig
+from tree_sitter_language_pack import Pack, ProcessConfig
 
 config = ProcessConfig("python", chunk_max_size=2500)
-result = process(source_code, config)
+result = Pack.new().process(source_code, config)
 for chunk in result.chunks:          # ProcessResult is an object, not a dict
     send_to_llm(chunk.content)
 ```

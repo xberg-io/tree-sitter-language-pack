@@ -5,7 +5,7 @@ description: "Extract functions, imports, docstrings, and other structured infor
 
 import { Tabs, TabItem } from "@astrojs/starlight/components";
 
-`process()` parses a file and walks the AST to return structured data: the functions and classes defined in it, what it imports, its docstrings, comments, and more. You configure what to extract; the Rust core handles the manual extraction. It does not expose a built-in arbitrary query execution API.
+`pack.process()` parses a file and walks the AST to return structured data: the functions and classes defined in it, what it imports, its docstrings, comments, and more. You configure what to extract; the Rust core handles the manual extraction. It does not expose a built-in arbitrary query execution API.
 
 Here's what a typical result looks like:
 
@@ -13,7 +13,7 @@ Here's what a typical result looks like:
 <TabItem label="Python">
 
 ```python
-from tree_sitter_language_pack import process, ProcessConfig
+from tree_sitter_language_pack import Feature, Pack, ProcessConfig
 
 source = '''
 import os
@@ -34,11 +34,9 @@ class FileCache:
         return read_file(os.path.join(self.root, name))
 '''
 
-result = process(source, ProcessConfig(
+result = Pack.new().process(source, ProcessConfig(
     language="python",
-    structure=True,
-    imports=True,
-    docstrings=True,
+    features=[Feature.STRUCTURE, Feature.IMPORTS, Feature.DOCSTRINGS],
 ))
 
 for item in result.structure:
@@ -68,13 +66,11 @@ Methods are not flattened into the top level — they appear in the owning item'
 <TabItem label="Node.js">
 
 ```typescript
-import { process } from "@xberg-io/tree-sitter-language-pack";
+import { Feature, Pack } from "@xberg-io/tree-sitter-language-pack";
 
-const result = process(source, {
+const result = Pack.new().process(source, {
   language: "typescript",
-  structure: true,
-  imports: true,
-  docstrings: true,
+  features: [Feature.Structure, Feature.Imports, Feature.Docstrings],
 });
 
 result.structure.forEach((item) => {
@@ -87,14 +83,15 @@ result.structure.forEach((item) => {
 <TabItem label="Rust">
 
 ```rust
-use tree_sitter_language_pack::{process, ProcessConfig};
+use tree_sitter_language_pack::{Feature, Pack, ProcessConfig};
 
-let mut config = ProcessConfig::new("rust");
-config.structure = true;
-config.imports = true;
-config.docstrings = true;
+let config = ProcessConfig::new("rust").with_features(vec![
+    Feature::Structure,
+    Feature::Imports,
+    Feature::Docstrings,
+]);
 
-let result = process(source, &config)?;
+let result = Pack::new().process(source, &config)?;
 
 for item in &result.structure {
     println!("{:?} {:?} lines {}-{}",
@@ -107,7 +104,7 @@ for item in &result.structure {
 
 ```bash
 # Extract structure and docstrings
-ts-pack process src/app.py --structure --docstrings
+ts-pack process src/app.py --features structure,docstrings
 
 # All fields, JSON output
 ts-pack process src/app.py --all | jq '.structure'
@@ -118,24 +115,27 @@ ts-pack process src/app.py --all | jq '.structure'
 
 ## ProcessConfig fields
 
-Pass `language` plus any of these fields:
+Pass `language` and a `features` list. `features = None` (the default) means structure, imports,
+and exports; an empty list means no analysis.
 
-| Field            | Default | What it extracts                                                  |
-| ---------------- | ------- | ----------------------------------------------------------------- |
-| `structure`      | `True`  | Functions, classes, methods, interfaces, structs, traits, enums   |
-| `imports`        | `True`  | Import/require statements — source module and imported names      |
-| `exports`        | `True`  | Exported symbols                                                  |
-| `comments`       | `False` | All comments with text and location                               |
-| `docstrings`     | `False` | Docstrings attached to declarations (requires `structure=True`)   |
-| `symbols`        | `False` | Deduplicated list of all identifiers, for search indexing         |
-| `diagnostics`    | `False` | Syntax error nodes from the parse                                 |
-| `data_extraction` | `False` | Hierarchical key-value tree for structured data formats |
-| `chunk_max_size` | `None`  | Maximum chunk size in bytes; see [Chunking for LLMs](/guides/chunking/) |
+| `Feature`         | Default | What it extracts                                                  |
+| ----------------- | ------- | ----------------------------------------------------------------- |
+| `structure`       | Yes     | Functions, classes, methods, interfaces, structs, traits, enums   |
+| `imports`         | Yes     | Import/require statements — source module and imported names      |
+| `exports`         | Yes     | Exported symbols                                                  |
+| `comments`        | No      | All comments with text and location                               |
+| `docstrings`      | No      | Docstrings attached to declarations (needs `structure` for the `doc_comment` field) |
+| `symbols`         | No      | Deduplicated list of all identifiers, for search indexing         |
+| `diagnostics`     | No      | Syntax error nodes from the parse                                 |
+| `data_extraction` | No      | Hierarchical key-value tree for structured data formats           |
+
+`chunk_max_size` is separate from `features` and enables chunking; see
+[Chunking for LLMs](/guides/chunking/).
 
 In Rust, enable everything at once with `ProcessConfig::new("python").all()` (and the inverse,
 `.minimal()`); Ruby exposes the same `all` / `minimal` / `with_chunking` helpers. The public
-Python `ProcessConfig` is a frozen dataclass with no helper methods — set the fields you want
-directly.
+Python `ProcessConfig` is a frozen dataclass with no helper methods — set `features` directly,
+using the `Feature` enum.
 
 ## Result fields
 
@@ -151,7 +151,7 @@ Each item has:
 | `span`        | `Span`               | Source location of the whole declaration                          |
 | `children`    | list                 | Nested items — a class's methods live here                        |
 | `decorators`  | `list[str]`          | Decorator or attribute names applied to the item                  |
-| `doc_comment` | str \| None          | Attached doc comment — only present when `docstrings=True`        |
+| `doc_comment` | str \| None          | Attached doc comment — only present when `Feature.DOCSTRINGS` is enabled |
 | `signature`   | str \| None          | Full signature text                                               |
 | `body_span`   | `Span` \| None       | Span of the body alone, when distinct from the declaration        |
 
@@ -225,7 +225,10 @@ A list of `SymbolInfo` **structs** — not bare strings. Each has `name`, `kind`
 indexing:
 
 ```python
-result = process(source, ProcessConfig(language="python", symbols=True))
+result = Pack.new().process(
+    source,
+    ProcessConfig(language="python", features=[Feature.STRUCTURE, Feature.SYMBOLS]),
+)
 for symbol in result.symbols[:5]:
     print(symbol.kind, symbol.name, symbol.span.start_line)
 ```
@@ -237,7 +240,10 @@ recovers and produces a partial tree. Each `Diagnostic` has `message`, `severity
 (`"Error"`, `"Warning"`, or `"Info"`), and `span`.
 
 ```python
-result = process(source, ProcessConfig(language="python", diagnostics=True))
+result = Pack.new().process(
+    source,
+    ProcessConfig(language="python", features=[Feature.DIAGNOSTICS]),
+)
 for err in result.diagnostics:
     print(f"{err.severity} line {err.span.start_line}, col {err.span.start_column}: {err.message}")
 ```
@@ -258,7 +264,7 @@ File-level statistics, independent of the other fields:
 | `max_depth`     | int  | Maximum nesting depth of the syntax tree |
 
 ```python
-result = process(source, ProcessConfig(language="python"))
+result = Pack.new().process(source, ProcessConfig(language="python"))
 m = result.metrics
 print(f"{m.total_lines} lines total, {m.code_lines} code, {m.comment_lines} comments")
 ```
@@ -269,9 +275,9 @@ When `chunk_max_size` has a value, `result.chunks` contains syntax-aware splits 
 
 ## Data extraction
 
-Set `data_extraction = true` on `ProcessConfig` to extract a hierarchical `DataNode` tree from structured-data languages. Instead of parsing code, this returns a nested key-value structure preserving the original document's hierarchy.
+Add `Feature.DATA_EXTRACTION` to `ProcessConfig.features` to extract a hierarchical `DataNode` tree from structured-data languages. Instead of parsing code, this returns a nested key-value structure preserving the original document's hierarchy.
 
-This is available through the `process()` API and generated bindings. The `ts-pack process` CLI does not expose a `data_extraction` flag.
+This is available through `pack.process()` in every binding, and through `ts-pack process --features data_extraction` on the CLI.
 
 Supported identifiers (19):
 
@@ -295,14 +301,16 @@ Each node contains:
 **JSON nested object:**
 
 ```python
-result = process('''
+from tree_sitter_language_pack import Feature, Pack, ProcessConfig
+
+result = Pack.new().process('''
 {
   "server": {
     "host": "localhost",
     "port": 8080
   }
 }
-''', ProcessConfig(language="json", data_extraction=True))
+''', ProcessConfig(language="json", features=[Feature.DATA_EXTRACTION]))
 
 # result.data.kind = "KeyValue"
 # result.data.key = None
@@ -322,9 +330,9 @@ result = process('''
 // cache.ttl=3600
 
 // ProcessConfig is a record with a Jackson builder using the "with" prefix.
-ProcessResult result = TreeSitterLanguagePack.process(propertiesSource, ProcessConfig.builder()
+ProcessResult result = Pack.create().process(propertiesSource, ProcessConfig.builder()
     .withLanguage("properties")
-    .withDataExtraction(true)
+    .withFeatures(List.of(Feature.DataExtraction))
     .build());
 
 // DataNode is a record — accessors are the component names, not getX().
@@ -336,7 +344,9 @@ for (DataNode pair : result.data().children()) {
 **YAML with nested mapping:**
 
 ```python
-result = process('''
+from tree_sitter_language_pack import Feature, Pack, ProcessConfig
+
+result = Pack.new().process('''
 database:
   primary:
     host: db.example.com
@@ -344,7 +354,7 @@ database:
   replica:
     host: db-replica.example.com
     user: readonly
-''', ProcessConfig(language="yaml", data_extraction=True))
+''', ProcessConfig(language="yaml", features=[Feature.DATA_EXTRACTION]))
 
 # result.data.children[0].key = "database"
 # result.data.children[0].children[0].key = "primary"
@@ -354,11 +364,13 @@ database:
 **TOML sections:**
 
 ```python
-result = process('''
+from tree_sitter_language_pack import Feature, Pack, ProcessConfig
+
+result = Pack.new().process('''
 [build]
 name = "my-app"
 version = "1.0"
-''', ProcessConfig(language="toml", data_extraction=True))
+''', ProcessConfig(language="toml", features=[Feature.DATA_EXTRACTION]))
 
 # result.data.children[0].key = "build"
 # result.data.children[0].children = [
@@ -370,13 +382,15 @@ version = "1.0"
 **XML elements with attributes:**
 
 ```python
-result = process('''
+from tree_sitter_language_pack import Feature, Pack, ProcessConfig
+
+result = Pack.new().process('''
 <config>
   <server host="localhost" port="8080">
     <ssl enabled="true"/>
   </server>
 </config>
-''', ProcessConfig(language="xml", data_extraction=True))
+''', ProcessConfig(language="xml", features=[Feature.DATA_EXTRACTION]))
 
 # result.data.children[0].kind = "Element"
 # result.data.children[0].key = "server"

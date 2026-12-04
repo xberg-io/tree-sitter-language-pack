@@ -67,7 +67,7 @@ fn should_error_instead_of_falling_back_to_temp_dir_when_no_cache_dir_is_availab
         let error = cache_base_from(env_override, None)
             .expect_err(&format!("a {label} override with no system cache dir must fail closed"));
         assert!(
-            matches!(error, Error::Download(_)),
+            matches!(error, Error::Download { .. }),
             "unexpected error variant: {error:?}"
         );
         let message = error.to_string();
@@ -123,21 +123,21 @@ fn should_root_version_cache_dir_under_the_configured_base_not_its_parent() {
 #[test]
 fn should_reject_new_when_version_is_empty() {
     let error = validate_version("").expect_err("empty version must be rejected");
-    assert!(matches!(error, Error::Download(_)));
+    assert!(matches!(error, Error::Download { .. }));
 }
 
 #[test]
 fn should_reject_new_when_version_contains_a_path_separator() {
     for version in ["1.0/../etc", "a/b", "a\\b"] {
         let error = validate_version(version).expect_err(&format!("{version:?} must be rejected"));
-        assert!(matches!(error, Error::Download(_)), "{version:?}: {error:?}");
+        assert!(matches!(error, Error::Download { .. }), "{version:?}: {error:?}");
     }
 }
 
 #[test]
 fn should_reject_new_when_version_contains_dot_dot() {
     let error = validate_version("..").expect_err("'..' must be rejected");
-    assert!(matches!(error, Error::Download(_)));
+    assert!(matches!(error, Error::Download { .. }));
 }
 
 #[test]
@@ -177,7 +177,7 @@ fn should_reject_bundle_cache_path_when_sha256_is_not_hex() {
         .expect_err("non-hex sha256 must be rejected");
 
     assert!(
-        matches!(error, Error::Download(_)),
+        matches!(error, Error::Download { .. }),
         "unexpected error variant: {error:?}"
     );
 }
@@ -192,7 +192,7 @@ fn should_reject_bundle_cache_path_when_sha256_is_a_path_traversal_attempt() {
         .expect_err("path-traversal sha256 must be rejected");
 
     assert!(
-        matches!(error, Error::Download(_)),
+        matches!(error, Error::Download { .. }),
         "unexpected error variant: {error:?}"
     );
 }
@@ -208,7 +208,7 @@ fn should_reject_bundle_cache_path_when_sha256_is_shorter_than_64_chars() {
         .expect_err("short sha256 must be rejected");
 
     assert!(
-        matches!(error, Error::Download(_)),
+        matches!(error, Error::Download { .. }),
         "unexpected error variant: {error:?}"
     );
 }
@@ -347,7 +347,7 @@ fn should_return_an_error_when_the_final_library_count_scan_cannot_read_the_cach
     let error = result
         .expect_err("a successful (no-op) extraction phase must not silently report 0 when the recount itself fails");
     assert!(
-        matches!(error, Error::Download(_)),
+        matches!(error, Error::Download { .. }),
         "unexpected error variant: {error:?}"
     );
 }
@@ -386,7 +386,7 @@ fn should_reject_existing_cache_dir_that_is_group_or_other_writable() {
     fs::set_permissions(&target, fs::Permissions::from_mode(0o770)).expect("chmod should succeed");
 
     let error = ensure_secure_cache_dir(&target).expect_err("group-writable cache dir must be refused");
-    assert!(matches!(error, Error::Download(_)));
+    assert!(matches!(error, Error::Download { .. }));
     assert!(error.to_string().contains("writable"), "{error}");
 }
 
@@ -768,14 +768,14 @@ fn read_file_url_errors_on_missing_file() {
     let temp_dir = temp_cache_dir();
     let url = format!("file://{}", temp_dir.path().join("nope.json").display());
     let err = read_file_url(&url).expect_err("missing file should error");
-    assert!(matches!(err, Error::Download(_)));
+    assert!(matches!(err, Error::Download { .. }));
 }
 
 #[test]
 fn read_file_url_errors_on_non_file_scheme() {
     let _guard = MANIFEST_URL_ENV_GUARD.lock().expect("env guard should not be poisoned");
     let err = read_file_url("https://example.com/parsers.json").expect_err("non-file URL should error");
-    assert!(matches!(err, Error::Download(_)));
+    assert!(matches!(err, Error::Download { .. }));
 }
 
 #[test]

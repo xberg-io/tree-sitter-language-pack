@@ -5,8 +5,8 @@ name: tree-sitter-language-pack-parsing-source
 
 <!--
 AI-RULEZ :: GENERATED FILE — DO NOT EDIT
-Content-Hash: blake3:211a994b629d9e5e530945c00db243d6f0e4a8f78e054dc7c52db4527c90c35f
-Source-Hash: blake3:f122630bf1c1497f50ebde6ecd6ce1c1ec44de6c5006e2a3808dabbdfe99d240
+Content-Hash: blake3:cf152c16788b40115c5b3dd00b018d0f66c845035471ad531280b46f29e0aa29
+Source-Hash: blake3:6362eef028ecc333abcd41073c90f8ad69be33413b6b3b532cfda970e76d2c58
 Schema-Version: v1
 -->
 
@@ -72,7 +72,7 @@ structure or piping to a grammar tool.
 
 Read `has_errors` to know whether the parse produced any error nodes — a
 fast syntax check. For positioned, per-error detail use
-`ts-pack process <file> --diagnostics` (see `tree-sitter-language-pack-extracting-code-structure`).
+`ts-pack process <file> --features diagnostics` (see `tree-sitter-language-pack-extracting-code-structure`).
 
 ## Examples
 

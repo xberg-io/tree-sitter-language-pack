@@ -9,7 +9,12 @@
     "source_code": "def greet(name):\n    \"\"\"Say hello to someone.\"\"\"\n    return f\"Hello {name}\"\n",
     "config": {
       "language": "python",
-      "docstrings": true
+      "features": [
+        "structure",
+        "imports",
+        "exports",
+        "docstrings"
+      ]
     }
   },
   "assertions": [

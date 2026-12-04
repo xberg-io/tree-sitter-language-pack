@@ -11,7 +11,12 @@
       "source_code": "localhost\nroot * /var/www\nfile_server\n",
       "config": {
         "language": "caddy",
-        "data_extraction": true
+        "features": [
+          "structure",
+          "imports",
+          "exports",
+          "data_extraction"
+        ]
       }
     },
     "assertions": [

@@ -12,7 +12,7 @@
 //! Run with the grammar built in:
 //! `TSLP_LANGUAGES=typst,typoscript cargo test -p tree-sitter-language-pack --test typst_serialize_overflow`
 
-use tree_sitter_language_pack::{LanguageRegistry, ProcessConfig, process};
+use tree_sitter_language_pack::{Pack, ProcessConfig};
 
 const TYPST_SMOKE_INPUT: &str = "#let x = 1";
 
@@ -21,10 +21,10 @@ const TYPST_SMOKE_INPUT: &str = "#let x = 1";
 const CONTROL_LANGUAGE: &str = "typoscript";
 
 fn require_language(language: &str) {
-    let registry = LanguageRegistry::new();
-    let available = registry.available_languages();
+    let pack = Pack::new();
+    let available = pack.available_languages();
 
-    // ~keep This tree builds with ZERO grammars unless TSLP_LANGUAGES is set, and process()
+    // ~keep This tree builds with ZERO grammars unless TSLP_LANGUAGES is set, and Pack::new().process()
     // ~keep on an unbuilt language fails for that reason rather than the one under test. Without
     // ~keep this guard the whole file is indistinguishable from a passing run.
     assert!(
@@ -40,7 +40,7 @@ fn require_language(language: &str) {
 fn control_language_parses_so_a_typst_failure_is_attributable() {
     require_language(CONTROL_LANGUAGE);
 
-    let result = process("page = PAGE\n", &ProcessConfig::new(CONTROL_LANGUAGE));
+    let result = Pack::new().process("page = PAGE\n", &ProcessConfig::new(CONTROL_LANGUAGE));
     assert!(
         result.is_ok(),
         "the control grammar failed, so a typst failure would not be attributable to typst: {result:?}"
@@ -51,7 +51,7 @@ fn control_language_parses_so_a_typst_failure_is_attributable() {
 fn typst_survives_the_scanner_serialization_round_trip() {
     require_language("typst");
 
-    let result = process(TYPST_SMOKE_INPUT, &ProcessConfig::new("typst"));
+    let result = Pack::new().process(TYPST_SMOKE_INPUT, &ProcessConfig::new("typst"));
     let result = result.unwrap_or_else(|error| panic!("typst failed to process {TYPST_SMOKE_INPUT:?}: {error:?}"));
 
     assert_eq!(
@@ -439,7 +439,8 @@ fn deep_nesting_parses_cleanly_and_never_crashes() {
     require_language("typst");
 
     let moderate = format!("{}text{}", "[".repeat(50), "]".repeat(50));
-    let result = process(&moderate, &ProcessConfig::new("typst"))
+    let result = Pack::new()
+        .process(&moderate, &ProcessConfig::new("typst"))
         .unwrap_or_else(|error| panic!("typst failed on 50 levels of nesting: {error:?}"));
     assert_eq!(
         result.metrics.error_count, 0,
@@ -449,7 +450,7 @@ fn deep_nesting_parses_cleanly_and_never_crashes() {
     // Far past the ~251 elements the 1 KiB buffer can hold, so serialize gives up on the
     // state entirely. The parse must still complete rather than fault. ~keep
     let pathological = format!("{}text{}", "[".repeat(400), "]".repeat(400));
-    let result = process(&pathological, &ProcessConfig::new("typst"));
+    let result = Pack::new().process(&pathological, &ProcessConfig::new("typst"));
     assert!(
         result.is_ok(),
         "typst must survive 400 levels of nesting even though the scanner state cannot be \

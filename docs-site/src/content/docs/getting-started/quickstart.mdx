@@ -5,20 +5,6 @@ description: "Parse your first file with tree-sitter-language-pack in under 5 mi
 
 import { Tabs, TabItem } from "@astrojs/starlight/components";
 import { Content as Snip_cli_download } from "../../../snippets/cli/download.md";
-import { Content as Snip_python_download } from "../../../snippets/generated/python/download/download_single_language.md";
-import { Content as Snip_typescript_download } from "../../../snippets/generated/typescript/download/download_single_language.md";
-import { Content as Snip_ruby_download } from "../../../snippets/generated/ruby/download/download_single_language.md";
-import { Content as Snip_php_download } from "../../../snippets/generated/php/download/download_single_language.md";
-import { Content as Snip_go_download } from "../../../snippets/generated/go/download/download_single_language.md";
-import { Content as Snip_java_download } from "../../../snippets/generated/java/download/download_single_language.md";
-import { Content as Snip_csharp_download } from "../../../snippets/generated/csharp/download/download_single_language.md";
-import { Content as Snip_elixir_download } from "../../../snippets/generated/elixir/download/download_single_language.md";
-import { Content as Snip_dart_download } from "../../../snippets/generated/dart/download/download_single_language.md";
-import { Content as Snip_swift_download } from "../../../snippets/generated/swift/download/download_single_language.md";
-import { Content as Snip_zig_download } from "../../../snippets/generated/zig/download/download_single_language.md";
-import { Content as Snip_kotlin_android_download } from "../../../snippets/generated/kotlin-android/download/prefetch_languages.md";
-import { Content as Snip_wasm_download } from "../../../snippets/generated/wasm/download/prefetch_languages.md";
-import { Content as Snip_rust_download } from "../../../snippets/generated/rust/download/download_single_language.md";
 import { Content as Snip_cli_quickstart } from "../../../snippets/cli/quickstart.md";
 import { Content as Snip_python_quickstart } from "../../../snippets/generated/python/parsing/parsing_python_function.md";
 import { Content as Snip_typescript_quickstart } from "../../../snippets/generated/typescript/parsing/parsing_python_function.md";
@@ -118,6 +104,8 @@ Parsers download automatically on first use. For **production, CI, Docker, or of
 
 ### Specific languages
 
+Every binding creates a `Pack` and downloads into that pack's cache. A pack starts empty; `download` fetches only the languages you name.
+
 <Tabs syncKey="lang">
 <TabItem label="CLI">
 
@@ -126,77 +114,150 @@ Parsers download automatically on first use. For **production, CI, Docker, or of
 </TabItem>
 <TabItem label="Python">
 
-<Snip_python_download />
+```python
+from tree_sitter_language_pack import Pack
+
+pack = Pack.new()
+pack.download(["python", "javascript", "rust"])
+```
 
 </TabItem>
 <TabItem label="Node.js">
 
-<Snip_typescript_download />
+```typescript
+import { Pack } from "@xberg-io/tree-sitter-language-pack";
+
+const pack = Pack.new();
+pack.download(["python", "javascript", "rust"]);
+```
 
 </TabItem>
 <TabItem label="Ruby">
 
-<Snip_ruby_download />
+```ruby
+require "tree_sitter_language_pack"
+
+pack = TreeSitterLanguagePack.pack_with_config({})
+pack.download(["python", "javascript", "rust"])
+```
 
 </TabItem>
 <TabItem label="PHP">
 
-<Snip_php_download />
+```php
+use Tree\Sitter\Language\Pack\Pack;
+
+$pack = Pack::new();
+$pack->download(["python", "javascript", "rust"]);
+```
 
 </TabItem>
 <TabItem label="Go">
 
-<Snip_go_download />
+```go
+import tspack "github.com/xberg-io/tree-sitter-language-pack/packages/go"
+
+pack := tspack.PackNew()
+if _, err := pack.Download([]string{"python", "javascript", "rust"}); err != nil {
+    return err
+}
+```
 
 </TabItem>
 <TabItem label="Java">
 
-<Snip_java_download />
+```java
+import io.xberg.treesitterlanguagepack.Pack;
+import java.util.List;
+
+Pack pack = Pack.create();
+pack.download(List.of("python", "javascript", "rust"));
+```
 
 </TabItem>
 <TabItem label="C#">
 
-<Snip_csharp_download />
+```csharp
+using TreeSitterLanguagePack;
+
+var pack = Pack.New();
+pack.Download(new List<string> { "python", "javascript", "rust" });
+```
 
 </TabItem>
 <TabItem label="Elixir">
 
-<Snip_elixir_download />
+```elixir
+pack = TreeSitterLanguagePack.Pack.new()
+TreeSitterLanguagePack.Pack.download(pack, ["python", "javascript", "rust"])
+```
 
 </TabItem>
 <TabItem label="Dart">
 
-<Snip_dart_download />
+```dart
+import 'package:tree_sitter_language_pack/tree_sitter_language_pack.dart';
+
+final pack = await Pack.newInstance();
+await pack.download(names: ["python", "javascript", "rust"]);
+```
 
 </TabItem>
 <TabItem label="Swift">
 
-<Snip_swift_download />
+```swift
+import TreeSitterLanguagePack
+
+// Pre-warm parsers with the CLI: ts-pack download python javascript rust
+```
 
 </TabItem>
 <TabItem label="Zig">
 
-<Snip_zig_download />
+```zig
+const tsp = @import("tree_sitter_language_pack");
+
+var pack = try tsp.new_pack();
+_ = try pack.download("[\"python\",\"javascript\",\"rust\"]");
+```
 
 </TabItem>
 <TabItem label="Kotlin (Android)">
 
-<Snip_kotlin_android_download />
+```kotlin
+import io.xberg.tslp.android.PackConfig
+import io.xberg.tslp.android.TreeSitterLanguagePack
+
+val pack = TreeSitterLanguagePack.packWithConfig(PackConfig())
+pack.download(listOf("python", "javascript", "rust"))
+```
 
 </TabItem>
 <TabItem label="WebAssembly">
 
-<Snip_wasm_download />
+WebAssembly ships a fixed parser subset inside the module and cannot download more:
+
+```typescript
+import { getLanguage } from "@xberg-io/tree-sitter-language-pack-wasm";
+
+// Throws if the language is not in the shipped subset.
+const python = getLanguage("python");
+```
 
 </TabItem>
 <TabItem label="Rust">
 
-<Snip_rust_download />
+```rust
+use tree_sitter_language_pack::Pack;
+
+let pack = Pack::new();
+pack.download(vec!["python".to_string(), "javascript".to_string(), "rust".to_string()])?;
+```
 
 </TabItem>
 </Tabs>
 
-### All 371 languages
+### All 426 languages
 
 <Tabs syncKey="lang">
 <TabItem label="CLI">
@@ -209,27 +270,27 @@ ts-pack download --all
 <TabItem label="Python">
 
 ```python
-from tree_sitter_language_pack import download_all
+from tree_sitter_language_pack import Pack
 
-download_all()
+Pack.new().download_all()
 ```
 
 </TabItem>
 <TabItem label="Node.js">
 
 ```typescript
-import { downloadAll } from "@xberg-io/tree-sitter-language-pack";
+import { Pack } from "@xberg-io/tree-sitter-language-pack";
 
-downloadAll();
+Pack.new().downloadAll();
 ```
 
 </TabItem>
 <TabItem label="Rust">
 
 ```rust
-use tree_sitter_language_pack::download_all;
+use tree_sitter_language_pack::Pack;
 
-download_all()?;
+Pack::new().download_all()?;
 ```
 
 </TabItem>
@@ -239,31 +300,34 @@ download_all()?;
 
 Group names are manifest data, not a compile-time constant. The published manifest currently
 defines exactly one group, `"all"` — there is no `web`, `data`, or `systems` group, and passing
-one fails. Enumerate the real names with `manifest_groups()` before calling `download_group()`.
+one fails. Enumerate the real names with `pack.manifest_groups()` before calling `pack.download_group()`.
 
 <Tabs syncKey="lang">
 <TabItem label="Python">
 
 ```python
-from tree_sitter_language_pack import download_group, manifest_groups
+from tree_sitter_language_pack import Pack
 
-for group in manifest_groups():
+pack = Pack.new()
+for group in pack.manifest_groups():
     print(group)  # currently prints just: all
 
-download_group("all")
+pack.download_group("all")
 ```
 
 </TabItem>
 <TabItem label="Rust">
 
 ```rust
-use tree_sitter_language_pack::{download_group, manifest_groups};
+use tree_sitter_language_pack::Pack;
 
-let group = manifest_groups()?
+let pack = Pack::new();
+let group = pack
+    .manifest_groups()?
     .into_iter()
     .next()
     .expect("manifest defines no groups");
-let count = download_group(&group)?;
+let count = pack.download_group(&group)?;
 println!("{count} languages available");
 ```
 
@@ -278,14 +342,14 @@ Pre-download parsers during your build to avoid runtime network calls:
 FROM python:3.15-slim-trixie
 RUN pip install tree-sitter-language-pack
 # Pre-download at build time — no network needed at runtime
-RUN python -c "from tree_sitter_language_pack import download_all; download_all()"
+RUN python -c "from tree_sitter_language_pack import Pack; Pack.new().download_all()"
 ```
 
 ```yaml title="GitHub Actions"
 - name: Install and pre-download parsers
   run: |
     pip install tree-sitter-language-pack
-    python -c "from tree_sitter_language_pack import download; download(['python', 'javascript', 'rust'])"
+    python -c "from tree_sitter_language_pack import Pack; Pack.new().download(['python', 'javascript', 'rust'])"
 ```
 
 ### Configuration file
@@ -312,10 +376,15 @@ ts-pack download
 <TabItem label="Python">
 
 ```python
-from tree_sitter_language_pack import init
+from tree_sitter_language_pack import Pack
 
-# Reads language-pack.toml from current directory
-init()
+# Reads language-pack.toml from the current directory or its parents.
+pack = Pack.discover()
+if pack is None:
+    raise SystemExit("no language-pack.toml found")
+
+# Download everything the config declares.
+pack.download(pack.configuration().languages or [])
 ```
 
 </TabItem>
@@ -329,7 +398,7 @@ Parsers cache to `<cache>/tree-sitter-language-pack/v{version}/libs` — where `
 
 ## 3. Parse Code
 
-Run the parser over a source string. `process()` parses the source and returns the result;
+Run the parser over a source string. `pack.process()` parses the source and returns the result;
 if the language is not cached yet it is downloaded on this first call.
 
 <Tabs syncKey="lang">
@@ -414,7 +483,7 @@ if the language is not cached yet it is downloaded on this first call.
 
 ## 4. Extract Code Intelligence
 
-Go beyond the raw syntax tree. Extract functions, classes, imports, docstrings, and more with `process`.
+Go beyond the raw syntax tree. Extract functions, classes, imports, docstrings, and more with `pack.process()`.
 
 <Tabs syncKey="lang">
 <TabItem label="CLI">
@@ -498,7 +567,7 @@ Go beyond the raw syntax tree. Extract functions, classes, imports, docstrings, 
 
 ## 5. Inspect Query Sources
 
-`process()` covers the built-in intelligence fields. There is no public `extract()` helper for arbitrary query execution. For custom analysis, fetch bundled query source with helpers such as `get_tags_query()`, then run tree-sitter query APIs yourself or walk the AST manually.
+`pack.process()` covers the built-in intelligence fields. There is no public `extract()` helper for arbitrary query execution. For custom analysis, fetch bundled query source with helpers such as `get_tags_query()`, then run tree-sitter query APIs yourself or walk the AST manually.
 
 <Tabs syncKey="lang">
 <TabItem label="Python">
@@ -515,10 +584,10 @@ if tags_query is not None:
 <TabItem label="Rust">
 
 ```rust
-use tree_sitter_language_pack::{get_parser, get_tags_query};
+use tree_sitter_language_pack::{get_tags_query, Pack};
 
 let query_source = get_tags_query("rust");
-let mut parser = get_parser("rust")?;
+let mut parser = Pack::new().parser("rust")?;
 let tree = parser.parse("fn main() {}").ok_or("failed to parse")?;
 println!("{}", tree.root_node().kind());
 ```
@@ -536,7 +605,7 @@ Split code at natural boundaries so language models receive coherent, complete u
 <TabItem label="Python">
 
 ```python
-from tree_sitter_language_pack import process, ProcessConfig
+from tree_sitter_language_pack import Feature, Pack, ProcessConfig
 
 with open("large_module.py") as f:
     source = f.read()
@@ -544,9 +613,9 @@ with open("large_module.py") as f:
 config = ProcessConfig(
     language="python",
     chunk_max_size=1500,  # max bytes per chunk
-    structure=True,
+    features=[Feature.STRUCTURE],
 )
-result = process(source, config)
+result = Pack.new().process(source, config)
 
 for i, chunk in enumerate(result.chunks):
     print(f"Chunk {i}: lines {chunk.start_line}-{chunk.end_line} "
@@ -557,15 +626,15 @@ for i, chunk in enumerate(result.chunks):
 <TabItem label="Node.js">
 
 ```typescript
-import { process } from "@xberg-io/tree-sitter-language-pack";
+import { Feature, Pack } from "@xberg-io/tree-sitter-language-pack";
 import { readFileSync } from "fs";
 
 const source = readFileSync("large_module.ts", "utf8");
 
-const result = process(source, {
+const result = Pack.new().process(source, {
   language: "typescript",
   chunkMaxSize: 1500,
-  structure: true,
+  features: [Feature.Structure],
 });
 
 result.chunks.forEach((chunk, i) => {

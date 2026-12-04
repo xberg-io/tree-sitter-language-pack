@@ -1,11 +1,11 @@
 ---
 title: Host-Native Language Passthrough
-description: "How get_language() integrates with native tree-sitter packages across ecosystems."
+description: "How Pack.language() integrates with native tree-sitter packages across ecosystems."
 ---
 
 import { Tabs, TabItem } from "@astrojs/starlight/components";
 
-Tree-sitter-language-pack's `get_language()` function returns the **native tree-sitter `Language` type** for your ecosystem—not a wrapper or opaque handle. This means you can pass the result directly to your parser without translation overhead or intermediate APIs.
+`Pack.language()` returns the **native tree-sitter `Language` type** for your ecosystem—not a wrapper or opaque handle. The free `get_language()` / `getLanguage()` function remains as a compatibility shim that builds a default pack. This means you can pass the result directly to your parser without translation overhead or intermediate APIs.
 
 ---
 
@@ -27,9 +27,9 @@ These 9 bindings return the real `Language` type from the host ecosystem's tree-
 | **Zig**     | `?*const tree_sitter.Language`            | `zig-tree-sitter`                     | v0.26.0+    |
 | **C FFI**   | `const TSLanguage *`                      | `tree-sitter` (libtree-sitter)        | ABI 14+     |
 
-The C FFI surface is the canonical passthrough: `ts_pack_get_language()` returns the bare
-`const TSLanguage *` that every other C-ABI binding wraps in its host `Language` type. Pass it
-straight to `ts_parser_set_language()`. The returned pointer is **borrowed** — it points at a
+The C FFI surface is the canonical passthrough: `ts_pack_get_language()` (the compatibility
+entry point) returns the bare `const TSLanguage *` that every other C-ABI binding wraps in its
+host `Language` type. Pass it straight to `ts_parser_set_language()`. The returned pointer is **borrowed** — it points at a
 static, library-owned grammar, so do not `free` it (there is no `ts_pack_language_free` for it).
 
 With a passthrough binding, you use the ecosystem's native parser without any wrapper:
@@ -39,10 +39,10 @@ With a passthrough binding, you use the ecosystem's native parser without any wr
 
 ```python
 import tree_sitter
-import tree_sitter_language_pack
+from tree_sitter_language_pack import Pack
 
-# get_language returns tree_sitter.Language directly
-python_lang = tree_sitter_language_pack.get_language("python")
+# pack.language returns tree_sitter.Language directly
+python_lang = Pack.new().language("python")
 
 # Use it with the native tree-sitter parser
 parser = tree_sitter.Parser(python_lang)
@@ -55,10 +55,10 @@ tree = parser.parse(b"def foo(): pass")
 
 ```typescript
 import TreeSitter from "tree-sitter";
-import * as tslp from "@xberg-io/tree-sitter-language-pack";
+import { Pack } from "@xberg-io/tree-sitter-language-pack";
 
-// getLanguage returns tree-sitter npm package Language
-const pythonLang = tslp.getLanguage("python");
+// pack.language returns the tree-sitter npm package Language
+const pythonLang = Pack.new().language("python");
 
 // Use it with the native tree-sitter parser
 const parser = new TreeSitter();
@@ -76,10 +76,11 @@ import (
     tspack "github.com/xberg-io/tree-sitter-language-pack/packages/go"
 )
 
-// GetLanguage returns *tree_sitter.Language directly
-pythonLang, err := tspack.GetLanguage("python")
+// Pack.Language returns *tree_sitter.Language directly
+pack := tspack.PackNew()
+pythonLang, err := pack.Language("python")
 if err != nil {
-    // get_language can fail (unknown language)
+    // pack.Language can fail (unknown language)
     return err
 }
 
@@ -98,8 +99,9 @@ import io.github.treesitter.jtreesitter.Language;
 import io.github.treesitter.jtreesitter.Parser;
 import io.xberg.treesitterlanguagepack.TreeSitterLanguagePack;
 
-// getLanguage returns jtreesitter Language directly
-Language pythonLang = TreeSitterLanguagePack.getLanguage("python");
+// Pack.language returns jtreesitter Language directly
+Pack pack = Pack.create();
+Language pythonLang = pack.language("python");
 
 // Use it with the native jtreesitter parser
 Parser parser = new Parser();
@@ -152,7 +154,7 @@ constructor. Dart passthrough would require both an FRB raw-pointer path and a m
 tree-sitter package — a meaningfully larger effort than the C-ABI bindings.
 :::
 
-For opaque-handle bindings, use the high-level `process()` function or the package's `getParser()` method instead:
+For opaque-handle bindings, use the high-level `pack.process()` method or the package's `pack.parser()` method instead:
 
 <Tabs syncKey="lang">
 <TabItem label="Ruby">
@@ -160,27 +162,31 @@ For opaque-handle bindings, use the high-level `process()` function or the packa
 ```ruby
 require "tree_sitter_language_pack"
 
-# Use get_parser() to get a pre-configured parser
-parser = TreeSitterLanguagePack.get_parser("python")
+pack = TreeSitterLanguagePack::Pack.new
+
+# Use pack.parser for a pre-configured parser
+parser = pack.parser("python")
 
 # process() takes a ProcessConfig, not a Hash
 config = TreeSitterLanguagePack::ProcessConfig.new(language: "python")
-result = TreeSitterLanguagePack.process(source, config)
+result = pack.process(source, config)
 ```
 
 </TabItem>
 <TabItem label="PHP">
 
 ```php
+use Tree\Sitter\Language\Pack\Pack;
 use Tree\Sitter\Language\Pack\ProcessConfig;
-use Tree\Sitter\Language\Pack\TreeSitterLanguagePack;
 
-// Use getParser() for a pre-configured parser
-$parser = TreeSitterLanguagePack::getParser("python");
+$pack = Pack::new();
+
+// Use pack->parser() for a pre-configured parser
+$parser = $pack->parser("python");
 
 // process() takes a ProcessConfig object, not an array
 $config = ProcessConfig::from_json(json_encode(["language" => "python"]));
-$result = TreeSitterLanguagePack::process($source, $config);
+$result = $pack->process($source, $config);
 
 // TreeSitterLanguagePack delegates to the native extension class
 // Tree\Sitter\Language\Pack\TreeSitterLanguagePackApi, which you may also call directly:
@@ -194,16 +200,16 @@ echo TreeSitterLanguagePackApi::languageCount();
 
 ## Error Handling
 
-All passthrough bindings require you to handle the possibility that `get_language()` fails (e.g., unknown language name):
+All passthrough bindings require you to handle the possibility that `pack.language()` fails (e.g., unknown language name):
 
 <Tabs syncKey="lang">
 <TabItem label="Python">
 
 ```python
-from tree_sitter_language_pack import LanguageNotFoundError
+from tree_sitter_language_pack import LanguageNotFoundError, Pack
 
 try:
-    lang = get_language("unknown_lang")
+    lang = Pack.new().language("unknown_lang")
 except LanguageNotFoundError as e:
     print(f"Language not found: {e}")
 ```
@@ -213,7 +219,7 @@ except LanguageNotFoundError as e:
 
 ```typescript
 try {
-    const lang = tslp.getLanguage("unknown_lang");
+    const lang = Pack.new().language("unknown_lang");
 } catch (err) {
     console.error(`Language not found: ${(err as Error).message}`);
 }
@@ -223,7 +229,8 @@ try {
 <TabItem label="Go">
 
 ```go
-lang, err := tspack.GetLanguage("unknown_lang")
+pack := tspack.PackNew()
+lang, err := pack.Language("unknown_lang")
 if err != nil {
     // Check if it's a language-not-found error
     return fmt.Errorf("getting language: %w", err)
@@ -235,7 +242,7 @@ if err != nil {
 
 ```java
 try {
-    Language lang = TreeSitterLanguagePack.getLanguage("unknown_lang");
+    Language lang = Pack.create().language("unknown_lang");
 } catch (TreeSitterLanguagePackRsException e) {
     System.err.println("Language not found: " + e.getMessage());
 }
@@ -252,7 +259,7 @@ A passthrough binding returns the ecosystem's standard tree-sitter `Language`, s
 
 1. The result works with the existing tree-sitter tooling in that ecosystem — query APIs, tree cursors, and editor integrations — with no wrapper in between.
 2. You choose when to upgrade your host tree-sitter package; the grammars are compiled at a backwards-compatible ABI (see below).
-3. You can use these 371 grammars alongside custom grammars or other tree-sitter packages in the same parser instance.
+3. You can use these 426 grammars alongside custom grammars or other tree-sitter packages in the same parser instance.
 
 ---
 

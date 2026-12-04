@@ -22,10 +22,10 @@ public sealed class NativeEntryPointTests {
       () => TreeSitterLanguagePackConverter.GetIndentsQuery("python") },
     { "ts_pack_get_folds_query",
       () => TreeSitterLanguagePackConverter.GetFoldsQuery("python") },
-    { "ts_pack_prefetch",
-      () => TreeSitterLanguagePackConverter.Prefetch(new List<string>()) },
+    { "ts_pack_pack_prefetch",
+      () => Pack.Default().Prefetch(new List<string>()) },
     { "ts_pack_parser_default", () => Parser.Default() },
-    { "ts_pack_language_registry_default", () => LanguageRegistry.Default() },
+    { "ts_pack_pack_default", () => Pack.Default() },
   };
 
   [Theory]
@@ -52,7 +52,7 @@ public sealed class NativeEntryPointTests {
 
   [Fact]
   public void LoadsNativeLibraryAndReportsLanguages() {
-    Assert.True(TreeSitterLanguagePackConverter.LanguageCount() > 0,
+    Assert.True(Pack.Default().LanguageCount() > 0,
                 "LanguageCount() returned 0; the native library loaded but " +
                     "reports no languages.");
   }

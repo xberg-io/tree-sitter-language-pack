@@ -87,16 +87,17 @@ launched via `scripts/mcp-launch.sh` (which execs `ts-pack mcp`). It exposes
 eight tools for parsing, analysis, and cache management; resources for language
 discovery; a code-analysis prompt; and language-name completions.
 
-**Tools** (8):
+**Tools** (9):
 
 - **parse** — syntax tree (s-expression or JSON), auto-detecting language from path or explicit.
-- **process** — code intelligence: structure, imports, exports, symbols, docstrings, comments, diagnostics, chunks. Use `all` flag for all features.
+- **process** — code intelligence: structure, imports, exports, comments, docstrings, symbols, diagnostics, chunks. Pass `features` or `all: true`.
 - **detect_language** — identify language by path or content (the tool takes `path` and `content` only).
 - **list_languages** — available, downloaded, or manifest languages; filter by name.
 - **info** — show language availability and cache status.
-- **download** — prefetch parsers: specific languages, groups, all, or fresh updates.
+- **language_source** — embedded grammar identity.
+- **download** — prefetch parsers: specific languages, groups, all, or fresh updates. Requires `--allow-mutations`.
 - **cache_dir** — return the cache directory path.
-- **clean_cache** — remove all cached parsers.
+- **clean_cache** — remove all cached parsers. Requires `--allow-mutations`.
 
 **Resources**:
 
@@ -130,31 +131,39 @@ expose it. See the **tree-sitter-language-pack-using-the-mcp-server** skill for 
 | `completions <shell>` | Generate shell completions. |
 | `mcp` | Start the MCP server (`--transport stdio`). |
 
-`process` flags: `--structure`, `--imports`, `--exports`, `--comments`,
-`--symbols`, `--docstrings`, `--diagnostics`, `--all`, `--chunk-size <bytes>`,
-`--language <name>`. With no feature flags it defaults to
-`--structure --imports --exports`.
+`process --features` takes a comma-separated list: `structure`, `imports`,
+`exports`, `comments`, `symbols`, `docstrings`, `diagnostics`, `data_extraction`.
+`--all` enables them all. `--chunk-size <bytes>` and `--language <name>` are
+modifiers. With no `--features` or `--all` it defaults to structure, imports, and
+exports.
 
 There is no `detect` or `validate` subcommand: language detection is
 implicit in `parse`/`process` (from the file extension), and diagnostics
-come from `process --diagnostics`. Content-based detection is available in
-the SDK (`detect_language_from_content`).
+come from `process --features diagnostics`. Content-based detection is
+available in the SDK (`detect_language_from_content`).
 
 ## SDK
 
 ```python
-from tree_sitter_language_pack import process, ProcessConfig
+from tree_sitter_language_pack import Feature, Pack, ProcessConfig
 
-result = process(source_code, ProcessConfig("python", symbols=True, docstrings=True))
+config = ProcessConfig(
+    "python",
+    features=[Feature.STRUCTURE, Feature.SYMBOLS, Feature.DOCSTRINGS],
+)
+result = Pack.new().process(source_code, config)
 for item in result.structure:  # ProcessResult is an object, not a dict
     print(item.kind, item.name, item.span.start_line)
 ```
 
 ```typescript
-import { process, detectLanguageFromPath } from "@xberg-io/tree-sitter-language-pack";
+import { detectLanguageFromPath, Feature, Pack } from "@xberg-io/tree-sitter-language-pack";
 
 const lang = detectLanguageFromPath("src/app.ts");
-const result = process(source, { language: lang ?? "typescript", structure: true, imports: true });
+const result = Pack.new().process(source, {
+  language: lang ?? "typescript",
+  features: [Feature.Structure, Feature.Imports],
+});
 ```
 
 ## Configuration
@@ -181,7 +190,7 @@ ts-pack parse src/main.rs
 Extract structure and imports as JSON:
 
 ```text
-ts-pack process src/app.ts --structure --imports
+ts-pack process src/app.ts --features structure,imports
 ```
 
 Chunk a large file for an LLM:

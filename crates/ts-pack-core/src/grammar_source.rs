@@ -56,6 +56,20 @@ pub(crate) struct LanguageMeta {
 }
 
 impl GrammarSource {
+    /// Look up the embedded identity for a language name (aliases resolve).
+    pub(crate) fn lookup(name: &str) -> Result<Self, crate::error::Error> {
+        let name = crate::registry::resolve_alias(name);
+        match crate::registry::LANGUAGE_META.binary_search_by(|meta| meta.language.cmp(name)) {
+            Ok(index) => Ok(Self::from_meta(&crate::registry::LANGUAGE_META[index])),
+            Err(_) => Err(crate::error::Error::LanguageNotFound(name.to_string())),
+        }
+    }
+
+    /// Every embedded identity, sorted by language name.
+    pub(crate) fn all() -> Vec<Self> {
+        crate::registry::LANGUAGE_META.iter().map(Self::from_meta).collect()
+    }
+
     pub(crate) fn from_meta(meta: &LanguageMeta) -> Self {
         Self {
             language: meta.language.to_string(),

@@ -4,7 +4,7 @@ require "tree_sitter_language_pack"
 
 RSpec.describe TreeSitterLanguagePack::Parser do
   it "exposes parser methods and parses source" do
-    parser = TreeSitterLanguagePack.get_parser("json")
+    parser = TreeSitterLanguagePack.pack_with_config({}).parser("json")
 
     expect(parser).to(respond_to(:set_language))
     expect(parser).to(respond_to(:parse))

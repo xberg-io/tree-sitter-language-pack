@@ -5,8 +5,8 @@ name: tree-sitter-language-pack-managing-parsers
 
 <!--
 AI-RULEZ :: GENERATED FILE — DO NOT EDIT
-Content-Hash: blake3:a2e80363e28ad0e5f3112ab4c73c46e76fa6f9a6d875d1c56af89fc86546f9f5
-Source-Hash: blake3:f122630bf1c1497f50ebde6ecd6ce1c1ec44de6c5006e2a3808dabbdfe99d240
+Content-Hash: blake3:06c6bc140acdad06637c5b24582498216bcef4d990b0e0fc3dee63246458f83a
+Source-Hash: blake3:6362eef028ecc333abcd41073c90f8ad69be33413b6b3b532cfda970e76d2c58
 Schema-Version: v1
 -->
 
@@ -29,7 +29,7 @@ ts-pack download python --fresh           # clean cache first, then download
 ```
 
 The manifest currently defines exactly one group, `all`. Group names are
-manifest data, not a fixed list — enumerate them with `manifest_groups()`
+manifest data, not a fixed list — enumerate them with `pack.manifest_groups()`
 rather than hardcoding. Run `download` in your CI setup step so later
 `parse`/`process` calls hit the cache instead of the network.
 

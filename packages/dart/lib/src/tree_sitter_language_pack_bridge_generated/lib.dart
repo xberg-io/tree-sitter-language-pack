@@ -9,8 +9,8 @@ import 'package:flutter_rust_bridge/flutter_rust_bridge_for_generated.dart';
 import 'package:freezed_annotation/freezed_annotation.dart' hide protected;
 part 'lib.freezed.dart';
 
-// These functions are ignored because they are not marked as `pub`: `try_convert_comment_kind_from_core`, `try_convert_data_node_kind_from_core`, `try_convert_diagnostic_severity_from_core`, `try_convert_docstring_format_from_core`, `try_convert_export_kind_from_core`, `try_convert_structure_kind_from_core`, `try_convert_symbol_kind_from_core`
-// These function are ignored because they are on traits that is not defined in current crate (put an empty `#[frb]` on it to unignore): `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `try_from`
+// These functions are ignored because they are not marked as `pub`: `try_convert_comment_kind_from_core`, `try_convert_data_node_kind_from_core`, `try_convert_diagnostic_severity_from_core`, `try_convert_docstring_format_from_core`, `try_convert_export_kind_from_core`, `try_convert_feature_from_core`, `try_convert_structure_kind_from_core`, `try_convert_symbol_kind_from_core`
+// These function are ignored because they are on traits that is not defined in current crate (put an empty `#[frb]` on it to unignore): `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `from`, `try_from`
 
 /// Detect language name from a file extension (without leading dot).
 ///
@@ -89,92 +89,50 @@ Future<String?> getIndentsQuery({required String language}) =>
 Future<String?> getFoldsQuery({required String language}) =>
     RustLib.instance.api.crateGetFoldsQuery(language: language);
 
-/// Get a tree-sitter `Language` by name using the global registry.
+/// Get a tree-sitter `Language` by name using a default `Pack`.
 ///
-/// Resolves language aliases (e.g., `"shell"` maps to `"bash"`).
-/// When the `download` feature is enabled (default), automatically downloads
-/// the parser from GitHub releases if not found locally.
+/// A compatibility entry point required by the generated Python `Parser` capsule
+/// constructor. Prefer `Pack.language` when you own a configured pack.
 ///
 /// **Errors:**
 ///
-/// Returns `Error.LanguageNotFound` if the language is not recognized,
-/// or `Error.Download` if auto-download fails.
+/// Returns any error `Pack.language` can return.
 Future<Language> getLanguage({required String name}) =>
     RustLib.instance.api.crateGetLanguage(name: name);
 
-/// Get a tree-sitter `Language` by name with a wall-clock acquisition deadline.
+/// Process source code with a default `Pack`.
 ///
-/// Behaves like `get_language` but bounds the complete acquisition by
-/// `deadline_secs`: the in-process and cross-process cache-lock waits, DNS
-/// resolution, redirects, the manifest request and the complete platform-bundle
-/// download all draw from the same budget.
-///
-/// When the budget is exhausted the call fails with
-/// `Error.AcquisitionTimeout` and nothing partial is returned. With no
-/// deadline, `get_language` keeps the historical 60-second network timeout,
-/// which surfaces as `Error.Download`.
-///
-/// In builds without the `download` feature there is no network step at all, so
-/// the argument is validated and otherwise unused.
+/// A compatibility entry point for the generated e2e harness and for callers that
+/// do not need an explicit pack. It constructs a default `Pack` per call; prefer
+/// `Pack.process` when you own a configured pack. Every other operation now
+/// requires a `Pack`.
 ///
 /// **Errors:**
 ///
-/// Returns `Error.Config` when `deadline_secs` is not a positive finite
-/// number, `Error.LanguageNotFound` for an unknown name,
-/// `Error.AcquisitionTimeout` when the budget is exhausted, or
-/// `Error.Download` for any other fetch failure.
-Future<Language> getLanguageWithDeadline({
-  required String name,
-  required double deadlineSecs,
-}) => RustLib.instance.api.crateGetLanguageWithDeadline(
-  name: name,
-  deadlineSecs: deadlineSecs,
-);
+/// Returns any error `Pack.process` can return.
+Future<ProcessResult> process({
+  required String source,
+  required ProcessConfig config,
+}) => RustLib.instance.api.crateProcess(source: source, config: config);
 
-/// Get a tree-sitter `Language` by name without any network access.
+/// Build a `Pack` from an explicit `PackConfig`.
 ///
-/// Returns a statically compiled grammar, or a dynamic grammar whose shared
-/// library is present right now. Anything else fails with `Error.CacheMiss`
-/// and no request is made — the manifest is never fetched, not even to discover
-/// a download URL.
-///
-/// The on-disk cache is checked on every call, so a concurrent
-/// `clean_cache` turns a later cache-only lookup into a miss instead of a
-/// download. In builds without the `download` feature this behaves the same way
-/// as `get_language` for locally available grammars, but reports a missing
-/// grammar as `Error.CacheMiss`.
+/// Bindings expose this as a free factory because alef cannot generate a delegatable
+/// constructor that takes a DTO parameter and returns the pack handle. Rust callers
+/// may use `Pack.with_config` directly.
 ///
 /// **Errors:**
 ///
-/// Returns `Error.CacheMiss` when the grammar is known but not cached, or
-/// `Error.LanguageNotFound` when the name is not recognised at all.
-Future<Language> getLanguageCacheOnly({required String name}) =>
-    RustLib.instance.api.crateGetLanguageCacheOnly(name: name);
-
-/// Get a `Parser` pre-configured for the given language.
-///
-/// This is a convenience function that calls `get_language` and configures
-/// a new parser in one step.
-///
-/// **Errors:**
-///
-/// Returns `Error.LanguageNotFound` if the language is not recognized, or
-/// `Error.ParserSetup` if the language cannot be applied to the parser.
-Future<Parser> getParser({required String name}) =>
-    RustLib.instance.api.crateGetParser(name: name);
+/// Returns an error when the configured cache directory cannot be resolved or an
+/// existing directory is not safely owned by this user.
+Future<Pack> packWithConfig({required PackConfig config}) =>
+    RustLib.instance.api.cratePackWithConfig(config: config);
 
 /// Detect language name from a file path or extension.
 ///
 /// This compatibility alias matches the pre-Alef Python binding API.
 Future<String?> detectLanguage({required String path}) =>
     RustLib.instance.api.crateDetectLanguage(path: path);
-
-/// List all available language names (sorted, deduplicated, includes aliases).
-///
-/// Returns names of both statically compiled and dynamically loadable languages,
-/// plus any configured aliases.
-Future<List<String>> availableLanguages() =>
-    RustLib.instance.api.crateAvailableLanguages();
 
 /// Return the embedded grammar identity for a language.
 ///
@@ -193,143 +151,10 @@ Future<GrammarSource> languageSource({required String name}) =>
 Future<List<GrammarSource>> languageSources() =>
     RustLib.instance.api.crateLanguageSources();
 
-/// Check if a language is available by name or alias.
-///
-/// Returns `true` if the language can be loaded (statically compiled,
-/// dynamically available, or a known alias for one of these).
-Future<bool> hasLanguage({required String name}) =>
-    RustLib.instance.api.crateHasLanguage(name: name);
-
-/// Return the number of available languages.
-///
-/// Includes statically compiled languages, dynamically loadable languages,
-/// and aliases.
-Future<PlatformInt64> languageCount() =>
-    RustLib.instance.api.crateLanguageCount();
-
-/// Process source code and extract file intelligence using the global registry.
-///
-/// Parses the source with tree-sitter and extracts metrics, structure, imports,
-/// exports, comments, docstrings, symbols, diagnostics, and/or chunks based on
-/// the flags set in `ProcessConfig`.
-///
-/// **Errors:**
-///
-/// Returns `Error.InvalidRange` if the config carries a zero-valued limit or
-/// the source exceeds `ProcessConfig.max_source_bytes`,
-/// `Error.ParseTimeout` if the parse exceeds
-/// `ProcessConfig.parse_timeout_ms`, `Error.LanguageNotFound` if the
-/// language is unknown, or `Error.ParseFailed` if parsing yields no tree.
-Future<ProcessResult> process({
-  required String source,
-  required ProcessConfig config,
-}) => RustLib.instance.api.crateProcess(source: source, config: config);
-
-/// Initialize the language pack with the given configuration.
-///
-/// Applies any custom cache directory, then downloads all languages and groups
-/// specified in the config. This is the recommended entry point when you want
-/// to pre-warm the cache before use.
-///
-/// **Errors:**
-///
-/// Returns an error if configuration cannot be applied or if downloads fail.
-Future<void> init({required PackConfig config}) =>
-    RustLib.instance.api.crateInit(config: config);
-
-/// Apply download configuration without downloading anything.
-///
-/// Use this to set a custom cache directory before the first call to
-/// `get_language` or any download function. Changing the cache dir
-/// after languages have been registered has no effect on already-loaded
-/// languages.
-///
-/// `PackConfig.cache_dir` is a BASE directory, not the final libs path: this
-/// crate appends `tree-sitter-language-pack/v{version}/libs` to it, the same
-/// suffix applied to the platform default cache directory. In the example below,
-/// files actually land under `/tmp/my-parsers/tree-sitter-language-pack/v{version}/libs/`,
-/// never directly in `/tmp/my-parsers/`. Call `cache_dir` to read back the
-/// resolved, fully-suffixed path.
-///
-/// **Errors:**
-///
-/// Returns an error if the lock cannot be acquired.
-Future<void> configure({required PackConfig config}) =>
-    RustLib.instance.api.crateConfigure(config: config);
-
-/// Download specific languages to the local cache.
-///
-/// Returns the number of distinct languages available after the call. Already
-/// compiled or cached languages are included in the count.
-///
-/// Aliases are resolved before counting, so `["shell", "bash"]` names one
-/// language and returns 1.
-///
-/// **Errors:**
-///
-/// Returns an error if any language is not available in the manifest or if
-/// the download fails.
-Future<PlatformInt64> download({required List<String> names}) =>
-    RustLib.instance.api.crateDownload(names: names);
-
-/// Prefetch grammars: download any not already loadable from disk, then load every
-/// requested language into the process registry so a subsequent hot loop only parses.
-///
-/// Unlike `download()`, this does not trust in-memory availability — it downloads
-/// whenever a grammar is not actually loadable from disk (fixing the case where a
-/// known-but-not-downloaded grammar is reported present), then resolves and caches
-/// every requested language. Call it once, up front, before a parallel workload.
-///
-/// **Errors:**
-///
-/// Returns `Error.Download` if a required grammar cannot be fetched, or
-/// `Error.LanguageNotFound` if a requested name is unknown.
-Future<void> prefetch({required List<String> languages}) =>
-    RustLib.instance.api.cratePrefetch(languages: languages);
-
-/// Download all available languages from the remote manifest.
-///
-/// Downloads the platform bundle and extracts every library it contains.
-/// Languages that appear in the manifest but are absent from the bundle
-/// (e.g. grammars that failed to compile at release time) are silently
-/// skipped — they are not treated as an error.
-///
-/// Returns the total number of languages now available (statically compiled
-/// plus downloaded and cached).
-///
-/// **Errors:**
-///
-/// Returns an error if the manifest cannot be fetched or the bundle download fails.
-Future<PlatformInt64> downloadAll() => RustLib.instance.api.crateDownloadAll();
-
-/// Download every language in a named group.
-///
-/// Groups are defined by the remote manifest, not by this library, and let you
-/// ensure a curated set of related grammars in one call instead of listing each
-/// name to `download()`. Already-cached languages are skipped.
-///
-/// Call `manifest_groups` to discover the group names the manifest actually
-/// defines. The published manifest currently defines a single group, `"all"`;
-/// earlier revisions of this documentation advertised `"web"`, `"data"`, and
-/// `"systems"`, which the manifest has never contained, so every call following
-/// that example failed. Do not hardcode a group name without checking.
-///
-/// Returns the total number of languages now available (statically compiled
-/// plus downloaded and cached).
-///
-/// **Errors:**
-///
-/// Returns `Error.Download` if the manifest cannot be fetched, if the group
-/// is unknown — the message lists the groups the manifest defines — or if any
-/// constituent language fails to download.
-Future<PlatformInt64> downloadGroup({required String name}) =>
-    RustLib.instance.api.crateDownloadGroup(name: name);
-
 /// Return all language names available in the remote manifest (371).
 ///
-/// Fetches (and caches) the remote manifest to discover the full list of
-/// downloadable languages. Use `downloaded_languages` to list what is
-/// already cached locally.
+/// Delegates to a default `Pack`; use `Pack.manifest_languages` to respect a
+/// custom cache directory.
 ///
 /// **Errors:**
 ///
@@ -339,50 +164,14 @@ Future<List<String>> manifestLanguages() =>
 
 /// Return the names of every language group the remote manifest defines, sorted.
 ///
-/// Group names are manifest data, not a compile-time constant of this library, so
-/// this is the only reliable way to learn what `download_group` and
-/// `PackConfig.groups` accept. The published manifest currently defines just
-/// `"all"`.
+/// Delegates to a default `Pack`; use `Pack.manifest_groups` to respect a
+/// custom cache directory.
 ///
 /// **Errors:**
 ///
 /// Returns `Error.Download` if the manifest cannot be fetched.
 Future<List<String>> manifestGroups() =>
     RustLib.instance.api.crateManifestGroups();
-
-/// Return languages that are already downloaded and cached locally.
-///
-/// Does not perform any network requests. Returns an empty list if the
-/// cache directory does not exist or cannot be read.
-Future<List<String>> downloadedLanguages() =>
-    RustLib.instance.api.crateDownloadedLanguages();
-
-/// Delete all cached parser shared libraries.
-///
-/// Resets the cache registration so the next call to `get_language` or
-/// a download function will re-register the (now empty) cache directory.
-///
-/// **Errors:**
-///
-/// Returns an error if the cache directory cannot be removed.
-Future<void> cleanCache() => RustLib.instance.api.crateCleanCache();
-
-/// Return the effective cache directory path.
-///
-/// This is `{base}/tree-sitter-language-pack/v{version}/libs/`, where `{base}` is
-/// either the custom BASE directory set via `configure` / `init`
-/// (`PackConfig.cache_dir`) or the platform default cache directory — both are
-/// suffixed identically, so a custom `cache_dir` is never used as the final libs
-/// path. The default resolves to `~/.cache/tree-sitter-language-pack/v{version}/libs/`
-/// on a typical Unix system.
-///
-/// **Errors:**
-///
-/// Returns an error if no cache directory can be resolved: `version` is somehow
-/// invalid, or (with no custom `cache_dir` configured) the platform reports none
-/// and `TREE_SITTER_LANGUAGE_PACK_CACHE_DIR` is unset. This crate no longer falls
-/// back to the temporary directory for the latter case — see #101 H2.
-Future<String> cacheDir() => RustLib.instance.api.crateCacheDir();
 
 Future<GrammarSource> createGrammarSourceFromJson({required String json}) =>
     RustLib.instance.api.crateCreateGrammarSourceFromJson(json: json);
@@ -469,6 +258,9 @@ Future<DiagnosticSeverity> createDiagnosticSeverityFromJson({
   required String json,
 }) => RustLib.instance.api.crateCreateDiagnosticSeverityFromJson(json: json);
 
+Future<Feature> createFeatureFromJson({required String json}) =>
+    RustLib.instance.api.crateCreateFeatureFromJson(json: json);
+
 // Rust type: RustOpaqueMoi<flutter_rust_bridge::for_generated::RustAutoOpaqueInner<DownloadManager>>
 abstract class DownloadManager implements RustOpaqueInterface {
   Future<void> cleanCache();
@@ -484,35 +276,6 @@ abstract class DownloadManager implements RustOpaqueInterface {
 
 // Rust type: RustOpaqueMoi<flutter_rust_bridge::for_generated::RustAutoOpaqueInner<Language>>
 abstract class Language implements RustOpaqueInterface {}
-
-// Rust type: RustOpaqueMoi<flutter_rust_bridge::for_generated::RustAutoOpaqueInner<LanguageRegistry>>
-abstract class LanguageRegistry implements RustOpaqueInterface {
-  Future<List<String>> availableLanguages();
-
-  static Future<LanguageRegistry> default_() =>
-      RustLib.instance.api.crateLanguageRegistryDefault();
-
-  Future<Language> getLanguage({required String name});
-
-  Future<bool> hasLanguage({required String name});
-
-  Future<bool> hasParser({required String name});
-
-  Future<PlatformInt64> languageCount();
-
-  Future<GrammarSource> languageSource({required String name});
-
-  Future<List<GrammarSource>> languageSources();
-
-  // HINT: Make it `#[frb(sync)]` to let it become the default constructor of Dart class.
-  static Future<LanguageRegistry> newInstance() =>
-      RustLib.instance.api.crateLanguageRegistryNew();
-
-  Future<ProcessResult> process({
-    required String source,
-    required ProcessConfig config,
-  });
-}
 
 // Rust type: RustOpaqueMoi<flutter_rust_bridge::for_generated::RustAutoOpaqueInner<Node>>
 abstract class Node implements RustOpaqueInterface {
@@ -555,6 +318,64 @@ abstract class Node implements RustOpaqueInterface {
   Future<String> toSexp();
 
   Future<TreeCursor> walk();
+}
+
+// Rust type: RustOpaqueMoi<flutter_rust_bridge::for_generated::RustAutoOpaqueInner<Pack>>
+abstract class Pack implements RustOpaqueInterface {
+  Future<List<String>> availableLanguages();
+
+  Future<String> cacheDir();
+
+  Future<void> cleanCache();
+
+  Future<PackConfig> configuration();
+
+  static Future<Pack> default_() => RustLib.instance.api.cratePackDefault();
+
+  static Future<Pack?> discover() => RustLib.instance.api.cratePackDiscover();
+
+  Future<PlatformInt64> download({required List<String> names});
+
+  Future<PlatformInt64> downloadAll();
+
+  Future<PlatformInt64> downloadGroup({required String name});
+
+  Future<List<String>> downloadedLanguages();
+
+  Future<bool> hasLanguage({required String name});
+
+  Future<bool> hasParser({required String name});
+
+  Future<Language> language({required String name});
+
+  Future<Language> languageCacheOnly({required String name});
+
+  Future<PlatformInt64> languageCount();
+
+  Future<GrammarSource> languageSource({required String name});
+
+  Future<List<GrammarSource>> languageSources();
+
+  Future<Language> languageWithDeadline({
+    required String name,
+    required double deadlineSecs,
+  });
+
+  Future<List<String>> manifestGroups();
+
+  Future<List<String>> manifestLanguages();
+
+  // HINT: Make it `#[frb(sync)]` to let it become the default constructor of Dart class.
+  static Future<Pack> newInstance() => RustLib.instance.api.cratePackNew();
+
+  Future<Parser> parser({required String name});
+
+  Future<void> prefetch({required List<String> languages});
+
+  Future<ProcessResult> process({
+    required String source,
+    required ProcessConfig config,
+  });
 }
 
 // Rust type: RustOpaqueMoi<flutter_rust_bridge::for_generated::RustAutoOpaqueInner<Parser>>
@@ -1148,11 +969,12 @@ sealed class Error with _$Error {
       Error_InvalidRange;
 
   /// A parser download from GitHub releases failed.
-  const factory Error.download({required String field0}) = Error_Download;
+  const factory Error.download({required String message, String? url}) =
+      Error_Download;
 
   /// The downloaded file's SHA-256 digest did not match the manifest's expected value.
   const factory Error.checksumMismatch({
-    required String file,
+    required String path,
     required String expected,
     required String actual,
   }) = Error_ChecksumMismatch;
@@ -1163,13 +985,15 @@ sealed class Error with _$Error {
   /// A language acquisition exceeded the caller's wall-clock deadline.
   ///
   /// Raised only when an acquisition supplies a deadline through
-  /// [`get_language_with_deadline`](crate::get_language_with_deadline).
+  /// [`Pack::language_with_deadline`](crate::Pack::language_with_deadline).
   /// The deadline covers the in-process and cross-process cache-lock waits, DNS
   /// resolution, redirects, the manifest request and the complete platform
   /// bundle download. Without a deadline the network timeout stays at the
   /// default 60 seconds and surfaces as [`Error::Download`].
-  const factory Error.acquisitionTimeout({required double deadlineSecs}) =
-      Error_AcquisitionTimeout;
+  const factory Error.acquisitionTimeout({
+    required double deadlineSecs,
+    required String phase,
+  }) = Error_AcquisitionTimeout;
 
   /// A cache-only acquisition found the requested language absent from the cache.
   ///
@@ -1187,9 +1011,10 @@ sealed class Error with _$Error {
   /// serves bytes other than the published ones is refused here, before anything
   /// reaches the cache.
   const factory Error.untrustedBundle({
-    required String platform,
-    required String manifest,
-    required String embedded,
+    required String path,
+    required String reason,
+    String? expected,
+    String? actual,
   }) = Error_UntrustedBundle;
 
   /// A cached parser library failed verification before it was loaded.
@@ -1199,7 +1024,7 @@ sealed class Error with _$Error {
   /// library was removed, so the next acquisition downloads it again; offline,
   /// the language is unavailable rather than silently loaded unverified.
   const factory Error.untrustedLibrary({
-    required String file,
+    required String path,
     required String reason,
   }) = Error_UntrustedLibrary;
 }
@@ -1246,6 +1071,37 @@ enum ExportKind {
 
   /// A re-export from another module (e.g., `export { foo } from 'bar'`).
   reExport,
+}
+
+/// One analysis feature the `process` pipeline can extract.
+///
+/// A [`ProcessConfig`] carries the enabled set in [`ProcessConfig::features`].
+/// The default set is [`Feature::DEFAULT`]: [`Feature::Structure`],
+/// [`Feature::Imports`], and [`Feature::Exports`].
+enum Feature {
+  /// Structural items: functions, classes, structs, and so on.
+  structure,
+
+  /// Import statements.
+  imports,
+
+  /// Export statements.
+  exports,
+
+  /// Comments.
+  comments,
+
+  /// Docstrings and doc comments.
+  docstrings,
+
+  /// Symbol definitions.
+  symbols,
+
+  /// Parse diagnostics.
+  diagnostics,
+
+  /// Hierarchical key/value data extraction for data-format files.
+  dataExtraction,
 }
 
 /// Aggregate metrics for a source file.
@@ -1612,9 +1468,7 @@ class Point {
           column == other.column;
 }
 
-/// Configuration for the `process()` function.
-///
-/// Controls which analysis features are enabled and whether chunking is performed.
+/// Configuration for `process`.
 ///
 /// # Examples
 ///
@@ -1634,26 +1488,16 @@ class ProcessConfig {
   /// Language name (required).
   final String language;
 
-  /// Extract structural items (functions, classes, etc.). Default: true.
-  final bool structure;
-
-  /// Extract import statements. Default: true.
-  final bool imports;
-
-  /// Extract export statements. Default: true.
-  final bool exports;
-
-  /// Extract comments. Default: false.
-  final bool comments;
-
-  /// Extract docstrings. Default: false.
-  final bool docstrings;
-
-  /// Extract symbol definitions. Default: false.
-  final bool symbols;
-
-  /// Include parse diagnostics. Default: false.
-  final bool diagnostics;
+  /// Analysis features to extract.
+  ///
+  /// `None` (the default) uses [`Feature::DEFAULT`]: structure, imports, and exports.
+  /// `Some(vec![])` disables every feature, which is what [`ProcessConfig::minimal`]
+  /// produces. `Some(vec![...])` enables exactly the listed features.
+  ///
+  /// `None` exists so a binding constructor that omits the field inherits the default
+  /// set. A non-empty default list rendered into C# and WASM as a field initializer
+  /// becomes a list of string or bare enum literals, which does not compile.
+  final List<Feature>? features;
 
   /// Maximum chunk size in bytes. `None` disables chunking.
   ///
@@ -1662,26 +1506,6 @@ class ProcessConfig {
   /// limit previously produced an empty chunk list and silently discarded the
   /// whole source; use `None` to mean "do not chunk".
   final PlatformInt64? chunkMaxSize;
-
-  /// Extract hierarchical key/value data tree from data-format files. Default: false.
-  ///
-  /// When `true`, [`ProcessResult::data`](crate::ProcessResult::data) is populated
-  /// with a [`DataNode`](crate::DataNode) tree for supported languages: JSON, YAML,
-  /// TOML, `.properties`, HCL/HOCON, INI, editorconfig, KDL, CUE, CSV, PSV, PO,
-  /// nginx config, Caddy config, XML, and DTD.
-  ///
-  /// For languages outside this set the field is left as `None`.
-  ///
-  /// # Example
-  ///
-  /// ```no_run
-  /// use tree_sitter_language_pack::{ProcessConfig, process};
-  ///
-  /// let config = ProcessConfig::new("json").with_data_extraction(true);
-  /// let result = process(r#"{"host": "localhost"}"#, &config).unwrap();
-  /// assert!(result.data.is_some());
-  /// ```
-  final bool dataExtraction;
 
   /// Reject source longer than this many bytes instead of parsing it.
   /// Default: `None` (unbounded).
@@ -1708,15 +1532,8 @@ class ProcessConfig {
 
   const ProcessConfig({
     required this.language,
-    required this.structure,
-    required this.imports,
-    required this.exports,
-    required this.comments,
-    required this.docstrings,
-    required this.symbols,
-    required this.diagnostics,
+    this.features,
     this.chunkMaxSize,
-    required this.dataExtraction,
     this.maxSourceBytes,
     this.parseTimeoutMs,
   });
@@ -1724,15 +1541,8 @@ class ProcessConfig {
   @override
   int get hashCode =>
       language.hashCode ^
-      structure.hashCode ^
-      imports.hashCode ^
-      exports.hashCode ^
-      comments.hashCode ^
-      docstrings.hashCode ^
-      symbols.hashCode ^
-      diagnostics.hashCode ^
+      features.hashCode ^
       chunkMaxSize.hashCode ^
-      dataExtraction.hashCode ^
       maxSourceBytes.hashCode ^
       parseTimeoutMs.hashCode;
 
@@ -1742,15 +1552,8 @@ class ProcessConfig {
       other is ProcessConfig &&
           runtimeType == other.runtimeType &&
           language == other.language &&
-          structure == other.structure &&
-          imports == other.imports &&
-          exports == other.exports &&
-          comments == other.comments &&
-          docstrings == other.docstrings &&
-          symbols == other.symbols &&
-          diagnostics == other.diagnostics &&
+          features == other.features &&
           chunkMaxSize == other.chunkMaxSize &&
-          dataExtraction == other.dataExtraction &&
           maxSourceBytes == other.maxSourceBytes &&
           parseTimeoutMs == other.parseTimeoutMs;
 }
@@ -1759,19 +1562,20 @@ class ProcessConfig {
 ///
 /// Contains metrics, structural analysis, imports/exports, comments,
 /// docstrings, symbols, diagnostics, and optionally chunked code segments.
-/// Fields are populated based on the `ProcessConfig` flags.
+/// Fields are populated based on the `Feature` values in
+/// `features`.
 ///
 /// # Fields
 ///
 /// - `language` - The language used for parsing
 /// - `metrics` - Always computed: line counts, byte sizes, error counts
-/// - `structure` - Functions, classes, structs (when `config.structure = true`)
-/// - `imports` - Import statements (when `config.imports = true`)
-/// - `exports` - Export statements (when `config.exports = true`)
-/// - `comments` - Comments (when `config.comments = true`)
-/// - `docstrings` - Docstrings (when `config.docstrings = true`)
-/// - `symbols` - Symbol definitions (when `config.symbols = true`)
-/// - `diagnostics` - Parse errors (when `config.diagnostics = true`)
+/// - `structure` - Functions, classes, structs (with `Structure`)
+/// - `imports` - Import statements (with `Imports`)
+/// - `exports` - Export statements (with `Exports`)
+/// - `comments` - Comments (with `Comments`)
+/// - `docstrings` - Docstrings (with `Docstrings`)
+/// - `symbols` - Symbol definitions (with `Symbols`)
+/// - `diagnostics` - Parse errors (with `Diagnostics`)
 /// - `chunks` - Chunked code segments (when `config.chunk_max_size` is set)
 class ProcessResult {
   /// The language name used to parse the source file.

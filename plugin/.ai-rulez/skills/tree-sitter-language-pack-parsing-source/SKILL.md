@@ -71,7 +71,7 @@ structure or piping to a grammar tool.
 
 Read `has_errors` to know whether the parse produced any error nodes — a
 fast syntax check. For positioned, per-error detail use
-`ts-pack process <file> --diagnostics` (see `tree-sitter-language-pack-extracting-code-structure`).
+`ts-pack process <file> --features diagnostics` (see `tree-sitter-language-pack-extracting-code-structure`).
 
 ## Examples
 

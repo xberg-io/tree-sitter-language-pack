@@ -2,19 +2,19 @@
   "source": "plugin/skills",
   "skill_count": 7,
   "files": {
-    "tree-sitter-language-pack/SKILL.md": "b2f97dfddbb80ca3d3c14bd7306ba0bb594d77b172ced0c34e139d01d0992269",
-    "tree-sitter-language-pack/index.md": "bc254386e90ad89eec925e83f529fa5c3c68b1ec71a469299f5525cdb9477208",
-    "tree-sitter-language-pack-chunking-for-llms/SKILL.md": "cd0365a2f8cc7d164ab2778f49ae5d33fc8c3ba4702eb1cebdd2a180f5fb0ebe",
-    "tree-sitter-language-pack-chunking-for-llms/index.md": "05389d5b34989355ba2dddb10e1a0fd5363a62f05a84793a0c74c9a1c64091ab",
-    "tree-sitter-language-pack-detecting-languages/SKILL.md": "b00ad069d5a4c5b5360cb383f9330670e0e4656d4c93a87d5571671b99f35dc1",
-    "tree-sitter-language-pack-detecting-languages/index.md": "5338e073a6115a6ec593adefa30af84a2dd447963f5f053e60bfcb477c2f1f09",
-    "tree-sitter-language-pack-extracting-code-structure/SKILL.md": "8e531d4189a33c9a0c80022cd65dc768a6faddb3ad251b7eb2c18fe2ac507d62",
-    "tree-sitter-language-pack-extracting-code-structure/index.md": "598a5869bbeff02e662f7b1729f5267d32629b55dadcbcb8b556aa535762f04c",
-    "tree-sitter-language-pack-managing-parsers/SKILL.md": "bca7dace6bc071331ada4ec99c70aeab02eeb2fecbaf43ad9f7a7826b9b1fd42",
-    "tree-sitter-language-pack-managing-parsers/index.md": "6d6c35b849c4d94c51a93a265bddf2c7d8c020c81b8a48f928f9fef240ea8a34",
-    "tree-sitter-language-pack-parsing-source/SKILL.md": "ee47d915575405df220824bf95f07f45a51055de590cb9cf8cd20c72a05ceaba",
-    "tree-sitter-language-pack-parsing-source/index.md": "b18ccf04134953a47dc3c979c0cd86998b3b249954a82d5070472d8bc95700da",
-    "tree-sitter-language-pack-using-the-mcp-server/SKILL.md": "2e05cd459ba6eb14f03134763cd163a97625c7db584d37b1c746e4316717ff30",
-    "tree-sitter-language-pack-using-the-mcp-server/index.md": "c3a10215747be37f689601eb0ba01ccf5ba277a430b12fccac796050bc2d3b74"
+    "tree-sitter-language-pack/SKILL.md": "785fbaf9ec091404bed5db7b5fc4ca98175e879d3dc7e5c4fa59364b3e648f37",
+    "tree-sitter-language-pack/index.md": "ad2a39adc2043a47c9335460c6f20eb76a61f36c5875e8f212a52381f204ae73",
+    "tree-sitter-language-pack-chunking-for-llms/SKILL.md": "09d2f1c2eb8d2c9fabf87e43fe2c0cd40260129abd3e5f7b351ab2c7d6c6c29f",
+    "tree-sitter-language-pack-chunking-for-llms/index.md": "e1b707e95fab2f0adb9c9e96668ddbd021c519b6c5c0b830d63b5bed4ac1c78c",
+    "tree-sitter-language-pack-detecting-languages/SKILL.md": "b1a9e606e18424d5ad154e25552a61ffef52f2c77278b4019f9bcd7489ccb136",
+    "tree-sitter-language-pack-detecting-languages/index.md": "02da067320e7a3d79ad7fba0d3e302fea1972702166d87ce9baab37b4c898ec9",
+    "tree-sitter-language-pack-extracting-code-structure/SKILL.md": "c3027302abfaa065991f6d515805b10fc47dd8d572a408ef158c5f61dd65ff7a",
+    "tree-sitter-language-pack-extracting-code-structure/index.md": "9ef10c674314b41b71b66e7d5c03d83973b655c0dc78d6e4573a7e8c0842f7d2",
+    "tree-sitter-language-pack-managing-parsers/SKILL.md": "bb098334dd555aa339d3598e778a81bfa537195d42f5bcef8b1ba50c8bb219f5",
+    "tree-sitter-language-pack-managing-parsers/index.md": "67fa444589c8ba41e500086e844a2b415db4b9e4dc59fcc590e2c549791d50ec",
+    "tree-sitter-language-pack-parsing-source/SKILL.md": "38d2785e82737b3dcf5bb0a97d0f69c79b164872c2b320f36fa81b70bc8e6791",
+    "tree-sitter-language-pack-parsing-source/index.md": "1ce2741f29538ced0c57baa8b8cb5b6dba9c050fc1408c8f3b8237505ce363f4",
+    "tree-sitter-language-pack-using-the-mcp-server/SKILL.md": "31dfb02d6fd87f69af9cd79f24144d310942f13f20dda214059598f0ca756ef9",
+    "tree-sitter-language-pack-using-the-mcp-server/index.md": "e27073736b643ab2ed95e3c01d41624a37b64d4eba7b3a5deb8c9f295254af37"
   }
 }

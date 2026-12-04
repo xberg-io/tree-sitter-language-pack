@@ -34,7 +34,7 @@ Python, TypeScript, Rust, and Go.
 
 ### `parse`
 
-Measures `get_parser(...).parse(...)` across all four languages at all three sizes. This is
+Measures `Pack::new().parser(...).parse(...)` across all four languages at all three sizes. This is
 the baseline — a single tree-sitter parse with no post-processing.
 
 12 cases: `python/small`, `python/medium`, `python/large`, `typescript/small`,
@@ -81,7 +81,7 @@ The practical effect depends on how much work happens *outside* the lock:
 So: parallelism helps when you enable real extraction work, and hurts when you do not. If you
 only need raw trees, one thread is usually the fastest configuration.
 
-Only 2 of the 371 grammars (`jsonnet` and `properties`) actually require this serialization;
+Only 2 of the 426 grammars (`jsonnet` and `properties`) actually require this serialization;
 the lock is global because it is applied before the grammar is known.
 
 ## Reading Criterion output

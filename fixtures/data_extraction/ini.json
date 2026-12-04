@@ -11,7 +11,12 @@
       "source_code": "host=localhost\nport=8080\n",
       "config": {
         "language": "ini",
-        "data_extraction": true
+        "features": [
+          "structure",
+          "imports",
+          "exports",
+          "data_extraction"
+        ]
       }
     },
     "assertions": [
@@ -46,7 +51,12 @@
       "source_code": "[database]\nhost=localhost\nport=5432\n",
       "config": {
         "language": "ini",
-        "data_extraction": true
+        "features": [
+          "structure",
+          "imports",
+          "exports",
+          "data_extraction"
+        ]
       }
     },
     "assertions": [

@@ -42,7 +42,7 @@ Chunking composes with the other `process` features, so you can attach
 structure metadata to each request:
 
 ```bash
-ts-pack process src/service.py --structure --chunk-size 3000 \
+ts-pack process src/service.py --features structure --chunk-size 3000 \
   | jq '{chunks: (.chunks | length), functions: (.structure | length)}'
 ```
 
@@ -66,10 +66,10 @@ CLI's `--chunk-size` flag sets. `ProcessConfig` is a frozen dataclass, so
 pass it to the constructor:
 
 ```python
-from tree_sitter_language_pack import process, ProcessConfig
+from tree_sitter_language_pack import Pack, ProcessConfig
 
 config = ProcessConfig("python", chunk_max_size=2500)
-result = process(source_code, config)
+result = Pack.new().process(source_code, config)
 for chunk in result.chunks:          # ProcessResult is an object, not a dict
     send_to_llm(chunk.content)
 ```

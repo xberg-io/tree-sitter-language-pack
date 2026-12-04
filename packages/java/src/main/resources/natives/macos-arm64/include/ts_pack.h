@@ -135,6 +135,14 @@ typedef struct TS_PACKExportInfo TS_PACKExportInfo;
  */
 typedef struct TS_PACKExportKind TS_PACKExportKind;
 /**
+ * One analysis feature the `process` pipeline can extract.
+ *
+ * A `ProcessConfig` carries the enabled set in `ProcessConfig.features`.
+ * The default set is `Feature.DEFAULT`: `Feature.Structure`,
+ * `Feature.Imports`, and `Feature.Exports`.
+ */
+typedef struct TS_PACKFeature TS_PACKFeature;
+/**
  * Aggregate metrics for a source file.
  */
 typedef struct TS_PACKFileMetrics TS_PACKFileMetrics;
@@ -157,26 +165,6 @@ typedef struct TS_PACKImportInfo TS_PACKImportInfo;
 typedef struct TS_PACKInputEdit TS_PACKInputEdit;
 typedef uint64_t TS_PACKLanguage;
 /**
- * Thread-safe registry of tree-sitter language parsers.
- *
- * Manages both statically compiled and dynamically loaded language grammars.
- * Use `LanguageRegistry.new()` for the default registry, or access the
- * global instance via the module-level convenience functions
- * (`get_language`, `available_languages`, etc.).
- * \code
- * use tree_sitter_language_pack::{LanguageRegistry, ProcessConfig};
- *
- * let registry = LanguageRegistry::new();
- * let langs = registry.available_languages();
- * println!("Available: {:?}", langs);
- *
- * let config = ProcessConfig::new("python").all();
- * let result = registry.process("def hello(): pass", &config).unwrap();
- * println!("Structure: {:?}", result.structure);
- * \endcode
- */
-typedef uint64_t TS_PACKLanguageRegistry;
-/**
  * A single syntax node within a `Tree`.
  *
  * Nodes hold a strong reference to their parent tree so they remain valid
@@ -184,10 +172,19 @@ typedef uint64_t TS_PACKLanguageRegistry;
  */
 typedef uint64_t TS_PACKNode;
 /**
+ * An explicit handle to a configured language pack.
+ *
+ * Construct one with `Pack.new` for defaults, `Pack.with_config` to apply
+ * an explicit configuration, or `Pack.discover` to read `language-pack.toml`
+ * from the filesystem. Every method takes `&self`; a `Pack` is `Send + Sync` and
+ * may be shared across threads.
+ */
+typedef uint64_t TS_PACKPack;
+/**
  * Configuration for the tree-sitter language pack.
  *
- * Controls cache directory and which languages to pre-download.
- * Can be loaded from a TOML file, constructed programmatically,
+ * Controls the cache directory and the language/group lists a caller or the CLI
+ * can pre-download. Can be loaded from a TOML file, constructed programmatically,
  * or passed as a dict/object from language bindings.
  * \code
  * use tree_sitter_language_pack::PackConfig;
@@ -218,9 +215,7 @@ typedef uint64_t TS_PACKParser;
  */
 typedef struct TS_PACKPoint TS_PACKPoint;
 /**
- * Configuration for the `process()` function.
- *
- * Controls which analysis features are enabled and whether chunking is performed.
+ * Configuration for `process`.
  * \code
  * use tree_sitter_language_pack::ProcessConfig;
  *
@@ -240,19 +235,20 @@ typedef struct TS_PACKProcessConfig TS_PACKProcessConfig;
  *
  * Contains metrics, structural analysis, imports/exports, comments,
  * docstrings, symbols, diagnostics, and optionally chunked code segments.
- * Fields are populated based on the `ProcessConfig` flags.
+ * Fields are populated based on the `Feature` values in
+ * `features`.
  *
  * # Fields
  *
  * - `language` - The language used for parsing
  * - `metrics` - Always computed: line counts, byte sizes, error counts
- * - `structure` - Functions, classes, structs (when `config.structure = true`)
- * - `imports` - Import statements (when `config.imports = true`)
- * - `exports` - Export statements (when `config.exports = true`)
- * - `comments` - Comments (when `config.comments = true`)
- * - `docstrings` - Docstrings (when `config.docstrings = true`)
- * - `symbols` - Symbol definitions (when `config.symbols = true`)
- * - `diagnostics` - Parse errors (when `config.diagnostics = true`)
+ * - `structure` - Functions, classes, structs (with `Structure`)
+ * - `imports` - Import statements (with `Imports`)
+ * - `exports` - Export statements (with `Exports`)
+ * - `comments` - Comments (with `Comments`)
+ * - `docstrings` - Docstrings (with `Docstrings`)
+ * - `symbols` - Symbol definitions (with `Symbols`)
+ * - `diagnostics` - Parse errors (with `Diagnostics`)
  * - `chunks` - Chunked code segments (when `config.chunk_max_size` is set)
  */
 typedef struct TS_PACKProcessResult TS_PACKProcessResult;
@@ -337,6 +333,8 @@ enum TS_PACKAlefFfiErrorCode
   TreeSitterLanguagePackErrorCacheLock = 112,
   TreeSitterLanguagePackErrorAcquisitionTimeout = 113,
   TreeSitterLanguagePackErrorCacheMiss = 114,
+  TreeSitterLanguagePackErrorUntrustedBundle = 115,
+  TreeSitterLanguagePackErrorUntrustedLibrary = 116,
 };
 #if __STDC_VERSION__ >= 202311L
 typedef enum TS_PACKAlefFfiErrorCode TS_PACKAlefFfiErrorCode;
@@ -965,7 +963,7 @@ TS_PACKAlefHandle ts_pack_download_manager_new(const char *version);
  * Derived from the on-disk cache filenames, one canonical name per file, plus
  * every alias that resolves to it (via `aliases_for`) â so
  * this list agrees with the user-facing
- * `LanguageRegistry::available_languages` (crate::LanguageRegistry::available_languages)
+ * `Pack::available_languages` (crate::Pack::available_languages)
  * about which names are "available"; both report `"shell"` once `bash` is
  * cached, for example. A previous version reported canonical names only,
  * which could never agree with `available_languages()`. See #107.
@@ -1402,157 +1400,6 @@ TS_PACKAlefHandle ts_pack_input_edit_new_end_position(TS_PACKAlefHandle handle);
 void ts_pack_language_free(TS_PACKAlefHandle handle);
 
 /**
- * Free a `LanguageRegistry` handle.
- * # Safety
- * Handle must have been returned by this library, or be zero.
- */
-void ts_pack_language_registry_free(TS_PACKAlefHandle handle);
-
-TS_PACKAlefHandle ts_pack_language_registry_new(void);
-
-/**
- * Get a tree-sitter `Language` by name.
- *
- * Resolves aliases (e.g., `"shell"` -> `"bash"`, `"makefile"` -> `"make"`),
- * then looks up the language in the static table. When the `dynamic-loading`
- * feature is enabled, falls back to loading a shared library on demand.
- * \note Returns `Error.LanguageNotFound` if the name (after alias resolution)
- * does not match any known grammar.
- * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
- * freed with the appropriate free function.
- */
-TS_PACKAlefHandle ts_pack_language_registry_get_language(TS_PACKAlefHandle this_,
-                                                         const char *name);
-
-/**
- * List all available language names, sorted and deduplicated.
- *
- * Includes statically compiled languages, dynamically loadable languages
- * (if the `dynamic-loading` feature is enabled), and all configured aliases.
- * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
- * freed with the appropriate free function.
- */
-char *ts_pack_language_registry_available_languages(TS_PACKAlefHandle this_);
-
-/**
- * Check whether this language can be parsed right now, without downloading.
- *
- * Resolves aliases, then answers from exactly the lookup
- * `get_language` (Self::get_language) performs: the statically compiled
- * table, the already-loaded dynamic grammars, and the parser shared
- * libraries present in the primary and extra (download-cache) library
- * directories. It never performs network I/O.
- *
- * A previous implementation consulted only the statically compiled table.
- * That table is empty in every build that does not set `TSLP_LANGUAGES`,
- * so the function answered `false` for languages this registry parses
- * perfectly well.
- *
- * Contrast `has_language` (Self::has_language), which is also `true` for a
- * grammar that is merely *known to the manifest* and would have to be
- * downloaded first. The pair distinguishes "we can parse it offline, now"
- * from "we recognise the name".
- *
- * The first `true` answer for a dynamic grammar loads its shared library:
- * loading is the only way to know the grammar is usable, since a truncated
- * or wrong-architecture library exists on disk but cannot parse. Loads are
- * cached process-wide, so repeat calls are cheap.
- *
- * ```no_run
- * use tree_sitter_language_pack::{detect_language_from_extension, LanguageRegistry};
- *
- * let registry = LanguageRegistry::new();
- * // Extension detection uses the static ext table for all 371 grammars.
- * let lang = detect_language_from_extension("feature"); // always returns Some("gherkin")
- * // Parser availability depends on what is compiled in or cached on disk.
- * let can_parse = lang.map(|name| registry.has_parser(name)).unwrap_or(false);
- * ```
- * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
- * freed with the appropriate free function.
- */
-int32_t ts_pack_language_registry_has_parser(TS_PACKAlefHandle this_,
-                                             const char *name);
-
-/**
- * Check whether a language is available by name or alias.
- *
- * Returns `true` if the language can be loaded, either from the static
- * table or from a dynamic library on disk.
- *
- * Every branch is one more way to answer `true`, so they are ordered
- * cheapest-first and the filesystem is only consulted once every in-memory
- * source has said no. Probing the loaded-grammar map and the manifest ahead
- * of the `stat` calls is what keeps this off the syscall path for the
- * languages a process actually uses.
- * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
- * freed with the appropriate free function.
- */
-int32_t ts_pack_language_registry_has_language(TS_PACKAlefHandle this_,
-                                               const char *name);
-
-/**
- * Return the embedded grammar identity for a language.
- *
- * The identity is generated at build time from `sources/grammars.lock.json`;
- * no file is hashed and no library is loaded, so a downloaded grammar and a
- * cached one report the same value. Aliases resolve to their canonical
- * language.
- * \note Returns `Error.LanguageNotFound` when the name is not a known language.
- * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
- * freed with the appropriate free function.
- * \code
- * use tree_sitter_language_pack::LanguageRegistry;
- *
- * let registry = LanguageRegistry::new();
- * let source = registry.language_source("shell")?;
- * assert_eq!(source.language, "bash");
- * assert!(source.source_hash.starts_with("blake3:"));
- * \endcode
- */
-TS_PACKAlefHandle ts_pack_language_registry_language_source(TS_PACKAlefHandle this_,
-                                                            const char *name);
-
-/**
- * Return the embedded grammar identity for every known language, sorted by name.
- *
- * Does not depend on what is downloaded or compiled into this build.
- * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
- * freed with the appropriate free function.
- */
-char *ts_pack_language_registry_language_sources(TS_PACKAlefHandle this_);
-
-/**
- * Return the total number of available languages (including aliases).
- *
- * Counts the same set `available_languages` (Self::available_languages)
- * lists, without materialising or sorting it.
- * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
- * freed with the appropriate free function.
- */
-uintptr_t ts_pack_language_registry_language_count(TS_PACKAlefHandle this_);
-
-/**
- * Parse source code and extract file intelligence based on config in a single pass.
- * \note Returns `Error.InvalidRange` if the config is invalid (see
- * `ProcessConfig::validate` (crate::ProcessConfig::validate)) or if the source
- * exceeds the configured
- * `max_source_bytes` (crate::ProcessConfig::max_source_bytes);
- * `Error.LanguageNotFound` if the language is unknown; or
- * `Error.ParseFailed` if parsing produces no tree.
- * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
- * freed with the appropriate free function.
- */
-TS_PACKAlefHandle ts_pack_language_registry_process(TS_PACKAlefHandle this_,
-                                                    const char *source,
-                                                    TS_PACKAlefHandle config);
-
-/**
- * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
- * freed with the appropriate free function.
- */
-TS_PACKAlefHandle ts_pack_language_registry_default(void);
-
-/**
  * Free a `Node` handle.
  * # Safety
  * Handle must have been returned by this library, or be zero.
@@ -1710,6 +1557,257 @@ char *ts_pack_node_to_sexp(TS_PACKAlefHandle this_);
 TS_PACKAlefHandle ts_pack_node_walk(TS_PACKAlefHandle this_);
 
 /**
+ * Free a `Pack` handle.
+ * # Safety
+ * Handle must have been returned by this library, or be zero.
+ */
+void ts_pack_pack_free(TS_PACKAlefHandle handle);
+
+TS_PACKAlefHandle ts_pack_pack_new(void);
+
+/**
+ * Discover `language-pack.toml` and build a pack from it.
+ *
+ * Searches the current directory and its parents, then the platform config
+ * directory. Returns `Ok(None)` when no candidate file exists. A candidate
+ * that exists but cannot be parsed is reported as an error rather than being
+ * silently ignored.
+ * \note Returns an error if a discovered file is unreadable or malformed, or if the
+ * resulting configuration cannot be applied.
+ * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
+ * freed with the appropriate free function.
+ */
+TS_PACKAlefHandle ts_pack_pack_discover(void);
+
+/**
+ * A copy of the configuration this pack was built with.
+ * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
+ * freed with the appropriate free function.
+ */
+TS_PACKAlefHandle ts_pack_pack_configuration(TS_PACKAlefHandle this_);
+
+/**
+ * Get a tree-sitter `Language` by name using this pack.
+ *
+ * Resolves aliases (e.g. `"shell"` -> `"bash"`). With the `download` feature
+ * enabled, fetches the parser from the release host when it is not already
+ * available locally.
+ * \note Returns `Error.LanguageNotFound` for an unknown name, or
+ * `Error.Download` when auto-download fails.
+ * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
+ * freed with the appropriate free function.
+ */
+TS_PACKAlefHandle ts_pack_pack_language(TS_PACKAlefHandle this_,
+                                        const char *name);
+
+/**
+ * Get a tree-sitter `Language` bounded by a wall-clock deadline.
+ *
+ * Behaves like `Pack.language`, but the complete acquisition â in-process
+ * and cross-process cache-lock waits, DNS, redirects, the manifest request
+ * and the platform-bundle download â draws from `deadline_secs`.
+ * \note Returns `Error.Config` when `deadline_secs` is not positive and finite,
+ * `Error.AcquisitionTimeout` when the budget expires, or any error
+ * `Pack.language` can return.
+ * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
+ * freed with the appropriate free function.
+ */
+TS_PACKAlefHandle ts_pack_pack_language_with_deadline(TS_PACKAlefHandle this_,
+                                                      const char *name,
+                                                      double deadline_secs);
+
+/**
+ * Get a tree-sitter `Language` without any network access.
+ *
+ * Returns a statically compiled grammar, an already-loaded dynamic grammar, or
+ * one whose shared library is present in this pack's cache. Anything else is
+ * `Error.CacheMiss`; the manifest is never fetched.
+ * \note Returns `Error.CacheMiss` when the grammar is known but not cached, or
+ * `Error.LanguageNotFound` for an unknown name.
+ * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
+ * freed with the appropriate free function.
+ */
+TS_PACKAlefHandle ts_pack_pack_language_cache_only(TS_PACKAlefHandle this_,
+                                                   const char *name);
+
+/**
+ * Get a `Parser` pre-configured for the given language.
+ * \note Returns any error `Pack.language` can return, or `Error.ParserSetup`
+ * when the language cannot be applied to a parser.
+ * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
+ * freed with the appropriate free function.
+ */
+TS_PACKAlefHandle ts_pack_pack_parser(TS_PACKAlefHandle this_,
+                                      const char *name);
+
+/**
+ * Process source code and extract file intelligence using this pack.
+ * \note Returns `Error.InvalidRange` for a zero-valued limit or source larger
+ * than `ProcessConfig.max_source_bytes`, `Error.ParseTimeout` when the
+ * parse exceeds `ProcessConfig.parse_timeout_ms`, `Error.LanguageNotFound`
+ * for an unknown language, or `Error.ParseFailed` when parsing yields no tree.
+ * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
+ * freed with the appropriate free function.
+ */
+TS_PACKAlefHandle ts_pack_pack_process(TS_PACKAlefHandle this_,
+                                       const char *source,
+                                       TS_PACKAlefHandle config);
+
+/**
+ * List all available language names (sorted, deduplicated, includes aliases).
+ * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
+ * freed with the appropriate free function.
+ */
+char *ts_pack_pack_available_languages(TS_PACKAlefHandle this_);
+
+/**
+ * Return languages already downloaded and cached locally for this pack.
+ *
+ * Performs no network requests. Without the `download` feature there is no
+ * managed cache, so the result is empty.
+ * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
+ * freed with the appropriate free function.
+ */
+char *ts_pack_pack_downloaded_languages(TS_PACKAlefHandle this_);
+
+/**
+ * Check whether this language can be parsed right now, without downloading.
+ * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
+ * freed with the appropriate free function.
+ */
+int32_t ts_pack_pack_has_parser(TS_PACKAlefHandle this_,
+                                const char *name);
+
+/**
+ * Check whether a language is known by name or alias.
+ * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
+ * freed with the appropriate free function.
+ */
+int32_t ts_pack_pack_has_language(TS_PACKAlefHandle this_,
+                                  const char *name);
+
+/**
+ * Return the number of available languages, including aliases.
+ * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
+ * freed with the appropriate free function.
+ */
+uintptr_t ts_pack_pack_language_count(TS_PACKAlefHandle this_);
+
+/**
+ * Return the effective cache directory for this pack.
+ * \note Returns an error when no cache directory can be resolved; without the
+ * `download` feature there is no managed cache directory to report.
+ * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
+ * freed with the appropriate free function.
+ */
+char *ts_pack_pack_cache_dir(TS_PACKAlefHandle this_);
+
+#if defined(TS_PACK_FEATURE_DOWNLOAD)
+/**
+ * Download specific languages to this pack's cache.
+ *
+ * Returns the number of distinct languages requested after alias resolution.
+ * Already compiled or cached languages are included in that count.
+ * \note Returns an error if a language is not in the manifest or a download fails.
+ * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
+ * freed with the appropriate free function.
+ */
+uintptr_t ts_pack_pack_download(TS_PACKAlefHandle this_,
+                                const char *names);
+#endif
+
+#if defined(TS_PACK_FEATURE_DOWNLOAD)
+/**
+ * Prefetch grammars: download anything not already loadable, then load every
+ * requested language into this pack so a later hot loop only parses.
+ * \note Returns `Error.Download` when a required grammar cannot be fetched, or
+ * `Error.LanguageNotFound` for an unknown name.
+ * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
+ * freed with the appropriate free function.
+ */
+int32_t ts_pack_pack_prefetch(TS_PACKAlefHandle this_,
+                              const char *languages);
+#endif
+
+#if defined(TS_PACK_FEATURE_DOWNLOAD)
+/**
+ * Download all available languages from the remote manifest.
+ *
+ * Returns the total number of languages now available.
+ * \note Returns an error if the manifest or bundle cannot be fetched.
+ * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
+ * freed with the appropriate free function.
+ */
+uintptr_t ts_pack_pack_download_all(TS_PACKAlefHandle this_);
+#endif
+
+#if defined(TS_PACK_FEATURE_DOWNLOAD)
+/**
+ * Download every language in a named manifest group.
+ *
+ * Returns the total number of languages now available.
+ * \note Returns `Error.Download` if the manifest cannot be fetched or the group
+ * is unknown, or if a constituent language fails to download.
+ * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
+ * freed with the appropriate free function.
+ */
+uintptr_t ts_pack_pack_download_group(TS_PACKAlefHandle this_,
+                                      const char *name);
+#endif
+
+#if defined(TS_PACK_FEATURE_DOWNLOAD)
+/**
+ * Return all language names available in the remote manifest.
+ * \note Returns an error if the manifest cannot be fetched.
+ * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
+ * freed with the appropriate free function.
+ */
+char *ts_pack_pack_manifest_languages(TS_PACKAlefHandle this_);
+#endif
+
+#if defined(TS_PACK_FEATURE_DOWNLOAD)
+/**
+ * Return the names of every language group the remote manifest defines, sorted.
+ * \note Returns `Error.Download` if the manifest cannot be fetched.
+ * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
+ * freed with the appropriate free function.
+ */
+char *ts_pack_pack_manifest_groups(TS_PACKAlefHandle this_);
+#endif
+
+#if defined(TS_PACK_FEATURE_DOWNLOAD)
+/**
+ * Delete every cached parser shared library belonging to this pack's cache.
+ * \note Returns an error if the cache directory cannot be removed.
+ * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
+ * freed with the appropriate free function.
+ */
+int32_t ts_pack_pack_clean_cache(TS_PACKAlefHandle this_);
+#endif
+
+/**
+ * Return the embedded grammar identity for a language.
+ * \note Returns `Error.LanguageNotFound` for an unknown name.
+ * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
+ * freed with the appropriate free function.
+ */
+TS_PACKAlefHandle ts_pack_pack_language_source(TS_PACKAlefHandle this_,
+                                               const char *name);
+
+/**
+ * Return the embedded grammar identity for every known language, sorted by name.
+ * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
+ * freed with the appropriate free function.
+ */
+char *ts_pack_pack_language_sources(TS_PACKAlefHandle this_);
+
+/**
+ * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
+ * freed with the appropriate free function.
+ */
+TS_PACKAlefHandle ts_pack_pack_default(void);
+
+/**
  * Create a `PackConfig` from a JSON string. Returns null on failure.
  * # Safety
  * JSON string must be valid UTF-8 and null-terminated.
@@ -1799,8 +1897,10 @@ void ts_pack_parser_set_parse_timeout_ms(TS_PACKAlefHandle this_,
 /**
  * Configure the parser to use the language identified by name (e.g. `"python"`).
  *
- * Resolves the language through the global registry â auto-downloading
- * if necessary, when the `download` feature is enabled.
+ * This convenience method builds a default `Pack` and resolves the
+ * language through it â auto-downloading if necessary when the `download`
+ * feature is enabled. Prefer `parser` when you already own a
+ * configured pack.
  * \note Returns `Error.LanguageNotFound` if the language is not recognized,
  * or `Error.ParserSetup` if the language ABI is incompatible.
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
@@ -1939,53 +2039,13 @@ void ts_pack_process_config_free(TS_PACKAlefHandle handle);
 char *ts_pack_process_config_language(TS_PACKAlefHandle handle);
 
 /**
- * Get the `structure` field from a `ProcessConfig`.
+ * Get the `features` field from a `ProcessConfig`.
+ * A non-null returned pointer is owned by the caller.
+ * It must be freed with `ts_pack_free_string`.
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-int32_t ts_pack_process_config_structure(TS_PACKAlefHandle handle);
-
-/**
- * Get the `imports` field from a `ProcessConfig`.
- * # Safety
- * Pointer must be a valid handle returned by this library.
- */
-int32_t ts_pack_process_config_imports(TS_PACKAlefHandle handle);
-
-/**
- * Get the `exports` field from a `ProcessConfig`.
- * # Safety
- * Pointer must be a valid handle returned by this library.
- */
-int32_t ts_pack_process_config_exports(TS_PACKAlefHandle handle);
-
-/**
- * Get the `comments` field from a `ProcessConfig`.
- * # Safety
- * Pointer must be a valid handle returned by this library.
- */
-int32_t ts_pack_process_config_comments(TS_PACKAlefHandle handle);
-
-/**
- * Get the `docstrings` field from a `ProcessConfig`.
- * # Safety
- * Pointer must be a valid handle returned by this library.
- */
-int32_t ts_pack_process_config_docstrings(TS_PACKAlefHandle handle);
-
-/**
- * Get the `symbols` field from a `ProcessConfig`.
- * # Safety
- * Pointer must be a valid handle returned by this library.
- */
-int32_t ts_pack_process_config_symbols(TS_PACKAlefHandle handle);
-
-/**
- * Get the `diagnostics` field from a `ProcessConfig`.
- * # Safety
- * Pointer must be a valid handle returned by this library.
- */
-int32_t ts_pack_process_config_diagnostics(TS_PACKAlefHandle handle);
+char *ts_pack_process_config_features(TS_PACKAlefHandle handle);
 
 /**
  * Get the `chunk_max_size` field from a `ProcessConfig`.
@@ -2006,13 +2066,6 @@ uintptr_t ts_pack_process_config_chunk_max_size(TS_PACKAlefHandle handle);
  * Pointer must be a valid handle returned by this library.
  */
 int32_t ts_pack_process_config_has_chunk_max_size(TS_PACKAlefHandle handle);
-
-/**
- * Get the `data_extraction` field from a `ProcessConfig`.
- * # Safety
- * Pointer must be a valid handle returned by this library.
- */
-int32_t ts_pack_process_config_data_extraction(TS_PACKAlefHandle handle);
 
 /**
  * Get the `max_source_bytes` field from a `ProcessConfig`.
@@ -2087,9 +2140,6 @@ TS_PACKAlefHandle ts_pack_process_config_minimal(TS_PACKAlefHandle this_);
 
 /**
  * Enable or disable hierarchical data extraction for data-format files.
- *
- * When `true`, `ProcessResult::data` (crate::ProcessResult::data) is
- * populated with a key/value tree for supported data-format languages.
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
@@ -2121,9 +2171,8 @@ TS_PACKAlefHandle ts_pack_process_config_with_parse_timeout_ms(TS_PACKAlefHandle
 /**
  * Check that the configured limits are usable before they drive a parse.
  *
- * Called by `process` and
- * `LanguageRegistry::process` (crate::LanguageRegistry::process); call it
- * directly to reject a bad configuration early.
+ * Called by `process`; call it directly to reject a bad
+ * configuration early.
  * \note Returns `Error::InvalidRange` (crate::Error::InvalidRange) when
  * `chunk_max_size`, `max_source_bytes`, or `parse_timeout_ms` is `Some(0)`.
  * Zero is always a configuration mistake: `None` is how each of these is
@@ -2646,6 +2695,21 @@ int32_t ts_pack_export_kind_from_i32(int32_t value);
 int32_t ts_pack_export_kind_from_str(const char *name);
 
 /**
+ * Convert an integer to a `Feature` variant. Returns -1 on invalid input.
+ * # Safety
+ * Caller must ensure all pointer arguments are valid or null.
+ * Returned pointers must be freed with the appropriate free function.
+ */
+int32_t ts_pack_feature_from_i32(int32_t value);
+
+/**
+ * Convert a `Feature` serde wire value (C string) to its integer discriminant. Returns -1 on invalid input.
+ * # Safety
+ * Caller must ensure `ptr` is a valid pointer to a `c_char` or null.
+ */
+int32_t ts_pack_feature_from_str(const char *name);
+
+/**
  * Convert an integer to a `StructureKind` variant. Returns -1 on invalid input.
  * # Safety
  * Caller must ensure all pointer arguments are valid or null.
@@ -2851,122 +2915,6 @@ char *ts_pack_symbol_kind_to_json(TS_PACKAlefHandle handle);
 char *ts_pack_symbol_kind_to_string(TS_PACKAlefHandle handle);
 
 /**
- * List all available language names (sorted, deduplicated, includes aliases).
- *
- * Returns names of both statically compiled and dynamically loadable languages,
- * plus any configured aliases.
- * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
- * freed with the appropriate free function.
- * \code
- * use tree_sitter_language_pack::available_languages;
- *
- * let langs = available_languages();
- * for name in &langs {
- *     println!("{}", name);
- * }
- * \endcode
- */
-char *ts_pack_available_languages(void);
-
-/**
- * Return the byte length of the C string most recently returned by `ts_pack_available_languages` on
- * this thread. Returns 0 when the primary call returned null or failed before producing a string.
- * Enables safe slice construction in Zig and Java FFM Panama without a NUL-scan.
- * \note SAFETY: Pointer arguments are ignored and are present only to keep the companion ABI aligned
- * with `ts_pack_available_languages`.
- */
-uintptr_t ts_pack_available_languages_len(void);
-
-#if defined(TS_PACK_FEATURE_DOWNLOAD)
-/**
- * Return the effective cache directory path.
- *
- * This is `{base}/tree-sitter-language-pack/v{version}/libs/`, where `{base}` is
- * either the custom BASE directory set via `configure` / `init`
- * (`PackConfig::cache_dir`) or the platform default cache directory â both are
- * suffixed identically, so a custom `cache_dir` is never used as the final libs
- * path. The default resolves to `~/.cache/tree-sitter-language-pack/v{version}/libs/`
- * on a typical Unix system.
- * \note Returns an error if no cache directory can be resolved: `version` is somehow
- * invalid, or (with no custom `cache_dir` configured) the platform reports none
- * and `TREE_SITTER_LANGUAGE_PACK_CACHE_DIR` is unset. This crate no longer falls
- * back to the temporary directory for the latter case â see #101 H2.
- * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
- * freed with the appropriate free function.
- * \code
- * use tree_sitter_language_pack::cache_dir;
- *
- * let dir = cache_dir().unwrap();
- * println!("Cache directory: {dir}");
- * \endcode
- */
-char *ts_pack_cache_dir(void);
-#endif
-
-#if defined(TS_PACK_FEATURE_DOWNLOAD)
-/**
- * Return the byte length of the C string most recently returned by `ts_pack_cache_dir` on this thread.
- * Returns 0 when the primary call returned null or failed before producing a string. Enables safe
- * slice construction in Zig and Java FFM Panama without a NUL-scan.
- * \note SAFETY: Pointer arguments are ignored and are present only to keep the companion ABI aligned
- * with `ts_pack_cache_dir`.
- */
-uintptr_t ts_pack_cache_dir_len(void);
-#endif
-
-#if defined(TS_PACK_FEATURE_DOWNLOAD)
-/**
- * Delete all cached parser shared libraries.
- *
- * Resets the cache registration so the next call to `get_language` or
- * a download function will re-register the (now empty) cache directory.
- * \note Returns an error if the cache directory cannot be removed.
- * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
- * freed with the appropriate free function.
- * \code
- * use tree_sitter_language_pack::clean_cache;
- *
- * clean_cache().unwrap();
- * println!("Cache cleared");
- * \endcode
- */
-int32_t ts_pack_clean_cache(void);
-#endif
-
-#if defined(TS_PACK_FEATURE_DOWNLOAD)
-/**
- * Apply download configuration without downloading anything.
- *
- * Use this to set a custom cache directory before the first call to
- * `get_language` or any download function. Changing the cache dir
- * after languages have been registered has no effect on already-loaded
- * languages.
- *
- * `PackConfig::cache_dir` is a BASE directory, not the final libs path: this
- * crate appends `tree-sitter-language-pack/v{version}/libs` to it, the same
- * suffix applied to the platform default cache directory. In the example below,
- * files actually land under `/tmp/my-parsers/tree-sitter-language-pack/v{version}/libs/`,
- * never directly in `/tmp/my-parsers/`. Call `cache_dir` to read back the
- * resolved, fully-suffixed path.
- * \note Returns an error if the lock cannot be acquired.
- * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
- * freed with the appropriate free function.
- * \code
- * use std::path::PathBuf;
- * use tree_sitter_language_pack::{PackConfig, configure};
- *
- * let config = PackConfig {
- *     cache_dir: Some(PathBuf::from("/tmp/my-parsers")),
- *     languages: None,
- *     groups: None,
- * };
- * configure(&config).unwrap();
- * \endcode
- */
-int32_t ts_pack_configure(TS_PACKAlefHandle config);
-#endif
-
-/**
  * Detect language name from a file path or extension.
  *
  * This compatibility alias matches the pre-Alef Python binding API.
@@ -3081,115 +3029,6 @@ char *ts_pack_detect_language_from_path(const char *path);
  */
 uintptr_t ts_pack_detect_language_from_path_len(const char *_path);
 
-#if defined(TS_PACK_FEATURE_DOWNLOAD)
-/**
- * Download specific languages to the local cache.
- *
- * Returns the number of distinct languages available after the call. Already
- * compiled or cached languages are included in the count.
- *
- * Aliases are resolved before counting, so `["shell", "bash"]` names one
- * language and returns 1.
- * \note Returns an error if any language is not available in the manifest or if
- * the download fails.
- * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
- * freed with the appropriate free function.
- * \code
- * use tree_sitter_language_pack::download;
- *
- * let count = download(&["python", "rust", "typescript"]).unwrap();
- * println!("Ensured {} languages", count);
- * \endcode
- */
-uintptr_t ts_pack_download(const char *names);
-#endif
-
-#if defined(TS_PACK_FEATURE_DOWNLOAD)
-/**
- * Download all available languages from the remote manifest.
- *
- * Downloads the platform bundle and extracts every library it contains.
- * Languages that appear in the manifest but are absent from the bundle
- * (e.g. grammars that failed to compile at release time) are silently
- * skipped â they are not treated as an error.
- *
- * Returns the total number of languages now available (statically compiled
- * plus downloaded and cached).
- * \note Returns an error if the manifest cannot be fetched or the bundle download fails.
- * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
- * freed with the appropriate free function.
- * \code
- * use tree_sitter_language_pack::download_all;
- *
- * let count = download_all().unwrap();
- * println!("{} languages available", count);
- * \endcode
- */
-uintptr_t ts_pack_download_all(void);
-#endif
-
-#if defined(TS_PACK_FEATURE_DOWNLOAD)
-/**
- * Download every language in a named group.
- *
- * Groups are defined by the remote manifest, not by this crate, and let you
- * ensure a curated set of related grammars in one call instead of listing each
- * name to `download()`. Already-cached languages are skipped.
- *
- * Call `manifest_groups` to discover the group names the manifest actually
- * defines. The published manifest currently defines a single group, `"all"`;
- * earlier revisions of this documentation advertised `"web"`, `"data"`, and
- * `"systems"`, which the manifest has never contained, so every call following
- * that example failed. Do not hardcode a group name without checking.
- *
- * Returns the total number of languages now available (statically compiled
- * plus downloaded and cached).
- * \note Returns `Error.Download` if the manifest cannot be fetched, if the group
- * is unknown â the message lists the groups the manifest defines â or if any
- * constituent language fails to download.
- * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
- * freed with the appropriate free function.
- * \code
- * use tree_sitter_language_pack::{download_group, manifest_groups};
- *
- * let group = manifest_groups()?.into_iter().next().expect("manifest defines no groups");
- * let count = download_group(&group)?;
- * println!("{count} languages available");
- * # Ok::<(), tree_sitter_language_pack::Error>(())
- * \endcode
- */
-uintptr_t ts_pack_download_group(const char *name);
-#endif
-
-#if defined(TS_PACK_FEATURE_DOWNLOAD)
-/**
- * Return languages that are already downloaded and cached locally.
- *
- * Does not perform any network requests. Returns an empty list if the
- * cache directory does not exist or cannot be read.
- * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
- * freed with the appropriate free function.
- * \code
- * use tree_sitter_language_pack::downloaded_languages;
- *
- * let langs = downloaded_languages();
- * println!("{} languages already cached", langs.len());
- * \endcode
- */
-char *ts_pack_downloaded_languages(void);
-#endif
-
-#if defined(TS_PACK_FEATURE_DOWNLOAD)
-/**
- * Return the byte length of the C string most recently returned by `ts_pack_downloaded_languages` on
- * this thread. Returns 0 when the primary call returned null or failed before producing a string.
- * Enables safe slice construction in Zig and Java FFM Panama without a NUL-scan.
- * \note SAFETY: Pointer arguments are ignored and are present only to keep the companion ABI aligned
- * with `ts_pack_downloaded_languages`.
- */
-uintptr_t ts_pack_downloaded_languages_len(void);
-#endif
-
 /**
  * Get the folds query for a language, if bundled.
  *
@@ -3300,86 +3139,16 @@ char *ts_pack_get_injections_query(const char *language);
 uintptr_t ts_pack_get_injections_query_len(const char *_language);
 
 /**
- * Get a tree-sitter `Language` by name using the global registry.
+ * Get a tree-sitter `Language` by name using a default `Pack`.
  *
- * Resolves language aliases (e.g., `"shell"` maps to `"bash"`).
- * When the `download` feature is enabled (default), automatically downloads
- * the parser from GitHub releases if not found locally.
- * \note Returns `Error.LanguageNotFound` if the language is not recognized,
- * or `Error.Download` if auto-download fails.
+ * A compatibility entry point required by the generated Python `Parser` capsule
+ * constructor. Prefer `Pack.language` when you own a configured pack; the
+ * WebAssembly target exposes only this free function.
+ * \note Returns any error `Pack.language` can return.
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
- * \code
- * use tree_sitter_language_pack::{get_language, Parser};
- *
- * let _lang = get_language("python")?;
- * let mut parser = Parser::new();
- * parser.set_language("python")?;
- * let tree = parser.parse("x = 1").expect("parse failed");
- * assert_eq!(tree.root_node().kind(), "module");
- * # Ok::<(), tree_sitter_language_pack::Error>(())
- * \endcode
  */
 const TSLanguage *ts_pack_get_language(const char *name);
-
-/**
- * Get a tree-sitter `Language` by name without any network access.
- *
- * Returns a statically compiled grammar, or a dynamic grammar whose shared
- * library is present right now. Anything else fails with `Error.CacheMiss`
- * and no request is made â the manifest is never fetched, not even to discover
- * a download URL.
- *
- * The on-disk cache is checked on every call, so a concurrent
- * `clean_cache` turns a later cache-only lookup into a miss instead of a
- * download. In builds without the `download` feature this behaves the same way
- * as `get_language` for locally available grammars, but reports a missing
- * grammar as `Error.CacheMiss`.
- * \note Returns `Error.CacheMiss` when the grammar is known but not cached, or
- * `Error.LanguageNotFound` when the name is not recognised at all.
- * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
- * freed with the appropriate free function.
- * \code
- * use tree_sitter_language_pack::get_language_cache_only;
- *
- * // Never touch the network; fail if the grammar was not pre-fetched.
- * let _lang = get_language_cache_only("rust")?;
- * # Ok::<(), tree_sitter_language_pack::Error>(())
- * \endcode
- */
-const TSLanguage *ts_pack_get_language_cache_only(const char *name);
-
-/**
- * Get a tree-sitter `Language` by name with a wall-clock acquisition deadline.
- *
- * Behaves like `get_language` but bounds the complete acquisition by
- * `deadline_secs`: the in-process and cross-process cache-lock waits, DNS
- * resolution, redirects, the manifest request and the complete platform-bundle
- * download all draw from the same budget.
- *
- * When the budget is exhausted the call fails with
- * `Error.AcquisitionTimeout` and nothing partial is returned. With no
- * deadline, `get_language` keeps the historical 60-second network timeout,
- * which surfaces as `Error.Download`.
- *
- * In builds without the `download` feature there is no network step at all, so
- * the argument is validated and otherwise unused.
- * \note Returns `Error.Config` when `deadline_secs` is not a positive finite
- * number, `Error.LanguageNotFound` for an unknown name,
- * `Error.AcquisitionTimeout` when the budget is exhausted, or
- * `Error.Download` for any other fetch failure.
- * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
- * freed with the appropriate free function.
- * \code
- * use tree_sitter_language_pack::get_language_with_deadline;
- *
- * // Fail fast on a slow link.
- * let _lang = get_language_with_deadline("rust", 5.0)?;
- * # Ok::<(), tree_sitter_language_pack::Error>(())
- * \endcode
- */
-const TSLanguage *ts_pack_get_language_with_deadline(const char *name,
-                                                            double deadline_secs);
 
 /**
  * Get the locals query for a language, if bundled.
@@ -3409,26 +3178,6 @@ char *ts_pack_get_locals_query(const char *language);
 uintptr_t ts_pack_get_locals_query_len(const char *_language);
 
 /**
- * Get a `Parser` pre-configured for the given language.
- *
- * This is a convenience function that calls `get_language` and configures
- * a new parser in one step.
- * \note Returns `Error.LanguageNotFound` if the language is not recognized, or
- * `Error.ParserSetup` if the language cannot be applied to the parser.
- * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
- * freed with the appropriate free function.
- * \code
- * use tree_sitter_language_pack::get_parser;
- *
- * let mut parser = get_parser("rust")?;
- * let tree = parser.parse("fn main() {}").expect("parse failed");
- * assert!(!tree.root_node().has_error());
- * # Ok::<(), tree_sitter_language_pack::Error>(())
- * \endcode
- */
-TS_PACKAlefHandle ts_pack_get_parser(const char *name);
-
-/**
  * Get the tags query for a language, if bundled.
  *
  * Returns the contents of `tags.scm` as a static string, or `None`
@@ -3454,63 +3203,6 @@ char *ts_pack_get_tags_query(const char *language);
  * with `ts_pack_get_tags_query`.
  */
 uintptr_t ts_pack_get_tags_query_len(const char *_language);
-
-/**
- * Check if a language is available by name or alias.
- *
- * Returns `true` if the language can be loaded (statically compiled,
- * dynamically available, or a known alias for one of these).
- * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
- * freed with the appropriate free function.
- * \code
- * use tree_sitter_language_pack::has_language;
- *
- * assert!(has_language("python"));
- * assert!(has_language("shell")); // alias for "bash"
- * assert!(!has_language("nonexistent_language"));
- * \endcode
- */
-int32_t ts_pack_has_language(const char *name);
-
-#if defined(TS_PACK_FEATURE_DOWNLOAD)
-/**
- * Initialize the language pack with the given configuration.
- *
- * Applies any custom cache directory, then downloads all languages and groups
- * specified in the config. This is the recommended entry point when you want
- * to pre-warm the cache before use.
- * \note Returns an error if configuration cannot be applied or if downloads fail.
- * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
- * freed with the appropriate free function.
- * \code
- * use tree_sitter_language_pack::{PackConfig, init};
- *
- * let config = PackConfig {
- *     cache_dir: None,
- *     languages: Some(vec!["python".to_string(), "rust".to_string()]),
- *     groups: None,
- * };
- * init(&config).unwrap();
- * \endcode
- */
-int32_t ts_pack_init(TS_PACKAlefHandle config);
-#endif
-
-/**
- * Return the number of available languages.
- *
- * Includes statically compiled languages, dynamically loadable languages,
- * and aliases.
- * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
- * freed with the appropriate free function.
- * \code
- * use tree_sitter_language_pack::language_count;
- *
- * let count = language_count();
- * println!("{} languages available", count);
- * \endcode
- */
-uintptr_t ts_pack_language_count(void);
 
 /**
  * Return the embedded grammar identity for a language.
@@ -3554,30 +3246,20 @@ char *ts_pack_language_sources(void);
  */
 uintptr_t ts_pack_language_sources_len(void);
 
-#if defined(TS_PACK_FEATURE_DOWNLOAD)
+#if (defined(TS_PACK_FEATURE_DOWNLOAD) || !defined(TS_PACK_FEATURE_DOWNLOAD))
 /**
  * Return the names of every language group the remote manifest defines, sorted.
  *
- * Group names are manifest data, not a compile-time constant of this crate, so
- * this is the only reliable way to learn what `download_group` and
- * `PackConfig.groups` accept. The published manifest currently defines just
- * `"all"`.
+ * Delegates to a default `Pack`; use `Pack.manifest_groups` to respect a
+ * custom cache directory.
  * \note Returns `Error.Download` if the manifest cannot be fetched.
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
- * \code
- * use tree_sitter_language_pack::manifest_groups;
- *
- * for group in manifest_groups()? {
- *     println!("{group}");
- * }
- * # Ok::<(), tree_sitter_language_pack::Error>(())
- * \endcode
  */
 char *ts_pack_manifest_groups(void);
 #endif
 
-#if defined(TS_PACK_FEATURE_DOWNLOAD)
+#if (defined(TS_PACK_FEATURE_DOWNLOAD) || !defined(TS_PACK_FEATURE_DOWNLOAD))
 /**
  * Return the byte length of the C string most recently returned by `ts_pack_manifest_groups` on this
  * thread. Returns 0 when the primary call returned null or failed before producing a string. Enables
@@ -3588,27 +3270,20 @@ char *ts_pack_manifest_groups(void);
 uintptr_t ts_pack_manifest_groups_len(void);
 #endif
 
-#if defined(TS_PACK_FEATURE_DOWNLOAD)
+#if (defined(TS_PACK_FEATURE_DOWNLOAD) || !defined(TS_PACK_FEATURE_DOWNLOAD))
 /**
- * Return all language names available in the remote manifest (371).
+ * Return all language names available in the remote manifest (426).
  *
- * Fetches (and caches) the remote manifest to discover the full list of
- * downloadable languages. Use `downloaded_languages` to list what is
- * already cached locally.
+ * Delegates to a default `Pack`; use `Pack.manifest_languages` to respect a
+ * custom cache directory.
  * \note Returns an error if the manifest cannot be fetched.
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
- * \code
- * use tree_sitter_language_pack::manifest_languages;
- *
- * let langs = manifest_languages().unwrap();
- * println!("{} languages available for download", langs.len());
- * \endcode
  */
 char *ts_pack_manifest_languages(void);
 #endif
 
-#if defined(TS_PACK_FEATURE_DOWNLOAD)
+#if (defined(TS_PACK_FEATURE_DOWNLOAD) || !defined(TS_PACK_FEATURE_DOWNLOAD))
 /**
  * Return the byte length of the C string most recently returned by `ts_pack_manifest_languages` on
  * this thread. Returns 0 when the primary call returned null or failed before producing a string.
@@ -3619,51 +3294,29 @@ char *ts_pack_manifest_languages(void);
 uintptr_t ts_pack_manifest_languages_len(void);
 #endif
 
-#if (defined(TS_PACK_FEATURE_DOWNLOAD) || !defined(TS_PACK_FEATURE_DOWNLOAD))
 /**
- * Prefetch grammars: download any not already loadable from disk, then load every
- * requested language into the process registry so a subsequent hot loop only parses.
+ * Build a `Pack` from an explicit `PackConfig`.
  *
- * Unlike `download()`, this does not trust in-memory availability â it downloads
- * whenever a grammar is not actually loadable from disk (fixing the case where a
- * known-but-not-downloaded grammar is reported present), then resolves and caches
- * every requested language. Call it once, up front, before a parallel workload.
- * \note Returns `Error.Download` if a required grammar cannot be fetched, or
- * `Error.LanguageNotFound` if a requested name is unknown.
+ * Bindings expose this as a free factory because alef cannot generate a delegatable
+ * constructor that takes a DTO parameter and returns the pack handle. Rust callers
+ * may use `Pack.with_config` directly.
+ * \note Returns an error when the configured cache directory cannot be resolved or an
+ * existing directory is not safely owned by this user.
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
- * \code
- * use tree_sitter_language_pack::prefetch;
- *
- * prefetch(&["rust", "python", "go"])?;
- * # Ok::<(), tree_sitter_language_pack::Error>(())
- * \endcode
  */
-int32_t ts_pack_prefetch(const char *languages);
-#endif
+TS_PACKAlefHandle ts_pack_pack_with_config(TS_PACKAlefHandle config);
 
 /**
- * Process source code and extract file intelligence using the global registry.
+ * Process source code with a default `Pack`.
  *
- * Parses the source with tree-sitter and extracts metrics, structure, imports,
- * exports, comments, docstrings, symbols, diagnostics, and/or chunks based on
- * the flags set in `ProcessConfig`.
- * \note Returns `Error.InvalidRange` if the config carries a zero-valued limit or
- * the source exceeds `ProcessConfig.max_source_bytes`,
- * `Error.ParseTimeout` if the parse exceeds
- * `ProcessConfig.parse_timeout_ms`, `Error.LanguageNotFound` if the
- * language is unknown, or `Error.ParseFailed` if parsing yields no tree.
+ * A compatibility entry point for the generated e2e harness and for callers that
+ * do not need an explicit pack. It constructs a default `Pack` per call; prefer
+ * `Pack.process` when you own a configured pack. Every other operation now
+ * requires a `Pack`. The WebAssembly target exposes only this free function.
+ * \note Returns any error `Pack.process` can return.
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
- * \code
- * use tree_sitter_language_pack::{ProcessConfig, process};
- *
- * let config = ProcessConfig::new("python").all();
- * let result = process("def hello(): pass", &config).unwrap();
- * println!("Language: {}", result.language);
- * println!("Lines: {}", result.metrics.total_lines);
- * println!("Structures: {}", result.structure.len());
- * \endcode
  */
 TS_PACKAlefHandle ts_pack_process(const char *source,
                                   TS_PACKAlefHandle config);

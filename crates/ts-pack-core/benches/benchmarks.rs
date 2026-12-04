@@ -31,15 +31,14 @@
 #![allow(clippy::print_stdout, clippy::print_stderr)]
 
 use std::hint::black_box;
-use std::sync::Once;
+use std::sync::{LazyLock, Once};
 use std::time::{Duration, Instant};
 
 use criterion::{BenchmarkId, Criterion, SamplingMode, Throughput, criterion_group, criterion_main};
 use tree_sitter::Query;
 use tree_sitter_language_pack::{
-    ProcessConfig, QueryKind, available_languages, detect_language_from_path, get_folds_query, get_highlights_query,
-    get_indents_query, get_injections_query, get_language, get_locals_query, get_parser, get_query, get_tags_query,
-    has_language, has_parser, language_count, prefetch, process,
+    Feature, Pack, ProcessConfig, QueryKind, detect_language_from_path, get_folds_query, get_highlights_query,
+    get_indents_query, get_injections_query, get_locals_query, get_query, get_tags_query,
 };
 
 const PYTHON_SMALL: &str = include_str!("../../../fixtures/bench/python/small.py");
@@ -77,6 +76,9 @@ const BENCH_LANGUAGES: &[&str] = &[
     "ruby",
     "swift",
 ];
+
+/// One configured pack for the whole benchmark process.
+static PACK: LazyLock<Pack> = LazyLock::new(Pack::new);
 
 /// `(id, language, source)` for every parse-shaped benchmark.
 const CASES: &[(&str, &str, &str)] = &[
@@ -122,7 +124,8 @@ const CHUNK_SCALING_FUNCTIONS: &[usize] = &[64, 256, 1024];
 fn prepare() {
     static ONCE: Once = Once::new();
     ONCE.call_once(|| {
-        if let Err(error) = prefetch(BENCH_LANGUAGES) {
+        let languages: Vec<String> = BENCH_LANGUAGES.iter().map(|name| (*name).to_string()).collect();
+        if let Err(error) = PACK.prefetch(languages) {
             println!("warning: prefetch failed ({error}); cases for missing grammars are skipped");
         }
     });
@@ -130,32 +133,30 @@ fn prepare() {
 
 fn skip_missing(language: &str) -> bool {
     prepare();
-    if has_parser(language) {
+    if PACK.has_parser(language) {
         return false;
     }
     println!("skipping benchmarks for '{language}': parser unavailable");
     true
 }
 
-fn feature_config(language: &str, enable: fn(&mut ProcessConfig)) -> ProcessConfig {
-    let mut config = ProcessConfig::new(language).minimal();
-    enable(&mut config);
-    config
+fn feature_config(language: &str, feature: Feature) -> ProcessConfig {
+    ProcessConfig::new(language).minimal().with_feature(feature)
 }
 
-/// A named extractor stage and the flag that turns it on.
-type Extractor = (&'static str, fn(&mut ProcessConfig));
+/// A named extractor stage and the feature that turns it on.
+type Extractor = (&'static str, Feature);
 
 /// One extractor per entry, so a regression lands on the stage that caused it.
 const EXTRACTORS: &[Extractor] = &[
-    ("structure", |c| c.structure = true),
-    ("imports", |c| c.imports = true),
-    ("exports", |c| c.exports = true),
-    ("comments", |c| c.comments = true),
-    ("docstrings", |c| c.docstrings = true),
-    ("symbols", |c| c.symbols = true),
-    ("diagnostics", |c| c.diagnostics = true),
-    ("data_extraction", |c| c.data_extraction = true),
+    ("structure", Feature::Structure),
+    ("imports", Feature::Imports),
+    ("exports", Feature::Exports),
+    ("comments", Feature::Comments),
+    ("docstrings", Feature::Docstrings),
+    ("symbols", Feature::Symbols),
+    ("diagnostics", Feature::Diagnostics),
+    ("data_extraction", Feature::DataExtraction),
 ];
 
 const QUERY_KINDS: &[(&str, QueryKind)] = &[
@@ -184,30 +185,31 @@ fn bench_registry(c: &mut Criterion) {
     group.warm_up_time(WARM_UP).measurement_time(MEASUREMENT);
 
     group.bench_function("get_language/hit", |b| {
-        b.iter(|| get_language(black_box("python")).unwrap());
+        b.iter(|| PACK.language(black_box("python")).unwrap());
     });
     if !skip_missing("bash") {
         // ~keep "shell" is an alias for "bash": measures the alias-resolution path.
         group.bench_function("get_language/alias", |b| {
-            b.iter(|| get_language(black_box("shell")).unwrap());
+            b.iter(|| PACK.language(black_box("shell")).unwrap());
         });
     }
     group.bench_function("has_language/known", |b| {
-        b.iter(|| has_language(black_box("python")));
+        b.iter(|| PACK.has_language(black_box("python")));
     });
     group.bench_function("has_language/unknown", |b| {
-        b.iter(|| has_language(black_box("nonexistent_lang_xyz")));
+        b.iter(|| PACK.has_language(black_box("nonexistent_lang_xyz")));
     });
     group.bench_function("has_parser/known", |b| {
-        b.iter(|| has_parser(black_box("python")));
+        b.iter(|| PACK.has_parser(black_box("python")));
     });
-    group.bench_function("available_languages", |b| b.iter(available_languages));
-    group.bench_function("language_count", |b| b.iter(language_count));
+    group.bench_function("available_languages", |b| b.iter(|| PACK.available_languages()));
+    group.bench_function("language_count", |b| b.iter(|| PACK.language_count()));
     group.bench_function("detect_language_from_path", |b| {
         b.iter(|| detect_language_from_path(black_box("src/main.rs")));
     });
+    let languages: Vec<String> = BENCH_LANGUAGES.iter().map(|name| (*name).to_string()).collect();
     group.bench_function("prefetch/all_cached", |b| {
-        b.iter(|| prefetch(black_box(BENCH_LANGUAGES)).is_ok());
+        b.iter(|| PACK.prefetch(black_box(languages.clone())).is_ok())
     });
 
     group.finish();
@@ -259,7 +261,7 @@ fn bench_query_compile(c: &mut Criterion) {
         let Some(source) = query_source(name, kind) else {
             continue;
         };
-        let language = get_language(name).expect("prefetched grammar should load");
+        let language = PACK.language(name).expect("prefetched grammar should load");
         let id = format!("{name}/{kind:?}");
         group.throughput(Throughput::Bytes(source.len() as u64));
         group.bench_function(id.as_str(), |b| {
@@ -282,7 +284,7 @@ fn bench_parse(c: &mut Criterion) {
         if skip_missing(language) {
             continue;
         }
-        let mut parser = get_parser(language).expect("prefetched grammar should load");
+        let mut parser = PACK.parser(language).expect("prefetched grammar should load");
         group.throughput(Throughput::Bytes(source.len() as u64));
         group.bench_function(id, |b| {
             b.iter(|| parser.parse_bytes(black_box(source.as_bytes())).unwrap());
@@ -308,7 +310,7 @@ fn bench_process_all(c: &mut Criterion) {
         let config = ProcessConfig::new(language).all();
         group.throughput(Throughput::Bytes(source.len() as u64));
         group.bench_function(id, |b| {
-            b.iter(|| process(black_box(source), black_box(&config)).unwrap());
+            b.iter(|| PACK.process(black_box(source), black_box(&config)).unwrap());
         });
     }
 
@@ -332,19 +334,19 @@ fn bench_process_extractors(c: &mut Criterion) {
 
     let minimal = ProcessConfig::new("python").minimal();
     group.bench_function("minimal", |b| {
-        b.iter(|| process(black_box(PYTHON_LARGE), black_box(&minimal)).unwrap());
+        b.iter(|| PACK.process(black_box(PYTHON_LARGE), black_box(&minimal)).unwrap());
     });
 
-    for &(name, enable) in EXTRACTORS {
-        let config = feature_config("python", enable);
+    for &(name, feature) in EXTRACTORS {
+        let config = feature_config("python", feature);
         group.bench_function(name, |b| {
-            b.iter(|| process(black_box(PYTHON_LARGE), black_box(&config)).unwrap());
+            b.iter(|| PACK.process(black_box(PYTHON_LARGE), black_box(&config)).unwrap());
         });
     }
 
     let all = ProcessConfig::new("python").all();
     group.bench_function("all", |b| {
-        b.iter(|| process(black_box(PYTHON_LARGE), black_box(&all)).unwrap());
+        b.iter(|| PACK.process(black_box(PYTHON_LARGE), black_box(&all)).unwrap());
     });
 
     group.finish();
@@ -365,13 +367,13 @@ fn bench_chunking(c: &mut Criterion) {
 
     let baseline = ProcessConfig::new("python").all();
     group.bench_function("none", |b| {
-        b.iter(|| process(black_box(PYTHON_LARGE), black_box(&baseline)).unwrap());
+        b.iter(|| PACK.process(black_box(PYTHON_LARGE), black_box(&baseline)).unwrap());
     });
 
     for &size in CHUNK_SIZES {
         let config = ProcessConfig::new("python").all().with_chunking(size);
         group.bench_with_input(BenchmarkId::from_parameter(size), &config, |b, config| {
-            b.iter(|| process(black_box(PYTHON_LARGE), black_box(config)).unwrap());
+            b.iter(|| PACK.process(black_box(PYTHON_LARGE), black_box(config)).unwrap());
         });
     }
 
@@ -390,7 +392,7 @@ fn bench_chunking(c: &mut Criterion) {
             .collect();
         scaling.throughput(Throughput::Bytes(source.len() as u64));
         scaling.bench_with_input(BenchmarkId::from_parameter(function_count), &source, |b, source| {
-            b.iter(|| process(black_box(source), black_box(&config)).unwrap());
+            b.iter(|| PACK.process(black_box(source), black_box(&config)).unwrap());
         });
     }
     scaling.finish();
@@ -427,12 +429,12 @@ fn bench_concurrency(c: &mut Criterion) {
     let config = ProcessConfig::new("python").minimal();
     let locked = |iters: u64| {
         for _ in 0..iters {
-            black_box(process(PYTHON_MEDIUM, &config).unwrap());
+            black_box(PACK.process(PYTHON_MEDIUM, &config).unwrap());
         }
     };
     // ~keep `Parser` is not `Sync`, so each worker builds its own before its loop.
     let unlocked = |iters: u64| {
-        let mut parser = get_parser("python").expect("prefetched grammar should load");
+        let mut parser = PACK.parser("python").expect("prefetched grammar should load");
         for _ in 0..iters {
             black_box(parser.parse_bytes(PYTHON_MEDIUM.as_bytes()).unwrap());
         }

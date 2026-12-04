@@ -5,7 +5,7 @@ description: "Parse source code with the Rust API or CLI and inspect tree-sitter
 
 import { Tabs, TabItem } from "@astrojs/starlight/components";
 
-The stable public API for low-level syntax-tree parsing is `get_parser()`. It returns the package's `Parser` wrapper configured for one of the bundled languages.
+The stable public API for low-level syntax-tree parsing is `Pack.parser()`. It returns the package's `Parser` wrapper configured for one of the bundled languages.
 
 Language bindings expose `process()` for structured analysis. Use `process()` unless you need a raw syntax tree or a manual AST walk.
 
@@ -13,9 +13,9 @@ Language bindings expose `process()` for structured analysis. Use `process()` un
 <TabItem label="Rust">
 
 ```rust
-use tree_sitter_language_pack::get_parser;
+use tree_sitter_language_pack::Pack;
 
-let mut parser = get_parser("python")?;
+let mut parser = Pack::new().parser("python")?;
 let tree = parser
     .parse("def greet(name: str) -> str:\n    return f\"Hello {name}\"\n")
     .ok_or("failed to parse source")?;
@@ -57,9 +57,9 @@ The end offsets are exclusive. When replacing `é` with `🙂` in the example
 below, the old end is byte 7 and the new end is byte 9.
 
 ```rust
-use tree_sitter_language_pack::{InputEdit, Point, get_parser};
+use tree_sitter_language_pack::{InputEdit, Pack, Point};
 
-let mut parser = get_parser("python")?;
+let mut parser = Pack::new().parser("python")?;
 let original = parser.parse("x = 'é'\n").ok_or("initial parse failed")?;
 let edited = original.edited(InputEdit {
     start_byte: 5,
@@ -79,9 +79,9 @@ assert!(!tree.root_node().has_error());
 In Node.js, the package exposes the same operations with camel-case names:
 
 ```ts
-import { getParser } from "@xberg-io/tree-sitter-language-pack";
+import { Pack } from "@xberg-io/tree-sitter-language-pack";
 
-const parser = getParser("python");
+const parser = Pack.new().parser("python");
 const original = parser.parse("x = 'é'\n");
 if (!original) throw new Error("Initial parse failed");
 
@@ -100,9 +100,10 @@ if (!tree) throw new Error("Incremental parse failed");
 The WASM package uses the same parser methods and takes a typed edit:
 
 ```ts
-import { getParser, WasmInputEdit, WasmPoint } from "@xberg-io/tree-sitter-language-pack-wasm";
+import { Parser, WasmInputEdit, WasmPoint } from "@xberg-io/tree-sitter-language-pack-wasm";
 
-const parser = getParser("python");
+const parser = Parser.new();
+parser.setLanguage("python");
 const original = parser.parse("x = 'é'\n");
 if (!original) throw new Error("Initial parse failed");
 
@@ -113,14 +114,14 @@ const tree = parser.parseIncremental("x = '🙂'\n", edited);
 if (!tree) throw new Error("Incremental parse failed");
 ```
 
-Python's `get_parser()` returns the native `tree_sitter.Parser`. Its tree
+Python's `Pack.parser()` returns the native `tree_sitter.Parser`. Its tree
 supports the upstream in-place `edit` method. Copy the previous tree first
 when you need to preserve it.
 
 ```python
-from tree_sitter_language_pack import get_parser
+from tree_sitter_language_pack import Pack
 
-parser = get_parser("python")
+parser = Pack.new().parser("python")
 original = parser.parse("x = 'é'\n".encode())
 edited = original.copy()
 edited.edit(
@@ -161,7 +162,7 @@ complete language registry and do not require downloaded parsers.
 
 ## SQL dialects and Jinja templates
 
-Select a registered language explicitly with `get_parser("sql")` or `ProcessConfig::new("sql")` when
+Select a registered language explicitly with `pack.parser("sql")` or `ProcessConfig::new("sql")` when
 processing rendered SQL. The `sql` grammar accepts Hive/Athena `array<T>` types, `ROW FORMAT SERDE`,
 and paired `STORED AS INPUTFORMAT 'reader' OUTPUTFORMAT 'writer'` clauses. Other registered SQL
 grammars include `sql_bigquery` and `tsql`; selecting one does not make every SQL dialect valid.
@@ -176,7 +177,7 @@ dotted property access, and filters remain unsupported by this simplified Jinja 
 Every parse returns a `Tree` with a single root node. Its kind is the top-level grammar node for the language: `module` for Python, `program` for JavaScript, `source_file` for Rust and Go.
 
 ```rust
-let mut parser = get_parser("python")?;
+let mut parser = Pack::new().parser("python")?;
 let tree = parser
     .parse("def foo(): pass\ndef bar(): pass")
     .ok_or("failed to parse source")?;
@@ -195,7 +196,7 @@ println!("{}", root.has_error());     // false
 Grammars assign named fields to semantically meaningful children. A Python `function_definition` has `name`, `parameters`, `return_type`, and `body`. Use `child_by_field_name` to reach them directly:
 
 ```rust
-let mut parser = get_parser("python")?;
+let mut parser = Pack::new().parser("python")?;
 let tree = parser
     .parse("def add(a, b):\n    return a + b")
     .ok_or("failed to parse source")?;
@@ -235,7 +236,7 @@ for i in 0..root.named_child_count() {
 Tree-sitter does not raise on malformed syntax. It marks problem areas with `ERROR` or `MISSING` nodes and keeps parsing.
 
 ```rust
-let mut parser = get_parser("python")?;
+let mut parser = Pack::new().parser("python")?;
 let tree = parser
     .parse("def broken(")
     .ok_or("failed to parse source")?;
@@ -264,7 +265,9 @@ println!("{}", tree.root_node().has_error()); // true
 
 ## Language passthrough support
 
-`get_language(name)` (or `getLanguage` in Node.js) returns a language handle in the most idiomatic shape for each binding. Where the ecosystem ships a native tree-sitter library, the returned value is the real `Language` object from that library, ready to feed into the local `Parser`. Where no such library exists or the library does not accept a raw pointer constructor, the binding returns an opaque handle.
+`pack.language(name)` returns a language handle in the most idiomatic shape for each binding. Where the ecosystem ships a native tree-sitter library, the returned value is the real `Language` object from that library, ready to feed into the local `Parser`. Where no such library exists or the library does not accept a raw pointer constructor, the binding returns an opaque handle.
+
+The free `get_language(name)` / `getLanguage(name)` function remains as a compatibility shim that builds a default pack. Prefer `pack.language()` when you already own a `Pack`.
 
 ### Passthrough bindings (host-native Language)
 
@@ -283,23 +286,23 @@ These return the ecosystem's native `Language` type, ready to use with that ecos
 | Zig     | `?*const tree_sitter.Language`        | `Parser.setLanguage(lang)`          | Returns a Zig error (`Error!…`)                |
 | C FFI   | `const TSLanguage *` (borrowed)       | `ts_parser_set_language(parser, lang)` | Returns `NULL` (do not `free` the result)   |
 
-On a passthrough binding the handle is the ecosystem's own `Language`, so it drops straight into existing tree-sitter code — add this package as a grammar source without touching the rest of your parsing setup. In Python, `get_language()` returns a real `tree_sitter.Language` (a `PyCapsule`-backed object) that the upstream `tree_sitter.Parser` accepts directly:
+On a passthrough binding the handle is the ecosystem's own `Language`, so it drops straight into existing tree-sitter code — add this package as a grammar source without touching the rest of your parsing setup. In Python, `pack.language()` returns a real `tree_sitter.Language` (a `PyCapsule`-backed object) that the upstream `tree_sitter.Parser` accepts directly:
 
 ```python
 import tree_sitter
-from tree_sitter_language_pack import get_language
+from tree_sitter_language_pack import Pack
 
-language = get_language("python")  # a tree_sitter.Language
+language = Pack.new().language("python")  # a tree_sitter.Language
 parser = tree_sitter.Parser(language)
 tree = parser.parse(b"def f(x):\n    return x + 1\n")
 print(tree.root_node.type)  # "module"
 ```
 
-This restores the pre-1.9 ability to pass the handle to a separately installed `tree_sitter` (or `tree-sitter` on npm). If you do not already depend on the ecosystem library, prefer `get_parser(name)` — it returns a ready-to-use parser with no second dependency.
+This restores the pre-1.9 ability to pass the handle to a separately installed `tree_sitter` (or `tree-sitter` on npm). If you do not already depend on the ecosystem library, prefer `pack.parser(name)` — it returns a ready-to-use parser with no second dependency.
 
 ### Opaque-handle bindings
 
-These return an opaque handle specific to this package. Use the higher-level `process()` function or this package's `getParser()`/`get_parser()` method rather than reaching for the ecosystem's tree-sitter library.
+These return an opaque handle specific to this package. Use the higher-level `pack.process()` method or this package's `pack.parser()` method rather than reaching for the ecosystem's tree-sitter library.
 
 | Binding | Returns         | Recommendation                                                                |
 | ------- | --------------- | ----------------------------------------------------------------------------- |
@@ -313,4 +316,4 @@ These return an opaque handle specific to this package. Use the higher-level `pr
 
 - [Code intelligence](/guides/intelligence/) — extract functions, imports, docstrings, and symbols without writing a tree walker
 - [Extraction queries](/guides/extraction/) — public API status for custom query helpers
-- [Languages](/languages/) — all 371 supported languages and their aliases
+- [Languages](/languages/) — all 426 supported languages and their aliases

@@ -117,7 +117,8 @@ void main() {
 
   group('registry (statically compiled "nim", no network required)', () {
     test('should_report_statically_compiled_language_as_available', () async {
-      final result = await TreeSitterLanguagePackBridge.hasLanguage('nim');
+      final result = await (await TreeSitterLanguagePackBridge.packWithConfig())
+          .hasLanguage('nim');
       expect(
         result,
         isTrue,
@@ -126,16 +127,17 @@ void main() {
     });
 
     test('should_report_unknown_language_as_unavailable', () async {
-      final result = await TreeSitterLanguagePackBridge.hasLanguage(
-        'totally-bogus-language-name',
-      );
+      final result = await (await TreeSitterLanguagePackBridge.packWithConfig())
+          .hasLanguage('totally-bogus-language-name');
       expect(result, isFalse);
     });
 
     test(
       'should_list_statically_compiled_language_in_available_languages',
       () async {
-        final result = await TreeSitterLanguagePackBridge.availableLanguages();
+        final result =
+            await (await TreeSitterLanguagePackBridge.packWithConfig())
+                .availableLanguages();
         expect(result, contains('nim'));
       },
     );
@@ -143,8 +145,12 @@ void main() {
     test(
       'should_keep_language_count_consistent_with_available_languages_list',
       () async {
-        final count = await TreeSitterLanguagePackBridge.languageCount();
-        final names = await TreeSitterLanguagePackBridge.availableLanguages();
+        final count =
+            await (await TreeSitterLanguagePackBridge.packWithConfig())
+                .languageCount();
+        final names =
+            await (await TreeSitterLanguagePackBridge.packWithConfig())
+                .availableLanguages();
         expect(
           count,
           equals(names.length),
@@ -162,7 +168,8 @@ void main() {
     // directly against the grammar sources vendored in this repo, not
     // assumed from another language's doc example.
     test('should_parse_nim_source_to_a_module_root_node', () async {
-      final parser = await TreeSitterLanguagePackBridge.getParser('nim');
+      final parser = await (await TreeSitterLanguagePackBridge.packWithConfig())
+          .parser('nim');
       final tree = await parser.parse(source: 'echo "hello"');
       expect(
         tree,
@@ -216,7 +223,7 @@ void main() {
       'should_throw_when_getting_a_parser_for_an_unknown_language',
       () async {
         await expectLater(
-          TreeSitterLanguagePackBridge.getParser(
+          (await TreeSitterLanguagePackBridge.packWithConfig()).parser(
             'this-language-does-not-exist-anywhere',
           ),
           throwsA(anything),

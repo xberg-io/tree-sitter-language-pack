@@ -1,10 +1,11 @@
 //! Valid input that older grammar pins (#216, #217, #220) parsed with ERROR nodes.
 #![allow(clippy::unwrap_used, clippy::expect_used)] // ~keep: a failed setup step in a test must abort loudly
 
-use tree_sitter_language_pack::get_parser;
+use tree_sitter_language_pack::Pack;
 
 fn assert_parses_cleanly(language: &str, source: &str) -> String {
-    let mut parser = get_parser(language)
+    let mut parser = Pack::new()
+        .parser(language)
         .unwrap_or_else(|e| panic!("{language} grammar required; include it in TSLP_LANGUAGES: {e}"));
     let tree = parser.parse(source).unwrap();
     let root = tree.root_node();

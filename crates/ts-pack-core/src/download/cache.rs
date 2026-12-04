@@ -34,7 +34,7 @@ pub(super) fn cache_base_from(env_override: Option<&str>, system_cache_dir: Opti
     // ~keep on most platforms, and this cache is later searched for shared libraries this
     // ~keep process dlopens — falling back to it lets any local user plant a payload this
     // ~keep process will load and execute. Fail closed instead. See #101 H2. ~keep
-    Err(Error::Download(format!(
+    Err(Error::download(format!(
         "Could not determine a cache directory: the platform reported none (no $HOME or \
          $XDG_CACHE_HOME on Unix, no %LOCALAPPDATA% on Windows). Set {CACHE_DIR_ENV} to an \
          explicit, private directory, or point HOME/XDG_CACHE_HOME (Unix) / LOCALAPPDATA \
@@ -97,12 +97,12 @@ fn verify_owner_and_perms(path: &Path) -> Result<(), Error> {
     use std::os::unix::fs::{MetadataExt, PermissionsExt};
 
     let metadata = fs::metadata(path)
-        .map_err(|e| Error::Download(format!("Failed to stat cache directory {}: {e}", path.display())))?;
+        .map_err(|e| Error::download(format!("Failed to stat cache directory {}: {e}", path.display())))?;
 
     // SAFETY: getuid() takes no arguments, performs no I/O, and cannot fail.
     let current_uid = unsafe { getuid() };
     if !is_trusted_cache_owner(metadata.uid(), current_uid) {
-        return Err(Error::Download(format!(
+        return Err(Error::download(format!(
             "Refusing to use cache directory {} because it is owned by uid {}, not the current \
              process's uid {} or root. Set {CACHE_DIR_ENV} to a directory this process owns.",
             path.display(),
@@ -113,7 +113,7 @@ fn verify_owner_and_perms(path: &Path) -> Result<(), Error> {
 
     let mode = metadata.permissions().mode();
     if mode & GROUP_OTHER_WRITABLE_MASK != 0 {
-        return Err(Error::Download(format!(
+        return Err(Error::download(format!(
             "Refusing to use cache directory {} because it is group- or other-writable (mode {:o}). \
              Run `chmod 700 {}` or set {CACHE_DIR_ENV} to a private directory.",
             path.display(),
@@ -140,7 +140,7 @@ pub(crate) fn ensure_secure_cache_dir(path: &Path) -> Result<(), Error> {
             .mode(CACHE_DIR_MODE)
             .create(path)
             .map_err(|e| {
-                Error::Download(format!(
+                Error::download(format!(
                     "Failed to create cache directory {} with owner-only (0700) permissions: {e}",
                     path.display()
                 ))
@@ -205,7 +205,7 @@ const WINDOWS_PROFILE_CACHE_ENV: &str = "LOCALAPPDATA";
 #[cfg(windows)]
 pub(crate) fn ensure_secure_cache_dir(path: &Path) -> Result<(), Error> {
     fs::create_dir_all(path)
-        .map_err(|e| Error::Download(format!("Failed to create cache directory {}: {e}", path.display())))?;
+        .map_err(|e| Error::download(format!("Failed to create cache directory {}: {e}", path.display())))?;
     warn_if_outside_profile_cache_root(path);
     Ok(())
 }
@@ -216,7 +216,7 @@ pub(crate) fn ensure_secure_cache_dir(path: &Path) -> Result<(), Error> {
 #[cfg(not(any(unix, windows)))]
 pub(crate) fn ensure_secure_cache_dir(path: &Path) -> Result<(), Error> {
     fs::create_dir_all(path)
-        .map_err(|e| Error::Download(format!("Failed to create cache directory {}: {e}", path.display())))
+        .map_err(|e| Error::download(format!("Failed to create cache directory {}: {e}", path.display())))
 }
 
 /// Pure containment check backing [`warn_if_outside_profile_cache_root`].
@@ -310,7 +310,7 @@ fn sibling_tmp_path(dest: &Path) -> Result<PathBuf, Error> {
 pub(super) fn atomic_write(dest: &Path, data: &[u8]) -> Result<(), Error> {
     if let Some(parent) = dest.parent() {
         fs::create_dir_all(parent)
-            .map_err(|e| Error::Download(format!("Failed to create directory {}: {e}", parent.display())))?;
+            .map_err(|e| Error::download(format!("Failed to create directory {}: {e}", parent.display())))?;
     }
     let tmp = sibling_tmp_path(dest)?;
     let write_result = (|| -> io::Result<()> {
@@ -361,7 +361,7 @@ pub(crate) fn sidecar_path(library: &Path) -> PathBuf {
 pub(super) fn atomic_copy_from_reader_with_digest<R: Read>(dest: &Path, src: &mut R) -> Result<String, Error> {
     if let Some(parent) = dest.parent() {
         fs::create_dir_all(parent)
-            .map_err(|e| Error::Download(format!("Failed to create directory {}: {e}", parent.display())))?;
+            .map_err(|e| Error::download(format!("Failed to create directory {}: {e}", parent.display())))?;
     }
     let tmp = sibling_tmp_path(dest)?;
     let mut hasher = Sha256::new();
@@ -422,13 +422,13 @@ pub(crate) fn sha256_hex(data: &[u8]) -> String {
 /// memory just to verify it.
 pub(crate) fn sha256_file(path: &Path) -> Result<String, Error> {
     let mut file = File::open(path)
-        .map_err(|e| Error::Download(format!("Failed to open {} to verify it: {e}", path.display())))?;
+        .map_err(|e| Error::download(format!("Failed to open {} to verify it: {e}", path.display())))?;
     let mut hasher = Sha256::new();
     let mut buffer = [0_u8; 64 * 1024];
     loop {
         let read = file
             .read(&mut buffer)
-            .map_err(|e| Error::Download(format!("Failed to read {} to verify it: {e}", path.display())))?;
+            .map_err(|e| Error::download(format!("Failed to read {} to verify it: {e}", path.display())))?;
         if read == 0 {
             break;
         }
@@ -459,7 +459,7 @@ pub(crate) fn verify_cached_library(library: &Path) -> Result<(), Error> {
     let sidecar = sidecar_path(library);
 
     let metadata = fs::symlink_metadata(library)
-        .map_err(|e| Error::Download(format!("Failed to stat cached library {}: {e}", library.display())))?;
+        .map_err(|e| Error::download(format!("Failed to stat cached library {}: {e}", library.display())))?;
     if !metadata.file_type().is_file() {
         return Err(evict_library(library, &sidecar, "it is not a regular file".to_string()));
     }
@@ -474,7 +474,7 @@ pub(crate) fn verify_cached_library(library: &Path) -> Result<(), Error> {
             ));
         }
         Err(error) => {
-            return Err(Error::Download(format!(
+            return Err(Error::download(format!(
                 "Failed to read integrity sidecar {}: {error}",
                 sidecar.display()
             )));
@@ -509,7 +509,7 @@ fn evict_library(library: &Path, sidecar: &Path, reason: String) -> Error {
     let _ = fs::remove_file(library);
     let _ = fs::remove_file(sidecar);
     Error::UntrustedLibrary {
-        file: library.display().to_string(),
+        path: library.to_path_buf(),
         reason,
     }
 }

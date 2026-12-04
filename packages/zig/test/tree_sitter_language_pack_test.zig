@@ -14,7 +14,10 @@ const tslp = @import("tree_sitter_language_pack");
 test "should_return_module_root_kind_when_parsing_valid_python_source" {
     const source = "x = 1\n";
 
-    var parser = try tslp.get_parser("python");
+    var pack = try tslp.pack_with_config("{}");
+    defer pack.free();
+
+    var parser = try pack.parser("python");
     defer parser.free();
 
     // ~keep A null tree means no grammar was linked in. That is a failure, not a
@@ -43,7 +46,10 @@ test "should_report_error_nodes_when_parsing_syntactically_invalid_python_source
     // partial tree carrying ERROR/MISSING nodes, not fail parsing outright.
     const source = "def broken(\n";
 
-    var parser = try tslp.get_parser("python");
+    var pack = try tslp.pack_with_config("{}");
+    defer pack.free();
+
+    var parser = try pack.parser("python");
     defer parser.free();
 
     var tree = (try parser.parse(source)) orelse
@@ -64,20 +70,20 @@ test "should_map_py_extension_to_python_when_detecting_language_from_extension" 
 }
 
 test "should_report_local_python_parser_availability_without_network_when_queried_via_registry" {
-    var registry = try tslp.new_language_registry();
-    defer registry.free();
+    var pack = try tslp.pack_with_config("{}");
+    defer pack.free();
 
     // `has_parser` is documented to never perform network I/O, so this is a
     // deterministic, offline assertion that the statically compiled "python"
     // grammar this test suite depends on is actually linked in.
-    try std.testing.expect(try registry.has_parser("python"));
+    try std.testing.expect(try pack.has_parser("python"));
 }
 
 test "should_report_parser_unavailable_when_registry_queried_for_unknown_language" {
-    var registry = try tslp.new_language_registry();
-    defer registry.free();
+    var pack = try tslp.pack_with_config("{}");
+    defer pack.free();
 
-    try std.testing.expect(!(try registry.has_parser("this-language-definitely-does-not-exist-xyz")));
+    try std.testing.expect(!(try pack.has_parser("this-language-definitely-does-not-exist-xyz")));
 }
 
 test "should_not_return_a_language_when_getting_unknown_language" {
@@ -89,7 +95,10 @@ test "should_not_return_a_language_when_getting_unknown_language" {
     // either one makes the assertion depend on network reachability, so this
     // asserts the only thing that is invariant: the call does not hand back a
     // language. A `null` payload is the third shape of the same outcome.
-    if (tslp.get_language("this-language-definitely-does-not-exist-xyz")) |maybe_language| {
+    var pack = try tslp.pack_with_config("{}");
+    defer pack.free();
+
+    if (pack.language("this-language-definitely-does-not-exist-xyz")) |maybe_language| {
         try std.testing.expect(maybe_language == null);
     } else |err| switch (err) {
         tslp.Error.LanguageNotFound, tslp.Error.Download => {},
@@ -97,15 +106,21 @@ test "should_not_return_a_language_when_getting_unknown_language" {
     }
 }
 
-test "should_report_nonzero_language_count_when_global_registry_queried" {
-    try std.testing.expect((tslp.language_count()) > 0);
-    try std.testing.expect(try tslp.has_language("python"));
+test "should_report_nonzero_language_count_when_pack_queried" {
+    var pack = try tslp.pack_with_config("{}");
+    defer pack.free();
+
+    try std.testing.expect((try pack.language_count()) > 0);
+    try std.testing.expect(try pack.has_language("python"));
 }
 
 test "reuses an edited tree and keeps the original coordinates" {
     const before = "x = 'é'\ny = 1\n";
     const after = "x = '🙂'\ny = 1\n";
-    var parser = try tslp.get_parser("python");
+    var pack = try tslp.pack_with_config("{}");
+    defer pack.free();
+
+    var parser = try pack.parser("python");
     defer parser.free();
 
     var original = (try parser.parse(before)) orelse return error.ParserReturnedNoTree;

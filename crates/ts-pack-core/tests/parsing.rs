@@ -1,4 +1,4 @@
-use tree_sitter_language_pack::{Parser, get_parser};
+use tree_sitter_language_pack::{Pack, Parser};
 
 const PY_SRC: &str = "def foo(): pass";
 const INVALID_PY_SRC: &str = "def (((";
@@ -19,15 +19,16 @@ fn returns_none_when_no_language_set() {
 }
 
 #[test]
-fn get_parser_convenience_produces_ready_parser() {
-    let mut parser = get_parser("python").expect("get_parser succeeded");
+fn parser_convenience_produces_ready_parser() {
+    let mut parser = Pack::new().parser("python").expect("get_parser succeeded");
     let tree = parser.parse(PY_SRC).expect("parse returned Some");
     assert_eq!(tree.root_node().kind(), "module");
 }
 
 #[test]
 fn tree_root_node_kind_is_module_for_python() {
-    let tree = get_parser("python")
+    let tree = Pack::new()
+        .parser("python")
         .unwrap()
         .parse(PY_SRC)
         .expect("parse returned Some");
@@ -36,7 +37,8 @@ fn tree_root_node_kind_is_module_for_python() {
 
 #[test]
 fn tree_clone_is_cheap_and_shares_content() {
-    let tree = get_parser("python")
+    let tree = Pack::new()
+        .parser("python")
         .unwrap()
         .parse(PY_SRC)
         .expect("parse returned Some");
@@ -46,7 +48,8 @@ fn tree_clone_is_cheap_and_shares_content() {
 
 #[test]
 fn cursor_walk_goto_first_child_succeeds_on_nonempty_tree() {
-    let tree = get_parser("python")
+    let tree = Pack::new()
+        .parser("python")
         .unwrap()
         .parse(PY_SRC)
         .expect("parse returned Some");
@@ -57,7 +60,8 @@ fn cursor_walk_goto_first_child_succeeds_on_nonempty_tree() {
 
 #[test]
 fn cursor_goto_next_sibling_and_goto_parent_round_trip() {
-    let tree = get_parser("python")
+    let tree = Pack::new()
+        .parser("python")
         .unwrap()
         .parse(PY_SRC)
         .expect("parse returned Some");
@@ -70,7 +74,8 @@ fn cursor_goto_next_sibling_and_goto_parent_round_trip() {
 
 #[test]
 fn cursor_field_name_is_some_on_named_field_child() {
-    let tree = get_parser("python")
+    let tree = Pack::new()
+        .parser("python")
         .unwrap()
         .parse(PY_SRC)
         .expect("parse returned Some");
@@ -93,7 +98,8 @@ fn cursor_field_name_is_some_on_named_field_child() {
 
 #[test]
 fn node_kind_id_is_nonzero_for_named_node() {
-    let tree = get_parser("python")
+    let tree = Pack::new()
+        .parser("python")
         .unwrap()
         .parse(PY_SRC)
         .expect("parse returned Some");
@@ -103,7 +109,8 @@ fn node_kind_id_is_nonzero_for_named_node() {
 
 #[test]
 fn node_start_and_end_bytes_span_full_source() {
-    let tree = get_parser("python")
+    let tree = Pack::new()
+        .parser("python")
         .unwrap()
         .parse(PY_SRC)
         .expect("parse returned Some");
@@ -114,7 +121,8 @@ fn node_start_and_end_bytes_span_full_source() {
 
 #[test]
 fn node_byte_range_matches_start_and_end_bytes() {
-    let tree = get_parser("python")
+    let tree = Pack::new()
+        .parser("python")
         .unwrap()
         .parse(PY_SRC)
         .expect("parse returned Some");
@@ -126,7 +134,8 @@ fn node_byte_range_matches_start_and_end_bytes() {
 
 #[test]
 fn node_start_position_is_row_zero_col_zero_for_root() {
-    let tree = get_parser("python")
+    let tree = Pack::new()
+        .parser("python")
         .unwrap()
         .parse(PY_SRC)
         .expect("parse returned Some");
@@ -138,7 +147,8 @@ fn node_start_position_is_row_zero_col_zero_for_root() {
 
 #[test]
 fn node_end_position_row_is_zero_for_single_line() {
-    let tree = get_parser("python")
+    let tree = Pack::new()
+        .parser("python")
         .unwrap()
         .parse(PY_SRC)
         .expect("parse returned Some");
@@ -149,7 +159,8 @@ fn node_end_position_row_is_zero_for_single_line() {
 
 #[test]
 fn root_node_is_named() {
-    let tree = get_parser("python")
+    let tree = Pack::new()
+        .parser("python")
         .unwrap()
         .parse(PY_SRC)
         .expect("parse returned Some");
@@ -158,7 +169,8 @@ fn root_node_is_named() {
 
 #[test]
 fn root_node_of_valid_source_is_not_error() {
-    let tree = get_parser("python")
+    let tree = Pack::new()
+        .parser("python")
         .unwrap()
         .parse(PY_SRC)
         .expect("parse returned Some");
@@ -167,7 +179,8 @@ fn root_node_of_valid_source_is_not_error() {
 
 #[test]
 fn root_node_of_valid_source_is_not_missing() {
-    let tree = get_parser("python")
+    let tree = Pack::new()
+        .parser("python")
         .unwrap()
         .parse(PY_SRC)
         .expect("parse returned Some");
@@ -176,7 +189,8 @@ fn root_node_of_valid_source_is_not_missing() {
 
 #[test]
 fn root_node_of_valid_source_is_not_extra() {
-    let tree = get_parser("python")
+    let tree = Pack::new()
+        .parser("python")
         .unwrap()
         .parse(PY_SRC)
         .expect("parse returned Some");
@@ -185,7 +199,8 @@ fn root_node_of_valid_source_is_not_extra() {
 
 #[test]
 fn root_node_of_valid_source_has_no_error() {
-    let tree = get_parser("python")
+    let tree = Pack::new()
+        .parser("python")
         .unwrap()
         .parse(PY_SRC)
         .expect("parse returned Some");
@@ -194,7 +209,8 @@ fn root_node_of_valid_source_has_no_error() {
 
 #[test]
 fn root_node_of_invalid_source_has_error() {
-    let tree = get_parser("python")
+    let tree = Pack::new()
+        .parser("python")
         .unwrap()
         .parse(INVALID_PY_SRC)
         .expect("parse returned Some even for invalid input");
@@ -203,7 +219,8 @@ fn root_node_of_invalid_source_has_error() {
 
 #[test]
 fn root_node_has_at_least_one_child() {
-    let tree = get_parser("python")
+    let tree = Pack::new()
+        .parser("python")
         .unwrap()
         .parse(PY_SRC)
         .expect("parse returned Some");
@@ -212,7 +229,8 @@ fn root_node_has_at_least_one_child() {
 
 #[test]
 fn child_at_index_zero_is_some() {
-    let tree = get_parser("python")
+    let tree = Pack::new()
+        .parser("python")
         .unwrap()
         .parse(PY_SRC)
         .expect("parse returned Some");
@@ -222,7 +240,8 @@ fn child_at_index_zero_is_some() {
 
 #[test]
 fn named_child_count_is_nonzero_for_function_definition() {
-    let tree = get_parser("python")
+    let tree = Pack::new()
+        .parser("python")
         .unwrap()
         .parse(PY_SRC)
         .expect("parse returned Some");
@@ -233,7 +252,8 @@ fn named_child_count_is_nonzero_for_function_definition() {
 
 #[test]
 fn named_child_at_zero_is_some_for_function_definition() {
-    let tree = get_parser("python")
+    let tree = Pack::new()
+        .parser("python")
         .unwrap()
         .parse(PY_SRC)
         .expect("parse returned Some");
@@ -244,7 +264,8 @@ fn named_child_at_zero_is_some_for_function_definition() {
 
 #[test]
 fn parent_of_child_is_the_original_node() {
-    let tree = get_parser("python")
+    let tree = Pack::new()
+        .parser("python")
         .unwrap()
         .parse(PY_SRC)
         .expect("parse returned Some");
@@ -256,7 +277,8 @@ fn parent_of_child_is_the_original_node() {
 
 #[test]
 fn child_by_field_name_finds_function_name_in_def_foo() {
-    let tree = get_parser("python")
+    let tree = Pack::new()
+        .parser("python")
         .unwrap()
         .parse(PY_SRC)
         .expect("parse returned Some");
@@ -269,7 +291,8 @@ fn child_by_field_name_finds_function_name_in_def_foo() {
 
 #[test]
 fn to_sexp_is_nonempty_for_module_node() {
-    let tree = get_parser("python")
+    let tree = Pack::new()
+        .parser("python")
         .unwrap()
         .parse(PY_SRC)
         .expect("parse returned Some");
@@ -279,7 +302,8 @@ fn to_sexp_is_nonempty_for_module_node() {
 
 #[test]
 fn node_walk_returns_cursor_at_same_node() {
-    let tree = get_parser("python")
+    let tree = Pack::new()
+        .parser("python")
         .unwrap()
         .parse(PY_SRC)
         .expect("parse returned Some");
@@ -315,7 +339,7 @@ fn debug_reports_limits_once_they_are_set() {
 
 #[test]
 fn debug_of_a_get_parser_result_is_formattable() {
-    let result = get_parser("definitely-not-a-language");
+    let result = Pack::new().parser("definitely-not-a-language");
     assert!(format!("{result:?}").starts_with("Err("));
 }
 
@@ -325,7 +349,7 @@ fn incremental_parse_reuses_an_edited_tree_without_changing_existing_nodes() {
 
     let before = "x = 'é'\ny = 1\n";
     let after = "x = '🙂'\ny = 1\n";
-    let mut parser = get_parser("python").expect("Python parser");
+    let mut parser = Pack::new().parser("python").expect("Python parser");
     let original = parser.parse(before).expect("original tree");
     let original_root = original.root_node();
     let edited = original
@@ -353,7 +377,7 @@ fn incremental_parse_reuses_an_edited_tree_without_changing_existing_nodes() {
 fn edited_tree_rejects_reversed_byte_offsets() {
     use tree_sitter_language_pack::{Error, InputEdit, Point};
 
-    let tree = get_parser("python").unwrap().parse("x = 1\n").unwrap();
+    let tree = Pack::new().parser("python").unwrap().parse("x = 1\n").unwrap();
     let invalid = InputEdit {
         start_byte: 4,
         old_end_byte: 3,
@@ -369,7 +393,7 @@ fn edited_tree_rejects_reversed_byte_offsets() {
 #[test]
 fn incremental_parse_honors_the_parsers_language_and_size_limit() {
     let source = "x = 1\n";
-    let mut python = get_parser("python").unwrap();
+    let mut python = Pack::new().parser("python").unwrap();
     let tree = python.parse(source).unwrap();
     assert!(Parser::new().parse_incremental(source, &tree).is_none());
 

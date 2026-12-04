@@ -11,7 +11,7 @@ use std::sync::atomic::{AtomicBool, AtomicUsize, Ordering};
 use std::sync::{Arc, Mutex};
 use std::time::{Duration, Instant};
 
-use tree_sitter_language_pack::{Error, clean_cache, get_language_cache_only, get_language_with_deadline};
+use tree_sitter_language_pack::{Error, Pack};
 
 /// Serialises tests in this binary: each one rewrites process-wide env vars.
 static ENV_GUARD: Mutex<()> = Mutex::new(());
@@ -179,15 +179,18 @@ fn cache_only_returns_an_available_language_without_requesting_the_manifest() {
     let _manifest = EnvVarGuard::set(MANIFEST_URL_ENV, &format!("http://{}/parsers.json", server.addr));
     let _cache_dir = EnvVarGuard::set(CACHE_DIR_ENV, cache.path().to_str().expect("utf-8 temp path"));
 
-    let Some(available) = tree_sitter_language_pack::available_languages()
+    let Some(available) = Pack::new()
+        .available_languages()
         .into_iter()
-        .find(|name| tree_sitter_language_pack::has_parser(name))
+        .find(|name| Pack::new().has_parser(name))
     else {
         // ~keep A build with no locally loadable grammar has nothing to assert here.
         return;
     };
 
-    let language = get_language_cache_only(&available).expect("an already-available language must load cache-only");
+    let language = Pack::new()
+        .language_cache_only(&available)
+        .expect("an already-available language must load cache-only");
     let _ = language;
     assert_eq!(
         server.hits(),
@@ -204,7 +207,8 @@ fn cache_only_empty_cache_reports_cache_miss_without_requesting_the_manifest() {
     let _manifest = EnvVarGuard::set(MANIFEST_URL_ENV, &format!("http://{}/parsers.json", server.addr));
     let _cache_dir = EnvVarGuard::set(CACHE_DIR_ENV, cache.path().to_str().expect("utf-8 temp path"));
 
-    if tree_sitter_language_pack::available_languages()
+    if Pack::new()
+        .available_languages()
         .iter()
         .any(|name| name == LANGUAGE_NOT_IN_THIS_BUILD)
     {
@@ -213,7 +217,8 @@ fn cache_only_empty_cache_reports_cache_miss_without_requesting_the_manifest() {
         return;
     }
 
-    let error = get_language_cache_only(LANGUAGE_NOT_IN_THIS_BUILD)
+    let error = Pack::new()
+        .language_cache_only(LANGUAGE_NOT_IN_THIS_BUILD)
         .expect_err("an empty cache must not satisfy a cache-only lookup");
     assert!(
         matches!(error, Error::CacheMiss(_)),
@@ -230,7 +235,8 @@ fn cache_only_after_clean_cache_does_not_fetch() {
     let _manifest = EnvVarGuard::set(MANIFEST_URL_ENV, &format!("http://{}/parsers.json", server.addr));
     let _cache_dir = EnvVarGuard::set(CACHE_DIR_ENV, cache.path().to_str().expect("utf-8 temp path"));
 
-    if tree_sitter_language_pack::available_languages()
+    if Pack::new()
+        .available_languages()
         .iter()
         .any(|name| name == LANGUAGE_NOT_IN_THIS_BUILD)
     {
@@ -238,12 +244,14 @@ fn cache_only_after_clean_cache_does_not_fetch() {
     }
 
     assert!(matches!(
-        get_language_cache_only(LANGUAGE_NOT_IN_THIS_BUILD),
+        Pack::new().language_cache_only(LANGUAGE_NOT_IN_THIS_BUILD),
         Err(Error::CacheMiss(_))
     ));
-    clean_cache().expect("clean_cache should succeed on an empty cache");
+    Pack::new()
+        .clean_cache()
+        .expect("clean_cache should succeed on an empty cache");
     assert!(matches!(
-        get_language_cache_only(LANGUAGE_NOT_IN_THIS_BUILD),
+        Pack::new().language_cache_only(LANGUAGE_NOT_IN_THIS_BUILD),
         Err(Error::CacheMiss(_))
     ));
     assert_eq!(
@@ -261,7 +269,8 @@ fn deadline_bounds_a_slow_bundle_download_end_to_end() {
     let _manifest = EnvVarGuard::set(MANIFEST_URL_ENV, &format!("http://{}/parsers.json", server.addr));
     let _cache_dir = EnvVarGuard::set(CACHE_DIR_ENV, cache.path().to_str().expect("utf-8 temp path"));
 
-    if tree_sitter_language_pack::available_languages()
+    if Pack::new()
+        .available_languages()
         .iter()
         .any(|name| name == LANGUAGE_NOT_IN_THIS_BUILD)
     {
@@ -269,7 +278,8 @@ fn deadline_bounds_a_slow_bundle_download_end_to_end() {
     }
 
     let started = Instant::now();
-    let error = get_language_with_deadline(LANGUAGE_NOT_IN_THIS_BUILD, 0.5)
+    let error = Pack::new()
+        .language_with_deadline(LANGUAGE_NOT_IN_THIS_BUILD, 0.5)
         .expect_err("a download slower than the deadline must fail");
     let elapsed = started.elapsed();
 
@@ -290,6 +300,8 @@ fn deadline_bounds_a_slow_bundle_download_end_to_end() {
 
 #[test]
 fn deadline_rejects_a_non_positive_value() {
-    let error = get_language_with_deadline("rust", 0.0).expect_err("a zero deadline must be rejected");
+    let error = Pack::new()
+        .language_with_deadline("rust", 0.0)
+        .expect_err("a zero deadline must be rejected");
     assert!(matches!(error, Error::Config(_)), "got {error:?}");
 }

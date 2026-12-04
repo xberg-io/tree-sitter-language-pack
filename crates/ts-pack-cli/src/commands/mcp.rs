@@ -23,6 +23,9 @@ pub struct McpArgs {
     /// Port to bind for HTTP transport.
     #[arg(long, default_value_t = 8011)]
     pub port: u16,
+    /// Allow mutating tools (`download`, `clean_cache`). Disabled by default.
+    #[arg(long)]
+    pub allow_mutations: bool,
 }
 
 /// Parameters for the `parse` tool.
@@ -43,26 +46,21 @@ pub struct ProcessParams {
     pub source: String,
     /// Language name (e.g. `"rust"`). Required.
     pub language: String,
-    /// Enable every analysis feature. Overrides the individual flags below when true.
+    /// Enable every analysis feature. Overrides `features` when true.
     pub all: Option<bool>,
-    /// Extract structural items (functions, classes). Default: true.
-    pub structure: Option<bool>,
-    /// Extract import statements. Default: true.
-    pub imports: Option<bool>,
-    /// Extract export statements. Default: true.
-    pub exports: Option<bool>,
-    /// Extract comments. Default: false.
-    pub comments: Option<bool>,
-    /// Extract symbol definitions. Default: false.
-    pub symbols: Option<bool>,
-    /// Extract docstrings. Default: false.
-    pub docstrings: Option<bool>,
-    /// Include parse diagnostics. Default: false.
-    pub diagnostics: Option<bool>,
-    /// Enable hierarchical data extraction for data-format files. Default: false.
-    pub data_extraction: Option<bool>,
+    /// Analysis features to extract: structure, imports, exports, comments,
+    /// docstrings, symbols, diagnostics, data_extraction. Defaults to structure,
+    /// imports, and exports.
+    pub features: Option<Vec<String>>,
     /// Maximum chunk size in bytes (`None` disables chunking).
     pub chunk_max_size: Option<usize>,
+}
+
+/// Parameters for the `language_source` tool.
+#[derive(Debug, serde::Deserialize, schemars::JsonSchema)]
+pub struct LanguageSourceParams {
+    /// Language name (aliases resolve to their canonical language).
+    pub language: String,
 }
 
 /// Parameters for the `detect_language` tool.
@@ -190,6 +188,28 @@ fn validate_name(kind: &str, name: &str) -> Result<(), rmcp::ErrorData> {
     ))
 }
 
+/// Map an MCP feature name to its [`tree_sitter_language_pack::Feature`].
+fn parse_feature(name: &str) -> Result<tree_sitter_language_pack::Feature, rmcp::ErrorData> {
+    use tree_sitter_language_pack::Feature;
+    match name {
+        "structure" => Ok(Feature::Structure),
+        "imports" => Ok(Feature::Imports),
+        "exports" => Ok(Feature::Exports),
+        "comments" => Ok(Feature::Comments),
+        "docstrings" => Ok(Feature::Docstrings),
+        "symbols" => Ok(Feature::Symbols),
+        "diagnostics" => Ok(Feature::Diagnostics),
+        "data_extraction" | "data-extraction" => Ok(Feature::DataExtraction),
+        other => Err(rmcp::ErrorData::invalid_params(
+            format!(
+                "Unknown feature '{other}'. Valid features: structure, imports, exports, comments, \
+                 docstrings, symbols, diagnostics, data_extraction"
+            ),
+            None,
+        )),
+    }
+}
+
 use rmcp::{
     RoleServer, ServerHandler,
     handler::server::{
@@ -207,13 +227,22 @@ pub struct TsPackMcp {
     // ~keep `#[tool_router]` reads this through generated `ServerHandler` delegation.
     #[allow(dead_code)]
     tool_router: ToolRouter<TsPackMcp>,
+    pack: std::sync::Arc<tree_sitter_language_pack::Pack>,
+    allow_mutations: bool,
 }
 
 #[tool_router]
 impl TsPackMcp {
+    #[cfg(test)]
     fn new() -> Self {
+        Self::with_options(std::sync::Arc::new(tree_sitter_language_pack::Pack::new()), false)
+    }
+
+    fn with_options(pack: std::sync::Arc<tree_sitter_language_pack::Pack>, allow_mutations: bool) -> Self {
         Self {
             tool_router: Self::tool_router(),
+            pack,
+            allow_mutations,
         }
     }
 
@@ -234,10 +263,10 @@ impl TsPackMcp {
 
         // ~keep Grammar loading and parsing are CPU-bound and touch the filesystem;
         // ~keep run them on the blocking pool so the async runtime stays responsive.
+        let pack = std::sync::Arc::clone(&self.pack);
         tokio::task::spawn_blocking(move || {
-            use tree_sitter_language_pack::get_parser;
-
-            let mut parser = get_parser(&params.language)
+            let mut parser = pack
+                .parser(&params.language)
                 .map_err(|e| rmcp::ErrorData::invalid_params(format!("Language error: {e}"), None))?;
 
             let tree = parser
@@ -284,44 +313,35 @@ impl TsPackMcp {
         validate_name("language", &params.language)?;
 
         // ~keep The code-intelligence pipeline is CPU-bound; keep it off the async runtime.
+        let pack = std::sync::Arc::clone(&self.pack);
+        let parsed_features: Result<Vec<tree_sitter_language_pack::Feature>, rmcp::ErrorData> = params
+            .features
+            .as_deref()
+            .unwrap_or_default()
+            .iter()
+            .map(|name| parse_feature(name))
+            .collect();
+        let parsed_features = parsed_features?;
         tokio::task::spawn_blocking(move || {
-            use tree_sitter_language_pack::{ProcessConfig, process};
+            use tree_sitter_language_pack::ProcessConfig;
 
             let mut config = ProcessConfig::new(params.language);
 
             if params.all.unwrap_or(false) {
                 config = config.all();
-            }
-            if let Some(v) = params.structure {
-                config.structure = v;
-            }
-            if let Some(v) = params.imports {
-                config.imports = v;
-            }
-            if let Some(v) = params.exports {
-                config.exports = v;
-            }
-            if let Some(v) = params.comments {
-                config.comments = v;
-            }
-            if let Some(v) = params.symbols {
-                config.symbols = v;
-            }
-            if let Some(v) = params.docstrings {
-                config.docstrings = v;
-            }
-            if let Some(v) = params.diagnostics {
-                config.diagnostics = v;
-            }
-            if let Some(v) = params.data_extraction {
-                config.data_extraction = v;
+            } else if !parsed_features.is_empty() {
+                config = config.minimal();
+                for feature in parsed_features {
+                    config = config.with_feature(feature);
+                }
             }
             if let Some(sz) = params.chunk_max_size {
                 config.chunk_max_size = Some(sz);
             }
 
-            let result =
-                process(&params.source, &config).map_err(|e| rmcp::ErrorData::invalid_params(e.to_string(), None))?;
+            let result = pack
+                .process(&params.source, &config)
+                .map_err(|e| rmcp::ErrorData::invalid_params(e.to_string(), None))?;
 
             let value = serde_json::to_value(&result)
                 .map_err(|e| rmcp::ErrorData::internal_error(format!("serialize failed: {e}"), None))?;
@@ -390,14 +410,15 @@ impl TsPackMcp {
     ) -> Result<Json<ListLanguagesResult>, rmcp::ErrorData> {
         // ~keep The `manifest` source fetches the remote download manifest; enumerating
         // ~keep downloaded languages hits the filesystem. Offload to the blocking pool.
+        let pack = std::sync::Arc::clone(&self.pack);
         tokio::task::spawn_blocking(move || {
-            use tree_sitter_language_pack::{available_languages, downloaded_languages, manifest_languages};
-
             let source = params.source.as_deref().unwrap_or("available").to_string();
             let langs: Vec<String> = match source.as_str() {
-                "downloaded" => downloaded_languages(),
-                "manifest" => manifest_languages().map_err(|e| rmcp::ErrorData::internal_error(e.to_string(), None))?,
-                _ => available_languages(),
+                "downloaded" => pack.downloaded_languages(),
+                "manifest" => pack
+                    .manifest_languages()
+                    .map_err(|e| rmcp::ErrorData::internal_error(e.to_string(), None))?,
+                _ => pack.available_languages(),
             };
 
             let languages: Vec<String> = match params.filter {
@@ -431,12 +452,13 @@ impl TsPackMcp {
     async fn info(&self, Parameters(params): Parameters<InfoParams>) -> Result<Json<InfoResult>, rmcp::ErrorData> {
         validate_name("language", &params.language)?;
 
+        let pack = std::sync::Arc::clone(&self.pack);
         tokio::task::spawn_blocking(move || {
-            use tree_sitter_language_pack::{cache_dir, downloaded_languages, has_language};
-
-            let known = has_language(&params.language);
-            let is_downloaded = downloaded_languages().contains(&params.language);
-            let cache = cache_dir().map_err(|e| rmcp::ErrorData::internal_error(e.to_string(), None))?;
+            let known = pack.has_language(&params.language);
+            let is_downloaded = pack.downloaded_languages().contains(&params.language);
+            let cache = pack
+                .cache_dir()
+                .map_err(|e| rmcp::ErrorData::internal_error(e.to_string(), None))?;
 
             Ok(Json(InfoResult {
                 language: params.language,
@@ -456,11 +478,11 @@ impl TsPackMcp {
     #[tool(
         description = "Download parser libraries from the remote registry. Pass languages list, groups, or all=true. \
                        Set fresh=true to clean the cache first.",
-        // ~keep Network fetch is additive/idempotent; only `fresh` performs explicit cache cleanup.
+        // ~keep `fresh` performs explicit cache cleanup, so the tool is destructive.
         annotations(
             title = "Download",
             read_only_hint = false,
-            destructive_hint = false,
+            destructive_hint = true,
             idempotent_hint = true,
             open_world_hint = true
         )
@@ -476,22 +498,32 @@ impl TsPackMcp {
             validate_name("group", group)?;
         }
 
-        // ~keep Downloads perform network I/O and cache writes; keep them off the runtime.
-        tokio::task::spawn_blocking(move || {
-            use tree_sitter_language_pack::{clean_cache, download, download_all, download_group};
+        if !self.allow_mutations {
+            return Err(rmcp::ErrorData::invalid_params(
+                "The download tool mutates the cache; restart the server with --allow-mutations to enable it",
+                None,
+            ));
+        }
 
+        // ~keep Downloads perform network I/O and cache writes; keep them off the runtime.
+        let pack = std::sync::Arc::clone(&self.pack);
+        tokio::task::spawn_blocking(move || {
             if params.fresh.unwrap_or(false) {
-                clean_cache().map_err(|e| rmcp::ErrorData::internal_error(e.to_string(), None))?;
+                pack.clean_cache()
+                    .map_err(|e| rmcp::ErrorData::internal_error(e.to_string(), None))?;
             }
 
             let count = if params.all.unwrap_or(false) {
-                download_all().map_err(|e| rmcp::ErrorData::internal_error(e.to_string(), None))?
+                pack.download_all()
+                    .map_err(|e| rmcp::ErrorData::internal_error(e.to_string(), None))?
             } else if let Some(ref groups) = params.groups
                 && !groups.is_empty()
             {
                 let mut last = 0;
                 for group in groups {
-                    last = download_group(group).map_err(|e| rmcp::ErrorData::internal_error(e.to_string(), None))?;
+                    last = pack
+                        .download_group(group)
+                        .map_err(|e| rmcp::ErrorData::internal_error(e.to_string(), None))?;
                 }
                 last
             } else if let Some(ref languages) = params.languages {
@@ -501,8 +533,8 @@ impl TsPackMcp {
                         None,
                     ));
                 }
-                let refs: Vec<&str> = languages.iter().map(String::as_str).collect();
-                download(&refs).map_err(|e| rmcp::ErrorData::internal_error(e.to_string(), None))?
+                pack.download(languages.clone())
+                    .map_err(|e| rmcp::ErrorData::internal_error(e.to_string(), None))?
             } else {
                 return Err(rmcp::ErrorData::invalid_params(
                     "Provide languages, groups, or all=true",
@@ -529,10 +561,33 @@ impl TsPackMcp {
         )
     )]
     async fn cache_dir(&self) -> Result<Json<CacheDirResult>, rmcp::ErrorData> {
-        use tree_sitter_language_pack::cache_dir;
-
-        let dir = cache_dir().map_err(|e| rmcp::ErrorData::internal_error(e.to_string(), None))?;
+        let dir = self
+            .pack
+            .cache_dir()
+            .map_err(|e| rmcp::ErrorData::internal_error(e.to_string(), None))?;
         Ok(Json(CacheDirResult { cache_dir: dir }))
+    }
+
+    /// Return the embedded grammar identity for a language.
+    #[tool(
+        description = "Return a language's embedded grammar identity (grammar id, source hash, queries hash, repo, rev, license).",
+        annotations(
+            title = "Language Source",
+            read_only_hint = true,
+            idempotent_hint = true,
+            open_world_hint = false
+        )
+    )]
+    async fn language_source(
+        &self,
+        Parameters(params): Parameters<LanguageSourceParams>,
+    ) -> Result<Json<serde_json::Value>, rmcp::ErrorData> {
+        validate_name("language", &params.language)?;
+        let source = tree_sitter_language_pack::language_source(&params.language)
+            .map_err(|e| rmcp::ErrorData::invalid_params(e.to_string(), None))?;
+        let value = serde_json::to_value(source)
+            .map_err(|e| rmcp::ErrorData::internal_error(format!("serialize failed: {e}"), None))?;
+        Ok(Json(value))
     }
 
     /// Delete all cached parser libraries.
@@ -548,12 +603,21 @@ impl TsPackMcp {
         )
     )]
     async fn clean_cache(&self) -> Result<Json<CleanCacheResult>, rmcp::ErrorData> {
-        // ~keep Cache deletion is blocking filesystem I/O; keep it off the async runtime.
-        tokio::task::spawn_blocking(move || {
-            use tree_sitter_language_pack::{cache_dir, clean_cache};
+        if !self.allow_mutations {
+            return Err(rmcp::ErrorData::invalid_params(
+                "The clean_cache tool deletes cached parsers; restart the server with --allow-mutations to enable it",
+                None,
+            ));
+        }
 
-            clean_cache().map_err(|e| rmcp::ErrorData::internal_error(e.to_string(), None))?;
-            let dir = cache_dir().map_err(|e| rmcp::ErrorData::internal_error(e.to_string(), None))?;
+        // ~keep Cache deletion is blocking filesystem I/O; keep it off the async runtime.
+        let pack = std::sync::Arc::clone(&self.pack);
+        tokio::task::spawn_blocking(move || {
+            pack.clean_cache()
+                .map_err(|e| rmcp::ErrorData::internal_error(e.to_string(), None))?;
+            let dir = pack
+                .cache_dir()
+                .map_err(|e| rmcp::ErrorData::internal_error(e.to_string(), None))?;
             Ok(Json(CleanCacheResult {
                 cache_dir: dir,
                 status: "cleared".to_string(),
@@ -594,25 +658,26 @@ impl TsPackMcp {
     }
 
     fn read_resource_inner(&self, uri: &str) -> Result<ReadResourceResult, rmcp::ErrorData> {
-        use tree_sitter_language_pack::{available_languages, cache_dir, downloaded_languages, has_language};
-
         let json = match uri {
             "ts-pack://languages" => {
-                let langs = available_languages();
+                let langs = self.pack.available_languages();
                 serde_json::json!({ "count": langs.len(), "languages": langs })
             }
             "ts-pack://languages/downloaded" => {
-                let langs = downloaded_languages();
+                let langs = self.pack.downloaded_languages();
                 serde_json::json!({ "count": langs.len(), "languages": langs })
             }
             other if other.starts_with(Self::LANGUAGE_URI_PREFIX) => {
                 let name = &other[Self::LANGUAGE_URI_PREFIX.len()..];
                 validate_name("language", name)?;
-                let cache = cache_dir().map_err(|e| rmcp::ErrorData::internal_error(e.to_string(), None))?;
+                let cache = self
+                    .pack
+                    .cache_dir()
+                    .map_err(|e| rmcp::ErrorData::internal_error(e.to_string(), None))?;
                 serde_json::json!({
                     "language": name,
-                    "known": has_language(name),
-                    "downloaded": downloaded_languages().iter().any(|l| l == name),
+                    "known": self.pack.has_language(name),
+                    "downloaded": self.pack.downloaded_languages().iter().any(|l| l == name),
                     "cache_dir": cache,
                 })
             }
@@ -676,8 +741,6 @@ impl TsPackMcp {
         reference: &Reference,
         argument: &ArgumentInfo,
     ) -> Result<CompleteResult, rmcp::ErrorData> {
-        use tree_sitter_language_pack::available_languages;
-
         let completes_language = match reference {
             Reference::Prompt(prompt) => prompt.name == "analyze-code" && argument.name == "language",
             Reference::Resource(resource) => {
@@ -690,7 +753,9 @@ impl TsPackMcp {
         }
 
         let prefix = argument.value.as_str();
-        let mut values: Vec<String> = available_languages()
+        let mut values: Vec<String> = self
+            .pack
+            .available_languages()
             .into_iter()
             .filter(|lang| lang.starts_with(prefix))
             .collect();
@@ -912,17 +977,25 @@ async fn guard_http_request(
 pub async fn run(args: McpArgs) -> Result<(), String> {
     use rmcp::ServiceExt;
 
-    // ~keep Applying config before serving sets cache dir and pre-warms configured language groups.
-    if let Some(ref path) = args.config {
+    // ~keep One pack for the whole server: explicit config, else discovery, else defaults.
+    let pack = if let Some(ref path) = args.config {
         let config = tree_sitter_language_pack::PackConfig::from_toml_file(path)
             .map_err(|e| format!("Failed to load config '{}': {e}", path.display()))?;
-        tree_sitter_language_pack::init(&config).map_err(|e| format!("Init failed: {e}"))?;
-    }
+        tree_sitter_language_pack::Pack::with_config(config)
+            .map_err(|e| format!("Failed to build the pack from '{}': {e}", path.display()))?
+    } else {
+        match tree_sitter_language_pack::Pack::discover() {
+            Ok(Some(pack)) => pack,
+            Ok(None) => tree_sitter_language_pack::Pack::new(),
+            Err(e) => return Err(format!("Failed to load the discovered config: {e}")),
+        }
+    };
+    let pack = std::sync::Arc::new(pack);
 
     match args.transport.as_str() {
         "stdio" => {
             tracing::info!("starting ts-pack MCP server (stdio transport)");
-            let service = TsPackMcp::new()
+            let service = TsPackMcp::with_options(std::sync::Arc::clone(&pack), args.allow_mutations)
                 .serve(rmcp::transport::stdio())
                 .await
                 .map_err(|e| format!("MCP stdio serve failed: {e}"))?;
@@ -936,7 +1009,11 @@ pub async fn run(args: McpArgs) -> Result<(), String> {
                 .map_err(|e| format!("invalid MCP listen address: {e}"))?;
 
             let http_service = StreamableHttpService::new(
-                || Ok(TsPackMcp::new()),
+                {
+                    let pack = std::sync::Arc::clone(&pack);
+                    let allow_mutations = args.allow_mutations;
+                    move || Ok(TsPackMcp::with_options(std::sync::Arc::clone(&pack), allow_mutations))
+                },
                 LocalSessionManager::default().into(),
                 Default::default(),
             );

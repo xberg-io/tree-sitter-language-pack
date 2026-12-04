@@ -174,11 +174,11 @@ mod tests {
     use super::*;
 
     fn skip_if_no_languages() -> bool {
-        crate::available_languages().is_empty()
+        crate::Pack::new().available_languages().is_empty()
     }
 
     fn parse_for_test(language_name: &str, source: &[u8]) -> Result<tree_sitter::Tree, Error> {
-        let language = crate::get_language(language_name)?;
+        let language = crate::Pack::new().language(language_name)?;
         parse_with_language_limited(language_name, &language, source, None)
     }
 
@@ -187,7 +187,7 @@ mod tests {
         if skip_if_no_languages() {
             return;
         }
-        let langs = crate::available_languages();
+        let langs = crate::Pack::new().available_languages();
         let first = &langs[0];
         let tree = parse_for_test(first, b"x");
         assert!(tree.is_ok(), "parse_with_language should succeed for '{first}'");
@@ -195,7 +195,7 @@ mod tests {
 
     #[test]
     fn test_get_language_invalid_language() {
-        let result = crate::get_language("nonexistent_xyz");
+        let result = crate::Pack::new().language("nonexistent_xyz");
         assert!(result.is_err());
     }
 
@@ -204,9 +204,9 @@ mod tests {
         if skip_if_no_languages() {
             return;
         }
-        let langs = crate::available_languages();
+        let langs = crate::Pack::new().available_languages();
         let first = &langs[0];
-        let lang = crate::get_language(first).unwrap();
+        let lang = crate::Pack::new().language(first).unwrap();
         let _ = parse_with_language_limited(first, &lang, b"x", None).unwrap();
         let after_first = cached_parser_count_for_tests();
         let _ = parse_with_language_limited(first, &lang, b"y", None).unwrap();
@@ -216,7 +216,7 @@ mod tests {
 
     #[test]
     fn test_different_languages_get_separate_cache_entries() {
-        let langs = crate::available_languages();
+        let langs = crate::Pack::new().available_languages();
         if langs.len() < 2 {
             return;
         }
@@ -233,12 +233,14 @@ mod tests {
     #[test]
     fn should_keep_parsing_after_a_panic_poisons_a_stateful_scanner_lock() {
         let stateful_language = "properties";
-        if crate::get_language(stateful_language).is_err() {
+        if crate::Pack::new().language(stateful_language).is_err() {
             // ~keep No-ops without the `properties` grammar linked in; there is nothing else in
             // ~keep STATEFUL_SCANNER_LANGUAGES to poison-test against.
             return;
         }
-        let language = crate::get_language(stateful_language).expect("language should be loadable");
+        let language = crate::Pack::new()
+            .language(stateful_language)
+            .expect("language should be loadable");
         let lock = STATEFUL_SCANNER_LOCKS
             .get(stateful_language)
             .expect("stateful_language must have an entry in STATEFUL_SCANNER_LOCKS");
@@ -357,7 +359,7 @@ mod tests {
         }
         for &name in STATEFUL_SCANNER_LANGUAGES {
             assert!(
-                crate::get_language(name).is_ok(),
+                crate::Pack::new().language(name).is_ok(),
                 "STATEFUL_SCANNER_LANGUAGES entry '{name}' is not a known language — check for a \
                  typo or a removed grammar"
             );

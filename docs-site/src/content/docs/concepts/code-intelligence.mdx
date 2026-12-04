@@ -5,48 +5,48 @@ description: "What tree-sitter-language-pack extracts from source code: structur
 
 import { Tabs, TabItem } from "@astrojs/starlight/components";
 
-The `process` function goes beyond raw syntax trees. It parses source, then the Rust core walks the AST to extract structured information useful for code analysis, search, documentation, and LLM ingestion. Bundled query helpers return query source strings; arbitrary query execution is left to host-language tree-sitter APIs.
+`Pack.process()` goes beyond raw syntax trees. It parses source, then the Rust core walks the AST to extract structured information useful for code analysis, search, documentation, and LLM ingestion. Bundled query helpers return query source strings; arbitrary query execution is left to host-language tree-sitter APIs.
 
 ---
 
 ## ProcessConfig
 
-All intelligence extraction is opt-in via `ProcessConfig`. Enable what you need:
+`ProcessConfig.features` selects the analysis passes. `features = None` (the default) means
+structure, imports, and exports; an empty list means no analysis.
 
 <Tabs syncKey="lang">
 <TabItem label="Python">
 
 ```python
-from tree_sitter_language_pack import ProcessConfig
+from tree_sitter_language_pack import Feature, Pack, ProcessConfig
 
 config = ProcessConfig(
     language="python",
-    structure=True,    # functions, classes, methods
-    imports=True,      # import statements
-    exports=True,      # exported symbols
-    comments=True,     # inline comments
-    docstrings=True,   # docstring extraction
-    symbols=True,      # all identifiers
-    diagnostics=True,  # syntax errors / error nodes
-    # chunk_max_size=1000  # uncomment to enable chunking
+    features=[Feature.STRUCTURE, Feature.IMPORTS, Feature.EXPORTS,
+              Feature.COMMENTS, Feature.DOCSTRINGS, Feature.SYMBOLS,
+              Feature.DIAGNOSTICS],
+    # chunk_max_size=1000,  # uncomment to enable chunking
 )
+result = Pack.new().process(source, config)
 ```
 
 </TabItem>
 <TabItem label="Node.js">
 
 ```typescript
-import { process } from "@xberg-io/tree-sitter-language-pack";
+import { Feature, Pack } from "@xberg-io/tree-sitter-language-pack";
 
-const result = process(source, {
+const result = Pack.new().process(source, {
   language: "typescript",
-  structure: true,
-  imports: true,
-  exports: true,
-  comments: true,
-  docstrings: true,
-  symbols: true,
-  diagnostics: true,
+  features: [
+    Feature.Structure,
+    Feature.Imports,
+    Feature.Exports,
+    Feature.Comments,
+    Feature.Docstrings,
+    Feature.Symbols,
+    Feature.Diagnostics,
+  ],
 });
 ```
 
@@ -54,11 +54,11 @@ const result = process(source, {
 <TabItem label="Rust">
 
 ```rust
-use tree_sitter_language_pack::{process, ProcessConfig};
+use tree_sitter_language_pack::{Pack, ProcessConfig};
 
 let config = ProcessConfig::new("rust").all();
 
-let result = process(source, &config)?;
+let result = Pack::new().process(source, &config)?;
 ```
 
 </TabItem>
@@ -67,7 +67,7 @@ let result = process(source, &config)?;
 In Rust, `ProcessConfig::new("python").all()` enables everything at once (and `.minimal()`
 disables everything). Ruby's `ProcessConfig` carries the same `all`, `minimal`, and
 `with_chunking` helpers. The public Python `ProcessConfig` (a frozen dataclass) and the
-Node.js `ProcessConfig` (a plain object literal) have no helpers — set the fields directly.
+Node.js `ProcessConfig` (a plain object literal) have no helpers — set `features` directly.
 
 ---
 
@@ -84,7 +84,7 @@ for item in result.structure:
     print(item.name)            # "greet"  (may be None)
     print(item.span.start_line) # 2  (zero-indexed)
     print(item.span.end_line)   # 5  (zero-indexed)
-    print(item.doc_comment)     # "Greet a user by name."  (if docstrings=True)
+    print(item.doc_comment)     # "Greet a user by name."  (if Feature.DOCSTRINGS is enabled)
     print(item.children)        # nested items — a class's methods live here
 ```
 
@@ -172,7 +172,7 @@ for comment in result.comments:
 
 Docstrings appear both in `result.docstrings` (as `DocstringInfo` records with `text`,
 `format`, `span`, `associated_item`, and `parsed_sections`) and under their parent construct
-in `structure`. When `docstrings=True`, each `structure` item gains a `doc_comment` field:
+in `structure`. When `Feature.DOCSTRINGS` is enabled, each `structure` item gains a `doc_comment` field:
 
 ```python
 func = result.structure[0]
@@ -266,7 +266,7 @@ print(m.max_depth)         # maximum nesting depth of the syntax tree
 ## Full Example
 
 ```python
-from tree_sitter_language_pack import process, ProcessConfig
+from tree_sitter_language_pack import Feature, Pack, ProcessConfig
 
 source = '''
 import os
@@ -303,13 +303,10 @@ class FileCache:
 
 config = ProcessConfig(
     language="python",
-    structure=True,
-    imports=True,
-    docstrings=True,
-    comments=True,
-    diagnostics=True,
+    features=[Feature.STRUCTURE, Feature.IMPORTS, Feature.DOCSTRINGS,
+              Feature.COMMENTS, Feature.DIAGNOSTICS],
 )
-result = process(source, config)
+result = Pack.new().process(source, config)
 
 # Structure (span lines are zero-indexed; methods live under item.children)
 for item in result.structure:

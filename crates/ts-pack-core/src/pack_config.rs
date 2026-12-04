@@ -27,8 +27,8 @@ pub enum TlsRootsMode {
 
 /// Configuration for the tree-sitter language pack.
 ///
-/// Controls cache directory and which languages to pre-download.
-/// Can be loaded from a TOML file, constructed programmatically,
+/// Controls the cache directory and the language/group lists a caller or the CLI
+/// can pre-download. Can be loaded from a TOML file, constructed programmatically,
 /// or passed as a dict/object from language bindings.
 ///
 /// # Example
@@ -65,18 +65,21 @@ pub struct PackConfig {
     #[cfg_attr(any(feature = "config", feature = "download"), serde(default))]
     pub cache_dir: Option<PathBuf>,
 
-    /// Languages to pre-download on init.
+    /// Languages a caller can pre-download with [`Pack::prefetch`](crate::Pack::prefetch).
     ///
-    /// Each entry is a language name (e.g. `"python"`, `"rust"`).
+    /// Each entry is a language name (e.g. `"python"`, `"rust"`). Building a pack
+    /// from this configuration stores the list; it does not download anything until
+    /// `prefetch` or `download` is called.
     #[cfg_attr(any(feature = "config", feature = "download"), serde(default))]
     pub languages: Option<Vec<String>>,
 
-    /// Language groups to pre-download.
+    /// Language groups a caller can pre-download with
+    /// [`Pack::download_group`](crate::Pack::download_group).
     ///
     /// Group names come from the remote manifest, so the valid set is not fixed
     /// by this crate; the published manifest currently defines only `"all"`.
-    /// Call [`manifest_groups`](crate::manifest_groups) to enumerate them.
-    /// An unknown name makes [`init`](crate::init) fail. ~keep
+    /// Call [`Pack::manifest_groups`](crate::Pack::manifest_groups) to enumerate
+    /// them. An unknown name makes `download_group` fail. ~keep
     #[cfg_attr(any(feature = "config", feature = "download"), serde(default))]
     pub groups: Option<Vec<String>>,
 }

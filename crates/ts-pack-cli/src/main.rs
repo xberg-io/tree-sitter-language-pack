@@ -14,7 +14,7 @@ use clap::{CommandFactory, Parser, Subcommand};
 use std::io::{self, Read, Write};
 use std::path::PathBuf;
 use std::process;
-use tree_sitter_language_pack::{PackConfig, ProcessConfig, get_parser, process};
+use tree_sitter_language_pack::{Feature, Pack, PackConfig, ProcessConfig};
 
 #[derive(Parser)]
 #[command(name = "ts-pack", about = "Tree-sitter language pack CLI")]
@@ -85,27 +85,10 @@ enum Commands {
         /// Enable all analysis features
         #[arg(long)]
         all: bool,
-        /// Extract structure (functions, classes)
-        #[arg(long)]
-        structure: bool,
-        /// Extract imports
-        #[arg(long)]
-        imports: bool,
-        /// Extract exports
-        #[arg(long)]
-        exports: bool,
-        /// Extract comments
-        #[arg(long)]
-        comments: bool,
-        /// Extract symbols
-        #[arg(long)]
-        symbols: bool,
-        /// Extract docstrings
-        #[arg(long)]
-        docstrings: bool,
-        /// Include diagnostics
-        #[arg(long)]
-        diagnostics: bool,
+        /// Comma-separated features to extract: structure, imports, exports, comments,
+        /// docstrings, symbols, diagnostics, data_extraction
+        #[arg(long, value_delimiter = ',')]
+        features: Vec<String>,
         /// Maximum chunk size in bytes
         #[arg(long)]
         chunk_size: Option<usize>,
@@ -153,42 +136,40 @@ fn read_source(file: &str) -> Result<Vec<u8>, String> {
     }
 }
 
+fn parse_feature(name: &str) -> Result<Feature, String> {
+    match name {
+        "structure" => Ok(Feature::Structure),
+        "imports" => Ok(Feature::Imports),
+        "exports" => Ok(Feature::Exports),
+        "comments" => Ok(Feature::Comments),
+        "docstrings" => Ok(Feature::Docstrings),
+        "symbols" => Ok(Feature::Symbols),
+        "diagnostics" => Ok(Feature::Diagnostics),
+        "data_extraction" | "data-extraction" => Ok(Feature::DataExtraction),
+        other => Err(format!(
+            "Unknown feature '{other}'. Valid features: structure, imports, exports, comments, \
+             docstrings, symbols, diagnostics, data_extraction"
+        )),
+    }
+}
+
 struct ProcessFlags {
     all: bool,
-    structure: bool,
-    imports: bool,
-    exports: bool,
-    comments: bool,
-    symbols: bool,
-    docstrings: bool,
-    diagnostics: bool,
+    features: Vec<Feature>,
     chunk_size: Option<usize>,
 }
 
 impl ProcessFlags {
-    fn any_explicit(&self) -> bool {
-        self.structure
-            || self.imports
-            || self.exports
-            || self.comments
-            || self.symbols
-            || self.docstrings
-            || self.diagnostics
-    }
-
     fn into_config(self, lang: String) -> ProcessConfig {
         let mut config = ProcessConfig::new(lang);
 
         if self.all {
             config = config.all();
-        } else if self.any_explicit() {
-            config.structure = self.structure;
-            config.imports = self.imports;
-            config.exports = self.exports;
-            config.comments = self.comments;
-            config.symbols = self.symbols;
-            config.docstrings = self.docstrings;
-            config.diagnostics = self.diagnostics;
+        } else if !self.features.is_empty() {
+            config = config.minimal();
+            for feature in self.features {
+                config = config.with_feature(feature);
+            }
         }
 
         if let Some(sz) = self.chunk_size {
@@ -198,48 +179,59 @@ impl ProcessFlags {
     }
 }
 
-fn run_download(languages: &[String], all: bool, groups: &[String], fresh: bool) -> Result<(), String> {
-    if fresh {
-        tree_sitter_language_pack::clean_cache().map_err(|e| e.to_string())?;
-        println!("Cache cleared.");
-    }
-
-    if all {
-        let count = tree_sitter_language_pack::download_all().map_err(|e| e.to_string())?;
-        println!("Ensured {count} languages.");
-    } else if !groups.is_empty() {
-        let config = PackConfig {
-            cache_dir: None,
-            languages: None,
-            groups: Some(groups.to_vec()),
-        };
-        tree_sitter_language_pack::init(&config).map_err(|e| e.to_string())?;
-        println!("Downloaded groups: {}", groups.join(", "));
-    } else if !languages.is_empty() {
-        let refs: Vec<&str> = languages.iter().map(String::as_str).collect();
-        let count = tree_sitter_language_pack::download(&refs).map_err(|e| e.to_string())?;
-        println!("Ensured {count} languages.");
-    } else {
-        download_discovered()?;
-    }
-    Ok(())
-}
-
-fn download_discovered() -> Result<(), String> {
+/// Build the invocation's single pack from discovery, or the defaults.
+fn load_pack() -> Result<Pack, String> {
     match PackConfig::try_discover() {
-        Ok(Some(config)) => {
-            tree_sitter_language_pack::init(&config).map_err(|e| e.to_string())?;
-            println!("Initialized from discovered config.");
-            Ok(())
-        }
-        Ok(None) => Err("No languages specified and no language-pack.toml found. \
-             Use --all, --groups, or specify language names."
-            .to_string()),
+        Ok(Some(config)) => Pack::with_config(config).map_err(|error| format!("Failed to apply config: {error}")),
+        Ok(None) => Ok(Pack::new()),
         Err(error) => Err(format!("Failed to load the discovered config: {error}")),
     }
 }
 
-fn run_clean(force: bool) -> Result<(), String> {
+fn run_download(pack: &Pack, languages: &[String], all: bool, groups: &[String], fresh: bool) -> Result<(), String> {
+    if fresh {
+        pack.clean_cache().map_err(|e| e.to_string())?;
+        println!("Cache cleared.");
+    }
+
+    if all {
+        let count = pack.download_all().map_err(|e| e.to_string())?;
+        println!("Ensured {count} languages.");
+    } else if !groups.is_empty() {
+        let mut last = 0;
+        for group in groups {
+            last = pack.download_group(group).map_err(|e| e.to_string())?;
+        }
+        println!("Downloaded groups: {} ({last} languages available).", groups.join(", "));
+    } else if !languages.is_empty() {
+        let count = pack.download(languages.to_vec()).map_err(|e| e.to_string())?;
+        println!("Ensured {count} languages.");
+    } else {
+        download_discovered(pack)?;
+    }
+    Ok(())
+}
+
+fn download_discovered(pack: &Pack) -> Result<(), String> {
+    let config = pack.configuration();
+    let languages: &[String] = config.languages.as_deref().unwrap_or_default();
+    let groups = config.groups.as_deref().unwrap_or_default();
+    if languages.is_empty() && groups.is_empty() {
+        return Err("No languages specified and no language-pack.toml found. \
+             Use --all, --groups, or specify language names."
+            .to_string());
+    }
+    if !languages.is_empty() {
+        pack.prefetch(languages.to_vec()).map_err(|e| e.to_string())?;
+    }
+    for group in groups {
+        pack.download_group(group).map_err(|e| e.to_string())?;
+    }
+    println!("Initialized from discovered config.");
+    Ok(())
+}
+
+fn run_clean(pack: &Pack, force: bool) -> Result<(), String> {
     if !force {
         print!("This will delete all cached parser libraries. Continue? [y/N] ");
         io::stdout().flush().ok();
@@ -251,18 +243,18 @@ fn run_clean(force: bool) -> Result<(), String> {
             return Ok(());
         }
     }
-    tree_sitter_language_pack::clean_cache().map_err(|e| e.to_string())?;
+    pack.clean_cache().map_err(|e| e.to_string())?;
     println!("Cache cleared.");
     Ok(())
 }
 
-fn run_list(downloaded: bool, manifest: bool, filter: Option<&str>) -> Result<(), String> {
+fn run_list(pack: &Pack, downloaded: bool, manifest: bool, filter: Option<&str>) -> Result<(), String> {
     let langs: Vec<String> = if downloaded {
-        tree_sitter_language_pack::downloaded_languages()
+        pack.downloaded_languages()
     } else if manifest {
-        tree_sitter_language_pack::manifest_languages().map_err(|e| e.to_string())?
+        pack.manifest_languages().map_err(|e| e.to_string())?
     } else {
-        tree_sitter_language_pack::available_languages()
+        pack.available_languages()
     };
 
     let filtered: Vec<&String> = if let Some(f) = filter {
@@ -278,17 +270,17 @@ fn run_list(downloaded: bool, manifest: bool, filter: Option<&str>) -> Result<()
     Ok(())
 }
 
-fn run_info(language: &str) -> Result<(), String> {
-    let known = tree_sitter_language_pack::has_language(language);
-    let downloaded = tree_sitter_language_pack::downloaded_languages();
+fn run_info(pack: &Pack, language: &str) -> Result<(), String> {
+    let known = pack.has_language(language);
+    let downloaded = pack.downloaded_languages();
     let is_downloaded = downloaded.iter().any(|l| l == language);
-    let cache = PathBuf::from(tree_sitter_language_pack::cache_dir().map_err(|e| e.to_string())?);
+    let cache = PathBuf::from(pack.cache_dir().map_err(|e| e.to_string())?);
 
     println!("Language:    {language}");
     println!("Known:       {known}");
     println!("Downloaded:  {is_downloaded}");
     if is_downloaded {
-        let lib_name = tree_sitter_language_pack::registry::library_file_name(language);
+        let lib_name = tree_sitter_language_pack::library_file_name(language);
         println!("Cache path:  {}", cache.join(lib_name).display());
     } else {
         println!("Cache dir:   {}", cache.display());
@@ -296,7 +288,7 @@ fn run_info(language: &str) -> Result<(), String> {
     Ok(())
 }
 
-fn run_parse(file: &str, language: Option<String>, format: &ParseFormat) -> Result<(), String> {
+fn run_parse(pack: &Pack, file: &str, language: Option<String>, format: &ParseFormat) -> Result<(), String> {
     let source = read_source(file)?;
     let lang = match language {
         Some(l) => l,
@@ -305,7 +297,7 @@ fn run_parse(file: &str, language: Option<String>, format: &ParseFormat) -> Resu
             .to_string(),
     };
 
-    let mut parser = get_parser(&lang).map_err(|e| e.to_string())?;
+    let mut parser = pack.parser(&lang).map_err(|e| e.to_string())?;
     let tree = parser.parse_bytes(&source).ok_or("Failed to parse source")?;
 
     match format {
@@ -325,7 +317,7 @@ fn run_parse(file: &str, language: Option<String>, format: &ParseFormat) -> Resu
     Ok(())
 }
 
-fn run_process(file: &str, language: Option<String>, flags: ProcessFlags) -> Result<(), String> {
+fn run_process(pack: &Pack, file: &str, language: Option<String>, flags: ProcessFlags) -> Result<(), String> {
     let source_bytes = read_source(file)?;
     let source = String::from_utf8(source_bytes).map_err(|e| format!("File is not valid UTF-8: {e}"))?;
 
@@ -342,14 +334,14 @@ fn run_process(file: &str, language: Option<String>, flags: ProcessFlags) -> Res
     };
 
     let config = flags.into_config(lang);
-    let result = process(&source, &config).map_err(|e| e.to_string())?;
+    let result = pack.process(&source, &config).map_err(|e| e.to_string())?;
     let json = serde_json::to_string_pretty(&result).map_err(|e| e.to_string())?;
     println!("{json}");
     Ok(())
 }
 
-fn run_cache_dir() -> Result<(), String> {
-    let dir = tree_sitter_language_pack::cache_dir().map_err(|e| e.to_string())?;
+fn run_cache_dir(pack: &Pack) -> Result<(), String> {
+    let dir = pack.cache_dir().map_err(|e| e.to_string())?;
     println!("{dir}");
     Ok(())
 }
@@ -382,8 +374,9 @@ fn run_init(cache_dir: Option<String>, languages: Vec<String>) -> Result<(), Str
     std::fs::write(path, &toml_content).map_err(|e| format!("Failed to write language-pack.toml: {e}"))?;
     println!("Created language-pack.toml");
 
-    if config.languages.is_some() || config.groups.is_some() {
-        tree_sitter_language_pack::init(&config).map_err(|e| e.to_string())?;
+    if let Some(ref languages) = config.languages {
+        let pack = Pack::with_config(config.clone()).map_err(|e| e.to_string())?;
+        pack.prefetch(languages.clone()).map_err(|e| e.to_string())?;
     }
     Ok(())
 }
@@ -411,43 +404,35 @@ fn run() -> Result<(), String> {
             all,
             groups,
             fresh,
-        } => run_download(&languages, all, &groups, fresh),
-        Commands::Clean { force } => run_clean(force),
+        } => run_download(&load_pack()?, &languages, all, &groups, fresh),
+        Commands::Clean { force } => run_clean(&load_pack()?, force),
         Commands::List {
             downloaded,
             manifest,
             filter,
-        } => run_list(downloaded, manifest, filter.as_deref()),
-        Commands::Info { language } => run_info(&language),
-        Commands::Parse { file, language, format } => run_parse(&file, language, &format),
+        } => run_list(&load_pack()?, downloaded, manifest, filter.as_deref()),
+        Commands::Info { language } => run_info(&load_pack()?, &language),
+        Commands::Parse { file, language, format } => run_parse(&load_pack()?, &file, language, &format),
         Commands::Process {
             file,
             language,
             all,
-            structure,
-            imports,
-            exports,
-            comments,
-            symbols,
-            docstrings,
-            diagnostics,
+            features,
             chunk_size,
-        } => run_process(
-            &file,
-            language,
-            ProcessFlags {
-                all,
-                structure,
-                imports,
-                exports,
-                comments,
-                symbols,
-                docstrings,
-                diagnostics,
-                chunk_size,
-            },
-        ),
-        Commands::CacheDir => run_cache_dir(),
+        } => {
+            let features: Result<Vec<Feature>, String> = features.iter().map(|name| parse_feature(name)).collect();
+            run_process(
+                &load_pack()?,
+                &file,
+                language,
+                ProcessFlags {
+                    all,
+                    features: features?,
+                    chunk_size,
+                },
+            )
+        }
+        Commands::CacheDir => run_cache_dir(&load_pack()?),
         Commands::Init { cache_dir, languages } => run_init(cache_dir, languages),
         Commands::Completions { shell } => run_completions(shell),
         #[cfg(feature = "mcp")]

@@ -1,3 +1,5 @@
+use std::path::PathBuf;
+
 use thiserror::Error;
 
 /// Errors that can occur when using the tree-sitter language pack.
@@ -101,16 +103,24 @@ pub enum Error {
     Toml(#[from] toml::de::Error),
 
     /// A parser download from GitHub releases failed.
-    #[error("Download error: {0}")]
+    #[error("Download error: {message}")]
     #[cfg_attr(alef, alef(error_code = 110))]
-    Download(String),
+    Download {
+        /// Why the download failed.
+        message: String,
+        /// The URL involved, when the failure is tied to one request.
+        url: Option<String>,
+    },
 
     /// The downloaded file's SHA-256 digest did not match the manifest's expected value.
-    #[error("Checksum mismatch for '{file}': expected {expected}, got {actual}")]
+    #[error(
+        "Checksum mismatch for '{}': expected {expected}, got {actual}",
+        .path.display()
+    )]
     #[cfg_attr(alef, alef(error_code = 111))]
     ChecksumMismatch {
         /// Path of the file whose checksum was verified.
-        file: String,
+        path: PathBuf,
         /// Expected SHA-256 hex digest from the manifest.
         expected: String,
         /// Actual SHA-256 hex digest computed from the downloaded bytes.
@@ -125,16 +135,18 @@ pub enum Error {
     /// A language acquisition exceeded the caller's wall-clock deadline.
     ///
     /// Raised only when an acquisition supplies a deadline through
-    /// [`get_language_with_deadline`](crate::get_language_with_deadline).
+    /// [`Pack::language_with_deadline`](crate::Pack::language_with_deadline).
     /// The deadline covers the in-process and cross-process cache-lock waits, DNS
     /// resolution, redirects, the manifest request and the complete platform
     /// bundle download. Without a deadline the network timeout stays at the
     /// default 60 seconds and surfaces as [`Error::Download`].
-    #[error("Language acquisition exceeded its configured deadline")]
+    #[error("Language acquisition exceeded its configured deadline of {deadline_secs}s during {phase}")]
     #[cfg_attr(alef, alef(error_code = 113))]
     AcquisitionTimeout {
         /// The deadline the caller supplied, in seconds.
         deadline_secs: f64,
+        /// The acquisition phase that was running when the deadline expired.
+        phase: String,
     },
 
     /// A cache-only acquisition found the requested language absent from the cache.
@@ -155,17 +167,19 @@ pub enum Error {
     /// serves bytes other than the published ones is refused here, before anything
     /// reaches the cache.
     #[error(
-        "Parser bundle for platform '{platform}' does not match the hash embedded in this build: \
-         the manifest declares {manifest}, this crate embeds {embedded}"
+        "Parser bundle '{}' failed verification: {reason} (expected {expected:?}, got {actual:?})",
+        .path.display()
     )]
     #[cfg_attr(alef, alef(error_code = 115))]
     UntrustedBundle {
-        /// Platform label of the refused bundle.
-        platform: String,
-        /// Digest the downloaded manifest declared.
-        manifest: String,
-        /// Digest compiled into this crate.
-        embedded: String,
+        /// Path of the refused bundle.
+        path: PathBuf,
+        /// Why it was refused.
+        reason: String,
+        /// Digest the downloaded manifest declared, when one was available.
+        expected: Option<String>,
+        /// Digest computed from the downloaded bytes, when one was available.
+        actual: Option<String>,
     },
 
     /// A cached parser library failed verification before it was loaded.
@@ -174,12 +188,34 @@ pub enum Error {
     /// file on disk (or the sidecar recording it is missing or malformed). The
     /// library was removed, so the next acquisition downloads it again; offline,
     /// the language is unavailable rather than silently loaded unverified.
-    #[error("Cached parser library '{file}' failed verification: {reason}")]
+    #[error("Cached parser library '{}' failed verification: {reason}", .path.display())]
     #[cfg_attr(alef, alef(error_code = 116))]
     UntrustedLibrary {
         /// Library file that was refused and removed.
-        file: String,
+        path: PathBuf,
         /// Why it was refused.
         reason: String,
     },
+}
+
+impl Error {
+    /// Build a [`Error::Download`] from a message.
+    ///
+    /// A helper keeps the roughly fifty download-construction sites reading as
+    /// `Error::download(format!(...))` while the variant carries a typed payload
+    /// for bindings.
+    pub fn download(message: impl Into<String>) -> Self {
+        Self::Download {
+            message: message.into(),
+            url: None,
+        }
+    }
+
+    /// Build a [`Error::Download`] for a failure tied to a specific URL.
+    pub fn download_at(message: impl Into<String>, url: impl Into<String>) -> Self {
+        Self::Download {
+            message: message.into(),
+            url: Some(url.into()),
+        }
+    }
 }

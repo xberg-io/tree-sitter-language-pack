@@ -1,33 +1,44 @@
 use super::*;
 
+fn assert_send_sync<T: Send + Sync>() {}
+
+#[test]
+fn pack_is_send_and_sync() {
+    assert_send_sync::<Pack>();
+}
+
 #[test]
 fn test_available_languages() {
-    let langs = available_languages();
+    let pack = Pack::new();
+    let langs = pack.available_languages();
     let _ = langs;
 }
 
 #[test]
 fn test_has_language() {
-    let langs = available_languages();
+    let pack = Pack::new();
+    let langs = pack.available_languages();
     if !langs.is_empty() {
-        assert!(has_language(&langs[0]));
+        assert!(pack.has_language(&langs[0]));
     }
-    assert!(!has_language("nonexistent_language_xyz"));
+    assert!(!pack.has_language("nonexistent_language_xyz"));
 }
 
 #[test]
 fn test_get_language_invalid() {
-    let result = get_language("nonexistent_language_xyz");
+    let result = Pack::new().language("nonexistent_language_xyz");
     assert!(result.is_err());
 }
 
 #[test]
-#[ignore = "loads all 371 dynamic libraries — run with --ignored"]
+#[ignore = "loads all 426 dynamic libraries — run with --ignored"]
 fn test_get_language_and_parse() {
-    let langs = available_languages();
+    let pack = Pack::new();
+    let langs = pack.available_languages();
     for lang_name in &langs {
-        let lang =
-            get_language(lang_name.as_str()).unwrap_or_else(|e| panic!("Failed to load language '{lang_name}': {e}"));
+        let lang = pack
+            .language(lang_name.as_str())
+            .unwrap_or_else(|e| panic!("Failed to load language '{lang_name}': {e}"));
         let mut parser = tree_sitter::Parser::new();
         parser
             .set_language(&lang)
@@ -39,10 +50,11 @@ fn test_get_language_and_parse() {
 
 #[test]
 fn test_get_parser() {
-    let langs = available_languages();
+    let pack = Pack::new();
+    let langs = pack.available_languages();
     if let Some(first) = langs.first() {
-        let parser = get_parser(first.as_str());
-        assert!(parser.is_ok(), "get_parser should succeed for '{first}'");
+        let parser = pack.parser(first.as_str());
+        assert!(parser.is_ok(), "parser should succeed for '{first}'");
     }
 }
 
@@ -54,25 +66,145 @@ fn test_pack_config_default() {
     assert!(config.groups.is_none());
 }
 
+#[test]
+fn feature_default_is_structure_imports_exports() {
+    let config = ProcessConfig::new("python");
+    assert!(config.has(Feature::Structure));
+    assert!(config.has(Feature::Imports));
+    assert!(config.has(Feature::Exports));
+    assert!(!config.has(Feature::Comments));
+    assert!(!config.has(Feature::DataExtraction));
+}
+
+#[test]
+fn feature_all_enables_every_feature_and_minimal_enables_none() {
+    let all = ProcessConfig::new("python").all();
+    assert_eq!(all.features.as_ref().map(Vec::len), Some(Feature::ALL.len()));
+    for feature in Feature::ALL {
+        assert!(all.has(feature), "{feature:?} should be enabled by all()");
+    }
+
+    let minimal = ProcessConfig::new("python").minimal();
+    assert_eq!(minimal.features.as_deref(), Some(&[][..]));
+    for feature in Feature::ALL {
+        assert!(!minimal.has(feature), "{feature:?} should be disabled by minimal()");
+    }
+}
+
+#[test]
+fn unset_features_fall_back_to_the_default_set() {
+    let config = ProcessConfig {
+        features: None,
+        ..ProcessConfig::new("python")
+    };
+    for feature in Feature::DEFAULT {
+        assert!(config.has(feature), "{feature:?} should be enabled when unset");
+    }
+    assert!(!config.has(Feature::Symbols));
+}
+
+#[test]
+fn with_feature_is_idempotent() {
+    let config = ProcessConfig::new("python")
+        .minimal()
+        .with_feature(Feature::Symbols)
+        .with_feature(Feature::Symbols);
+    assert_eq!(config.features, Some(vec![Feature::Symbols]));
+}
+
+#[test]
+fn typed_download_error_display_names_the_message() {
+    let error = Error::download("manifest request failed");
+    let Error::Download { message, url } = &error else {
+        panic!("expected a Download error, got {error:?}");
+    };
+    assert_eq!(message, "manifest request failed");
+    assert!(url.is_none());
+    assert!(error.to_string().contains("manifest request failed"));
+}
+
+#[cfg(feature = "download")]
+#[test]
+fn two_packs_with_different_cache_dirs_report_different_cache_dir() {
+    let first_base = tempfile::Builder::new()
+        .prefix("tslp-pack-first-")
+        .tempdir()
+        .expect("first temp dir");
+    let second_base = tempfile::Builder::new()
+        .prefix("tslp-pack-second-")
+        .tempdir()
+        .expect("second temp dir");
+
+    let first = Pack::with_config(PackConfig {
+        cache_dir: Some(first_base.path().to_path_buf()),
+        languages: None,
+        groups: None,
+    })
+    .expect("first pack should be constructible");
+    let second = Pack::with_config(PackConfig {
+        cache_dir: Some(second_base.path().to_path_buf()),
+        languages: None,
+        groups: None,
+    })
+    .expect("second pack should be constructible");
+
+    let first_dir = first.cache_dir().expect("first cache dir");
+    let second_dir = second.cache_dir().expect("second cache dir");
+    assert_ne!(first_dir, second_dir);
+    assert!(first_dir.starts_with(first_base.path().to_str().expect("utf-8 path")));
+    assert!(second_dir.starts_with(second_base.path().to_str().expect("utf-8 path")));
+}
+
+#[cfg(feature = "download")]
+#[test]
+fn cache_dir_is_rooted_under_the_configured_base() {
+    let base = tempfile::Builder::new()
+        .prefix("tslp-pack-base-")
+        .tempdir()
+        .expect("temp dir");
+
+    let pack = Pack::with_config(PackConfig {
+        cache_dir: Some(base.path().to_path_buf()),
+        languages: None,
+        groups: None,
+    })
+    .expect("pack should be constructible");
+
+    let dir = std::path::PathBuf::from(pack.cache_dir().expect("cache dir should resolve"));
+    assert!(dir.starts_with(base.path()));
+    assert_eq!(
+        dir,
+        base.path()
+            .join("tree-sitter-language-pack")
+            .join(format!("v{}", env!("CARGO_PKG_VERSION")))
+            .join("libs")
+    );
+}
+
 #[cfg(feature = "download")]
 #[test]
 fn should_select_known_but_not_downloaded_languages_for_download() {
-    // ~keep Regression for #201: an empty libs dir makes `get_language` fail for a
-    // ~keep known language while `has_language` still reports it present (a download
-    // ~keep build recognises the whole manifest), which is exactly the gap that made
-    // ~keep `download([...])` a no-op. Selection must key on on-disk loadability.
-    let empty = std::env::temp_dir().join("tslp-201-nonexistent-libs");
-    let registry = LanguageRegistry::with_libs_dir(empty);
+    // ~keep Regression for #201: a known language that is not on disk must be selected
+    // ~keep for download even when `has_language` reports it present.
+    let empty = tempfile::Builder::new()
+        .prefix("tslp-201-empty-")
+        .tempdir()
+        .expect("temp dir");
+    let pack = Pack::with_config(PackConfig {
+        cache_dir: Some(empty.path().to_path_buf()),
+        languages: None,
+        groups: None,
+    })
+    .expect("pack should be constructible");
+    let _ = pack.ensure_cache_registered();
+
     let is_static = |name: &str| crate::registry::STATIC_LANGUAGES.iter().any(|&(s, _)| s == name);
     if let Some(&(linked, _)) = crate::registry::STATIC_LANGUAGES.first() {
         assert!(
-            languages_needing_download(&registry, [linked]).is_empty(),
+            crate::pack::languages_needing_download(pack.registry(), [linked]).is_empty(),
             "a statically linked language must never be selected for download"
         );
     }
-    // ~keep Statically linked grammars are loadable without a download, so the target
-    // ~keep must be one this build did not compile in (TSLP_LANGUAGES varies per run).
-    // ~keep A build linking every grammar has nothing left to download.
     let Some(target) = crate::registry::KNOWN_LANGUAGES
         .iter()
         .copied()
@@ -81,10 +213,10 @@ fn should_select_known_but_not_downloaded_languages_for_download() {
         return;
     };
     assert!(
-        registry.has_language(target),
+        pack.has_language(target),
         "a download-enabled build must report canonical manifest languages as known"
     );
-    let selected = languages_needing_download(&registry, [target]);
+    let selected = crate::pack::languages_needing_download(pack.registry(), [target]);
     assert_eq!(
         selected,
         vec![target],
@@ -94,116 +226,20 @@ fn should_select_known_but_not_downloaded_languages_for_download() {
 
 #[cfg(feature = "download")]
 #[test]
-fn should_keep_configuring_after_a_panic_poisons_the_download_cache_lock() {
-    // ~keep DOWNLOAD_CACHE_LOCK guards no data (it only serializes the
-    // ~keep read-download-register sequence), so poisoning it should never brick every
-    // ~keep subsequent call. Poisoning is process-wide and sticky (std::sync::Mutex never
-    // ~keep un-poisons); safe to leave poisoned for the rest of the process here only
-    // ~keep because every acquisition site recovers via `recover_poisoned_lock`. This test
-    // ~keep does not set `cache_dir`, so unlike a reconfiguration test it cannot corrupt
-    // ~keep any sibling test's view of the cache directory.
+fn recover_poisoned_lock_recovers_an_unpoisoned_value() {
+    // ~keep The per-pack download lock guards no data, so a panic while it is held must
+    // ~keep not brick later downloads. This exercises the shared recovery helper.
+    let lock = std::sync::Mutex::new(());
     let poison_result = std::panic::catch_unwind(|| {
-        let _guard = DOWNLOAD_CACHE_LOCK
-            .lock()
-            .expect("DOWNLOAD_CACHE_LOCK should not already be poisoned");
-        panic!("intentional panic to poison DOWNLOAD_CACHE_LOCK for this test");
+        let _guard = lock.lock().expect("lock should not already be poisoned");
+        panic!("intentional panic to poison the test lock");
     });
-    assert!(poison_result.is_err(), "the intentional panic should have unwound");
-    assert!(
-        DOWNLOAD_CACHE_LOCK.is_poisoned(),
-        "DOWNLOAD_CACHE_LOCK should be poisoned after the panic"
-    );
+    assert!(poison_result.is_err());
+    assert!(lock.is_poisoned());
 
-    let result = configure(&PackConfig {
-        cache_dir: None,
-        languages: None,
-        groups: None,
-    });
-    assert!(
-        result.is_ok(),
-        "configure must recover a poisoned DOWNLOAD_CACHE_LOCK instead of failing forever, got: {result:?}"
-    );
-}
-
-#[cfg(feature = "download")]
-#[test]
-#[ignore = "mutates the process-wide CUSTOM_CACHE_DIR/REGISTERED_CACHE_DIR statics; run \
-            alone, e.g. `cargo test -- --ignored --test-threads=1`, not inside the default \
-            parallel suite"]
-fn should_register_the_new_cache_dir_after_configure_changes_it() {
-    // ~keep Regression for item 1: the old `CACHE_REGISTERED` boolean could get stuck
-    // ~keep `true` forever after a race with `configure()`, permanently registering only
-    // ~keep the OLD cache dir. The path-CAS fix in `ensure_cache_registered` compares the
-    // ~keep actual registered path on every call, so the very next call anywhere after a
-    // ~keep reconfiguration observes and registers the new path — this asserts exactly
-    // ~keep that, deterministically, without needing to reproduce the original race.
-    let first_base = std::env::temp_dir().join("tslp-item1-regression-first");
-    let second_base = std::env::temp_dir().join("tslp-item1-regression-second");
-    // ~keep `cache_dir` is a BASE directory (#101 H1): the registered path is suffixed.
-    let first_dir = DownloadManager::cache_dir_from_base(&first_base, env!("CARGO_PKG_VERSION"));
-    let second_dir = DownloadManager::cache_dir_from_base(&second_base, env!("CARGO_PKG_VERSION"));
-
-    configure(&PackConfig {
-        cache_dir: Some(first_base.clone()),
-        languages: None,
-        groups: None,
-    })
-    .expect("configure should accept the first cache dir");
-    let _ = has_language("definitely_not_a_real_language_xyz");
-    {
-        let registered = REGISTERED_CACHE_DIR.read().expect("read lock should not be poisoned");
-        assert_eq!(registered.as_deref(), Some(first_dir.as_path()));
-    }
-
-    configure(&PackConfig {
-        cache_dir: Some(second_base.clone()),
-        languages: None,
-        groups: None,
-    })
-    .expect("configure should accept the second cache dir");
-    let _ = has_language("definitely_not_a_real_language_xyz");
-    {
-        let registered = REGISTERED_CACHE_DIR.read().expect("read lock should not be poisoned");
-        assert_eq!(
-            registered.as_deref(),
-            Some(second_dir.as_path()),
-            "reconfiguring the cache dir must be observed by the very next call, \
-             not stuck on the old path forever"
-        );
-    }
-}
-
-#[cfg(feature = "download")]
-#[test]
-#[ignore = "mutates the process-wide CUSTOM_CACHE_DIR static; run alone, e.g. \
-            `cargo test -- --ignored --test-threads=1`, not inside the default parallel suite"]
-fn should_root_effective_cache_dir_under_the_configured_base_when_cache_dir_is_custom() {
-    // ~keep Regression for #101 H1: `PackConfig::cache_dir` used to be forwarded
-    // ~keep verbatim, so `DownloadManager::version_cache_dir()`
-    // ~keep (`self.cache_dir.parent()`) resolved OUTSIDE the caller's configured
-    // ~keep directory entirely — `manifest.json`, `bundles/`, and `.download.lock` all
-    // ~keep ended up in the *parent* of whatever the caller configured.
-    let base = std::env::temp_dir().join("tslp-h1-regression-base");
-
-    configure(&PackConfig {
-        cache_dir: Some(base.clone()),
-        languages: None,
-        groups: None,
-    })
-    .expect("configure should accept a custom base directory");
-
-    let dir = effective_cache_dir().expect("effective cache dir should resolve");
-
-    assert!(
-        dir.starts_with(&base),
-        "effective cache dir {} must live under the configured base {}",
-        dir.display(),
-        base.display()
-    );
-    assert_eq!(
-        dir,
-        base.join("tree-sitter-language-pack")
-            .join(format!("v{}", env!("CARGO_PKG_VERSION")))
-            .join("libs")
-    );
+    let guard = match lock.lock() {
+        Ok(guard) => guard,
+        Err(poisoned) => crate::recover_poisoned_lock("test", poisoned),
+    };
+    drop(guard);
 }

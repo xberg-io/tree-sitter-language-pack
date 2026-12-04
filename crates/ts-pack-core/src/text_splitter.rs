@@ -339,9 +339,9 @@ mod tests {
     /// Get a parser for testing. Requires at least one `lang-*` feature to be
     /// enabled. Tests are gated with `#[ignore]` when run without features.
     fn test_parser() -> Option<tree_sitter::Parser> {
-        let langs = crate::available_languages();
+        let langs = crate::Pack::new().available_languages();
         let lang_name = langs.first()?;
-        let language = crate::get_language(lang_name).ok()?;
+        let language = crate::Pack::new().language(lang_name).ok()?;
         let mut parser = tree_sitter::Parser::new();
         parser.set_language(&language).ok()?;
         Some(parser)
@@ -360,7 +360,7 @@ mod tests {
     fn parse_deep_or_skip(source: &str) -> Option<tree_sitter::Tree> {
         let language = ["json", "javascript", "python"]
             .iter()
-            .find_map(|name| crate::get_language(name).ok())?;
+            .find_map(|name| crate::Pack::new().language(name).ok())?;
         let mut parser = tree_sitter::Parser::new();
         parser.set_language(&language).ok()?;
         parser.parse(source, None)
@@ -485,7 +485,7 @@ mod tests {
     #[test]
     fn should_merge_adjacent_statements_up_to_exactly_max_chunk_size() {
         let source = "a = 1\nb = 2\nc = 3\n";
-        let Some(language) = crate::get_language("python").ok() else {
+        let Some(language) = crate::Pack::new().language("python").ok() else {
             return;
         };
         let mut parser = tree_sitter::Parser::new();
@@ -532,7 +532,7 @@ mod tests {
     }
 
     fn parse_with(lang: &str, src: &str) -> Option<tree_sitter::Tree> {
-        let language = crate::get_language(lang).ok()?;
+        let language = crate::Pack::new().language(lang).ok()?;
         let mut parser = tree_sitter::Parser::new();
         parser.set_language(&language).ok()?;
         parser.parse(src, None)

@@ -17,7 +17,8 @@ import "testing"
 func TestBindingLinksAgainstNativeLibrary(t *testing.T) {
 	t.Parallel()
 
-	if got := LanguageCount(); got == 0 {
+	pack := PackNew()
+	if got := pack.LanguageCount(); got == 0 {
 		t.Fatalf("LanguageCount() = 0, want a positive count; the native library loaded but reports no languages")
 	}
 }
@@ -31,7 +32,8 @@ func TestPrefetchSymbolIsLinked(t *testing.T) {
 	// ~keep: the slice must be non-nil. Prefetch marshals its argument to JSON,
 	// and a nil slice becomes `null`, which the FFI rejects with "invalid type:
 	// null, expected a sequence" — an argument-encoding bug, not a link failure.
-	if err := Prefetch([]string{}); err != nil {
+	pack := PackNew()
+	if err := pack.Prefetch([]string{}); err != nil {
 		t.Fatalf("Prefetch([]string{}) = %v, want nil", err)
 	}
 }
@@ -40,7 +42,7 @@ func TestIndentsAndFoldsQuerySymbolsAreLinked(t *testing.T) {
 	t.Parallel()
 
 	for _, language := range []string{"python", "rust", "go"} {
-		if !HasLanguage(language) {
+		if !PackNew().HasLanguage(language) {
 			continue
 		}
 		// A language may legitimately ship no indents/folds queries, so a nil
