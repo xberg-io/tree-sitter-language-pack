@@ -4746,6 +4746,17 @@ class RustLibApiImpl extends RustLibApiImplPlatform implements RustLibApi {
         return Error_AcquisitionTimeout(deadlineSecs: dco_decode_f_64(raw[1]));
       case 14:
         return Error_CacheMiss(field0: dco_decode_String(raw[1]));
+      case 15:
+        return Error_UntrustedBundle(
+          platform: dco_decode_String(raw[1]),
+          manifest: dco_decode_String(raw[2]),
+          embedded: dco_decode_String(raw[3]),
+        );
+      case 16:
+        return Error_UntrustedLibrary(
+          file: dco_decode_String(raw[1]),
+          reason: dco_decode_String(raw[2]),
+        );
       default:
         throw Exception("unreachable");
     }
@@ -5821,6 +5832,19 @@ class RustLibApiImpl extends RustLibApiImplPlatform implements RustLibApi {
       case 14:
         var var_field0 = sse_decode_String(deserializer);
         return Error_CacheMiss(field0: var_field0);
+      case 15:
+        var var_platform = sse_decode_String(deserializer);
+        var var_manifest = sse_decode_String(deserializer);
+        var var_embedded = sse_decode_String(deserializer);
+        return Error_UntrustedBundle(
+          platform: var_platform,
+          manifest: var_manifest,
+          embedded: var_embedded,
+        );
+      case 16:
+        var var_file = sse_decode_String(deserializer);
+        var var_reason = sse_decode_String(deserializer);
+        return Error_UntrustedLibrary(file: var_file, reason: var_reason);
       default:
         throw UnimplementedError('');
     }
@@ -7045,6 +7069,19 @@ class RustLibApiImpl extends RustLibApiImplPlatform implements RustLibApi {
       case Error_CacheMiss(field0: final field0):
         sse_encode_i_32(14, serializer);
         sse_encode_String(field0, serializer);
+      case Error_UntrustedBundle(
+        platform: final platform,
+        manifest: final manifest,
+        embedded: final embedded,
+      ):
+        sse_encode_i_32(15, serializer);
+        sse_encode_String(platform, serializer);
+        sse_encode_String(manifest, serializer);
+        sse_encode_String(embedded, serializer);
+      case Error_UntrustedLibrary(file: final file, reason: final reason):
+        sse_encode_i_32(16, serializer);
+        sse_encode_String(file, serializer);
+        sse_encode_String(reason, serializer);
     }
   }
 

@@ -145,4 +145,41 @@ pub enum Error {
     #[error("Cache miss: language '{0}' is not present in the parser cache (cache-only acquisition does not download)")]
     #[cfg_attr(alef, alef(error_code = 114))]
     CacheMiss(String),
+
+    /// A downloaded bundle matched the release manifest but not the hash embedded
+    /// in this crate.
+    ///
+    /// The manifest and the bundle are served by the same host, so a host that
+    /// replaces both passes every manifest check. The embedded table arrives
+    /// through crates.io and is what makes the two disagree; a release host that
+    /// serves bytes other than the published ones is refused here, before anything
+    /// reaches the cache.
+    #[error(
+        "Parser bundle for platform '{platform}' does not match the hash embedded in this build: \
+         the manifest declares {manifest}, this crate embeds {embedded}"
+    )]
+    #[cfg_attr(alef, alef(error_code = 115))]
+    UntrustedBundle {
+        /// Platform label of the refused bundle.
+        platform: String,
+        /// Digest the downloaded manifest declared.
+        manifest: String,
+        /// Digest compiled into this crate.
+        embedded: String,
+    },
+
+    /// A cached parser library failed verification before it was loaded.
+    ///
+    /// The digest recorded when the library was unpacked no longer matches the
+    /// file on disk (or the sidecar recording it is missing or malformed). The
+    /// library was removed, so the next acquisition downloads it again; offline,
+    /// the language is unavailable rather than silently loaded unverified.
+    #[error("Cached parser library '{file}' failed verification: {reason}")]
+    #[cfg_attr(alef, alef(error_code = 116))]
+    UntrustedLibrary {
+        /// Library file that was refused and removed.
+        file: String,
+        /// Why it was refused.
+        reason: String,
+    },
 }

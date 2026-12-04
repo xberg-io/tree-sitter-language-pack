@@ -266,7 +266,7 @@ class ReleaseDryMutationTests(unittest.TestCase):
                 condition = f"{job.get('if', '')} {step.get('if', '')}"
                 with self.subTest(job=name, step=step["name"]):
                     assert not allows_mutation(condition, OUTPUT_DRY, "true")
-        assert len(found) == 7
+        assert len(found) == 8
 
 
 class SwiftReleaseWorkflowTests(unittest.TestCase):

@@ -15,13 +15,16 @@ mod definitions;
 #[path = "../../ts-pack-core/build_support/patches.rs"]
 mod patches;
 
+mod bundle_hashes;
 mod catalog;
 mod hash;
 mod lock;
 mod manifest;
 mod project;
 
-use anyhow::Result;
+use std::path::PathBuf;
+
+use anyhow::{Context, Result};
 use clap::{Parser, Subcommand};
 
 #[derive(Parser)]
@@ -42,6 +45,15 @@ enum Command {
     /// Generate or verify the published catalog.
     Catalog {
         /// Rewrite the catalog instead of checking it.
+        #[arg(long)]
+        update: bool,
+    },
+    /// Generate or verify the embedded parser-bundle hash table.
+    BundleHashes {
+        /// The release `parsers.json` to read (required with `--update`, optional with `--check`).
+        #[arg(long)]
+        manifest: Option<PathBuf>,
+        /// Rewrite `crates/ts-pack-core/bundle-hashes.json` instead of checking it.
         #[arg(long)]
         update: bool,
     },
@@ -93,6 +105,55 @@ fn main() -> Result<()> {
                 );
             }
         }
+        Command::BundleHashes { manifest, update } => run_bundle_hashes(manifest, update)?,
+    }
+    Ok(())
+}
+
+fn run_bundle_hashes(manifest: Option<PathBuf>, update: bool) -> Result<()> {
+    let root = project::find_project_root()?;
+    let path = root.join(bundle_hashes::TABLE_PATH);
+    let version = bundle_hashes::crate_version(&root)?;
+
+    if update {
+        let manifest = manifest.context("--update requires --manifest <parsers.json>")?;
+        let table = bundle_hashes::from_manifest(&manifest)?;
+        if table.version != version {
+            anyhow::bail!(
+                "{} describes version {}, but the workspace is {}; generate the table from the release \
+                 assets of the version being published",
+                manifest.display(),
+                table.version,
+                version
+            );
+        }
+        bundle_hashes::write(&path, &table)?;
+        println!(
+            "wrote {}: version {}, {} platform(s)",
+            bundle_hashes::TABLE_PATH,
+            table.version,
+            table.platforms.len()
+        );
+        return Ok(());
+    }
+
+    let table = bundle_hashes::load(&path)?;
+    bundle_hashes::validate(&table, &version)?;
+    match manifest {
+        Some(manifest) => {
+            let generated = bundle_hashes::from_manifest(&manifest)?;
+            bundle_hashes::check_current(&generated, &path)?;
+            println!(
+                "bundle hashes are current: version {}, {} platform(s)",
+                generated.version,
+                generated.platforms.len()
+            );
+        }
+        None => println!(
+            "bundle hashes are valid: version {}, {} platform(s)",
+            table.version,
+            table.platforms.len()
+        ),
     }
     Ok(())
 }

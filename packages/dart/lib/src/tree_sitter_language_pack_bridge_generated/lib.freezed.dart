@@ -847,7 +847,7 @@ extension ErrorPatterns on Error {
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeMap<TResult extends Object?>({TResult Function( Error_LanguageNotFound value)?  languageNotFound,TResult Function( Error_DynamicLoad value)?  dynamicLoad,TResult Function( Error_NullLanguagePointer value)?  nullLanguagePointer,TResult Function( Error_ParserSetup value)?  parserSetup,TResult Function( Error_LockPoisoned value)?  lockPoisoned,TResult Function( Error_Config value)?  config,TResult Function( Error_ParseFailed value)?  parseFailed,TResult Function( Error_ParseTimeout value)?  parseTimeout,TResult Function( Error_QueryError value)?  queryError,TResult Function( Error_InvalidRange value)?  invalidRange,TResult Function( Error_Download value)?  download,TResult Function( Error_ChecksumMismatch value)?  checksumMismatch,TResult Function( Error_CacheLock value)?  cacheLock,TResult Function( Error_AcquisitionTimeout value)?  acquisitionTimeout,TResult Function( Error_CacheMiss value)?  cacheMiss,required TResult orElse(),}){
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>({TResult Function( Error_LanguageNotFound value)?  languageNotFound,TResult Function( Error_DynamicLoad value)?  dynamicLoad,TResult Function( Error_NullLanguagePointer value)?  nullLanguagePointer,TResult Function( Error_ParserSetup value)?  parserSetup,TResult Function( Error_LockPoisoned value)?  lockPoisoned,TResult Function( Error_Config value)?  config,TResult Function( Error_ParseFailed value)?  parseFailed,TResult Function( Error_ParseTimeout value)?  parseTimeout,TResult Function( Error_QueryError value)?  queryError,TResult Function( Error_InvalidRange value)?  invalidRange,TResult Function( Error_Download value)?  download,TResult Function( Error_ChecksumMismatch value)?  checksumMismatch,TResult Function( Error_CacheLock value)?  cacheLock,TResult Function( Error_AcquisitionTimeout value)?  acquisitionTimeout,TResult Function( Error_CacheMiss value)?  cacheMiss,TResult Function( Error_UntrustedBundle value)?  untrustedBundle,TResult Function( Error_UntrustedLibrary value)?  untrustedLibrary,required TResult orElse(),}){
 final _that = this;
 switch (_that) {
 case Error_LanguageNotFound() when languageNotFound != null:
@@ -865,7 +865,9 @@ return download(_that);case Error_ChecksumMismatch() when checksumMismatch != nu
 return checksumMismatch(_that);case Error_CacheLock() when cacheLock != null:
 return cacheLock(_that);case Error_AcquisitionTimeout() when acquisitionTimeout != null:
 return acquisitionTimeout(_that);case Error_CacheMiss() when cacheMiss != null:
-return cacheMiss(_that);case _:
+return cacheMiss(_that);case Error_UntrustedBundle() when untrustedBundle != null:
+return untrustedBundle(_that);case Error_UntrustedLibrary() when untrustedLibrary != null:
+return untrustedLibrary(_that);case _:
   return orElse();
 
 }
@@ -883,7 +885,7 @@ return cacheMiss(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult map<TResult extends Object?>({required TResult Function( Error_LanguageNotFound value)  languageNotFound,required TResult Function( Error_DynamicLoad value)  dynamicLoad,required TResult Function( Error_NullLanguagePointer value)  nullLanguagePointer,required TResult Function( Error_ParserSetup value)  parserSetup,required TResult Function( Error_LockPoisoned value)  lockPoisoned,required TResult Function( Error_Config value)  config,required TResult Function( Error_ParseFailed value)  parseFailed,required TResult Function( Error_ParseTimeout value)  parseTimeout,required TResult Function( Error_QueryError value)  queryError,required TResult Function( Error_InvalidRange value)  invalidRange,required TResult Function( Error_Download value)  download,required TResult Function( Error_ChecksumMismatch value)  checksumMismatch,required TResult Function( Error_CacheLock value)  cacheLock,required TResult Function( Error_AcquisitionTimeout value)  acquisitionTimeout,required TResult Function( Error_CacheMiss value)  cacheMiss,}){
+@optionalTypeArgs TResult map<TResult extends Object?>({required TResult Function( Error_LanguageNotFound value)  languageNotFound,required TResult Function( Error_DynamicLoad value)  dynamicLoad,required TResult Function( Error_NullLanguagePointer value)  nullLanguagePointer,required TResult Function( Error_ParserSetup value)  parserSetup,required TResult Function( Error_LockPoisoned value)  lockPoisoned,required TResult Function( Error_Config value)  config,required TResult Function( Error_ParseFailed value)  parseFailed,required TResult Function( Error_ParseTimeout value)  parseTimeout,required TResult Function( Error_QueryError value)  queryError,required TResult Function( Error_InvalidRange value)  invalidRange,required TResult Function( Error_Download value)  download,required TResult Function( Error_ChecksumMismatch value)  checksumMismatch,required TResult Function( Error_CacheLock value)  cacheLock,required TResult Function( Error_AcquisitionTimeout value)  acquisitionTimeout,required TResult Function( Error_CacheMiss value)  cacheMiss,required TResult Function( Error_UntrustedBundle value)  untrustedBundle,required TResult Function( Error_UntrustedLibrary value)  untrustedLibrary,}){
 final _that = this;
 switch (_that) {
 case Error_LanguageNotFound():
@@ -901,7 +903,9 @@ return download(_that);case Error_ChecksumMismatch():
 return checksumMismatch(_that);case Error_CacheLock():
 return cacheLock(_that);case Error_AcquisitionTimeout():
 return acquisitionTimeout(_that);case Error_CacheMiss():
-return cacheMiss(_that);}
+return cacheMiss(_that);case Error_UntrustedBundle():
+return untrustedBundle(_that);case Error_UntrustedLibrary():
+return untrustedLibrary(_that);}
 }
 /// A variant of `map` that fallback to returning `null`.
 ///
@@ -915,7 +919,7 @@ return cacheMiss(_that);}
 /// }
 /// ```
 
-@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>({TResult? Function( Error_LanguageNotFound value)?  languageNotFound,TResult? Function( Error_DynamicLoad value)?  dynamicLoad,TResult? Function( Error_NullLanguagePointer value)?  nullLanguagePointer,TResult? Function( Error_ParserSetup value)?  parserSetup,TResult? Function( Error_LockPoisoned value)?  lockPoisoned,TResult? Function( Error_Config value)?  config,TResult? Function( Error_ParseFailed value)?  parseFailed,TResult? Function( Error_ParseTimeout value)?  parseTimeout,TResult? Function( Error_QueryError value)?  queryError,TResult? Function( Error_InvalidRange value)?  invalidRange,TResult? Function( Error_Download value)?  download,TResult? Function( Error_ChecksumMismatch value)?  checksumMismatch,TResult? Function( Error_CacheLock value)?  cacheLock,TResult? Function( Error_AcquisitionTimeout value)?  acquisitionTimeout,TResult? Function( Error_CacheMiss value)?  cacheMiss,}){
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>({TResult? Function( Error_LanguageNotFound value)?  languageNotFound,TResult? Function( Error_DynamicLoad value)?  dynamicLoad,TResult? Function( Error_NullLanguagePointer value)?  nullLanguagePointer,TResult? Function( Error_ParserSetup value)?  parserSetup,TResult? Function( Error_LockPoisoned value)?  lockPoisoned,TResult? Function( Error_Config value)?  config,TResult? Function( Error_ParseFailed value)?  parseFailed,TResult? Function( Error_ParseTimeout value)?  parseTimeout,TResult? Function( Error_QueryError value)?  queryError,TResult? Function( Error_InvalidRange value)?  invalidRange,TResult? Function( Error_Download value)?  download,TResult? Function( Error_ChecksumMismatch value)?  checksumMismatch,TResult? Function( Error_CacheLock value)?  cacheLock,TResult? Function( Error_AcquisitionTimeout value)?  acquisitionTimeout,TResult? Function( Error_CacheMiss value)?  cacheMiss,TResult? Function( Error_UntrustedBundle value)?  untrustedBundle,TResult? Function( Error_UntrustedLibrary value)?  untrustedLibrary,}){
 final _that = this;
 switch (_that) {
 case Error_LanguageNotFound() when languageNotFound != null:
@@ -933,7 +937,9 @@ return download(_that);case Error_ChecksumMismatch() when checksumMismatch != nu
 return checksumMismatch(_that);case Error_CacheLock() when cacheLock != null:
 return cacheLock(_that);case Error_AcquisitionTimeout() when acquisitionTimeout != null:
 return acquisitionTimeout(_that);case Error_CacheMiss() when cacheMiss != null:
-return cacheMiss(_that);case _:
+return cacheMiss(_that);case Error_UntrustedBundle() when untrustedBundle != null:
+return untrustedBundle(_that);case Error_UntrustedLibrary() when untrustedLibrary != null:
+return untrustedLibrary(_that);case _:
   return null;
 
 }
@@ -950,7 +956,7 @@ return cacheMiss(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function( String field0)?  languageNotFound,TResult Function( String field0)?  dynamicLoad,TResult Function( String field0)?  nullLanguagePointer,TResult Function( String field0)?  parserSetup,TResult Function( String field0)?  lockPoisoned,TResult Function( String field0)?  config,TResult Function()?  parseFailed,TResult Function( BigInt timeoutMs)?  parseTimeout,TResult Function( String field0)?  queryError,TResult Function( String field0)?  invalidRange,TResult Function( String field0)?  download,TResult Function( String file,  String expected,  String actual)?  checksumMismatch,TResult Function( String field0)?  cacheLock,TResult Function( double deadlineSecs)?  acquisitionTimeout,TResult Function( String field0)?  cacheMiss,required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function( String field0)?  languageNotFound,TResult Function( String field0)?  dynamicLoad,TResult Function( String field0)?  nullLanguagePointer,TResult Function( String field0)?  parserSetup,TResult Function( String field0)?  lockPoisoned,TResult Function( String field0)?  config,TResult Function()?  parseFailed,TResult Function( BigInt timeoutMs)?  parseTimeout,TResult Function( String field0)?  queryError,TResult Function( String field0)?  invalidRange,TResult Function( String field0)?  download,TResult Function( String file,  String expected,  String actual)?  checksumMismatch,TResult Function( String field0)?  cacheLock,TResult Function( double deadlineSecs)?  acquisitionTimeout,TResult Function( String field0)?  cacheMiss,TResult Function( String platform,  String manifest,  String embedded)?  untrustedBundle,TResult Function( String file,  String reason)?  untrustedLibrary,required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case Error_LanguageNotFound() when languageNotFound != null:
 return languageNotFound(_that.field0);case Error_DynamicLoad() when dynamicLoad != null:
@@ -967,7 +973,9 @@ return download(_that.field0);case Error_ChecksumMismatch() when checksumMismatc
 return checksumMismatch(_that.file,_that.expected,_that.actual);case Error_CacheLock() when cacheLock != null:
 return cacheLock(_that.field0);case Error_AcquisitionTimeout() when acquisitionTimeout != null:
 return acquisitionTimeout(_that.deadlineSecs);case Error_CacheMiss() when cacheMiss != null:
-return cacheMiss(_that.field0);case _:
+return cacheMiss(_that.field0);case Error_UntrustedBundle() when untrustedBundle != null:
+return untrustedBundle(_that.platform,_that.manifest,_that.embedded);case Error_UntrustedLibrary() when untrustedLibrary != null:
+return untrustedLibrary(_that.file,_that.reason);case _:
   return orElse();
 
 }
@@ -985,7 +993,7 @@ return cacheMiss(_that.field0);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function( String field0)  languageNotFound,required TResult Function( String field0)  dynamicLoad,required TResult Function( String field0)  nullLanguagePointer,required TResult Function( String field0)  parserSetup,required TResult Function( String field0)  lockPoisoned,required TResult Function( String field0)  config,required TResult Function()  parseFailed,required TResult Function( BigInt timeoutMs)  parseTimeout,required TResult Function( String field0)  queryError,required TResult Function( String field0)  invalidRange,required TResult Function( String field0)  download,required TResult Function( String file,  String expected,  String actual)  checksumMismatch,required TResult Function( String field0)  cacheLock,required TResult Function( double deadlineSecs)  acquisitionTimeout,required TResult Function( String field0)  cacheMiss,}) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function( String field0)  languageNotFound,required TResult Function( String field0)  dynamicLoad,required TResult Function( String field0)  nullLanguagePointer,required TResult Function( String field0)  parserSetup,required TResult Function( String field0)  lockPoisoned,required TResult Function( String field0)  config,required TResult Function()  parseFailed,required TResult Function( BigInt timeoutMs)  parseTimeout,required TResult Function( String field0)  queryError,required TResult Function( String field0)  invalidRange,required TResult Function( String field0)  download,required TResult Function( String file,  String expected,  String actual)  checksumMismatch,required TResult Function( String field0)  cacheLock,required TResult Function( double deadlineSecs)  acquisitionTimeout,required TResult Function( String field0)  cacheMiss,required TResult Function( String platform,  String manifest,  String embedded)  untrustedBundle,required TResult Function( String file,  String reason)  untrustedLibrary,}) {final _that = this;
 switch (_that) {
 case Error_LanguageNotFound():
 return languageNotFound(_that.field0);case Error_DynamicLoad():
@@ -1002,7 +1010,9 @@ return download(_that.field0);case Error_ChecksumMismatch():
 return checksumMismatch(_that.file,_that.expected,_that.actual);case Error_CacheLock():
 return cacheLock(_that.field0);case Error_AcquisitionTimeout():
 return acquisitionTimeout(_that.deadlineSecs);case Error_CacheMiss():
-return cacheMiss(_that.field0);}
+return cacheMiss(_that.field0);case Error_UntrustedBundle():
+return untrustedBundle(_that.platform,_that.manifest,_that.embedded);case Error_UntrustedLibrary():
+return untrustedLibrary(_that.file,_that.reason);}
 }
 /// A variant of `when` that fallback to returning `null`
 ///
@@ -1016,7 +1026,7 @@ return cacheMiss(_that.field0);}
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function( String field0)?  languageNotFound,TResult? Function( String field0)?  dynamicLoad,TResult? Function( String field0)?  nullLanguagePointer,TResult? Function( String field0)?  parserSetup,TResult? Function( String field0)?  lockPoisoned,TResult? Function( String field0)?  config,TResult? Function()?  parseFailed,TResult? Function( BigInt timeoutMs)?  parseTimeout,TResult? Function( String field0)?  queryError,TResult? Function( String field0)?  invalidRange,TResult? Function( String field0)?  download,TResult? Function( String file,  String expected,  String actual)?  checksumMismatch,TResult? Function( String field0)?  cacheLock,TResult? Function( double deadlineSecs)?  acquisitionTimeout,TResult? Function( String field0)?  cacheMiss,}) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function( String field0)?  languageNotFound,TResult? Function( String field0)?  dynamicLoad,TResult? Function( String field0)?  nullLanguagePointer,TResult? Function( String field0)?  parserSetup,TResult? Function( String field0)?  lockPoisoned,TResult? Function( String field0)?  config,TResult? Function()?  parseFailed,TResult? Function( BigInt timeoutMs)?  parseTimeout,TResult? Function( String field0)?  queryError,TResult? Function( String field0)?  invalidRange,TResult? Function( String field0)?  download,TResult? Function( String file,  String expected,  String actual)?  checksumMismatch,TResult? Function( String field0)?  cacheLock,TResult? Function( double deadlineSecs)?  acquisitionTimeout,TResult? Function( String field0)?  cacheMiss,TResult? Function( String platform,  String manifest,  String embedded)?  untrustedBundle,TResult? Function( String file,  String reason)?  untrustedLibrary,}) {final _that = this;
 switch (_that) {
 case Error_LanguageNotFound() when languageNotFound != null:
 return languageNotFound(_that.field0);case Error_DynamicLoad() when dynamicLoad != null:
@@ -1033,7 +1043,9 @@ return download(_that.field0);case Error_ChecksumMismatch() when checksumMismatc
 return checksumMismatch(_that.file,_that.expected,_that.actual);case Error_CacheLock() when cacheLock != null:
 return cacheLock(_that.field0);case Error_AcquisitionTimeout() when acquisitionTimeout != null:
 return acquisitionTimeout(_that.deadlineSecs);case Error_CacheMiss() when cacheMiss != null:
-return cacheMiss(_that.field0);case _:
+return cacheMiss(_that.field0);case Error_UntrustedBundle() when untrustedBundle != null:
+return untrustedBundle(_that.platform,_that.manifest,_that.embedded);case Error_UntrustedLibrary() when untrustedLibrary != null:
+return untrustedLibrary(_that.file,_that.reason);case _:
   return null;
 
 }
@@ -2022,6 +2034,148 @@ class _$Error_CacheMissCopyWithImpl<$Res>
 @pragma('vm:prefer-inline') $Res call({Object? field0 = null,}) {
   return _then(Error_CacheMiss(
 field0: null == field0 ? _self.field0 : field0 // ignore: cast_nullable_to_non_nullable
+as String,
+  ));
+}
+
+
+}
+
+/// @nodoc
+
+
+class Error_UntrustedBundle extends Error {
+  const Error_UntrustedBundle({required this.platform, required this.manifest, required this.embedded}): super._();
+
+
+ final  String platform;
+ final  String manifest;
+ final  String embedded;
+
+/// Create a copy of Error
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$Error_UntrustedBundleCopyWith<Error_UntrustedBundle> get copyWith => _$Error_UntrustedBundleCopyWithImpl<Error_UntrustedBundle>(this, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is Error_UntrustedBundle&&(identical(other.platform, platform) || other.platform == platform)&&(identical(other.manifest, manifest) || other.manifest == manifest)&&(identical(other.embedded, embedded) || other.embedded == embedded));
+}
+
+
+@override
+int get hashCode {
+    return Object.hash(runtimeType,platform,manifest,embedded);
+}
+
+@override
+String toString() {
+  return "Parser bundle for platform '" + platform.toString() + "' does not match the hash embedded in this build: the manifest declares " + manifest.toString() + ", this crate embeds " + embedded.toString() + "";
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class $Error_UntrustedBundleCopyWith<$Res> implements $ErrorCopyWith<$Res> {
+  factory $Error_UntrustedBundleCopyWith(Error_UntrustedBundle value, $Res Function(Error_UntrustedBundle) _then) = _$Error_UntrustedBundleCopyWithImpl;
+@useResult
+$Res call({
+ String platform, String manifest, String embedded
+});
+
+
+
+
+}
+/// @nodoc
+class _$Error_UntrustedBundleCopyWithImpl<$Res>
+    implements $Error_UntrustedBundleCopyWith<$Res> {
+  _$Error_UntrustedBundleCopyWithImpl(this._self, this._then);
+
+  final Error_UntrustedBundle _self;
+  final $Res Function(Error_UntrustedBundle) _then;
+
+/// Create a copy of Error
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') $Res call({Object? platform = null,Object? manifest = null,Object? embedded = null,}) {
+  return _then(Error_UntrustedBundle(
+platform: null == platform ? _self.platform : platform // ignore: cast_nullable_to_non_nullable
+as String,manifest: null == manifest ? _self.manifest : manifest // ignore: cast_nullable_to_non_nullable
+as String,embedded: null == embedded ? _self.embedded : embedded // ignore: cast_nullable_to_non_nullable
+as String,
+  ));
+}
+
+
+}
+
+/// @nodoc
+
+
+class Error_UntrustedLibrary extends Error {
+  const Error_UntrustedLibrary({required this.file, required this.reason}): super._();
+
+
+ final  String file;
+ final  String reason;
+
+/// Create a copy of Error
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$Error_UntrustedLibraryCopyWith<Error_UntrustedLibrary> get copyWith => _$Error_UntrustedLibraryCopyWithImpl<Error_UntrustedLibrary>(this, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is Error_UntrustedLibrary&&(identical(other.file, file) || other.file == file)&&(identical(other.reason, reason) || other.reason == reason));
+}
+
+
+@override
+int get hashCode {
+    return Object.hash(runtimeType,file,reason);
+}
+
+@override
+String toString() {
+  return "Cached parser library '" + file.toString() + "' failed verification: " + reason.toString() + "";
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class $Error_UntrustedLibraryCopyWith<$Res> implements $ErrorCopyWith<$Res> {
+  factory $Error_UntrustedLibraryCopyWith(Error_UntrustedLibrary value, $Res Function(Error_UntrustedLibrary) _then) = _$Error_UntrustedLibraryCopyWithImpl;
+@useResult
+$Res call({
+ String file, String reason
+});
+
+
+
+
+}
+/// @nodoc
+class _$Error_UntrustedLibraryCopyWithImpl<$Res>
+    implements $Error_UntrustedLibraryCopyWith<$Res> {
+  _$Error_UntrustedLibraryCopyWithImpl(this._self, this._then);
+
+  final Error_UntrustedLibrary _self;
+  final $Res Function(Error_UntrustedLibrary) _then;
+
+/// Create a copy of Error
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') $Res call({Object? file = null,Object? reason = null,}) {
+  return _then(Error_UntrustedLibrary(
+file: null == file ? _self.file : file // ignore: cast_nullable_to_non_nullable
+as String,reason: null == reason ? _self.reason : reason // ignore: cast_nullable_to_non_nullable
 as String,
   ));
 }

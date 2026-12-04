@@ -473,3 +473,45 @@ fn should_agree_with_resolve_alias_for_every_alias_in_the_table() {
         );
     }
 }
+
+#[cfg(all(feature = "dynamic-loading", feature = "download", not(target_arch = "wasm32")))]
+mod verified_cache {
+    use super::super::{LanguageRegistry, lib_path_in};
+    use crate::download::sidecar_path;
+    use crate::error::Error;
+
+    #[test]
+    fn should_evict_a_verified_cache_library_modified_after_install() {
+        let dir = tempfile::Builder::new()
+            .prefix("tslp-verified-cache-")
+            .tempdir()
+            .expect("temporary cache directory should be created");
+        let library = lib_path_in(dir.path(), "python");
+        std::fs::write(&library, b"installed-bytes").expect("stub library");
+        std::fs::write(
+            sidecar_path(&library),
+            format!("{}\n", crate::download::sha256_hex(b"installed-bytes")),
+        )
+        .expect("sidecar");
+
+        let registry = LanguageRegistry::new();
+        registry
+            .try_add_verified_libs_dir(dir.path().to_path_buf())
+            .expect("registering the verified cache should succeed");
+
+        std::fs::write(&library, b"tampered-bytes").expect("tamper with the cached library");
+
+        let error = registry
+            .get_language("python")
+            .expect_err("a cached library that changed after install must be refused");
+        assert!(
+            matches!(error, Error::UntrustedLibrary { .. }),
+            "expected UntrustedLibrary, got {error:?}"
+        );
+        assert!(
+            !library.exists(),
+            "the refused library must be removed so the next use re-downloads"
+        );
+        assert!(!sidecar_path(&library).exists(), "its sidecar must be removed too");
+    }
+}

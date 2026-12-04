@@ -20,6 +20,19 @@ pub(super) fn resolve_manifest_url(version: &str) -> String {
     format!("{GITHUB_RELEASE_BASE}/v{version}/parsers.json")
 }
 
+/// Whether `TREE_SITTER_LANGUAGE_PACK_MANIFEST_URL` redirects the manifest away
+/// from the release host.
+///
+/// The bundle hashes embedded in this crate describe the bundles published by the
+/// release this version names; a custom manifest serves something those hashes
+/// cannot speak for, so embedded verification must not be applied to it — and the
+/// fact must be reported rather than silently dropping the check.
+pub(super) fn custom_manifest_url() -> bool {
+    std::env::var(MANIFEST_URL_ENV)
+        .map(|url| !url.trim().is_empty())
+        .unwrap_or(false)
+}
+
 /// Read a `file://` URL as a UTF-8 string.
 ///
 /// Returns the body bytes decoded as UTF-8. Errors are wrapped in

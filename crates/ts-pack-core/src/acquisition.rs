@@ -100,6 +100,11 @@ pub(crate) fn cache_only_lookup(requested: &str, resolved: &str) -> Result<Langu
         // ~keep A grammar present in the primary parser directory, or loaded earlier in this
         // ~keep process, still satisfies a cache-only lookup. Only an absent grammar is a miss.
         Err(Error::LanguageNotFound(_)) => Err(cache_miss_or_not_found(requested)),
+        // ~keep The cached library was evicted because it no longer matches the digest it was
+        // ~keep installed with. Report it the way a cache-only caller expects — as a miss naming
+        // ~keep the language — rather than as a file-level integrity error it cannot act on
+        // ~keep offline.
+        Err(Error::UntrustedLibrary { .. }) => Err(cache_miss_or_not_found(requested)),
         Err(error) => Err(error),
     }
 }
@@ -159,18 +164,34 @@ pub(crate) fn acquire_language(name: &str, deadline_secs: Option<f64>, cache_onl
         }
 
         // ~keep Lock-free probe first: only take the global download lock on an actual miss.
-        if let Ok(lang) = REGISTRY.get_language(name) {
-            return Ok(lang);
+        // ~keep A cached library that failed verification was already removed by the loader;
+        // ~keep remember that so a failed re-download can say why the language is gone.
+        let mut evicted = false;
+        match REGISTRY.get_language(name) {
+            Ok(lang) => return Ok(lang),
+            // ~keep Every other error is recovered by the acquisition below; only an evicted
+            // ~keep cache entry changes how a failed re-download is reported.
+            Err(error) => evicted |= matches!(error, Error::UntrustedLibrary { .. }),
         }
         let _cache_guard = crate::acquisition::lock_download_cache(deadline)?;
         // ~keep Double-check under the lock: another thread may have downloaded it.
-        if let Ok(lang) = REGISTRY.get_language(name) {
-            return Ok(lang);
+        match REGISTRY.get_language(name) {
+            Ok(lang) => return Ok(lang),
+            Err(error) => evicted |= matches!(error, Error::UntrustedLibrary { .. }),
         }
         ensure_cache_registered()?;
         let cache_dir = effective_cache_dir()?;
         let dm = DownloadManager::with_cache_dir_and_deadline(env!("CARGO_PKG_VERSION"), cache_dir, deadline);
-        dm.ensure_languages(&[resolved])?;
+        if let Err(error) = dm.ensure_languages(&[resolved]) {
+            return Err(if evicted {
+                Error::Download(format!(
+                    "Language '{resolved}' was removed from the parser cache because it failed its \
+                     integrity check, and could not be downloaded again: {error}"
+                ))
+            } else {
+                error
+            });
+        }
         if let Ok(lang) = REGISTRY.get_language(resolved) {
             return Ok(lang);
         }
