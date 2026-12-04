@@ -1,5 +1,22 @@
 {
   "$defs": {
+    "Attestation": {
+      "properties": {
+        "sha256": {
+          "description": "SHA-256 of that asset, as recorded in the attestation.",
+          "type": "string"
+        },
+        "subject": {
+          "description": "Release asset the attestation was produced for.",
+          "type": "string"
+        }
+      },
+      "required": [
+        "subject",
+        "sha256"
+      ],
+      "type": "object"
+    },
     "GrammarEntry": {
       "properties": {
         "abi": {
@@ -187,6 +204,45 @@
       ],
       "type": "object"
     },
+    "RemovedRecord": {
+      "properties": {
+        "directory": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "language": {
+          "type": "string"
+        },
+        "reason": {
+          "type": "string"
+        },
+        "replaced_by": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "repo": {
+          "type": "string"
+        },
+        "rev": {
+          "type": "string"
+        },
+        "since": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "language",
+        "repo",
+        "rev",
+        "reason",
+        "since"
+      ],
+      "type": "object"
+    },
     "Status": {
       "enum": [
         "maintained",
@@ -208,6 +264,17 @@
   },
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "properties": {
+    "attestation": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Attestation"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Provenance of the release assets this catalog describes."
+    },
     "grammars": {
       "additionalProperties": {
         "$ref": "#/$defs/GrammarEntry"
@@ -222,6 +289,13 @@
     },
     "pack": {
       "$ref": "#/$defs/PackInfo"
+    },
+    "removed": {
+      "description": "Grammars withdrawn from the curated set, with the source and replacement.",
+      "items": {
+        "$ref": "#/$defs/RemovedRecord"
+      },
+      "type": "array"
     },
     "schema": {
       "type": "string"

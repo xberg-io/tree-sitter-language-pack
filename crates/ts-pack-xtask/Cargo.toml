@@ -9,10 +9,13 @@ publish = false
 anyhow = { workspace = true }
 blake3 = { workspace = true }
 clap = { workspace = true }
+libloading = { workspace = true }
 schemars = { workspace = true }
 serde = { workspace = true }
 serde_json = { workspace = true }
+sha2 = { workspace = true }
 toml = { workspace = true }
+tree-sitter = { workspace = true }
 
 [lints]
 workspace = true

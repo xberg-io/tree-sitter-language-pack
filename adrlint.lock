@@ -55,3 +55,13 @@ blake3 = "bdb6f3f84e5bc6dadb326d747154b495d4904a6bb3c453dcabf8931112595e6a"
 number = 11
 status = "accepted"
 blake3 = "ba6e8d17d81d7e766bc2eb318f23dec7d2cc54b4c4c75e8d59f29d166ee742ce"
+
+[adrs."adrs/0012-ship-the-go-ffi-static-library-without-lto-bitcode.md"]
+number = 12
+status = "accepted"
+blake3 = "bdf9ef3eaf5d8a6c3901f4490d16d1b5b44975f78786b32423528aa99dbfd732"
+
+[adrs."adrs/0013-verify-curated-grammar-submissions-in-a-pull-request-workflow.md"]
+number = 13
+status = "accepted"
+blake3 = "2a286f93edf656bd72f853d9423e801b7383be2a81f1cdc172922767e64cc017"

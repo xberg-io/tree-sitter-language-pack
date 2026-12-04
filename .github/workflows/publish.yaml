@@ -550,6 +550,10 @@ jobs:
     needs: [prepare, validate-versions, clone-vendors]
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    permissions:
+      contents: read
+      id-token: write
+      attestations: write
     steps:
       - uses: actions/create-github-app-token@v3
         id: app-token
@@ -597,6 +601,24 @@ jobs:
       - name: Check parser-sources bundle
         run: python3 scripts/ci/check_source_bundle.py "dist/parser-sources-${{ needs.prepare.outputs.version }}.tar.zst"
 
+      # ~keep The attestation is what lets a consumer tie a catalog entry to the bytes
+      # ~keep that were built, including an accepted grammar submission. It is stored by
+      # ~keep GitHub, not uploaded as a release asset; the catalog records its subject
+      # ~keep digest so the two can be matched without the API. ~keep
+      - name: Attest the parser-sources bundle
+        if: ${{ needs.prepare.outputs.dry_run != 'true' }}
+        uses: actions/attest-build-provenance@v3
+        with:
+          subject-path: dist/parser-sources-${{ needs.prepare.outputs.version }}.tar.zst
+
+      - name: Upload the parser-sources bundle for the catalog job
+        uses: actions/upload-artifact@v7
+        with:
+          name: parser-sources-bundle
+          path: dist/parser-sources-${{ needs.prepare.outputs.version }}.tar.*
+          if-no-files-found: error
+          retention-days: 14
+
       - name: Upload to GitHub Release
         if: ${{ needs.prepare.outputs.dry_run != 'true' }}
         uses: xberg-io/actions/publish-github-release@v1
@@ -614,10 +636,14 @@ jobs:
 
   build-catalog:
     name: Publish grammar catalog
-    needs: [prepare, validate-versions, clone-vendors]
+    needs: [prepare, validate-versions, clone-vendors, build-parser-sources]
     if: ${{ !inputs.plugins-only && (always() && needs.validate-versions.result == 'success') }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    permissions:
+      contents: read
+      id-token: write
+      attestations: write
     steps:
       - uses: actions/create-github-app-token@v3
         id: app-token
@@ -653,14 +679,32 @@ jobs:
           python-version: "3.14"
           install-command: "uv sync --no-install-project --no-install-workspace"
 
-      - name: Verify the committed catalog
+      - name: Download the parser-sources bundle
+        uses: actions/download-artifact@v8
+        with:
+          name: parser-sources-bundle
+          path: dist/parser-sources-bundle
+
+      # ~keep Regenerate rather than compare: the release catalog adds the attested
+      # ~keep bundle digest, which the committed catalog cannot know. Everything else
+      # ~keep is still byte-identical to the committed projection, so a stale lock or
+      # ~keep query set still fails the schema check below. ~keep
+      - name: Regenerate the catalog with the attested bundle digest
         run: |
           set -euo pipefail
-          cargo run --locked -p ts-pack-xtask -- catalog
+          subject="$(find dist/parser-sources-bundle -type f -name 'parser-sources-*.tar.zst' -print -quit)"
+          test -n "$subject" || { echo "::error::the parser-sources bundle artifact is missing"; exit 1; }
+          cargo run --locked -p ts-pack-xtask -- catalog --update --attestation-subject "$subject"
           uv run --no-sync python scripts/ci/check_catalog_schema.py
           mkdir -p dist
           cp docs-site/public/catalog/v1/catalog.json "dist/catalog-v1-${{ needs.prepare.outputs.version }}.json"
           cp docs-site/public/catalog/v1/schema.json "dist/catalog-v1-${{ needs.prepare.outputs.version }}.schema.json"
+
+      - name: Attest the catalog
+        if: ${{ needs.prepare.outputs.dry_run != 'true' }}
+        uses: actions/attest-build-provenance@v3
+        with:
+          subject-path: dist/catalog-v1-${{ needs.prepare.outputs.version }}.json
 
       - name: Upload to GitHub Release
         if: ${{ needs.prepare.outputs.dry_run != 'true' }}

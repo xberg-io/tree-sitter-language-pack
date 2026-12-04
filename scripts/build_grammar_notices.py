@@ -527,18 +527,33 @@ def build(definitions: dict[str, Any], overrides: dict[str, Any], only: set[str]
     }
 
 
-def _load_committed() -> dict[str, Any]:
-    if not _NOTICES_PATH.is_file():
-        raise NoticesError(f"{_NOTICES_PATH} is missing; run scripts/build_grammar_notices.py --update")
-    return json.loads(_NOTICES_PATH.read_text(encoding="utf-8"))
+def _definitions_path(root: Path | None = None) -> Path:
+    return (root or _PROJECT_ROOT) / "sources" / "language_definitions.json"
 
 
-def _validate(notices: dict[str, Any], definitions: dict[str, Any], overrides: dict[str, Any]) -> None:
+def _notices_path(root: Path | None = None) -> Path:
+    return (root or _PROJECT_ROOT) / "sources" / "grammar_notices.json"
+
+
+def _load_committed(root: Path | None = None) -> dict[str, Any]:
+    path = _notices_path(root)
+    if not path.is_file():
+        raise NoticesError(f"{path} is missing; run scripts/build_grammar_notices.py --update")
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def _validate(
+    notices: dict[str, Any],
+    definitions: dict[str, Any],
+    overrides: dict[str, Any],
+    root: Path | None = None,
+) -> None:
     """Offline structural + coverage gate. Raises ``NoticesError`` on any gap."""
+    root = root or _PROJECT_ROOT
     if notices.get("schema") != SCHEMA:
         raise NoticesError(f"unexpected schema {notices.get('schema')!r}, expected {SCHEMA!r}")
 
-    current_hash = _sha256(_DEFINITIONS_PATH.read_bytes())
+    current_hash = _sha256(_definitions_path(root).read_bytes())
     if notices.get("definitions_sha256") != current_hash:
         raise NoticesError(
             "sources/grammar_notices.json is stale: language_definitions.json changed. "
@@ -576,7 +591,7 @@ def _validate(notices: dict[str, Any], definitions: dict[str, Any], overrides: d
     for name, override in sorted(overrides.items()):
         if name not in definitions:
             raise NoticesError(f"override for unknown language {name!r}")
-        path = _PROJECT_ROOT / override["file"]
+        path = root / override["file"]
         if not path.is_file():
             raise NoticesError(f"override for {name!r} points at missing file {override['file']!r}")
         digest = _sha256(path.read_bytes())
@@ -713,30 +728,40 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--output-dir", type=Path, default=_PROJECT_ROOT / "dist")
     parser.add_argument("--version", default=None, help="version stamped into --emit artifacts")
     parser.add_argument("--languages", default=None, help="comma-separated subset for --update")
+    parser.add_argument(
+        "--root",
+        type=Path,
+        default=_PROJECT_ROOT,
+        help="repository checkout to read (default: the checkout containing this script)",
+    )
     args = parser.parse_args(argv)
 
     if not (args.update or args.check or args.emit or args.verify):
         parser.error("one of --update, --check, --emit, or --verify is required")
     if args.update and (args.emit or args.verify):
         parser.error("--update cannot be combined with --emit or --verify")
+    if args.root.resolve() != _PROJECT_ROOT and not args.check:
+        parser.error("--root is only supported with --check")
+    if args.root.resolve() != _PROJECT_ROOT and (args.update or args.emit or args.verify):
+        parser.error("--root cannot be combined with a write mode; use --check only")
 
-    definitions = json.loads(_DEFINITIONS_PATH.read_text(encoding="utf-8"))
-    overrides = json.loads(_OVERRIDES_PATH.read_text(encoding="utf-8"))
+    definitions = json.loads(_definitions_path(args.root).read_text(encoding="utf-8"))
+    overrides = json.loads((args.root / "sources" / "grammar_notice_overrides.json").read_text(encoding="utf-8"))
     only = {name for name in args.languages.split(",") if name} if args.languages else None
 
     try:
         notices: dict[str, Any] | None = None
         if args.update:
             notices = build(definitions, overrides, only)
-            _validate(notices, definitions, overrides)
+            _validate(notices, definitions, overrides, args.root)
             _NOTICES_PATH.write_text(
                 json.dumps(notices, indent=2, ensure_ascii=False, sort_keys=True) + "\n",
                 encoding="utf-8",
             )
             print(f"wrote {_NOTICES_PATH.relative_to(_PROJECT_ROOT)}")
         if (args.check or args.emit or args.verify) and notices is None:
-            notices = _load_committed()
-            _validate(notices, definitions, overrides)
+            notices = _load_committed(args.root)
+            _validate(notices, definitions, overrides, args.root)
         if args.verify or args.emit:
             assert notices is not None  # set by the load branch above
         if args.verify:

@@ -12,6 +12,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Embed the published parser-bundle hashes in the crate. A bundle must match both the release manifest and the digest compiled into the crate; a manifest that vouches for bytes the crate does not know is refused with `UntrustedBundle`, before anything reaches the cache. `DownloadManager::bundle_trust()` reports whether embedded verification applies, a checkout whose table lags the crate version, or a custom `TREE_SITTER_LANGUAGE_PACK_MANIFEST_URL`.
 - Record each unpacked library's SHA-256 in a sidecar and re-check it before `dlopen`. A cached library that changed after install is removed and re-downloaded, or reported as `CacheMiss` for cache-only callers.
 - Add `DownloadManager::install_from_dir` for air-gapped installs from a release directory, verified against the manifest and the embedded table.
+- Accept curated grammar submissions through a pull request: `submission-verification.yaml` fetches the pinned source, compiles only the declared C sources, checks the license, queries, ABI, lock hashes and a smoke parse, and reports the result before review. A submission adds one manifest entry and one smoke fixture; the release pipeline promotes it.
+- Record withdrawn grammars in `sources/removed_grammars.json`. The lock and catalog refuse a removal that is still in the manifest or reintroduced under another name, and the catalog lists every removal with its replacement.
+- Attest the parser-sources bundle and the release catalog with GitHub artifact provenance, and record the bundle digest in the catalog.
 
 ### Removed
 

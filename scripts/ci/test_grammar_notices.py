@@ -46,7 +46,9 @@ def _write_definitions(tmp_path: Path) -> dict:
         "alpha": {"repo": "https://github.com/a/alpha", "rev": "a" * 40},
         "beta": {},
     }
-    path = tmp_path / "language_definitions.json"
+    sources = tmp_path / "sources"
+    sources.mkdir()
+    path = sources / "language_definitions.json"
     path.write_text(json.dumps(definitions), encoding="utf-8")
     return definitions
 
@@ -54,7 +56,7 @@ def _write_definitions(tmp_path: Path) -> dict:
 @pytest.fixture
 def patched_root(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> Path:
     definitions = _write_definitions(tmp_path)
-    monkeypatch.setattr(notices, "_DEFINITIONS_PATH", tmp_path / "language_definitions.json")
+    monkeypatch.setattr(notices, "_DEFINITIONS_PATH", tmp_path / "sources" / "language_definitions.json")
     monkeypatch.setattr(notices, "_PROJECT_ROOT", tmp_path)
     assert definitions  # keep the fixture's side effect explicit
     return tmp_path
@@ -102,7 +104,7 @@ def test_build_aggregates_identical_license_texts_by_digest(
         return notices.LanguageResult(name=name, entry=entry, texts={digest: MIT_TEXT})
 
     monkeypatch.setattr(notices, "resolve_language", fake_resolve)
-    definitions = json.loads((patched_root / "language_definitions.json").read_text())
+    definitions = json.loads((patched_root / "sources" / "language_definitions.json").read_text())
     result = notices.build(definitions, overrides={}, only=None)
 
     assert len(result["licenses"]) == 1, "identical texts must collapse to one digest entry"
@@ -115,7 +117,7 @@ def test_build_reports_every_unresolved_language(patched_root: Path, monkeypatch
         return notices.LanguageResult(name=name, error="no license text")
 
     monkeypatch.setattr(notices, "resolve_language", failing_resolve)
-    definitions = json.loads((patched_root / "language_definitions.json").read_text())
+    definitions = json.loads((patched_root / "sources" / "language_definitions.json").read_text())
     with pytest.raises(notices.NoticesError) as error:
         notices.build(definitions, overrides={}, only=None)
     assert "alpha" in str(error.value)
@@ -127,7 +129,7 @@ def test_build_subset_refreshes_entries_inside_the_committed_record(
 ) -> None:
     old_digest, beta_digest, new_digest = _sha("old alpha"), _sha(APACHE_TEXT), _sha(MIT_TEXT)
     beta_entry = _entry("https://github.com/b/beta", "b" * 40, beta_digest, "Apache-2.0")
-    notices_path = patched_root / "grammar_notices.json"
+    notices_path = patched_root / "sources" / "grammar_notices.json"
     notices_path.write_text(
         json.dumps(
             {
@@ -139,7 +141,7 @@ def test_build_subset_refreshes_entries_inside_the_committed_record(
         ),
         encoding="utf-8",
     )
-    monkeypatch.setattr(notices, "_NOTICES_PATH", notices_path)
+    assert notices_path.is_file()
 
     def fake_resolve(name: str, _definition: dict, _override: dict | None) -> notices.LanguageResult:
         assert name == "alpha", "a subset update must resolve only the named languages"
@@ -155,26 +157,28 @@ def test_build_subset_refreshes_entries_inside_the_committed_record(
         "beta": beta_entry,
     }
     assert result["licenses"] == {beta_digest: APACHE_TEXT, new_digest: MIT_TEXT}
-    notices._validate(result, definitions, overrides={})
+    notices._validate(result, definitions, overrides={}, root=patched_root)
 
 
 def _complete_notices(patched_root: Path, definitions: dict) -> dict:
     digest = _sha(MIT_TEXT)
     return {
         "schema": notices.SCHEMA,
-        "definitions_sha256": _sha((patched_root / "language_definitions.json").read_bytes().decode("utf-8")),
+        "definitions_sha256": _sha(
+            (patched_root / "sources" / "language_definitions.json").read_bytes().decode("utf-8")
+        ),
         "languages": {name: _entry("https://github.com/a/alpha", "a" * 40, digest) for name in definitions},
         "licenses": {digest: MIT_TEXT},
     }
 
 
 def _reload_definitions(patched_root: Path) -> dict:
-    return json.loads((patched_root / "language_definitions.json").read_text())
+    return json.loads((patched_root / "sources" / "language_definitions.json").read_text())
 
 
 def test_validate_accepts_complete_coverage(patched_root: Path) -> None:
     definitions = _reload_definitions(patched_root)
-    notices._validate(_complete_notices(patched_root, definitions), definitions, {})
+    notices._validate(_complete_notices(patched_root, definitions), definitions, {}, root=patched_root)
 
 
 def test_validate_rejects_missing_language(patched_root: Path) -> None:
@@ -182,7 +186,7 @@ def test_validate_rejects_missing_language(patched_root: Path) -> None:
     data = _complete_notices(patched_root, definitions)
     del data["languages"]["beta"]
     with pytest.raises(notices.NoticesError, match="coverage mismatch"):
-        notices._validate(data, definitions, {})
+        notices._validate(data, definitions, {}, root=patched_root)
 
 
 def test_validate_rejects_stale_definitions(patched_root: Path) -> None:
@@ -190,7 +194,7 @@ def test_validate_rejects_stale_definitions(patched_root: Path) -> None:
     data = _complete_notices(patched_root, definitions)
     data["definitions_sha256"] = "0" * 64
     with pytest.raises(notices.NoticesError, match="stale"):
-        notices._validate(data, definitions, {})
+        notices._validate(data, definitions, {}, root=patched_root)
 
 
 def test_validate_rejects_tampered_license_text(patched_root: Path) -> None:
@@ -199,7 +203,7 @@ def test_validate_rejects_tampered_license_text(patched_root: Path) -> None:
     digest = next(iter(data["licenses"]))
     data["licenses"][digest] = "tampered"
     with pytest.raises(notices.NoticesError, match="does not match its digest"):
-        notices._validate(data, definitions, {})
+        notices._validate(data, definitions, {}, root=patched_root)
 
 
 def test_validate_rejects_orphaned_license_text(patched_root: Path) -> None:
@@ -207,7 +211,7 @@ def test_validate_rejects_orphaned_license_text(patched_root: Path) -> None:
     data = _complete_notices(patched_root, definitions)
     data["licenses"]["f" * 64] = "orphan"
     with pytest.raises(notices.NoticesError, match="orphaned"):
-        notices._validate(data, definitions, {})
+        notices._validate(data, definitions, {}, root=patched_root)
 
 
 def test_validate_rejects_override_that_is_not_the_retained_copy(
@@ -219,7 +223,7 @@ def test_validate_rejects_override_that_is_not_the_retained_copy(
     override_file.write_text("a different text", encoding="utf-8")
     overrides = {"alpha": {"file": str(override_file), "spdx": "MIT"}}
     with pytest.raises(notices.NoticesError, match="is not the retained copy"):
-        notices._validate(data, definitions, overrides)
+        notices._validate(data, definitions, overrides, root=patched_root)
 
 
 def test_render_markdown_lists_each_license_text_once(patched_root: Path) -> None:
@@ -230,3 +234,9 @@ def test_render_markdown_lists_each_license_text_once(patched_root: Path) -> Non
     assert markdown.count(MIT_TEXT.strip()) == 1, "the shared text must appear once, not per language"
     assert "`alpha`" in markdown
     assert "`beta`" in markdown
+
+
+def test_rejects_a_write_mode_with_an_alternate_root(tmp_path: Path) -> None:
+    with pytest.raises(SystemExit) as exit_info:
+        notices.main(["--check", "--update", "--root", str(tmp_path)])
+    assert exit_info.value.code == 2
