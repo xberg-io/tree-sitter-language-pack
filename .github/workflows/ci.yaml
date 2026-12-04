@@ -105,6 +105,7 @@ jobs:
           uv run --no-sync python -m pytest scripts/ci/test_clone_vendors_build_outputs.py
           uv run --no-sync python -m pytest scripts/ci/test_check_source_bundle.py
           uv run --no-sync python -m pytest scripts/ci/test_e2e_workflow_contract.py
+          uv run --no-sync python -m pytest scripts/ci/test_verify_submission.py
           uv run --no-sync python -m pytest scripts/ci/test_macos_deployment_target.py
           uv run --no-sync python -m pytest scripts/ci/test_ruby_abi_floor.py
           uv run --no-sync python -m pytest scripts/ci/test_tree_sitter_toolchain.py

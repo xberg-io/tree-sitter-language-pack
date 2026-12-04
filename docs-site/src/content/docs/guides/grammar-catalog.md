@@ -41,3 +41,12 @@ The split is visible in the real data:
 The language document carries `status` (`maintained`, `archived`, `pinned-only` or
 `replaced-by`) and `replaced_by` when it was replaced. Status is declared by the
 maintainers, never inferred from a score.
+
+`catalog.json` also carries a top-level `removed` array, present only when a grammar has
+been withdrawn from the curated set; each entry names the source, reason, date and any
+replacement.
+The release catalog adds an `attestation` object naming the parser-sources bundle it was
+built from and the bundle's SHA-256; GitHub stores the signed provenance for that subject,
+so a catalog entry can be tied to the bytes that were built. See
+[Grammar submissions](/contributing/grammar-submissions/) for the acceptance and removal
+process.

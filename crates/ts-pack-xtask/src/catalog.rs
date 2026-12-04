@@ -39,6 +39,33 @@ pub struct Catalog {
     pub pack: PackInfo,
     pub grammars: BTreeMap<String, GrammarEntry>,
     pub languages: BTreeMap<String, LanguageEntry>,
+    /// Grammars withdrawn from the curated set, with the source and replacement.
+    #[serde(default, skip_serializing_if = "Vec::is_empty")]
+    pub removed: Vec<RemovedRecord>,
+    /// Provenance of the release assets this catalog describes.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub attestation: Option<Attestation>,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize, JsonSchema)]
+pub struct RemovedRecord {
+    pub language: String,
+    pub repo: String,
+    pub rev: String,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub directory: Option<String>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub replaced_by: Option<String>,
+    pub reason: String,
+    pub since: String,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize, JsonSchema)]
+pub struct Attestation {
+    /// Release asset the attestation was produced for.
+    pub subject: String,
+    /// SHA-256 of that asset, as recorded in the attestation.
+    pub sha256: String,
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize, JsonSchema)]
@@ -334,7 +361,9 @@ fn grammar_entries(
     Ok(grammars)
 }
 
-pub fn build(root: &Path, manifest: &Manifest, lock: &Lock) -> Result<Catalog> {
+pub fn build(root: &Path, manifest: &Manifest, lock: &Lock, attestation: Option<Attestation>) -> Result<Catalog> {
+    let removed = crate::removed::load(root)?;
+    crate::removed::validate(manifest, &removed)?;
     let statuses = statuses(root, manifest)?;
     let coverage = tags_coverage(root)?;
     let mut languages = BTreeMap::new();
@@ -366,6 +395,46 @@ pub fn build(root: &Path, manifest: &Manifest, lock: &Lock) -> Result<Catalog> {
         },
         grammars,
         languages,
+        removed: removed
+            .into_iter()
+            .map(|(language, entry)| RemovedRecord {
+                language,
+                repo: entry.repo,
+                rev: entry.rev,
+                directory: entry
+                    .directory
+                    .as_deref()
+                    .map(|directory| crate::removed::normalize_directory(Some(directory)))
+                    .filter(|directory| !directory.is_empty()),
+                replaced_by: entry.replaced_by,
+                reason: entry.reason,
+                since: entry.since,
+            })
+            .collect(),
+        attestation,
+    })
+}
+
+/// Digest a release asset for the catalog's attestation record.
+pub fn attestation(subject: &Path) -> Result<Attestation> {
+    use sha2::{Digest, Sha256};
+
+    let data = fs::read(subject).with_context(|| format!("read {}", subject.display()))?;
+    let digest = Sha256::digest(&data);
+    let sha256 = digest
+        .iter()
+        .fold(String::with_capacity(digest.len() * 2), |mut text, byte| {
+            use std::fmt::Write as _;
+            let _ = write!(text, "{byte:02x}");
+            text
+        });
+    let name = subject
+        .file_name()
+        .and_then(|name| name.to_str())
+        .ok_or_else(|| anyhow::anyhow!("{} has no file name", subject.display()))?;
+    Ok(Attestation {
+        subject: name.to_string(),
+        sha256,
     })
 }
 

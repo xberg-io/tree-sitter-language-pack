@@ -3458,10 +3458,13 @@ dependencies = [
  "anyhow",
  "blake3",
  "clap",
+ "libloading 0.9.1",
  "schemars",
  "serde",
  "serde_json",
+ "sha2",
  "toml 1.2.3+spec-1.1.0",
+ "tree-sitter",
 ]
 
 [[package]]

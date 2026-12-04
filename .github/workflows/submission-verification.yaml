@@ -1,0 +1,111 @@
+name: Verify grammar submission
+
+# The one PR-triggered workflow (see ADR-0007 and the main-only policy test). It runs
+# only for the files a curated submission may touch, holds no secrets, has read-only
+# permissions, and validates the submission before a maintainer reviews it.
+#
+# `pull_request_target` is deliberate. Under `pull_request` the workflow file and the
+# verifier both come from the PR head, so an author could edit the verifier after a
+# maintainer applied the label and make it report success. `pull_request_target` takes
+# the workflow from the base branch; we then check out the head as data only and run
+# the trusted base copy of `scripts/ci/verify_submission.py` against it.
+#
+# Consequence: this workflow cannot run on the PR that adds it. It takes effect for
+# submissions opened after it lands on the base branch.
+
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened, labeled]
+    paths:
+      - "sources/language_definitions.json"
+      - "sources/removed_grammars.json"
+      - "sources/submissions/**"
+
+concurrency:
+  group: submission-verification-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+env:
+  CARGO_TERM_COLOR: always
+  CARGO_INCREMENTAL: 0
+  CARGO_PROFILE_DEV_DEBUG: 0
+  RUST_BACKTRACE: short
+  BUILD_PROFILE: ci
+
+jobs:
+  verify:
+    name: Verify the submitted grammar
+    # ~keep A maintainer applies the label: editing the manifest for a maintained
+    # ~keep grammar must not turn every release-prep PR into a rejected submission.
+    # ~keep Authors cannot label their own PR, so the gate is not author-controlled. ~keep
+    if: ${{ contains(github.event.pull_request.labels.*.name, 'grammar-submission') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout the trusted base
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Checkout the submission head
+        uses: actions/checkout@v7
+        with:
+          # ~keep Under `pull_request_target` the default repository is the base, so a
+          # ~keep fork's head commit must be fetched from the fork explicitly. ~keep
+          repository: ${{ github.event.pull_request.head.repo.full_name }}
+          ref: ${{ github.event.pull_request.head.sha }}
+          path: head
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Make the base commit reachable from the head checkout
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          set -euo pipefail
+          # ~keep Fetch from the trusted local checkout, not the fork: the base
+          # ~keep commit carries the full ancestry `git diff base...HEAD` needs. ~keep
+          git -C head fetch --no-tags "$GITHUB_WORKSPACE" "$BASE_SHA"
+
+      # ~keep rust is a mise lock gap (rustup script install); rust-toolchain.toml pins it.
+      - name: Setup Rust
+        uses: xberg-io/actions/setup-rust@v1
+        with:
+          components: ""
+          use-sccache: "false"
+          install-llvm-cov: "false"
+
+      - name: Setup Python environment
+        uses: xberg-io/actions/setup-python-env@v1
+        with:
+          python-version: "3.14"
+          install-command: "uv sync --no-install-project --no-install-workspace"
+
+      # The verifier (trusted base copy) fetches the pinned commit and resolves its
+      # license, then compiles only `src/parser.c` and a scanner with the system
+      # compiler; no repository script from the submission ever runs. The head
+      # checkout is passed as data.
+      - name: Verify the submission
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          # ~keep The license fetch needs an authenticated `gh api`. The verifier drops
+          # ~keep this token from the environment before it loads the submitted grammar. ~keep
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          uv run --no-sync python scripts/ci/verify_submission.py \
+            --base "$BASE_SHA" --head-root head --report submission-report.json
+
+      - name: Upload the verification report
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: submission-report
+          path: submission-report.json
+          if-no-files-found: ignore
+          retention-days: 14

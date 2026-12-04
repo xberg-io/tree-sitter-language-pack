@@ -30,6 +30,26 @@ pub struct ManifestEntry {
 
 pub type Manifest = BTreeMap<String, ManifestEntry>;
 
+/// Normalize a repository URL to the identity shared by its clone spellings.
+///
+/// The vendor allowlist accepts a `.git` suffix and both `https://` and `http://`; a
+/// removed grammar must not slip back in through a different spelling of the same
+/// repository. `git@host:owner/repo` is folded to the same `host/owner/repo` form.
+pub fn repo_identity(repo: &str) -> String {
+    let repo = repo.trim();
+    let scp = repo.strip_prefix("git@").and_then(|rest| {
+        let (host, path) = rest.split_once(':')?;
+        Some(format!("{host}/{path}"))
+    });
+    let repo = scp.as_deref().unwrap_or(repo);
+    let repo = repo
+        .strip_prefix("https://")
+        .or_else(|| repo.strip_prefix("http://"))
+        .unwrap_or(repo)
+        .trim_end_matches('/');
+    repo.strip_suffix(".git").unwrap_or(repo).to_string()
+}
+
 pub fn load(path: &Path) -> Result<Manifest> {
     let text = std::fs::read_to_string(path).with_context(|| format!("read {}", path.display()))?;
     serde_json::from_str(&text).with_context(|| format!("parse {}", path.display()))
@@ -47,12 +67,7 @@ impl ManifestEntry {
             .repo
             .as_deref()
             .with_context(|| "git-backed grammar has no `repo`")?;
-        Ok(repo
-            .strip_prefix("https://")
-            .or_else(|| repo.strip_prefix("http://"))
-            .unwrap_or(repo)
-            .trim_end_matches('/')
-            .to_string())
+        Ok(repo_identity(repo))
     }
 
     /// The catalog key for an `owner/repo` license-cache lookup.

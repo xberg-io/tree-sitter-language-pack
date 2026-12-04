@@ -202,7 +202,7 @@ def _save_cache(cache: dict[str, str]) -> None:
     _cache_path.write_text(json.dumps(cache, indent=2, sort_keys=True) + "\n")
 
 
-def _classify_license(spdx: str | None) -> str:
+def classify_license(spdx: str | None) -> str:
     """Return 'permissive', 'copyleft', or 'unknown'.
 
     Handles SPDX choice expressions ("MIT OR Apache-2.0", "MIT/Apache-2.0"):
@@ -244,7 +244,7 @@ def _check_grammars(
         #     repo-level license GitHub reports (e.g. ebnf: MIT subdir under a GPL repo).
         declared = info.get("license")
         if declared:
-            category = _classify_license(declared)
+            category = classify_license(declared)
             if category == "permissive":
                 permissive.append(lang)
             elif category == "copyleft":
@@ -277,7 +277,7 @@ def _check_grammars(
             if spdx:
                 cache[owner_repo] = spdx
 
-        category = _classify_license(spdx)
+        category = classify_license(spdx)
         if category == "permissive":
             permissive.append(lang)
         elif category == "copyleft":

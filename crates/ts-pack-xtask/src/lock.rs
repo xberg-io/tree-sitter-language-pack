@@ -169,7 +169,7 @@ fn grammar_id(entry: &ManifestEntry, patches: &[PatchLock]) -> Result<String> {
     Ok(id)
 }
 
-fn abi_from_parser(root: &Path) -> Option<u32> {
+pub(crate) fn abi_from_parser(root: &Path) -> Option<u32> {
     let text = fs::read_to_string(root.join("src/parser.c")).ok()?;
     text.lines().find_map(|line| {
         line.trim()
@@ -206,7 +206,12 @@ fn hash_language(root: &Path, language: &str, patches: &[PathBuf]) -> Result<Lan
         bail!("parsers/{language} is missing; run the vendor clone before generating the lock");
     }
 
-    if patches.is_empty() {
+    // ~keep The MSVC substitutions are applied by build.rs to the vendored tree in place,
+    // ~keep so hashing the tree directly makes the lock depend on whether a build ran
+    // ~keep before `lock`. Apply them to the copy instead, so a fresh CI clone and an
+    // ~keep already-built workspace produce the same hash.
+    let needs_msvc_patch = crate::patches::msvc_compat_patches(language).is_some();
+    if patches.is_empty() && !needs_msvc_patch {
         let abi = abi_from_parser(&source_root)
             .with_context(|| format!("parsers/{language}/src/parser.c has no LANGUAGE_VERSION"))?;
         return Ok(LanguageHashes {
@@ -222,11 +227,16 @@ fn hash_language(root: &Path, language: &str, patches: &[PathBuf]) -> Result<Lan
     let _ = fs::remove_dir_all(&temp);
     let result = (|| -> Result<LanguageHashes> {
         copy_directory(&source_root, &temp)?;
-        let patch_result = std::panic::catch_unwind(std::panic::AssertUnwindSafe(|| {
-            crate::patches::apply_language_patches(&temp, &project::patches_dir(root).join(language), language);
-        }));
-        if patch_result.is_err() {
-            bail!("applying patches for {language} failed");
+        if !patches.is_empty() {
+            let patch_result = std::panic::catch_unwind(std::panic::AssertUnwindSafe(|| {
+                crate::patches::apply_language_patches(&temp, &project::patches_dir(root).join(language), language);
+            }));
+            if patch_result.is_err() {
+                bail!("applying patches for {language} failed");
+            }
+        }
+        if needs_msvc_patch {
+            crate::patches::apply_msvc_compat_patch_for(&temp, language).map_err(|error| anyhow::anyhow!(error))?;
         }
         let abi =
             abi_from_parser(&temp).with_context(|| format!("patched {language} parser.c has no LANGUAGE_VERSION"))?;
@@ -242,6 +252,8 @@ fn hash_language(root: &Path, language: &str, patches: &[PathBuf]) -> Result<Lan
 
 /// Compute the lock from the manifest, vendored parsers and patches.
 pub fn generate(root: &Path, manifest: &Manifest) -> Result<Lock> {
+    let removed = crate::removed::load(root)?;
+    crate::removed::validate(manifest, &removed)?;
     let tree_sitter = tree_sitter_version(root)?;
     let licenses = license_cache(root)?;
     let mut grammars: BTreeMap<String, GrammarLock> = BTreeMap::new();

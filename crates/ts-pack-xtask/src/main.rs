@@ -21,8 +21,9 @@ mod hash;
 mod lock;
 mod manifest;
 mod project;
+mod removed;
 
-use std::path::PathBuf;
+use std::path::{Path, PathBuf};
 
 use anyhow::{Context, Result};
 use clap::{Parser, Subcommand};
@@ -47,6 +48,33 @@ enum Command {
         /// Rewrite the catalog instead of checking it.
         #[arg(long)]
         update: bool,
+        /// Release asset the catalog's provenance attestation covers (its digest is recorded).
+        #[arg(long)]
+        attestation_subject: Option<PathBuf>,
+    },
+    /// Print the lock algorithm's source/query hashes for a grammar tree.
+    Hash {
+        /// Root of the grammar checkout (the directory holding `src/` and `queries/`).
+        #[arg(long)]
+        directory: PathBuf,
+        /// Language id used for a query overlay lookup.
+        #[arg(long)]
+        language: String,
+        /// Optional overlay directory (submissions have none).
+        #[arg(long)]
+        overlays: Option<PathBuf>,
+    },
+    /// Load a compiled grammar and parse a fixture, for the submission verifier.
+    Smoke {
+        /// Shared library built from the submitted grammar.
+        #[arg(long)]
+        library: PathBuf,
+        /// Exported language function, e.g. tree_sitter_example.
+        #[arg(long)]
+        symbol: String,
+        /// Input file to parse.
+        #[arg(long)]
+        fixture: PathBuf,
     },
     /// Generate or verify the embedded parser-bundle hash table.
     BundleHashes {
@@ -82,11 +110,17 @@ fn main() -> Result<()> {
                 );
             }
         }
-        Command::Catalog { update } => {
+        Command::Catalog {
+            update,
+            attestation_subject,
+        } => {
             let root = project::find_project_root()?;
             let manifest = manifest::load(&root.join("sources/language_definitions.json"))?;
             let lock = lock::load(&root)?;
-            let generated = catalog::build(&root, &manifest, &lock)?;
+            let attestation = attestation_subject
+                .map(|path| catalog::attestation(&path))
+                .transpose()?;
+            let generated = catalog::build(&root, &manifest, &lock, attestation)?;
             let files = catalog::render(&generated)?;
             if update {
                 catalog::write(&root, &files)?;
@@ -106,6 +140,16 @@ fn main() -> Result<()> {
             }
         }
         Command::BundleHashes { manifest, update } => run_bundle_hashes(manifest, update)?,
+        Command::Hash {
+            directory,
+            language,
+            overlays,
+        } => run_hash(&directory, &language, overlays.as_deref())?,
+        Command::Smoke {
+            library,
+            symbol,
+            fixture,
+        } => run_smoke(&library, &symbol, &fixture)?,
     }
     Ok(())
 }
@@ -155,5 +199,64 @@ fn run_bundle_hashes(manifest: Option<PathBuf>, update: bool) -> Result<()> {
             table.platforms.len()
         ),
     }
+    Ok(())
+}
+
+#[allow(unsafe_code)]
+fn run_smoke(library: &Path, symbol: &str, fixture: &Path) -> Result<()> {
+    let source = std::fs::read(fixture).with_context(|| format!("read {}", fixture.display()))?;
+
+    // SAFETY: the verifier compiled this library from the submitted grammar in the same
+    // process tree; it is kept alive for the duration of the parse.
+    let library =
+        unsafe { libloading::Library::new(library) }.with_context(|| format!("load {}", library.display()))?;
+    let function: libloading::Symbol<unsafe extern "C" fn() -> *const tree_sitter::ffi::TSLanguage> =
+        unsafe { library.get(symbol.as_bytes()) }
+            .with_context(|| format!("resolve {symbol} in the submitted library"))?;
+    // SAFETY: the grammar exports `tree_sitter_<name>()` returning its language pointer.
+    let pointer = unsafe { function() };
+    if pointer.is_null() {
+        anyhow::bail!("{symbol} returned a null language pointer");
+    }
+    // SAFETY: a non-null pointer from the grammar's own constructor is a valid TSLanguage.
+    let language = unsafe { tree_sitter::Language::from_raw(pointer) };
+
+    let mut parser = tree_sitter::Parser::new();
+    parser
+        .set_language(&language)
+        .map_err(|error| anyhow::anyhow!("the linked runtime rejected the grammar: {error}"))?;
+    let tree = parser
+        .parse(&source, None)
+        .ok_or_else(|| anyhow::anyhow!("the grammar returned no tree"))?;
+    let root = tree.root_node();
+    anyhow::ensure!(
+        !root.has_error(),
+        "the grammar produced a tree with errors for {} (root kind {})",
+        fixture.display(),
+        root.kind()
+    );
+    println!(
+        "smoke ok: parsed {} byte(s) from {} with root kind '{}'",
+        source.len(),
+        fixture.display(),
+        root.kind()
+    );
+    Ok(())
+}
+
+fn run_hash(directory: &Path, language: &str, overlays: Option<&Path>) -> Result<()> {
+    let overlays = overlays.unwrap_or_else(|| Path::new("/nonexistent/query-overlays"));
+    let source_hash = crate::hash::hash_source_files(directory)?;
+    let queries_hash = crate::hash::hash_query_files(directory, overlays, language)?;
+    let abi = lock::abi_from_parser(directory)
+        .with_context(|| format!("{} has no LANGUAGE_VERSION in src/parser.c", directory.display()))?;
+    println!(
+        "{}",
+        serde_json::json!({
+            "source_hash": source_hash,
+            "queries_hash": queries_hash,
+            "abi": abi,
+        })
+    );
     Ok(())
 }
