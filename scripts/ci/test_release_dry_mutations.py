@@ -330,7 +330,7 @@ class SwiftReleaseWorkflowTests(unittest.TestCase):
         assert set(events) == {"workflow_dispatch"}
         assert events["workflow_dispatch"]["inputs"]["dry-run"]["default"] is False
         jobs = workflow["jobs"]
-        assert set(jobs) == {"clone-vendors-shard", "clone-vendors", "swift"}
+        assert set(jobs) == {"release-gate", "clone-vendors-shard", "clone-vendors", "swift"}
         swift = jobs["swift"]
         assert swift["uses"] == "xberg-io/actions/.github/workflows/reusable-swift-release-prepare.yml@v1"
         assert swift["needs"] == "clone-vendors"
@@ -346,6 +346,7 @@ class SwiftReleaseWorkflowTests(unittest.TestCase):
             "app-id": "${{ secrets.BOT_APP_ID }}",
             "app-private-key": "${{ secrets.BOT_APP_PRIVATE_KEY }}",
         }
+        assert jobs["clone-vendors-shard"]["needs"] == ["release-gate"]
         assert jobs["clone-vendors"]["needs"] == "clone-vendors-shard"
         upload = jobs["clone-vendors"]["steps"][-1]["with"]
         assert (upload["name"], upload["path"]) == ("language-parsers", "parsers")
