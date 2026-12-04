@@ -168,16 +168,13 @@ mod dynamic {
     use crate::error::Error;
 
     pub(crate) struct DynamicLoader {
-        pub(crate) libs_dir: PathBuf,
         pub(crate) dynamic_names: Vec<&'static str>,
     }
 
     impl DynamicLoader {
-        pub(crate) fn new(libs_dir: PathBuf, dynamic_names: Vec<&'static str>) -> Self {
-            Self {
-                libs_dir,
-                dynamic_names,
-            }
+        // ~keep The wasm stub never opens a shared library, so the resolved directory is unused.
+        pub(crate) fn new(_libs_dir: PathBuf, dynamic_names: Vec<&'static str>) -> Self {
+            Self { dynamic_names }
         }
 
         pub(crate) fn get_cached(&self, _name: &str) -> Result<Option<Language>, Error> {
@@ -506,7 +503,7 @@ impl LanguageRegistry {
         })
     }
 
-    #[cfg(feature = "dynamic-loading")]
+    #[cfg(all(feature = "dynamic-loading", any(feature = "download", test)))]
     fn try_add_library_dir(&self, dir: LibraryDir) -> Result<(), Error> {
         let mut dirs = self
             .extra_lib_dirs
