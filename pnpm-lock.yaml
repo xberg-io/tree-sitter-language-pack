@@ -232,9 +232,6 @@ importers:
       '@xberg-io/tree-sitter-language-pack-darwin-arm64':
         specifier: 1.29.0
         version: link:npm/darwin-arm64
-      '@xberg-io/tree-sitter-language-pack-darwin-x64':
-        specifier: 1.29.0
-        version: link:npm/darwin-x64
       '@xberg-io/tree-sitter-language-pack-linux-arm64-gnu':
         specifier: 1.29.0
         version: link:npm/linux-arm64-gnu
@@ -255,8 +252,6 @@ importers:
         version: link:npm/win32-x64-msvc
 
   crates/ts-pack-core-node/npm/darwin-arm64: {}
-
-  crates/ts-pack-core-node/npm/darwin-x64: {}
 
   crates/ts-pack-core-node/npm/linux-arm64-gnu: {}
 

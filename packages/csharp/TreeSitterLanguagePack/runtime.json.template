@@ -25,11 +25,6 @@
         "XbergIo.TreeSitterLanguagePack.runtime.osx-arm64": "{{VERSION}}"
       }
     },
-    "osx-x64": {
-      "XbergIo.TreeSitterLanguagePack": {
-        "XbergIo.TreeSitterLanguagePack.runtime.osx-x64": "{{VERSION}}"
-      }
-    },
     "win-arm64": {
       "XbergIo.TreeSitterLanguagePack": {
         "XbergIo.TreeSitterLanguagePack.runtime.win-arm64": "{{VERSION}}"

@@ -8,15 +8,10 @@ class TsPack < Formula
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
-    on_arm do
-      url "https://github.com/xberg-io/tree-sitter-language-pack/releases/download/v#{version}/ts-pack-aarch64-apple-darwin.tar.gz"
-      sha256 "${cli_macos_arm_sha}"
-    end
+    depends_on arch: :arm64
 
-    on_intel do
-      url "https://github.com/xberg-io/tree-sitter-language-pack/releases/download/v#{version}/ts-pack-x86_64-apple-darwin.tar.gz"
-      sha256 "${cli_macos_intel_sha}"
-    end
+    url "https://github.com/xberg-io/tree-sitter-language-pack/releases/download/v#{version}/ts-pack-aarch64-apple-darwin.tar.gz"
+    sha256 "${cli_macos_arm_sha}"
   end
 
   on_linux do

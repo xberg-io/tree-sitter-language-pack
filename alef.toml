@@ -52,6 +52,9 @@ user_owned = [
   "test_apps/zig/build.zig.zon",
 ]
 
+[workspace.targets]
+mac_intel = false
+
 [workspace.docs]
 reference_output = "docs-site/src/content/docs/reference"
 

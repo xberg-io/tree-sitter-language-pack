@@ -28,8 +28,9 @@ function targetTriple() {
   }
   if (type === "Darwin") {
     if (arch === "arm64") return "aarch64-apple-darwin";
-    if (arch === "x64") return "x86_64-apple-darwin";
-    throw new Error(`unsupported macOS arch: ${arch}`);
+    throw new Error(
+      `unsupported macOS arch: ${arch}; Intel macOS (x86_64) is not supported, xberg-io ships Apple Silicon (arm64) builds only`,
+    );
   }
   throw new Error(`unsupported platform: ${type} ${arch}`);
 }
@@ -42,7 +43,6 @@ const SCOPE_PACKAGE = "@xberg-io/ts-pack-cli";
 // ~keep Linux binaries are glibc builds only; a musl host has no matching platform package.
 const BUNDLED_PLATFORMS = {
   "darwin-arm64": "darwin-arm64",
-  "darwin-x64": "darwin-x64",
   "win32-x64": "win32-x64",
   "win32-arm64": "win32-arm64",
   "linux-x64": "linux-x64-gnu",

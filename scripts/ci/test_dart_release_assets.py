@@ -18,7 +18,6 @@ VERSION = "1.17.0"
 PLATFORMS = {
     "linux-x64": ("linux-x86_64", "libtree_sitter_language_pack_dart.so"),
     "macos-arm64": ("macos-aarch64", "libtree_sitter_language_pack_dart.dylib"),
-    "macos-x64": ("macos-x86_64", "libtree_sitter_language_pack_dart.dylib"),
     "windows-x64": ("windows-x86_64", "tree_sitter_language_pack_dart.dll"),
 }
 

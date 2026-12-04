@@ -12,7 +12,6 @@ CHECKSUM_FILE="packages/elixir/checksum-Elixir.TreeSitterLanguagePack.Native.exs
 # gets no checksum entry, and RustlerPrecompiled then refuses to install it. ~keep
 TARGETS=(
   "aarch64-apple-darwin"
-  "x86_64-apple-darwin"
   "aarch64-unknown-linux-gnu"
   "x86_64-unknown-linux-gnu"
 )

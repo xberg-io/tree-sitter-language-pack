@@ -19,6 +19,15 @@ def _tarball(binary: bytes) -> bytes:
     return buffer.getvalue()
 
 
+def test_target_triple_maps_apple_silicon_and_rejects_intel_macos(monkeypatch: pytest.MonkeyPatch) -> None:
+    monkeypatch.setattr(downloader.platform, "system", lambda: "Darwin")
+    monkeypatch.setattr(downloader.platform, "machine", lambda: "arm64")
+    assert downloader._target_triple() == "aarch64-apple-darwin"
+    monkeypatch.setattr(downloader.platform, "machine", lambda: "x86_64")
+    with pytest.raises(RuntimeError, match="Intel macOS"):
+        downloader._target_triple()
+
+
 def test_archive_name_matches_release_asset_naming() -> None:
     assert downloader._archive_name("aarch64-apple-darwin") == "ts-pack-aarch64-apple-darwin.tar.gz"
     assert downloader._archive_name("x86_64-pc-windows-msvc") == "ts-pack-x86_64-pc-windows-msvc.zip"
