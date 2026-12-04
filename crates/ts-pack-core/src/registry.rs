@@ -192,7 +192,12 @@ mod dynamic {
             false
         }
 
-        pub(crate) fn load_from_dir(&self, name: &str, _dir: &std::path::Path) -> Result<Language, Error> {
+        pub(crate) fn load_from_dir(
+            &self,
+            name: &str,
+            _dir: &std::path::Path,
+            _requires_sidecar: bool,
+        ) -> Result<Language, Error> {
             Err(Error::DynamicLoad(format!(
                 "Dynamic loading is unsupported on wasm32 (requested '{name}')"
             )))
@@ -281,12 +286,32 @@ mod dynamic {
 
         /// Load a language from a specific directory (e.g. download cache).
         /// The loaded library is stored in the shared cache.
-        pub(crate) fn load_from_dir(&self, name: &str, dir: &std::path::Path) -> Result<Language, Error> {
+        ///
+        /// A directory registered as verified requires the integrity sidecar
+        /// extraction writes next to each library, and hashes the file before the
+        /// `dlopen`. A library that fails is removed and reported as
+        /// [`Error::UntrustedLibrary`], so acquisition re-downloads it instead of
+        /// loading unverified bytes.
+        pub(crate) fn load_from_dir(
+            &self,
+            name: &str,
+            dir: &std::path::Path,
+            requires_sidecar: bool,
+        ) -> Result<Language, Error> {
             let lib_path = super::lib_path_in(dir, name);
             if !lib_path.exists() {
                 return Err(Error::LanguageNotFound(format!(
                     "Dynamic library for '{}' not found at {}",
                     name,
+                    lib_path.display()
+                )));
+            }
+            if requires_sidecar {
+                #[cfg(feature = "download")]
+                crate::download::verify_cached_library(&lib_path)?;
+                #[cfg(not(feature = "download"))]
+                return Err(Error::DynamicLoad(format!(
+                    "Parser library {} must be integrity-checked, which requires the `download` feature",
                     lib_path.display()
                 )));
             }
@@ -396,6 +421,20 @@ mod dynamic {
     }
 }
 
+/// One additional directory searched for dynamically loaded parser libraries.
+#[cfg(feature = "dynamic-loading")]
+#[derive(Debug, Clone)]
+pub(crate) struct LibraryDir {
+    /// Directory holding the parser libraries.
+    pub(crate) path: PathBuf,
+    /// Whether a library must carry the integrity sidecar extraction writes.
+    ///
+    /// The download cache sets this; a directory a caller registered through the
+    /// public [`LanguageRegistry::add_extra_libs_dir`] keeps the historical
+    /// unverified behaviour, because hand-built libraries have no sidecar.
+    pub(crate) requires_sidecar: bool,
+}
+
 /// Thread-safe registry of tree-sitter language parsers.
 ///
 /// Manages both statically compiled and dynamically loaded language grammars.
@@ -424,7 +463,7 @@ pub struct LanguageRegistry {
     /// Wrapped in Arc<RwLock<...>> so the outer struct is Send+Sync without
     /// requiring &mut self for mutation — interior mutability via the inner lock.
     #[cfg(feature = "dynamic-loading")]
-    extra_lib_dirs: Arc<std::sync::RwLock<Arc<Vec<PathBuf>>>>,
+    extra_lib_dirs: Arc<std::sync::RwLock<Arc<Vec<LibraryDir>>>>,
 }
 
 impl LanguageRegistry {
@@ -485,6 +524,10 @@ impl LanguageRegistry {
 
     /// Add an additional directory to search for dynamic libraries, reporting failure.
     ///
+    /// Registered directories keep the historical unverified behaviour: hand-built
+    /// libraries have no integrity sidecar. The download cache registers itself
+    /// through [`Self::try_add_verified_libs_dir`] instead.
+    ///
     /// # Errors
     ///
     /// Returns [`Error::LockPoisoned`] if the write lock is poisoned. Unlike the
@@ -494,11 +537,33 @@ impl LanguageRegistry {
     /// never was. ~keep
     #[cfg(feature = "dynamic-loading")]
     pub(crate) fn try_add_extra_libs_dir(&self, dir: PathBuf) -> Result<(), Error> {
+        self.try_add_library_dir(LibraryDir {
+            path: dir,
+            requires_sidecar: false,
+        })
+    }
+
+    /// Register the download cache: every library it serves must carry the
+    /// integrity sidecar written at unpack time, and is hashed before `dlopen`.
+    ///
+    /// Kept separate from the public [`Self::add_extra_libs_dir`] so a caller that
+    /// points the registry at its own directory of compiled grammars is not
+    /// suddenly refused for lacking sidecars it was never given.
+    #[cfg(all(feature = "dynamic-loading", feature = "download"))]
+    pub(crate) fn try_add_verified_libs_dir(&self, dir: PathBuf) -> Result<(), Error> {
+        self.try_add_library_dir(LibraryDir {
+            path: dir,
+            requires_sidecar: true,
+        })
+    }
+
+    #[cfg(feature = "dynamic-loading")]
+    fn try_add_library_dir(&self, dir: LibraryDir) -> Result<(), Error> {
         let mut dirs = self
             .extra_lib_dirs
             .write()
             .map_err(|e| Error::LockPoisoned(e.to_string()))?;
-        if !dirs.contains(&dir) {
+        if !dirs.iter().any(|existing| existing.path == dir.path) {
             let mut new_dirs = (**dirs).clone();
             new_dirs.push(dir);
             *dirs = Arc::new(new_dirs);
@@ -516,7 +581,7 @@ impl LanguageRegistry {
     /// absent solely because some earlier, unrelated directory registration
     /// panicked. ~keep
     #[cfg(feature = "dynamic-loading")]
-    fn extra_lib_dirs_snapshot(&self) -> Arc<Vec<PathBuf>> {
+    fn extra_lib_dirs_snapshot(&self) -> Arc<Vec<LibraryDir>> {
         let dirs = self.extra_lib_dirs.read().unwrap_or_else(|poisoned| {
             tracing::warn!("recovered a poisoned extra_lib_dirs lock (append-only data, safe to reuse)");
             poisoned.into_inner()
@@ -572,20 +637,23 @@ impl LanguageRegistry {
                 }
             }
 
-            let extra_dirs: Arc<Vec<PathBuf>> = self.extra_lib_dirs_snapshot();
+            let extra_dirs: Arc<Vec<LibraryDir>> = self.extra_lib_dirs_snapshot();
             // ~keep A real load failure (truncated, wrong-architecture, or ABI-mismatched library)
             // ~keep must not be flattened into `LanguageNotFound`: that reports "your cached parser
             // ~keep is corrupt" as "no such language" and sends callers after the wrong bug.
             let mut load_failure: Option<Error> = None;
             for extra_dir in extra_dirs.iter() {
-                match self.dynamic_loader.load_from_dir(name, extra_dir) {
+                match self
+                    .dynamic_loader
+                    .load_from_dir(name, &extra_dir.path, extra_dir.requires_sidecar)
+                {
                     Ok(language) => return Ok(language),
                     // ~keep Simply absent from this directory: keep searching the remaining ones.
                     Err(Error::LanguageNotFound(_)) => {}
                     Err(error) => {
                         tracing::warn!(
                             language = name,
-                            dir = %extra_dir.display(),
+                            dir = %extra_dir.path.display(),
                             error = %error,
                             "parser library found but could not be loaded"
                         );
@@ -619,18 +687,26 @@ impl LanguageRegistry {
                 seen.insert(Cow::Owned(name));
             }
 
-            let extra_dirs: Arc<Vec<PathBuf>> = self.extra_lib_dirs_snapshot();
+            let extra_dirs: Arc<Vec<LibraryDir>> = self.extra_lib_dirs_snapshot();
             for extra_dir in extra_dirs.iter() {
-                let Ok(entries) = std::fs::read_dir(extra_dir) else {
+                let Ok(entries) = std::fs::read_dir(&extra_dir.path) else {
                     continue;
                 };
                 for entry in entries.flatten() {
                     // ~keep Must map the C symbol back to the language id, otherwise the
                     // ~keep list reports `c_sharp`/`TSQL`/`apache_avro` instead of the
                     // ~keep documented names and inflates `language_count()`.
-                    if let Some(lang) = lang_name_from_lib_filename(&entry.file_name().to_string_lossy()) {
-                        seen.insert(Cow::Owned(lang));
+                    let name = entry.file_name().to_string_lossy().into_owned();
+                    let Some(lang) = lang_name_from_lib_filename(&name) else {
+                        continue;
+                    };
+                    // ~keep A verified cache reports a library only once its integrity sidecar
+                    // ~keep exists, the same condition `get_language` requires to load it.
+                    #[cfg(feature = "download")]
+                    if extra_dir.requires_sidecar && !crate::download::sidecar_path(&entry.path()).exists() {
+                        continue;
                     }
+                    seen.insert(Cow::Owned(lang));
                 }
             }
         }
@@ -729,9 +805,20 @@ impl LanguageRegistry {
                 return true;
             }
 
-            let extra_dirs: Arc<Vec<PathBuf>> = self.extra_lib_dirs_snapshot();
+            let extra_dirs: Arc<Vec<LibraryDir>> = self.extra_lib_dirs_snapshot();
             for extra_dir in extra_dirs.iter() {
-                if lib_path_in(extra_dir, name).exists() {
+                let path = lib_path_in(&extra_dir.path, name);
+                #[cfg(feature = "download")]
+                if extra_dir.requires_sidecar {
+                    // ~keep A cached library is loadable only with the sidecar extraction wrote;
+                    // ~keep otherwise `get_language` would evict and re-download, so reporting it
+                    // ~keep as present would be a lie the next call contradicts.
+                    if path.exists() && crate::download::sidecar_path(&path).exists() {
+                        return true;
+                    }
+                    continue;
+                }
+                if path.exists() {
                     return true;
                 }
             }

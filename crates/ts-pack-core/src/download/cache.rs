@@ -4,8 +4,9 @@ use std::path::{Path, PathBuf};
 use std::sync::atomic::{AtomicU64, Ordering};
 
 use fd_lock::RwLock as FdRwLock;
+use sha2::{Digest, Sha256};
 
-use super::{CACHE_DIR_ENV, LOCK_FILE_NAME};
+use super::{CACHE_DIR_ENV, LOCK_FILE_NAME, SHA256_HEX_LEN};
 use crate::error::Error;
 
 /// Monotonically increasing counter that makes sibling-tmp paths unique within
@@ -329,22 +330,49 @@ pub(super) fn atomic_write(dest: &Path, data: &[u8]) -> Result<(), Error> {
     Ok(())
 }
 
-/// Stream from `src` into a sibling tmp file and rename atomically to `dest`.
-/// Avoids the double allocation of `read_to_end + atomic_write` for tar entries.
+/// Suffix of the integrity sidecar written next to an unpacked parser library.
+const LIBRARY_SIDECAR_SUFFIX: &str = ".sha256";
+
+/// Path of the integrity sidecar for a cached parser library, e.g.
+/// `libtree_sitter_python.dylib.sha256`.
 ///
-/// If the buffered flush fails, the tmp file is removed and no rename occurs;
-/// the destination is unchanged. The explicit `flush()` before `into_inner()`
-/// surfaces flush errors at a clear call site before the sync.
-pub(super) fn atomic_copy_from_reader<R: Read>(dest: &Path, src: &mut R) -> Result<(), Error> {
+/// The sidecar is not a parser filename: `lang_name_from_lib_filename` rejects it
+/// because its `.sha256` suffix is not a library extension, so it never shows up
+/// as a cached language.
+pub(crate) fn sidecar_path(library: &Path) -> PathBuf {
+    let mut name = library.as_os_str().to_os_string();
+    name.push(LIBRARY_SIDECAR_SUFFIX);
+    PathBuf::from(name)
+}
+
+/// Stream `src` into a sibling tmp file and rename it atomically to `dest`, while
+/// recording the SHA-256 of the copied bytes in a sidecar published before the
+/// library itself.
+///
+/// If the buffered flush fails, the tmp file is removed and no rename occurs; the
+/// destination is unchanged. The explicit `flush()` before `into_inner()` surfaces
+/// flush errors at a clear call site before the sync.
+///
+/// Writing the sidecar first means a library that becomes visible always has the
+/// digest it was unpacked with. The reverse order leaves a window where a reader
+/// sees the library but no sidecar, which verification treats as untrusted.
+///
+/// Returns the hex digest of the copied bytes.
+pub(super) fn atomic_copy_from_reader_with_digest<R: Read>(dest: &Path, src: &mut R) -> Result<String, Error> {
     if let Some(parent) = dest.parent() {
         fs::create_dir_all(parent)
             .map_err(|e| Error::Download(format!("Failed to create directory {}: {e}", parent.display())))?;
     }
     let tmp = sibling_tmp_path(dest)?;
+    let mut hasher = Sha256::new();
     let copy_result = (|| -> io::Result<()> {
         let f = File::create(&tmp)?;
         let mut writer = BufWriter::new(f);
-        io::copy(src, &mut writer)?;
+        let mut reader = DigestReader {
+            inner: src,
+            hasher: &mut hasher,
+        };
+        io::copy(&mut reader, &mut writer)?;
         writer.flush()?;
         let f = writer.into_inner().map_err(|e| e.into_error())?;
         f.sync_all()?;
@@ -354,11 +382,136 @@ pub(super) fn atomic_copy_from_reader<R: Read>(dest: &Path, src: &mut R) -> Resu
         let _ = fs::remove_file(&tmp);
         return Err(e.into());
     }
+
+    let digest = hex_digest(&hasher.finalize());
+    let sidecar = sidecar_path(dest);
+    if let Err(error) = atomic_write(&sidecar, format!("{digest}\n").as_bytes()) {
+        let _ = fs::remove_file(&tmp);
+        return Err(error);
+    }
     if let Err(e) = fs::rename(&tmp, dest) {
         let _ = fs::remove_file(&tmp);
+        let _ = fs::remove_file(&sidecar);
         return Err(e.into());
     }
+    Ok(digest)
+}
+
+/// Hash the bytes a reader produces, for a digest of exactly what was written.
+struct DigestReader<'a, R> {
+    inner: &'a mut R,
+    hasher: &'a mut Sha256,
+}
+
+impl<R: Read> Read for DigestReader<'_, R> {
+    fn read(&mut self, buffer: &mut [u8]) -> io::Result<usize> {
+        let read = self.inner.read(buffer)?;
+        self.hasher.update(&buffer[..read]);
+        Ok(read)
+    }
+}
+
+/// Lowercase hex SHA-256 of `data`.
+pub(crate) fn sha256_hex(data: &[u8]) -> String {
+    let mut hasher = Sha256::new();
+    hasher.update(data);
+    hex_digest(&hasher.finalize())
+}
+
+/// Lowercase hex SHA-256 of a file, streamed so a parser library is never held in
+/// memory just to verify it.
+pub(crate) fn sha256_file(path: &Path) -> Result<String, Error> {
+    let mut file = File::open(path)
+        .map_err(|e| Error::Download(format!("Failed to open {} to verify it: {e}", path.display())))?;
+    let mut hasher = Sha256::new();
+    let mut buffer = [0_u8; 64 * 1024];
+    loop {
+        let read = file
+            .read(&mut buffer)
+            .map_err(|e| Error::Download(format!("Failed to read {} to verify it: {e}", path.display())))?;
+        if read == 0 {
+            break;
+        }
+        hasher.update(&buffer[..read]);
+    }
+    Ok(hex_digest(&hasher.finalize()))
+}
+
+fn hex_digest(bytes: &[u8]) -> String {
+    bytes
+        .iter()
+        .fold(String::with_capacity(bytes.len() * 2), |mut hex, byte| {
+            use std::fmt::Write as _;
+            let _ = write!(hex, "{byte:02x}");
+            hex
+        })
+}
+
+/// Verify a cached parser library against the digest recorded when it was unpacked.
+///
+/// Both files were written by extraction under the cache's owner-only permission
+/// check. A missing or malformed sidecar, a non-regular library file, or a digest
+/// mismatch means the file on disk is not the one this crate installed: the
+/// library and its sidecar are removed so the next acquisition re-downloads, and
+/// the error names the file so the cause is visible instead of a bare
+/// "language not found".
+pub(crate) fn verify_cached_library(library: &Path) -> Result<(), Error> {
+    let sidecar = sidecar_path(library);
+
+    let metadata = fs::symlink_metadata(library)
+        .map_err(|e| Error::Download(format!("Failed to stat cached library {}: {e}", library.display())))?;
+    if !metadata.file_type().is_file() {
+        return Err(evict_library(library, &sidecar, "it is not a regular file".to_string()));
+    }
+
+    let expected = match fs::read_to_string(&sidecar) {
+        Ok(text) => text.trim().to_string(),
+        Err(error) if error.kind() == io::ErrorKind::NotFound => {
+            return Err(evict_library(
+                library,
+                &sidecar,
+                format!("no integrity sidecar was recorded at {}", sidecar.display()),
+            ));
+        }
+        Err(error) => {
+            return Err(Error::Download(format!(
+                "Failed to read integrity sidecar {}: {error}",
+                sidecar.display()
+            )));
+        }
+    };
+    if expected.len() != SHA256_HEX_LEN || !expected.bytes().all(|byte| byte.is_ascii_hexdigit()) {
+        return Err(evict_library(
+            library,
+            &sidecar,
+            format!("the integrity sidecar does not hold a {SHA256_HEX_LEN}-character hex digest"),
+        ));
+    }
+
+    let actual = sha256_file(library)?;
+    if !actual.eq_ignore_ascii_case(&expected) {
+        return Err(evict_library(
+            library,
+            &sidecar,
+            format!("its SHA-256 is {actual}, but it was installed with {expected}"),
+        ));
+    }
     Ok(())
+}
+
+/// Remove a library that failed verification and report why, naming the file.
+fn evict_library(library: &Path, sidecar: &Path, reason: String) -> Error {
+    tracing::warn!(
+        library = %library.display(),
+        %reason,
+        "removing a cached parser library that failed verification; the next acquisition re-downloads it"
+    );
+    let _ = fs::remove_file(library);
+    let _ = fs::remove_file(sidecar);
+    Error::UntrustedLibrary {
+        file: library.display().to_string(),
+        reason,
+    }
 }
 
 /// Cross-process exclusive lock guarding mutations to a download cache directory.

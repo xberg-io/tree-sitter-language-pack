@@ -3389,6 +3389,26 @@ jobs:
           use-sccache: "false"
           install-llvm-cov: "false"
 
+      # Trust for a downloaded bundle cannot rest on a manifest served by the same
+      # host that serves the bundle. The hashes compiled into the crate travel
+      # through crates.io, so they must be generated from the assets this release
+      # actually published — after the release is final, which is why the table is
+      # written here rather than committed during release prep. ~keep
+      - name: Embed the released bundle hashes
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ needs.prepare.outputs.tag }}
+        run: |
+          set -euo pipefail
+          mkdir -p dist/bundle-hashes
+          gh release download "$TAG" -R "$GITHUB_REPOSITORY" -p parsers.json -D dist/bundle-hashes
+          cargo run --locked -p ts-pack-xtask -- bundle-hashes \
+            --manifest dist/bundle-hashes/parsers.json --update
+          # Re-derive and compare byte for byte: a table that does not match the
+          # manifest is the stale state this step exists to prevent.
+          cargo run --locked -p ts-pack-xtask -- bundle-hashes \
+            --manifest dist/bundle-hashes/parsers.json
+
       - name: Publish crates
         uses: xberg-io/actions/publish-crates@v1
         with:
@@ -4639,6 +4659,135 @@ jobs:
             echo
             echo "Fix locally with \`mise run test-apps:fix-zig-hashes\` and commit the result."
             echo "See the step logs above for which asset or push failed."
+          } >> "$GITHUB_STEP_SUMMARY"
+
+  refresh-bundle-hashes:
+    name: Refresh the embedded bundle-hash table from the published release
+    needs: [prepare, finalize-github-release]
+    if: >-
+      ${{ !inputs.plugins-only && (always() && needs.prepare.outputs.dry_run != 'true' && needs.finalize-github-release.outputs.promoted == 'true') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    # The release has already shipped by the time this runs, and nothing downstream
+    # consumes the table on `main`, so a failure here must not turn a successful
+    # release red. The cost of that is an easy-to-miss failure, so the job records
+    # its outcome in the run summary and `ci.yaml` re-validates the table on main. ~keep
+    continue-on-error: true
+    steps:
+      - uses: actions/create-github-app-token@v3
+        id: app-token
+        with:
+          app-id: ${{ secrets.BOT_APP_ID }}
+          private-key: ${{ secrets.BOT_APP_PRIVATE_KEY }}
+          owner: xberg-io
+          repositories: tree-sitter-language-pack
+          permission-contents: write
+
+      # `main`, not `checkout_ref`: a real release checks out the tag, and a commit
+      # made on that detached head could only reach `main` by moving the tag. The
+      # refreshed table belongs on `main`, which is what the next release builds
+      # from and what `cargo build` from a checkout embeds. ~keep
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+          fetch-depth: 0
+          token: ${{ steps.app-token.outputs.token }}
+          persist-credentials: true
+
+      # ~keep rust is a mise lock gap (rustup script install); rust-toolchain.toml pins it.
+      - name: Setup Rust
+        uses: xberg-io/actions/setup-rust@v1
+        with:
+          components: ""
+          use-sccache: "false"
+          install-llvm-cov: "false"
+
+      # `main` can advance past the tag while a publish runs. A newer version on
+      # main means the table for this release would be immediately stale again, so
+      # skip rather than commit a table the next release overwrites. ~keep
+      - name: Check main still names this release
+        id: scope
+        env:
+          VERSION: ${{ needs.prepare.outputs.version }}
+        run: |
+          set -euo pipefail
+          current=$(python3 -c "import tomllib; print(tomllib.load(open('Cargo.toml','rb'))['workspace']['package']['version'])")
+          if [[ "$current" == "$VERSION" ]]; then
+            echo "applies=true" >> "$GITHUB_OUTPUT"
+            echo "main is at ${VERSION}; refreshing the embedded bundle-hash table."
+          else
+            echo "applies=false" >> "$GITHUB_OUTPUT"
+            {
+              echo "### Embedded bundle hashes — skipped"
+              echo
+              echo "\`main\` is at \`${current}\`, not the released \`${VERSION}\`, so there is"
+              echo "nothing to refresh for this release. The next release regenerates the table."
+            } >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Generate the table from the published manifest
+        if: steps.scope.outputs.applies == 'true'
+        env:
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
+          TAG: ${{ needs.prepare.outputs.tag }}
+          VERSION: ${{ needs.prepare.outputs.version }}
+        run: |
+          set -euo pipefail
+          mkdir -p dist/bundle-hashes
+          gh release download "$TAG" -R "$GITHUB_REPOSITORY" -p parsers.json -D dist/bundle-hashes
+          cargo run --locked -p ts-pack-xtask -- bundle-hashes \
+            --manifest dist/bundle-hashes/parsers.json --update
+          # Fail when the table on main does not describe the version main declares:
+          # that is exactly the stale state this job exists to clear.
+          cargo run --locked -p ts-pack-xtask -- bundle-hashes \
+            --manifest dist/bundle-hashes/parsers.json
+
+      - name: Commit and push the refreshed table
+        if: steps.scope.outputs.applies == 'true'
+        env:
+          VERSION: ${{ needs.prepare.outputs.version }}
+        run: |
+          set -euo pipefail
+          git config user.name "xberg-dev-publisher[bot]"
+          git config user.email "291994444+xberg-dev-publisher[bot]@users.noreply.github.com"
+          if git diff --quiet -- crates/ts-pack-core/bundle-hashes.json; then
+            echo "Table already matches the published manifest; nothing to commit."
+            echo "### Embedded bundle hashes — already current for v${VERSION}" >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          git --no-pager diff -- crates/ts-pack-core/bundle-hashes.json
+          git add crates/ts-pack-core/bundle-hashes.json
+          git commit --no-verify -m "chore(release): embed parser-bundle hashes for v${VERSION}"
+          git push origin HEAD:refs/heads/main
+          {
+            echo "### Embedded bundle hashes — refreshed"
+            echo
+            echo "\`crates/ts-pack-core/bundle-hashes.json\` now describes the \`v${VERSION}\` bundles."
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      # `continue-on-error` keeps this from failing the release, which is also how a
+      # silent failure would go unnoticed. Say so instead of ending green and quiet. ~keep
+      - name: Report that the refresh did not happen
+        if: failure()
+        env:
+          VERSION: ${{ needs.prepare.outputs.version }}
+        run: |
+          {
+            echo "### Embedded bundle hashes — NOT refreshed"
+            echo
+            echo "This job failed. \`continue-on-error\` kept that from failing the release, so the"
+            echo "published packages are unaffected — but \`crates/ts-pack-core/bundle-hashes.json\`"
+            echo "on \`main\` does not describe the \`v${VERSION}\` bundles, and a build from a"
+            echo "checkout of \`main\` reports embedded verification as unavailable."
+            echo
+            echo "Fix locally with:"
+            echo
+            echo "\`\`\`bash"
+            echo "gh release download v${VERSION} -p parsers.json -D /tmp/bh"
+            echo "cargo run -p ts-pack-xtask -- bundle-hashes --manifest /tmp/bh/parsers.json --update"
+            echo "\`\`\`"
+            echo
+            echo "Then commit \`crates/ts-pack-core/bundle-hashes.json\`."
           } >> "$GITHUB_STEP_SUMMARY"
 
   build-kotlin-android-natives:

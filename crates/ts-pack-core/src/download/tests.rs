@@ -245,6 +245,11 @@ fn should_report_cached_when_is_cached_is_given_an_alias_for_a_cached_language()
     let canonical_path = manager.lib_path("bash");
     fs::create_dir_all(canonical_path.parent().unwrap()).expect("cache dir should be created");
     fs::write(&canonical_path, b"stub-library-bytes").expect("stub library should be written");
+    fs::write(
+        sidecar_path(&canonical_path),
+        format!("{}\n", sha256_hex(b"stub-library-bytes")),
+    )
+    .expect("integrity sidecar should be written");
 
     assert!(
         manager.is_cached("shell"),
@@ -502,7 +507,7 @@ fn verified_bundle_cache_returns_matching_archive_bytes() {
     let temp_dir = temp_cache_dir();
     let manager = manager_for_temp_dir(&temp_dir);
     let data = b"verified archive bytes";
-    let sha256 = DownloadManager::sha256_hex(data);
+    let sha256 = sha256_hex(data);
     let cache_path = manager
         .bundle_cache_path("macos-arm64", &sha256)
         .expect("bundle cache path should resolve");
@@ -966,3 +971,4 @@ fn concurrent_threads_share_cache() {
 }
 
 mod acquisition;
+mod bundle_integrity;

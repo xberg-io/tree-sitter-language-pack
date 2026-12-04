@@ -95,7 +95,7 @@ pub use registry::LanguageRegistry;
 pub use tree_sitter::Language;
 
 #[cfg(feature = "download")]
-pub use download::DownloadManager;
+pub use download::{BundleTrust, DownloadManager};
 
 use std::sync::LazyLock;
 #[cfg(feature = "download")]
@@ -504,7 +504,7 @@ fn ensure_cache_registered() -> Result<(), Error> {
     // ~keep writable must never be trusted just because it sits at the resolved cache
     // ~keep path. See #101 H2. ~keep
     crate::download::verify_cache_dir_if_present(&cache_dir)?;
-    REGISTRY.try_add_extra_libs_dir(cache_dir.clone())?;
+    REGISTRY.try_add_verified_libs_dir(cache_dir.clone())?;
     *registered = Some(cache_dir);
     Ok(())
 }

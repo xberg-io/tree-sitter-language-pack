@@ -159,6 +159,22 @@ single group, `"all"`. Earlier revisions of this page advertised `web`, `systems
 
 ---
 
+## Bundle Integrity
+
+A manifest and a bundle come from the same host, so the manifest's `sha256` cannot distinguish a normal release from a host that replaced both. Each published crate therefore carries the digests of the bundles it was released against, in `crates/ts-pack-core/bundle-hashes.json`, compiled into the library:
+
+1. The manifest's digest is checked first.
+2. When the embedded table names this package version, the downloaded archive must match its digest too. A manifest that vouches for bytes the crate does not know is refused with `UntrustedBundle`, and nothing is written to the cache.
+3. `bundle_trust()` (Rust) reports which check is in effect. It is `Embedded` for a normal release, `StaleTable` for a checkout between a version bump and the release that regenerates the table, and `CustomManifest` when `TREE_SITTER_LANGUAGE_PACK_MANIFEST_URL` points at another source — the embedded table cannot describe what a custom mirror serves, so only the manifest digest applies. The same state is logged.
+
+Unpacking records each library's SHA-256 in a sidecar next to it. Before `dlopen`, the file on disk is hashed again and compared; a library that no longer matches is removed and the next acquisition re-downloads it, or reports `CacheMiss` when the caller asked for no network access. A library without a sidecar is treated the same way — it was not installed by this version.
+
+:::note[Offline install]
+The Rust API can install from a release directory with no network access: `DownloadManager::install_from_dir(dir, &["python"])` reads `parsers.json` and the archive it names from `dir`, verifies the archive against both the manifest and the embedded table, then extracts the requested languages.
+:::
+
+---
+
 ## Pre-Downloading Parsers
 
 For production, CI, or offline environments, download parsers explicitly rather than relying on auto-download at runtime.

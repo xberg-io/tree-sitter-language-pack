@@ -7,18 +7,23 @@ use std::thread;
 use std::time::Duration;
 
 use serde::{Deserialize, Serialize};
-use sha2::{Digest, Sha256};
 
 use crate::acquisition::AcquisitionDeadline;
 use crate::error::Error;
 use crate::pack_config::TlsRootsMode;
 
+pub mod bundle_hashes;
 mod cache;
+mod integrity;
 mod transport;
 
-pub(crate) use cache::{DownloadCacheLock, ensure_secure_cache_dir, verify_cache_dir_if_present};
-use cache::{atomic_copy_from_reader, atomic_write, resolve_cache_base};
-use transport::{build_agent, read_file_url, resolve_manifest_url, resolve_tls_roots};
+pub use bundle_hashes::BundleTrust;
+pub(crate) use cache::{
+    DownloadCacheLock, ensure_secure_cache_dir, sha256_hex, sidecar_path, verify_cache_dir_if_present,
+    verify_cached_library,
+};
+use cache::{atomic_copy_from_reader_with_digest, atomic_write, resolve_cache_base};
+use transport::{build_agent, custom_manifest_url, read_file_url, resolve_manifest_url, resolve_tls_roots};
 
 const GITHUB_RELEASE_BASE: &str = "https://github.com/xberg-io/tree-sitter-language-pack/releases/download";
 const CACHE_REMOVE_RETRIES: usize = 5;
@@ -420,8 +425,14 @@ impl DownloadManager {
     /// Check if a language library is already in the cache.
     ///
     /// Accepts a language name or alias; resolution happens in [`Self::lib_path`].
+    ///
+    /// A library is only "cached" once its integrity sidecar is present, the two
+    /// being written together when a bundle is unpacked. A library whose sidecar
+    /// is absent is re-downloaded rather than trusted; the full digest check
+    /// happens at load time (see `verify_cached_library`).
     pub(crate) fn is_cached(&self, name: &str) -> bool {
-        self.lib_path(name).exists()
+        let path = self.lib_path(name);
+        path.exists() && sidecar_path(&path).exists()
     }
 
     /// Get the expected path for a language's shared library in the cache.
@@ -590,18 +601,17 @@ impl DownloadManager {
 
         // ~keep Re-check bundle cache first; another process may have written it while we waited.
         if let Some(data) = Self::load_verified_cached_bundle(&cache_path, &bundle.sha256)? {
+            if let Err(error) = self.verify_bundle(platform_key, bundle, &data) {
+                // ~keep The cached archive itself matched the manifest, so only the embedded
+                // ~keep table rejected it: drop it rather than re-reading a known-bad file.
+                let _ = fs::remove_file(&cache_path);
+                return Err(error);
+            }
             return Ok(data);
         }
 
         let data = self.download_bundle(&bundle.url, bundle.size)?;
-        let actual_hash = Self::sha256_hex(&data);
-        if actual_hash != bundle.sha256 {
-            return Err(Error::ChecksumMismatch {
-                file: bundle.url.clone(),
-                expected: bundle.sha256.clone(),
-                actual: actual_hash,
-            });
-        }
+        self.verify_bundle(platform_key, bundle, &data)?;
 
         // ~keep Atomic write ensures concurrent readers see the complete bundle or nothing.
         atomic_write(&cache_path, &data)?;
@@ -615,7 +625,7 @@ impl DownloadManager {
 
         let data = fs::read(cache_path)
             .map_err(|e| Error::Download(format!("Failed to read cached bundle {}: {e}", cache_path.display())))?;
-        let actual_hash = Self::sha256_hex(&data);
+        let actual_hash = sha256_hex(&data);
         if actual_hash == expected_sha256 {
             return Ok(Some(data));
         }
@@ -713,8 +723,9 @@ impl DownloadManager {
 
             if expected_files.contains_key(&filename) {
                 let dest = self.cache_dir.join(&filename);
-                // ~keep Atomic copy makes concurrent readers see the complete library or nothing.
-                atomic_copy_from_reader(&dest, &mut entry)
+                // ~keep Atomic copy makes concurrent readers see the complete library or nothing;
+                // ~keep the sidecar it writes is what the loader checks before `dlopen`.
+                atomic_copy_from_reader_with_digest(&dest, &mut entry)
                     .map_err(|e| Error::Download(format!("Failed to extract {}: {}", filename, e)))?;
                 extracted_files.insert(filename);
             }
@@ -852,10 +863,11 @@ impl DownloadManager {
 
             if is_lib {
                 let dest = self.cache_dir.join(&filename);
-                // ~keep Skip cached files in download_all; atomic rename on every library is wasteful.
-                if !dest.exists() {
+                // ~keep Skip only a library whose integrity sidecar is present; a bare file was
+                // ~keep not installed by this version and would be evicted at load anyway.
+                if !(dest.exists() && sidecar_path(&dest).exists()) {
                     // ~keep Atomic copy makes concurrent readers see the complete library or nothing.
-                    atomic_copy_from_reader(&dest, &mut entry)
+                    atomic_copy_from_reader_with_digest(&dest, &mut entry)
                         .map_err(|e| Error::Download(format!("Failed to extract {}: {}", filename, e)))?;
                 }
             }
@@ -931,18 +943,6 @@ impl DownloadManager {
             Err(error) if error.kind() == std::io::ErrorKind::NotFound => Ok(()),
             Err(error) => Err(error.into()),
         }
-    }
-
-    /// Compute SHA-256 hex digest.
-    fn sha256_hex(data: &[u8]) -> String {
-        let mut hasher = Sha256::new();
-        hasher.update(data);
-        let hash = hasher.finalize();
-        hash.iter().fold(String::with_capacity(hash.len() * 2), |mut s, byte| {
-            use std::fmt::Write as _;
-            let _ = write!(s, "{byte:02x}");
-            s
-        })
     }
 
     /// Platform key for the current OS/arch, e.g. "linux-x86_64", "macos-arm64".

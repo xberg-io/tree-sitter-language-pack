@@ -3905,6 +3905,19 @@ const _: fn() = || {
         crate::Error::CacheMiss { field0 } => {
             let _: String = field0;
         }
+        crate::Error::UntrustedBundle {
+            platform,
+            manifest,
+            embedded,
+        } => {
+            let _: String = platform;
+            let _: String = manifest;
+            let _: String = embedded;
+        }
+        crate::Error::UntrustedLibrary { file, reason } => {
+            let _: String = file;
+            let _: String = reason;
+        }
     }
     {
         let ExportInfo = None::<crate::ExportInfo>.unwrap();
@@ -4541,6 +4554,24 @@ impl SseDecode for crate::Error {
             14 => {
                 let mut var_field0 = <String>::sse_decode(deserializer);
                 return crate::Error::CacheMiss { field0: var_field0 };
+            }
+            15 => {
+                let mut var_platform = <String>::sse_decode(deserializer);
+                let mut var_manifest = <String>::sse_decode(deserializer);
+                let mut var_embedded = <String>::sse_decode(deserializer);
+                return crate::Error::UntrustedBundle {
+                    platform: var_platform,
+                    manifest: var_manifest,
+                    embedded: var_embedded,
+                };
+            }
+            16 => {
+                let mut var_file = <String>::sse_decode(deserializer);
+                let mut var_reason = <String>::sse_decode(deserializer);
+                return crate::Error::UntrustedLibrary {
+                    file: var_file,
+                    reason: var_reason,
+                };
             }
             _ => {
                 unimplemented!("");
@@ -5763,6 +5794,23 @@ impl flutter_rust_bridge::IntoDart for FrbWrapper<crate::Error> {
                 [13.into_dart(), deadline_secs.into_into_dart().into_dart()].into_dart()
             }
             crate::Error::CacheMiss { field0 } => [14.into_dart(), field0.into_into_dart().into_dart()].into_dart(),
+            crate::Error::UntrustedBundle {
+                platform,
+                manifest,
+                embedded,
+            } => [
+                15.into_dart(),
+                platform.into_into_dart().into_dart(),
+                manifest.into_into_dart().into_dart(),
+                embedded.into_into_dart().into_dart(),
+            ]
+            .into_dart(),
+            crate::Error::UntrustedLibrary { file, reason } => [
+                16.into_dart(),
+                file.into_into_dart().into_dart(),
+                reason.into_into_dart().into_dart(),
+            ]
+            .into_dart(),
             _ => {
                 unimplemented!("");
             }
@@ -6509,6 +6557,21 @@ impl SseEncode for crate::Error {
             crate::Error::CacheMiss { field0 } => {
                 <i32>::sse_encode(14, serializer);
                 <String>::sse_encode(field0, serializer);
+            }
+            crate::Error::UntrustedBundle {
+                platform,
+                manifest,
+                embedded,
+            } => {
+                <i32>::sse_encode(15, serializer);
+                <String>::sse_encode(platform, serializer);
+                <String>::sse_encode(manifest, serializer);
+                <String>::sse_encode(embedded, serializer);
+            }
+            crate::Error::UntrustedLibrary { file, reason } => {
+                <i32>::sse_encode(16, serializer);
+                <String>::sse_encode(file, serializer);
+                <String>::sse_encode(reason, serializer);
             }
             _ => {
                 unimplemented!("");

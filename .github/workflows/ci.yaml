@@ -301,6 +301,18 @@ jobs:
       - name: Validate the catalog against its schemas
         run: uv run --no-sync python scripts/ci/check_catalog_schema.py
 
+      # The table is regenerated from the release's parsers.json after every release,
+      # so on main it names either this version or one already published. This gate
+      # rejects a malformed or future-dated table; the release job repeats the check
+      # against the manifest it is about to publish.
+      - name: Verify the embedded bundle-hash table
+        run: |
+          set -euo pipefail
+          test -f crates/ts-pack-core/bundle-hashes.json || {
+            echo "::error::embedded bundle-hash table missing"; exit 1;
+          }
+          cargo run --locked -p ts-pack-xtask -- bundle-hashes
+
       # The queries half of this table is derived from live filesystem state —
       # `parsers/<lang>/queries/<type>.scm` presence and the LANGUAGE_VERSION
       # marker in each `parsers/<lang>/src/parser.c`. `parsers/` is gitignored, so
