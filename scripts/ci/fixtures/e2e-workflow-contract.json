@@ -35,6 +35,9 @@
           "pnpm-lock.yaml",
           "package.json",
           "pyproject.toml",
+          "mise.toml",
+          "mise.lock",
+          "toolchains.toml",
           ".github/workflows/ci-e2e.yaml"
         ]
       },

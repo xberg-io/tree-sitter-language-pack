@@ -21,6 +21,8 @@ on:
       - "sources/**"
       - "query-overlays/**"
       - "patches/**"
+      # The validate job's `alef verify` covers every generated binding and snippet.
+      - "alef.toml"
       - "scripts/clone_vendors.py"
       - "scripts/_vendor_*.py"
       - ".github/workflows/ci-rust.yaml"
