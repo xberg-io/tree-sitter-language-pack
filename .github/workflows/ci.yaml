@@ -1199,7 +1199,7 @@ jobs:
       - name: Load native module
         shell: bash
         working-directory: crates/ts-pack-core-node
-        run: node -e "const m = require('./'); console.log('Languages:', m.availableLanguages().length)"
+        run: node -e "const { Pack } = require('./'); console.log('Languages:', Pack.new().availableLanguages().length)"
 
       - name: Upload native module
         uses: actions/upload-artifact@v7
@@ -1258,7 +1258,7 @@ jobs:
       - name: Smoke test native module
         shell: bash
         working-directory: crates/ts-pack-core-node
-        run: node -e "const m = require('./'); console.log('Languages:', m.availableLanguages().length)"
+        run: node -e "const { Pack } = require('./'); console.log('Languages:', Pack.new().availableLanguages().length)"
 
       - name: Run E2E tests
         shell: bash

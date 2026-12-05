@@ -64,7 +64,6 @@ sources = ["crates/ts-pack-cli/src/main.rs"]
 [workspace.docs.mcp]
 sources = ["crates/ts-pack-cli/src/commands/mcp.rs"]
 
-
 [workspace.docs.skills]
 template_dir = "templates/docs/skills"
 outputs = [".codex/skills", ".agents/skills", ".github/skills", ".claude/skills"]
@@ -1133,7 +1132,7 @@ e2e = "cd e2e/python && TSLP_LINK_MODE=static TSLP_LANGUAGES=mojo,nim,norg uv ru
 [crates.test.node]
 precondition = "command -v node >/dev/null 2>&1 && command -v pnpm >/dev/null 2>&1 && command -v napi >/dev/null 2>&1"
 before = "cd crates/ts-pack-core-node && TSLP_LINK_MODE=static TSLP_LANGUAGES=mojo,nim,norg napi build --platform --release"
-command = "cd crates/ts-pack-core-node && node -e \"const m = require('./'); console.log('OK:', m.availableLanguages().length)\""
+command = "cd crates/ts-pack-core-node && node -e \"const { Pack } = require('./'); console.log('OK:', Pack.new().availableLanguages().length)\""
 e2e = "cd e2e/node && pnpm install && node ./node_modules/vitest/vitest.mjs run --fileParallelism=false"
 
 [crates.test.go]
@@ -1323,7 +1322,6 @@ dependencies = { "tree_sitter" = { url = "https://github.com/tree-sitter/zig-tre
 "file_metrics.node_count" = "uintptr_t"
 "file_metrics.error_count" = "uintptr_t"
 "file_metrics.max_depth" = "uintptr_t"
-
 
 [crates.e2e.call]
 function = "process"
@@ -1664,7 +1662,6 @@ version = "2.0.0"
 [crates.e2e.registry.packages.zig.platform_hashes]
 "aarch64-apple-darwin" = "STALE_HASH_REGENERATE"
 "aarch64-unknown-linux-gnu" = "STALE_HASH_REGENERATE"
-"x86_64-apple-darwin" = "STALE_HASH_REGENERATE"
 "x86_64-pc-windows-msvc" = "STALE_HASH_REGENERATE"
 "x86_64-unknown-linux-gnu" = "STALE_HASH_REGENERATE"
 
