@@ -1570,7 +1570,9 @@ jobs:
         uses: xberg-io/actions/setup-rust@v1
         with:
           target: ${{ matrix.target }}
-          components: ""
+          # ~keep The strip step needs llvm-objcopy from the sysroot; macOS runners do
+          # ~keep not ship it on PATH and rust-toolchain.toml omits the component.
+          components: "llvm-tools"
           use-sccache: "false"
           install-llvm-cov: "false"
 
