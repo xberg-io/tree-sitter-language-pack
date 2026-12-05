@@ -13,6 +13,10 @@ on:
       - "Cargo.toml"
       - "Cargo.lock"
       - "rust-toolchain.toml"
+      # A baseline change moves the cargo tools and the Rust-adjacent CI env.
+      - "mise.toml"
+      - "mise.lock"
+      - "toolchains.toml"
       - ".cargo/config.toml"
       - "sources/**"
       - "query-overlays/**"

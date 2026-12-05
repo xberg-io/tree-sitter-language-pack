@@ -32,6 +32,10 @@ on:
       - ".golangci.yml"
       - ".cargo/config.toml"
       - "rust-toolchain.toml"
+      # A baseline change moves the tools every validate and build job installs.
+      - "mise.toml"
+      - "mise.lock"
+      - "toolchains.toml"
       # ~keep The release tag points at the Swift checksum pin commit, which changes only
       # ~keep Package.swift. Without this path the tag commit would have no core CI run and
       # ~keep the release gate could never pass.

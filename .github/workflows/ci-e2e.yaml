@@ -20,6 +20,10 @@ on:
       - "pnpm-lock.yaml"
       - "package.json"
       - "pyproject.toml"
+      # A baseline change moves the language toolchains the suites run on.
+      - "mise.toml"
+      - "mise.lock"
+      - "toolchains.toml"
       - ".github/workflows/ci-e2e.yaml"
       - ".github/workflows/ci-e2e-*.yaml"
   workflow_dispatch:
