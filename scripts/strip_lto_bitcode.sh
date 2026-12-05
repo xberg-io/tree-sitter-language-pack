@@ -139,6 +139,7 @@ for archive in "$@"; do
     fi
     "$objcopy" \
       --remove-section=.llvmbc \
+      --remove-section=.llvmcmd \
       --remove-section=.llvm.lto \
       --remove-section=.llvm.cmdline \
       --remove-section=__LLVM,__bitcode \
@@ -149,7 +150,7 @@ for archive in "$@"; do
 
   # shellcheck disable=SC2086 # the inspector is an intentional word list
   sections="$($inspector "$archive")" || fail "cannot read sections from ${archive}"
-  if grep -Eq "__bitcode|__cmdline|__lto|\.llvmbc|\.llvm\.lto|\.llvm\.cmdline" <<<"$sections"; then
+  if grep -Eq "__bitcode|__cmdline|__lto|\.llvmbc|\.llvmcmd|\.llvm\.lto|\.llvm\.cmdline" <<<"$sections"; then
     fail "${archive} still carries LLVM bitcode sections"
   fi
   if [ "$mode" = strip ]; then
