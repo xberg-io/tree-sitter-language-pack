@@ -1,73 +1,71 @@
 package io.xberg.treesitterlanguagepack;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
-import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
+import java.util.List;
 import org.junit.jupiter.api.Test;
 
 class ProcessConfigTest {
 
     @Test
-    void shouldDefaultStructureImportsAndExportsToTrueWhenNull() {
-        ProcessConfig config = new ProcessConfig(
-            "python", null, null, null, null, null, null, null, null, null, null, null
-        );
+    void shouldLeaveFeaturesNullToSelectTheCoreDefaultSet() {
+        ProcessConfig config = new ProcessConfig("python", null, null, null, null);
 
-        assertTrue(config.structure());
-        assertTrue(config.imports());
-        assertTrue(config.exports());
+        // Null means "use the default set" (structure, imports, exports); the core applies it.
+        assertNull(config.features());
     }
 
     @Test
-    void shouldPreserveExplicitFalseForStructureImportsAndExports() {
-        ProcessConfig config = new ProcessConfig(
-            "python", false, false, false, null, null, null, null, null, null, null, null
-        );
+    void shouldPreserveAnExplicitFeatureSelection() {
+        List<Feature> features = List.of(Feature.STRUCTURE, Feature.SYMBOLS, Feature.DIAGNOSTICS);
+        ProcessConfig config = new ProcessConfig("python", features, null, null, null);
 
-        assertFalse(config.structure());
-        assertFalse(config.imports());
-        assertFalse(config.exports());
+        assertEquals(features, config.features());
     }
 
     @Test
-    void shouldLeaveOtherOptionalFieldsNullWhenUnset() {
-        ProcessConfig config = new ProcessConfig(
-            "python", null, null, null, null, null, null, null, null, null, null, null
-        );
+    void shouldKeepAnEmptyFeatureListDistinctFromNull() {
+        ProcessConfig config = new ProcessConfig("python", List.of(), null, null, null);
 
-        assertNull(config.comments());
-        assertNull(config.docstrings());
-        assertNull(config.symbols());
-        assertNull(config.diagnostics());
+        assertTrue(config.features().isEmpty());
+    }
+
+    @Test
+    void shouldLeaveUnsetLimitsNull() {
+        ProcessConfig config = new ProcessConfig("python", null, null, null, null);
+
         assertNull(config.chunkMaxSize());
-        assertNull(config.dataExtraction());
         assertNull(config.maxSourceBytes());
         assertNull(config.parseTimeoutMs());
     }
 
     @Test
-    void shouldApplyDefaultsWhenBuiltThroughBuilderWithoutSettingThem() {
-        ProcessConfig built = ProcessConfig.builder().withLanguage("go").build();
+    void shouldBuildThroughTheBuilder() {
+        ProcessConfig built = ProcessConfig.builder()
+            .withLanguage("go")
+            .withFeatures(List.of(Feature.COMMENTS))
+            .withMaxSourceBytes(500000L)
+            .build();
 
-        assertTrue(built.structure());
-        assertTrue(built.imports());
-        assertTrue(built.exports());
+        assertEquals("go", built.language());
+        assertEquals(List.of(Feature.COMMENTS), built.features());
+        assertEquals(500000L, built.maxSourceBytes());
     }
 
     @Test
-    void shouldRoundTripThroughJsonPreservingExplicitFalseFlags() throws Exception {
+    void shouldRoundTripThroughJsonPreservingFeaturesAndLimits() throws Exception {
         ObjectMapper mapper = new ObjectMapper();
         ProcessConfig config = new ProcessConfig(
-            "rust", false, true, true, true, true, true, true, 1000L, true, 500000L, 5000L
+            "rust", List.of(Feature.STRUCTURE, Feature.COMMENTS), 1000L, 500000L, 5000L
         );
 
         String json = mapper.writeValueAsString(config);
         ProcessConfig parsed = mapper.readValue(json, ProcessConfig.class);
 
         assertEquals(config, parsed);
-        assertFalse(parsed.structure());
+        assertEquals(List.of(Feature.STRUCTURE, Feature.COMMENTS), parsed.features());
     }
 }
