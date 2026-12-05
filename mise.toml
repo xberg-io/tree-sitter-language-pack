@@ -57,7 +57,7 @@ includes = [
 # crates/ts-pack-core/build.rs and the binding builds locate grammars and sources from here. ~keep
 PROJECT_ROOT = "{{config_root}}"
 # Repository specifics for the shared task sets (toolchains.toml task_sets). ~keep
-BATS_LIB_REF = "v1.29.0"
+BATS_LIB_REF = "v1.54.0"
 # mise-tasks/refresh/all.sh calls the shared engine for the ecosystems whose refresh matches it and
 # keeps the other ecosystems' steps (extra manifests, report steps, Maven rules) itself. ~keep
 DEPS_LANGS = "rust dart swift zig"
