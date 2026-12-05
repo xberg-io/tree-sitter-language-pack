@@ -7,7 +7,7 @@
     <AssemblyVersion>2.0.0.0</AssemblyVersion>
     <FileVersion>2.0.0.0</FileVersion>
     <InformationalVersion>2.0.0</InformationalVersion>
-    <Description>Pre-compiled tree-sitter grammars for 371 programming languages</Description>
+    <Description>Pre-compiled tree-sitter grammars for 426 programming languages</Description>
     <PackageLicenseFile>LICENSE</PackageLicenseFile>
     <RepositoryUrl>https://github.com/xberg-io/tree-sitter-language-pack</RepositoryUrl>
     <Authors>Na&apos;aman Hirschfeld &lt;naaman@xberg.io&gt;;Tobias Perlstein &lt;tobias@xberg.io&gt;</Authors>

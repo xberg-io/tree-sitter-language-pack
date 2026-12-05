@@ -2,9 +2,9 @@
 # Refresh it with `ai-rulez lock`; `ai-rulez generate --locked` fails when it is stale.
 
 version = 1
-ai_rulez_version = '5.16.0'
+ai_rulez_version = '5.18.0'
 scope = 'all'
-tree = 'sha256:0cc6bdf4b1ba5cf8ff23fa48bdfea398b2c3c0905149d2bc1e6cf9beeded6ae8'
+tree = 'sha256:85b1cf8a1574cc44dcd4f0df43e871fd9c6fd39e1a1049497dbf7c1125e75c66'
 
 [[include]]
 name = 'xberg-bindings'
@@ -539,7 +539,7 @@ kind = 'rule'
 id = 'parser-compilation'
 domain = 'parser-compilation'
 path = 'domains/parser-compilation/rules/parser-compilation.md'
-digest = 'sha256:2cba041c5781829725cafc23b65fe92f63566d4f75e83e9583fe8be2d0c83385'
+digest = 'sha256:974efd0592a30981e28f43c5665215ebb65b8d02a4364cc1417b70ec1857780e'
 
 [[item]]
 kind = 'settings'

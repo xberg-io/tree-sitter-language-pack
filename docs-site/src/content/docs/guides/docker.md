@@ -53,7 +53,7 @@ The build takes several minutes — it compiles every grammar in `sources/langua
 
 ```bash
 docker run --rm ts-pack --version
-docker run --rm ts-pack list | wc -l   # → 379 (377 language names, plus a blank line and the "377 language(s)" total)
+docker run --rm ts-pack list | wc -l   # → 434 (432 language names, plus a blank line and the "432 language(s)" total)
 ```
 
 ## Use in CI

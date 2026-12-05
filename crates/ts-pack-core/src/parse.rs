@@ -20,7 +20,7 @@ thread_local! {
     ///
     /// It is *not* bounded by the number of languages in the pack unless the
     /// program actually parses them all: the measured 20.4 MB -> 398.4 MB growth
-    /// for all 377 grammars is dominated by the loaded shared libraries and
+    /// for all grammars (377 when measured) is dominated by the loaded shared libraries and
     /// compiled queries, not by this map. Retained `Tree`s are the other large
     /// consumer and belong to the caller — a 23.5 KB source retains ~620 KB of
     /// tree, so holding 100 of them costs ~62 MB no cache can reclaim. ~keep

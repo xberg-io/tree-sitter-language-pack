@@ -20,8 +20,8 @@
 //! capacity bound small enough to matter would re-pay that compile on the next miss.
 //! Callers also hold `Arc<Query>` clones, so eviction frees nothing until they drop.
 //!
-//! Measured worst case: loading all 377 grammars with all six query kinds takes the
-//! process from a 20.4 MB baseline to 398.4 MB, i.e. ~1 MB per grammar including the
+//! Measured worst case: loading every grammar then in the pack (377) with all six query
+//! kinds takes the process from a 20.4 MB baseline to 398.4 MB, i.e. ~1 MB per grammar including the
 //! grammar's own shared library. A process that touches ten languages pays ~10 MB. A
 //! caller that needs a hard bound should restrict which languages it asks for; there
 //! is no supported way to unload a grammar, because a `Language` borrows code from a
