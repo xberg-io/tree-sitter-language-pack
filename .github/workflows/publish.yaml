@@ -4999,8 +4999,8 @@ jobs:
 
       # ~keep The plugin launcher and the npm/PyPI CLI proxies verify the archive they download
       # against this file and refuse to install without it. The count is the build-cli matrix
-      # size; a short count means an archive is missing, and checksumming the rest would publish
-      # a SHA256SUMS that silently omits it.
+      # size: a short count means an archive is missing, and checksumming the rest would publish
+      # a SHA256SUMS that silently omits it. Dropping a matrix leg drops the count with it.
       - name: Generate SHA256SUMS
         shell: bash
         working-directory: dist/cli
@@ -5008,8 +5008,8 @@ jobs:
           set -euo pipefail
           shopt -s nullglob
           archives=(ts-pack-*.tar.gz ts-pack-*.zip)
-          if [ "${#archives[@]}" -ne 6 ]; then
-            echo "::error::expected 6 CLI archives to checksum, found ${#archives[@]}"
+          if [ "${#archives[@]}" -ne 5 ]; then
+            echo "::error::expected 5 CLI archives to checksum, found ${#archives[@]}"
             ls -la
             exit 1
           fi
