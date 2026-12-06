@@ -92,7 +92,8 @@ Future<String?> getFoldsQuery({required String language}) =>
 /// Get a tree-sitter `Language` by name using a default `Pack`.
 ///
 /// A compatibility entry point required by the generated Python `Parser` capsule
-/// constructor. Prefer `Pack.language` when you own a configured pack.
+/// constructor. Prefer `Pack.language` when you own a configured pack; the
+/// WebAssembly target exposes only this free function.
 ///
 /// **Errors:**
 ///
@@ -105,7 +106,7 @@ Future<Language> getLanguage({required String name}) =>
 /// A compatibility entry point for the generated e2e harness and for callers that
 /// do not need an explicit pack. It constructs a default `Pack` per call; prefer
 /// `Pack.process` when you own a configured pack. Every other operation now
-/// requires a `Pack`.
+/// requires a `Pack`. The WebAssembly target exposes only this free function.
 ///
 /// **Errors:**
 ///
@@ -1373,8 +1374,8 @@ class InputEdit {
 
 /// Configuration for the tree-sitter language pack.
 ///
-/// Controls cache directory and which languages to pre-download.
-/// Can be loaded from a TOML file, constructed programmatically,
+/// Controls the cache directory and the language/group lists a caller or the CLI
+/// can pre-download. Can be loaded from a TOML file, constructed programmatically,
 /// or passed as a dict/object from language bindings.
 ///
 /// # Example
@@ -1405,17 +1406,20 @@ class PackConfig {
   /// Default base: the platform cache dir, e.g. `~/.cache` on Linux.
   final String? cacheDir;
 
-  /// Languages to pre-download on init.
+  /// Languages a caller can pre-download with [`Pack::prefetch`](crate::Pack::prefetch).
   ///
-  /// Each entry is a language name (e.g. `"python"`, `"rust"`).
+  /// Each entry is a language name (e.g. `"python"`, `"rust"`). Building a pack
+  /// from this configuration stores the list; it does not download anything until
+  /// `prefetch` or `download` is called.
   final List<String>? languages;
 
-  /// Language groups to pre-download.
+  /// Language groups a caller can pre-download with
+  /// [`Pack::download_group`](crate::Pack::download_group).
   ///
   /// Group names come from the remote manifest, so the valid set is not fixed
   /// by this crate; the published manifest currently defines only `"all"`.
-  /// Call [`manifest_groups`](crate::manifest_groups) to enumerate them.
-  /// An unknown name makes [`init`](crate::init) fail.
+  /// Call [`Pack::manifest_groups`](crate::Pack::manifest_groups) to enumerate
+  /// them. An unknown name makes `download_group` fail.
   final List<String>? groups;
 
   const PackConfig({this.cacheDir, this.languages, this.groups});
@@ -1493,10 +1497,6 @@ class ProcessConfig {
   /// `None` (the default) uses [`Feature::DEFAULT`]: structure, imports, and exports.
   /// `Some(vec![])` disables every feature, which is what [`ProcessConfig::minimal`]
   /// produces. `Some(vec![...])` enables exactly the listed features.
-  ///
-  /// `None` exists so a binding constructor that omits the field inherits the default
-  /// set. A non-empty default list rendered into C# and WASM as a field initializer
-  /// becomes a list of string or bare enum literals, which does not compile.
   final List<Feature>? features;
 
   /// Maximum chunk size in bytes. `None` disables chunking.

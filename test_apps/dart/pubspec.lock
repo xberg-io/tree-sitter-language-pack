@@ -365,10 +365,10 @@ packages:
     dependency: "direct main"
     description:
       name: tree_sitter_language_pack
-      sha256: "96a1cf94f42a7cb55f6beda250ee989b5da54ca04be5ec5fa32d58ed09c60c9d"
+      sha256: "296ef54a6997aa34f7d6dd567817745b32b8d054a391b63f9cba6bdc5678122b"
       url: "https://pub.dev"
     source: hosted
-    version: "1.29.0"
+    version: "2.0.0"
   typed_data:
     dependency: transitive
     description:
