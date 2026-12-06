@@ -1,10 +1,5 @@
 [workspace]
-alef_version = "0.134.16"
-# ~keep alef wraps a no-arg static call in `py.detach(move || f())`, which clippy 1.100
-# rejects as a redundant closure (`Pack::discover` in crates/ts-pack-core-py/src/lib.rs). The
-# generator adds `#[allow(clippy::redundant_closure)]` only to its conversion impls, so allow it
-# crate-wide in generated bindings; drop this entry once alef stops emitting the closure.
-extra_clippy_allows = ["clippy::redundant_closure"]
+alef_version = "0.134.17"
 languages = [
   "python",
   "node",
