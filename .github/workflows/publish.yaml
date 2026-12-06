@@ -2555,7 +2555,35 @@ jobs:
             exit 1
           fi
 
+      # ~keep The parser archives are not reproducible: each run tars freshly built libraries, so
+      # ~keep same-source rebuilds differ. The published crate embeds the digests of the archives
+      # ~keep this release already serves, and every wheel, gem and CLI binary built from the tag
+      # ~keep is anchored to them too. Replacing them on a recovery run -- a later dispatch that
+      # ~keep publishes only a target that failed -- would make all of those fail embedded
+      # ~keep verification, so an already-released manifest is kept unless force_republish is set.
+      - name: Keep the released parser archives
+        id: released-parsers
+        env:
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
+          TAG: ${{ needs.prepare.outputs.tag }}
+          FORCE_REPUBLISH: ${{ inputs.force_republish }}
+        run: |
+          set -euo pipefail
+          if [[ "${FORCE_REPUBLISH}" == "true" ]]; then
+            echo "force_republish: replacing the released parser archives"
+            echo "keep=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          released_dir=$(mktemp -d)
+          if gh release download "$TAG" -R "$GITHUB_REPOSITORY" -p parsers.json -D "$released_dir" 2>/dev/null; then
+            echo "::notice::${TAG} already serves parsers.json; keeping its parser archives"
+            echo "keep=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "keep=false" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Upload to GitHub Release
+        if: ${{ needs.prepare.outputs.dry_run != 'true' && steps.released-parsers.outputs.keep != 'true' }}
         uses: xberg-io/actions/publish-github-release@v1
         with:
           # Hold the release as a draft. finalize-github-release is the only job that
