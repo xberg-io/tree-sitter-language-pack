@@ -197,12 +197,12 @@ jobs:
           OUT=$(echo "x = 1" | docker run --rm -i ts-pack-test:local parse - --language python --format json)
           assert "json format" "echo '$OUT' | grep -q 'language'"
 
-          OUT=$(printf 'import os\ndef main():\n    pass\n' | docker run --rm -i ts-pack-test:local process - --language python --structure --imports)
+          OUT=$(printf 'import os\ndef main():\n    pass\n' | docker run --rm -i ts-pack-test:local process - --language python --features structure,imports)
           assert "process language" "echo '$OUT' | grep -q '\"language\"'"
           assert "process structure" "echo '$OUT' | grep -q '\"structure\"'"
           assert "process imports" "echo '$OUT' | grep -q '\"imports\"'"
 
-          OUT=$(printf "def a():\n    pass\n\ndef b():\n    pass\n\ndef c():\n    pass\n" | docker run --rm -i ts-pack-test:local process - --language python --structure --chunk-size 30)
+          OUT=$(printf "def a():\n    pass\n\ndef b():\n    pass\n\ndef c():\n    pass\n" | docker run --rm -i ts-pack-test:local process - --language python --features structure --chunk-size 30)
           assert "chunking" "echo '$OUT' | grep -q '\"chunks\"'"
 
           DIR=$(docker run --rm ts-pack-test:local cache-dir)

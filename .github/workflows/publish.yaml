@@ -3926,8 +3926,12 @@ jobs:
   publish-nuget:
     name: Publish C# to NuGet
     needs: [prepare, validate-versions, check-registries, build-csharp-package, e2e-csharp]
+    # ~keep No `check-registries` gate: that result covers only the managed package, so a run
+    # ~keep that published it while a runtime package failed would skip the job that ships the
+    # ~keep missing runtime forever. `publish-nuget` asks nuget.org's flat-container index first,
+    # ~keep so a re-run skips what already exists.
     if: >-
-      ${{ !inputs.plugins-only && (always() && needs.prepare.outputs.release_csharp == 'true' && needs.validate-versions.result == 'success' && needs.build-csharp-package.result == 'success' && needs.e2e-csharp.result == 'success' && (fromJson(needs.check-registries.outputs.results).nuget != 'true' || needs.prepare.outputs.force_republish == 'true')) }}
+      ${{ !inputs.plugins-only && (always() && needs.prepare.outputs.release_csharp == 'true' && needs.validate-versions.result == 'success' && needs.build-csharp-package.result == 'success' && needs.e2e-csharp.result == 'success') }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     permissions:
