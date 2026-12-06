@@ -1076,9 +1076,9 @@ jobs:
               dist/tree_sitter_language_pack-*.tar.gz
           python -c "
           import tree_sitter_language_pack as t
-          p = t.get_parser('python')
+          p = t.pack_with_config(t.PackConfig()).parser('python')
           tree = p.parse(b'def foo(): pass')
-          # get_parser() returns a standard tree_sitter.Parser (issue #157), so
+          # Pack.parser() returns a standard tree_sitter.Parser (issue #157), so
           # nodes use the py-tree-sitter property API: tree.root_node and
           # node.type — not the vendored parser's root_node()/kind() methods.
           root = tree.root_node
@@ -1329,7 +1329,7 @@ jobs:
       - name: Verify platform gem on Ruby 4.0
         run: |
           gem install packages/ruby/tree_sitter_language_pack-*.gem --no-document
-          ruby -e 'require "tree_sitter_language_pack"; abort("parse failed") unless TreeSitterLanguagePack.get_parser("json").parse("{}").root_node.kind == "document"'
+          ruby -e 'require "tree_sitter_language_pack"; abort("parse failed") unless TreeSitterLanguagePack.pack_with_config({}).parser("json").parse("{}").root_node.kind == "document"'
 
       # ~keep Ruby 3.5.0-preview1 has no precompiled build for mise on any platform.
       - name: Setup Ruby 3.5 for platform gem verification
@@ -1342,7 +1342,7 @@ jobs:
       - name: Verify platform gem on Ruby 3.5
         run: |
           gem install packages/ruby/tree_sitter_language_pack-*.gem --no-document
-          ruby -e 'require "tree_sitter_language_pack"; abort("parse failed") unless TreeSitterLanguagePack.get_parser("json").parse("{}").root_node.kind == "document"'
+          ruby -e 'require "tree_sitter_language_pack"; abort("parse failed") unless TreeSitterLanguagePack.pack_with_config({}).parser("json").parse("{}").root_node.kind == "document"'
 
       - name: Setup Ruby 3.4 for platform gem verification
         uses: xberg-io/actions/setup-mise@v1
@@ -1355,7 +1355,7 @@ jobs:
       - name: Verify platform gem on Ruby 3.4
         run: |
           gem install packages/ruby/tree_sitter_language_pack-*.gem --no-document
-          ruby -e 'require "tree_sitter_language_pack"; abort("parse failed") unless TreeSitterLanguagePack.get_parser("json").parse("{}").root_node.kind == "document"'
+          ruby -e 'require "tree_sitter_language_pack"; abort("parse failed") unless TreeSitterLanguagePack.pack_with_config({}).parser("json").parse("{}").root_node.kind == "document"'
 
       - name: Setup Ruby 3.3 for platform gem verification
         uses: xberg-io/actions/setup-mise@v1
@@ -1368,7 +1368,7 @@ jobs:
       - name: Verify platform gem on Ruby 3.3
         run: |
           gem install packages/ruby/tree_sitter_language_pack-*.gem --no-document
-          ruby -e 'require "tree_sitter_language_pack"; abort("parse failed") unless TreeSitterLanguagePack.get_parser("json").parse("{}").root_node.kind == "document"'
+          ruby -e 'require "tree_sitter_language_pack"; abort("parse failed") unless TreeSitterLanguagePack.pack_with_config({}).parser("json").parse("{}").root_node.kind == "document"'
 
       - name: Verify gem was built
         working-directory: packages/ruby
