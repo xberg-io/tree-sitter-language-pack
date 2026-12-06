@@ -6183,8 +6183,8 @@ jobs:
           shopt -s nullglob
           wheels=(dist/*.whl)
           sdists=(dist/*.tar.gz)
-          if [ "${#wheels[@]}" -ne 5 ] || [ "${#sdists[@]}" -ne 1 ]; then
-            echo "::error::expected 5 wheels and 1 sdist, found ${#wheels[@]} wheels and ${#sdists[@]} sdists"
+          if [ "${#wheels[@]}" -ne 4 ] || [ "${#sdists[@]}" -ne 1 ]; then
+            echo "::error::expected 4 wheels and 1 sdist, found ${#wheels[@]} wheels and ${#sdists[@]} sdists"
             ls -la dist
             exit 1
           fi
