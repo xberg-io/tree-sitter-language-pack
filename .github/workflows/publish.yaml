@@ -6638,10 +6638,20 @@ jobs:
           expected = {'prepare', 'publish-plugin-artifacts', 'publish-plugin-opencode', 'publish-plugin-hermes'}
           if set(results) != expected:
               raise SystemExit('Expected preparation and exactly three plugin distribution jobs')
-          failed = [name for name, job in results.items() if job['result'] != 'success']
+          # A job is required only when its target is part of this run: opencode needs the
+          # Node target, hermes needs Python. A target-scoped recovery run legitimately
+          # skips the other, so treating `skipped` as failure would report a red release
+          # for a dispatch that published everything it was asked to. ~keep
+          outputs = results['prepare'].get('outputs') or {}
+          required = {'prepare', 'publish-plugin-artifacts'}
+          if outputs.get('release_node') == 'true':
+              required.add('publish-plugin-opencode')
+          if outputs.get('release_python') == 'true':
+              required.add('publish-plugin-hermes')
+          failed = [name for name in sorted(required) if results[name]['result'] != 'success']
           if failed:
               raise SystemExit(f"Incomplete plugin distribution: {', '.join(failed)}")
-          print('Verified preparation and 3/3 plugin distribution jobs succeeded')
+          print(f'Verified {len(required)} required plugin distribution job(s) succeeded')
           PYTHON
 
   plugin-release-gate:
