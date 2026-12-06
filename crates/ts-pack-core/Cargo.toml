@@ -7,6 +7,7 @@ include = [
     "/src/**",
     "/build.rs",
     "/build_support/**",
+    "/bundle-hashes.json",
     "/language_definitions.json",
     "/grammars.lock.json",
     "/third_party/utf8proc/**",
