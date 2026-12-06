@@ -1,5 +1,5 @@
 # ruff: noqa: S101
-"""Guards against #203/#206: get_language()/get_parser() must not hold the GIL during a download.
+"""Guards against #203/#206: get_language()/Pack.parser() must not hold the GIL during a download.
 
 Not alef-generated. alef.toml's `release_gil = true` skips functions that return a capsule, so a
 regeneration can silently drop the `py.detach` around the core call. This test points the
@@ -65,7 +65,10 @@ PROBE = textwrap.dedent(
     started = time.monotonic()
     error = None
     try:
-        getattr(tslp, call)(name)
+        if call == "parser":
+            tslp.pack_with_config(tslp.PackConfig()).parser(name)
+        else:
+            getattr(tslp, call)(name)
     except Exception as exc:
         error = repr(exc)
     elapsed = time.monotonic() - started
@@ -88,7 +91,7 @@ def stalled_manifest_url() -> Iterator[str]:
         server.wait()
 
 
-@pytest.mark.parametrize("call", ["get_language", "get_parser"])
+@pytest.mark.parametrize("call", ["get_language", "parser"])
 def test_download_does_not_hold_the_gil(call: str, stalled_manifest_url: str, tmp_path: Path) -> None:
     """Another thread keeps ticking while the call waits on the download."""
     env = {
