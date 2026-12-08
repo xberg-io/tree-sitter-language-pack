@@ -407,6 +407,15 @@ definitions, hand-written scanners, queries, and tests where present. The
 [vendoring script](scripts/clone_vendors.py) generates and stages the C parsers
 under `parsers/` for compilation.
 
+## Sponsors
+
+tree-sitter-language-pack is MIT licensed and maintained in the open. Sponsorship funds its maintenance, benchmarks and releases.
+
+- **tree-sitter-language-pack sponsor** ($100/month): your logo and link here and on the [tree-sitter-language-pack docs](https://docs.tree-sitter-language-pack.xberg.io).
+- **Org sponsor** ($500/month): your logo and link in every xberg-io library and docs site, plus a release-notes mention.
+
+[Become a sponsor](https://github.com/sponsors/xberg-io).
+
 ## License
 
 MIT — see [LICENSE](LICENSE) for details.
