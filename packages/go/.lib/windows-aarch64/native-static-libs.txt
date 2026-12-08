@@ -1,0 +1,1 @@
+windows.0.52.0.lib kernel32.lib ntdll.lib userenv.lib ws2_32.lib dbghelp.lib synchronization.lib /defaultlib:msvcrt
