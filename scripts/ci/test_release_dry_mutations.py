@@ -58,7 +58,7 @@ class ReleaseDryMutationTests(unittest.TestCase):
     def test_publish_expressions_reference_only_declared_dispatch_inputs(self) -> None:
         workflow = yaml.safe_load((ROOT / ".github/workflows/publish.yaml").read_text())
         events = workflow.get("on", workflow.get(True))
-        assert len(events["workflow_dispatch"]["inputs"]) == 6
+        assert len(events["workflow_dispatch"]["inputs"]) == 7
         assert undefined_dispatch_inputs(workflow) == set(), undefined_dispatch_inputs(workflow)
 
     def test_dispatch_input_check_rejects_an_undefined_property(self) -> None:
