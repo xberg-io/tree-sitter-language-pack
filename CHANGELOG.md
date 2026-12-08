@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.1.0] - 2026-12-08
+
+### Added
+
+- Expose element accessors for the DTO lists in the C FFI: `ts_pack_process_result_{structure,imports,exports,comments,docstrings,symbols,diagnostics,chunks}_get`, `ts_pack_structure_item_children_get`, `ts_pack_chunk_context_{comments,docstrings}_get`, `ts_pack_data_node_{children,attributes}_get` and `ts_pack_docstring_info_parsed_sections_get` return an owned handle for one list item, or 0 when the index is out of range, so a caller no longer has to walk these lists through JSON.
+
+### Changed
+
+- Regenerate with Alef 0.135.1. Generated PHP, Python and WASM converters assign owned `String` fields directly instead of calling `.to_string()`, and Swift accessors read the wrapped field instead of round-tripping through serde. Ruby DTO classes undefine the default allocator so `allocate` cannot hand out an uninitialized object, and integer setters reject a non-Integer with an explicit `expected an Integer` before conversion. The Elixir NIF crosses byte payloads as Erlang binaries and schedules NIFs on `DirtyCpu`. The JNI bridge moves a global reference across `spawn_blocking` through a `Send` wrapper, and the Node binding serializes `Float32Array` values.
+- Upgrade ext-php-rs from 0.17.0 to 0.17.2.
+
 ## [2.0.0] - 2026-12-04
 
 ### Added

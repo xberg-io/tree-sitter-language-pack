@@ -3,7 +3,7 @@
   "name": "io.github.xberg-io/tree-sitter-language-pack",
   "title": "Tree-Sitter Language Pack",
   "description": "Parse source code, extract structure and symbols, and chunk files for LLMs across 426 languages.",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "websiteUrl": "https://xberg.io",
   "repository": {
     "url": "https://github.com/xberg-io/tree-sitter-language-pack",
@@ -15,7 +15,7 @@
       "registryType": "npm",
       "registryBaseUrl": "https://registry.npmjs.org",
       "identifier": "@xberg-io/ts-pack-cli",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "runtimeHint": "npx",
       "transport": {
         "type": "stdio"

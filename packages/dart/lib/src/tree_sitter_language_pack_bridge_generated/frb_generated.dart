@@ -4,7 +4,6 @@
 // ignore_for_file: unused_import, unused_element, unnecessary_import, duplicate_ignore, invalid_use_of_internal_member, annotate_overrides, non_constant_identifier_names, curly_braces_in_flow_control_structures, prefer_const_literals_to_create_immutables, unused_field
 
 import 'package:tree_sitter_language_pack/src/native_loader.dart';
-
 import 'dart:ffi';
 import 'dart:isolate';
 import 'dart:io';
@@ -26,7 +25,6 @@ class RustLib extends BaseEntrypoint<RustLibApi, RustLibApiImpl, RustLibWire> {
   static final instance = RustLib._();
 
   RustLib._();
-
   /// Resolve the prebuilt native library from the environment, the package's bundled
   /// natives, or the versioned user cache — downloading it if the cache is cold.
   ///
@@ -120,11 +118,8 @@ class RustLib extends BaseEntrypoint<RustLibApi, RustLibApiImpl, RustLibWire> {
 
       final rid = computeRid();
       if (rid != null) {
-        final packageRoot = await Isolate.resolvePackageUri(
-          _DartCore.Uri.parse(
-            'package:tree_sitter_language_pack/tree_sitter_language_pack.dart',
-          ),
-        );
+        final packageRoot =
+            await Isolate.resolvePackageUri(_DartCore.Uri.parse('package:tree_sitter_language_pack/tree_sitter_language_pack.dart'));
         if (packageRoot != null) {
           final ridDir = packageRoot.resolve('src/native/$rid/');
           for (final candidate in candidates) {
@@ -138,15 +133,10 @@ class RustLib extends BaseEntrypoint<RustLibApi, RustLibApiImpl, RustLibWire> {
       }
 
       // Check legacy package-installed location as fallback.
-      final packageRoot = await Isolate.resolvePackageUri(
-        _DartCore.Uri.parse(
-          'package:tree_sitter_language_pack/tree_sitter_language_pack.dart',
-        ),
-      );
+      final packageRoot =
+          await Isolate.resolvePackageUri(_DartCore.Uri.parse('package:tree_sitter_language_pack/tree_sitter_language_pack.dart'));
       if (packageRoot != null) {
-        final libDir = packageRoot.resolve(
-          'src/tree_sitter_language_pack_bridge_generated/',
-        );
+        final libDir = packageRoot.resolve('src/tree_sitter_language_pack_bridge_generated/');
         for (final candidate in candidates) {
           final libPath = libDir.resolve(candidate).toFilePath();
           if (candidateExists(libPath)) {
@@ -170,8 +160,8 @@ class RustLib extends BaseEntrypoint<RustLibApi, RustLibApiImpl, RustLibWire> {
       try {
         final scriptPath = Platform.script.toFilePath();
         var dir = File(scriptPath).absolute.parent;
-        while (dir.parent.path != dir.path &&
-            !File('${dir.path}/pubspec.yaml').existsSync()) {
+        while (dir.parent.path != dir.path
+            && !File('${dir.path}/pubspec.yaml').existsSync()) {
           dir = dir.parent;
         }
         if (File('${dir.path}/pubspec.yaml').existsSync()) {
@@ -8180,9 +8170,7 @@ class TreeImpl extends RustOpaque implements Tree {
 
 BigInt _alefCheckU64BeforeEncode(BigInt value) {
   if (value.isNegative || value.bitLength > 64) {
-    throw RangeError(
-      'u64 unsigned value must be between 0 and 18446744073709551615: $value',
-    );
+    throw RangeError('u64 unsigned value must be between 0 and 18446744073709551615: $value');
   }
   return value;
 }

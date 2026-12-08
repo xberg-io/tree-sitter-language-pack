@@ -505,6 +505,17 @@ char *ts_pack_chunk_context_symbols_defined(TS_PACKAlefHandle handle);
 char *ts_pack_chunk_context_comments(TS_PACKAlefHandle handle);
 
 /**
+ * Get one element of the `comments` list as an owned `CommentInfo` handle.
+ *
+ * Returns 0 when `index` is out of range or `handle` is invalid. The returned handle must be
+ * freed with `ts_pack_comment_info_free`.
+ * # Safety
+ * `handle` must be a valid handle returned by this library.
+ */
+TS_PACKAlefHandle ts_pack_chunk_context_comments_get(TS_PACKAlefHandle handle,
+                                                     uintptr_t index);
+
+/**
  * Get the `docstrings` field from a `ChunkContext`.
  * A non-null returned pointer is owned by the caller.
  * It must be freed with `ts_pack_free_string`.
@@ -512,6 +523,17 @@ char *ts_pack_chunk_context_comments(TS_PACKAlefHandle handle);
  * Pointer must be a valid handle returned by this library.
  */
 char *ts_pack_chunk_context_docstrings(TS_PACKAlefHandle handle);
+
+/**
+ * Get one element of the `docstrings` list as an owned `DocstringInfo` handle.
+ *
+ * Returns 0 when `index` is out of range or `handle` is invalid. The returned handle must be
+ * freed with `ts_pack_docstring_info_free`.
+ * # Safety
+ * `handle` must be a valid handle returned by this library.
+ */
+TS_PACKAlefHandle ts_pack_chunk_context_docstrings_get(TS_PACKAlefHandle handle,
+                                                       uintptr_t index);
 
 /**
  * Get the `has_error_nodes` field from a `ChunkContext`.
@@ -758,6 +780,17 @@ char *ts_pack_data_node_value(TS_PACKAlefHandle handle);
 char *ts_pack_data_node_attributes(TS_PACKAlefHandle handle);
 
 /**
+ * Get one element of the `attributes` list as an owned `DataAttribute` handle.
+ *
+ * Returns 0 when `index` is out of range or `handle` is invalid. The returned handle must be
+ * freed with `ts_pack_data_attribute_free`.
+ * # Safety
+ * `handle` must be a valid handle returned by this library.
+ */
+TS_PACKAlefHandle ts_pack_data_node_attributes_get(TS_PACKAlefHandle handle,
+                                                   uintptr_t index);
+
+/**
  * Get the `children` field from a `DataNode`.
  * A non-null returned pointer is owned by the caller.
  * It must be freed with `ts_pack_free_string`.
@@ -765,6 +798,17 @@ char *ts_pack_data_node_attributes(TS_PACKAlefHandle handle);
  * Pointer must be a valid handle returned by this library.
  */
 char *ts_pack_data_node_children(TS_PACKAlefHandle handle);
+
+/**
+ * Get one element of the `children` list as an owned `DataNode` handle.
+ *
+ * Returns 0 when `index` is out of range or `handle` is invalid. The returned handle must be
+ * freed with `ts_pack_data_node_free`.
+ * # Safety
+ * `handle` must be a valid handle returned by this library.
+ */
+TS_PACKAlefHandle ts_pack_data_node_children_get(TS_PACKAlefHandle handle,
+                                                 uintptr_t index);
 
 /**
  * Get the `span` field from a `DataNode`.
@@ -942,6 +986,17 @@ char *ts_pack_docstring_info_associated_item(TS_PACKAlefHandle handle);
  * Pointer must be a valid handle returned by this library.
  */
 char *ts_pack_docstring_info_parsed_sections(TS_PACKAlefHandle handle);
+
+/**
+ * Get one element of the `parsed_sections` list as an owned `DocSection` handle.
+ *
+ * Returns 0 when `index` is out of range or `handle` is invalid. The returned handle must be
+ * freed with `ts_pack_doc_section_free`.
+ * # Safety
+ * `handle` must be a valid handle returned by this library.
+ */
+TS_PACKAlefHandle ts_pack_docstring_info_parsed_sections_get(TS_PACKAlefHandle handle,
+                                                             uintptr_t index);
 
 #if defined(TS_PACK_FEATURE_DOWNLOAD)
 /**
@@ -2233,6 +2288,17 @@ TS_PACKAlefHandle ts_pack_process_result_metrics(TS_PACKAlefHandle handle);
 char *ts_pack_process_result_structure(TS_PACKAlefHandle handle);
 
 /**
+ * Get one element of the `structure` list as an owned `StructureItem` handle.
+ *
+ * Returns 0 when `index` is out of range or `handle` is invalid. The returned handle must be
+ * freed with `ts_pack_structure_item_free`.
+ * # Safety
+ * `handle` must be a valid handle returned by this library.
+ */
+TS_PACKAlefHandle ts_pack_process_result_structure_get(TS_PACKAlefHandle handle,
+                                                       uintptr_t index);
+
+/**
  * Get the `imports` field from a `ProcessResult`.
  * A non-null returned pointer is owned by the caller.
  * It must be freed with `ts_pack_free_string`.
@@ -2240,6 +2306,17 @@ char *ts_pack_process_result_structure(TS_PACKAlefHandle handle);
  * Pointer must be a valid handle returned by this library.
  */
 char *ts_pack_process_result_imports(TS_PACKAlefHandle handle);
+
+/**
+ * Get one element of the `imports` list as an owned `ImportInfo` handle.
+ *
+ * Returns 0 when `index` is out of range or `handle` is invalid. The returned handle must be
+ * freed with `ts_pack_import_info_free`.
+ * # Safety
+ * `handle` must be a valid handle returned by this library.
+ */
+TS_PACKAlefHandle ts_pack_process_result_imports_get(TS_PACKAlefHandle handle,
+                                                     uintptr_t index);
 
 /**
  * Get the `exports` field from a `ProcessResult`.
@@ -2251,6 +2328,17 @@ char *ts_pack_process_result_imports(TS_PACKAlefHandle handle);
 char *ts_pack_process_result_exports(TS_PACKAlefHandle handle);
 
 /**
+ * Get one element of the `exports` list as an owned `ExportInfo` handle.
+ *
+ * Returns 0 when `index` is out of range or `handle` is invalid. The returned handle must be
+ * freed with `ts_pack_export_info_free`.
+ * # Safety
+ * `handle` must be a valid handle returned by this library.
+ */
+TS_PACKAlefHandle ts_pack_process_result_exports_get(TS_PACKAlefHandle handle,
+                                                     uintptr_t index);
+
+/**
  * Get the `comments` field from a `ProcessResult`.
  * A non-null returned pointer is owned by the caller.
  * It must be freed with `ts_pack_free_string`.
@@ -2258,6 +2346,17 @@ char *ts_pack_process_result_exports(TS_PACKAlefHandle handle);
  * Pointer must be a valid handle returned by this library.
  */
 char *ts_pack_process_result_comments(TS_PACKAlefHandle handle);
+
+/**
+ * Get one element of the `comments` list as an owned `CommentInfo` handle.
+ *
+ * Returns 0 when `index` is out of range or `handle` is invalid. The returned handle must be
+ * freed with `ts_pack_comment_info_free`.
+ * # Safety
+ * `handle` must be a valid handle returned by this library.
+ */
+TS_PACKAlefHandle ts_pack_process_result_comments_get(TS_PACKAlefHandle handle,
+                                                      uintptr_t index);
 
 /**
  * Get the `docstrings` field from a `ProcessResult`.
@@ -2269,6 +2368,17 @@ char *ts_pack_process_result_comments(TS_PACKAlefHandle handle);
 char *ts_pack_process_result_docstrings(TS_PACKAlefHandle handle);
 
 /**
+ * Get one element of the `docstrings` list as an owned `DocstringInfo` handle.
+ *
+ * Returns 0 when `index` is out of range or `handle` is invalid. The returned handle must be
+ * freed with `ts_pack_docstring_info_free`.
+ * # Safety
+ * `handle` must be a valid handle returned by this library.
+ */
+TS_PACKAlefHandle ts_pack_process_result_docstrings_get(TS_PACKAlefHandle handle,
+                                                        uintptr_t index);
+
+/**
  * Get the `symbols` field from a `ProcessResult`.
  * A non-null returned pointer is owned by the caller.
  * It must be freed with `ts_pack_free_string`.
@@ -2276,6 +2386,17 @@ char *ts_pack_process_result_docstrings(TS_PACKAlefHandle handle);
  * Pointer must be a valid handle returned by this library.
  */
 char *ts_pack_process_result_symbols(TS_PACKAlefHandle handle);
+
+/**
+ * Get one element of the `symbols` list as an owned `SymbolInfo` handle.
+ *
+ * Returns 0 when `index` is out of range or `handle` is invalid. The returned handle must be
+ * freed with `ts_pack_symbol_info_free`.
+ * # Safety
+ * `handle` must be a valid handle returned by this library.
+ */
+TS_PACKAlefHandle ts_pack_process_result_symbols_get(TS_PACKAlefHandle handle,
+                                                     uintptr_t index);
 
 /**
  * Get the `diagnostics` field from a `ProcessResult`.
@@ -2287,6 +2408,17 @@ char *ts_pack_process_result_symbols(TS_PACKAlefHandle handle);
 char *ts_pack_process_result_diagnostics(TS_PACKAlefHandle handle);
 
 /**
+ * Get one element of the `diagnostics` list as an owned `Diagnostic` handle.
+ *
+ * Returns 0 when `index` is out of range or `handle` is invalid. The returned handle must be
+ * freed with `ts_pack_diagnostic_free`.
+ * # Safety
+ * `handle` must be a valid handle returned by this library.
+ */
+TS_PACKAlefHandle ts_pack_process_result_diagnostics_get(TS_PACKAlefHandle handle,
+                                                         uintptr_t index);
+
+/**
  * Get the `chunks` field from a `ProcessResult`.
  * A non-null returned pointer is owned by the caller.
  * It must be freed with `ts_pack_free_string`.
@@ -2294,6 +2426,17 @@ char *ts_pack_process_result_diagnostics(TS_PACKAlefHandle handle);
  * Pointer must be a valid handle returned by this library.
  */
 char *ts_pack_process_result_chunks(TS_PACKAlefHandle handle);
+
+/**
+ * Get one element of the `chunks` list as an owned `CodeChunk` handle.
+ *
+ * Returns 0 when `index` is out of range or `handle` is invalid. The returned handle must be
+ * freed with `ts_pack_code_chunk_free`.
+ * # Safety
+ * `handle` must be a valid handle returned by this library.
+ */
+TS_PACKAlefHandle ts_pack_process_result_chunks_get(TS_PACKAlefHandle handle,
+                                                    uintptr_t index);
 
 /**
  * Get the `data` field from a `ProcessResult`.
@@ -2436,6 +2579,17 @@ TS_PACKAlefHandle ts_pack_structure_item_span(TS_PACKAlefHandle handle);
  * Pointer must be a valid handle returned by this library.
  */
 char *ts_pack_structure_item_children(TS_PACKAlefHandle handle);
+
+/**
+ * Get one element of the `children` list as an owned `StructureItem` handle.
+ *
+ * Returns 0 when `index` is out of range or `handle` is invalid. The returned handle must be
+ * freed with `ts_pack_structure_item_free`.
+ * # Safety
+ * `handle` must be a valid handle returned by this library.
+ */
+TS_PACKAlefHandle ts_pack_structure_item_children_get(TS_PACKAlefHandle handle,
+                                                      uintptr_t index);
 
 /**
  * Get the `decorators` field from a `StructureItem`.
