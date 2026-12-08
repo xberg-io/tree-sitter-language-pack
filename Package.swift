@@ -37,7 +37,7 @@ let package = Package(
     .binaryTarget(
       name: "RustBridgeBinary",
       url: "https://github.com/xberg-io/tree-sitter-language-pack/releases/download/v2.1.0/TreeSitterLanguagePack-rs.artifactbundle.zip",
-      checksum: "4a22d81a132d4f244c397c565c7af532ce2a24b6e9ec348841bec7f0ba7d5395"
+      checksum: "e206cef349ce88e6cc7e1a3c70952281d8a62768861863bfd2784e11b7f20a58"
     ),
     // RustBridge: Swift wrapper module owning the swift-bridge generated
     // sources. Depends on RustBridgeC for C type declarations and on
