@@ -35,6 +35,7 @@ provenance = "github-attestations"
 version = "1.14.0"
 backend = "aqua:bats-core/bats-core"
 specifiers = ["1.14.0"]
+unsupported_platforms = ["windows-x64"]
 
 [tools.bats."platforms.linux-arm64"]
 checksum = "sha256:bb537b70b15b732f6d8827dd6578e3d8ce166636ce1f18ea9a074184fcce9177"
@@ -91,33 +92,33 @@ url_api = "https://api.github.com/repos/cli/cli/releases/assets/793445150"
 provenance = "github-attestations"
 
 [[tools."github:Goldziher/adrlint"]]
-version = "0.5.2"
+version = "0.5.4"
 backend = "github:Goldziher/adrlint"
-specifiers = ["0.5.2"]
+specifiers = ["0.5.4"]
 
 [tools."github:Goldziher/adrlint"."platforms.linux-arm64"]
-checksum = "sha256:599aa4b4e15e8ce2e47caf216d498ee8cf1543f4c20f57121fd17989ca6feab9"
+checksum = "sha256:922236165b90fef8fedd5767306c9791cc767c14c30438ee4e3e2f4e0ed18255"
 checksum_source = "mise-versions"
-url = "https://github.com/Goldziher/adrlint/releases/download/v0.5.2/adrlint-aarch64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/Goldziher/adrlint/releases/assets/755177181"
+url = "https://github.com/Goldziher/adrlint/releases/download/v0.5.4/adrlint-aarch64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/Goldziher/adrlint/releases/assets/817493606"
 
 [tools."github:Goldziher/adrlint"."platforms.linux-x64"]
-checksum = "sha256:510699c777864e4dc33e9f4311a339432788033e8804869ba1b5493d570dd9d9"
+checksum = "sha256:c57f6806aff96ba8d0202a7b400d30a07197c3faa2077ea137e98f4edc35bf15"
 checksum_source = "mise-versions"
-url = "https://github.com/Goldziher/adrlint/releases/download/v0.5.2/adrlint-x86_64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/Goldziher/adrlint/releases/assets/755179741"
+url = "https://github.com/Goldziher/adrlint/releases/download/v0.5.4/adrlint-x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/Goldziher/adrlint/releases/assets/817490340"
 
 [tools."github:Goldziher/adrlint"."platforms.macos-arm64"]
-checksum = "sha256:7e60c3cee2da5b41347ff94a43c4c97ec3327043005d7a84fcfdfe2da17a26a8"
+checksum = "sha256:d17015b554710da40a45a14b9a0d656838b4e17b0b1d05686a2b3cc32e03522e"
 checksum_source = "mise-versions"
-url = "https://github.com/Goldziher/adrlint/releases/download/v0.5.2/adrlint-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/Goldziher/adrlint/releases/assets/755180685"
+url = "https://github.com/Goldziher/adrlint/releases/download/v0.5.4/adrlint-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/Goldziher/adrlint/releases/assets/817514053"
 
 [tools."github:Goldziher/adrlint"."platforms.windows-x64"]
-checksum = "sha256:eb602dc0f13b3d1f50009bbad3cf7b4dde54c26ab0e08c90bf2408f08714792b"
+checksum = "sha256:cbf94dda45786538957c77be8b14b911b3ff796c5f48331068d46045394ccf9e"
 checksum_source = "mise-versions"
-url = "https://github.com/Goldziher/adrlint/releases/download/v0.5.2/adrlint-x86_64-pc-windows-msvc.zip"
-url_api = "https://api.github.com/repos/Goldziher/adrlint/releases/assets/755186113"
+url = "https://github.com/Goldziher/adrlint/releases/download/v0.5.4/adrlint-x86_64-pc-windows-msvc.zip"
+url_api = "https://api.github.com/repos/Goldziher/adrlint/releases/assets/817502290"
 
 [[tools."github:Goldziher/gh-actions-updater"]]
 version = "0.4.0"
@@ -149,32 +150,32 @@ url = "https://github.com/Goldziher/gh-actions-updater/releases/download/v0.4.0/
 url_api = "https://api.github.com/repos/Goldziher/gh-actions-updater/releases/assets/697252793"
 
 [[tools."github:Goldziher/poly"]]
-version = "0.36.1"
+version = "0.38.0"
 backend = "github:Goldziher/poly"
-specifiers = ["0.36.1"]
+specifiers = ["0.38.0"]
 
 [tools."github:Goldziher/poly"."platforms.linux-arm64"]
-checksum = "sha256:8b46f5aa309f4b8806c325931ed8d4ecc5fb34caf12f7107ab7726727fef4006"
-url = "https://github.com/Goldziher/poly/releases/download/v0.36.1/poly-0.36.1-aarch64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/Goldziher/poly/releases/assets/768080359"
+checksum = "sha256:604b0b905800a8df059c75a27c47a9cac5ac1666401ae9a4da74b6f80d6e1e0d"
+url = "https://github.com/Goldziher/poly/releases/download/v0.38.0/poly-0.38.0-aarch64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/Goldziher/poly/releases/assets/852879875"
 provenance = "github-attestations"
 
 [tools."github:Goldziher/poly"."platforms.linux-x64"]
-checksum = "sha256:f473e2db1d1a26587d92a87e27114bddda914aa7d2c281f00fec93ebe2f0d0ad"
-url = "https://github.com/Goldziher/poly/releases/download/v0.36.1/poly-0.36.1-x86_64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/Goldziher/poly/releases/assets/768081479"
+checksum = "sha256:fe6a4db2d2f650ca2af513e476ca8a5f50b4f9e475b0bbdc48b2b988138bc79f"
+url = "https://github.com/Goldziher/poly/releases/download/v0.38.0/poly-0.38.0-x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/Goldziher/poly/releases/assets/852897397"
 provenance = "github-attestations"
 
 [tools."github:Goldziher/poly"."platforms.macos-arm64"]
-checksum = "sha256:f79ef96f69ca3c3a9e0f9c1543d5278ec138648fda6032e19c5d5ebeb5b8f757"
-url = "https://github.com/Goldziher/poly/releases/download/v0.36.1/poly-0.36.1-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/Goldziher/poly/releases/assets/768081508"
+checksum = "sha256:95396c70d70f34f5d3a1ec28b62782d708ec243e08085d90e12c713191411b26"
+url = "https://github.com/Goldziher/poly/releases/download/v0.38.0/poly-0.38.0-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/Goldziher/poly/releases/assets/852887006"
 provenance = "github-attestations"
 
 [tools."github:Goldziher/poly"."platforms.windows-x64"]
-checksum = "sha256:716c0003a98ab8ef88d49bff610176b7b3e79ae548ccb92043461ed1bfbe8e6c"
-url = "https://github.com/Goldziher/poly/releases/download/v0.36.1/poly-0.36.1-x86_64-pc-windows-msvc.zip"
-url_api = "https://api.github.com/repos/Goldziher/poly/releases/assets/768080139"
+checksum = "sha256:46ad17558a62e86422267615634d49ff2a88b69dc6a79c5e652f03db6726c587"
+url = "https://github.com/Goldziher/poly/releases/download/v0.38.0/poly-0.38.0-x86_64-pc-windows-msvc.zip"
+url_api = "https://api.github.com/repos/Goldziher/poly/releases/assets/852876161"
 provenance = "github-attestations"
 
 [[tools."github:bnjbvr/cargo-machete"]]
@@ -315,29 +316,33 @@ checksum = "sha256:178ab98950ac69ab25069307dc6ade79f3816e414cce95b4da166a115cde1
 url = "https://dl.google.com/go/go1.27.4.windows-amd64.zip"
 
 [[tools.gradle]]
-version = "9.9.2"
+version = "9.9.3"
 backend = "aqua:gradle/gradle-distributions"
-specifiers = ["9.9.2"]
+specifiers = ["9.9.3"]
 
 [tools.gradle."platforms.linux-arm64"]
-checksum = "sha256:971fcd7150ca4ba04852c0b2ca0d2d0ab9468e14b03473eab19528809914c76b"
-url = "https://github.com/gradle/gradle-distributions/releases/download/v9.9.2/gradle-9.9.2-bin.zip"
-url_api = "https://api.github.com/repos/gradle/gradle-distributions/releases/assets/769089888"
+checksum = "sha256:4f2135b741f272acc88c168a52202a0a63fceee0cd61ee753da79694cd2b1e4b"
+checksum_source = "mise-versions"
+url = "https://github.com/gradle/gradle-distributions/releases/download/v9.9.3/gradle-9.9.3-bin.zip"
+url_api = "https://api.github.com/repos/gradle/gradle-distributions/releases/assets/800784930"
 
 [tools.gradle."platforms.linux-x64"]
-checksum = "sha256:971fcd7150ca4ba04852c0b2ca0d2d0ab9468e14b03473eab19528809914c76b"
-url = "https://github.com/gradle/gradle-distributions/releases/download/v9.9.2/gradle-9.9.2-bin.zip"
-url_api = "https://api.github.com/repos/gradle/gradle-distributions/releases/assets/769089888"
+checksum = "sha256:4f2135b741f272acc88c168a52202a0a63fceee0cd61ee753da79694cd2b1e4b"
+checksum_source = "mise-versions"
+url = "https://github.com/gradle/gradle-distributions/releases/download/v9.9.3/gradle-9.9.3-bin.zip"
+url_api = "https://api.github.com/repos/gradle/gradle-distributions/releases/assets/800784930"
 
 [tools.gradle."platforms.macos-arm64"]
-checksum = "sha256:971fcd7150ca4ba04852c0b2ca0d2d0ab9468e14b03473eab19528809914c76b"
-url = "https://github.com/gradle/gradle-distributions/releases/download/v9.9.2/gradle-9.9.2-bin.zip"
-url_api = "https://api.github.com/repos/gradle/gradle-distributions/releases/assets/769089888"
+checksum = "sha256:4f2135b741f272acc88c168a52202a0a63fceee0cd61ee753da79694cd2b1e4b"
+checksum_source = "mise-versions"
+url = "https://github.com/gradle/gradle-distributions/releases/download/v9.9.3/gradle-9.9.3-bin.zip"
+url_api = "https://api.github.com/repos/gradle/gradle-distributions/releases/assets/800784930"
 
 [tools.gradle."platforms.windows-x64"]
-checksum = "sha256:971fcd7150ca4ba04852c0b2ca0d2d0ab9468e14b03473eab19528809914c76b"
-url = "https://github.com/gradle/gradle-distributions/releases/download/v9.9.2/gradle-9.9.2-bin.zip"
-url_api = "https://api.github.com/repos/gradle/gradle-distributions/releases/assets/769089888"
+checksum = "sha256:4f2135b741f272acc88c168a52202a0a63fceee0cd61ee753da79694cd2b1e4b"
+checksum_source = "mise-versions"
+url = "https://github.com/gradle/gradle-distributions/releases/download/v9.9.3/gradle-9.9.3-bin.zip"
+url_api = "https://api.github.com/repos/gradle/gradle-distributions/releases/assets/800784930"
 
 [[tools.java]]
 version = "temurin-25.0.5+8.0.LTS"
@@ -440,25 +445,25 @@ checksum = "sha512:8af2fcc48ee6b8f8fc0b21054226e14404b88500df6483cdeb3ae603408f6
 url = "https://archive.apache.org/dist/maven/maven-3/3.10.1/binaries/apache-maven-3.10.1-bin.tar.gz"
 
 [[tools.node]]
-version = "26.13.1"
+version = "26.14.0"
 backend = "core:node"
-specifiers = ["26.13.1"]
+specifiers = ["26.14.0"]
 
 [tools.node."platforms.linux-arm64"]
-checksum = "sha256:80a330b35415382878df18d41afbd106ea89bfb3be0087d6608e289a14c5cc7d"
-url = "https://nodejs.org/dist/v26.13.1/node-v26.13.1-linux-arm64.tar.gz"
+checksum = "sha256:206121672327663b8b41d73a3a72bd412f4e5d336aad55cbdb3abe4af06787c7"
+url = "https://nodejs.org/dist/v26.14.0/node-v26.14.0-linux-arm64.tar.gz"
 
 [tools.node."platforms.linux-x64"]
-checksum = "sha256:518674de2b621728a5e4486f5fb3b7d2900bb3cc4aa97969edaa463db99f9778"
-url = "https://nodejs.org/dist/v26.13.1/node-v26.13.1-linux-x64.tar.gz"
+checksum = "sha256:a7fa9204c3f21869de0e3e6658ad8fbd119ade99de373d5791c3b72a7f34341c"
+url = "https://nodejs.org/dist/v26.14.0/node-v26.14.0-linux-x64.tar.gz"
 
 [tools.node."platforms.macos-arm64"]
-checksum = "sha256:aec2514ea1ceb2ba52455e9ec65986f6749a06dd759e5db2a72e6889668c9735"
-url = "https://nodejs.org/dist/v26.13.1/node-v26.13.1-darwin-arm64.tar.gz"
+checksum = "sha256:1c65aaa7d4f1a86e3448f09c536ea45f6e23e2ef472390eee080e9a8deb9a1fe"
+url = "https://nodejs.org/dist/v26.14.0/node-v26.14.0-darwin-arm64.tar.gz"
 
 [tools.node."platforms.windows-x64"]
-checksum = "sha256:e2edda75bfb089654705cf65a13b58933bfd5f57148e8ebda916f58a2474f1f7"
-url = "https://nodejs.org/dist/v26.13.1/node-v26.13.1-win-x64.zip"
+checksum = "sha256:3a86e25cddbf8d669289f91130c59ba6b0d4a0f4726a5a1d85f26ea50806920c"
+url = "https://nodejs.org/dist/v26.14.0/node-v26.14.0-win-x64.zip"
 
 [[tools.pnpm]]
 version = "12.26.0"
