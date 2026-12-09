@@ -617,7 +617,7 @@ jobs:
       # ~keep digest so the two can be matched without the API. ~keep
       - name: Attest the parser-sources bundle
         if: ${{ needs.prepare.outputs.dry_run != 'true' }}
-        uses: actions/attest-build-provenance@v3
+        uses: actions/attest-build-provenance@v4
         with:
           subject-path: dist/parser-sources-${{ needs.prepare.outputs.version }}.tar.zst
 
@@ -712,7 +712,7 @@ jobs:
 
       - name: Attest the catalog
         if: ${{ needs.prepare.outputs.dry_run != 'true' }}
-        uses: actions/attest-build-provenance@v3
+        uses: actions/attest-build-provenance@v4
         with:
           subject-path: dist/catalog-v1-${{ needs.prepare.outputs.version }}.json
 
