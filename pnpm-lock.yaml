@@ -240,25 +240,25 @@ importers:
         version: 3.11.1(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@types/node@26.6.11)
     optionalDependencies:
       '@xberg-io/tree-sitter-language-pack-darwin-arm64':
-        specifier: 2.1.0
+        specifier: 2.1.1
         version: link:npm/darwin-arm64
       '@xberg-io/tree-sitter-language-pack-linux-arm64-gnu':
-        specifier: 2.1.0
+        specifier: 2.1.1
         version: link:npm/linux-arm64-gnu
       '@xberg-io/tree-sitter-language-pack-linux-arm64-musl':
-        specifier: 2.1.0
+        specifier: 2.1.1
         version: link:npm/linux-arm64-musl
       '@xberg-io/tree-sitter-language-pack-linux-x64-gnu':
-        specifier: 2.1.0
+        specifier: 2.1.1
         version: link:npm/linux-x64-gnu
       '@xberg-io/tree-sitter-language-pack-linux-x64-musl':
-        specifier: 2.1.0
+        specifier: 2.1.1
         version: link:npm/linux-x64-musl
       '@xberg-io/tree-sitter-language-pack-win32-arm64-msvc':
-        specifier: 2.1.0
+        specifier: 2.1.1
         version: link:npm/win32-arm64-msvc
       '@xberg-io/tree-sitter-language-pack-win32-x64-msvc':
-        specifier: 2.1.0
+        specifier: 2.1.1
         version: link:npm/win32-x64-msvc
 
   crates/ts-pack-core-node/npm/darwin-arm64: {}

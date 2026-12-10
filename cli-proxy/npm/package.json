@@ -1,6 +1,6 @@
 {
   "name": "@xberg-io/ts-pack-cli",
-  "version": "2.1.0",
+  "version": "2.1.1",
   "mcpName": "io.github.xberg-io/tree-sitter-language-pack",
   "description": "CLI proxy for ts-pack — runs the native ts-pack binary shipped in a per-platform package, downloading it from GitHub releases only as a fallback.",
   "license": "MIT",

@@ -1404,6 +1404,13 @@ class PackConfig {
   /// reused by another.
   ///
   /// Default base: the platform cache dir, e.g. `~/.cache` on Linux.
+  ///
+  /// A value read from a *discovered*, repository-local `language-pack.toml` is
+  /// ignored: the file is repository content, and this key selects the directory
+  /// native parser libraries are loaded from, so honouring it would let whoever
+  /// wrote the repository run code. [`ALLOW_REPO_CACHE_DIR_ENV`] re-enables it
+  /// explicitly. A value from [`PackConfig::from_toml_file`], from code, or from
+  /// the user-level config under `$XDG_CONFIG_HOME` is honoured.
   final String? cacheDir;
 
   /// Languages a caller can pre-download with [`Pack::prefetch`](crate::Pack::prefetch).
