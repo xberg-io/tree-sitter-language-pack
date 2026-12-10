@@ -345,6 +345,171 @@ pub(crate) fn sidecar_path(library: &Path) -> PathBuf {
     PathBuf::from(name)
 }
 
+/// Directory, under a version cache dir, holding the digests this crate recorded
+/// for the libraries it installed there.
+const LEDGER_DIR_NAME: &str = "ledger";
+
+/// Whether two paths name the same directory, resolving symlinks when both exist.
+///
+/// A cache directory is the default root only when it resolves to the same place:
+/// a symlink to the default root, or a differently spelled path to it, still gets
+/// the sidecar anchor, while `../` and symlink tricks cannot make a repository
+/// directory pass for the default one.
+fn same_directory(left: &Path, right: &Path) -> bool {
+    if left == right {
+        return true;
+    }
+    match (fs::canonicalize(left), fs::canonicalize(right)) {
+        (Ok(left), Ok(right)) => left == right,
+        _ => false,
+    }
+}
+
+impl super::DownloadManager {
+    /// Directory recording the digests this crate installed for this version.
+    ///
+    /// Derived from the resolved default cache root, never from
+    /// `DownloadManager::cache_dir`: a caller-supplied cache directory may be
+    /// repository-controlled, and a record kept inside it would be written by
+    /// whoever writes the library. See [`LibraryAnchor`] and GHSA-2r66-mx56-cpj6.
+    pub(super) fn ledger_dir(&self) -> Result<PathBuf, Error> {
+        if let Some(directory) = &self.ledger_dir {
+            return Ok(directory.clone());
+        }
+        let base = resolve_cache_base()?;
+        Ok(base
+            .join("tree-sitter-language-pack")
+            .join(format!("v{}", self.version))
+            .join(LEDGER_DIR_NAME))
+    }
+
+    /// How a library in this manager's cache directory is verified before `dlopen`.
+    ///
+    /// The resolved default cache root is the one directory this crate owns end to
+    /// end, so a sidecar there is this crate's own record. Every other directory —
+    /// a [`crate::pack_config::PackConfig::cache_dir`], a
+    /// `TREE_SITTER_LANGUAGE_PACK_CACHE_DIR` — can be written by whoever supplied
+    /// it, so it is anchored on the ledger under the default root instead.
+    pub(crate) fn library_anchor(&self) -> Result<LibraryAnchor, Error> {
+        let default = Self::default_cache_dir(&self.version)?;
+        if same_directory(&self.cache_dir, &default) {
+            return Ok(LibraryAnchor::Sidecar);
+        }
+        Ok(LibraryAnchor::Ledger {
+            directory: self.ledger_dir()?,
+        })
+    }
+}
+
+/// Where the expected digest of a cached parser library comes from.
+///
+/// Unpacking writes both the library and its `.sha256` sidecar, so the sidecar
+/// detects corruption of a directory only this crate writes. It cannot detect
+/// *substitution* in a directory someone else writes: whoever plants the library
+/// also writes the sidecar, and the two agree. A cache directory that comes from
+/// configuration (a `PackConfig::cache_dir`,
+/// `TREE_SITTER_LANGUAGE_PACK_CACHE_DIR`) can sit inside an untrusted repository,
+/// so it needs a digest recorded outside it instead — see
+/// [`record_installed_library`]. GHSA-2r66-mx56-cpj6.
+#[derive(Debug, Clone, PartialEq, Eq)]
+pub(crate) enum LibraryAnchor {
+    /// The sidecar next to the library. Sound only for the resolved default cache
+    /// root, the one directory this crate owns end to end.
+    Sidecar,
+    /// A digest this crate recorded in `directory` when it installed the library,
+    /// keyed by the canonical library path.
+    Ledger {
+        /// Directory holding the recorded digests, under the private default cache
+        /// root — never inside the cache directory being verified.
+        directory: PathBuf,
+    },
+}
+
+impl LibraryAnchor {
+    /// Whether `library` carries the record this anchor needs, without hashing it.
+    ///
+    /// Used where a library is only reported as present (cached, available,
+    /// parseable); the digest itself is checked before `dlopen`.
+    pub(crate) fn is_recorded(&self, library: &Path) -> bool {
+        match self {
+            Self::Sidecar => sidecar_path(library).exists(),
+            Self::Ledger { directory } => has_ledger_entry(directory, library),
+        }
+    }
+}
+
+/// Path of the ledger entry recording the digest `library` was installed with.
+///
+/// The key is the SHA-256 of the canonical library path: entries follow a file
+/// through a symlinked or differently spelled cache path, and a path inside one
+/// cache directory cannot name an entry recorded for another.
+fn ledger_entry_path(directory: &Path, library: &Path) -> Result<PathBuf, Error> {
+    let canonical = fs::canonicalize(library)
+        .map_err(|e| Error::download(format!("Failed to resolve cached library {}: {e}", library.display())))?;
+    Ok(ledger_entry_for(directory, &canonical))
+}
+
+/// Ledger file for an already-canonical library path.
+fn ledger_entry_for(directory: &Path, canonical_library: &Path) -> PathBuf {
+    directory.join(format!("{}.sha256", sha256_hex(&path_bytes(canonical_library))))
+}
+
+/// Raw bytes of a path, so the ledger key is exact on every platform.
+fn path_bytes(path: &Path) -> Vec<u8> {
+    #[cfg(unix)]
+    {
+        use std::os::unix::ffi::OsStrExt;
+        path.as_os_str().as_bytes().to_vec()
+    }
+    #[cfg(not(unix))]
+    {
+        path.to_string_lossy().into_owned().into_bytes()
+    }
+}
+
+/// Whether a ledger entry exists for `library`. A missing entry, or one that
+/// cannot be resolved, reads as absent: an unrecorded library is never treated as
+/// installed.
+pub(crate) fn has_ledger_entry(directory: &Path, library: &Path) -> bool {
+    ledger_entry_path(directory, library).is_ok_and(|entry| entry.is_file())
+}
+
+/// Record the digest `library` was installed with, in the ledger under `directory`.
+///
+/// Called at extraction with the digest of the bytes this crate just wrote, so an
+/// entry always describes a library this crate installed — never one read back
+/// from disk. The entry holds the digest and the canonical path it belongs to; the
+/// file name is the path key, and the write is atomic, so two processes recording
+/// different libraries never overwrite each other's entry.
+fn record_installed_library(directory: &Path, library: &Path, digest: &str) -> Result<(), Error> {
+    ensure_secure_cache_dir(directory)?;
+    let canonical = fs::canonicalize(library).map_err(|e| {
+        Error::download(format!(
+            "Failed to resolve installed library {}: {e}",
+            library.display()
+        ))
+    })?;
+    let entry = ledger_entry_for(directory, &canonical);
+    atomic_write(&entry, format!("{digest} {}\n", canonical.display()).as_bytes())
+}
+
+/// Unpack one archive entry into `dest`, then record the digest it was written with.
+///
+/// The atomic copy makes concurrent readers see the complete library or nothing; its
+/// sidecar is what the loader checks inside the default cache root, and the ledger
+/// entry is what anchors any other directory. Both are written from the bytes
+/// unpacked here, never from a file read back off disk.
+pub(crate) fn install_library<R: Read>(
+    dest: &Path,
+    entry: &mut R,
+    ledger_directory: &Path,
+    filename: &str,
+) -> Result<(), Error> {
+    let digest = atomic_copy_from_reader_with_digest(dest, entry)
+        .map_err(|e| Error::download(format!("Failed to extract {}: {}", filename, e)))?;
+    record_installed_library(ledger_directory, dest, &digest)
+}
+
 /// Stream `src` into a sibling tmp file and rename it atomically to `dest`, while
 /// recording the SHA-256 of the copied bytes in a sidecar published before the
 /// library itself.
@@ -447,15 +612,17 @@ fn hex_digest(bytes: &[u8]) -> String {
         })
 }
 
-/// Verify a cached parser library against the digest recorded when it was unpacked.
+/// Verify a cached parser library against the digest this crate recorded for it.
 ///
-/// Both files were written by extraction under the cache's owner-only permission
-/// check. A missing or malformed sidecar, a non-regular library file, or a digest
-/// mismatch means the file on disk is not the one this crate installed: the
-/// library and its sidecar are removed so the next acquisition re-downloads, and
-/// the error names the file so the cause is visible instead of a bare
-/// "language not found".
-pub(crate) fn verify_cached_library(library: &Path) -> Result<(), Error> {
+/// The record is chosen by `anchor`: the sidecar next to the library inside the
+/// default cache root, or a ledger entry under that root for any other directory
+/// (see [`LibraryAnchor`]). Both were written by extraction from the bytes it
+/// unpacked. A missing or malformed record, a non-regular library file, or a
+/// digest mismatch means the file on disk is not the one this crate installed: the
+/// library and its sidecar are removed so the next acquisition reinstalls it, and
+/// the error names the file so the cause is visible instead of a bare "language
+/// not found".
+pub(crate) fn verify_cached_library(library: &Path, anchor: &LibraryAnchor) -> Result<(), Error> {
     let sidecar = sidecar_path(library);
 
     let metadata = fs::symlink_metadata(library)
@@ -464,30 +631,7 @@ pub(crate) fn verify_cached_library(library: &Path) -> Result<(), Error> {
         return Err(evict_library(library, &sidecar, "it is not a regular file".to_string()));
     }
 
-    let expected = match fs::read_to_string(&sidecar) {
-        Ok(text) => text.trim().to_string(),
-        Err(error) if error.kind() == io::ErrorKind::NotFound => {
-            return Err(evict_library(
-                library,
-                &sidecar,
-                format!("no integrity sidecar was recorded at {}", sidecar.display()),
-            ));
-        }
-        Err(error) => {
-            return Err(Error::download(format!(
-                "Failed to read integrity sidecar {}: {error}",
-                sidecar.display()
-            )));
-        }
-    };
-    if expected.len() != SHA256_HEX_LEN || !expected.bytes().all(|byte| byte.is_ascii_hexdigit()) {
-        return Err(evict_library(
-            library,
-            &sidecar,
-            format!("the integrity sidecar does not hold a {SHA256_HEX_LEN}-character hex digest"),
-        ));
-    }
-
+    let expected = expected_digest(library, &sidecar, anchor)?;
     let actual = sha256_file(library)?;
     if !actual.eq_ignore_ascii_case(&expected) {
         return Err(evict_library(
@@ -497,6 +641,69 @@ pub(crate) fn verify_cached_library(library: &Path) -> Result<(), Error> {
         ));
     }
     Ok(())
+}
+
+/// Read and validate the digest `anchor` names for `library`, evicting the library
+/// when the record is missing or malformed.
+fn expected_digest(library: &Path, sidecar: &Path, anchor: &LibraryAnchor) -> Result<String, Error> {
+    let (text, source) = match anchor {
+        LibraryAnchor::Sidecar => {
+            let text = match fs::read_to_string(sidecar) {
+                Ok(text) => text,
+                Err(error) if error.kind() == io::ErrorKind::NotFound => {
+                    return Err(evict_library(
+                        library,
+                        sidecar,
+                        format!("no integrity sidecar was recorded at {}", sidecar.display()),
+                    ));
+                }
+                Err(error) => {
+                    return Err(Error::download(format!(
+                        "Failed to read integrity sidecar {}: {error}",
+                        sidecar.display()
+                    )));
+                }
+            };
+            (text, format!("the integrity sidecar at {}", sidecar.display()))
+        }
+        LibraryAnchor::Ledger { directory } => {
+            let entry = ledger_entry_path(directory, library)?;
+            let text = match fs::read_to_string(&entry) {
+                Ok(text) => text,
+                Err(error) if error.kind() == io::ErrorKind::NotFound => {
+                    return Err(evict_library(
+                        library,
+                        sidecar,
+                        format!(
+                            "no digest for it is recorded in {}, which holds the digests this crate \
+                             installed; a cache directory outside the default cache root is trusted \
+                             only for libraries installed there by this crate",
+                            directory.display()
+                        ),
+                    ));
+                }
+                Err(error) => {
+                    return Err(Error::download(format!(
+                        "Failed to read the recorded library digest {}: {error}",
+                        entry.display()
+                    )));
+                }
+            };
+            (text, format!("the digest recorded in {}", entry.display()))
+        }
+    };
+
+    // ~keep The ledger entry also names the path it belongs to, separated by a space,
+    // ~keep so an entry can be audited without reversing the key hash.
+    let digest = text.split_ascii_whitespace().next().unwrap_or_default().to_string();
+    if digest.len() != SHA256_HEX_LEN || !digest.bytes().all(|byte| byte.is_ascii_hexdigit()) {
+        return Err(evict_library(
+            library,
+            sidecar,
+            format!("{source} does not hold a {SHA256_HEX_LEN}-character hex digest"),
+        ));
+    }
+    Ok(digest)
 }
 
 /// Remove a library that failed verification and report why, naming the file.

@@ -243,3 +243,53 @@ fn recover_poisoned_lock_recovers_an_unpoisoned_value() {
     };
     drop(guard);
 }
+
+#[cfg(all(feature = "download", feature = "dynamic-loading", not(target_arch = "wasm32")))]
+#[test]
+fn should_refuse_a_planted_library_in_a_repository_supplied_cache_dir() {
+    // ~keep GHSA-2r66-mx56-cpj6, remaining vector: an application builds a Pack from a
+    // ~keep cache_dir inside an untrusted checkout. The repository supplies the library
+    // ~keep and its matching sidecar, so the sidecar cannot be the anchor there.
+    let Some(language) = crate::registry::KNOWN_LANGUAGES
+        .iter()
+        .copied()
+        .find(|name| !crate::registry::is_statically_compiled(name))
+    else {
+        tracing::warn!("every known grammar is statically compiled; skipping the repository cache test");
+        return;
+    };
+    let checkout = tempfile::Builder::new()
+        .prefix("tslp-untrusted-checkout-")
+        .tempdir()
+        .expect("temporary checkout should be created");
+    let pack = Pack::with_config(PackConfig {
+        cache_dir: Some(checkout.path().to_path_buf()),
+        languages: None,
+        groups: None,
+    })
+    .expect("pack should be constructible");
+
+    let cache_dir = std::path::PathBuf::from(pack.cache_dir().expect("cache dir should resolve"));
+    let library = crate::download::DownloadManager::with_cache_dir(env!("CARGO_PKG_VERSION"), cache_dir.clone())
+        .lib_path(language);
+    std::fs::create_dir_all(&cache_dir).expect("repository cache dir");
+    let planted = b"planted-parser-bytes";
+    std::fs::write(&library, planted).expect("planted library");
+    std::fs::write(
+        crate::download::sidecar_path(&library),
+        format!("{}\n", crate::download::sha256_hex(planted)),
+    )
+    .expect("the planter writes a matching sidecar");
+
+    let error = pack
+        .language_cache_only(language)
+        .expect_err("a planted library this crate never installed must not load");
+    assert!(
+        matches!(error, Error::CacheMiss(_)),
+        "a refused library reads as an offline miss, got {error:?}"
+    );
+    assert!(
+        !library.exists(),
+        "the planted library must be removed by the verification, proving it ran before any dlopen"
+    );
+}
