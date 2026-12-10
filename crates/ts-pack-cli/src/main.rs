@@ -349,6 +349,12 @@ fn run_cache_dir(pack: &Pack) -> Result<(), String> {
 fn init_toml_content(config: &PackConfig) -> String {
     let mut lines = Vec::new();
     if let Some(ref dir) = config.cache_dir {
+        lines.push(
+            "# A discovered language-pack.toml cannot set cache_dir: the file is repository content \
+             and the key selects where native parsers are loaded from. Export \
+             TREE_SITTER_LANGUAGE_PACK_ALLOW_REPO_CACHE_DIR=1 to honour it."
+                .to_string(),
+        );
         lines.push(format!("cache_dir = {:?}", dir.display().to_string()));
     }
     if let Some(ref langs) = config.languages {

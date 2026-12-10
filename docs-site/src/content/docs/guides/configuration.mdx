@@ -44,7 +44,9 @@ languages = ["python", "javascript", "typescript", "rust"]
 # and it currently defines exactly one: "all". Enumerate with manifest_groups().
 # groups = ["all"]
 
-# Optional: custom cache directory
+# Optional: custom cache directory. Ignored when this file is *discovered* from a
+# repository (see "Cache directory from a discovered file" below); set
+# TREE_SITTER_LANGUAGE_PACK_ALLOW_REPO_CACHE_DIR=1 to honour it.
 # cache_dir = ".cache/ts-pack"
 ```
 
@@ -58,6 +60,22 @@ The library searches for `language-pack.toml` in this order:
 2. `$XDG_CONFIG_HOME/tree-sitter-language-pack/config.toml` (`~/.config/tree-sitter-language-pack/config.toml` on Linux/macOS)
 
 CLI flags override config file settings.
+
+### Cache directory from a discovered file
+
+`cache_dir` is ignored when a `language-pack.toml` found by walking the current directory
+and its parents sets it, and a warning names the file and the key. That file is repository
+content, and the key selects the directory native parser libraries are loaded from, so
+honouring it would let a repository run its author's code inside your process. The rest of
+the configuration (which languages to warm) still applies.
+
+Every other source keeps working, because it expresses your own choice rather than a
+repository's: a `PackConfig` built in code, `PackConfig::from_toml_file`, the
+`TREE_SITTER_LANGUAGE_PACK_CACHE_DIR` environment variable, and the user-level config under
+`$XDG_CONFIG_HOME`.
+
+Set `TREE_SITTER_LANGUAGE_PACK_ALLOW_REPO_CACHE_DIR=1` to opt back in for a repository you
+trust.
 
 ### Monorepo example
 
@@ -81,8 +99,8 @@ languages = [
     "json",
 ]
 
-# Shared cache across all sub-projects
-cache_dir = ".cache/tree-sitter"
+# A discovered file cannot set cache_dir. Point the environment variable at the
+# shared cache instead: TREE_SITTER_LANGUAGE_PACK_CACHE_DIR=.cache/tree-sitter
 ```
 
 ## Programmatic API
