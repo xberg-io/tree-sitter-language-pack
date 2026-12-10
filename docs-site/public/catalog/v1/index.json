@@ -1,7 +1,7 @@
 {
   "schema": "tree-sitter-language-pack/catalog/v1",
   "pack": {
-    "version": "2.1.0",
+    "version": "2.1.1",
     "lock_schema": "tree-sitter-language-pack/grammar-lock/v1",
     "tree_sitter": "0.27.1"
   },
