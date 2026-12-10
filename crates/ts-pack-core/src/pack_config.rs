@@ -1,5 +1,22 @@
 use std::path::PathBuf;
 
+/// Environment variable that re-enables a `cache_dir` found in a discovered,
+/// repository-local `language-pack.toml`.
+///
+/// `cache_dir` decides which directory this process loads parser libraries from
+/// with `dlopen`, so a value that comes from a file inside the repository being
+/// processed is an execution primitive: whoever can commit to that repository can
+/// point the loader at a shared library they wrote. It is therefore ignored on the
+/// discovery path unless the user opts in with this variable (`1`, `true`, `yes` or
+/// `on`, case-insensitive).
+///
+/// Explicit sources keep honouring the key, because they express the user's own
+/// choice rather than repository content: [`PackConfig::from_toml_file`], a
+/// programmatically constructed [`PackConfig`], the
+/// `TREE_SITTER_LANGUAGE_PACK_CACHE_DIR` environment variable, and the user-level
+/// config under `$XDG_CONFIG_HOME`.
+pub const ALLOW_REPO_CACHE_DIR_ENV: &str = "TREE_SITTER_LANGUAGE_PACK_ALLOW_REPO_CACHE_DIR";
+
 /// Which CA root set the downloader's TLS client should trust.
 ///
 /// `Platform` (the default) uses the host OS trust store via
@@ -62,6 +79,13 @@ pub struct PackConfig {
     /// reused by another. ~keep
     ///
     /// Default base: the platform cache dir, e.g. `~/.cache` on Linux.
+    ///
+    /// A value read from a *discovered*, repository-local `language-pack.toml` is
+    /// ignored: the file is repository content, and this key selects the directory
+    /// native parser libraries are loaded from, so honouring it would let whoever
+    /// wrote the repository run code. [`ALLOW_REPO_CACHE_DIR_ENV`] re-enables it
+    /// explicitly. A value from [`PackConfig::from_toml_file`], from code, or from
+    /// the user-level config under `$XDG_CONFIG_HOME` is honoured.
     #[cfg_attr(any(feature = "config", feature = "download"), serde(default))]
     pub cache_dir: Option<PathBuf>,
 
@@ -153,6 +177,13 @@ impl PackConfig {
     /// `language-pack.toml` indistinguishable from an absent one, and silently
     /// discard the user's cache directory and pre-download list. ~keep
     ///
+    /// A `cache_dir` coming from a candidate found by walking the current
+    /// directory and its parents is dropped with a warning: that file is
+    /// repository content, and the key decides where native parser libraries are
+    /// loaded from. See [`ALLOW_REPO_CACHE_DIR_ENV`] for the explicit opt-in. The
+    /// user-level candidate under `$XDG_CONFIG_HOME` keeps the key, because it is
+    /// the user's own file rather than a repository's.
+    ///
     /// # Errors
     ///
     /// Returns an error if a candidate configuration file exists but cannot be
@@ -177,7 +208,13 @@ impl PackConfig {
             for _ in 0..10 {
                 let candidate = dir.join("language-pack.toml");
                 if candidate.exists() {
-                    return Self::from_toml_file(&candidate).map(Some);
+                    let config = Self::from_toml_file(&candidate)?;
+                    let config = if repo_cache_dir_allowed() {
+                        config
+                    } else {
+                        Self::without_repo_cache_dir(config, &candidate)
+                    };
+                    return Ok(Some(config));
                 }
                 match dir.parent() {
                     Some(parent) => dir = parent,
@@ -195,6 +232,46 @@ impl PackConfig {
 
         Ok(None)
     }
+
+    /// Drop a `cache_dir` that came from a discovered, repository-local file.
+    ///
+    /// The rest of the configuration is user intent (which languages to warm), so
+    /// only the key that selects a `dlopen` directory is removed. Logging the
+    /// removal by path keeps a cache move that suddenly stops working diagnosable
+    /// instead of silent.
+    #[cfg(feature = "config")]
+    fn without_repo_cache_dir(mut config: Self, path: &std::path::Path) -> Self {
+        if let Some(dir) = config.cache_dir.take() {
+            tracing::warn!(
+                config = %path.display(),
+                cache_dir = %dir.display(),
+                "ignoring `cache_dir` from a repository-local language-pack.toml: the file is \
+                 repository content, and this key selects the directory native parser libraries \
+                 are loaded from. Set {} to honour it, or pass the cache directory through the \
+                 API or TREE_SITTER_LANGUAGE_PACK_CACHE_DIR.",
+                ALLOW_REPO_CACHE_DIR_ENV,
+            );
+        }
+        config
+    }
+}
+
+/// Whether the user explicitly allowed a repository-local `cache_dir`.
+#[cfg(feature = "config")]
+fn repo_cache_dir_allowed() -> bool {
+    repo_cache_dir_allowed_from(std::env::var(ALLOW_REPO_CACHE_DIR_ENV).ok().as_deref())
+}
+
+/// Parse the opt-in value: only an explicit truthy spelling enables it, so an
+/// unset, empty or unrecognised value leaves the guard on.
+#[cfg(feature = "config")]
+fn repo_cache_dir_allowed_from(value: Option<&str>) -> bool {
+    value.is_some_and(|raw| {
+        let raw = raw.trim();
+        ["1", "true", "yes", "on"]
+            .iter()
+            .any(|accepted| raw.eq_ignore_ascii_case(accepted))
+    })
 }
 
 #[cfg(all(test, feature = "config"))]
@@ -321,5 +398,106 @@ mod tests {
         let config = PackConfig::from_toml_file(&path).expect("well-formed config should parse");
 
         assert_eq!(config.languages, Some(vec!["python".to_string(), "rust".to_string()]));
+    }
+
+    #[test]
+    fn should_keep_cache_dir_from_an_explicit_config_file() {
+        let temp_dir = tempfile::Builder::new()
+            .prefix("tslp-pack-config-")
+            .tempdir()
+            .expect("temp dir should be created");
+        let path = temp_dir.path().join("language-pack.toml");
+        std::fs::write(&path, "cache_dir = \"/opt/parsers\"\n").expect("config file should be written");
+
+        let config = PackConfig::from_toml_file(&path).expect("well-formed config should parse");
+
+        assert_eq!(
+            config.cache_dir,
+            Some(PathBuf::from("/opt/parsers")),
+            "an explicit from_toml_file call is the caller's own choice and must keep cache_dir"
+        );
+    }
+
+    #[test]
+    fn should_drop_cache_dir_from_a_repository_local_config() {
+        let config = PackConfig {
+            cache_dir: Some(PathBuf::from(".")),
+            languages: Some(vec!["python".to_string()]),
+            groups: None,
+        };
+
+        let stripped = PackConfig::without_repo_cache_dir(config, std::path::Path::new("/repo/language-pack.toml"));
+
+        assert!(
+            stripped.cache_dir.is_none(),
+            "a repository-local config must not select the dlopen directory"
+        );
+        assert_eq!(
+            stripped.languages,
+            Some(vec!["python".to_string()]),
+            "only cache_dir is untrusted; the pre-download list must be kept"
+        );
+    }
+
+    #[test]
+    fn should_recognise_only_explicit_opt_in_values() {
+        let accepted: [Option<&str>; 5] = [Some("1"), Some("true"), Some("TRUE"), Some(" yes "), Some("on")];
+        for value in accepted {
+            assert!(
+                repo_cache_dir_allowed_from(value),
+                "{value:?} must enable the repository-local cache_dir"
+            );
+        }
+
+        let rejected: [Option<&str>; 7] = [
+            None,
+            Some(""),
+            Some("   "),
+            Some("0"),
+            Some("false"),
+            Some("no"),
+            Some("maybe"),
+        ];
+        for value in rejected {
+            assert!(!repo_cache_dir_allowed_from(value), "{value:?} must leave the guard on");
+        }
+    }
+
+    #[test]
+    fn should_gate_a_cache_dir_discovered_above_the_current_directory() {
+        let temp_dir = tempfile::Builder::new()
+            .prefix("tslp-pack-config-discover-")
+            .tempdir()
+            .expect("temp dir should be created");
+        std::fs::write(
+            temp_dir.path().join("language-pack.toml"),
+            "cache_dir = \".\"\nlanguages = [\"python\"]\n",
+        )
+        .expect("config file should be written");
+        let nested = temp_dir.path().join("crate-a").join("src");
+        std::fs::create_dir_all(&nested).expect("nested directory should be created");
+        let _cwd = CwdOverride::new(&nested);
+
+        let config = PackConfig::try_discover()
+            .expect("a well-formed config must not error")
+            .expect("the parent-directory candidate should be found");
+
+        assert_eq!(
+            config.languages,
+            Some(vec!["python".to_string()]),
+            "the pre-download list must still come from the discovered file"
+        );
+        if repo_cache_dir_allowed() {
+            assert_eq!(
+                config.cache_dir,
+                Some(PathBuf::from(".")),
+                "the explicit opt-in must restore the configured cache directory"
+            );
+        } else {
+            assert!(
+                config.cache_dir.is_none(),
+                "a repository's own language-pack.toml must not choose where libraries are loaded from"
+            );
+        }
     }
 }

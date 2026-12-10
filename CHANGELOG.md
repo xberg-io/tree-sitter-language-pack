@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Security
+
+- Ignore `cache_dir` when it comes from a `language-pack.toml` discovered by walking the current directory and its parents. That file is repository content, and the key selects the directory native parser libraries are loaded from, so a repository could ship a library and have its constructors run inside the process of anyone who ran `ts-pack`, the MCP server, or an application calling `Pack::discover()` in the checkout. The key is honoured again when `TREE_SITTER_LANGUAGE_PACK_ALLOW_REPO_CACHE_DIR` is set, and is unchanged for `PackConfig::from_toml_file`, a programmatic `PackConfig`, `TREE_SITTER_LANGUAGE_PACK_CACHE_DIR` and the user-level config under `$XDG_CONFIG_HOME`. GHSA-2r66-mx56-cpj6.
+
+### Changed
+
+- Ignoring a discovered `cache_dir` is a behaviour change for a repository that relied on a relative shared cache: point `TREE_SITTER_LANGUAGE_PACK_CACHE_DIR` at it, or set `TREE_SITTER_LANGUAGE_PACK_ALLOW_REPO_CACHE_DIR`. Discovery logs a warning naming the file and the key, and `ts-pack init --cache-dir` writes a comment about the opt-in above it.
+
 ## [2.1.0] - 2026-12-08
 
 ### Added

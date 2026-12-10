@@ -36,7 +36,7 @@ date rather than let the report go quiet.
 
 ## Scope
 
-This package builds and ships **native parsers** that run over untrusted source code. In scope: memory-safety faults in the C grammar or binding layer (out-of-bounds reads, use-after-free), stack exhaustion from deeply nested input, unbounded memory use from crafted files, and build scripts that fetch or execute unverified remote content.
+This package builds and ships **native parsers** that run over untrusted source code. In scope: memory-safety faults in the C grammar or binding layer (out-of-bounds reads, use-after-free), stack exhaustion from deeply nested input, unbounded memory use from crafted files, build scripts that fetch or execute unverified remote content, and trust-boundary faults where repository content — a config file, a cache path, or a value a repository can influence — decides which native code this package loads and runs.
 
 ## Out of scope
 
