@@ -1,5 +1,5 @@
 [workspace]
-alef_version = "0.135.16"
+alef_version = "0.135.17"
 languages = [
   "python",
   "node",
@@ -1379,6 +1379,10 @@ options_type = "ProcessConfig"
 
 [crates.e2e.call.overrides.elixir]
 options_type = "ProcessConfig"
+# ~keep `ProcessConfig.features` is a `Vec<Feature>`; the NIF decodes it from atoms, so the
+# ~keep generator must render the fixture's snake_case strings as `[:structure, ...]`. Declaring
+# ~keep the field here is what makes the options-struct renderer take the enum branch. ~keep
+enum_fields = { features = "Feature" }
 
 [crates.e2e.call.overrides.c]
 function = "ts_pack_process"
