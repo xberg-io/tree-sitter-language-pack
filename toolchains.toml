@@ -1,4 +1,4 @@
-baseline = "v1.26.0"
+baseline = "v1.27.6"
 task_sets = [
   "alef",
   "alef-bindings",
@@ -16,10 +16,6 @@ task_sets = [
   "plugin-runtime",
   "rust",
 ]
-
-[overrides."github:xberg-io/alef"]
-version = "0.135.1"
-reason = "alef.toml pins alef_version 0.135.1 and the committed bindings are generated with it; alef moves with a regeneration, not with the baseline"
 
 [overrides.pnpm]
 version = "12.26.0"
