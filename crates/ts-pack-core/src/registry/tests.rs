@@ -479,18 +479,21 @@ fn should_agree_with_resolve_alias_for_every_alias_in_the_table() {
 #[cfg(all(feature = "dynamic-loading", feature = "download", not(target_arch = "wasm32")))]
 mod verified_cache {
     use super::super::{LanguageRegistry, lib_path_in};
-    use crate::download::sidecar_path;
+    use crate::download::{LibraryAnchor, sidecar_path};
     use crate::error::Error;
 
-    #[test]
-    fn should_evict_a_verified_cache_library_modified_after_install() {
-        // ~keep A statically compiled grammar never consults the cache, so the eviction path
-        // ~keep only exists for a language this build loads dynamically.
-        let Some(language) = crate::registry::KNOWN_LANGUAGES
+    /// First known grammar this build loads dynamically; a statically compiled one
+    /// never consults the cache, so the verification path would not run.
+    fn dynamic_language() -> Option<&'static str> {
+        crate::registry::KNOWN_LANGUAGES
             .iter()
             .copied()
             .find(|name| !crate::registry::is_statically_compiled(name))
-        else {
+    }
+
+    #[test]
+    fn should_evict_a_verified_cache_library_modified_after_install() {
+        let Some(language) = dynamic_language() else {
             tracing::warn!("every known grammar is statically compiled; skipping the cache eviction test");
             return;
         };
@@ -508,7 +511,7 @@ mod verified_cache {
 
         let registry = LanguageRegistry::new();
         registry
-            .try_add_verified_libs_dir(dir.path().to_path_buf())
+            .try_add_verified_libs_dir(dir.path().to_path_buf(), LibraryAnchor::Sidecar)
             .expect("registering the verified cache should succeed");
 
         std::fs::write(&library, b"tampered-bytes").expect("tamper with the cached library");
@@ -525,5 +528,56 @@ mod verified_cache {
             "the refused library must be removed so the next use re-downloads"
         );
         assert!(!sidecar_path(&library).exists(), "its sidecar must be removed too");
+    }
+
+    #[test]
+    fn should_refuse_a_planted_library_with_a_matching_sidecar_before_dlopen() {
+        // ~keep GHSA-2r66-mx56-cpj6: a directory outside the default cache root can be
+        // ~keep written by whoever supplies it, so it must be anchored on the ledger this
+        // ~keep crate keeps under that root. A planted library plus its own sidecar is not
+        // ~keep just evicted here — it is refused before `dlopen`, so its constructors never run.
+        let Some(language) = dynamic_language() else {
+            tracing::warn!("every known grammar is statically compiled; skipping the planted-library test");
+            return;
+        };
+        let dir = tempfile::Builder::new()
+            .prefix("tslp-planted-cache-")
+            .tempdir()
+            .expect("temporary cache directory should be created");
+        let ledger = dir.path().join("ledger");
+        let library = lib_path_in(dir.path(), language);
+        let planted = b"planted-parser-bytes";
+        std::fs::write(&library, planted).expect("planted library");
+        std::fs::write(
+            sidecar_path(&library),
+            format!("{}\n", crate::download::sha256_hex(planted)),
+        )
+        .expect("the planter writes a matching sidecar");
+
+        let registry = LanguageRegistry::new();
+        registry
+            .try_add_verified_libs_dir(dir.path().to_path_buf(), LibraryAnchor::Ledger { directory: ledger })
+            .expect("registering the verified cache should succeed");
+
+        let error = registry
+            .get_language(language)
+            .expect_err("a planted library this crate never installed must be refused");
+        assert!(
+            matches!(error, Error::UntrustedLibrary { .. }),
+            "expected UntrustedLibrary before any dlopen, got {error:?}"
+        );
+        assert!(
+            registry
+                .dynamic_loader
+                .get_cached(language)
+                .expect("the loaded-grammar map must not be poisoned")
+                .is_none(),
+            "the refused library must not have been loaded"
+        );
+        assert!(!library.exists(), "the refused library must be removed");
+        assert!(
+            !sidecar_path(&library).exists(),
+            "its planted sidecar must be removed with it"
+        );
     }
 }

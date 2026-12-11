@@ -15,7 +15,22 @@ fn temp_cache_dir() -> tempfile::TempDir {
 }
 
 fn manager_for_temp_dir(temp_dir: &tempfile::TempDir) -> DownloadManager {
-    DownloadManager::with_cache_dir("test", temp_dir.path().join("libs"))
+    // ~keep A temp ledger keeps the installed-digest records out of the developer's real
+    // ~keep cache root, where production derives them from.
+    DownloadManager::with_cache_dir_and_ledger("test", temp_dir.path().join("libs"), temp_dir.path().join("ledger"))
+}
+
+impl DownloadManager {
+    /// Same as [`Self::with_cache_dir`], with an explicit ledger directory.
+    ///
+    /// Test seam only: production always derives the ledger from the resolved default
+    /// cache root, never from a caller-supplied cache directory.
+    pub(crate) fn with_cache_dir_and_ledger(version: &str, cache_dir: PathBuf, ledger_dir: PathBuf) -> Self {
+        Self {
+            ledger_dir: Some(ledger_dir),
+            ..Self::with_cache_dir(version, cache_dir)
+        }
+    }
 }
 
 fn compressed_tar(entries: &[(&str, &[u8])]) -> Vec<u8> {
@@ -243,13 +258,15 @@ fn should_report_cached_when_is_cached_is_given_an_alias_for_a_cached_language()
     let temp_dir = temp_cache_dir();
     let manager = manager_for_temp_dir(&temp_dir);
     let canonical_path = manager.lib_path("bash");
-    fs::create_dir_all(canonical_path.parent().unwrap()).expect("cache dir should be created");
-    fs::write(&canonical_path, b"stub-library-bytes").expect("stub library should be written");
-    fs::write(
-        sidecar_path(&canonical_path),
-        format!("{}\n", sha256_hex(b"stub-library-bytes")),
-    )
-    .expect("integrity sidecar should be written");
+    let filename = canonical_path
+        .file_name()
+        .expect("library path has a filename")
+        .to_string_lossy()
+        .into_owned();
+    let archive = compressed_tar(&[(&filename, b"stub-library-bytes")]);
+    manager
+        .extract_languages(&archive, &["bash"])
+        .expect("requested library should extract");
 
     assert!(
         manager.is_cached("shell"),

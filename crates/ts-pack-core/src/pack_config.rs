@@ -86,6 +86,11 @@ pub struct PackConfig {
     /// wrote the repository run code. [`ALLOW_REPO_CACHE_DIR_ENV`] re-enables it
     /// explicitly. A value from [`PackConfig::from_toml_file`], from code, or from
     /// the user-level config under `$XDG_CONFIG_HOME` is honoured.
+    ///
+    /// A base that resolves outside the default cache root is verified against a
+    /// ledger of the digests this crate installed, kept under the default root,
+    /// rather than against the sidecar next to each library: whoever supplies this
+    /// directory can write both a library and its sidecar. GHSA-2r66-mx56-cpj6.
     #[cfg_attr(any(feature = "config", feature = "download"), serde(default))]
     pub cache_dir: Option<PathBuf>,
 

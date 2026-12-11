@@ -529,7 +529,11 @@ impl Pack {
             return Ok(());
         }
         crate::download::verify_cache_dir_if_present(&cache_dir)?;
-        self.registry.try_add_verified_libs_dir(cache_dir.clone())?;
+        // ~keep Decide the anchor where the cache directory is known: the default root
+        // ~keep trusts the sidecars this crate writes there, any other directory is
+        // ~keep anchored on the ledger kept under that root.
+        let anchor = DownloadManager::with_cache_dir(env!("CARGO_PKG_VERSION"), cache_dir.clone()).library_anchor()?;
+        self.registry.try_add_verified_libs_dir(cache_dir.clone(), anchor)?;
         *registered = Some(cache_dir);
         Ok(())
     }

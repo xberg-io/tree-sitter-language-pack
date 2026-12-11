@@ -19,10 +19,10 @@ mod transport;
 
 pub use bundle_hashes::BundleTrust;
 pub(crate) use cache::{
-    DownloadCacheLock, ensure_secure_cache_dir, sha256_hex, sidecar_path, verify_cache_dir_if_present,
-    verify_cached_library,
+    DownloadCacheLock, LibraryAnchor, ensure_secure_cache_dir, has_ledger_entry, install_library, sha256_hex,
+    sidecar_path, verify_cache_dir_if_present, verify_cached_library,
 };
-use cache::{atomic_copy_from_reader_with_digest, atomic_write, resolve_cache_base};
+use cache::{atomic_write, resolve_cache_base};
 use transport::{build_agent, custom_manifest_url, read_file_url, resolve_manifest_url, resolve_tls_roots};
 
 const GITHUB_RELEASE_BASE: &str = "https://github.com/xberg-io/tree-sitter-language-pack/releases/download";
@@ -132,6 +132,10 @@ pub struct LanguageInfo {
 pub struct DownloadManager {
     version: String,
     cache_dir: PathBuf,
+    /// Explicit ledger directory, used only by tests. Production derives it from
+    /// the resolved default cache root — see [`Self::ledger_dir`].
+    #[cfg_attr(alef, alef(skip))]
+    ledger_dir: Option<PathBuf>,
     manifest: Mutex<Option<ParserManifest>>,
     agent: ureq::Agent,
     #[cfg_attr(alef, alef(skip))]
@@ -193,6 +197,7 @@ impl DownloadManager {
         Self {
             version: version.to_string(),
             cache_dir,
+            ledger_dir: None,
             manifest: Mutex::new(None),
             agent: build_agent(mode),
             deadline,
@@ -426,13 +431,17 @@ impl DownloadManager {
     ///
     /// Accepts a language name or alias; resolution happens in [`Self::lib_path`].
     ///
-    /// A library is only "cached" once its integrity sidecar is present, the two
-    /// being written together when a bundle is unpacked. A library whose sidecar
-    /// is absent is re-downloaded rather than trusted; the full digest check
-    /// happens at load time (see `verify_cached_library`).
+    /// A library counts as cached once it carries the record this crate writes when
+    /// it unpacks: the integrity sidecar inside the default cache root, or a ledger
+    /// entry under that root for any other directory. A library without that record
+    /// was not installed by this crate and is re-downloaded rather than trusted; the
+    /// full digest check happens at load time (see `verify_cached_library`).
     pub(crate) fn is_cached(&self, name: &str) -> bool {
         let path = self.lib_path(name);
-        path.exists() && sidecar_path(&path).exists()
+        if !path.exists() {
+            return false;
+        }
+        self.library_anchor().is_ok_and(|anchor| anchor.is_recorded(&path))
     }
 
     /// Get the expected path for a language's shared library in the cache.
@@ -690,6 +699,7 @@ impl DownloadManager {
     /// publicly would allow callers to bypass the lock entirely.
     pub(crate) fn extract_languages(&self, archive_data: &[u8], names: &[&str]) -> Result<(), Error> {
         ensure_secure_cache_dir(&self.cache_dir)?;
+        let ledger_dir = self.ledger_dir()?;
 
         let decoder = zstd::Decoder::new(archive_data)
             .map_err(|e| Error::download(format!("Failed to decompress archive: {}", e)))?;
@@ -723,10 +733,7 @@ impl DownloadManager {
 
             if expected_files.contains_key(&filename) {
                 let dest = self.cache_dir.join(&filename);
-                // ~keep Atomic copy makes concurrent readers see the complete library or nothing;
-                // ~keep the sidecar it writes is what the loader checks before `dlopen`.
-                atomic_copy_from_reader_with_digest(&dest, &mut entry)
-                    .map_err(|e| Error::download(format!("Failed to extract {}: {}", filename, e)))?;
+                install_library(&dest, &mut entry, &ledger_dir, &filename)?;
                 extracted_files.insert(filename);
             }
         }
@@ -831,6 +838,8 @@ impl DownloadManager {
     /// See #107. ~keep
     fn extract_all_libs(&self, archive_data: &[u8]) -> Result<usize, Error> {
         ensure_secure_cache_dir(&self.cache_dir)?;
+        let ledger_dir = self.ledger_dir()?;
+        let anchor = self.library_anchor()?;
 
         let (lib_prefix, lib_ext) = if cfg!(target_os = "macos") {
             ("lib", "dylib")
@@ -863,12 +872,11 @@ impl DownloadManager {
 
             if is_lib {
                 let dest = self.cache_dir.join(&filename);
-                // ~keep Skip only a library whose integrity sidecar is present; a bare file was
-                // ~keep not installed by this version and would be evicted at load anyway.
-                if !(dest.exists() && sidecar_path(&dest).exists()) {
-                    // ~keep Atomic copy makes concurrent readers see the complete library or nothing.
-                    atomic_copy_from_reader_with_digest(&dest, &mut entry)
-                        .map_err(|e| Error::download(format!("Failed to extract {}: {}", filename, e)))?;
+                // ~keep Skip only a library that carries the record this crate would have
+                // ~keep written for it: a library plus sidecar nobody recorded was not installed
+                // ~keep by this version, so it is replaced rather than skipped and then evicted.
+                if !(dest.exists() && anchor.is_recorded(&dest)) {
+                    install_library(&dest, &mut entry, &ledger_dir, &filename)?;
                 }
             }
         }

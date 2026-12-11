@@ -77,6 +77,29 @@ repository's: a `PackConfig` built in code, `PackConfig::from_toml_file`, the
 Set `TREE_SITTER_LANGUAGE_PACK_ALLOW_REPO_CACHE_DIR=1` to opt back in for a repository you
 trust.
 
+### Verifying a cache directory you selected
+
+A cache directory other than the default root is trusted only for libraries this package
+installed there: the digest of each installed library is recorded in a ledger under the
+default cache root, and a library whose recorded digest is missing or differs is refused with
+`UntrustedLibrary` before any `dlopen`, then removed. The sidecar next to a library is a fast
+path for the default root only, because a directory you point the cache at can be written by
+whoever controls it — including a repository — and a planter writes the sidecar too.
+
+Two consequences worth knowing:
+
+- Copying a pre-populated cache directory to another machine, or baking one into a read-only
+  image, only keeps working when it is the default root (set
+  `TREE_SITTER_LANGUAGE_PACK_CACHE_DIR` to its base). If the ledger under the default root
+  cannot be written, installation fails with an error naming the ledger path, rather than
+  installing a library that would then be refused at load.
+- `TREE_SITTER_LANGUAGE_PACK_LIBS_DIR` is unaffected: it loads pre-staged libraries directly,
+  outside the download cache, and has never been integrity-checked.
+
+A cache base is treated as the default root purely by where it resolves to, so pointing
+`TREE_SITTER_LANGUAGE_PACK_CACHE_DIR` inside a repository makes that repository the default
+root, sidecar anchor included. Keep the cache base outside any checkout you do not trust.
+
 ### Monorepo example
 
 ```toml
@@ -327,7 +350,7 @@ ts-pack clean               # clear a corrupted cache
 
 `UnknownIssuer` / `invalid peer certificate` errors mean the chain GitHub serves is not in the trust store the downloader is configured to use. The default (Platform mode) already reads the host trust store; if you set `TREE_SITTER_LANGUAGE_PACK_TLS_ROOTS=webpki` explicitly, switch back to `platform` (or unset the variable). If `curl https://github.com` also fails on the same host with the same error, fix the host trust store first — the language pack honours it.
 
-For offline environments: pre-download on a machine with network access, then copy the cache directory to the target machine. See [Docker](/guides/docker/) for baking parsers into a container image.
+For offline environments: pre-download on a machine with network access, then copy the cache directory to the target machine, keeping it at the same default-root location (or set `TREE_SITTER_LANGUAGE_PACK_CACHE_DIR` to its base there). A cache copied to a *non-default* directory is only accepted for libraries whose digests the target's ledger records, so the copied libraries are re-downloaded instead. See [Docker](/guides/docker/) for baking parsers into a container image.
 
 **Disk space**
 

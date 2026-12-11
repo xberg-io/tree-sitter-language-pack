@@ -1,5 +1,7 @@
 use ahash::{AHashMap, AHashSet};
 use std::borrow::Cow;
+#[cfg(all(feature = "dynamic-loading", feature = "download"))]
+use std::path::Path;
 #[cfg(feature = "dynamic-loading")]
 use std::path::PathBuf;
 #[cfg(feature = "dynamic-loading")]
@@ -167,6 +169,8 @@ mod dynamic {
 
     use crate::error::Error;
 
+    use super::LibraryVerification;
+
     pub(crate) struct DynamicLoader {
         pub(crate) dynamic_names: Vec<&'static str>,
     }
@@ -193,7 +197,7 @@ mod dynamic {
             &self,
             name: &str,
             _dir: &std::path::Path,
-            _requires_sidecar: bool,
+            _verification: Option<&LibraryVerification>,
         ) -> Result<Language, Error> {
             Err(Error::DynamicLoad(format!(
                 "Dynamic loading is unsupported on wasm32 (requested '{name}')"
@@ -216,6 +220,8 @@ mod dynamic {
     use tree_sitter::Language;
 
     use crate::error::Error;
+
+    use super::LibraryVerification;
 
     // ~keep INVARIANT: nothing in this crate ever removes or clears an entry from this
     // ~keep map — the only mutation site is the guarded `insert` in
@@ -284,16 +290,17 @@ mod dynamic {
         /// Load a language from a specific directory (e.g. download cache).
         /// The loaded library is stored in the shared cache.
         ///
-        /// A directory registered as verified requires the integrity sidecar
-        /// extraction writes next to each library, and hashes the file before the
+        /// A verified directory requires the record this crate wrote for the
+        /// library — the sidecar inside the default cache root, or a ledger entry
+        /// under it for any other directory — and hashes the file before the
         /// `dlopen`. A library that fails is removed and reported as
-        /// [`Error::UntrustedLibrary`], so acquisition re-downloads it instead of
-        /// loading unverified bytes.
+        /// [`Error::UntrustedLibrary`], so acquisition reinstalls it instead of
+        /// loading bytes this crate did not install.
         pub(crate) fn load_from_dir(
             &self,
             name: &str,
             dir: &std::path::Path,
-            requires_sidecar: bool,
+            verification: Option<&LibraryVerification>,
         ) -> Result<Language, Error> {
             let lib_path = super::lib_path_in(dir, name);
             if !lib_path.exists() {
@@ -303,10 +310,12 @@ mod dynamic {
                     lib_path.display()
                 )));
             }
-            if requires_sidecar {
-                #[cfg(feature = "download")]
-                crate::download::verify_cached_library(&lib_path)?;
-                #[cfg(not(feature = "download"))]
+            #[cfg(feature = "download")]
+            if let Some(verification) = verification {
+                crate::download::verify_cached_library(&lib_path, &verification.anchor())?;
+            }
+            #[cfg(not(feature = "download"))]
+            if verification.is_some() {
                 return Err(Error::DynamicLoad(format!(
                     "Parser library {} must be integrity-checked, which requires the `download` feature",
                     lib_path.display()
@@ -424,12 +433,62 @@ mod dynamic {
 pub(crate) struct LibraryDir {
     /// Directory holding the parser libraries.
     pub(crate) path: PathBuf,
-    /// Whether a library must carry the integrity sidecar extraction writes.
+    /// How a library from this directory is verified before `dlopen`.
     ///
     /// The download cache sets this; a directory a caller registered through the
-    /// public [`LanguageRegistry::add_extra_libs_dir`] keeps the historical
-    /// unverified behaviour, because hand-built libraries have no sidecar.
-    pub(crate) requires_sidecar: bool,
+    /// historical unverified path keeps `None`, because hand-built libraries were
+    /// never recorded by this crate.
+    pub(crate) verification: Option<LibraryVerification>,
+}
+
+/// Which record anchors the digest of a library in a verified [`LibraryDir`].
+///
+/// Only a build with the `download` feature can check a digest, and only it
+/// registers a verified directory, so this type is never constructed without it.
+#[cfg(feature = "dynamic-loading")]
+#[cfg_attr(not(feature = "download"), allow(dead_code))]
+#[derive(Debug, Clone)]
+pub(crate) enum LibraryVerification {
+    /// The sidecar next to the library. Used for the resolved default cache root, a
+    /// directory only this crate writes.
+    Sidecar,
+    /// The digest ledger under the private default cache root. Used for every cache
+    /// directory a caller or the environment can point anywhere, because whoever
+    /// supplies it can write both a library and its sidecar.
+    Ledger {
+        /// Ledger directory holding the recorded digests.
+        directory: PathBuf,
+    },
+}
+
+#[cfg(feature = "dynamic-loading")]
+impl LibraryVerification {
+    /// The anchor for the expected digest.
+    #[cfg(feature = "download")]
+    fn anchor(&self) -> crate::download::LibraryAnchor {
+        match self {
+            Self::Sidecar => crate::download::LibraryAnchor::Sidecar,
+            Self::Ledger { directory } => crate::download::LibraryAnchor::Ledger {
+                directory: directory.clone(),
+            },
+        }
+    }
+}
+
+#[cfg(feature = "dynamic-loading")]
+impl LibraryDir {
+    /// Whether `library` carries the record this crate writes for it, without
+    /// hashing the file. A library that fails this check is not reported as
+    /// present, the same condition [`LanguageRegistry::get_language`] refuses to
+    /// load it under.
+    #[cfg(feature = "download")]
+    fn is_recorded(&self, library: &Path) -> bool {
+        match &self.verification {
+            None => true,
+            Some(LibraryVerification::Sidecar) => crate::download::sidecar_path(library).exists(),
+            Some(LibraryVerification::Ledger { directory }) => crate::download::has_ledger_entry(directory, library),
+        }
+    }
 }
 
 /// Thread-safe registry of tree-sitter language parsers.
@@ -471,8 +530,8 @@ impl LanguageRegistry {
     /// Add an additional directory to search for dynamic libraries, reporting failure.
     ///
     /// Registered directories keep the historical unverified behaviour: hand-built
-    /// libraries have no integrity sidecar. The download cache registers itself
-    /// through [`Self::try_add_verified_libs_dir`] instead.
+    /// libraries were never recorded by this crate. The download cache registers
+    /// itself through [`Self::try_add_verified_libs_dir`] instead.
     ///
     /// # Errors
     ///
@@ -485,21 +544,33 @@ impl LanguageRegistry {
     pub(crate) fn try_add_extra_libs_dir(&self, dir: PathBuf) -> Result<(), Error> {
         self.try_add_library_dir(LibraryDir {
             path: dir,
-            requires_sidecar: false,
+            verification: None,
         })
     }
 
-    /// Register the download cache: every library it serves must carry the
-    /// integrity sidecar written at unpack time, and is hashed before `dlopen`.
+    /// Register the download cache: every library it serves must carry the record
+    /// this crate wrote when it installed it, and is hashed before `dlopen`.
+    ///
+    /// `verification` is decided where the cache directory is resolved, because only
+    /// there is it known whether the directory is this crate's default root or one a
+    /// caller supplied — see `DownloadManager::library_anchor`.
     ///
     /// Kept separate from the public [`Self::add_extra_libs_dir`] so a caller that
     /// points the registry at its own directory of compiled grammars is not
-    /// suddenly refused for lacking sidecars it was never given.
+    /// suddenly refused for lacking records it was never given.
     #[cfg(all(feature = "dynamic-loading", feature = "download"))]
-    pub(crate) fn try_add_verified_libs_dir(&self, dir: PathBuf) -> Result<(), Error> {
+    pub(crate) fn try_add_verified_libs_dir(
+        &self,
+        dir: PathBuf,
+        verification: crate::download::LibraryAnchor,
+    ) -> Result<(), Error> {
+        let verification = match verification {
+            crate::download::LibraryAnchor::Sidecar => LibraryVerification::Sidecar,
+            crate::download::LibraryAnchor::Ledger { directory } => LibraryVerification::Ledger { directory },
+        };
         self.try_add_library_dir(LibraryDir {
             path: dir,
-            requires_sidecar: true,
+            verification: Some(verification),
         })
     }
 
@@ -591,7 +662,7 @@ impl LanguageRegistry {
             for extra_dir in extra_dirs.iter() {
                 match self
                     .dynamic_loader
-                    .load_from_dir(name, &extra_dir.path, extra_dir.requires_sidecar)
+                    .load_from_dir(name, &extra_dir.path, extra_dir.verification.as_ref())
                 {
                     Ok(language) => return Ok(language),
                     // ~keep Simply absent from this directory: keep searching the remaining ones.
@@ -646,10 +717,11 @@ impl LanguageRegistry {
                     let Some(lang) = lang_name_from_lib_filename(&name) else {
                         continue;
                     };
-                    // ~keep A verified cache reports a library only once its integrity sidecar
-                    // ~keep exists, the same condition `get_language` requires to load it.
+                    // ~keep A verified cache reports a library only once it carries the record
+                    // ~keep this crate writes for it, the same condition `get_language` uses to
+                    // ~keep decide it may load the file at all.
                     #[cfg(feature = "download")]
-                    if extra_dir.requires_sidecar && !crate::download::sidecar_path(&entry.path()).exists() {
+                    if !extra_dir.is_recorded(&entry.path()) {
                         continue;
                     }
                     seen.insert(Cow::Owned(lang));
@@ -755,14 +827,13 @@ impl LanguageRegistry {
             for extra_dir in extra_dirs.iter() {
                 let path = lib_path_in(&extra_dir.path, name);
                 #[cfg(feature = "download")]
-                if extra_dir.requires_sidecar {
-                    // ~keep A cached library is loadable only with the sidecar extraction wrote;
-                    // ~keep otherwise `get_language` would evict and re-download, so reporting it
-                    // ~keep as present would be a lie the next call contradicts.
-                    if path.exists() && crate::download::sidecar_path(&path).exists() {
-                        return true;
+                {
+                    // ~keep A cached library is loadable only with the record this crate wrote
+                    // ~keep for it; otherwise `get_language` refuses and the cache reinstalls it,
+                    // ~keep so reporting it as present would be a lie the next call contradicts.
+                    if !extra_dir.is_recorded(&path) {
+                        continue;
                     }
-                    continue;
                 }
                 if path.exists() {
                     return true;

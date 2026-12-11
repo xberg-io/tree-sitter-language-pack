@@ -63,17 +63,17 @@ fn acquisition_deadline_bounds_the_cross_process_lock_wait() {
 fn cache_only_presence_tracks_cache_files_and_survives_cleanup() {
     let temp_dir = temp_cache_dir();
     let dm = manager_for_temp_dir(&temp_dir);
-    fs::create_dir_all(dm.cache_dir()).expect("cache dir should be created");
-    fs::write(dm.lib_path("python"), b"cached-library").expect("cached library should be written");
-    // ~keep A library counts as cached only with the sidecar extraction writes; a bare file
-    // ~keep could be anything and is re-downloaded rather than trusted.
-    fs::write(
-        sidecar_path(&dm.lib_path("python")),
-        format!("{}\n", sha256_hex(b"cached-library")),
-    )
-    .expect("integrity sidecar should be written");
+    let filename = dm
+        .lib_path("python")
+        .file_name()
+        .expect("library path has a filename")
+        .to_string_lossy()
+        .into_owned();
+    let archive = compressed_tar(&[(&filename, b"cached-library")]);
+    dm.extract_languages(&archive, &["python"])
+        .expect("requested library should extract");
 
-    assert!(dm.is_cached("python"), "the written library must count as cached");
+    assert!(dm.is_cached("python"), "the installed library must count as cached");
     assert_eq!(dm.installed_languages(), vec!["python".to_string()]);
 
     dm.clean_cache().expect("clean_cache should succeed");

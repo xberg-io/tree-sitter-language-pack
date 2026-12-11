@@ -5,6 +5,16 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Security
+
+- Anchor the digest of a cached parser library outside the directory it lives in. Unpacking wrote a `.sha256` sidecar next to each library, and verification compared the two, which detects corruption but not substitution: a directory someone else controls can hold both a planted library and its matching sidecar. The default cache root still uses its sidecar — only this package writes there — while every other cache directory (a `PackConfig::cache_dir`, a `TREE_SITTER_LANGUAGE_PACK_CACHE_DIR`) is now verified against a ledger of the digests this crate installed, kept under the private default cache root and keyed by canonical library path. A planted library with a matching sidecar in such a directory is refused as `UntrustedLibrary` before `dlopen` and removed. This closes the remaining vector of GHSA-2r66-mx56-cpj6: an application that builds a `Pack` from a cache directory inside an untrusted repository, or a user who set `TREE_SITTER_LANGUAGE_PACK_ALLOW_REPO_CACHE_DIR`.
+
+### Changed
+
+- A cache directory other than the default root is trusted only for libraries this package installed there. Moving a pre-populated cache changes its paths, so its libraries are re-downloaded unless the directory is made the default root with `TREE_SITTER_LANGUAGE_PACK_CACHE_DIR`. Installing into a non-default directory now fails with an error naming the ledger path when the ledger under the default root cannot be written, instead of installing a library that would be refused at load.
+
 ## [2.1.1] - 2026-12-10
 
 ### Security

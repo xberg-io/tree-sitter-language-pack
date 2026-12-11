@@ -185,9 +185,13 @@ pub enum Error {
     /// A cached parser library failed verification before it was loaded.
     ///
     /// The digest recorded when the library was unpacked no longer matches the
-    /// file on disk (or the sidecar recording it is missing or malformed). The
-    /// library was removed, so the next acquisition downloads it again; offline,
-    /// the language is unavailable rather than silently loaded unverified.
+    /// file on disk, or the record itself is missing or malformed. Inside the
+    /// default cache root the record is the sidecar next to the library; any
+    /// other cache directory is anchored on the ledger of digests this crate
+    /// installed under that root, because whoever supplies such a directory can
+    /// write a library and its sidecar together. The library was removed, so the
+    /// next acquisition downloads or reinstalls it; offline, the language is
+    /// unavailable rather than silently loaded unverified.
     #[error("Cached parser library '{}' failed verification: {reason}", .path.display())]
     #[cfg_attr(alef, alef(error_code = 116))]
     UntrustedLibrary {
