@@ -5,22 +5,22 @@
     .minimum_zig_version = "0.17.0",
     .dependencies = .{
         .tree_sitter_language_pack_aarch64_apple_darwin = .{
-            .url = "https://github.com/xberg-io/tree-sitter-language-pack/releases/download/v2.1.1/tree-sitter-language-pack-zig-v2.1.1-aarch64-apple-darwin.tar.gz",
+            .url = "https://github.com/xberg-io/tree-sitter-language-pack/releases/download/v2.2.0/tree-sitter-language-pack-zig-v2.2.0-aarch64-apple-darwin.tar.gz",
             .hash = "tree_sitter_language_pack-2.1.0-jCz0Y9sfcACv9kLHSWZcAW7wMjTrjQopFs185M_etOxF",
             .lazy = true,
         },
         .tree_sitter_language_pack_aarch64_unknown_linux_gnu = .{
-            .url = "https://github.com/xberg-io/tree-sitter-language-pack/releases/download/v2.1.1/tree-sitter-language-pack-zig-v2.1.1-aarch64-unknown-linux-gnu.tar.gz",
+            .url = "https://github.com/xberg-io/tree-sitter-language-pack/releases/download/v2.2.0/tree-sitter-language-pack-zig-v2.2.0-aarch64-unknown-linux-gnu.tar.gz",
             .hash = "tree_sitter_language_pack-2.1.0-jCz0Y6uMdAAaLkC-ujJ-pS9poxeVJoP111p201LR9LUu",
             .lazy = true,
         },
         .tree_sitter_language_pack_x86_64_pc_windows_msvc = .{
-            .url = "https://github.com/xberg-io/tree-sitter-language-pack/releases/download/v2.1.1/tree-sitter-language-pack-zig-v2.1.1-x86_64-pc-windows-msvc.tar.gz",
+            .url = "https://github.com/xberg-io/tree-sitter-language-pack/releases/download/v2.2.0/tree-sitter-language-pack-zig-v2.2.0-x86_64-pc-windows-msvc.tar.gz",
             .hash = "tree_sitter_language_pack-2.1.0-jCz0Y8OwfQC8wwkpUTecD89E3WlWWh6fFMr2g1wY8yzz",
             .lazy = true,
         },
         .tree_sitter_language_pack_x86_64_unknown_linux_gnu = .{
-            .url = "https://github.com/xberg-io/tree-sitter-language-pack/releases/download/v2.1.1/tree-sitter-language-pack-zig-v2.1.1-x86_64-unknown-linux-gnu.tar.gz",
+            .url = "https://github.com/xberg-io/tree-sitter-language-pack/releases/download/v2.2.0/tree-sitter-language-pack-zig-v2.2.0-x86_64-unknown-linux-gnu.tar.gz",
             .hash = "tree_sitter_language_pack-2.1.0-jCz0Y0NkigBt2LXTVIIbapF_QVrONk5iccS9264KMR9H",
             .lazy = true,
         },

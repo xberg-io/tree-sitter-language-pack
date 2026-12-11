@@ -1,6 +1,6 @@
 {
   "devDependencies": {
-    "@xberg-io/tree-sitter-language-pack-wasm": "2.1.1",
+    "@xberg-io/tree-sitter-language-pack-wasm": "2.2.0",
     "rollup": "^4.66.0",
     "vitest": "^5.0.5"
   },

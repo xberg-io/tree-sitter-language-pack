@@ -6,7 +6,7 @@ name: tree-sitter-language-pack-using-the-mcp-server
 <!--
 AI-RULEZ :: GENERATED FILE — DO NOT EDIT
 Content-Hash: blake3:b658cd3a2823b6fbe772c13ea4e37c11da49ea6641f8f1ac293b95fbc8143ff2
-Source-Hash: blake3:2f141f7ec0bc2bd95fd428769f65981cb675fa19d323e85ea1280cee162c63c1
+Source-Hash: blake3:17ee4e09030420dc748d4b07dab81ec20b5bc03c80d70a8aefa370436a6f9b36
 Schema-Version: v1
 -->
 

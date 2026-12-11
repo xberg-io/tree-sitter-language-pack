@@ -1,17 +1,17 @@
 {
   "schema_version": "v1",
-  "source_hash": "blake3:2f141f7ec0bc2bd95fd428769f65981cb675fa19d323e85ea1280cee162c63c1",
+  "source_hash": "blake3:17ee4e09030420dc748d4b07dab81ec20b5bc03c80d70a8aefa370436a6f9b36",
   "outputs": {
     ".claude-plugin/plugin.json": {
-      "content_hash": "blake3:459b02e45164bc7aaf5d72fc0d9e2fb9384b37b436557f8bd85d9628ac427cd9",
+      "content_hash": "blake3:78deeb33d28827b83468ce13c756cb18604889e1316f006ee48d25c8c5e62058",
       "mode": "0644"
     },
     ".codex-plugin/plugin.json": {
-      "content_hash": "blake3:86cca3e9bba2c6e0793cdff63bb35c5eb615de368dada0e7a93737dbea426c6d",
+      "content_hash": "blake3:b084278ff83eecb7e65109c057054086aecb6ec27fc614edb68c2387fa3b7bd9",
       "mode": "0644"
     },
     ".cursor-plugin/plugin.json": {
-      "content_hash": "blake3:85f07d180aa76237363ae95fa5488f2a1877619cf0b852876ae4dfad04990d90",
+      "content_hash": "blake3:e4fa3e2a9f520f16b864d46e1df75afe8ae524698726a6bb744a1b0ced2295a5",
       "mode": "0644"
     },
     ".cursor-plugin/skills/tree-sitter-language-pack-chunking-for-llms/SKILL.md": {
@@ -71,15 +71,15 @@
       "mode": "0644"
     },
     ".factory-plugin/plugin.json": {
-      "content_hash": "blake3:e9e6e1dcfee3e7cd2100057747848b4a32487e79b02cb73591798796faeed9b3",
+      "content_hash": "blake3:57211131bf5b3f00be64b2a84d5f60d947b5f08ae789d5aca441e6713bd3b4f7",
       "mode": "0644"
     },
     ".hermes/package/pyproject.toml": {
-      "content_hash": "blake3:ae249ec195e34edce77769aca393da03c3f54e3e5745a70bdd252f6744da12d8",
+      "content_hash": "blake3:5dd75c43579d8e5217c3cae5d78255ad4992342aee4d3d7ddaaed2b94ccf6901",
       "mode": "0644"
     },
     ".hermes/package/src/tree_sitter_language_pack_hermes_plugin/__init__.py": {
-      "content_hash": "blake3:9011db255b5b75bb5f8e5578d05ed0d0e8bb7e310e336666a3f077ce2755eebc",
+      "content_hash": "blake3:c28c5ddd186cafd9bcd0aa8f1d14256597d324ab60c5e2098c2c29059920df7c",
       "mode": "0644"
     },
     ".hermes/package/src/tree_sitter_language_pack_hermes_plugin/hermes.py": {
@@ -87,7 +87,7 @@
       "mode": "0644"
     },
     ".hermes/package/src/tree_sitter_language_pack_hermes_plugin/plugin.yaml": {
-      "content_hash": "blake3:204871ef1685e7d2a458215da41a76fa6cf474b22cf590475743c5e772a4a70d",
+      "content_hash": "blake3:051955572af6b93a8ec873c5f9b73dcff7bbae8eddbb316f3f1dbcd2da0cf806",
       "mode": "0644"
     },
     ".hermes/package/src/tree_sitter_language_pack_hermes_plugin/skills/tree-sitter-language-pack-chunking-for-llms/SKILL.md": {
@@ -147,7 +147,7 @@
       "mode": "0644"
     },
     ".hermes/plugins/tree-sitter-language-pack/__init__.py": {
-      "content_hash": "blake3:9011db255b5b75bb5f8e5578d05ed0d0e8bb7e310e336666a3f077ce2755eebc",
+      "content_hash": "blake3:c28c5ddd186cafd9bcd0aa8f1d14256597d324ab60c5e2098c2c29059920df7c",
       "mode": "0644"
     },
     ".hermes/plugins/tree-sitter-language-pack/hermes.py": {
@@ -155,7 +155,7 @@
       "mode": "0644"
     },
     ".hermes/plugins/tree-sitter-language-pack/plugin.yaml": {
-      "content_hash": "blake3:204871ef1685e7d2a458215da41a76fa6cf474b22cf590475743c5e772a4a70d",
+      "content_hash": "blake3:051955572af6b93a8ec873c5f9b73dcff7bbae8eddbb316f3f1dbcd2da0cf806",
       "mode": "0644"
     },
     ".hermes/plugins/tree-sitter-language-pack/skills/tree-sitter-language-pack-chunking-for-llms/SKILL.md": {
@@ -351,11 +351,11 @@
       "mode": "0644"
     },
     "gemini-extension.json": {
-      "content_hash": "blake3:a229b8b4f59978d49e0b240736805c140a9902c72deac731e868c0c1e57fc69b",
+      "content_hash": "blake3:e26975c044eec7f7bd1778d93bcc3dc36274748be5f71fa8d08b7647437e1866",
       "mode": "0644"
     },
     "kimi.plugin.json": {
-      "content_hash": "blake3:82ce283513a86cbdf71aa89cb48f6607b4611a601ddfac2ee58669c77d1e7645",
+      "content_hash": "blake3:b6195ec9c598aee5730d7811df7ddaeec686b1ad64996ba9ec9fca1e60ebe040",
       "mode": "0644"
     },
     "mcp.json": {
@@ -363,15 +363,15 @@
       "mode": "0644"
     },
     "package.json": {
-      "content_hash": "blake3:3ec47c0661b712c1ff7e46a33b2b90ad76ab9f8e7f502476f0a19512af8f3148",
+      "content_hash": "blake3:f2bf72e9243c07c16e3f14be709cc72f2b2ad08498ee8c6ce8530a2b04c0302e",
       "mode": "0644"
     },
     "plugin.json": {
-      "content_hash": "blake3:bb1e07c5e67fabdbf4cf7f4ef38be129faf550153aa973028192a42a13093e97",
+      "content_hash": "blake3:2e8260dfb8cbf7978e35178b9b03e0a616daa628658b1ac25ad8085847d18473",
       "mode": "0644"
     },
     "scripts/mcp-launch.sh": {
-      "content_hash": "blake3:0d1f509049cf047a7b2a7168a8e7b96b8ddbaedaf0148246b8ddec4d2db6557f",
+      "content_hash": "blake3:e39017ae35fdfe697e3d56842cd356bf45a8bdc8be3fdce83b1bd3dedda07ab2",
       "mode": "0755"
     },
     "skills/tree-sitter-language-pack-chunking-for-llms/SKILL.md": {

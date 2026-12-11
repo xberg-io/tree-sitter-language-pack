@@ -8,7 +8,7 @@ let package = Package(
     .iOS(.v14),
   ],
   dependencies: [
-    .package(url: "https://github.com/xberg-io/tree-sitter-language-pack.git", from: "2.1.1"),
+    .package(url: "https://github.com/xberg-io/tree-sitter-language-pack.git", from: "2.2.0"),
   ],
   targets: [
     .testTarget(
