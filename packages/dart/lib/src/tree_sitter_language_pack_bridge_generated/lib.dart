@@ -1021,9 +1021,13 @@ sealed class Error with _$Error {
   /// A cached parser library failed verification before it was loaded.
   ///
   /// The digest recorded when the library was unpacked no longer matches the
-  /// file on disk (or the sidecar recording it is missing or malformed). The
-  /// library was removed, so the next acquisition downloads it again; offline,
-  /// the language is unavailable rather than silently loaded unverified.
+  /// file on disk, or the record itself is missing or malformed. Inside the
+  /// default cache root the record is the sidecar next to the library; any
+  /// other cache directory is anchored on the ledger of digests this crate
+  /// installed under that root, because whoever supplies such a directory can
+  /// write a library and its sidecar together. The library was removed, so the
+  /// next acquisition downloads or reinstalls it; offline, the language is
+  /// unavailable rather than silently loaded unverified.
   const factory Error.untrustedLibrary({
     required String path,
     required String reason,
@@ -1411,6 +1415,11 @@ class PackConfig {
   /// wrote the repository run code. [`ALLOW_REPO_CACHE_DIR_ENV`] re-enables it
   /// explicitly. A value from [`PackConfig::from_toml_file`], from code, or from
   /// the user-level config under `$XDG_CONFIG_HOME` is honoured.
+  ///
+  /// A base that resolves outside the default cache root is verified against a
+  /// ledger of the digests this crate installed, kept under the default root,
+  /// rather than against the sidecar next to each library: whoever supplies this
+  /// directory can write both a library and its sidecar. GHSA-2r66-mx56-cpj6.
   final String? cacheDir;
 
   /// Languages a caller can pre-download with [`Pack::prefetch`](crate::Pack::prefetch).

@@ -693,11 +693,11 @@ extension ChunkContextRef {
         RustVec(ptr: __swift_bridge__$ChunkContext$symbols_defined(ptr))
     }
 
-    public func __alef_owned_vec_comments() -> RustVec<RustString> {
+    public func __alef_owned_vec_comments() -> RustVec<CommentInfo> {
         RustVec(ptr: __swift_bridge__$ChunkContext$comments(ptr))
     }
 
-    public func __alef_owned_vec_docstrings() -> RustVec<RustString> {
+    public func __alef_owned_vec_docstrings() -> RustVec<DocstringInfo> {
         RustVec(ptr: __swift_bridge__$ChunkContext$docstrings(ptr))
     }
 
@@ -1093,11 +1093,11 @@ extension DataNodeRef {
         { let val = __swift_bridge__$DataNode$value(ptr); if val != nil { return RustString(ptr: val!) } else { return nil } }()
     }
 
-    public func __alef_owned_vec_attributes() -> RustVec<RustString> {
+    public func __alef_owned_vec_attributes() -> RustVec<DataAttribute> {
         RustVec(ptr: __swift_bridge__$DataNode$attributes(ptr))
     }
 
-    public func __alef_owned_vec_children() -> RustVec<RustString> {
+    public func __alef_owned_vec_children() -> RustVec<DataNode> {
         RustVec(ptr: __swift_bridge__$DataNode$children(ptr))
     }
 
@@ -1388,7 +1388,7 @@ extension DocstringInfoRef {
         { let val = __swift_bridge__$DocstringInfo$associated_item(ptr); if val != nil { return RustString(ptr: val!) } else { return nil } }()
     }
 
-    public func __alef_owned_vec_parsed_sections() -> RustVec<RustString> {
+    public func __alef_owned_vec_parsed_sections() -> RustVec<DocSection> {
         RustVec(ptr: __swift_bridge__$DocstringInfo$parsed_sections(ptr))
     }
 }
@@ -2573,35 +2573,35 @@ extension ProcessResultRef {
         FileMetrics(ptr: __swift_bridge__$ProcessResult$metrics(ptr))
     }
 
-    public func __alef_owned_vec_structure() -> RustVec<RustString> {
+    public func __alef_owned_vec_structure() -> RustVec<StructureItem> {
         RustVec(ptr: __swift_bridge__$ProcessResult$structure(ptr))
     }
 
-    public func __alef_owned_vec_imports() -> RustVec<RustString> {
+    public func __alef_owned_vec_imports() -> RustVec<ImportInfo> {
         RustVec(ptr: __swift_bridge__$ProcessResult$imports(ptr))
     }
 
-    public func __alef_owned_vec_exports() -> RustVec<RustString> {
+    public func __alef_owned_vec_exports() -> RustVec<ExportInfo> {
         RustVec(ptr: __swift_bridge__$ProcessResult$exports(ptr))
     }
 
-    public func __alef_owned_vec_comments() -> RustVec<RustString> {
+    public func __alef_owned_vec_comments() -> RustVec<CommentInfo> {
         RustVec(ptr: __swift_bridge__$ProcessResult$comments(ptr))
     }
 
-    public func __alef_owned_vec_docstrings() -> RustVec<RustString> {
+    public func __alef_owned_vec_docstrings() -> RustVec<DocstringInfo> {
         RustVec(ptr: __swift_bridge__$ProcessResult$docstrings(ptr))
     }
 
-    public func __alef_owned_vec_symbols() -> RustVec<RustString> {
+    public func __alef_owned_vec_symbols() -> RustVec<SymbolInfo> {
         RustVec(ptr: __swift_bridge__$ProcessResult$symbols(ptr))
     }
 
-    public func __alef_owned_vec_diagnostics() -> RustVec<RustString> {
+    public func __alef_owned_vec_diagnostics() -> RustVec<Diagnostic> {
         RustVec(ptr: __swift_bridge__$ProcessResult$diagnostics(ptr))
     }
 
-    public func __alef_owned_vec_chunks() -> RustVec<RustString> {
+    public func __alef_owned_vec_chunks() -> RustVec<CodeChunk> {
         RustVec(ptr: __swift_bridge__$ProcessResult$chunks(ptr))
     }
 
@@ -2811,7 +2811,7 @@ extension StructureItemRef {
         Span(ptr: __swift_bridge__$StructureItem$span(ptr))
     }
 
-    public func __alef_owned_vec_children() -> RustVec<RustString> {
+    public func __alef_owned_vec_children() -> RustVec<StructureItem> {
         RustVec(ptr: __swift_bridge__$StructureItem$children(ptr))
     }
 
