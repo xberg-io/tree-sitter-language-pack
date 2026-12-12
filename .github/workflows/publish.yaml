@@ -4047,6 +4047,15 @@ jobs:
       - uses: xberg-io/actions/setup-rust@v1
         with:
           target: ${{ matrix.target }}
+      # ~keep subosito/flutter-action unpacks its SDK with `unzip`, which Git Bash on the
+      # ~keep Windows image does not ship; the macOS and Linux legs already have it.
+      - name: Ensure unzip (Windows)
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          if (-not (Get-Command unzip -ErrorAction SilentlyContinue)) {
+            choco install unzip -y --no-progress
+          }
       - uses: xberg-io/actions/build-dart-package@v1
         id: build
         with:
