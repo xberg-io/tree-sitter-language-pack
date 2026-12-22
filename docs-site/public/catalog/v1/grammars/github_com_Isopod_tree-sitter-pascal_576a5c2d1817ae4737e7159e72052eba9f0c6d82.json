@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/Isopod/tree-sitter-pascal",
+  "rev": "576a5c2d1817ae4737e7159e72052eba9f0c6d82",
+  "source_hash": "blake3:1b363bb1c12b8e76af3afdca967d31e13fd2f72fff4f10327a539c1144f3c8b6",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "pascal"
+  ],
+  "status": "maintained"
+}

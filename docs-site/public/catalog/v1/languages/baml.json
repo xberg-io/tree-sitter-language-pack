@@ -4,9 +4,9 @@
   "extensions": [
     "baml"
   ],
-  "grammar": "github.com/BoundaryML/baml/typescript2/pkg-grammar-treesitter@13dcc70b5b09b9f328c36293bc5a53d86e5c237d",
+  "grammar": "github.com/BoundaryML/baml/typescript2/pkg-grammar-treesitter@abb87f253a9a2ee6f29ee8cc1ac5086b9cef029c",
   "grammars": [
-    "github.com/BoundaryML/baml/typescript2/pkg-grammar-treesitter@13dcc70b5b09b9f328c36293bc5a53d86e5c237d"
+    "github.com/BoundaryML/baml/typescript2/pkg-grammar-treesitter@abb87f253a9a2ee6f29ee8cc1ac5086b9cef029c"
   ],
   "queries_hash": "blake3:15e7951f703631f9006b9997b524d1d1108daac360e16d3ceb033a2ed163a8e8",
   "query_kinds": [

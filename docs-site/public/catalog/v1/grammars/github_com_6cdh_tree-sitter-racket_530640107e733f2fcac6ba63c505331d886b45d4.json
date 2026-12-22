@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/6cdh/tree-sitter-racket",
+  "rev": "530640107e733f2fcac6ba63c505331d886b45d4",
+  "source_hash": "blake3:ed9f749db8ca39676083a6f54235052e940aaec957891dd87240dd7d36eade0c",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "racket"
+  ],
+  "status": "maintained"
+}

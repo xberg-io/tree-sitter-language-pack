@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/tree-sitter-grammars/tree-sitter-smali",
+  "rev": "cdf4fd71a6e24cc1da5b1061420f2489fc9e8ff3",
+  "source_hash": "blake3:73c4d6ce7e0977eae6006a88f60f97812f4603c69b87f2f3e85d38614057f950",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "smali"
+  ],
+  "status": "maintained"
+}

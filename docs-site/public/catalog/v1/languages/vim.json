@@ -4,15 +4,17 @@
   "extensions": [
     "vim"
   ],
-  "grammar": "github.com/tree-sitter-grammars/tree-sitter-vim@039c8d0aa1deae00ddeb0374dd70bcc0ec56938d",
+  "grammar": "github.com/tree-sitter-grammars/tree-sitter-vim@78f7b86e3d38107002e5abd70ca39431332d24a4",
   "grammars": [
-    "github.com/tree-sitter-grammars/tree-sitter-vim@039c8d0aa1deae00ddeb0374dd70bcc0ec56938d"
+    "github.com/tree-sitter-grammars/tree-sitter-vim@78f7b86e3d38107002e5abd70ca39431332d24a4"
   ],
-  "queries_hash": "blake3:a616b684c0459fc16974b4f815c23b7ba3fbd11d32f56a8c69889aba7e9c075d",
+  "queries_hash": "blake3:858d6f6a6cf6f1711950e03ecf4a0aca461e6dde1ba6a99d9af25b869c3a192e",
   "query_kinds": [
     "folds.scm",
     "highlights.scm",
+    "indents.scm",
     "injections.scm",
+    "locals.scm",
     "tags.scm"
   ],
   "tags_status": "tags",

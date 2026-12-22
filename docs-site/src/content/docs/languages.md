@@ -333,7 +333,7 @@ tree-sitter-language-pack supports **426** languages.
 | Slim | `.slim` | [kolen/tree-sitter-slim](https://github.com/kolen/tree-sitter-slim) | 15 |
 | Slint | `.slint` | [slint-ui/tree-sitter-slint](https://github.com/slint-ui/tree-sitter-slint) | 15 |
 | Slisp | `.sl` | [~xguerin/tree-sitter-slisp](https://git.sr.ht/~xguerin/tree-sitter-slisp) | 15 |
-| Smali | `.smali` | [tree-sitter-grammars/tree-sitter-smali](https://github.com/tree-sitter-grammars/tree-sitter-smali) | 14 |
+| Smali | `.smali` | [tree-sitter-grammars/tree-sitter-smali](https://github.com/tree-sitter-grammars/tree-sitter-smali) | 15 |
 | Smalltalk | `.st` | [tom95/tree-sitter-smalltalk](https://github.com/tom95/tree-sitter-smalltalk) | 13 |
 | Smithy | `.smithy` | [indoorvivants/tree-sitter-smithy](https://github.com/indoorvivants/tree-sitter-smithy) | 14 |
 | Sml | `.sml`, `.sig`, `.fun` | [MatthewFluet/tree-sitter-sml](https://github.com/MatthewFluet/tree-sitter-sml) | 14 |
@@ -532,6 +532,7 @@ The following grammars ship at a higher ABI than the default (14) and require a 
 - Slim (ABI 15)
 - Slint (ABI 15)
 - Slisp (ABI 15)
+- Smali (ABI 15)
 - Snl (ABI 15)
 - Sourcepawn (ABI 15)
 - Ssh Config (ABI 15)

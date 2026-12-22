@@ -4,11 +4,11 @@
   "extensions": [
     "wdl"
   ],
-  "grammar": "github.com/stjude-rust-labs/tree-sitter-wdl@5e2bca0cbe1e38c1ac334388f43c16fba5787f9b",
+  "grammar": "github.com/stjude-rust-labs/tree-sitter-wdl@5f731840131408ca81569474b075bdf68b8ead3f",
   "grammars": [
-    "github.com/stjude-rust-labs/tree-sitter-wdl@5e2bca0cbe1e38c1ac334388f43c16fba5787f9b"
+    "github.com/stjude-rust-labs/tree-sitter-wdl@5f731840131408ca81569474b075bdf68b8ead3f"
   ],
-  "queries_hash": "blake3:d345a810915f3059e3868398ce826615a8166727ec0fae79f6c8fd7cf4aaf0f1",
+  "queries_hash": "blake3:8975bdcf5967e924c7367a056eadec09c3a829d94fbabecba87ff7161b8e0f56",
   "query_kinds": [
     "highlights.scm",
     "injections.scm",

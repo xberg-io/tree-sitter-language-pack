@@ -5,9 +5,9 @@
     "j2",
     "jinja2"
   ],
-  "grammar": "github.com/Goldziher/tree-sitter-jinja2@a4f8f18f3d58a0b7cfdcbd8b0a1845c9a85c640d",
+  "grammar": "github.com/Goldziher/tree-sitter-jinja2@6045896c03da9b57218f89ae3f284d55e8b1ecce",
   "grammars": [
-    "github.com/Goldziher/tree-sitter-jinja2@a4f8f18f3d58a0b7cfdcbd8b0a1845c9a85c640d"
+    "github.com/Goldziher/tree-sitter-jinja2@6045896c03da9b57218f89ae3f284d55e8b1ecce"
   ],
   "queries_hash": "blake3:af1349b9f5f9a1a6a0404dea36dcc9499bcb25c9adc112b7cc9a93cae41f3262",
   "query_kinds": [],

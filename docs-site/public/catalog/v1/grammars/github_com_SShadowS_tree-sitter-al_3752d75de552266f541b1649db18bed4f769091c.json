@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/SShadowS/tree-sitter-al",
+  "rev": "3752d75de552266f541b1649db18bed4f769091c",
+  "source_hash": "blake3:df7509ff9ab4f80e7c2dd4608cdcd300463a3abdab74a900262921ec40230e54",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "al"
+  ],
+  "status": "maintained"
+}

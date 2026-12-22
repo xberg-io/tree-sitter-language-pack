@@ -5,6 +5,16 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Changed
+
+- Update 44 grammars to their latest revisions. Upstream node changes can affect queries you wrote yourself; the larger ones are in `amber`, `csharp` and `vim`, where `const` now parses as a `let_statement`. `unison` stays on its previous revision: the newer one parses a record type that follows a sum type as a term definition.
+
+### Fixed
+
+- Tags queries for `amber`, `csharp` (`?.` calls) and `vim` (`const`, user commands) match the updated grammars.
+
 ## [2.2.0] - 2026-12-11
 
 ### Security

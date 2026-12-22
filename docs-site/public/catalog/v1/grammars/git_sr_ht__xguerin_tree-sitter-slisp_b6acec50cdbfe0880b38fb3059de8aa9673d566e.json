@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://git.sr.ht/~xguerin/tree-sitter-slisp",
+  "rev": "b6acec50cdbfe0880b38fb3059de8aa9673d566e",
+  "source_hash": "blake3:d18ca8c8e7c8d7285f285740f81277acd75d8401ba4c176abca70e77ec7e1e93",
+  "license": "BSD-2-Clause",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "slisp"
+  ],
+  "status": "maintained"
+}

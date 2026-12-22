@@ -4,11 +4,11 @@
   "extensions": [
     "al"
   ],
-  "grammar": "github.com/SShadowS/tree-sitter-al@431b9615efb58dfa2e3d8b14f05b9f75365bfbdc",
+  "grammar": "github.com/SShadowS/tree-sitter-al@3752d75de552266f541b1649db18bed4f769091c",
   "grammars": [
-    "github.com/SShadowS/tree-sitter-al@431b9615efb58dfa2e3d8b14f05b9f75365bfbdc"
+    "github.com/SShadowS/tree-sitter-al@3752d75de552266f541b1649db18bed4f769091c"
   ],
-  "queries_hash": "blake3:f1b18deb7a2ec6a827c75cc7edcdd406cb983f2d41c83747dcd4d80e739bf15c",
+  "queries_hash": "blake3:03c579439e1325ee3ce55716218a6e5f2b561ddc3dab2c18791cb7460e093043",
   "query_kinds": [
     "folds.scm",
     "highlights.scm",

@@ -9,14 +9,12 @@
 (source_file
   (variable_init
     "const"
-    (variable_assignment
-      (variable) @name))) @definition.constant
+    name: (variable) @name) @definition.constant)
 
 (source_file
   (variable_init
     "let"
-    (variable_assignment
-      (variable) @name))) @definition.variable
+    name: (variable) @name) @definition.variable)
 
 (function_call
   name: (variable) @name) @reference.call

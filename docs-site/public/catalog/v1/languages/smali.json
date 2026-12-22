@@ -4,11 +4,11 @@
   "extensions": [
     "smali"
   ],
-  "grammar": "github.com/tree-sitter-grammars/tree-sitter-smali@fdfa6a1febc43c7467aa7e937b87b607956f2346",
+  "grammar": "github.com/tree-sitter-grammars/tree-sitter-smali@cdf4fd71a6e24cc1da5b1061420f2489fc9e8ff3",
   "grammars": [
-    "github.com/tree-sitter-grammars/tree-sitter-smali@fdfa6a1febc43c7467aa7e937b87b607956f2346"
+    "github.com/tree-sitter-grammars/tree-sitter-smali@cdf4fd71a6e24cc1da5b1061420f2489fc9e8ff3"
   ],
-  "queries_hash": "blake3:aa516abe9e534a008f9881d8a678f4ca2986b9e80d8e3c8bc5bf61a0de50fe43",
+  "queries_hash": "blake3:8c0315dd9989c865205e06a8bed5a19f320a438bd7560b7ae5b1f3c387004192",
   "query_kinds": [
     "folds.scm",
     "highlights.scm",

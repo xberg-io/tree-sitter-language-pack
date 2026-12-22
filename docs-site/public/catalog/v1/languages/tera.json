@@ -4,11 +4,11 @@
   "extensions": [
     "tera"
   ],
-  "grammar": "github.com/uncenter/tree-sitter-tera@5fff1363a3e474765ee8dfd546630c2a8a7c6cc4",
+  "grammar": "github.com/uncenter/tree-sitter-tera@72c5edefc3cb0a1be52a5722dc1daf5e1dab0629",
   "grammars": [
-    "github.com/uncenter/tree-sitter-tera@5fff1363a3e474765ee8dfd546630c2a8a7c6cc4"
+    "github.com/uncenter/tree-sitter-tera@72c5edefc3cb0a1be52a5722dc1daf5e1dab0629"
   ],
-  "queries_hash": "blake3:128c7447ffab18552f2813e48dd0e47e70ad4f4ff9d8ab3db0df5b4e7c84ae74",
+  "queries_hash": "blake3:00aeeb156c0fd2372d739a1060a4003d578640a26a18d213a0e72f476b78cefe",
   "query_kinds": [
     "highlights.scm",
     "injections.scm",

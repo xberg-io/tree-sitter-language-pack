@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/Goldziher/tree-sitter-jinja2",
+  "rev": "6045896c03da9b57218f89ae3f284d55e8b1ecce",
+  "source_hash": "blake3:93fc527bd0597b1c39a1d25091eaaf14fef3af3e9e9b4eb79ad1379dced3b830",
+  "license": "Apache-2.0",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "jinja2"
+  ],
+  "status": "maintained"
+}

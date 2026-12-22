@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/tree-sitter-perl/tree-sitter-perl",
+  "rev": "20ba11842e73d4187f606aa832372a3bc125fbab",
+  "source_hash": "blake3:8d146210d69cc27671b3a7d52fa3de3f5d37f35afec21bcf14096ea53a47480a",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "perl"
+  ],
+  "status": "maintained"
+}

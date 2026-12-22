@@ -162,7 +162,8 @@
       (identifier) @name)
   ]) @reference.class
 
-; Calls: `Notify()`, `Console.WriteLine(...)` and `Changed?.Invoke(...)`.
+; Calls: `Notify()`, `Console.WriteLine(...)` and `Changed?.Invoke(...)`, whose invocation the
+; grammar nests under the conditional access with a member binding as its function.
 (invocation_expression
   function: [
     (identifier) @name
@@ -174,7 +175,10 @@
         (generic_name
           (identifier) @name)
       ])
-    (conditional_access_expression
-      (member_binding_expression
-        name: (identifier) @name))
+    (member_binding_expression
+      name: [
+        (identifier) @name
+        (generic_name
+          (identifier) @name)
+      ])
   ]) @reference.call

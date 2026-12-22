@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/happenslol/tree-sitter-typespec",
+  "rev": "6775617c3b7b2fe1bdcd39a14ba7de6c94bb4348",
+  "source_hash": "blake3:a04f8eee5c77ebf30ff6be705190a729bee36de14011ec8a1efcfd25e8107399",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "typespec"
+  ],
+  "status": "maintained"
+}

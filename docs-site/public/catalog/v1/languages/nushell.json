@@ -4,9 +4,9 @@
   "extensions": [
     "nu"
   ],
-  "grammar": "github.com/nushell/tree-sitter-nu@5a5f9c25f9c356f703a637bb3658248a29713684",
+  "grammar": "github.com/nushell/tree-sitter-nu@99817023fe9be1c56d1723112b757a9aa6217f3c",
   "grammars": [
-    "github.com/nushell/tree-sitter-nu@5a5f9c25f9c356f703a637bb3658248a29713684"
+    "github.com/nushell/tree-sitter-nu@99817023fe9be1c56d1723112b757a9aa6217f3c"
   ],
   "queries_hash": "blake3:0f035367a865c2c4023a6c25f63a79d615526898a6d379c9e25bed340c2fe9b2",
   "query_kinds": [

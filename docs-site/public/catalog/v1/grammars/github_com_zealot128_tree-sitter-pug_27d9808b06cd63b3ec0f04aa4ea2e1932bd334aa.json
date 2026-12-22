@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/zealot128/tree-sitter-pug",
+  "rev": "27d9808b06cd63b3ec0f04aa4ea2e1932bd334aa",
+  "source_hash": "blake3:0ff9e19d66c28b755501a546395afd05f0005e53c59ce3f8b8dba02d256955e4",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "pug"
+  ],
+  "status": "maintained"
+}

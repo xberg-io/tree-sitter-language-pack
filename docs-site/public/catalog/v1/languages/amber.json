@@ -2,12 +2,13 @@
   "name": "amber",
   "aliases": [],
   "extensions": [],
-  "grammar": "github.com/amber-lang/tree-sitter-amber@107c6d4a420fb0c5962b62ebd9347b7eb0015957",
+  "grammar": "github.com/amber-lang/tree-sitter-amber@258055584785afd219e36a6497141ebe7230c11a",
   "grammars": [
-    "github.com/amber-lang/tree-sitter-amber@107c6d4a420fb0c5962b62ebd9347b7eb0015957"
+    "github.com/amber-lang/tree-sitter-amber@258055584785afd219e36a6497141ebe7230c11a"
   ],
-  "queries_hash": "blake3:fa74c49fb5180cd9a55cfe93a9dc24629f41ad07929832837c34a12a7b5598a6",
+  "queries_hash": "blake3:b4229a7ac3a2379b6b9d78fd42db7efdad7386614ec01b5106cef5383a569faf",
   "query_kinds": [
+    "highlights.scm",
     "tags.scm"
   ],
   "tags_status": "tags",

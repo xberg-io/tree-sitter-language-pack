@@ -5,9 +5,9 @@
     "erl",
     "hrl"
   ],
-  "grammar": "github.com/WhatsApp/tree-sitter-erlang@d40106aa0d6077beea08c5e14b901d98ab79d224",
+  "grammar": "github.com/WhatsApp/tree-sitter-erlang@4719fbf419c55d2487899c4f44e50b61a1b3989d",
   "grammars": [
-    "github.com/WhatsApp/tree-sitter-erlang@d40106aa0d6077beea08c5e14b901d98ab79d224"
+    "github.com/WhatsApp/tree-sitter-erlang@4719fbf419c55d2487899c4f44e50b61a1b3989d"
   ],
   "queries_hash": "blake3:d901fa1226630ab9e0a37be4da3ccc843da49fa885521e28f51450b91eb8c05a",
   "query_kinds": [

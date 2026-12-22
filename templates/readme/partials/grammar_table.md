@@ -12,7 +12,7 @@
 | Aiken | [aiken-lang/tree-sitter-aiken](https://github.com/aiken-lang/tree-sitter-aiken) | 14 | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ |
 | AL | [SShadowS/tree-sitter-al](https://github.com/SShadowS/tree-sitter-al) | 15 | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |
 | Alloy | [mattsre/tree-sitter-alloy](https://github.com/mattsre/tree-sitter-alloy) | 15 | ✅ | ❌ | ❌ | ❌ | ❌ | blocked |
-| Amber | [amber-lang/tree-sitter-amber](https://github.com/amber-lang/tree-sitter-amber) | 14 | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ |
+| Amber | [amber-lang/tree-sitter-amber](https://github.com/amber-lang/tree-sitter-amber) | 14 | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ |
 | Angular | [dlvandenberg/tree-sitter-angular](https://github.com/dlvandenberg/tree-sitter-angular) | 14 | ✅ | ✅ | ❌ | ✅ | ✅ | n/a |
 | Apex | [aheber/tree-sitter-sfapex](https://github.com/aheber/tree-sitter-sfapex) | 14 | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ |
 | Applescript | [waddie/tree-sitter-applescript](https://github.com/waddie/tree-sitter-applescript) | 15 | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ |
@@ -60,7 +60,7 @@
 | Cpon | [tree-sitter-grammars/tree-sitter-cpon](https://github.com/tree-sitter-grammars/tree-sitter-cpon) | 14 | ✅ | ✅ | ✅ | ✅ | ✅ | n/a |
 | Cpp | [tree-sitter/tree-sitter-cpp](https://github.com/tree-sitter/tree-sitter-cpp) | 15 | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ |
 | Crystal | [keidax/tree-sitter-crystal](https://github.com/keidax/tree-sitter-crystal) | 14 | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ |
-| Csharp | [tree-sitter/tree-sitter-c-sharp](https://github.com/tree-sitter/tree-sitter-c-sharp) | 15 | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ |
+| Csharp | [tree-sitter/tree-sitter-c-sharp](https://github.com/tree-sitter/tree-sitter-c-sharp) | 15 | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ |
 | CSS | [grammar-orchard/tree-sitter-css-orchard](https://github.com/grammar-orchard/tree-sitter-css-orchard) | 14 | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ |
 | Cst | [tree-sitter-grammars/tree-sitter-cst](https://github.com/tree-sitter-grammars/tree-sitter-cst) | 14 | ✅ | ❌ | ❌ | ❌ | ❌ | n/a |
 | CSV | [amaanq/tree-sitter-csv](https://github.com/amaanq/tree-sitter-csv) | 14 | ✅ | ❌ | ❌ | ❌ | ❌ | n/a |
@@ -330,7 +330,7 @@
 | Slim | [kolen/tree-sitter-slim](https://github.com/kolen/tree-sitter-slim) | 15 | ✅ | ✅ | ❌ | ❌ | ❌ | n/a |
 | Slint | [slint-ui/tree-sitter-slint](https://github.com/slint-ui/tree-sitter-slint) | 15 | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ |
 | Slisp | [~xguerin/tree-sitter-slisp](https://git.sr.ht/~xguerin/tree-sitter-slisp) | 15 | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ |
-| Smali | [tree-sitter-grammars/tree-sitter-smali](https://github.com/tree-sitter-grammars/tree-sitter-smali) | 14 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Smali | [tree-sitter-grammars/tree-sitter-smali](https://github.com/tree-sitter-grammars/tree-sitter-smali) | 15 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Smalltalk | [tom95/tree-sitter-smalltalk](https://github.com/tom95/tree-sitter-smalltalk) | 13 | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ |
 | Smithy | [indoorvivants/tree-sitter-smithy](https://github.com/indoorvivants/tree-sitter-smithy) | 14 | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ |
 | Sml | [MatthewFluet/tree-sitter-sml](https://github.com/MatthewFluet/tree-sitter-sml) | 14 | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ |
@@ -400,7 +400,7 @@
 | Verilog | [tree-sitter/tree-sitter-verilog](https://github.com/tree-sitter/tree-sitter-verilog) | 14 | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ |
 | VHDL | [alemuller/tree-sitter-vhdl](https://github.com/alemuller/tree-sitter-vhdl) | 13 | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ |
 | Vhs | [charmbracelet/tree-sitter-vhs](https://github.com/charmbracelet/tree-sitter-vhs) | 14 | ✅ | ❌ | ❌ | ❌ | ❌ | n/a |
-| Vim | [tree-sitter-grammars/tree-sitter-vim](https://github.com/tree-sitter-grammars/tree-sitter-vim) | 14 | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ |
+| Vim | [tree-sitter-grammars/tree-sitter-vim](https://github.com/tree-sitter-grammars/tree-sitter-vim) | 14 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Vimdoc | [neovim/tree-sitter-vimdoc](https://github.com/neovim/tree-sitter-vimdoc) | 14 | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ |
 | Vrl | [belltoy/tree-sitter-vrl](https://github.com/belltoy/tree-sitter-vrl) | 15 | ✅ | ✅ | ✅ | ✅ | ✅ | n/a |
 | Vue | [tree-sitter-grammars/tree-sitter-vue](https://github.com/tree-sitter-grammars/tree-sitter-vue) | 14 | ✅ | ✅ | ❌ | ✅ | ✅ | n/a |

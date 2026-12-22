@@ -4,9 +4,9 @@
   "extensions": [
     "roc"
   ],
-  "grammar": "github.com/faldor20/tree-sitter-roc@19cc6243c82b2f706810ea71fb8d89000b68b335",
+  "grammar": "github.com/faldor20/tree-sitter-roc@dbff3e8d78c7c2defd727188466fc91d4ee61ca8",
   "grammars": [
-    "github.com/faldor20/tree-sitter-roc@19cc6243c82b2f706810ea71fb8d89000b68b335"
+    "github.com/faldor20/tree-sitter-roc@dbff3e8d78c7c2defd727188466fc91d4ee61ca8"
   ],
   "queries_hash": "blake3:dfe110d4e1aa0cca51673cc359a431960994e25cfa7f755609639724f6c3ec3f",
   "query_kinds": [

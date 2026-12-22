@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/nushell/tree-sitter-nu",
+  "rev": "99817023fe9be1c56d1723112b757a9aa6217f3c",
+  "source_hash": "blake3:2c562ba19cf9c84718a6e02c3d70bc96cc67ba6a070dd2436199d98c9a184cb7",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "nushell"
+  ],
+  "status": "maintained"
+}

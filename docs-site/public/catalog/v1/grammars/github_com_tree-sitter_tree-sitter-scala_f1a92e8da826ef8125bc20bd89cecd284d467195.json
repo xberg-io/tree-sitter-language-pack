@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/tree-sitter/tree-sitter-scala",
+  "rev": "f1a92e8da826ef8125bc20bd89cecd284d467195",
+  "source_hash": "blake3:ba79702c202697a1a8bb0bfdefd13b5ac25fe4af5c7e33280c0878b94e592348",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "scala"
+  ],
+  "status": "maintained"
+}

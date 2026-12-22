@@ -6,9 +6,9 @@
     "c3i",
     "c3t"
   ],
-  "grammar": "github.com/c3lang/tree-sitter-c3@a279a2fe3c3ed07b40ded315cf72de8a76236dae",
+  "grammar": "github.com/c3lang/tree-sitter-c3@c2545c2817e5c43a2caf1a7c455ce86737eb3959",
   "grammars": [
-    "github.com/c3lang/tree-sitter-c3@a279a2fe3c3ed07b40ded315cf72de8a76236dae"
+    "github.com/c3lang/tree-sitter-c3@c2545c2817e5c43a2caf1a7c455ce86737eb3959"
   ],
   "queries_hash": "blake3:c171fefa42713b1ad111fa59d2588fb39e979d63435cd3ce9a16d93a22e0747d",
   "query_kinds": [

@@ -4,9 +4,9 @@
   "extensions": [
     "magik"
   ],
-  "grammar": "github.com/krn-robin/tree-sitter-magik@ed72470ac75542bf4b6e6ba683a3f4489d75c647",
+  "grammar": "github.com/krn-robin/tree-sitter-magik@f22f0213179287d1e95b9488de55aef949c3e9e0",
   "grammars": [
-    "github.com/krn-robin/tree-sitter-magik@ed72470ac75542bf4b6e6ba683a3f4489d75c647"
+    "github.com/krn-robin/tree-sitter-magik@f22f0213179287d1e95b9488de55aef949c3e9e0"
   ],
   "queries_hash": "blake3:4254cf7f98bb9303689558260c3652d25bff78ac146ffc02b1655dd9a60c09f0",
   "query_kinds": [

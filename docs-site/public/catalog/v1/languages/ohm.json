@@ -4,11 +4,11 @@
   "extensions": [
     "ohm"
   ],
-  "grammar": "github.com/novusnota/tree-sitter-ohm@a1de3e748a185a335b446613aaeff1eb10e83cdf",
+  "grammar": "github.com/novusnota/tree-sitter-ohm@9b24a72929be9b587d487f765bb44f5aa77cdbb2",
   "grammars": [
-    "github.com/novusnota/tree-sitter-ohm@a1de3e748a185a335b446613aaeff1eb10e83cdf"
+    "github.com/novusnota/tree-sitter-ohm@9b24a72929be9b587d487f765bb44f5aa77cdbb2"
   ],
-  "queries_hash": "blake3:879a7dfd90d2b10feca1f558144d046c7b920820b3798dc2436a474a2e0167b7",
+  "queries_hash": "blake3:9bca9e2dc98985a71df4725b4d11c870345c6da61369c3587d35ba564f6363e0",
   "query_kinds": [
     "folds.scm",
     "highlights.scm",

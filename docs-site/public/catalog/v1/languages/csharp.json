@@ -4,13 +4,15 @@
   "extensions": [
     "cs"
   ],
-  "grammar": "github.com/tree-sitter/tree-sitter-c-sharp@e3971fcb53bf5573a7e0d4ff6db46d2a77a4bf71",
+  "grammar": "github.com/tree-sitter/tree-sitter-c-sharp@d029bdbb8484e1fcbf87fc702cf269a9dfb3539f",
   "grammars": [
-    "github.com/tree-sitter/tree-sitter-c-sharp@e3971fcb53bf5573a7e0d4ff6db46d2a77a4bf71"
+    "github.com/tree-sitter/tree-sitter-c-sharp@d029bdbb8484e1fcbf87fc702cf269a9dfb3539f"
   ],
-  "queries_hash": "blake3:35b749aa40828a0e781b884eeacc0be42680e19488e29e3e6c7d4adbe7d18272",
+  "queries_hash": "blake3:a589603b120877ffadcad42eb24609d9987d38f76281df7dc69346e704ca9f28",
   "query_kinds": [
     "highlights.scm",
+    "injections.scm",
+    "locals.scm",
     "tags.scm"
   ],
   "tags_status": "tags",

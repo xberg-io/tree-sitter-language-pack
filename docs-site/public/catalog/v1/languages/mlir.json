@@ -4,9 +4,9 @@
   "extensions": [
     "mlir"
   ],
-  "grammar": "github.com/artagnon/tree-sitter-mlir@a07be11d7689880d6ad867c0dbe1d68e34ddc626",
+  "grammar": "github.com/artagnon/tree-sitter-mlir@883387b78a17aa5c259753a4bcf78ad26ebe1fae",
   "grammars": [
-    "github.com/artagnon/tree-sitter-mlir@a07be11d7689880d6ad867c0dbe1d68e34ddc626"
+    "github.com/artagnon/tree-sitter-mlir@883387b78a17aa5c259753a4bcf78ad26ebe1fae"
   ],
   "queries_hash": "blake3:23271fdde3aa8ad9c313aedff9e24cbdf969cda085ede53790b032b1bba7fe51",
   "query_kinds": [

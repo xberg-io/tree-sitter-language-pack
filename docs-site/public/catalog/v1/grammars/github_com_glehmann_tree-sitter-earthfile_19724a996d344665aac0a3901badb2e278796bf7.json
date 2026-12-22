@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/glehmann/tree-sitter-earthfile",
+  "rev": "19724a996d344665aac0a3901badb2e278796bf7",
+  "source_hash": "blake3:a5315a06223fe044ce7b3a921819e7e378bfb3909d7d3563e63cc031fb280985",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "earthfile"
+  ],
+  "status": "maintained"
+}

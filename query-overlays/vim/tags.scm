@@ -6,19 +6,26 @@
 (function_declaration name: (_) @name) @definition.function
 
 ; `command! -nargs=? Greet call greeter#Greet(<f-args>)`
-(command_statement name: (command_name) @name) @definition.function
+(command_statement defined: (command_name) @name) @definition.function
 
 ; `augroup greeter`; `augroup END` closes the group.
 ((augroup_statement (augroup_name) @name) @definition.module
   (#not-match? @name "^[Ee][Nn][Dd]$"))
 
-; `let g:greeter_name = 'world'`
+; `let g:greeter_name = 'world'`. The grammar parses `const` as a `let_statement` too, so the
+; command name tells them apart.
 (script_file
-  (let_statement . [(identifier) (scoped_identifier)] @name) @definition.variable)
+  (let_statement
+    name: (command_name) @_command
+    left: [(identifier) (scoped_identifier)] @name
+    (#not-match? @_command "^cons")) @definition.variable)
 
 ; `const s:prefix = 'Hello'`
 (script_file
-  (const_statement . [(identifier) (scoped_identifier)] @name) @definition.constant)
+  (let_statement
+    name: (command_name) @_command
+    left: [(identifier) (scoped_identifier)] @name
+    (#match? @_command "^cons")) @definition.constant)
 
 ; `s:Format(l:name)` and `call greeter#Greet()`
 (call_expression function: [(identifier) (scoped_identifier)] @name) @reference.call

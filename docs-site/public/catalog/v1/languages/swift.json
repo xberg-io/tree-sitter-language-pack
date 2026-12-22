@@ -4,11 +4,11 @@
   "extensions": [
     "swift"
   ],
-  "grammar": "github.com/alex-pinkus/tree-sitter-swift@99bc1b38066cae6d5aeb7f8205519247fb2c1c3e",
+  "grammar": "github.com/alex-pinkus/tree-sitter-swift@722a65a4e1d504534a7dde2053cf6d98e746d9b3",
   "grammars": [
-    "github.com/alex-pinkus/tree-sitter-swift@99bc1b38066cae6d5aeb7f8205519247fb2c1c3e"
+    "github.com/alex-pinkus/tree-sitter-swift@722a65a4e1d504534a7dde2053cf6d98e746d9b3"
   ],
-  "queries_hash": "blake3:a7f56a5b27bb8c4d85cfaa70d281e5ebe1c6deb4b90fee8fa61b3b5471e12599",
+  "queries_hash": "blake3:78b0bf7624d7e46638848748a92f8a4689b9636cb882dba0b920be26630ebfd6",
   "query_kinds": [
     "folds.scm",
     "highlights.scm",

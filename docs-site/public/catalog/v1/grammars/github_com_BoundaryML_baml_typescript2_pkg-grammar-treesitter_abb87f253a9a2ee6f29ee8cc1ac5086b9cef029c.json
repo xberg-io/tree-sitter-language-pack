@@ -1,0 +1,14 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/BoundaryML/baml",
+  "rev": "abb87f253a9a2ee6f29ee8cc1ac5086b9cef029c",
+  "directory": "typescript2/pkg-grammar-treesitter",
+  "source_hash": "blake3:768af24be221b2b5d6ce9d959d1e09764b927c128e33b31c68ce73daeeda1a5f",
+  "license": "Apache-2.0",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "baml"
+  ],
+  "status": "maintained"
+}

@@ -4,11 +4,11 @@
   "extensions": [
     "spec"
   ],
-  "grammar": "gitlab.com/cryptomilk/tree-sitter-rpmspec/rpmspec@ea82a3995d079055fa08133319a1f22aa68c5b4d",
+  "grammar": "gitlab.com/cryptomilk/tree-sitter-rpmspec/rpmspec@e184a05ca0db4b0a9603df18fe0d80e26ad89c7b",
   "grammars": [
-    "gitlab.com/cryptomilk/tree-sitter-rpmspec/rpmspec@ea82a3995d079055fa08133319a1f22aa68c5b4d"
+    "gitlab.com/cryptomilk/tree-sitter-rpmspec/rpmspec@e184a05ca0db4b0a9603df18fe0d80e26ad89c7b"
   ],
-  "queries_hash": "blake3:84bc3e9ee3481bc308949e4600ab36311e5ba380351f23f164a82907cad5f551",
+  "queries_hash": "blake3:e7861b9d83d3d26f6d110e41e07526b649183e4714e110b1ab2c1f6ff299341d",
   "query_kinds": [
     "highlights.scm",
     "injections.scm",

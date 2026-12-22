@@ -5,9 +5,9 @@
     "sv",
     "svh"
   ],
-  "grammar": "github.com/gmlarumbe/tree-sitter-systemverilog@ad3921ba232ba50cf95935bf07554b63b39a1e39",
+  "grammar": "github.com/gmlarumbe/tree-sitter-systemverilog@b9b112a3035ad764ffae07b9b66fefd63e08fb3f",
   "grammars": [
-    "github.com/gmlarumbe/tree-sitter-systemverilog@ad3921ba232ba50cf95935bf07554b63b39a1e39"
+    "github.com/gmlarumbe/tree-sitter-systemverilog@b9b112a3035ad764ffae07b9b66fefd63e08fb3f"
   ],
   "queries_hash": "blake3:3eb8cd842b723fc68864ea0e6b5e929d2be842ca25b9c6913de2825457080a44",
   "query_kinds": [

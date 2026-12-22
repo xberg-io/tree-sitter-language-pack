@@ -4,9 +4,9 @@
   "extensions": [
     "ncl"
   ],
-  "grammar": "github.com/nickel-lang/tree-sitter-nickel@fd65591d3c7812b0e3e733506f3f08a354a38ea6",
+  "grammar": "github.com/nickel-lang/tree-sitter-nickel@993603d47173b0b6098f92a4d6a89505f719fec2",
   "grammars": [
-    "github.com/nickel-lang/tree-sitter-nickel@fd65591d3c7812b0e3e733506f3f08a354a38ea6"
+    "github.com/nickel-lang/tree-sitter-nickel@993603d47173b0b6098f92a4d6a89505f719fec2"
   ],
   "queries_hash": "blake3:066d1ad15d7704d10975c938ece1fc17443096796f8626d7aafafc6348db3230",
   "query_kinds": [

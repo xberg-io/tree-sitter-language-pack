@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/sgruszka/tree-sitter-bpftrace",
+  "rev": "e745eba28a0fea926693051b26e7b4214b4693e5",
+  "source_hash": "blake3:78d2c34c2e40e44b46b05bc3775c03568b1d723e1ebd41593efbdbc8501d86fc",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "bpftrace"
+  ],
+  "status": "maintained"
+}

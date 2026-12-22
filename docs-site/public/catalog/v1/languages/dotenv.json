@@ -2,9 +2,9 @@
   "name": "dotenv",
   "aliases": [],
   "extensions": [],
-  "grammar": "github.com/pnx/tree-sitter-dotenv@4c9b86bcb61e3dac3225535f6eaf23487a66337f",
+  "grammar": "github.com/pnx/tree-sitter-dotenv@a8c8c604a4a63f670199bd55c09cebb4b3f5a9b3",
   "grammars": [
-    "github.com/pnx/tree-sitter-dotenv@4c9b86bcb61e3dac3225535f6eaf23487a66337f"
+    "github.com/pnx/tree-sitter-dotenv@a8c8c604a4a63f670199bd55c09cebb4b3f5a9b3"
   ],
   "queries_hash": "blake3:6a718d93aeeea958fd641e9af58185afb977a415196b88f34922595056988281",
   "query_kinds": [

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/tree-sitter/tree-sitter-c-sharp",
+  "rev": "d029bdbb8484e1fcbf87fc702cf269a9dfb3539f",
+  "source_hash": "blake3:84962ba84b1d1cbaec96084bb3f35919e1424b5260c2447fb624d9e5884f9288",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "csharp"
+  ],
+  "status": "maintained"
+}

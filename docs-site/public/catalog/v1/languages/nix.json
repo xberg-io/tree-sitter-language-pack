@@ -4,9 +4,9 @@
   "extensions": [
     "nix"
   ],
-  "grammar": "github.com/nix-community/tree-sitter-nix@c4262970275cba771895c4276324550de169a086",
+  "grammar": "github.com/nix-community/tree-sitter-nix@a122db16a4d7886c838f5ecc2183d38e35fdb921",
   "grammars": [
-    "github.com/nix-community/tree-sitter-nix@c4262970275cba771895c4276324550de169a086"
+    "github.com/nix-community/tree-sitter-nix@a122db16a4d7886c838f5ecc2183d38e35fdb921"
   ],
   "queries_hash": "blake3:fef7127eacea9a0b672749014010bca87dcea203621f0a8c2c46e66f582c8b2d",
   "query_kinds": [

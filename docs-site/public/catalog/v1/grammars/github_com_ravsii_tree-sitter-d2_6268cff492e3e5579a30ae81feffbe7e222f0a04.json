@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/ravsii/tree-sitter-d2",
+  "rev": "6268cff492e3e5579a30ae81feffbe7e222f0a04",
+  "source_hash": "blake3:4b622f09e9a1627288728bc9cc18cd79507f3dcf23f26ac1fb50f828f5732020",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "d2"
+  ],
+  "status": "maintained"
+}
