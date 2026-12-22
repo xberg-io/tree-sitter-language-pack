@@ -1011,7 +1011,7 @@ min_macos_version = "15.0"
 [crates.swift.capsule_types.Language]
 host_type = "SwiftTreeSitter.Language"
 package = "https://github.com/tree-sitter/swift-tree-sitter"
-package_version = "0.25.0"
+package_version = "0.10.0"
 construct_expr = "SwiftTreeSitter.Language({ptr})"
 pointer_ownership = "borrowed_static"
 host_destructor = "none"
@@ -1306,7 +1306,7 @@ dev_dependencies = { "io.github.tree-sitter:jtreesitter" = "0.26.1" }
 dependencies = { "TreeSitter.DotNet" = "1.3.0" }
 
 [crates.e2e.harness_extras.swift]
-dependencies = { "swift-tree-sitter" = { url = "https://github.com/tree-sitter/swift-tree-sitter", version = "0.25.0", product = "SwiftTreeSitter" } }
+dependencies = { "swift-tree-sitter" = { url = "https://github.com/tree-sitter/swift-tree-sitter", version = "0.10.0", product = "SwiftTreeSitter" } }
 
 [crates.e2e.harness_extras.zig]
 dependencies = { "tree_sitter" = { url = "https://github.com/tree-sitter/zig-tree-sitter/archive/refs/tags/v0.26.0.tar.gz", hash = "tree_sitter-0.26.0-8heIf3CaAQDeVTQc0DMSBhbQAEx5aF-dTen4_LPxMgrv" } }
