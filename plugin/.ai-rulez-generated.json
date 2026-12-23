@@ -1,6 +1,6 @@
 {
   "schema_version": "v1",
-  "source_hash": "blake3:ada0b12b8ce1914634cfd630ff1ec8181e717baff96fb92ee52cce3e6440f5d6",
+  "source_hash": "blake3:eb22e128480ca1fba91cf8f66d5ee2d0c0218a196704df0e460c0ba90da48cf2",
   "outputs": {
     ".claude-plugin/plugin.json": {
       "content_hash": "blake3:8c777f1981e7044d35f61e12cb200b0201e24128bfed316013130a3b0cfa0184",
@@ -75,7 +75,7 @@
       "mode": "0644"
     },
     ".hermes/package/pyproject.toml": {
-      "content_hash": "blake3:5dd75c43579d8e5217c3cae5d78255ad4992342aee4d3d7ddaaed2b94ccf6901",
+      "content_hash": "blake3:84c1adaf434eb0026cef525d3bc20e1d6ff0081f678bea4555eb94b2f43aa26e",
       "mode": "0644"
     },
     ".hermes/package/src/tree_sitter_language_pack_hermes_plugin/__init__.py": {
@@ -87,7 +87,7 @@
       "mode": "0644"
     },
     ".hermes/package/src/tree_sitter_language_pack_hermes_plugin/plugin.yaml": {
-      "content_hash": "blake3:051955572af6b93a8ec873c5f9b73dcff7bbae8eddbb316f3f1dbcd2da0cf806",
+      "content_hash": "blake3:71206333f5e5faa53674281bb92ce2c927330db00e4f7635865ee0ac9cde3721",
       "mode": "0644"
     },
     ".hermes/package/src/tree_sitter_language_pack_hermes_plugin/skills/tree-sitter-language-pack-chunking-for-llms/SKILL.md": {
@@ -155,7 +155,7 @@
       "mode": "0644"
     },
     ".hermes/plugins/tree-sitter-language-pack/plugin.yaml": {
-      "content_hash": "blake3:051955572af6b93a8ec873c5f9b73dcff7bbae8eddbb316f3f1dbcd2da0cf806",
+      "content_hash": "blake3:71206333f5e5faa53674281bb92ce2c927330db00e4f7635865ee0ac9cde3721",
       "mode": "0644"
     },
     ".hermes/plugins/tree-sitter-language-pack/skills/tree-sitter-language-pack-chunking-for-llms/SKILL.md": {

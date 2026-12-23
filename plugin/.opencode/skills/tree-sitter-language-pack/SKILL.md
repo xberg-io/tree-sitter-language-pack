@@ -11,7 +11,7 @@ name: tree-sitter-language-pack
 <!--
 AI-RULEZ :: GENERATED FILE — DO NOT EDIT
 Content-Hash: blake3:fcc3ac6d00605c074da9c25769adf844a0c8a9a7b7dc2706ccffc6018e6cc4bd
-Source-Hash: blake3:ada0b12b8ce1914634cfd630ff1ec8181e717baff96fb92ee52cce3e6440f5d6
+Source-Hash: blake3:eb22e128480ca1fba91cf8f66d5ee2d0c0218a196704df0e460c0ba90da48cf2
 Schema-Version: v1
 -->
 

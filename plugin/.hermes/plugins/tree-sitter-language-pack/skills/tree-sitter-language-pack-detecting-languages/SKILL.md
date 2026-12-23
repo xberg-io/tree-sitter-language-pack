@@ -6,7 +6,7 @@ name: tree-sitter-language-pack-detecting-languages
 <!--
 AI-RULEZ :: GENERATED FILE — DO NOT EDIT
 Content-Hash: blake3:cae4b25b649928c1962285c3ddcd608d75e68beb82133648e13fbabf90fe6901
-Source-Hash: blake3:ada0b12b8ce1914634cfd630ff1ec8181e717baff96fb92ee52cce3e6440f5d6
+Source-Hash: blake3:eb22e128480ca1fba91cf8f66d5ee2d0c0218a196704df0e460c0ba90da48cf2
 Schema-Version: v1
 -->
 

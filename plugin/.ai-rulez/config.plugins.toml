@@ -60,4 +60,4 @@ brand_color = "#00E0C2"
 context_file_name = "GEMINI.md"
 
 [plugin.hermes]
-dependencies = ["mcp==1.28.1", "PyYAML==6.0.3"]
+dependencies = ["mcp==1.30.0", "PyYAML==6.0.5"]

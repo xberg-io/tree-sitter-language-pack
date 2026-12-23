@@ -4,5 +4,5 @@ description: "Parse and extract code intelligence from 426 programming languages
 author: "Kreuzberg, Inc."
 kind: "standalone"
 python_dependencies:
-  - "mcp==1.28.1"
-  - "PyYAML==6.0.3"
+  - "mcp==1.30.0"
+  - "PyYAML==6.0.5"
