@@ -23,6 +23,10 @@ overrides:
   # >=3.3.17, clearing GHSA-28wg-ghj8-5hjv and GHSA-2v37-7h3g-55p8. ~keep
   postcss: "^8.5.26"
   esbuild: "^0.28.1"
+  # textlint pins glob ^13, whose releases and minimatch 10 are advisory-affected
+  # (glob <14.0.6, minimatch <11.0.8). ~keep
+  glob: "^14.0.6"
+  minimatch: "^11.0.8"
 
 sharedWorkspaceLockfile: true
 linkWorkspacePackages: true
