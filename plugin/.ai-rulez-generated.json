@@ -1,9 +1,9 @@
 {
   "schema_version": "v1",
-  "source_hash": "blake3:17ee4e09030420dc748d4b07dab81ec20b5bc03c80d70a8aefa370436a6f9b36",
+  "source_hash": "blake3:ada0b12b8ce1914634cfd630ff1ec8181e717baff96fb92ee52cce3e6440f5d6",
   "outputs": {
     ".claude-plugin/plugin.json": {
-      "content_hash": "blake3:78deeb33d28827b83468ce13c756cb18604889e1316f006ee48d25c8c5e62058",
+      "content_hash": "blake3:8c777f1981e7044d35f61e12cb200b0201e24128bfed316013130a3b0cfa0184",
       "mode": "0644"
     },
     ".codex-plugin/plugin.json": {
@@ -11,7 +11,7 @@
       "mode": "0644"
     },
     ".cursor-plugin/plugin.json": {
-      "content_hash": "blake3:e4fa3e2a9f520f16b864d46e1df75afe8ae524698726a6bb744a1b0ced2295a5",
+      "content_hash": "blake3:e74f168549c254e72677379a2927f882cedd383e17cef5d4f9bc7597ce1c840b",
       "mode": "0644"
     },
     ".cursor-plugin/skills/tree-sitter-language-pack-chunking-for-llms/SKILL.md": {

@@ -18,6 +18,7 @@
     "chunking",
     "static-analysis"
   ],
+  "logo": "assets/logo.svg",
   "skills": "./skills/",
   "mcpServers": {
     "tree-sitter-language-pack": {
