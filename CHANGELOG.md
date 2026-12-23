@@ -13,6 +13,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- The free `process()` and `get_language()` functions load a grammar once instead of on every call
+  (#267). They share one default pack per process, replaced when the cache or parser directory named
+  by the environment changes. A grammar already loaded stays in use after `clean_cache`, as on a `Pack`.
 - Swift: require `swift-tree-sitter` 0.10.0. Upstream deleted its mistaken `0.25.0` tag, so packages
   asking for `from: "0.25.0"` no longer resolve.
 - Tags queries for `amber`, `csharp` (`?.` calls) and `vim` (`const`, user commands) match the updated grammars.

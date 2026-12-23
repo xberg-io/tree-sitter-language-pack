@@ -122,26 +122,30 @@ pub(crate) fn recover_poisoned_lock<'a>(
     poisoned.into_inner()
 }
 
-/// Get a tree-sitter [`Language`] by name using a default [`Pack`].
+/// Get a tree-sitter [`Language`] by name using a shared default [`Pack`].
 ///
 /// A compatibility entry point required by the generated Python `Parser` capsule
 /// constructor. Prefer [`Pack::language`] when you own a configured pack; the
 /// WebAssembly target exposes only this free function.
+///
+/// A loaded grammar is kept for later calls. The shared pack is replaced when the
+/// cache or parser directory named by the environment changes.
 ///
 /// # Errors
 ///
 /// Returns any error [`Pack::language`] can return.
 #[tracing::instrument(level = "debug", skip_all, fields(language = name))]
 pub fn get_language(name: &str) -> Result<Language, Error> {
-    Pack::new().language(name)
+    pack::shared_default().language(name)
 }
 
-/// Process source code with a default [`Pack`].
+/// Process source code with a shared default [`Pack`].
 ///
 /// A compatibility entry point for the generated e2e harness and for callers that
-/// do not need an explicit pack. It constructs a default [`Pack`] per call; prefer
-/// [`Pack::process`] when you own a configured pack. Every other operation now
-/// requires a [`Pack`]. The WebAssembly target exposes only this free function.
+/// do not need an explicit pack. A grammar is loaded once and kept for later
+/// calls, as with [`get_language`]; prefer [`Pack::process`] when you own a
+/// configured pack. Every other operation now requires a [`Pack`]. The WebAssembly
+/// target exposes only this free function.
 ///
 /// # Errors
 ///
@@ -152,7 +156,7 @@ pub fn get_language(name: &str) -> Result<Language, Error> {
     fields(language = %config.language, source_bytes = source.len())
 )]
 pub fn process(source: &str, config: &ProcessConfig) -> Result<ProcessResult, Error> {
-    Pack::new().process_inner(source, config)
+    pack::shared_default().process_inner(source, config)
 }
 
 /// Build a [`Pack`] from an explicit [`PackConfig`].

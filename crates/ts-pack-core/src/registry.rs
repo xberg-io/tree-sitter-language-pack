@@ -153,7 +153,7 @@ const LIBS_DIR_ENV: &str = "TREE_SITTER_LANGUAGE_PACK_LIBS_DIR";
 ///
 /// Falls back to the baked path, which remains correct for an in-place build tree.
 #[cfg(feature = "dynamic-loading")]
-fn resolve_libs_dir() -> PathBuf {
+pub(crate) fn resolve_libs_dir() -> PathBuf {
     match std::env::var(LIBS_DIR_ENV) {
         Ok(dir) if !dir.trim().is_empty() => PathBuf::from(dir),
         _ => PathBuf::from(LIBS_DIR),

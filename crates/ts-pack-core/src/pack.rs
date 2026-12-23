@@ -8,9 +8,11 @@
 //!
 //! # Process-global state that remains
 //!
-//! Three pieces deliberately stay process-global, because their lifetime is the
+//! Four pieces deliberately stay process-global, because their lifetime is the
 //! process:
 //!
+//! - The default pack behind the free [`crate::process`] and [`crate::get_language`],
+//!   so that they load a grammar once.
 //! - [`crate::registry`]'s loaded `libloading::Library` handles, whose code a
 //!   `Language` borrows for as long as it lives. Unloading is a use-after-free.
 //! - The compiled-query cache, keyed by language and query kind.
@@ -21,10 +23,11 @@
 //! pack may be used with another pack's parser, but the underlying library is
 //! shared and never redistributed. Keep a single grammar version in a process.
 
-#[cfg(feature = "download")]
+#[cfg(any(feature = "dynamic-loading", feature = "download"))]
 use std::path::PathBuf;
 #[cfg(feature = "download")]
 use std::sync::Mutex;
+use std::sync::{Arc, PoisonError, RwLock};
 
 #[cfg(feature = "download")]
 use crate::download::DownloadManager;
@@ -573,6 +576,53 @@ impl Pack {
 impl Default for Pack {
     fn default() -> Self {
         Self::new()
+    }
+}
+
+/// The directories a default [`Pack`] reads grammars from. Both follow environment
+/// variables, so a change to either has to produce a new pack.
+#[derive(PartialEq, Eq)]
+struct DefaultDirs {
+    #[cfg(feature = "download")]
+    cache: Option<PathBuf>,
+    #[cfg(feature = "dynamic-loading")]
+    libs: PathBuf,
+}
+
+impl DefaultDirs {
+    fn current() -> Self {
+        Self {
+            #[cfg(feature = "download")]
+            cache: effective_cache_dir(&PackConfig::default()).ok(),
+            #[cfg(feature = "dynamic-loading")]
+            libs: crate::registry::resolve_libs_dir(),
+        }
+    }
+}
+
+/// The default-configured pack behind the free functions.
+///
+/// A [`Pack`] keeps the grammars it has loaded, so building one per call would
+/// verify and load the grammar again every time. The pack is shared by every
+/// thread and replaced when the default directories change.
+pub(crate) fn shared_default() -> Arc<Pack> {
+    static SHARED: RwLock<Option<(DefaultDirs, Arc<Pack>)>> = RwLock::new(None);
+
+    let dirs = DefaultDirs::current();
+    // ~keep Poisoning is ignored: the slot is only ever replaced whole.
+    if let Some((current, pack)) = SHARED.read().unwrap_or_else(PoisonError::into_inner).as_ref()
+        && *current == dirs
+    {
+        return Arc::clone(pack);
+    }
+    let mut slot = SHARED.write().unwrap_or_else(PoisonError::into_inner);
+    match slot.as_ref() {
+        Some((current, pack)) if *current == dirs => Arc::clone(pack),
+        _ => {
+            let pack = Arc::new(Pack::new());
+            *slot = Some((dirs, Arc::clone(&pack)));
+            pack
+        }
     }
 }
 
