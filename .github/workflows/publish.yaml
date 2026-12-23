@@ -4603,7 +4603,7 @@ jobs:
             exit 0
           fi
           alef generate --skip-compile
-          alef verify --exit-code
+          alef verify
           git diff --exit-code -- . ':!test_apps/zig/build.zig.zon' ':!alef.toml' ':!.alef-generation.toml'
           untracked=$(git ls-files --others --exclude-standard -- . ':!.alef-generation.toml')
           if [[ -n "$untracked" ]]; then

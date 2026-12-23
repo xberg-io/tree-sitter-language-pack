@@ -1,4 +1,4 @@
-baseline = "v1.27.7"
+baseline = "v1.27.15"
 task_sets = [
   "alef",
   "alef-bindings",
@@ -16,10 +16,6 @@ task_sets = [
   "plugin-runtime",
   "rust",
 ]
-
-[overrides.pnpm]
-version = "12.26.0"
-reason = "The dependency refresh moved both package.json packageManager fields to pnpm 12.26 and the committed workspace lockfiles are generated with it; CI and the docs build install with that version"
 
 [overrides.zig]
 version = "0.16.0"
