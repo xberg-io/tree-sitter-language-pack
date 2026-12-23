@@ -12,7 +12,207 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.3.0] - 2026-12-23
+
+### Breaking changes in the bindings
+
+The bindings are generated with Alef 1.0, which changes what some of them return.
+
+- Python: `Pack.process` and `Pack.configuration` return the public `ProcessResult` and `PackConfig` dataclasses
+  instead of the native objects. The dataclasses have no `to_json`.
+- Elixir: results with defaults are `%TreeSitterLanguagePack.<Type>{}` structs instead of plain maps.
+  `result.field` and map patterns keep working; `result[:field]`, `Enum` functions and `==` against a map do not.
+  A defaulted field left unset in a struct you build is `:"$alef_default"` instead of `nil`, and `Jason.encode!`
+  writes a `nil` field as `null` instead of omitting it.
+- Node, WebAssembly and Ruby: a synchronous method on an object that an async call still holds fails with
+  "the object is busy with an async call" instead of waiting. Await the call first.
+
+### Added
+
+- Node: `processConfigDefault`, `processConfigAll`, `processConfigMinimal` and the `processConfigWith*`
+  functions.
+- Python: the native classes and enums have `to_json()`.
+
 ### Changed
+
+- Source the `bash`, `c`, `dockerfile`, `make` and `sql` grammars from the
+  [Grammar Grove](https://github.com/grammar-grove) forks. `make` is now ABI 14 instead of 13. `bash` adds the
+  `coproc_statement` node, which changes the tree for `coproc` commands.
+- The Hermes agent plugin requires `mcp` 1.30.0.
+- Update 46 grammars to their latest revisions. Upstream node changes can affect queries you wrote yourself; the larger ones are in `amber`, `csharp` and `vim`, where `const` now parses as a `let_statement`. `unison` stays on its previous revision: the newer one parses a record type that follows a sum type as a term definition.
+
+### Fixed
+
+- Parse valid `bash`, `make` and `sql` input that gave ERROR nodes or the wrong tree (#269): newline-separated
+  assignments and three-stage pipelines no longer absorb the next line, `coproc` parses as a statement, `make`
+  accepts parentheses inside function calls, and `sql` accepts identity columns and `$name` parameters.
+- Python: `Pack.process` accepts the public `ProcessConfig` instead of raising `TypeError` (#268).
+- Java: methods that return a number or a boolean throw on a native error instead of returning the default value.
+- The free `process()` and `get_language()` functions load a grammar once instead of on every call
+  (#267). They share one default pack per process, replaced when the cache or parser directory named
+  by the environment changes. A grammar already loaded stays in use after `clean_cache`, as on a `Pack`.
+- Linux artifacts require glibc 2.34 again instead of 2.38, so the Python wheels install on Debian 12,
+  Ubuntu 22.04 and RHEL 9 (#266). Since 2.1.0, `ureq` 3.6 pulled in `aws-lc-sys`, whose C code built on
+  the release runners needs glibc 2.38. The downloader and the build script use `ring` for TLS again,
+  which drops the hybrid post-quantum key exchange that `aws-lc-rs` offered.
+- Swift: require `swift-tree-sitter` 0.10.0. Upstream deleted its mistaken `0.25.0` tag, so packages
+  asking for `from: "0.25.0"` no longer resolve.
+- Tags queries for `amber`, `csharp` (`?.` calls) and `vim` (`const`, user commands) match the updated grammars.
+- Python: the `SupportedLanguage` type lists all 426 languages again instead of omitting the 55 added in 2.0.
+
+## [2.2.0] - 2026-12-11
+
+### Security
+
+- Anchor the digest of a cached parser library outside the directory it lives in. Unpacking wrote a `.sha256` sidecar next to each library, and verification compared the two, which detects corruption but not substitution: a directory someone else controls can hold both a planted library and its matching sidecar. The default cache root still uses its sidecar — only this package writes there — while every other cache directory (a `PackConfig::cache_dir`, a `TREE_SITTER_LANGUAGE_PACK_CACHE_DIR`) is now verified against a ledger of the digests this crate installed, kept under the private default cache root and keyed by canonical library path. A planted library with a matching sidecar in such a directory is refused as `UntrustedLibrary` before `dlopen` and removed. This closes the remaining vector of GHSA-2r66-mx56-cpj6: an application that builds a `Pack` from a cache directory inside an untrusted repository, or a user who set `TREE_SITTER_LANGUAGE_PACK_ALLOW_REPO_CACHE_DIR`.
+
+### Changed
+
+- A cache directory other than the default root is trusted only for libraries this package installed there. Moving a pre-populated cache changes its paths, so its libraries are re-downloaded unless the directory is made the default root with `TREE_SITTER_LANGUAGE_PACK_CACHE_DIR`. Installing into a non-default directory now fails with an error naming the ledger path when the ledger under the default root cannot be written, instead of installing a library that would be refused at load.
+
+## [2.1.1] - 2026-12-10
+
+### Security
+
+- Ignore `cache_dir` when it comes from a `language-pack.toml` discovered by walking the current directory and its parents. That file is repository content, and the key selects the directory native parser libraries are loaded from, so a repository could ship a library and have its constructors run inside the process of anyone who ran `ts-pack`, the MCP server, or an application calling `Pack::discover()` in the checkout. The key is honoured again when `TREE_SITTER_LANGUAGE_PACK_ALLOW_REPO_CACHE_DIR` is set, and is unchanged for `PackConfig::from_toml_file`, a programmatic `PackConfig`, `TREE_SITTER_LANGUAGE_PACK_CACHE_DIR` and the user-level config under `$XDG_CONFIG_HOME`. GHSA-2r66-mx56-cpj6.
+
+### Changed
+
+- Ignoring a discovered `cache_dir` is a behaviour change for a repository that relied on a relative shared cache: point `TREE_SITTER_LANGUAGE_PACK_CACHE_DIR` at it, or set `TREE_SITTER_LANGUAGE_PACK_ALLOW_REPO_CACHE_DIR`. Discovery logs a warning naming the file and the key, and `ts-pack init --cache-dir` writes a comment about the opt-in above it.
+
+## [2.1.0] - 2026-12-08
+
+### Added
+
+- Expose element accessors for the DTO lists in the C FFI: `ts_pack_process_result_{structure,imports,exports,comments,docstrings,symbols,diagnostics,chunks}_get`, `ts_pack_structure_item_children_get`, `ts_pack_chunk_context_{comments,docstrings}_get`, `ts_pack_data_node_{children,attributes}_get` and `ts_pack_docstring_info_parsed_sections_get` return an owned handle for one list item, or 0 when the index is out of range, so a caller no longer has to walk these lists through JSON.
+
+### Changed
+
+- Regenerate with Alef 0.135.1. Generated PHP, Python and WASM converters assign owned `String` fields directly instead of calling `.to_string()`, and Swift accessors read the wrapped field instead of round-tripping through serde. Ruby DTO classes undefine the default allocator so `allocate` cannot hand out an uninitialized object, and integer setters reject a non-Integer with an explicit `expected an Integer` before conversion. The Elixir NIF crosses byte payloads as Erlang binaries and schedules NIFs on `DirtyCpu`. The JNI bridge moves a global reference across `spawn_blocking` through a `Send` wrapper, and the Node binding serializes `Float32Array` values.
+- Upgrade ext-php-rs from 0.17.0 to 0.17.2.
+
+## [2.0.0] - 2026-12-04
+
+### Added
+
+- Embed the published parser-bundle hashes in the crate. A bundle must match both the release manifest and the digest compiled into the crate; a manifest that vouches for bytes the crate does not know is refused with `UntrustedBundle`, before anything reaches the cache. `DownloadManager::bundle_trust()` reports whether embedded verification applies, a checkout whose table lags the crate version, or a custom `TREE_SITTER_LANGUAGE_PACK_MANIFEST_URL`.
+- Record each unpacked library's SHA-256 in a sidecar and re-check it before `dlopen`. A cached library that changed after install is removed and re-downloaded, or reported as `CacheMiss` for cache-only callers.
+- Add `DownloadManager::install_from_dir` for air-gapped installs from a release directory, verified against the manifest and the embedded table.
+- Accept curated grammar submissions through a pull request: `submission-verification.yaml` fetches the pinned source, compiles only the declared C sources, checks the license, queries, ABI, lock hashes and a smoke parse, and reports the result before review. A submission adds one manifest entry and one smoke fixture; the release pipeline promotes it.
+- Record withdrawn grammars in `sources/removed_grammars.json`. The lock and catalog refuse a removal that is still in the manifest or reintroduced under another name, and the catalog lists every removal with its replacement.
+- Attest the parser-sources bundle and the release catalog with GitHub artifact provenance, and record the bundle digest in the catalog.
+
+### Changed
+
+- **Breaking:** Replace the process-global API with an explicit `Pack` handle. `Pack::new`, `Pack::with_config` and `Pack::discover` construct a pack that owns its configuration, language registry and download lock; language lookup, parsing, processing, downloading, listing and cache operations are `&self` methods. Two packs with different cache directories can coexist in one process, and `Pack` is `Send + Sync`. Stateful free functions (`init`, `configure`, `get_parser`, `get_language_with_deadline`, `download`, `prefetch`, `download_all`, `download_group`, `downloaded_languages`, `clean_cache`, `cache_dir`, `has_parser`, `has_language`, `available_languages`, `language_count`) are removed; pure helpers such as language detection, query getters, grammar source identity and manifest listing stay free. `get_language` and `process` remain only as compatibility shims that build a default pack. WASM keeps the free `process` entry point and does not expose `Pack` until alef can bridge a `Pack` method that takes a DTO by reference.
+- **Breaking:** Replace the `ProcessConfig` boolean flags (`structure`, `imports`, `exports`, `comments`, `docstrings`, `symbols`, `diagnostics`, `data_extraction`) with `features: Option<Vec<Feature>>`. `None` selects the default set (structure, imports, exports); an empty list selects no analysis. `Feature` is a native enum in every binding. `ts-pack process` takes `--features structure,imports,...`, and the MCP `process` tool takes a `features` array.
+- **Breaking:** Give the structured error variants typed payloads. `Download` carries `message` and `url`; `ChecksumMismatch`, `UntrustedBundle`, `UntrustedLibrary` and `AcquisitionTimeout` carry their paths, digests, reasons and phase instead of pre-formatted strings.
+- Update 7 grammars to their latest revisions: baml, cfml, editorconfig, nix, swift, tql and wdl. The lock, catalog, notices and catalog pages are regenerated from the new pins.
+- Refresh dependencies across every ecosystem (`mise run upgrade`): the Rust lockfile (`rmcp 3.12.1`, `rustls 0.23.48`, `cc 1.13`), Python, Node (pnpm 12.26, textlint 16), Ruby, Go, Java (jtreesitter 0.27), C#, PHP, Elixir, Dart, Swift and Zig. Kotlin Android stays on its current Gradle plugin set because the version plugin is incompatible with Gradle 9. ext-php-rs moves to 0.17.0, which generated bindings now require: alef 0.134.0 decodes `#[php_class]` values through `ClassRef<T>` because 0.17 removed the `impl FromZval for &T` that earlier output relied on ([xberg-io/alef#1022](https://github.com/xberg-io/alef/pull/1022)).
+- Regenerate with Alef 0.134.0. The generated PHP extension crate requires ext-php-rs 0.17, and generated binding, scaffold, test-app and e2e output no longer names Intel macOS anywhere. The PHP extension `build.rs` now passes the macOS `dynamic_lookup` flag with a plain `cargo:rustc-link-arg`, so the empty test, bench and example targets that earlier output needed are gone.
+
+### Removed
+
+- **Breaking:** Remove the stateful free functions listed under `Changed`; construct a `Pack` and call the corresponding method. The CLI and MCP server now create one pack per invocation and expose its cache, download and process methods. The MCP `download` and `clean_cache` tools require `--allow-mutations`, and a `language_source` tool returns embedded grammar identity.
+- **Breaking:** Drop Intel macOS (`x86_64-apple-darwin`). Apple Silicon (`aarch64-apple-darwin`) remains the only macOS target: the release no longer builds or publishes parser bundles, CLI, FFI, Python wheels, the `darwin-x64` npm package, the `x86_64-darwin` Ruby gem, the `macos-x86_64` Java classifier, the `osx-x64` NuGet runtime, Elixir and Dart natives, the Zig package or the Homebrew Intel bottle. The CLI proxies fail on an Intel host with an explicit unsupported error, and the Homebrew formulas require arm64 on macOS. Microsoft's last x86_64 macOS ONNX Runtime is 1.23.2, so staying on Intel would pin the org to it.
+
+## [1.29.0] - 2026-12-03
+
+### Added
+
+- Add 55 grammars, taking the pack from 371 to 426 languages: alloy, amber, basic, concerto, cylc, dbml, debian, dunstrc, embedded_perl, fga, freebasic, gaptst, gemini, ghostty, go_format_string, goctl, gpr, haskell_literate, hdl, hosts, jjrevset, jjtemplate, klog, ld, ldif, log, lua_format_string, mail, markdoc, metamath, nearley, nim_format_string, ohm, opencl, passwd, pest, proverif, ptx, quint, rifleconf, robots_txt, rpmspec, sgf, shellcheckrc, slisp, strictdoc, styx, systemrdl, tql, varlink, werk, wesl, wikitext, xtc and yara. New grammars bundle their upstream tags query where one exists; proverif, ptx and quint, which ship none upstream, get a hand-written query in `query-overlays/`, and grammars that declare no named symbols are recorded in `sources/tags_coverage.json`.
+- Add `get_language_with_deadline` and `get_language_cache_only` to every binding, with `AcquisitionTimeout` and `CacheMiss` error variants. A per-call deadline bounds lock waits, DNS, redirects, the manifest request and the complete platform bundle download; cache-only lookup returns an available language or `CacheMiss` without a network request, including after a concurrent cache cleanup. Swift exposes the cache-only lookup only, because Alef's capsule forwarder mistypes the deadline parameter.
+- Accept Codeberg and Sourcehut as grammar sources (ADR-0009). The same HTTPS, owner-and-repository and full-SHA validation applies, with `~` allowed in the path for Sourcehut.
+
+### Changed
+
+- Vendoring sets aside a `tree-sitter.json` with no top-level `metadata` for the duration of `tree-sitter generate`, so grammars that still ship the older manifest shape build against the pinned CLI.
+- The grammar notices script reads license files from Codeberg and Sourcehut in addition to GitHub and GitLab.
+
+## [1.28.1] - 2026-12-02
+
+### Changed
+
+- Update 25 grammars to their latest revisions: apex, baml, bitbake, c3, cfml, elixir, faust, fsharp, fsharp_signature, gitattributes, gnuplot, kcl, lean, meson, nix, nushell, postgres, python, scala, sflog, soql, sosl, starlark, swift and sysml. KCL now bundles `highlights`, `locals` and `tags` queries.
+- Remove the Swift scanner patch: the pinned grammar now traps on a wasm allocation failure itself, so `patches/swift/wasm-allocation-failure.patch` and its test are gone.
+- Regenerate with Alef 0.132.8. The macOS `-undefined,dynamic_lookup` link argument moves from `.cargo/config.toml` into a generated `build.rs` for each Python, PHP and Ruby extension crate.
+- Update `rmcp` to 3.12 and drop its default `chrono` feature, so `chrono` is no longer in the dependency tree.
+- Refresh the Rust lockfiles (`ahash`, `cc`, `http`, `jiff`, `rustls`, `sha2`, `zip`, ...), move the Kotlin Android package to AGP 9.5.3, and refresh the plugin lock for ai-rulez 5.16.0.
+
+### Added
+
+- Bundle a `tags` query for Circom: templates, functions, signals, components and calls. Circom moves to Decurity/tree-sitter-circom `2b08e76`, which stops names from carrying the preceding space (Decurity/tree-sitter-circom#6), so it is no longer grammar blocked.
+
+### Fixed
+
+- Builds that use the released parser-source bundle (published crate, sdists) no longer re-download and unpack it on every build-script run (the `OUT_DIR` cache was probed at the wrong path), and no longer rebuild the crate on every `cargo build` (the bundle's `patches/` and query files inside `OUT_DIR` were `rerun-if-changed` triggers). The cache is reused only after a complete unpack of the same `TSLP_SOURCE_BUNDLE_URL` with unchanged grammar patches (#235).
+
+## [1.28.0] - 2026-11-26
+
+### Added
+
+- Bundle `tags` queries for sql, bash, scss, hcl, terraform and starlark, so tag-based symbol extraction finds their top-level declarations: SQL `CREATE` statements, shell functions and top-level variables, SCSS variables, mixins, functions and placeholders, Terraform and Terragrunt blocks and `locals`, and Starlark `def`s, assignments, build targets and `load` labels (#228, #229, #230, #231, #232).
+- Declare tags coverage in `sources/tags_coverage.json`: every language needs a `tags.scm` with a fixture under `crates/ts-pack-core/tests/fixtures/tags/<lang>/` unless listed as `not_applicable` or `grammar_blocked` with a reason, so a newly added grammar is a tags gap by default. 279 of the 371 languages bundle a fixture-checked `tags.scm`, 86 are not applicable and 6 (baml, blade, circom, gotmpl, jinja2, tsql) are grammar blocked. The `tags_coverage` test compares each built language's tags with its fixture and fails on roles outside a fixed allowlist, names with surrounding whitespace, quotes or brackets, fixtures without a definition, query patterns that yield no tag on the fixture (unless listed under `unexercised_patterns` with a reason) and duplicate definitions; `TSLP_TAGS_REPORT=<path>` writes the violations as JSON. The docs site lists every language's tags status, and the README grammar table marks languages where tags do not apply or the grammar blocks them.
+
+### Changed
+
+- Build BAML from its canonical source, `typescript2/pkg-grammar-treesitter` in BoundaryML/baml (`37c5014`), instead of the read-only `baml-treesitter` mirror. Its names still include the preceding whitespace, so baml stays under `grammar_blocked`.
+- Maintain the Motoko grammar in `grammars/motoko`, vendored from the unmaintained polychromatist/tree-sitter-motoko (`a172fd1`).
+- Maintain the PostScript grammar in `grammars/postscript`, vendored from smoeding/tree-sitter-postscript (`d352ed6`). A `literal` such as `/drawbox` now has a `name` child holding the name without its slash.
+- Refresh dependencies within their current major versions (Rust, Node, PHP, Ruby and Elixir lockfiles) and move the RubyGems credentials action to v2.2.0.
+
+### Fixed
+
+- Replace broken or incomplete upstream tags queries: typescript and tsx tagged no classes, functions or namespaces (the vendored query only extends JavaScript's, which is not bundled with it), the dart overlay tagged fields, parameters and annotations as calls, bibtex, haxe and svelte shipped empty or stub queries, racket, enforce, netlinx and pony emitted tags without a `@name`, picat named a module after the empty end-of-rule token, and applescript reported a block's `end` as a call.
+- Motoko names no longer include the preceding whitespace (`actor Main` yielded the name `" Main"`): the vendored grammar lexes the spaced binary `>`, `<` and `>>` in its external scanner instead of as space-prefixed tokens. Motoko now bundles a tags query.
+- PostScript bundles a tags query: `/name {...} def` defines a procedure and `/name value def` a variable, named without the slash so definitions match their uses.
+- The README grammar table now counts the queries in `query-overlays/`, which the build bundles alongside the vendored ones.
+- Every tags query now uses only the common roles (`definition.class`, `definition.function`, `reference.call`, ...): struct, record, trait, enum-variant, property, namespace, rpc and similar kinds map onto them, so one consumer handles every language. Names no longer carry quotes, brackets or whitespace, each entity is tagged once (overloads, multi-clause functions and prototypes included), and every pattern is exercised by a realistic fixture. Substantially fixed: python constants, methods and aliases; the C++ regression and C, Go, Rust and Solidity declaration forms; Java, C#, Kotlin, Scala, Swift, Dart, PHP and Ruby types, members and constants; templ and Snakemake; Common Lisp defining forms (definitions, not calls), SAS, OCaml (no operator calls) and Prolog (one tag per predicate); the SQL dialects. Blade and gotmpl tags kept quoted names and are now grammar blocked.
+
+## [1.27.4] - 2026-11-25
+
+### Added
+
+- Ship the CLI binary inside per-platform npm packages (`@xberg-io/ts-pack-cli-<os>-<cpu>[-<libc>]`) that the `@xberg-io/ts-pack-cli` launcher resolves first, so `npx` works in sandboxes without network access. The GitHub download remains the last-resort fallback.
+
+### Changed
+
+- Update 33 grammars to their latest revisions: abl, al, baml, bpftrace, clojure, csharp, dotenv, erlang, fsharp, fsharp_signature, gnuplot, groovy, lean, magik, matlab, moonbit, nix, pascal, perl, php, postgres, proto, rescript, sas, scala, slint, sql, swift, sysml, systemverilog, t32, vimdoc and zsh.
+
+### Fixed
+
+- Refresh the `.ai-rulez` lock for ai-rulez 5.15.0 so the plugin runtime packaging check passes.
+- Let the Python sdist smoke build warn on the trimmed workspace manifest's lints instead of failing the release.
+
+## [1.27.3] - 2026-11-24
+
+### Fixed
+
+- Refresh the plugin `ai-rulez.lock` so the plugin runtime packaging check passes with ai-rulez 5.14.1.
+
+## [1.27.2] - 2026-11-23
+
+### Changed
+
+- Regenerate the bindings with Alef 0.132.5: generated Node, WASM, Python, PHP, Java and Elixir output is lint-clean.
+- Re-pin the e2e download scripts to the current release.
+
+## [1.27.1] - 2026-11-22
+
+### Added
+
+- Publish the `ts-pack` CLI as npm (`@xberg-io/ts-pack-cli`) and PyPI (`ts-pack-cli`) packages with each release, and list the MCP server in the MCP Registry. The release archives now ship a `SHA256SUMS` file that the launcher and the packages verify.
+
+### Changed
+
+- Update Cargo dependencies.
+- Pin the plugin MCP launcher to the release it ships with.
+
+## [1.27.0] - 2026-11-16
+
+### Changed
+
+- Update Rust dependencies and regenerate language bindings with Alef 0.130.0.
 
 - Switched Java, Python, and Rust to maintained Grammar Orchard grammars and removed their checked-in snapshots (#221).
   The Python scanner bounds fix is included upstream.
@@ -21,10 +221,25 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- Preserve Python docstrings and Rust doc comments with the Grammar Orchard parsers.
+- Restore Linux PHP and Ruby release builds.
 - Retain upstream attribution files when staging grammars maintained in this repository.
 - Updated the SQL parser so these valid inputs parse without error nodes: psql meta-commands (`\c analytics`), SQLite
   `PRAGMA` and `INSERT OR REPLACE`, `SET search_path TO app, public`, `ON CONFLICT (id)` and
   `ON CONFLICT ON CONSTRAINT`, `UPDATE ... SET (a, b) = (...)` and `DELETE ... USING`.
+
+## [1.26.0] - 2026-11-15
+
+### Added
+
+- Reuse an edited syntax tree when reparsing source across the language bindings (#223).
+  Edit positions use UTF-8 bytes, and the original tree remains available when using the new edited-copy API.
+
+## [1.25.2] - 2026-11-14
+
+### Fixed
+
+- Prepare the Swift artifact bundle and pin its checksum before tagging the release.
 
 ## [1.25.1] - 2026-11-13
 

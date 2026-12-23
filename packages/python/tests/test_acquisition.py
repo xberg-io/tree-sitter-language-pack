@@ -45,9 +45,7 @@ def _platform_key() -> str:
     system = platform.system()
     os_name = {"Darwin": "macos", "Windows": "windows"}.get(system, "linux")
     machine = platform.machine().lower()
-    arch = {"arm64": "arm64", "aarch64": "aarch64", "x86_64": "x86_64"}.get(
-        machine, machine
-    )
+    arch = {"arm64": "arm64", "aarch64": "aarch64", "x86_64": "x86_64"}.get(machine, machine)
     return f"{os_name}-{arch}"
 
 
@@ -92,7 +90,7 @@ class _CountingServer:
                 self.wfile.write(body[1:])
 
             # pyrefly: ignore[missing-override-decorator]
-            def log_message(self, format: str, *args: object) -> None:
+            def log_message(self, format: str, *args: object) -> None:  # noqa: A002
                 return
 
         return Handler
@@ -122,7 +120,7 @@ def temp_cache() -> Generator[str]:
 
 
 def _skip_if_static(name: str) -> None:
-    if name in pack.Pack().available_languages():
+    if name in pack.Pack.new().available_languages():
         pytest.skip(f"{name} is statically linked in this build")
 
 
@@ -138,10 +136,10 @@ def test_cache_only_returns_available_language_without_a_manifest_request(
                 CACHE_ENV: temp_cache,
             }
         ):
-            languages = pack.Pack().available_languages()
+            languages = pack.Pack.new().available_languages()
             if not languages:
                 pytest.skip("no locally loadable language in this build")
-            pack.Pack().language_cache_only(languages[0])
+            pack.Pack.new().language_cache_only(languages[0])
             assert server.hits == 0
     finally:
         server.close()
@@ -161,7 +159,7 @@ def test_cache_only_empty_cache_raises_cache_miss_without_a_request(
             }
         ):
             with pytest.raises(pack.CacheMissError):
-                pack.Pack().language_cache_only(_NOT_STATIC)
+                pack.Pack.new().language_cache_only(_NOT_STATIC)
             assert server.hits == 0
     finally:
         server.close()
@@ -180,16 +178,14 @@ def test_deadline_bounds_a_slow_bundle_download(temp_cache: str) -> None:
         ):
             started = time.monotonic()
             with pytest.raises(pack.AcquisitionTimeoutError):
-                pack.Pack().language_with_deadline(_NOT_STATIC, 0.5)
+                pack.Pack.new().language_with_deadline(_NOT_STATIC, 0.5)
             elapsed = time.monotonic() - started
             assert elapsed < 4.0, f"the 0.5 s deadline took {elapsed:.2f} s"
-            assert server.hits >= 2, (
-                "the call should have fetched the manifest and started the bundle"
-            )
+            assert server.hits >= 2, "the call should have fetched the manifest and started the bundle"
     finally:
         server.close()
 
 
 def test_deadline_rejects_a_non_positive_value() -> None:
     with pytest.raises(pack.ConfigError):
-        pack.Pack().language_with_deadline("rust", 0.0)
+        pack.Pack.new().language_with_deadline("rust", 0.0)

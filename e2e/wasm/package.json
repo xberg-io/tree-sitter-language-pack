@@ -1,6 +1,7 @@
 {
   "devDependencies": {
-    "@xberg-io/tree-sitter-language-pack-wasm": "file:../../crates/ts-pack-core-wasm/pkg/nodejs",
+    "@types/node": "^26.6.6",
+    "@xberg-io/tree-sitter-language-pack-wasm": "link:../../crates/ts-pack-core-wasm/pkg/nodejs",
     "rollup": "^4.66.0",
     "vitest": "^5.0.5"
   },

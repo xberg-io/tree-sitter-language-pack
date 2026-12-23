@@ -269,8 +269,8 @@ replace = '${1}{version}'
 
 [[workspace.sync.text_replacements]]
 path = "test_apps/ruby/Gemfile"
-search = "gem 'tree_sitter_language_pack', '[^']*'"
-replace = "gem 'tree_sitter_language_pack', '{version}'"
+search = 'gem "tree_sitter_language_pack", "[^"]*"'
+replace = 'gem "tree_sitter_language_pack", "{version}"'
 
 [[workspace.sync.text_replacements]]
 path = "packages/elixir/native/tree_sitter_language_pack_nif/Cargo.toml"
@@ -1206,7 +1206,7 @@ e2e = "cd e2e/swift_e2e && swift test"
 
 [crates.test.dart]
 precondition = "command -v dart >/dev/null 2>&1"
-before = "{ command -v flutter_rust_bridge_codegen >/dev/null 2>&1 || cargo install flutter_rust_bridge_codegen --version 2.12.0; } && cd packages/dart && dart pub get && cd rust && flutter_rust_bridge_codegen generate --config-file flutter_rust_bridge.yaml && cd ../../.. && TSLP_LINK_MODE=static TSLP_LANGUAGES=mojo,nim,norg cargo build --release -p tree-sitter-language-pack-dart"
+before = "cd packages/dart && dart pub get && cd ../.. && TSLP_LINK_MODE=static TSLP_LANGUAGES=mojo,nim,norg cargo build --release -p tree-sitter-language-pack-dart"
 command = "cd packages/dart && DYLD_FALLBACK_LIBRARY_PATH=$PWD/../../target/release LD_LIBRARY_PATH=$PWD/../../target/release FRB_DART_LOAD_EXTERNAL_LIBRARY_NATIVE_LIB_DIR=$PWD/../../target/release dart pub get && DYLD_FALLBACK_LIBRARY_PATH=$PWD/../../target/release LD_LIBRARY_PATH=$PWD/../../target/release FRB_DART_LOAD_EXTERNAL_LIBRARY_NATIVE_LIB_DIR=$PWD/../../target/release dart test"
 e2e = "cd e2e/dart && DYLD_FALLBACK_LIBRARY_PATH=$PWD/../../target/release LD_LIBRARY_PATH=$PWD/../../target/release FRB_DART_LOAD_EXTERNAL_LIBRARY_NATIVE_LIB_DIR=$PWD/../../target/release dart pub get && DYLD_FALLBACK_LIBRARY_PATH=$PWD/../../target/release LD_LIBRARY_PATH=$PWD/../../target/release FRB_DART_LOAD_EXTERNAL_LIBRARY_NATIVE_LIB_DIR=$PWD/../../target/release dart test"
 
@@ -1581,7 +1581,7 @@ path = "../../crates/ts-pack-core-node"
 [crates.e2e.packages.go]
 module = "github.com/xberg-io/tree-sitter-language-pack/packages/go/v2"
 path = "../../packages/go"
-version = "v2.2.0"
+version = "v2.3.0"
 
 [crates.e2e.packages.elixir]
 name = "tree_sitter_language_pack"
@@ -1617,51 +1617,51 @@ github_repo = "https://github.com/xberg-io/tree-sitter-language-pack"
 
 [crates.e2e.registry.packages.rust]
 name = "tree-sitter-language-pack"
-version = "2.2.0"
+version = "2.3.0"
 
 [crates.e2e.registry.packages.python]
 name = "tree-sitter-language-pack"
-version = "2.2.0"
+version = "2.3.0"
 
 [crates.e2e.registry.packages.node]
 name = "@xberg-io/tree-sitter-language-pack"
-version = "2.2.0"
+version = "2.3.0"
 
 [crates.e2e.registry.packages.go]
 module = "github.com/xberg-io/tree-sitter-language-pack/packages/go/v2"
-version = "v2.2.0"
+version = "v2.3.0"
 
 [crates.e2e.registry.packages.java]
 name = "io.xberg.treesitterlanguagepack:tree-sitter-language-pack"
-version = "2.2.0"
+version = "2.3.0"
 
 [crates.e2e.registry.packages.csharp]
 name = "TreeSitterLanguagePack"
-version = "2.2.0"
+version = "2.3.0"
 
 [crates.e2e.registry.packages.ruby]
 name = "tree_sitter_language_pack"
-version = "2.2.0"
+version = "2.3.0"
 
 [crates.e2e.registry.packages.c]
 name = "tree-sitter-language-pack-ffi"
-version = "2.2.0"
+version = "2.3.0"
 
 [crates.e2e.registry.packages.wasm]
 name = "@xberg-io/tree-sitter-language-pack-wasm"
-version = "2.2.0"
+version = "2.3.0"
 
 [crates.e2e.registry.packages.elixir]
 name = "tree_sitter_language_pack"
-version = "2.2.0"
+version = "2.3.0"
 
 [crates.e2e.registry.packages.php]
 name = "xberg-io/tree-sitter-language-pack"
-version = "2.2.0"
+version = "2.3.0"
 
 [crates.e2e.registry.packages.zig]
 name = "tree_sitter_language_pack"
-version = "2.2.0"
+version = "2.3.0"
 
 [crates.e2e.registry.packages.zig.platform_hashes]
 "aarch64-apple-darwin" = "STALE_HASH_REGENERATE"
@@ -1671,15 +1671,15 @@ version = "2.2.0"
 
 [crates.e2e.registry.packages.swift]
 name = "TreeSitterLanguagePack"
-version = "2.2.0"
+version = "2.3.0"
 
 [crates.e2e.registry.packages.dart]
 name = "tree_sitter_language_pack"
-version = "2.2.0"
+version = "2.3.0"
 
 [crates.e2e.registry.packages.kotlin_android]
 name = "io.xberg.tslp.android:tree-sitter-language-pack-android"
-version = "2.2.0"
+version = "2.3.0"
 
 [crates.e2e.registry.packages.homebrew]
 tap = "xberg-io/homebrew-tap"

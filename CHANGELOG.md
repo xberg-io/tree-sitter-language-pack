@@ -7,11 +7,33 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.3.0] - 2026-12-23
+
+### Breaking changes in the bindings
+
+The bindings are generated with Alef 1.0, which changes what some of them return.
+
+- Python: `Pack.process` and `Pack.configuration` return the public `ProcessResult` and `PackConfig` dataclasses
+  instead of the native objects. The dataclasses have no `to_json`.
+- Elixir: results with defaults are `%TreeSitterLanguagePack.<Type>{}` structs instead of plain maps.
+  `result.field` and map patterns keep working; `result[:field]`, `Enum` functions and `==` against a map do not.
+  A defaulted field left unset in a struct you build is `:"$alef_default"` instead of `nil`, and `Jason.encode!`
+  writes a `nil` field as `null` instead of omitting it.
+- Node, WebAssembly and Ruby: a synchronous method on an object that an async call still holds fails with
+  "the object is busy with an async call" instead of waiting. Await the call first.
+
+### Added
+
+- Node: `processConfigDefault`, `processConfigAll`, `processConfigMinimal` and the `processConfigWith*`
+  functions.
+- Python: the native classes and enums have `to_json()`.
+
 ### Changed
 
 - Source the `bash`, `c`, `dockerfile`, `make` and `sql` grammars from the
   [Grammar Grove](https://github.com/grammar-grove) forks. `make` is now ABI 14 instead of 13. `bash` adds the
   `coproc_statement` node, which changes the tree for `coproc` commands.
+- The Hermes agent plugin requires `mcp` 1.30.0.
 - Update 46 grammars to their latest revisions. Upstream node changes can affect queries you wrote yourself; the larger ones are in `amber`, `csharp` and `vim`, where `const` now parses as a `let_statement`. `unison` stays on its previous revision: the newer one parses a record type that follows a sum type as a term definition.
 
 ### Fixed
@@ -19,6 +41,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Parse valid `bash`, `make` and `sql` input that gave ERROR nodes or the wrong tree (#269): newline-separated
   assignments and three-stage pipelines no longer absorb the next line, `coproc` parses as a statement, `make`
   accepts parentheses inside function calls, and `sql` accepts identity columns and `$name` parameters.
+- Python: `Pack.process` accepts the public `ProcessConfig` instead of raising `TypeError` (#268).
+- Java: methods that return a number or a boolean throw on a native error instead of returning the default value.
 - The free `process()` and `get_language()` functions load a grammar once instead of on every call
   (#267). They share one default pack per process, replaced when the cache or parser directory named
   by the environment changes. A grammar already loaded stays in use after `clean_cache`, as on a `Pack`.

@@ -18,7 +18,7 @@ let package = Package(
     .library(name: "TreeSitterLanguagePack", targets: ["TreeSitterLanguagePack"])
   ],
   dependencies: [
-    .package(url: "https://github.com/tree-sitter/swift-tree-sitter", from: "0.25.0"),
+    .package(url: "https://github.com/tree-sitter/swift-tree-sitter", from: "0.10.0"),
   ],
   targets: [
     // RustBridgeC: C headers target. Swift files in RustBridge import this to
@@ -36,7 +36,7 @@ let package = Package(
     // sibling RustBridge target below and link against this binary.
     .binaryTarget(
       name: "RustBridgeBinary",
-      url: "https://github.com/xberg-io/tree-sitter-language-pack/releases/download/v2.2.0/TreeSitterLanguagePack-rs.artifactbundle.zip",
+      url: "https://github.com/xberg-io/tree-sitter-language-pack/releases/download/v2.3.0/TreeSitterLanguagePack-rs.artifactbundle.zip",
       checksum: "8c3d90abd0cc999ff681d48ba44e5ed0660384f3c8fdf99af7aa11608fb92831"
     ),
     // RustBridge: Swift wrapper module owning the swift-bridge generated
