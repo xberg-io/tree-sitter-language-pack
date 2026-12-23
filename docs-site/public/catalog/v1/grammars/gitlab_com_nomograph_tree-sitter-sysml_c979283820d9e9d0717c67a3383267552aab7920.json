@@ -1,7 +1,7 @@
 {
   "kind": "git",
   "repo": "https://gitlab.com/nomograph/tree-sitter-sysml",
-  "rev": "290ddeb3e57cf8af74fb77de4b2574a4d649c49b",
+  "rev": "c979283820d9e9d0717c67a3383267552aab7920",
   "source_hash": "blake3:7e63c57e214009da835e78a456afdb4831b60db1a934b5954a6324d811f854ad",
   "license": "MIT",
   "abi": 15,

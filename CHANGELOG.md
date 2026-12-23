@@ -9,7 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
-- Update 44 grammars to their latest revisions. Upstream node changes can affect queries you wrote yourself; the larger ones are in `amber`, `csharp` and `vim`, where `const` now parses as a `let_statement`. `unison` stays on its previous revision: the newer one parses a record type that follows a sum type as a term definition.
+- Update 46 grammars to their latest revisions. Upstream node changes can affect queries you wrote yourself; the larger ones are in `amber`, `csharp` and `vim`, where `const` now parses as a `let_statement`. `unison` stays on its previous revision: the newer one parses a record type that follows a sum type as a term definition.
 
 ### Fixed
 
@@ -23,6 +23,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Swift: require `swift-tree-sitter` 0.10.0. Upstream deleted its mistaken `0.25.0` tag, so packages
   asking for `from: "0.25.0"` no longer resolve.
 - Tags queries for `amber`, `csharp` (`?.` calls) and `vim` (`const`, user commands) match the updated grammars.
+- Python: the `SupportedLanguage` type lists all 426 languages again instead of omitting the 55 added in 2.0.
 
 ## [2.2.0] - 2026-12-11
 

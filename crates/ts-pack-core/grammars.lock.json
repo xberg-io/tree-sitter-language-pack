@@ -311,10 +311,10 @@
       "abi": 14,
       "patches": []
     },
-    "github.com/Goldziher/tree-sitter-sql@1d5a9dd0b522c862ceb7aaff211299d07a4ec1a4": {
+    "github.com/Goldziher/tree-sitter-sql@0c1e61a5daabe04d682bee4b6b19a79571513459": {
       "kind": "git",
       "repo": "https://github.com/Goldziher/tree-sitter-sql",
-      "rev": "1d5a9dd0b522c862ceb7aaff211299d07a4ec1a4",
+      "rev": "0c1e61a5daabe04d682bee4b6b19a79571513459",
       "source_hash": "blake3:b805c4e0ec6cf60fe1c26e8ae6ea5dd3152c648ed70901d23e3bf0a188cbf93e",
       "license": "MIT",
       "abi": 14,
@@ -1287,10 +1287,10 @@
       "abi": 14,
       "patches": []
     },
-    "github.com/coder3101/tree-sitter-proto@68a898a1715f1b0fce0d21ae6d1f4e24c60fcb2c": {
+    "github.com/coder3101/tree-sitter-proto@d3bef82b0049d92d7f2f2b05870ff9b13c7f9eae": {
       "kind": "git",
       "repo": "https://github.com/coder3101/tree-sitter-proto",
-      "rev": "68a898a1715f1b0fce0d21ae6d1f4e24c60fcb2c",
+      "rev": "d3bef82b0049d92d7f2f2b05870ff9b13c7f9eae",
       "source_hash": "blake3:2de9138abaf27c2a336266937c8a2d01efb571b3d4c03bd1b341cced4fa68ec2",
       "license": "MIT",
       "abi": 14,
@@ -1341,10 +1341,10 @@
       "abi": 14,
       "patches": []
     },
-    "github.com/dpezto/tree-sitter-gnuplot@98a8f48297ae34b9d9b47db46d35e4bda3e3fb23": {
+    "github.com/dpezto/tree-sitter-gnuplot@e91d52295f8daaa401bf2a2602dec67fa4a92925": {
       "kind": "git",
       "repo": "https://github.com/dpezto/tree-sitter-gnuplot",
-      "rev": "98a8f48297ae34b9d9b47db46d35e4bda3e3fb23",
+      "rev": "e91d52295f8daaa401bf2a2602dec67fa4a92925",
       "source_hash": "blake3:55c6adce44e3d7cfa5d713d78f08493fe4f788aafde20024de20d2b5399bbc80",
       "license": "MIT",
       "abi": 15,
@@ -3269,11 +3269,11 @@
       "abi": 14,
       "patches": []
     },
-    "github.com/tree-sitter-grammars/tree-sitter-vim@78f7b86e3d38107002e5abd70ca39431332d24a4": {
+    "github.com/tree-sitter-grammars/tree-sitter-vim@70521bc96d5f09e7ac80effe0d563f45b68cdcfc": {
       "kind": "git",
       "repo": "https://github.com/tree-sitter-grammars/tree-sitter-vim",
-      "rev": "78f7b86e3d38107002e5abd70ca39431332d24a4",
-      "source_hash": "blake3:e0e275c04e94bbacfb15b4143a8700db323b363daeebcbda1b6d61705b39df57",
+      "rev": "70521bc96d5f09e7ac80effe0d563f45b68cdcfc",
+      "source_hash": "blake3:734ddd65369851667ab578e74d9f183a5596cea72977069f82d7baf228c9f736",
       "license": "MIT",
       "abi": 14,
       "patches": []
@@ -3824,12 +3824,12 @@
       "abi": 14,
       "patches": []
     },
-    "gitlab.com/cryptomilk/tree-sitter-rpmspec/rpmspec@e184a05ca0db4b0a9603df18fe0d80e26ad89c7b": {
+    "gitlab.com/cryptomilk/tree-sitter-rpmspec/rpmspec@9fa05be50b782a9777e74d1902ea4fae871443be": {
       "kind": "git",
       "repo": "https://gitlab.com/cryptomilk/tree-sitter-rpmspec",
-      "rev": "e184a05ca0db4b0a9603df18fe0d80e26ad89c7b",
+      "rev": "9fa05be50b782a9777e74d1902ea4fae871443be",
       "directory": "rpmspec",
-      "source_hash": "blake3:0ce12c112d74d0115ec80cb5544feb9742817eff80b62a5bb099b8a510fb9928",
+      "source_hash": "blake3:5a1ba19107d35d54fbb5e682330c83076ce6901bbf47ef65925abf031cdc76d0",
       "license": "MIT",
       "abi": 15,
       "patches": []
@@ -3843,10 +3843,10 @@
       "abi": 14,
       "patches": []
     },
-    "gitlab.com/nomograph/tree-sitter-sysml@290ddeb3e57cf8af74fb77de4b2574a4d649c49b": {
+    "gitlab.com/nomograph/tree-sitter-sysml@c979283820d9e9d0717c67a3383267552aab7920": {
       "kind": "git",
       "repo": "https://gitlab.com/nomograph/tree-sitter-sysml",
-      "rev": "290ddeb3e57cf8af74fb77de4b2574a4d649c49b",
+      "rev": "c979283820d9e9d0717c67a3383267552aab7920",
       "source_hash": "blake3:7e63c57e214009da835e78a456afdb4831b60db1a934b5954a6324d811f854ad",
       "license": "MIT",
       "abi": 15,
@@ -4459,7 +4459,7 @@
       "queries_hash": "blake3:45e1d054a68edaca8d7bbcf42f8ac103031a6527eae8b596bedb13319f49a38b"
     },
     "gnuplot": {
-      "grammar": "github.com/dpezto/tree-sitter-gnuplot@98a8f48297ae34b9d9b47db46d35e4bda3e3fb23",
+      "grammar": "github.com/dpezto/tree-sitter-gnuplot@e91d52295f8daaa401bf2a2602dec67fa4a92925",
       "queries_hash": "blake3:5cbc5092c37e7e0a4b869bad128fd92fb15f2be802c1085ab2d3037769d09479"
     },
     "go": {
@@ -5039,8 +5039,8 @@
       "queries_hash": "blake3:9e5cf2b00b5448ce0163977433688e998b7ca17ee82d21c97b70123ed3143e72"
     },
     "proto": {
-      "grammar": "github.com/coder3101/tree-sitter-proto@68a898a1715f1b0fce0d21ae6d1f4e24c60fcb2c",
-      "queries_hash": "blake3:6da1913b9ffebed9fa026ca0487bd1fd69ac7eea9aa166024bcd854ea176cd14"
+      "grammar": "github.com/coder3101/tree-sitter-proto@d3bef82b0049d92d7f2f2b05870ff9b13c7f9eae",
+      "queries_hash": "blake3:dc22f3bff0aa72b442cf18d00b864232141bde057ac836bd6da00890bc97ce8f"
     },
     "proverif": {
       "grammar": "codeberg.org/maribu/tree-sitter-proverif@7741807092c4009c1fe4c3648da60ca72b1b80f1",
@@ -5167,7 +5167,7 @@
       "queries_hash": "blake3:35909e6a9c7a5ccd742675e58457646e028d0f1e428856f6e047e81e17d84c2f"
     },
     "rpmspec": {
-      "grammar": "gitlab.com/cryptomilk/tree-sitter-rpmspec/rpmspec@e184a05ca0db4b0a9603df18fe0d80e26ad89c7b",
+      "grammar": "gitlab.com/cryptomilk/tree-sitter-rpmspec/rpmspec@9fa05be50b782a9777e74d1902ea4fae871443be",
       "queries_hash": "blake3:e7861b9d83d3d26f6d110e41e07526b649183e4714e110b1ab2c1f6ff299341d"
     },
     "rshtml": {
@@ -5291,7 +5291,7 @@
       "queries_hash": "blake3:c600ba19f0f3355827ed2d2772dd9316ed342d329b696c7028ef67bb16ddec3f"
     },
     "sql": {
-      "grammar": "github.com/Goldziher/tree-sitter-sql@1d5a9dd0b522c862ceb7aaff211299d07a4ec1a4",
+      "grammar": "github.com/Goldziher/tree-sitter-sql@0c1e61a5daabe04d682bee4b6b19a79571513459",
       "queries_hash": "blake3:e8214f8b93f41926b40134550f1d4e32825444d3ca85276169c2d6cce4301c52"
     },
     "sql_bigquery": {
@@ -5351,7 +5351,7 @@
       "queries_hash": "blake3:af1349b9f5f9a1a6a0404dea36dcc9499bcb25c9adc112b7cc9a93cae41f3262"
     },
     "sysml": {
-      "grammar": "gitlab.com/nomograph/tree-sitter-sysml@290ddeb3e57cf8af74fb77de4b2574a4d649c49b",
+      "grammar": "gitlab.com/nomograph/tree-sitter-sysml@c979283820d9e9d0717c67a3383267552aab7920",
       "queries_hash": "blake3:88a9087bbdc68a7db4a2444878bce9ddeff527ea268fe3f4d80f24391ddfa2e8"
     },
     "systemrdl": {
@@ -5519,8 +5519,8 @@
       "queries_hash": "blake3:5b96d11819e4a28504c535586f9a868f16da34dd69cfb27b8743c8fcedbc652b"
     },
     "vim": {
-      "grammar": "github.com/tree-sitter-grammars/tree-sitter-vim@78f7b86e3d38107002e5abd70ca39431332d24a4",
-      "queries_hash": "blake3:858d6f6a6cf6f1711950e03ecf4a0aca461e6dde1ba6a99d9af25b869c3a192e"
+      "grammar": "github.com/tree-sitter-grammars/tree-sitter-vim@70521bc96d5f09e7ac80effe0d563f45b68cdcfc",
+      "queries_hash": "blake3:bbf6fa76a4880be2c74f54e37953dda2d52e9d6838fb1b8ea80bd3a553eacebe"
     },
     "vimdoc": {
       "grammar": "github.com/neovim/tree-sitter-vimdoc@cf5f03718e699c0e37e4f26a4417fb744c714ba2",

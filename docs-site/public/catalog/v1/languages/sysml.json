@@ -4,9 +4,9 @@
   "extensions": [
     "sysml"
   ],
-  "grammar": "gitlab.com/nomograph/tree-sitter-sysml@290ddeb3e57cf8af74fb77de4b2574a4d649c49b",
+  "grammar": "gitlab.com/nomograph/tree-sitter-sysml@c979283820d9e9d0717c67a3383267552aab7920",
   "grammars": [
-    "gitlab.com/nomograph/tree-sitter-sysml@290ddeb3e57cf8af74fb77de4b2574a4d649c49b"
+    "gitlab.com/nomograph/tree-sitter-sysml@c979283820d9e9d0717c67a3383267552aab7920"
   ],
   "queries_hash": "blake3:88a9087bbdc68a7db4a2444878bce9ddeff527ea268fe3f4d80f24391ddfa2e8",
   "query_kinds": [

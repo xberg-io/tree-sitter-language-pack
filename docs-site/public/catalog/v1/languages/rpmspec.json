@@ -4,9 +4,9 @@
   "extensions": [
     "spec"
   ],
-  "grammar": "gitlab.com/cryptomilk/tree-sitter-rpmspec/rpmspec@e184a05ca0db4b0a9603df18fe0d80e26ad89c7b",
+  "grammar": "gitlab.com/cryptomilk/tree-sitter-rpmspec/rpmspec@9fa05be50b782a9777e74d1902ea4fae871443be",
   "grammars": [
-    "gitlab.com/cryptomilk/tree-sitter-rpmspec/rpmspec@e184a05ca0db4b0a9603df18fe0d80e26ad89c7b"
+    "gitlab.com/cryptomilk/tree-sitter-rpmspec/rpmspec@9fa05be50b782a9777e74d1902ea4fae871443be"
   ],
   "queries_hash": "blake3:e7861b9d83d3d26f6d110e41e07526b649183e4714e110b1ab2c1f6ff299341d",
   "query_kinds": [

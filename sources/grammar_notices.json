@@ -1,5 +1,5 @@
 {
-  "definitions_sha256": "5236c7db61617c227171442e4ee9c0618d43f99beea6231511ebf697be502458",
+  "definitions_sha256": "009f436e8bf59c0d49e5e1d79dbf143340bcd415b87ce255eb2827b8deadd610",
   "languages": {
     "abl": {
       "branch": null,
@@ -2125,7 +2125,7 @@
       "local": null,
       "repo": "https://github.com/dpezto/tree-sitter-gnuplot",
       "resolution": "github-license",
-      "rev": "98a8f48297ae34b9d9b47db46d35e4bda3e3fb23",
+      "rev": "e91d52295f8daaa401bf2a2602dec67fa4a92925",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -4453,7 +4453,7 @@
       "local": null,
       "repo": "https://github.com/coder3101/tree-sitter-proto",
       "resolution": "github-license",
-      "rev": "68a898a1715f1b0fce0d21ae6d1f4e24c60fcb2c",
+      "rev": "d3bef82b0049d92d7f2f2b05870ff9b13c7f9eae",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -4969,7 +4969,7 @@
       "local": null,
       "repo": "https://gitlab.com/cryptomilk/tree-sitter-rpmspec",
       "resolution": "gitlab-license",
-      "rev": "e184a05ca0db4b0a9603df18fe0d80e26ad89c7b",
+      "rev": "9fa05be50b782a9777e74d1902ea4fae871443be",
       "spdx": "MIT",
       "spdx_source": "inline"
     },
@@ -5465,7 +5465,7 @@
       "local": null,
       "repo": "https://github.com/Goldziher/tree-sitter-sql",
       "resolution": "github-license",
-      "rev": "1d5a9dd0b522c862ceb7aaff211299d07a4ec1a4",
+      "rev": "0c1e61a5daabe04d682bee4b6b19a79571513459",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -5721,7 +5721,7 @@
       "local": null,
       "repo": "https://gitlab.com/nomograph/tree-sitter-sysml",
       "resolution": "gitlab-license",
-      "rev": "290ddeb3e57cf8af74fb77de4b2574a4d649c49b",
+      "rev": "c979283820d9e9d0717c67a3383267552aab7920",
       "spdx": "MIT",
       "spdx_source": "inline"
     },
@@ -6393,7 +6393,7 @@
       "local": null,
       "repo": "https://github.com/tree-sitter-grammars/tree-sitter-vim",
       "resolution": "github-license",
-      "rev": "78f7b86e3d38107002e5abd70ca39431332d24a4",
+      "rev": "70521bc96d5f09e7ac80effe0d563f45b68cdcfc",
       "spdx": "MIT",
       "spdx_source": "detected"
     },

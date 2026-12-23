@@ -4,11 +4,11 @@
   "extensions": [
     "vim"
   ],
-  "grammar": "github.com/tree-sitter-grammars/tree-sitter-vim@78f7b86e3d38107002e5abd70ca39431332d24a4",
+  "grammar": "github.com/tree-sitter-grammars/tree-sitter-vim@70521bc96d5f09e7ac80effe0d563f45b68cdcfc",
   "grammars": [
-    "github.com/tree-sitter-grammars/tree-sitter-vim@78f7b86e3d38107002e5abd70ca39431332d24a4"
+    "github.com/tree-sitter-grammars/tree-sitter-vim@70521bc96d5f09e7ac80effe0d563f45b68cdcfc"
   ],
-  "queries_hash": "blake3:858d6f6a6cf6f1711950e03ecf4a0aca461e6dde1ba6a99d9af25b869c3a192e",
+  "queries_hash": "blake3:bbf6fa76a4880be2c74f54e37953dda2d52e9d6838fb1b8ea80bd3a553eacebe",
   "query_kinds": [
     "folds.scm",
     "highlights.scm",

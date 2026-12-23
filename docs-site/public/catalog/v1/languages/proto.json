@@ -4,11 +4,11 @@
   "extensions": [
     "proto"
   ],
-  "grammar": "github.com/coder3101/tree-sitter-proto@68a898a1715f1b0fce0d21ae6d1f4e24c60fcb2c",
+  "grammar": "github.com/coder3101/tree-sitter-proto@d3bef82b0049d92d7f2f2b05870ff9b13c7f9eae",
   "grammars": [
-    "github.com/coder3101/tree-sitter-proto@68a898a1715f1b0fce0d21ae6d1f4e24c60fcb2c"
+    "github.com/coder3101/tree-sitter-proto@d3bef82b0049d92d7f2f2b05870ff9b13c7f9eae"
   ],
-  "queries_hash": "blake3:6da1913b9ffebed9fa026ca0487bd1fd69ac7eea9aa166024bcd854ea176cd14",
+  "queries_hash": "blake3:dc22f3bff0aa72b442cf18d00b864232141bde057ac836bd6da00890bc97ce8f",
   "query_kinds": [
     "folds.scm",
     "highlights.scm",

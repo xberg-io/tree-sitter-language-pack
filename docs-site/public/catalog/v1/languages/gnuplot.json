@@ -6,9 +6,9 @@
     "gnuplot",
     "plt"
   ],
-  "grammar": "github.com/dpezto/tree-sitter-gnuplot@98a8f48297ae34b9d9b47db46d35e4bda3e3fb23",
+  "grammar": "github.com/dpezto/tree-sitter-gnuplot@e91d52295f8daaa401bf2a2602dec67fa4a92925",
   "grammars": [
-    "github.com/dpezto/tree-sitter-gnuplot@98a8f48297ae34b9d9b47db46d35e4bda3e3fb23"
+    "github.com/dpezto/tree-sitter-gnuplot@e91d52295f8daaa401bf2a2602dec67fa4a92925"
   ],
   "queries_hash": "blake3:5cbc5092c37e7e0a4b869bad128fd92fb15f2be802c1085ab2d3037769d09479",
   "query_kinds": [

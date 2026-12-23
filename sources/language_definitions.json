@@ -718,7 +718,7 @@
     "extensions": ["gp", "gnuplot", "plt"],
     "generate": true,
     "repo": "https://github.com/dpezto/tree-sitter-gnuplot",
-    "rev": "98a8f48297ae34b9d9b47db46d35e4bda3e3fb23"
+    "rev": "e91d52295f8daaa401bf2a2602dec67fa4a92925"
   },
   "go": {
     "abi_version": 14,
@@ -1468,7 +1468,7 @@
     "extensions": ["proto"],
     "generate": true,
     "repo": "https://github.com/coder3101/tree-sitter-proto",
-    "rev": "68a898a1715f1b0fce0d21ae6d1f4e24c60fcb2c"
+    "rev": "d3bef82b0049d92d7f2f2b05870ff9b13c7f9eae"
   },
   "proverif": {
     "license": "0BSD",
@@ -1785,7 +1785,7 @@
     "extensions": ["sql"],
     "generate": true,
     "repo": "https://github.com/Goldziher/tree-sitter-sql",
-    "rev": "1d5a9dd0b522c862ceb7aaff211299d07a4ec1a4"
+    "rev": "0c1e61a5daabe04d682bee4b6b19a79571513459"
   },
   "sql_bigquery": {
     "extensions": ["bq"],
@@ -2063,7 +2063,7 @@
     "extensions": ["vim"],
     "generate": true,
     "repo": "https://github.com/tree-sitter-grammars/tree-sitter-vim",
-    "rev": "78f7b86e3d38107002e5abd70ca39431332d24a4"
+    "rev": "70521bc96d5f09e7ac80effe0d563f45b68cdcfc"
   },
   "vimdoc": {
     "abi_version": 14,
@@ -2421,7 +2421,7 @@
     "directory": "rpmspec",
     "extensions": ["spec"],
     "repo": "https://gitlab.com/cryptomilk/tree-sitter-rpmspec",
-    "rev": "e184a05ca0db4b0a9603df18fe0d80e26ad89c7b"
+    "rev": "9fa05be50b782a9777e74d1902ea4fae871443be"
   },
   "rshtml": {
     "extensions": [],
@@ -2506,7 +2506,7 @@
     "extensions": ["sysml"],
     "license": "MIT",
     "repo": "https://gitlab.com/nomograph/tree-sitter-sysml",
-    "rev": "290ddeb3e57cf8af74fb77de4b2574a4d649c49b"
+    "rev": "c979283820d9e9d0717c67a3383267552aab7920"
   },
   "systemtap": {
     "extensions": ["stp", "stpm"],
