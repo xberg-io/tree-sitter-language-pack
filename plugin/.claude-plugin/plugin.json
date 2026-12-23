@@ -1,5 +1,6 @@
 {
   "name": "tree-sitter-language-pack",
+  "displayName": "Tree-Sitter Language Pack",
   "description": "Parse and extract code intelligence from 426 programming languages with tree-sitter — structure, imports, symbols, and syntax-aware chunking.",
   "version": "2.2.0",
   "author": {
@@ -17,6 +18,7 @@
     "chunking",
     "static-analysis"
   ],
+  "icon": "./assets/logo.svg",
   "mcpServers": {
     "tree-sitter-language-pack": {
       "command": "${CLAUDE_PLUGIN_ROOT}/scripts/mcp-launch.sh",
