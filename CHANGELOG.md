@@ -9,10 +9,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- Source the `bash`, `c`, `dockerfile`, `make` and `sql` grammars from the
+  [Grammar Grove](https://github.com/grammar-grove) forks. `make` is now ABI 14 instead of 13. `bash` adds the
+  `coproc_statement` node, which changes the tree for `coproc` commands.
 - Update 46 grammars to their latest revisions. Upstream node changes can affect queries you wrote yourself; the larger ones are in `amber`, `csharp` and `vim`, where `const` now parses as a `let_statement`. `unison` stays on its previous revision: the newer one parses a record type that follows a sum type as a term definition.
 
 ### Fixed
 
+- Parse valid `bash`, `make` and `sql` input that gave ERROR nodes or the wrong tree (#269): newline-separated
+  assignments and three-stage pipelines no longer absorb the next line, `coproc` parses as a statement, `make`
+  accepts parentheses inside function calls, and `sql` accepts identity columns and `$name` parameters.
 - The free `process()` and `get_language()` functions load a grammar once instead of on every call
   (#267). They share one default pack per process, replaced when the cache or parser directory named
   by the environment changes. A grammar already loaded stays in use after `clean_cache`, as on a `Pack`.

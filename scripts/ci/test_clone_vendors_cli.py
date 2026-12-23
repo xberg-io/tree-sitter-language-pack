@@ -246,7 +246,7 @@ def test_sql_tables_are_compacted_before_vendoring(
     monkeypatch.setattr(vendor, "handle_generate", generate)
     monkeypatch.setattr(vendor, "_should_regenerate", lambda *_args, **_kwargs: True)
     monkeypatch.setattr(vendor, "move_src_folder", move)
-    definition = {"generate": True, "repo": "https://github.com/Goldziher/tree-sitter-sql", "rev": "a" * 40}
+    definition = {"generate": True, "repo": "https://github.com/grammar-grove/tree-sitter-sql", "rev": "a" * 40}
     process = vendor.process_repo("sql", definition, asyncio.Semaphore(1), tmp_path / "tree-sitter")
     if script_exit:
         with pytest.raises(CalledProcessError, match=str(script_exit)):

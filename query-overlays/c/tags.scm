@@ -1,4 +1,4 @@
-; Based on the vendored tree-sitter-c queries/tags.scm (github.com/xberg-io/tree-sitter-c).
+; Based on the vendored tree-sitter-c queries/tags.scm (github.com/grammar-grove/tree-sitter-c).
 ; ~keep A prototype and its definition name one function: only `function_definition` tags, so a
 ; ~keep function declared but defined in another file has no tag in this one.
 

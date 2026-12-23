@@ -27,7 +27,7 @@ tree-sitter-language-pack supports **426** languages.
 | Awk | `.awk` | [Beaglefoot/tree-sitter-awk](https://github.com/Beaglefoot/tree-sitter-awk) | 14 |
 | Ballerina | `.bal` | [heshanpadmasiri/tree-sitter-ballerina](https://github.com/heshanpadmasiri/tree-sitter-ballerina) | 14 |
 | Baml | `.baml` | [BoundaryML/baml](https://github.com/BoundaryML/baml) | 14 |
-| Bash | `.sh`, `.bash` | [TheAuditorTool/tree-sitter-bash](https://github.com/TheAuditorTool/tree-sitter-bash) | 14 |
+| Bash | `.sh`, `.bash` | [grammar-grove/tree-sitter-bash](https://github.com/grammar-grove/tree-sitter-bash) | 14 |
 | Basic | — | [Ra77a3l3-jar/tree-sitter-basic](https://github.com/Ra77a3l3-jar/tree-sitter-basic) | 15 |
 | Bass | — | [vito/tree-sitter-bass](https://github.com/vito/tree-sitter-bass) | 14 |
 | Batch | `.bat`, `.cmd` | [davidevofficial/tree-sitter-batch](https://github.com/davidevofficial/tree-sitter-batch) | 14 |
@@ -39,7 +39,7 @@ tree-sitter-language-pack supports **426** languages.
 | Bpftrace | `.bt` | [sgruszka/tree-sitter-bpftrace](https://github.com/sgruszka/tree-sitter-bpftrace) | 15 |
 | Brightscript | `.brs` | [ajdelcimmuto/tree-sitter-brightscript](https://github.com/ajdelcimmuto/tree-sitter-brightscript) | 14 |
 | BSL | `.bsl` | [alkoleft/tree-sitter-bsl](https://github.com/alkoleft/tree-sitter-bsl) | 14 |
-| C | `.c`, `.h` | [xberg-io/tree-sitter-c](https://github.com/xberg-io/tree-sitter-c) | 14 |
+| C | `.c`, `.h` | [grammar-grove/tree-sitter-c](https://github.com/grammar-grove/tree-sitter-c) | 14 |
 | C3 | `.c3`, `.c3i`, `.c3t` | [c3lang/tree-sitter-c3](https://github.com/c3lang/tree-sitter-c3) | 14 |
 | Caddy | `.caddyfile` | [Samonitari/tree-sitter-caddy](https://github.com/Samonitari/tree-sitter-caddy) | 14 |
 | Cairo | `.cairo` | [tree-sitter-grammars/tree-sitter-cairo](https://github.com/tree-sitter-grammars/tree-sitter-cairo) | 14 |
@@ -82,7 +82,7 @@ tree-sitter-language-pack supports **426** languages.
 | Dhall | `.dhall` | [jbellerb/tree-sitter-dhall](https://github.com/jbellerb/tree-sitter-dhall) | 14 |
 | Diff | `.diff`, `.patch` | [tree-sitter-grammars/tree-sitter-diff](https://github.com/tree-sitter-grammars/tree-sitter-diff) | 14 |
 | Djot | `.dj` | [treeman/tree-sitter-djot](https://github.com/treeman/tree-sitter-djot) | 14 |
-| Dockerfile | `.dockerfile` | [TheAuditorTool/tree-sitter-dockerfile](https://github.com/TheAuditorTool/tree-sitter-dockerfile) | 14 |
+| Dockerfile | `.dockerfile` | [grammar-grove/tree-sitter-dockerfile](https://github.com/grammar-grove/tree-sitter-dockerfile) | 14 |
 | Dot | `.dot`, `.gv` | [rydesun/tree-sitter-dot](https://github.com/rydesun/tree-sitter-dot) | 14 |
 | Dotenv | — | [pnx/tree-sitter-dotenv](https://github.com/pnx/tree-sitter-dotenv) | 15 |
 | Doxygen | — | [tree-sitter-grammars/tree-sitter-doxygen](https://github.com/tree-sitter-grammars/tree-sitter-doxygen) | 15 |
@@ -223,7 +223,7 @@ tree-sitter-language-pack supports **426** languages.
 | M68k | — | [grahambates/tree-sitter-m68k](https://github.com/grahambates/tree-sitter-m68k) | 14 |
 | Magik | `.magik` | [krn-robin/tree-sitter-magik](https://github.com/krn-robin/tree-sitter-magik) | 14 |
 | Mail | `.eml` | [ficd/tree-sitter-mail](https://codeberg.org/ficd/tree-sitter-mail) | 14 |
-| Make | `.mk`, `.makefile` | [alemuller/tree-sitter-make](https://github.com/alemuller/tree-sitter-make) | 13 |
+| Make | `.mk`, `.makefile` | [grammar-grove/tree-sitter-make](https://github.com/grammar-grove/tree-sitter-make) | 14 |
 | Markdoc | `.markdoc` | [markdoc-extra/tree-sitter-markdoc](https://github.com/markdoc-extra/tree-sitter-markdoc) | 14 |
 | Markdown | `.md`, `.markdown` | [tree-sitter-grammars/tree-sitter-markdown](https://github.com/tree-sitter-grammars/tree-sitter-markdown) | 14 |
 | Markdown Inline | — | [tree-sitter-grammars/tree-sitter-markdown](https://github.com/tree-sitter-grammars/tree-sitter-markdown) | 14 |
@@ -346,7 +346,7 @@ tree-sitter-language-pack supports **426** languages.
 | Sourcepawn | `.sp`, `.inc` | [nilshelmig/tree-sitter-sourcepawn](https://github.com/nilshelmig/tree-sitter-sourcepawn) | 15 |
 | Sparql | `.sparql` | [GordianDziwis/tree-sitter-sparql](https://github.com/GordianDziwis/tree-sitter-sparql) | 14 |
 | Spicedb | `.zed` | [jzelinskie/tree-sitter-spicedb](https://github.com/jzelinskie/tree-sitter-spicedb) | 14 |
-| SQL | `.sql` | [Goldziher/tree-sitter-sql](https://github.com/Goldziher/tree-sitter-sql) | 14 |
+| SQL | `.sql` | [grammar-grove/tree-sitter-sql](https://github.com/grammar-grove/tree-sitter-sql) | 14 |
 | Sql Bigquery | `.bq` | [takegue/tree-sitter-sql-bigquery](https://github.com/takegue/tree-sitter-sql-bigquery) | 14 |
 | Squirrel | `.squirrel`, `.nut` | [tree-sitter-grammars/tree-sitter-squirrel](https://github.com/tree-sitter-grammars/tree-sitter-squirrel) | 14 |
 | Ssh Config | — | [ObserverOfTime/tree-sitter-ssh-config](https://github.com/ObserverOfTime/tree-sitter-ssh-config) | 15 |
@@ -445,7 +445,6 @@ The following grammars ship at a lower ABI than the default (14):
 - Gowork (ABI 13)
 - Hack (ABI 13)
 - Hjson (ABI 13)
-- Make (ABI 13)
 - Ninja (ABI 13)
 - Prisma (ABI 13)
 - Smalltalk (ABI 13)

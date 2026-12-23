@@ -1,5 +1,5 @@
 {
-  "definitions_sha256": "009f436e8bf59c0d49e5e1d79dbf143340bcd415b87ce255eb2827b8deadd610",
+  "definitions_sha256": "e5a5586f33f623a580c6a083540062c5376a55072af91bc0a65d114a1d3ed1f3",
   "languages": {
     "abl": {
       "branch": null,
@@ -322,7 +322,7 @@
       "spdx_source": "detected"
     },
     "bash": {
-      "branch": "master",
+      "branch": "main",
       "directory": null,
       "license_files": [
         {
@@ -331,9 +331,9 @@
         }
       ],
       "local": null,
-      "repo": "https://github.com/TheAuditorTool/tree-sitter-bash",
+      "repo": "https://github.com/grammar-grove/tree-sitter-bash",
       "resolution": "github-license",
-      "rev": "05144cb2adad0c232ff4e525c5084d17a693e9fb",
+      "rev": "b475ac13a622f52b7cfc4b0fe1bc65e84ae451f5",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -514,7 +514,7 @@
       "spdx_source": "detected"
     },
     "c": {
-      "branch": "master",
+      "branch": "main",
       "directory": null,
       "license_files": [
         {
@@ -523,9 +523,9 @@
         }
       ],
       "local": null,
-      "repo": "https://github.com/xberg-io/tree-sitter-c",
+      "repo": "https://github.com/grammar-grove/tree-sitter-c",
       "resolution": "github-license",
-      "rev": "b0031a28bac8cc3aa270727cf9588ee29ed17327",
+      "rev": "bc84b2bbfc9d546c48d64f96005b35116002b4fb",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -1223,9 +1223,9 @@
         }
       ],
       "local": null,
-      "repo": "https://github.com/TheAuditorTool/tree-sitter-dockerfile",
+      "repo": "https://github.com/grammar-grove/tree-sitter-dockerfile",
       "resolution": "github-license",
-      "rev": "33df056e1e6652b1f3e9b7636f40da0d3b1b0949",
+      "rev": "84167c5a22566e1a2c95ca413d5a1202fc876065",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -3483,9 +3483,9 @@
         }
       ],
       "local": null,
-      "repo": "https://github.com/alemuller/tree-sitter-make",
+      "repo": "https://github.com/grammar-grove/tree-sitter-make",
       "resolution": "github-license",
-      "rev": "a4b9187417d6be349ee5fd4b6e77b4172c6827dd",
+      "rev": "307a7f3b289d2438f5c07e477c8c6bb399d98f91",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -5463,9 +5463,9 @@
         }
       ],
       "local": null,
-      "repo": "https://github.com/Goldziher/tree-sitter-sql",
+      "repo": "https://github.com/grammar-grove/tree-sitter-sql",
       "resolution": "github-license",
-      "rev": "0c1e61a5daabe04d682bee4b6b19a79571513459",
+      "rev": "90045fe8f51c9bd699ea170de420e06135c8bf74",
       "spdx": "MIT",
       "spdx_source": "detected"
     },

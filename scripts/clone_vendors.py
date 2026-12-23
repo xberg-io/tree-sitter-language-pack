@@ -939,7 +939,7 @@ async def process_repo(
     if (
         not local
         and language_name == "sql"
-        and language_definition["repo"] == "https://github.com/Goldziher/tree-sitter-sql"
+        and language_definition["repo"] == "https://github.com/grammar-grove/tree-sitter-sql"
     ):
         validate_rev(language_name, language_definition.get("rev"))
         sql_root = vendor_directory / language_name

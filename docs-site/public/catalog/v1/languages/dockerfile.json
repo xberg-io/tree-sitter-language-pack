@@ -4,11 +4,11 @@
   "extensions": [
     "dockerfile"
   ],
-  "grammar": "github.com/TheAuditorTool/tree-sitter-dockerfile@33df056e1e6652b1f3e9b7636f40da0d3b1b0949",
+  "grammar": "github.com/grammar-grove/tree-sitter-dockerfile@84167c5a22566e1a2c95ca413d5a1202fc876065",
   "grammars": [
-    "github.com/TheAuditorTool/tree-sitter-dockerfile@33df056e1e6652b1f3e9b7636f40da0d3b1b0949"
+    "github.com/grammar-grove/tree-sitter-dockerfile@84167c5a22566e1a2c95ca413d5a1202fc876065"
   ],
-  "queries_hash": "blake3:ea10e5afb6b8923d2f97ed44b2b0a8f9231917789b344cbb023716e60ec29a87",
+  "queries_hash": "blake3:3dc4042a93eb92af23337e7b7d614401c6cb289e41b4b36a78c169842e785a4a",
   "query_kinds": [
     "highlights.scm",
     "tags.scm"
