@@ -91,11 +91,11 @@
   "bash": {
     "abi_version": 14,
     "aliases": ["shell"],
-    "branch": "master",
+    "branch": "main",
     "extensions": ["sh", "bash"],
     "generate": true,
-    "repo": "https://github.com/TheAuditorTool/tree-sitter-bash",
-    "rev": "05144cb2adad0c232ff4e525c5084d17a693e9fb"
+    "repo": "https://github.com/grammar-grove/tree-sitter-bash",
+    "rev": "b475ac13a622f52b7cfc4b0fe1bc65e84ae451f5"
   },
   "basic": {
     "repo": "https://github.com/Ra77a3l3-jar/tree-sitter-basic",
@@ -164,11 +164,11 @@
     "ambiguous": {
       "h": ["cpp", "objc"]
     },
-    "branch": "master",
+    "branch": "main",
     "extensions": ["c", "h"],
     "generate": true,
-    "repo": "https://github.com/xberg-io/tree-sitter-c",
-    "rev": "b0031a28bac8cc3aa270727cf9588ee29ed17327"
+    "repo": "https://github.com/grammar-grove/tree-sitter-c",
+    "rev": "bc84b2bbfc9d546c48d64f96005b35116002b4fb"
   },
   "c3": {
     "abi_version": 14,
@@ -417,8 +417,8 @@
   "dockerfile": {
     "branch": "main",
     "extensions": ["dockerfile"],
-    "repo": "https://github.com/TheAuditorTool/tree-sitter-dockerfile",
-    "rev": "33df056e1e6652b1f3e9b7636f40da0d3b1b0949"
+    "repo": "https://github.com/grammar-grove/tree-sitter-dockerfile",
+    "rev": "84167c5a22566e1a2c95ca413d5a1202fc876065"
   },
   "dot": {
     "extensions": ["dot", "gv"],
@@ -1149,8 +1149,8 @@
   "make": {
     "aliases": ["makefile"],
     "extensions": ["mk", "makefile"],
-    "repo": "https://github.com/alemuller/tree-sitter-make",
-    "rev": "a4b9187417d6be349ee5fd4b6e77b4172c6827dd"
+    "repo": "https://github.com/grammar-grove/tree-sitter-make",
+    "rev": "307a7f3b289d2438f5c07e477c8c6bb399d98f91"
   },
   "markdoc": {
     "extensions": ["markdoc"],
@@ -1784,8 +1784,8 @@
   "sql": {
     "extensions": ["sql"],
     "generate": true,
-    "repo": "https://github.com/Goldziher/tree-sitter-sql",
-    "rev": "1d5a9dd0b522c862ceb7aaff211299d07a4ec1a4"
+    "repo": "https://github.com/grammar-grove/tree-sitter-sql",
+    "rev": "90045fe8f51c9bd699ea170de420e06135c8bf74"
   },
   "sql_bigquery": {
     "extensions": ["bq"],

@@ -7,11 +7,11 @@
     "sh",
     "bash"
   ],
-  "grammar": "github.com/TheAuditorTool/tree-sitter-bash@05144cb2adad0c232ff4e525c5084d17a693e9fb",
+  "grammar": "github.com/grammar-grove/tree-sitter-bash@b475ac13a622f52b7cfc4b0fe1bc65e84ae451f5",
   "grammars": [
-    "github.com/TheAuditorTool/tree-sitter-bash@05144cb2adad0c232ff4e525c5084d17a693e9fb"
+    "github.com/grammar-grove/tree-sitter-bash@b475ac13a622f52b7cfc4b0fe1bc65e84ae451f5"
   ],
-  "queries_hash": "blake3:12627cda537a2fcf51aac2c31923655727eb790aa723525835dbccec3889bf8c",
+  "queries_hash": "blake3:f01076a081986fe559094e98435afbb5e26b7dbd305add90c5adafdf123bab71",
   "query_kinds": [
     "highlights.scm",
     "tags.scm"
