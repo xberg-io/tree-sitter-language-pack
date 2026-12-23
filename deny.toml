@@ -42,7 +42,10 @@ highlight = "all"
 workspace-default-features = "allow"
 external-default-features = "allow"
 allow = []
-deny = []
+deny = [
+  # ~keep ADR 0016: aws-lc-sys built on a release runner raises the glibc floor of every Linux artifact.
+  { crate = "aws-lc-sys", reason = "raises the glibc floor of the Linux artifacts; ureq takes the ring provider" },
+]
 
 skip = []
 skip-tree = [

@@ -955,9 +955,11 @@ jobs:
       - name: Install maturin
         run: pip install maturin
 
+      # ~keep maturin takes the manylinux tag from the runner's symbols unless it is told the floor.
+      # Naming it fails the build when a dependency needs a newer glibc than 2.34.
       - name: Build wheel
         working-directory: packages/python
-        run: maturin build --release --out ../../dist
+        run: maturin build --release --out ../../dist ${{ runner.os == 'Linux' && '--compatibility manylinux_2_34' || '' }}
         env:
           PROJECT_ROOT: ${{ github.workspace }}
 

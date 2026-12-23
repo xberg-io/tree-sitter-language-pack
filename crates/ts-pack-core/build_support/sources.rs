@@ -255,16 +255,31 @@ fn hash_tree(hasher: &mut Sha256, root: &Path, dir: &Path) {
     }
 }
 
+/// An HTTPS agent with an explicit TLS provider; ureq is built without a default one.
+fn build_agent() -> ureq::Agent {
+    #[expect(
+        deprecated,
+        reason = "ring has no post-quantum key exchange; aws-lc-rs raises the glibc floor, ADR 0016"
+    )]
+    let provider = std::sync::Arc::new(rustls::crypto::ring::default_provider());
+    let tls = ureq::tls::TlsConfig::builder()
+        .unversioned_rustls_crypto_provider(provider)
+        .build();
+    ureq::Agent::config_builder().tls_config(tls).build().new_agent()
+}
+
 fn fetch_bytes(url: &str) -> Result<Vec<u8>, String> {
     if let Some(path) = url.strip_prefix("file://") {
         return fs::read(path).map_err(|e| format!("read {path}: {e}"));
     }
 
     // ~keep Retry transport errors, including intermittent GitHub release CDN 504s during publish verification.
+    let agent = build_agent();
     let max_attempts = 6u32;
     let mut last_err = String::new();
     for attempt in 1..=max_attempts {
-        let call_result = ureq::get(url)
+        let call_result = agent
+            .get(url)
             .config()
             .timeout_global(Some(Duration::from_secs(300)))
             .build()

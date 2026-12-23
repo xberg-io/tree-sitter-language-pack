@@ -82,3 +82,19 @@ fn cache_only_presence_tracks_cache_files_and_survives_cleanup() {
         "a cache-only probe after clean_cache must report the language gone"
     );
 }
+
+#[test]
+fn should_build_a_tls_client_for_an_https_request_with_either_root_set() {
+    // ~keep ureq is built without a default crypto provider, and panics on the first HTTPS
+    // ~keep connection of an agent that was not handed one.
+    for mode in [TlsRootsMode::Platform, TlsRootsMode::WebPki] {
+        let listener = std::net::TcpListener::bind("127.0.0.1:0").expect("test listener should bind");
+        let address = listener.local_addr().expect("listener address");
+        let server = std::thread::spawn(move || drop(listener.accept()));
+
+        let result = build_agent(mode).get(&format!("https://{address}/")).call();
+
+        assert!(result.is_err(), "the peer closes before any handshake");
+        server.join().expect("server thread should finish");
+    }
+}

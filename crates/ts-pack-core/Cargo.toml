@@ -35,6 +35,7 @@ dynamic-loading = ["dep:libloading"]
 serde = ["dep:serde", "dep:serde_json"]
 config = ["dep:serde", "dep:serde_json", "dep:toml", "dep:dirs"]
 download = [
+    "dep:rustls",
     "dep:ureq",
     "dep:sha2",
     "dep:tar",
@@ -55,6 +56,7 @@ ahash = { workspace = true }
 dirs = { workspace = true, optional = true }
 fd-lock = { workspace = true, optional = true }
 memchr = { workspace = true }
+rustls = { workspace = true, optional = true }
 serde = { workspace = true, optional = true }
 serde_json = { workspace = true, optional = true }
 sha2 = { workspace = true, optional = true }
@@ -78,6 +80,7 @@ tree-sitter-language = { workspace = true }
 
 [build-dependencies]
 cc = { workspace = true }
+rustls = { workspace = true }
 serde = { workspace = true }
 serde_json = { workspace = true }
 sha2 = { workspace = true }

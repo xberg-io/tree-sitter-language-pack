@@ -1,4 +1,5 @@
 use std::fs;
+use std::sync::Arc;
 
 use super::{GITHUB_RELEASE_BASE, HTTP_TIMEOUT, MANIFEST_URL_ENV, TLS_ROOTS_ENV};
 use crate::error::Error;
@@ -73,8 +74,20 @@ pub(super) fn build_agent(mode: TlsRootsMode) -> ureq::Agent {
         TlsRootsMode::Platform => ureq::tls::RootCerts::PlatformVerifier,
         TlsRootsMode::WebPki => ureq::tls::RootCerts::WebPki,
     };
+    // ~keep A provider the application installed wins, as with ureq's own default.
+    #[expect(
+        deprecated,
+        reason = "ring has no post-quantum key exchange; aws-lc-rs raises the glibc floor, ADR 0016"
+    )]
+    let provider = rustls::crypto::CryptoProvider::get_default()
+        .cloned()
+        .unwrap_or_else(|| Arc::new(rustls::crypto::ring::default_provider()));
+    let tls = ureq::tls::TlsConfig::builder()
+        .root_certs(root_certs)
+        .unversioned_rustls_crypto_provider(provider)
+        .build();
     ureq::Agent::config_builder()
-        .tls_config(ureq::tls::TlsConfig::builder().root_certs(root_certs).build())
+        .tls_config(tls)
         .timeout_global(Some(HTTP_TIMEOUT))
         // ~keep Honor proxy env vars; otherwise proxy-only networks hang until the global download timeout.
         .proxy(ureq::Proxy::try_from_env())

@@ -16,6 +16,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - The free `process()` and `get_language()` functions load a grammar once instead of on every call
   (#267). They share one default pack per process, replaced when the cache or parser directory named
   by the environment changes. A grammar already loaded stays in use after `clean_cache`, as on a `Pack`.
+- Linux artifacts require glibc 2.34 again instead of 2.38, so the Python wheels install on Debian 12,
+  Ubuntu 22.04 and RHEL 9 (#266). Since 2.1.0, `ureq` 3.6 pulled in `aws-lc-sys`, whose C code built on
+  the release runners needs glibc 2.38. The downloader and the build script use `ring` for TLS again,
+  which drops the hybrid post-quantum key exchange that `aws-lc-rs` offered.
 - Swift: require `swift-tree-sitter` 0.10.0. Upstream deleted its mistaken `0.25.0` tag, so packages
   asking for `from: "0.25.0"` no longer resolve.
 - Tags queries for `amber`, `csharp` (`?.` calls) and `vim` (`const`, user commands) match the updated grammars.

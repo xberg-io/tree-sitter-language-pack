@@ -50,7 +50,16 @@ tracing = "0.1"
 tracing-subscriber = { version = "0.3", features = ["env-filter"] }
 tree-sitter = "0.27"
 tree-sitter-language = "0.1.9"
-ureq = { version = "3", features = ["platform-verifier", "socks-proxy"] }
+# ~keep ring, not ureq's default aws-lc-rs: aws-lc-sys built on a release runner requires glibc 2.38.
+# ADR 0016. The provider is passed to each ureq agent explicitly.
+rustls = { version = "0.23", default-features = false, features = ["logging", "ring", "std", "tls12"] }
+ureq = { version = "3", default-features = false, features = [
+    "gzip",
+    "platform-verifier",
+    "rustls-no-provider",
+    "rustls-webpki-roots",
+    "socks-proxy",
+] }
 zstd = "0.14"
 
 [workspace.lints.clippy]
