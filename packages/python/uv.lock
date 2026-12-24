@@ -84,7 +84,7 @@ dev = [
 ]
 
 [package.metadata]
-requires-dist = [{ name = "tree-sitter", specifier = ">=0.23" }]
+requires-dist = [{ name = "tree-sitter", specifier = ">=0.25" }]
 
 [package.metadata.requires-dev]
 dev = [{ name = "pyrefly", specifier = ">=1.3" }]
