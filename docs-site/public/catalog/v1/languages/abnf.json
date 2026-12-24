@@ -4,11 +4,11 @@
   "extensions": [
     "abnf"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-abnf@dc1d95b198f4d32590dde8cf0448d79f8f497d7a",
+  "grammar": "github.com/grammar-grove/tree-sitter-abnf@b549f22b3e44843fe146beb137d1ef62c4bfb62e",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-abnf@dc1d95b198f4d32590dde8cf0448d79f8f497d7a"
+    "github.com/grammar-grove/tree-sitter-abnf@b549f22b3e44843fe146beb137d1ef62c4bfb62e"
   ],
-  "queries_hash": "blake3:a99cca86367f0adbf81e9efcf6cceab012402bca8fe5429a9c4c4dc6ed5ec2a4",
+  "queries_hash": "blake3:eacd483f6af0a8fdaadd1bd14ded56e4df193eb22ae63339ae5bfc435e875da5",
   "query_kinds": [
     "tags.scm"
   ],

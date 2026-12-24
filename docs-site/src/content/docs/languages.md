@@ -14,7 +14,7 @@ tree-sitter-language-pack supports **426** languages.
 | Agda | `.agda` | [grammar-grove/tree-sitter-agda](https://github.com/grammar-grove/tree-sitter-agda) | 14 |
 | Aiken | `.ak` | [aiken-lang/tree-sitter-aiken](https://github.com/aiken-lang/tree-sitter-aiken) | 14 |
 | AL | `.al` | [SShadowS/tree-sitter-al](https://github.com/SShadowS/tree-sitter-al) | 15 |
-| Alloy | `.alloy` | [grammar-grove/tree-sitter-alloy](https://github.com/grammar-grove/tree-sitter-alloy) | 15 |
+| Alloy | `.alloy` | [grammar-grove/tree-sitter-alloy](https://github.com/grammar-grove/tree-sitter-alloy) | 14 |
 | Amber | — | [amber-lang/tree-sitter-amber](https://github.com/amber-lang/tree-sitter-amber) | 14 |
 | Angular | — | [dlvandenberg/tree-sitter-angular](https://github.com/dlvandenberg/tree-sitter-angular) | 14 |
 | Apex | `.trigger` | [aheber/tree-sitter-sfapex](https://github.com/aheber/tree-sitter-sfapex) | 14 |
@@ -198,7 +198,7 @@ tree-sitter-language-pack supports **426** languages.
 | KDL | `.kdl` | [tree-sitter-grammars/tree-sitter-kdl](https://github.com/tree-sitter-grammars/tree-sitter-kdl) | 15 |
 | Kitty | — | [OXY2DEV/tree-sitter-kitty](https://github.com/OXY2DEV/tree-sitter-kitty) | 15 |
 | Klog | `.klg` | [Ansimorph/tree-sitter-klog](https://github.com/Ansimorph/tree-sitter-klog) | 15 |
-| Koka | `.kk` | [grammar-grove/tree-sitter-koka](https://github.com/grammar-grove/tree-sitter-koka) | 15 |
+| Koka | `.kk` | [grammar-grove/tree-sitter-koka](https://github.com/grammar-grove/tree-sitter-koka) | 14 |
 | Kotlin | `.kt`, `.kts` | [fwcd/tree-sitter-kotlin](https://github.com/fwcd/tree-sitter-kotlin) | 14 |
 | Koto | `.koto` | [grammar-grove/tree-sitter-koto](https://github.com/grammar-grove/tree-sitter-koto) | 14 |
 | Kusto | `.kql` | [Willem-J-an/tree-sitter-kusto](https://github.com/Willem-J-an/tree-sitter-kusto) | 14 |
@@ -263,7 +263,7 @@ tree-sitter-language-pack supports **426** languages.
 | Passwd | — | [ath3/tree-sitter-passwd](https://github.com/ath3/tree-sitter-passwd) | 14 |
 | Pem | `.pem` | [tree-sitter-grammars/tree-sitter-pem](https://github.com/tree-sitter-grammars/tree-sitter-pem) | 14 |
 | Penrose | `.style`, `.substance`, `.domain` | [klukaszek/tree-sitter-penrose](https://github.com/klukaszek/tree-sitter-penrose) | 15 |
-| Perl | `.pl`, `.pm` | [grammar-grove/tree-sitter-perl](https://github.com/grammar-grove/tree-sitter-perl) | 15 |
+| Perl | `.pl`, `.pm` | [grammar-grove/tree-sitter-perl](https://github.com/grammar-grove/tree-sitter-perl) | 14 |
 | Pest | `.pest` | [pest-parser/tree-sitter-pest](https://github.com/pest-parser/tree-sitter-pest) | 14 |
 | PGN | `.pgn` | [rolandwalker/tree-sitter-pgn](https://github.com/rolandwalker/tree-sitter-pgn) | 14 |
 | PHP | `.php` | [tree-sitter/tree-sitter-php](https://github.com/tree-sitter/tree-sitter-php) | 14 |
@@ -284,7 +284,7 @@ tree-sitter-language-pack supports **426** languages.
 | Promql | `.promql` | [MichaHoffmann/tree-sitter-promql](https://github.com/MichaHoffmann/tree-sitter-promql) | 14 |
 | Properties | `.properties` | [tree-sitter-grammars/tree-sitter-properties](https://github.com/tree-sitter-grammars/tree-sitter-properties) | 14 |
 | Protocol Buffers | `.proto` | [coder3101/tree-sitter-proto](https://github.com/coder3101/tree-sitter-proto) | 14 |
-| Proverif | `.pv` | [grammar-grove/tree-sitter-proverif](https://github.com/grammar-grove/tree-sitter-proverif) | 15 |
+| Proverif | `.pv` | [grammar-grove/tree-sitter-proverif](https://github.com/grammar-grove/tree-sitter-proverif) | 14 |
 | Prql | `.prql` | [grammar-grove/tree-sitter-prql](https://github.com/grammar-grove/tree-sitter-prql) | 14 |
 | PSV | `.psv` | [amaanq/tree-sitter-csv](https://github.com/amaanq/tree-sitter-csv) | 14 |
 | Ptx | `.ptx` | [jer-gremlin/tree-sitter-ptx](https://codeberg.org/jer-gremlin/tree-sitter-ptx) | 14 |
@@ -451,7 +451,6 @@ The following grammars ship at a higher ABI than the default (14) and require a 
 
 - Abl (ABI 15)
 - AL (ABI 15)
-- Alloy (ABI 15)
 - Applescript (ABI 15)
 - Avro (ABI 15)
 - Basic (ABI 15)
@@ -492,7 +491,6 @@ The following grammars ship at a higher ABI than the default (14) and require a 
 - KDL (ABI 15)
 - Kitty (ABI 15)
 - Klog (ABI 15)
-- Koka (ABI 15)
 - Lalrpop (ABI 15)
 - Lean (ABI 15)
 - Lua Format String (ABI 15)
@@ -502,10 +500,8 @@ The following grammars ship at a higher ABI than the default (14) and require a 
 - Nearley (ABI 15)
 - Nix (ABI 15)
 - Penrose (ABI 15)
-- Perl (ABI 15)
 - Picat (ABI 15)
 - Postgres (ABI 15)
-- Proverif (ABI 15)
 - QL (ABI 15)
 - Racket (ABI 15)
 - Razor (ABI 15)

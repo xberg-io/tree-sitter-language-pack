@@ -6,11 +6,11 @@
     "cls",
     "w"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-abl@de398051d7ffc8e4be543bf1800fee5e90042b51",
+  "grammar": "github.com/grammar-grove/tree-sitter-abl@fc07b57bc9a763395038db439c03b07770587a1b",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-abl@de398051d7ffc8e4be543bf1800fee5e90042b51"
+    "github.com/grammar-grove/tree-sitter-abl@fc07b57bc9a763395038db439c03b07770587a1b"
   ],
-  "queries_hash": "blake3:45ce6345545a45e80e1ddfba83f229c0fd5c5f4422d546cc611e51d1ea41e48a",
+  "queries_hash": "blake3:58ea2edf5aa729d03fda6babe0097d0c9ba98173d2f5cdda112ce183f0924b85",
   "query_kinds": [
     "highlights.scm",
     "indents.scm",

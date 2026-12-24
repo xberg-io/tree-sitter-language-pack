@@ -1,7 +1,7 @@
 {
   "kind": "git",
   "repo": "https://github.com/grammar-grove/tree-sitter-xquery",
-  "rev": "f37091bd5dba2b2b409d036525fb3fedabacf6b2",
+  "rev": "25af330ea533126cce0a0aefe1228797b8ed8847",
   "source_hash": "blake3:4847141d55880334868e0c6aa202d261b8fc46b7cbccf6f5db4801247821aba9",
   "license": "MIT",
   "abi": 14,

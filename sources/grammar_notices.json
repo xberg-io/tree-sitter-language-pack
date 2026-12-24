@@ -1,5 +1,5 @@
 {
-  "definitions_sha256": "e9ab7501f0d074d5bcea117c96d7777219cca85e7db01fd1760ae6e13f8031ce",
+  "definitions_sha256": "086c5ea8431b5d86396df66825dfa23c80e3dba7a592b066b9fdc8e4366c5650",
   "languages": {
     "abl": {
       "branch": null,
@@ -13,7 +13,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-abl",
       "resolution": "github-license",
-      "rev": "de398051d7ffc8e4be543bf1800fee5e90042b51",
+      "rev": "fc07b57bc9a763395038db439c03b07770587a1b",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -29,7 +29,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-abnf",
       "resolution": "github-license",
-      "rev": "dc1d95b198f4d32590dde8cf0448d79f8f497d7a",
+      "rev": "b549f22b3e44843fe146beb137d1ef62c4bfb62e",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -225,7 +225,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-asciidoc",
       "resolution": "github-license",
-      "rev": "e3beed4255ada18333146ff5fe41f77e53d672ee",
+      "rev": "a98717b401f53d9840dcb46e63f0890db63d5f86",
       "spdx": "Apache-2.0 AND MIT",
       "spdx_source": "inline"
     },
@@ -1221,7 +1221,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-djot",
       "resolution": "github-license",
-      "rev": "13e8e39448ce374d63ccd47c62e16d2b16651884",
+      "rev": "8bcf02a02531f6ac0dd094bede01db96f84a8629",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -1237,7 +1237,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-dockerfile",
       "resolution": "github-license",
-      "rev": "32e4b0eff3df72ae7e6dbd63d8537b0a949fa792",
+      "rev": "867f5bb333c05951ba214ed09524473cb6d4cb53",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -6777,7 +6777,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-xquery",
       "resolution": "github-license",
-      "rev": "f37091bd5dba2b2b409d036525fb3fedabacf6b2",
+      "rev": "25af330ea533126cce0a0aefe1228797b8ed8847",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
