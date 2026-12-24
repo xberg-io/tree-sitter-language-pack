@@ -55,13 +55,13 @@
     "test-node": "6ddbc826177ed4611fb7911de53af721026fdaf53bd7334f0552b690ec7e6615",
     "build-wasm": "5d5e7f4858ce3fd39bd721a854bd9f9daa91f92c7b138cdc77a9dba14a9744d5",
     "test-wasm": "03e63cee1e21dc165555bb045d07884c74c31e7e8ab7c0067398b313c8e0620e",
-    "test-go": "03463c73f946adf76e038f4719d9478efd2881ac2b11f5cea5ecf1f26c60730e",
+    "test-go": "730fd2ef136f221eb5ba7d371e22c8ce18101d9b01d7230e1d76fd6b9cb6cec7",
     "test-java": "85eec00ca7f6cb52c312499eed557d33d59545d80caa3669c00bea25c373fd81",
     "test-csharp": "7a0c1c18cccc7efcb1168b17f5d0eebbfe57fc7b0d4e78a24eb77682818b2e22",
     "test-ruby": "3189660e3790d0eb8321feac0746cfef3fadd64f24d742aaf68a8e602fc64433",
     "test-php": "5d222eb00c7725ffa8456ed8cf0fe9bfe5e76e6e2390c942d46bdb82940ea790",
-    "test-elixir": "c8d423e637c6c6822c8c3de978739a907826cf77973a17a35bc74a77f07d4a92",
-    "test-c-ffi": "878f1f79cb1fa8c1e2e2a43e0315ed1a97863953db8a695c4c6b49d53529e226",
+    "test-elixir": "b3f862230e1d49296054d8a7f94cfbb842748d0e1a4c6be3dda3ff0b7e11e563",
+    "test-c-ffi": "044101c96162ad6c6b8b8a478832ba5a5ad27ca13d6dd6c133d5a6948c615b96",
     "test-dart": "5b71749f41a8a0278b86ab093312ea307622a89977a3bd2bf823513d50a9f437",
     "test-kotlin-android": "4ac481d66a84fae250ae4036d476ff639794d564fbe5e632f7642862e6e30006",
     "test-swift": "9e4a51a26d768e1bcc24a9ebb6b7099d7cadea936c9426347f3d51a0a7f73504",
@@ -83,6 +83,30 @@
       "reason": "The Go module path moved to /v2 for semantic import versioning.",
       "previous_job_sha256": "24a29549c91ee84f146cf56106fef06c00d350d3399e0e07866ea0a9dcdad308",
       "job_sha256": "03463c73f946adf76e038f4719d9478efd2881ac2b11f5cea5ecf1f26c60730e",
+      "previous_step_count": 178,
+      "step_count": 178
+    },
+    {
+      "job": "test-go",
+      "reason": "Install the poly release mise.toml pins.",
+      "previous_job_sha256": "03463c73f946adf76e038f4719d9478efd2881ac2b11f5cea5ecf1f26c60730e",
+      "job_sha256": "730fd2ef136f221eb5ba7d371e22c8ce18101d9b01d7230e1d76fd6b9cb6cec7",
+      "previous_step_count": 178,
+      "step_count": 178
+    },
+    {
+      "job": "test-elixir",
+      "reason": "Install the poly release mise.toml pins.",
+      "previous_job_sha256": "c8d423e637c6c6822c8c3de978739a907826cf77973a17a35bc74a77f07d4a92",
+      "job_sha256": "b3f862230e1d49296054d8a7f94cfbb842748d0e1a4c6be3dda3ff0b7e11e563",
+      "previous_step_count": 178,
+      "step_count": 178
+    },
+    {
+      "job": "test-c-ffi",
+      "reason": "Install the poly release mise.toml pins.",
+      "previous_job_sha256": "878f1f79cb1fa8c1e2e2a43e0315ed1a97863953db8a695c4c6b49d53529e226",
+      "job_sha256": "044101c96162ad6c6b8b8a478832ba5a5ad27ca13d6dd6c133d5a6948c615b96",
       "previous_step_count": 178,
       "step_count": 178
     }

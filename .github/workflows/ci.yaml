@@ -238,6 +238,9 @@ jobs:
       # Snippet validation is the only gate that catches generated examples which no longer
       # compile against the API they document -- the class of defect that shipped a release
       # whose every e2e suite failed. ~keep
+      # ~keep Must equal the poly pin in mise.toml: alef formats through poly, and releases differ in
+      # which generated files they rewrite, so a mismatch reads as snippet and e2e drift.
+      poly-version: "v0.38.0"
       check-fixture-snippets: true
       check-adrs: true
       # No alef-version override here: install-alef@v1 defaults to "latest", which its
@@ -361,7 +364,7 @@ jobs:
       - name: Install poly
         uses: polylint/polylint@v0
         with:
-          version: "0.36.1"
+          version: "0.38.0"
 
       - name: Verify binding API parity
         run: alef verify
@@ -1508,7 +1511,7 @@ jobs:
       - name: Install poly
         uses: polylint/polylint@v0
         with:
-          version: "0.36.1"
+          version: "0.38.0"
 
       - name: Generate Go E2E tests
         run: mise run go:e2e:generate
@@ -2012,7 +2015,7 @@ jobs:
       - name: Install poly
         uses: polylint/polylint@v0
         with:
-          version: "0.36.1"
+          version: "0.38.0"
 
       - name: Generate Elixir E2E tests
         run: mise run elixir:e2e:generate
@@ -2081,7 +2084,7 @@ jobs:
       - name: Install poly
         uses: polylint/polylint@v0
         with:
-          version: "0.36.1"
+          version: "0.38.0"
 
       - name: Generate C E2E tests
         run: mise run c:e2e:generate

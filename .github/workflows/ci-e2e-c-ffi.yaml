@@ -72,7 +72,7 @@ jobs:
       - name: Install poly
         uses: polylint/polylint@v0
         with:
-          version: "0.36.1"
+          version: "0.38.0"
 
       - name: Generate C E2E tests
         run: mise run c:e2e:generate
