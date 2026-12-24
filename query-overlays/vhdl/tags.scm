@@ -1,86 +1,84 @@
-(entity_declaration
-  name: (_) @name) @definition.module
-
-; An architecture implements the entity it names.
-(architecture_body
-  name: (_) @name) @definition.class
-
-(architecture_body
-  entity: (simple_name) @name) @reference.implementation
-
-(package_declaration
-  name: (_) @name) @definition.module
-
-(package_instantiation_declaration
-  name: (_) @name) @definition.module
-
-(configuration_declaration
-  name: (_) @name) @definition.module
+; Where a name matches a built-in VHDL library, this grammar types it `library_type` or
+; `library_function` instead of `identifier`, so name captures take any node.
 
 (context_declaration
-  name: (_) @name) @definition.module
+  (identifier) @name) @definition.module
+
+(entity_declaration
+  entity: (_) @name) @definition.module
+
+; An architecture implements the entity it names.
+(architecture_definition
+  architecture: (_) @name) @definition.class
+
+(architecture_definition
+  entity: (name (identifier) @name)) @reference.implementation
+
+(package_declaration
+  package: (_) @name) @definition.module
+
+(package_instantiation_declaration
+  package: (_) @name) @definition.module
+
+(configuration_declaration
+  configuration: (_) @name) @definition.module
 
 ; A component declares the interface of an entity to instantiate.
 (component_declaration
-  name: (_) @name) @definition.interface
+  component: (_) @name) @definition.interface
 
 (constant_declaration
-  (identifier_list (identifier) @name)) @definition.constant
+  (identifier_list (_) @name)) @definition.constant
 
-(full_type_declaration
-  name: (_) @name) @definition.type
+(type_declaration
+  type: (_) @name) @definition.type
 
 (subtype_declaration
-  name: (_) @name) @definition.type
+  type: (_) @name) @definition.type
 
-(enumeration_type_definition
-  literal: (identifier) @name) @definition.constant
+(enumeration_literal
+  constant: (_) @name) @definition.constant
 
 ; Functions and procedures, tagged once: a package body defines what its package declares, so a
 ; body there is claimed untagged and the declaration carries the tag. (A helper only a package body
 ; defines is not tagged either: a query cannot tell it from one the package declares.)
-(package_body
-  (declarative_part
+(package_definition_body
+  (subprogram_definition
     [
-      (function_body
-        designator: (_) @ignore)
-      (procedure_body
-        designator: (_) @ignore)
+      (function_specification
+        function: (_) @ignore)
+      (procedure_specification
+        procedure: (_) @ignore)
     ]))
 
-(function_declaration
-  designator: (_) @name) @definition.function
+(function_specification
+  function: (_) @name) @definition.function
 
-(function_body
-  designator: (_) @name) @definition.function
-
-(procedure_declaration
-  designator: (_) @name) @definition.function
-
-(procedure_body
-  designator: (_) @name) @definition.function
+(procedure_specification
+  procedure: (_) @name) @definition.function
 
 (signal_declaration
-  (identifier_list (identifier) @name)) @definition.variable
+  (identifier_list (_) @name)) @definition.variable
 
-; `entity work.counter(rtl)` names the last segment; `u : counter` names a component.
-(entity_instantiation
-  entity: [
-    (simple_name) @name
-    (selected_name suffix: (simple_name) @name)
-  ]) @reference.module
+; `entity work.counter(rtl)` names the entity; `u : counter` names a component.
+(instantiated_unit
+  entity: (name (identifier) @name)) @reference.module
 
-(component_instantiation
-  component: [
-    (simple_name) @name
-    (selected_name suffix: (simple_name) @name)
-  ]) @reference.module
+(component_instantiation_statement
+  component: (name (identifier) @name)) @reference.module
 
-(type_mark
-  [
-    (simple_name) @name
-    (selected_name suffix: (simple_name) @name)
-  ]) @reference.type
+(subtype_indication
+  type: (name . [(identifier) (library_type)] @name)) @reference.type
 
-(function_call
-  function: (simple_name) @name) @reference.call
+(function_specification
+  type: (name . [(identifier) (library_type)] @name)) @reference.type
+
+; VHDL writes a call and an array index the same way. Only a call with named association
+; (`f(x => y)`) is tagged, so an indexed signal is never reported as a call.
+((name
+  . [(identifier) (library_function)] @name
+  . (parenthesis_group
+      (association_or_range_list
+        (association_element
+          (name)
+          (conditional_expression))))) @reference.call)

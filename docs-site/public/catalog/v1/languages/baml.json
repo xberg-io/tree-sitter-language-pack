@@ -4,17 +4,24 @@
   "extensions": [
     "baml"
   ],
-  "grammar": "github.com/BoundaryML/baml/typescript2/pkg-grammar-treesitter@abb87f253a9a2ee6f29ee8cc1ac5086b9cef029c",
+  "grammar": "github.com/grammar-grove/tree-sitter-baml@a3c6b6df16e55fb99e06c6bb365863808345ee1e",
   "grammars": [
-    "github.com/BoundaryML/baml/typescript2/pkg-grammar-treesitter@abb87f253a9a2ee6f29ee8cc1ac5086b9cef029c"
+    "github.com/grammar-grove/tree-sitter-baml@a3c6b6df16e55fb99e06c6bb365863808345ee1e"
   ],
-  "queries_hash": "blake3:15e7951f703631f9006b9997b524d1d1108daac360e16d3ceb033a2ed163a8e8",
+  "queries_hash": "blake3:e584fada7939cefa0b85a3a90860771e6c56ae39b56eb9f1d50111093762ff55",
   "query_kinds": [
     "highlights.scm",
-    "injections.scm"
+    "injections.scm",
+    "tags.scm"
   ],
-  "tags_status": "grammar-blocked",
-  "tags_reason": "the parser includes the whitespace after a keyword in identifiers (`class Resume` yields the name \" Resume\"), so every declaration name would carry a leading space",
-  "tags_kinds": [],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constant",
+    "function",
+    "interface",
+    "method",
+    "type"
+  ],
   "status": "maintained"
 }

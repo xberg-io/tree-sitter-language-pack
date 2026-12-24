@@ -108,10 +108,7 @@ Path to the WASI sysroot when cross-compiling for `wasm32-wasi`. Used by `build.
 | `TSLP_SOURCE_BUNDLE_URL`     | Override the `parser-sources-{version}.tar.zst` release-asset URL                                |
 | `TSLP_ALLOW_FAILED_GRAMMARS` | `1` downgrades grammar compile failures from a hard error to a warning — local debugging only    |
 | `TSLP_WASM_MAX_PARSER_BYTES` | `wasm32` only: `parser.c` size gate in bytes; `0` disables the gate                              |
-| `TSLP_WASM_SKIP_GRAMMARS`    | `wasm32` only: comma-separated grammars to skip, replacing the default list (empty disables it)  |
-
-`TSLP_MSVC_PATCH` is **not** an environment variable — it is a marker comment `build.rs`
-writes into sources it patches for MSVC, so patched files are recognised on later builds.
+| `TSLP_WASM_SKIP_GRAMMARS`    | `wasm32` only: comma-separated grammars to leave out of the build; none when unset               |
 
 ## How build.rs works
 

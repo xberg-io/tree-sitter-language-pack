@@ -43,5 +43,6 @@ const DEFAULT_RADIUS:Number = 1;
 var registry:Array = [];
 
 function describe(shape:Object):String {
+    var origin:Object = new flash.geom.Point(0, 0);
     return String(shape);
 }

@@ -5,11 +5,11 @@
     "c",
     "h"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-c@bc84b2bbfc9d546c48d64f96005b35116002b4fb",
+  "grammar": "github.com/grammar-grove/tree-sitter-c@4d84c6e6f408a261e0d8abd315c305ddab0781a3",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-c@bc84b2bbfc9d546c48d64f96005b35116002b4fb"
+    "github.com/grammar-grove/tree-sitter-c@4d84c6e6f408a261e0d8abd315c305ddab0781a3"
   ],
-  "queries_hash": "blake3:2ef4986fa13911e1cd5d176b4b9524b80701e64434a1a1043e9cd0301ef28358",
+  "queries_hash": "blake3:eb7894ae08b37e13505675b336248f695ad5ef852acb3d6adf1535144b259b68",
   "query_kinds": [
     "highlights.scm",
     "tags.scm"

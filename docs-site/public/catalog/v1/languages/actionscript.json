@@ -4,12 +4,13 @@
   "extensions": [
     "as"
   ],
-  "grammar": "github.com/Rileran/tree-sitter-actionscript@24919034fc78fdf9bedaac6616b6a60af20ab9b5",
+  "grammar": "github.com/grammar-grove/tree-sitter-actionscript@669429b8e9940f108cc9e02b5e1e085d3f3869b2",
   "grammars": [
-    "github.com/Rileran/tree-sitter-actionscript@24919034fc78fdf9bedaac6616b6a60af20ab9b5"
+    "github.com/grammar-grove/tree-sitter-actionscript@669429b8e9940f108cc9e02b5e1e085d3f3869b2"
   ],
-  "queries_hash": "blake3:2a920416babfa157c9bc364dbfb92e83c422bcb27251484b4c1d84445fa3496d",
+  "queries_hash": "blake3:aefe0e1606718ba5a86a0210f51bfbcf3c8ca4e21d9b1f23e4ad3e64533a98eb",
   "query_kinds": [
+    "highlights.scm",
     "tags.scm"
   ],
   "tags_status": "tags",

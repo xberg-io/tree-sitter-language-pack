@@ -69,39 +69,15 @@ pub(crate) fn wasm_parser_size_limit() -> Option<u64> {
     }
 }
 
-/// Grammars whose external scanners cannot be compiled/linked for
-/// `wasm32-unknown-unknown` and are skipped on that target by default.
-///
-/// Each depends on host libc/libc++ facilities that wasi-libc does not provide
-/// freestanding:
-/// - `gitcommit`, `perl` — `<wctype.h>` (`iswcntrl`/`iswspace`) needs locale
-///   tables absent on wasm32; `perl` also calls `fprintf(stderr, …)` in a DEBUG
-///   macro (no stderr on wasm32).
-/// - `mojo`, `nim` — C++ `<cwctype>` (`std::iswspace`) fails to link against
-///   wasi-libc's C++ wctype/locale layer.
-/// - `norg` — C++ `<regex>` + `<locale>` + `<iostream>`, none available on wasm32.
-/// - `tmux` — its ~30 MB generated `parser.c` is under the size gate but still
-///   overruns the wasm32 clang backend during codegen (fails to compile), so it
-///   is skipped explicitly rather than by the byte-size heuristic.
-///
-/// These are niche grammars; dropping them from the wasm bundle degrades
-/// gracefully (absent from `STATIC_LANGUAGES`, no dangling FFI symbol). Override
-/// the set with `TSLP_WASM_SKIP_GRAMMARS` (comma-separated; empty disables the
-/// skip). Mirrors the `TSLP_WASM_MAX_PARSER_BYTES` size-gate pattern.
-const DEFAULT_WASM_SKIP_GRAMMARS: [&str; 6] = ["gitcommit", "mojo", "nim", "norg", "perl", "tmux"];
-
-/// Resolve the wasm32 grammar skip-list. Returns the default set unless
-/// `TSLP_WASM_SKIP_GRAMMARS` is set, in which case its comma-separated entries
-/// replace the default (an empty/whitespace value disables the skip entirely).
+/// Grammars to leave out of a wasm32 build, from the comma-separated
+/// `TSLP_WASM_SKIP_GRAMMARS`. Nothing is skipped when it is unset.
 pub(crate) fn wasm_skip_grammars() -> Vec<String> {
-    match env::var("TSLP_WASM_SKIP_GRAMMARS") {
-        Ok(raw) => raw
-            .split(',')
-            .map(|s| s.trim().to_string())
-            .filter(|s| !s.is_empty())
-            .collect(),
-        Err(_) => DEFAULT_WASM_SKIP_GRAMMARS.iter().map(|s| s.to_string()).collect(),
-    }
+    env::var("TSLP_WASM_SKIP_GRAMMARS")
+        .unwrap_or_default()
+        .split(',')
+        .map(|s| s.trim().to_string())
+        .filter(|s| !s.is_empty())
+        .collect()
 }
 
 /// Target-triple subdirectories under a wasi-sysroot's `include/`, newest layout first.

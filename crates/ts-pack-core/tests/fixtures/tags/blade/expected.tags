@@ -1,0 +1,5 @@
+definition.section	title
+definition.section	content
+reference.module	sidebar
+reference.module	alert
+reference.module	footer

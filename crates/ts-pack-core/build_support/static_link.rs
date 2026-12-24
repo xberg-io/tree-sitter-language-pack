@@ -1,4 +1,4 @@
-use crate::shim::{apply_ctype_shim, apply_grammar_extra_flags, ctype_shim_assets, ctype_shim_excluded};
+use crate::shim::{apply_ctype_shim, apply_grammar_extra_flags, ctype_shim_assets};
 use crate::wasm::{apply_wasm32_optimizations, apply_wasm32_sysroot};
 use std::fs;
 use std::path::Path;
@@ -98,10 +98,8 @@ fn compile_scanner(kind: &ScannerKind, name: &str, src_dir: &Path, common_dir: &
     if common_dir.exists() {
         build.include(common_dir);
     }
-    if !ctype_shim_excluded(name) {
-        let (shim_header, utf8proc_include, _) = ctype_shim_assets();
-        apply_ctype_shim(&mut build, &shim_header, &utf8proc_include);
-    }
+    let (shim_header, utf8proc_include, _) = ctype_shim_assets();
+    apply_ctype_shim(&mut build, &shim_header, &utf8proc_include);
     if let Err(e) = build.try_compile(&format!("tree_sitter_{name}_{}", kind.archive_suffix)) {
         println!(
             "cargo:warning=Failed to compile {} for '{}': {}",

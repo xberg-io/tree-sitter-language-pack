@@ -5,11 +5,11 @@
     "gn",
     "gni"
   ],
-  "grammar": "github.com/tree-sitter-grammars/tree-sitter-gn@bc06955bc1e3c9ff8e9b2b2a55b38b94da923c05",
+  "grammar": "github.com/grammar-grove/tree-sitter-gn@d64a2486339cb8fdf1db191370c78fd14ec48c27",
   "grammars": [
-    "github.com/tree-sitter-grammars/tree-sitter-gn@bc06955bc1e3c9ff8e9b2b2a55b38b94da923c05"
+    "github.com/grammar-grove/tree-sitter-gn@d64a2486339cb8fdf1db191370c78fd14ec48c27"
   ],
-  "queries_hash": "blake3:45e1d054a68edaca8d7bbcf42f8ac103031a6527eae8b596bedb13319f49a38b",
+  "queries_hash": "blake3:2131031578ff55fa40eda354dd471b69d6824e4fb221ae5272c1e5400e6d8063",
   "query_kinds": [
     "folds.scm",
     "highlights.scm",

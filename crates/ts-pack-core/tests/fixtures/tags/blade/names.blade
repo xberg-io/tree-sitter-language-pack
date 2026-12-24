@@ -1,0 +1,18 @@
+@extends('layouts.app')
+
+@section('title', __('Home'))
+{{--      ^ definition.section --}}
+
+@section("content")
+{{--      ^ definition.section --}}
+  <div>@yield('sidebar', 'none')</div>
+{{--           ^ reference.section --}}
+@endsection
+
+@component('alert', ['type' => 'error'])
+{{--        ^ reference.component --}}
+  <b>oops</b>
+@endcomponent
+
+@component('footer')
+{{--        ^ reference.component --}}

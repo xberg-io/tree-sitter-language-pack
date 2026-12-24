@@ -13,8 +13,6 @@ mod codegen;
 mod definitions;
 #[path = "build_support/dynamic.rs"]
 mod dynamic;
-#[path = "build_support/patches.rs"]
-mod patches;
 #[path = "build_support/shim.rs"]
 mod shim;
 #[path = "build_support/sources.rs"]
@@ -29,7 +27,6 @@ use definitions::{
     LanguageDefinition, find_project_root, load_definitions, load_lock, selected_languages, validate_definition_keys,
 };
 use dynamic::compile_parser_dynamic;
-use patches::apply_msvc_compat_patches;
 use shim::{compile_utf8proc_archive, ctype_shim_assets};
 use sources::ensure_parser_sources;
 use static_link::compile_parser_static;
@@ -88,7 +85,7 @@ impl LanguageCompiler<'_> {
     fn skipped_for_wasm(&self, name: &str, parser_c: &Path) -> bool {
         if self.wasm_skip.iter().any(|g| g == name) {
             println!(
-                "cargo:warning=wasm32: skipping grammar '{}' — its external scanner is not wasm32-compatible (wctype/locale or C++ stdlib). Override with TSLP_WASM_SKIP_GRAMMARS.",
+                "cargo:warning=wasm32: skipping grammar '{}', listed in TSLP_WASM_SKIP_GRAMMARS.",
                 name,
             );
             return true;
@@ -267,7 +264,6 @@ fn main() {
 
     // ~keep sdist installs lack local parser sources, so fetch release artifacts instead.
     let parsers_dir = ensure_parser_sources(&workspace_parsers_dir, &selected, &out_dir);
-    apply_msvc_compat_patches(&parsers_dir);
 
     let outcome = compile_languages(
         &selected,

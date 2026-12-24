@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-linkerscript",
+  "rev": "1be3dae4da2b854b7b90a08d682a380daed3d1c7",
+  "source_hash": "blake3:a8908ff2afaf83d5b52b11458fcf2a68d236a3c64f5e9e02e43f7f2c511b63ce",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "linkerscript"
+  ],
+  "status": "maintained"
+}

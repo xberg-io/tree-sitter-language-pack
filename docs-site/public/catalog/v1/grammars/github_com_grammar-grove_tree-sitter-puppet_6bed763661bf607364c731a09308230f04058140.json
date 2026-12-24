@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-puppet",
+  "rev": "6bed763661bf607364c731a09308230f04058140",
+  "source_hash": "blake3:dbf9c538bb58f04fd5337f4309ccbcf44bbcc18d5a9531a3a12534d34816a204",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "puppet"
+  ],
+  "status": "maintained"
+}

@@ -5,11 +5,11 @@
     "squirrel",
     "nut"
   ],
-  "grammar": "github.com/tree-sitter-grammars/tree-sitter-squirrel@072c969749e66f000dba35a33c387650e203e96e",
+  "grammar": "github.com/grammar-grove/tree-sitter-squirrel@0b675ba30c3ef1fa7673260189211906bf5f20a2",
   "grammars": [
-    "github.com/tree-sitter-grammars/tree-sitter-squirrel@072c969749e66f000dba35a33c387650e203e96e"
+    "github.com/grammar-grove/tree-sitter-squirrel@0b675ba30c3ef1fa7673260189211906bf5f20a2"
   ],
-  "queries_hash": "blake3:cb37d470efdae13b1f208c0741c45346026c65d52d388a1df449b210bb332f70",
+  "queries_hash": "blake3:3860a61fc246fec78bdd7016e2b2a6e7bbfa67976940c58c4857e859e604636d",
   "query_kinds": [
     "folds.scm",
     "highlights.scm",

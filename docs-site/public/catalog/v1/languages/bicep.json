@@ -4,11 +4,11 @@
   "extensions": [
     "bicep"
   ],
-  "grammar": "github.com/tree-sitter-grammars/tree-sitter-bicep@bff59884307c0ab009bd5e81afd9324b46a6c0f9",
+  "grammar": "github.com/grammar-grove/tree-sitter-bicep@0017074a77bb67c3c5abfee6ec3699cb9f99a20a",
   "grammars": [
-    "github.com/tree-sitter-grammars/tree-sitter-bicep@bff59884307c0ab009bd5e81afd9324b46a6c0f9"
+    "github.com/grammar-grove/tree-sitter-bicep@0017074a77bb67c3c5abfee6ec3699cb9f99a20a"
   ],
-  "queries_hash": "blake3:41cd66a0bbed25d94980fa660aaf378ac4c603c84944f4f02904fc1f0b1e52b0",
+  "queries_hash": "blake3:1c425c313803795247ba34f7105856baaeff49c0fd152f7334eb3dffcf855d9d",
   "query_kinds": [
     "folds.scm",
     "highlights.scm",

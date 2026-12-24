@@ -5,11 +5,11 @@
     "eex",
     "leex"
   ],
-  "grammar": "github.com/connorlay/tree-sitter-eex@f742f2fe327463335e8671a87c0b9b396905d1d1",
+  "grammar": "github.com/grammar-grove/tree-sitter-eex@8a0c792c20a7126076afd10ab7cf6bbf8b91d39a",
   "grammars": [
-    "github.com/connorlay/tree-sitter-eex@f742f2fe327463335e8671a87c0b9b396905d1d1"
+    "github.com/grammar-grove/tree-sitter-eex@8a0c792c20a7126076afd10ab7cf6bbf8b91d39a"
   ],
-  "queries_hash": "blake3:ce0cc57fb582e32d86f3df797efe511e909797fd19d02930e14545e53979aba8",
+  "queries_hash": "blake3:926199c33be82369de8f63608c57e94def201217a7d831871ec2d532a887f5d4",
   "query_kinds": [
     "highlights.scm",
     "injections.scm"

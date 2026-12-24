@@ -4,11 +4,11 @@
   "extensions": [
     "tla"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-tlaplus@2667af277858a709cc94ed019e93207faa497e09",
+  "grammar": "github.com/grammar-grove/tree-sitter-tlaplus@5a8bc287f7d6d005c9476e15abb6654fb6df43f1",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-tlaplus@2667af277858a709cc94ed019e93207faa497e09"
+    "github.com/grammar-grove/tree-sitter-tlaplus@5a8bc287f7d6d005c9476e15abb6654fb6df43f1"
   ],
-  "queries_hash": "blake3:f7b902740a727a0c90ab9670398dcdaf4683c5f3fea1b954b76546f74ed27654",
+  "queries_hash": "blake3:f25cd6f75ac3f97b11f339302caaf49d2d58047677cbe2d8902561743f16bd22",
   "query_kinds": [
     "folds.scm",
     "highlights.scm",

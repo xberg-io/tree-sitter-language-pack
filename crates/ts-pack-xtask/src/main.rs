@@ -1,19 +1,14 @@
 //! Maintainer tasks for the generated grammar registry.
 //!
-//! This crate is not published. It shares the build script's MSVC substitutions so the
-//! lock hashes exactly the source the build compiles.
+//! This crate is not published.
 
 // ~keep This is a maintainer command-line tool; stdout/stderr are its output channel.
 #![allow(clippy::print_stdout, clippy::print_stderr)]
 
-// ~keep The build-support modules are included for their MSVC substitutions; their
-// ~keep other entry points are intentionally unused here.
+// ~keep The build script's definitions module is included here; its other entry points are unused.
 #[allow(dead_code)]
 #[path = "../../ts-pack-core/build_support/definitions.rs"]
 mod definitions;
-#[allow(dead_code)]
-#[path = "../../ts-pack-core/build_support/patches.rs"]
-mod patches;
 
 mod bundle_hashes;
 mod catalog;

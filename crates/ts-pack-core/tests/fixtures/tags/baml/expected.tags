@@ -1,0 +1,16 @@
+definition.class	Resume
+definition.method	greet
+definition.class	Color
+definition.interface	Named
+definition.type	Id
+definition.constant	Brain
+definition.constant	Py
+definition.constant	Twice
+definition.function	Hi
+definition.function	Extract
+reference.call	helper
+reference.class	Resume
+reference.call	trim
+reference.call	trim
+definition.class	Admin
+reference.implementation	Named

@@ -1,0 +1,15 @@
+loki.write "default" {
+//          ^ definition.module
+  endpoint {
+    url = "http://loki:3100/loki/api/v1/push"
+  }
+}
+
+loki.source.file "local_files" {
+//                ^ definition.module
+  targets = []
+}
+
+logging {
+  level = "debug"
+}

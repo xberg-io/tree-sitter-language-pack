@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/tree-sitter-grammars/tree-sitter-svelte",
+  "rev": "ae5199db47757f785e43a14b332118a5474de1a2",
+  "source_hash": "blake3:0ac5f13af509d55899f5404187da32a386e40dbeae356b8572a6205d3a055f08",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "svelte"
+  ],
+  "status": "maintained"
+}

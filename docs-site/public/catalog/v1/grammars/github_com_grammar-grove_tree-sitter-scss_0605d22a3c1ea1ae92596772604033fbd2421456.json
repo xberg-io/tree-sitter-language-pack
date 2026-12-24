@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-scss",
+  "rev": "0605d22a3c1ea1ae92596772604033fbd2421456",
+  "source_hash": "blake3:129609502352bb071b91965babc7fd16000f53954f7251e4bccb9c9fd664fbc5",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "scss"
+  ],
+  "status": "maintained"
+}

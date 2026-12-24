@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-eex",
+  "rev": "8a0c792c20a7126076afd10ab7cf6bbf8b91d39a",
+  "source_hash": "blake3:c7472fe7e43aa52d4172aafcfdbc2a841139ccf8a3b35787ff5eea7ca623f483",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "eex"
+  ],
+  "status": "maintained"
+}

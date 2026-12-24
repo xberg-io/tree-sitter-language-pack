@@ -4,11 +4,11 @@
   "extensions": [
     "svelte"
   ],
-  "grammar": "github.com/Himujjal/tree-sitter-svelte@60ea1d673a1a3eeeb597e098d9ada9ed0c79ef4b",
+  "grammar": "github.com/tree-sitter-grammars/tree-sitter-svelte@ae5199db47757f785e43a14b332118a5474de1a2",
   "grammars": [
-    "github.com/Himujjal/tree-sitter-svelte@60ea1d673a1a3eeeb597e098d9ada9ed0c79ef4b"
+    "github.com/tree-sitter-grammars/tree-sitter-svelte@ae5199db47757f785e43a14b332118a5474de1a2"
   ],
-  "queries_hash": "blake3:cf3266645d6c090c7aa8d237fdc35e8b73460bf824fef30307c3251d57b9d6df",
+  "queries_hash": "blake3:d8b2d628ce755da0edbf683e8ece2793c0faade23c43d1aef4380c92f457b25a",
   "query_kinds": [
     "folds.scm",
     "highlights.scm",

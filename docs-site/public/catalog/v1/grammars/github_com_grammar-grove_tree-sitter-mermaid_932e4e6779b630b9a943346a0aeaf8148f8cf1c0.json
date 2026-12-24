@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-mermaid",
+  "rev": "932e4e6779b630b9a943346a0aeaf8148f8cf1c0",
+  "source_hash": "blake3:43ac342394fc18720a515060565b5ea59728762affff4e5c87d034f4977f2602",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "mermaid"
+  ],
+  "status": "maintained"
+}

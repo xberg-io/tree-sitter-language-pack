@@ -6,12 +6,14 @@
   "extensions": [
     "gitignore"
   ],
-  "grammar": "github.com/shunsambongi/tree-sitter-gitignore@f4685bf11ac466dd278449bcfe5fd014e94aa504",
+  "grammar": "github.com/grammar-grove/tree-sitter-gitignore@88b6d59ff54aea6ba66be57c1bbac7ffabbef173",
   "grammars": [
-    "github.com/shunsambongi/tree-sitter-gitignore@f4685bf11ac466dd278449bcfe5fd014e94aa504"
+    "github.com/grammar-grove/tree-sitter-gitignore@88b6d59ff54aea6ba66be57c1bbac7ffabbef173"
   ],
-  "queries_hash": "blake3:af1349b9f5f9a1a6a0404dea36dcc9499bcb25c9adc112b7cc9a93cae41f3262",
-  "query_kinds": [],
+  "queries_hash": "blake3:e4057b78da07e69f66dbc7b2b03e28e759b1c212e2e53f9549f1653da4ee59d5",
+  "query_kinds": [
+    "highlights.scm"
+  ],
   "tags_status": "not-applicable",
   "tags_reason": "list of path patterns to ignore; patterns select files and declare nothing",
   "tags_kinds": [],

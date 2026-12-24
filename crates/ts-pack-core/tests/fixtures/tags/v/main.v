@@ -40,3 +40,7 @@ fn main() {
 	println(add(p.sum(), 1))
 	os.exit(0)
 }
+
+fn Point.origin() Point {
+	return Point{}
+}

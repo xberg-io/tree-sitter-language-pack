@@ -4,9 +4,9 @@
   "extensions": [
     "yul"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-yul@11cf04fa1bdf11a179b7aefdf98600041f1f7109",
+  "grammar": "github.com/grammar-grove/tree-sitter-yul@54d1c3576a4a1fb59c21465f25552dac149e0916",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-yul@11cf04fa1bdf11a179b7aefdf98600041f1f7109"
+    "github.com/grammar-grove/tree-sitter-yul@54d1c3576a4a1fb59c21465f25552dac149e0916"
   ],
   "queries_hash": "blake3:49cbe675f7a397ba0fcb39820e1c66955d783973a8595869b4aec24a1c063521",
   "query_kinds": [

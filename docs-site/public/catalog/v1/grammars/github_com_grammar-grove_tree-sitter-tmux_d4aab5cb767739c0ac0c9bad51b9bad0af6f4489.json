@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-tmux",
+  "rev": "d4aab5cb767739c0ac0c9bad51b9bad0af6f4489",
+  "source_hash": "blake3:fbbc3bc5085e8c9dcaee53d45ad05749d6cae0c3c413be157101c70bdb571fb1",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "tmux"
+  ],
+  "status": "maintained"
+}

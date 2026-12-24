@@ -5,11 +5,11 @@
     "jsonnet",
     "libsonnet"
   ],
-  "grammar": "github.com/sourcegraph/tree-sitter-jsonnet@ddd075f1939aed8147b7aa67f042eda3fce22790",
+  "grammar": "github.com/grammar-grove/tree-sitter-jsonnet@4ffa052ff5e0b7eced5bb9af12c14c06b465f442",
   "grammars": [
-    "github.com/sourcegraph/tree-sitter-jsonnet@ddd075f1939aed8147b7aa67f042eda3fce22790"
+    "github.com/grammar-grove/tree-sitter-jsonnet@4ffa052ff5e0b7eced5bb9af12c14c06b465f442"
   ],
-  "queries_hash": "blake3:6ad6c436eb99f4cc0a190fc953ec5d0ef7c379505af974e3529419e4b4f96f89",
+  "queries_hash": "blake3:02dba4eaff2bed7d72b6c6c7ea24283c66640c6659d75494671a801cbe8c07ff",
   "query_kinds": [
     "folds.scm",
     "highlights.scm",

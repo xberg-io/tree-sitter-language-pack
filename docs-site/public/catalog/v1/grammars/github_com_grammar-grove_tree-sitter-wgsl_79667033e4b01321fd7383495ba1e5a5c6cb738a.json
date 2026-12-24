@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-wgsl",
+  "rev": "79667033e4b01321fd7383495ba1e5a5c6cb738a",
+  "source_hash": "blake3:9a02c057e555ae4e392a49678ee16eed0aca3ece59987d1398a682c9cbc832ea",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "wgsl"
+  ],
+  "status": "maintained"
+}

@@ -19,22 +19,6 @@ pub(crate) fn ctype_shim_assets() -> (PathBuf, PathBuf, PathBuf) {
 /// Force-include the deterministic wide-ctype shim into a [`cc::Build`] and put
 /// the vendored utf8proc header on its include path.
 ///
-/// ~keep Grammars excluded from the deterministic wide-ctype shim. `norg`'s C++
-/// scanner pulls in heavy libstdc++ headers (<cwctype>, <locale>, <regex>) that
-/// re-declare the wide-ctype classifiers AFTER this shim's function-like redirect
-/// macros are in scope; under musl (Alpine/Docker) those redeclarations expand
-/// through the macros and fail to compile (`ts_pack_iswspace redeclared as a
-/// different kind of entity` + `expected primary-expression before ')'`). norg
-/// calls the classifiers unqualified on essentially ASCII structural characters,
-/// so falling back to libc for this one grammar costs no meaningful cross-platform
-/// determinism while keeping it buildable. Applied on every path so norg tokenizes
-/// consistently (always libc) regardless of static/dynamic linkage.
-const CTYPE_SHIM_EXCLUDED_LANGUAGES: &[&str] = &["norg"];
-
-pub(crate) fn ctype_shim_excluded(name: &str) -> bool {
-    CTYPE_SHIM_EXCLUDED_LANGUAGES.contains(&name)
-}
-
 /// ~keep Used by the static-link path (the dynamic path drives the compiler via
 /// a raw `Command`). The shim only *references* utf8proc; the implementation is
 /// linked once via [`compile_utf8proc_archive`] to avoid duplicate symbols when

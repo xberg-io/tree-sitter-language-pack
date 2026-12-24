@@ -4,11 +4,11 @@
   "extensions": [
     "fbs"
   ],
-  "grammar": "github.com/yuanchenxi95/tree-sitter-flatbuffers@95e6f9ef101ea97e870bf6eebc0bd1fdfbaf5490",
+  "grammar": "github.com/grammar-grove/tree-sitter-flatbuffers@c22633f9a5c6f270e48fb7487096575dc2d869f6",
   "grammars": [
-    "github.com/yuanchenxi95/tree-sitter-flatbuffers@95e6f9ef101ea97e870bf6eebc0bd1fdfbaf5490"
+    "github.com/grammar-grove/tree-sitter-flatbuffers@c22633f9a5c6f270e48fb7487096575dc2d869f6"
   ],
-  "queries_hash": "blake3:24c5fe6988ca448dd0cddd99036747af0df365364f873b654b5a48893f70270b",
+  "queries_hash": "blake3:c6f555b2646d41b012be08ad3bca10b53836ac2d7a40fc341ecf4255dae8ff99",
   "query_kinds": [
     "highlights.scm",
     "tags.scm"

@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{#          ^ reference.module #}
+{% import "forms.html" as forms %}
+{#                        ^ definition.module #}
+{% macro field(name) %}{% endmacro %}
+{#       ^ definition.macro #}
+{% block content %}{% endblock %}
+{#       ^ definition.function #}
+{% set total = 0 %}
+{#     ^ definition.constant #}
+{% set body %}{% endset %}
+{#     ^ definition.constant #}
+{{ forms.input('a') }}
+{#       ^ reference.call #}
+{{ field('b') }}
+{# ^ reference.call #}

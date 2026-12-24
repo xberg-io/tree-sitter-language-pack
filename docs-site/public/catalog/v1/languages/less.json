@@ -4,11 +4,11 @@
   "extensions": [
     "less"
   ],
-  "grammar": "github.com/rhino1998/tree-sitter-less@2bd739e106a3485bca210cf7b6d25ba09fd10dff",
+  "grammar": "github.com/grammar-grove/tree-sitter-less@ee515e1c3d4530e5b307c2315febac30432c82ac",
   "grammars": [
-    "github.com/rhino1998/tree-sitter-less@2bd739e106a3485bca210cf7b6d25ba09fd10dff"
+    "github.com/grammar-grove/tree-sitter-less@ee515e1c3d4530e5b307c2315febac30432c82ac"
   ],
-  "queries_hash": "blake3:ffa08f25d1a94195ed961110a4b1d36afe2a20349b19901b75cbc0487f77d477",
+  "queries_hash": "blake3:28d7e96d7a076863fd385fd50012f8934c24b06e7a89d72af839b718f2a973ac",
   "query_kinds": [
     "highlights.scm",
     "tags.scm"

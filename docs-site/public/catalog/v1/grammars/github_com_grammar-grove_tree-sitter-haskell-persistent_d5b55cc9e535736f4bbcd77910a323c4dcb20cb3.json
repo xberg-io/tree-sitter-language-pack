@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-haskell-persistent",
+  "rev": "d5b55cc9e535736f4bbcd77910a323c4dcb20cb3",
+  "source_hash": "blake3:de88442ceb797c7e5b24f5d471e10dd0c7fbd3ed99650f03f2a787d0d39a7894",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "haskell_persistent"
+  ],
+  "status": "maintained"
+}

@@ -71,10 +71,9 @@ fn should_report_errors_for_malformed_template_delimiters() {
 }
 
 #[test]
-fn should_keep_unsupported_template_operators_visible_as_errors() {
+fn should_parse_operators_attribute_access_and_filters() {
     for source in ["{{ bucket + 2 }}", "{{ config.bucket }}", "{{ bucket | upper }}"] {
-        let result = Pack::new().process(source, &ProcessConfig::new("jinja2")).unwrap();
-        assert!(result.metrics.error_count > 0, "{source}");
+        template_ast(source);
     }
 }
 

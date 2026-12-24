@@ -4,9 +4,9 @@
   "extensions": [
     "pv"
   ],
-  "grammar": "codeberg.org/maribu/tree-sitter-proverif@7741807092c4009c1fe4c3648da60ca72b1b80f1",
+  "grammar": "github.com/grammar-grove/tree-sitter-proverif@d70a72bdf9fc940d22eeac4a0e16652e1b9a2f58",
   "grammars": [
-    "codeberg.org/maribu/tree-sitter-proverif@7741807092c4009c1fe4c3648da60ca72b1b80f1"
+    "github.com/grammar-grove/tree-sitter-proverif@d70a72bdf9fc940d22eeac4a0e16652e1b9a2f58"
   ],
   "queries_hash": "blake3:162b34c95c1da645ce8a3b38f88490151748427ae82ae3ea30078e79880d28da",
   "query_kinds": [

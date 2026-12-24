@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-hack",
+  "rev": "63e86cafb13db904b10e21a4cd5b863b2fb1128c",
+  "source_hash": "blake3:71e4b12546075f9ed434313ba5617807589b2c7d2896b757577467b377871855",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "hack"
+  ],
+  "status": "maintained"
+}

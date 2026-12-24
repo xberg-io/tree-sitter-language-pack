@@ -1,0 +1,7 @@
+definition.class	users
+definition.field	id
+definition.field	team
+reference.class	teams
+definition.class	active_users
+definition.function	add_one
+definition.function	refresh

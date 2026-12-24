@@ -5,13 +5,16 @@
     "vhdl",
     "vhd"
   ],
-  "grammar": "github.com/alemuller/tree-sitter-vhdl@a3b2d84990527c7f8f4ae219c332c00c33d2d8e5",
+  "grammar": "github.com/jpt13653903/tree-sitter-vhdl@2c1f70a3d2fdfb5828fb87d11df58822a1d642bd",
   "grammars": [
-    "github.com/alemuller/tree-sitter-vhdl@a3b2d84990527c7f8f4ae219c332c00c33d2d8e5"
+    "github.com/jpt13653903/tree-sitter-vhdl@2c1f70a3d2fdfb5828fb87d11df58822a1d642bd"
   ],
-  "queries_hash": "blake3:b1816f11333edb5f5a68327346e2b548cf56b784cdbb9da611430b6a19d4f355",
+  "queries_hash": "blake3:4522772db4180c83556bf76f6bbefc7615d13ec0b3cbba4328627f5e8f4d74e4",
   "query_kinds": [
+    "folds.scm",
     "highlights.scm",
+    "indents.scm",
+    "injections.scm",
     "tags.scm"
   ],
   "tags_status": "tags",

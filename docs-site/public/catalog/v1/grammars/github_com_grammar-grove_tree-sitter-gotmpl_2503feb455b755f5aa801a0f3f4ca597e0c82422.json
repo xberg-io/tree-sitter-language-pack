@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-gotmpl",
+  "rev": "2503feb455b755f5aa801a0f3f4ca597e0c82422",
+  "source_hash": "blake3:121b0e5917647e72ca56c08476022036ab449d300d14c6da4c70166da50a2fdb",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "gotmpl"
+  ],
+  "status": "maintained"
+}

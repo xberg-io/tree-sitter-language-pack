@@ -4,11 +4,11 @@
   "extensions": [
     "pp"
   ],
-  "grammar": "github.com/tree-sitter-grammars/tree-sitter-puppet@15f192929b7d317f5914de2b4accd37b349182a6",
+  "grammar": "github.com/grammar-grove/tree-sitter-puppet@6bed763661bf607364c731a09308230f04058140",
   "grammars": [
-    "github.com/tree-sitter-grammars/tree-sitter-puppet@15f192929b7d317f5914de2b4accd37b349182a6"
+    "github.com/grammar-grove/tree-sitter-puppet@6bed763661bf607364c731a09308230f04058140"
   ],
-  "queries_hash": "blake3:10ccd1f33485418feacce10186240845d4e85abc75075d97d2b412c80017c461",
+  "queries_hash": "blake3:b928c279e9c323a5df68e0b77c42cd0c16e6750b8602b178f307c7fc29bd0e19",
   "query_kinds": [
     "folds.scm",
     "highlights.scm",

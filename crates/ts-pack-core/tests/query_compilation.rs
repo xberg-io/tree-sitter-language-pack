@@ -48,23 +48,11 @@ fn overlay_tags_languages() -> Vec<String> {
 /// This list is enforced in BOTH directions: an entry that starts compiling fails the test just
 /// as loudly as an unlisted failure. A known-failures list nobody is forced to revisit is how a
 /// gate rots into a green light that checks nothing. ~keep
-const KNOWN_UPSTREAM_BROKEN: [(&str, QueryKind, &str); 3] = [
-    (
-        "flatbuffers",
-        QueryKind::Highlights,
-        "upstream typo: grammar.js defines `enum_val_decl`, the query says `enumval_decl`",
-    ),
-    (
-        "solidity",
-        QueryKind::Highlights,
-        "upstream query text is malformed s-expression syntax; vendored bytes are identical to upstream and no patch of ours touches it",
-    ),
-    (
-        "vhdl",
-        QueryKind::Highlights,
-        "upstream query expects an `integer` child inside `integer_decimal`, which `token(...)` collapses to a childless token",
-    ),
-];
+const KNOWN_UPSTREAM_BROKEN: [(&str, QueryKind, &str); 1] = [(
+    "solidity",
+    QueryKind::Highlights,
+    "upstream query text is malformed s-expression syntax; vendored bytes are identical to upstream and no patch of ours touches it",
+)];
 
 fn known_upstream_breakage(language: &str, kind: QueryKind) -> Option<&'static str> {
     KNOWN_UPSTREAM_BROKEN

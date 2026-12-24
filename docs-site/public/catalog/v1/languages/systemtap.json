@@ -5,9 +5,9 @@
     "stp",
     "stpm"
   ],
-  "grammar": "github.com/ok-ryoko/tree-sitter-systemtap@f2b378a9af0b7e1192cff67a5fb45508c927205d",
+  "grammar": "github.com/grammar-grove/tree-sitter-systemtap@ee2d029f4e1e0e09879b9a879a630a83cb8490fe",
   "grammars": [
-    "github.com/ok-ryoko/tree-sitter-systemtap@f2b378a9af0b7e1192cff67a5fb45508c927205d"
+    "github.com/grammar-grove/tree-sitter-systemtap@ee2d029f4e1e0e09879b9a879a630a83cb8490fe"
   ],
   "queries_hash": "blake3:d633fcc30ae1322af4c24bfce2f3d36414583d5bb1be1a4e2a444e38aaabe89a",
   "query_kinds": [

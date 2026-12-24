@@ -4,11 +4,11 @@
   "extensions": [
     "toml"
   ],
-  "grammar": "github.com/tree-sitter-grammars/tree-sitter-toml@64b56832c2cffe41758f28e05c756a3a98d16f41",
+  "grammar": "github.com/grammar-grove/tree-sitter-toml@221a0ecdd98ccd86b1b8b79890f807c477092350",
   "grammars": [
-    "github.com/tree-sitter-grammars/tree-sitter-toml@64b56832c2cffe41758f28e05c756a3a98d16f41"
+    "github.com/grammar-grove/tree-sitter-toml@221a0ecdd98ccd86b1b8b79890f807c477092350"
   ],
-  "queries_hash": "blake3:b4e80f2580d912a234d9af44c43762d6434f59de26fbd9e29a1246da2ab58864",
+  "queries_hash": "blake3:544c697edf5e7bc4f4421ccd190b75134ed6b37cc0595c2f2eee4b26a820b777",
   "query_kinds": [
     "highlights.scm",
     "tags.scm"

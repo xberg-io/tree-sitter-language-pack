@@ -23,4 +23,5 @@ definition.method	square
 definition.constant	DEFAULT_RADIUS
 definition.variable	registry
 definition.function	describe
+reference.class	Point
 reference.call	String

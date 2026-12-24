@@ -1,0 +1,11 @@
+{{ define "header" }}
+{{/*       ^ definition.function */}}
+  <h1>{{ .Title }}</h1>
+{{ end }}
+
+{{ template "header" . }}
+{{/*         ^ reference.call */}}
+
+{{ block `footer` . }}
+{{/*      ^ definition.function */}}
+{{ end }}

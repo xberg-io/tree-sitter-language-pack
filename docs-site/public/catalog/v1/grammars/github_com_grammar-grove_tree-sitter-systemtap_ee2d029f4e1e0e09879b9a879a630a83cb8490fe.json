@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-systemtap",
+  "rev": "ee2d029f4e1e0e09879b9a879a630a83cb8490fe",
+  "source_hash": "blake3:565a232b85c517e310aaa4c3f2dfa157590b78d19f072e16f4f77c4365551ac5",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "systemtap"
+  ],
+  "status": "maintained"
+}

@@ -118,22 +118,6 @@ pub(crate) fn abi_from_parser(root: &Path) -> Option<u32> {
     })
 }
 
-fn copy_directory(source: &Path, destination: &Path) -> Result<()> {
-    fs::create_dir_all(destination).with_context(|| format!("create {}", destination.display()))?;
-    for entry in fs::read_dir(source).with_context(|| format!("read {}", source.display()))? {
-        let entry = entry?;
-        let file_type = entry.file_type()?;
-        let from = entry.path();
-        let to = destination.join(entry.file_name());
-        if file_type.is_dir() {
-            copy_directory(&from, &to)?;
-        } else if file_type.is_file() {
-            fs::copy(&from, &to).with_context(|| format!("copy {} to {}", from.display(), to.display()))?;
-        }
-    }
-    Ok(())
-}
-
 struct LanguageHashes {
     source_hash: String,
     queries_hash: String,
@@ -146,38 +130,13 @@ fn hash_language(root: &Path, language: &str) -> Result<LanguageHashes> {
         bail!("parsers/{language} is missing; run the vendor clone before generating the lock");
     }
 
-    // ~keep The MSVC substitutions are applied by build.rs to the vendored tree in place,
-    // ~keep so hashing the tree directly makes the lock depend on whether a build ran
-    // ~keep before `lock`. Apply them to the copy instead, so a fresh CI clone and an
-    // ~keep already-built workspace produce the same hash.
-    let needs_msvc_patch = crate::patches::msvc_compat_patches(language).is_some();
-    if !needs_msvc_patch {
-        let abi = abi_from_parser(&source_root)
-            .with_context(|| format!("parsers/{language}/src/parser.c has no LANGUAGE_VERSION"))?;
-        return Ok(LanguageHashes {
-            source_hash: hash_source_files(&source_root)?,
-            queries_hash: hash_query_files(&source_root, &project::overlays_dir(root), language)?,
-            abi,
-        });
-    }
-
-    let temp = root
-        .join("target/xtask-tmp")
-        .join(format!("{}-{language}", std::process::id()));
-    let _ = fs::remove_dir_all(&temp);
-    let result = (|| -> Result<LanguageHashes> {
-        copy_directory(&source_root, &temp)?;
-        crate::patches::apply_msvc_compat_patch_for(&temp, language).map_err(|error| anyhow::anyhow!(error))?;
-        let abi =
-            abi_from_parser(&temp).with_context(|| format!("patched {language} parser.c has no LANGUAGE_VERSION"))?;
-        Ok(LanguageHashes {
-            source_hash: hash_source_files(&temp)?,
-            queries_hash: hash_query_files(&temp, &project::overlays_dir(root), language)?,
-            abi,
-        })
-    })();
-    let _ = fs::remove_dir_all(&temp);
-    result
+    let abi = abi_from_parser(&source_root)
+        .with_context(|| format!("parsers/{language}/src/parser.c has no LANGUAGE_VERSION"))?;
+    Ok(LanguageHashes {
+        source_hash: hash_source_files(&source_root)?,
+        queries_hash: hash_query_files(&source_root, &project::overlays_dir(root), language)?,
+        abi,
+    })
 }
 
 /// Compute the lock from the manifest and the vendored parsers.

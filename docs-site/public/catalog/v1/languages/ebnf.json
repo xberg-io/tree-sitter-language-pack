@@ -4,9 +4,9 @@
   "extensions": [
     "ebnf"
   ],
-  "grammar": "github.com/RubixDev/ebnf/crates/tree-sitter-ebnf@8e635b0b723c620774dfb8abf382a7f531894b40",
+  "grammar": "github.com/grammar-grove/tree-sitter-ebnf@53830a0d196fa3636cad5e9774ff4b298f456d3f",
   "grammars": [
-    "github.com/RubixDev/ebnf/crates/tree-sitter-ebnf@8e635b0b723c620774dfb8abf382a7f531894b40"
+    "github.com/grammar-grove/tree-sitter-ebnf@53830a0d196fa3636cad5e9774ff4b298f456d3f"
   ],
   "queries_hash": "blake3:4705526b71f5fcda2b8a8bcbce067e6dd0bcb932e28c184b3fea588054e841a4",
   "query_kinds": [

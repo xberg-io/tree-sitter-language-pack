@@ -5,11 +5,11 @@
     "pl",
     "pm"
   ],
-  "grammar": "github.com/tree-sitter-perl/tree-sitter-perl@20ba11842e73d4187f606aa832372a3bc125fbab",
+  "grammar": "github.com/grammar-grove/tree-sitter-perl@83bcf8c8a3a0344f5f7145e455b910c18fbb038c",
   "grammars": [
-    "github.com/tree-sitter-perl/tree-sitter-perl@20ba11842e73d4187f606aa832372a3bc125fbab"
+    "github.com/grammar-grove/tree-sitter-perl@83bcf8c8a3a0344f5f7145e455b910c18fbb038c"
   ],
-  "queries_hash": "blake3:d63536e3a0225eae92c8fbc2436905b8802e8bd15f4ccee69340960e83d648c6",
+  "queries_hash": "blake3:69fad6f324764f2fcf6cb4226b2cf1bbd612ce17a1e133f6f5939145ea7301dc",
   "query_kinds": [
     "folds.scm",
     "highlights.scm",

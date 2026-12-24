@@ -28,7 +28,7 @@ Each language has one status:
   reason names the defect.
 - **Missing**: none of the above yet; the `tags_coverage` test fails until it is resolved.
 
-Of 426 languages: tags: **308**, not applicable: **112**, grammar blocked: **6**, missing: **0**.
+Of 426 languages: tags: **314**, not applicable: **112**, grammar blocked: **0**, missing: **0**.
 
 | Language | Status | Definition kinds or reason |
 |---|---|---|
@@ -39,7 +39,7 @@ Of 426 languages: tags: **308**, not applicable: **112**, grammar blocked: **6**
 | Agda (`agda`) | Tags | class, constructor, field, function, module, type |
 | Aiken (`aiken`) | Tags | class, constant, enum, function, method, type |
 | AL (`al`) | Tags | class, constant, enum, field, function, interface, method, module, variable |
-| Alloy (`alloy`) | Grammar blocked | the block label is a quoted string with no child node for the bare name, and #strip! does not remove the quotes, so a labeled instance has no capturable name; tagging the block name would define the component type once per instance |
+| Alloy (`alloy`) | Tags | module |
 | Amber (`amber`) | Tags | constant, function, variable |
 | Angular (`angular`) | Not applicable | Angular component templates; the component classes, inputs and methods are declared in the TypeScript file that owns the template |
 | Apex (`apex`) | Tags | class, constant, constructor, enum, field, interface, method |
@@ -51,7 +51,7 @@ Of 426 languages: tags: **308**, not applicable: **112**, grammar blocked: **6**
 | Avro (`avro`) | Tags | class, constant, enum, method, module, type |
 | Awk (`awk`) | Tags | function |
 | Ballerina (`ballerina`) | Tags | class, constant, enum, field, function, method, type, variable |
-| Baml (`baml`) | Grammar blocked | the parser includes the whitespace after a keyword in identifiers (`class Resume` yields the name " Resume"), so every declaration name would carry a leading space |
+| Baml (`baml`) | Tags | class, constant, function, interface, method, type |
 | Bash (`bash`) | Tags | constant, function, variable |
 | Basic (`basic`) | Tags | label, variable |
 | Bass (`bass`) | Tags | function, macro, variable |
@@ -60,7 +60,7 @@ Of 426 languages: tags: **308**, not applicable: **112**, grammar blocked: **6**
 | Bibtex (`bibtex`) | Tags | constant, label |
 | Bicep (`bicep`) | Tags | class, constant, function, module, type, variable |
 | Bitbake (`bitbake`) | Tags | function, variable |
-| Blade (`blade`) | Grammar blocked | section, yield and component names are `parameter` regex tokens that include the surrounding quotes (`@section('content')` yields "'content'"), with no child node holding the bare name |
+| Blade (`blade`) | Tags | section |
 | Bpftrace (`bpftrace`) | Tags | macro, variable |
 | Brightscript (`brightscript`) | Tags | function |
 | BSL (`bsl`) | Tags | function, variable |
@@ -170,7 +170,7 @@ Of 426 languages: tags: **308**, not applicable: **112**, grammar blocked: **6**
 | Godot Resource (`godot_resource`) | Not applicable | editor-serialized scene and resource data; section headers are typed records (ext_resource, sub_resource, node) the editor writes, not author-named blocks |
 | Gomod (`gomod`) | Not applicable | dependency manifest; module, require and replace lines reference other modules rather than define symbols |
 | Gosum (`gosum`) | Not applicable | checksum database lines (module, version, hash); generated data |
-| Gotmpl (`gotmpl`) | Grammar blocked | `define`, `block` and `template` name a template with a string literal whose content is a hidden token, so the only capturable node keeps its quotes or backticks |
+| Gotmpl (`gotmpl`) | Tags | function |
 | Gowork (`gowork`) | Not applicable | go.work manifest; use and replace lines reference module directories rather than define symbols |
 | Gpg (`gpg`) | Not applicable | gpg.conf option lines (keyword plus value); no named blocks or definitions |
 | Gpr (`gpr`) | Tags | module, type, variable |
@@ -207,7 +207,7 @@ Of 426 languages: tags: **308**, not applicable: **112**, grammar blocked: **6**
 | Java (`java`) | Tags | class, constant, constructor, enum, field, interface, method, module |
 | Javadoc (`javadoc`) | Not applicable | doc-comment markup inside Java comments; the documented symbols are tagged by the Java grammar |
 | JavaScript (`javascript`) | Tags | class, constant, constructor, field, function, method, variable |
-| Jinja2 (`jinja2`) | Grammar blocked | the grammar parses every {% %} statement as one opaque token, with no macro, block, set or import nodes, so macro and block names cannot be captured |
+| Jinja2 (`jinja2`) | Tags | constant, function, macro, module |
 | Jjdescription (`jjdescription`) | Not applicable | Jujutsu change description (commit message) text; no declarations |
 | Jjrevset (`jjrevset`) | Not applicable | Jujutsu revset expression: identifiers name commits and bookmarks in the repository and functions such as `ancestors()` are builtin calls, so the file declares nothing |
 | Jjtemplate (`jjtemplate`) | Not applicable | Jujutsu template expression: functions such as `concat()` are builtin calls invoked with arguments, lambda parameters are locals, and the file declares nothing |
@@ -407,7 +407,7 @@ Of 426 languages: tags: **308**, not applicable: **112**, grammar blocked: **6**
 | Todotxt (`todotxt`) | Not applicable | todo.txt task lines with +project and @context mentions; no declarations |
 | TOML (`toml`) | Tags | module |
 | Tql (`tql`) | Not applicable | Tenzir query language: pipelines of operator invocations and expressions; `let` binds a `$variable` for the duration of the query and lambda parameters are locals, so the file declares no indexable symbols |
-| Tsql (`tsql`) | Grammar blocked | the grammar has no DDL nodes: CREATE TABLE/PROCEDURE/FUNCTION/VIEW statements are not parsed as declarations, and error recovery turns their keywords into function calls, so no definition name can be captured |
+| Tsql (`tsql`) | Tags | class, field, function |
 | TSV (`tsv`) | Not applicable | tab-separated tabular data; rows and fields have no names to index |
 | TSX (`tsx`) | Tags | class, constant, constructor, enum, field, function, interface, method, module, type, variable |
 | Turtle (`turtle`) | Not applicable | RDF triple data; subjects and @prefix aliases are graph data, not program declarations |

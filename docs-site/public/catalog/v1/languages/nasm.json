@@ -4,11 +4,11 @@
   "extensions": [
     "nasm"
   ],
-  "grammar": "github.com/naclsn/tree-sitter-nasm@d1b3638d017f2a8585e26dcfc66fe1df94185e30",
+  "grammar": "github.com/grammar-grove/tree-sitter-nasm@4700d8e67cbeee63f31515e832a41e5d8668d449",
   "grammars": [
-    "github.com/naclsn/tree-sitter-nasm@d1b3638d017f2a8585e26dcfc66fe1df94185e30"
+    "github.com/grammar-grove/tree-sitter-nasm@4700d8e67cbeee63f31515e832a41e5d8668d449"
   ],
-  "queries_hash": "blake3:ac55234cbf6152edf73d91d2ee1d72d80f9141d66b8dac0fe92d27270c7929fd",
+  "queries_hash": "blake3:333a178ba9c276acc34fb50d377be40a5c09defd1958d33e390cc89186951e8a",
   "query_kinds": [
     "highlights.scm",
     "injections.scm",

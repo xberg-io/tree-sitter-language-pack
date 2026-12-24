@@ -1,4 +1,4 @@
-use crate::shim::{ctype_shim_assets, ctype_shim_excluded};
+use crate::shim::ctype_shim_assets;
 use std::env;
 use std::path::{Path, PathBuf};
 use std::process::Command;
@@ -65,10 +65,7 @@ fn plan_shared_lib<'a>(
 
     let scanner_cc = src_dir.join("scanner.cc");
     let has_scanner_cc = scanner_cc.exists();
-    let has_scanner = has_scanner_c || has_scanner_cc;
-    // ~keep Force-include the ctype shim (and link utf8proc) only for scanners not
-    // carved out via `ctype_shim_excluded` (see its doc comment for why norg is).
-    let shim = has_scanner && !ctype_shim_excluded(name);
+    let shim = has_scanner_c || has_scanner_cc;
 
     let mut includes = vec![src_dir.clone()];
     let common_dir = parser_dir.join("common");

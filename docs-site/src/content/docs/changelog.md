@@ -37,14 +37,38 @@ The bindings are generated with Alef 1.0, which changes what some of them return
 
 ### Changed
 
-- Source the `bash`, `c`, `dockerfile`, `make` and `sql` grammars from the
-  [Grammar Grove](https://github.com/grammar-grove) forks. `make` is now ABI 14 instead of 13. `bash` adds the
-  `coproc_statement` node, which changes the tree for `coproc` commands.
-- Source `abl`, `abnf`, `agda`, `beancount`, `crystal`, `djot`, `graphql`, `koka`, `koto`, `motoko`, `plantuml`,
-  `postscript`, `promela`, `reason`, `snakemake`, `tlaplus`, `typst`, `wolfram`, `xquery`, `yaml` and `yul` from
-  Grammar Grove forks too. The pack no longer carries grammar sources or source patches, and the
-  `TSLP_SKIP_GRAMMAR_PATCHES` build variable is gone. Their grammar ids in the lock and catalog change.
-- These forks change parse trees, so check queries you wrote yourself:
+- Source 75 grammars from the maintained [Grammar Grove](https://github.com/grammar-grove) forks: `abl`, `abnf`,
+  `actionscript`, `agda`, `alloy`, `asciidoc`, `baml`, `bash`, `beancount`, `bicep`, `blade`, `c`, `crystal`, `djot`,
+  `dockerfile`, `ebnf`, `eex`, `flatbuffers`, `gitcommit`, `gitignore`, `gn`, `gotmpl`, `graphql`, `hack`,
+  `haskell_persistent`, `hjson`, `hoon`, `jinja2`, `jsonnet`, `kconfig`, `koka`, `koto`, `less`, `linkerscript`,
+  `luap`, `luau`, `make`, `mermaid`, `mojo`, `motoko`, `nasm`, `nim`, `norg`, `nqc`, `org`, `perl`, `plantuml`,
+  `postscript`, `promela`, `proverif`, `prql`, `puppet`, `re2c`, `reason`, `ron`, `scss`, `sml`, `snakemake`, `sql`,
+  `squirrel`, `systemtap`, `tlaplus`, `tmux`, `toml`, `tsql`, `typst`, `v`, `vala`, `wgsl`, `wolfram`, `x86asm`,
+  `xit`, `xquery`, `yaml` and `yul`. Their grammar ids in the lock and catalog change. The pack no longer carries
+  grammar sources or source patches, and the `TSLP_SKIP_GRAMMAR_PATCHES` and `TSLP_MSVC_PATCH` build variables are
+  gone.
+- Source `svelte` from [tree-sitter-grammars](https://github.com/tree-sitter-grammars/tree-sitter-svelte) and
+  `vhdl` from [jpt13653903](https://github.com/jpt13653903/tree-sitter-vhdl).
+- **Breaking:** these sources change parse trees, so check queries you wrote yourself:
+  - `svelte` and `vhdl` are different grammars with different node names. `svelte` queries cover HTML too; tags
+    no longer report `{@render name()}` calls, which the grammar keeps as one token. `vhdl` now bundles
+    highlights, injections, indents and folds queries, and tags only report calls with named association.
+  - `bash`: `coproc` commands parse as a `coproc_statement`.
+  - `haskell_persistent`: 19 node types are gone, among them `import_item`, `export` and `qualified_variable`, and
+    `type_infix` has no `name` field.
+  - The hidden supertypes are gone from `hack`, `hjson`, `mojo` and `systemtap`, for example `_statement`.
+  - `jinja2`: statements, expressions and filters are now parsed into their own nodes.
+  - `jsonnet`: the `objforloop` node is gone; `importbin` is new.
+  - `tsql`: tables, views, procedures and functions have their own nodes; `dummy` is gone.
+  - `scss`: node shapes changed, with new nodes for module clauses, map values and unary expressions.
+  - `nqc` and `v`: the hidden supertypes are gone (`_expression`, `_statement`, `_type_specifier`, `_type`), and
+    `v` trees changed in shape. `less`: `identifier` is gone and comma lists and several constructs have new nodes.
+    `puppet`: heredocs parse and tree shapes differ.
+  - `eex`: new `newline` nodes. `alloy` and `blade`: quoted text is a `string_content` node.
+  - `tmux`: a flag glued to a command name (`attach-x`) is now an error.
+  - `wgsl`: `const_expression` gives way to `const_assert_statement`. `actionscript`: `statement` is gone and
+    `use_statement` is new.
+  - `c`, `bicep`, `gotmpl`, `kconfig`, `luau`, `mermaid`, `ron`, `re2c`: new node types.
   - `agda`: a rewritten layout scanner moves comments into or out of the enclosing module and record blocks.
   - `djot`: attribute blocks followed by text and standalone inline attributes parse instead of erroring or
     being dropped, a `class` node is new, and `![[a](b)](c)` is an image instead of a link and emphasis.
@@ -62,11 +86,21 @@ The bindings are generated with Alef 1.0, which changes what some of them return
   highlights cover Snakemake directives in addition to Python.
 - The `typst` injections query captures the raw block language as `@injection.language` instead of using a
   Neovim-only directive.
+- `alloy`, `baml`, `blade`, `gotmpl`, `jinja2` and `tsql` bundle tags queries for the first time.
+- `nim` no longer bundles an indents query.
+- `make` is now ABI 14 instead of 13.
+- Licences: `flatbuffers`, `jinja2`, `luau`, `baml` and `asciidoc` are `Apache-2.0 AND MIT`, `hoon` is
+  `BSD-3-Clause AND MIT`, `tsql`, `postscript` and `nasm` are `BSD-2-Clause AND MIT`, `yul` is `ISC AND MIT`,
+  `motoko` is `Apache-2.0 AND MIT`, `proverif` is `0BSD AND MIT`, `gitcommit` is `MIT` (was WTFPL), and `perl` is
+  `MIT AND BSD-3-Clause AND Artistic-1.0-Perl`, which describes scanner code earlier releases already shipped.
+- No grammar is left out of a WebAssembly build by default; `TSLP_WASM_SKIP_GRAMMARS` still leaves out the ones
+  you list.
 - The Hermes agent plugin requires `mcp` 1.30.0.
 - Update 46 grammars to their latest revisions. Upstream node changes can affect queries you wrote yourself; the larger ones are in `amber`, `csharp` and `vim`, where `const` now parses as a `let_statement`. `unison` stays on its previous revision: the newer one parses a record type that follows a sum type as a term definition.
 
 ### Fixed
 
+- The `flatbuffers` and `vhdl` highlights queries compile; both failed before.
 - Parse valid `bash`, `make` and `sql` input that gave ERROR nodes or the wrong tree (#269): newline-separated
   assignments and three-stage pipelines no longer absorb the next line, `coproc` parses as a statement, `make`
   accepts parentheses inside function calls, and `sql` accepts identity columns and `$name` parameters.
@@ -84,6 +118,12 @@ The bindings are generated with Alef 1.0, which changes what some of them return
 - Tags queries for `amber`, `csharp` (`?.` calls) and `vim` (`const`, user commands) match the updated grammars.
 - Python: the `SupportedLanguage` type lists all 426 languages again instead of omitting the 55 added in 2.0.
 - Building from a checkout without `parsers/` retries a failing grammar clone for longer before giving up.
+
+### Licence note
+
+Releases up to and including 2.2.0 compiled a `unicode.c` in the `crystal` scanner whose header says it is adapted
+from a Stack Overflow answer under CC BY-SA 4.0. 2.3.0 replaces it: the Grammar Grove fork has its own
+implementation, written from RFC 3629 and licensed MIT.
 
 ## [2.2.0] - 2026-12-11
 

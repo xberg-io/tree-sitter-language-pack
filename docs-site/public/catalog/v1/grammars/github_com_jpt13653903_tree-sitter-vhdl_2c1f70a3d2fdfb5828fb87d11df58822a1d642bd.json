@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/jpt13653903/tree-sitter-vhdl",
+  "rev": "2c1f70a3d2fdfb5828fb87d11df58822a1d642bd",
+  "source_hash": "blake3:c6626a4f9610b42053efad3ea4cf667d2b13334703fba891a1ebff386f2f8f2a",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "vhdl"
+  ],
+  "status": "maintained"
+}
