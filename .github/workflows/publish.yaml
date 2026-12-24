@@ -3308,6 +3308,13 @@ jobs:
         with:
           name: language-parsers
           path: parsers
+      # ~keep Install poly before the e2e manifest is wired: poly loads its own grammars through
+      # TREE_SITTER_LANGUAGE_PACK_MANIFEST_URL and refuses this repository's unreleased manifest.
+      - name: Install poly
+        uses: polylint/polylint@v0
+        with:
+          version: "0.38.0"
+
       - name: Wire e2e manifest
         uses: ./.github/actions/wire-e2e-manifest
         with:
@@ -3323,10 +3330,6 @@ jobs:
           install: "false"
           config-ref: ${{ github.sha }}
       - uses: xberg-io/actions/install-alef@v1
-      - name: Install poly
-        uses: polylint/polylint@v0
-        with:
-          version: "0.38.0"
       # e2e/c/test_*.c is gitignored (.gitignore:95), so a fresh checkout of the release ref
       # contains only the Makefile, main.c and download_ffi.sh. Without regenerating them,
       # `make` dies on the alphabetically first missing category with "No rule to make

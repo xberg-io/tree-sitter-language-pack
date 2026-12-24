@@ -25,6 +25,13 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v7
+      # ~keep Install poly before the e2e manifest is wired: poly loads its own grammars through
+      # TREE_SITTER_LANGUAGE_PACK_MANIFEST_URL and refuses this repository's unreleased manifest.
+      - name: Install poly
+        uses: polylint/polylint@v0
+        with:
+          version: "0.38.0"
+
       - name: Wire e2e manifest
         uses: ./.github/actions/wire-e2e-manifest
         with:
@@ -91,11 +98,6 @@ jobs:
 
       - name: Install alef
         uses: xberg-io/actions/install-alef@v1
-
-      - name: Install poly
-        uses: polylint/polylint@v0
-        with:
-          version: "0.38.0"
 
       - name: Generate Elixir E2E tests
         run: mise run elixir:e2e:generate

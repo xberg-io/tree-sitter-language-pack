@@ -1434,6 +1434,13 @@ jobs:
           name: e2e-bundles-linux-x86_64
           path: e2e-bundles
 
+      # ~keep Install poly before the e2e manifest is wired: poly loads its own grammars through
+      # TREE_SITTER_LANGUAGE_PACK_MANIFEST_URL and refuses this repository's unreleased manifest.
+      - name: Install poly
+        uses: polylint/polylint@v0
+        with:
+          version: "0.38.0"
+
       - name: Wire e2e manifest
         shell: bash
         env:
@@ -1505,11 +1512,6 @@ jobs:
 
       - name: Install alef
         uses: xberg-io/actions/install-alef@v1
-
-      - name: Install poly
-        uses: polylint/polylint@v0
-        with:
-          version: "0.38.0"
 
       - name: Generate Go E2E tests
         run: mise run go:e2e:generate
@@ -1942,6 +1944,13 @@ jobs:
           name: e2e-bundles-linux-x86_64
           path: e2e-bundles
 
+      # ~keep Install poly before the e2e manifest is wired: poly loads its own grammars through
+      # TREE_SITTER_LANGUAGE_PACK_MANIFEST_URL and refuses this repository's unreleased manifest.
+      - name: Install poly
+        uses: polylint/polylint@v0
+        with:
+          version: "0.38.0"
+
       - name: Wire e2e manifest
         shell: bash
         env:
@@ -2010,11 +2019,6 @@ jobs:
       - name: Install alef
         uses: xberg-io/actions/install-alef@v1
 
-      - name: Install poly
-        uses: polylint/polylint@v0
-        with:
-          version: "0.38.0"
-
       - name: Generate Elixir E2E tests
         run: mise run elixir:e2e:generate
 
@@ -2050,6 +2054,13 @@ jobs:
           name: e2e-bundles-linux-x86_64
           path: e2e-bundles
 
+      # ~keep Install poly before the e2e manifest is wired: poly loads its own grammars through
+      # TREE_SITTER_LANGUAGE_PACK_MANIFEST_URL and refuses this repository's unreleased manifest.
+      - name: Install poly
+        uses: polylint/polylint@v0
+        with:
+          version: "0.38.0"
+
       - name: Wire e2e manifest
         shell: bash
         env:
@@ -2078,11 +2089,6 @@ jobs:
 
       - name: Install alef
         uses: xberg-io/actions/install-alef@v1
-
-      - name: Install poly
-        uses: polylint/polylint@v0
-        with:
-          version: "0.38.0"
 
       - name: Generate C E2E tests
         run: mise run c:e2e:generate
