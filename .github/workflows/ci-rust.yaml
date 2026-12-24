@@ -173,6 +173,13 @@ jobs:
       - name: Run workspace tests
         run: cargo test --locked --workspace --exclude ts-pack-core-wasm --exclude ts-pack-core-php
 
+      # ~keep The workspace run builds every grammar in, which leaves nothing to load from a cache.
+      - name: Test cache loading without built-in grammars
+        env:
+          TSLP_LINK_MODE: dynamic
+          TSLP_REQUIRE_CACHE_LOADING: "1"
+        run: env -u TSLP_LANGUAGES cargo test --locked -p tree-sitter-language-pack --test default_pack_reuse
+
       # required-features tests (wire_format, concurrent_download) aren't built by the
       # default-feature run above; wire_format pins the wire shape every binding
       # deserializer depends on. See rust:test:feature-gated in mise-tasks/rust.toml.

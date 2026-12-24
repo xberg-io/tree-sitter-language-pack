@@ -90,10 +90,25 @@ fn create_private_dirs(cache: &Path, libs: &Path) {
     }
 }
 
+/// A grammar built into this binary never goes through the cache, so these tests can observe
+/// nothing. CI sets `TSLP_REQUIRE_CACHE_LOADING` on the run that must not skip them.
+fn language_is_built_in(work: &Path) -> bool {
+    use_cache(&work.join("no-parsers"));
+    let built_in = get_language(LANGUAGE).is_ok();
+    assert!(
+        !(built_in && std::env::var_os("TSLP_REQUIRE_CACHE_LOADING").is_some()),
+        "{LANGUAGE} is built into this run, which must load it from the cache"
+    );
+    built_in
+}
+
 #[test]
 fn should_not_reload_a_grammar_on_every_call() {
     let _env = ENV_GUARD.lock().unwrap_or_else(std::sync::PoisonError::into_inner);
     let work = tempfile::tempdir().expect("temporary directory");
+    if language_is_built_in(work.path()) {
+        return;
+    }
     let grammar = std::fs::read(build_grammar(work.path())).expect("grammar bytes");
     let cache = work.path().join("cache");
     use_cache(&cache);
@@ -110,6 +125,9 @@ fn should_not_reload_a_grammar_on_every_call() {
 fn should_follow_a_change_of_cache_directory() {
     let _env = ENV_GUARD.lock().unwrap_or_else(std::sync::PoisonError::into_inner);
     let work = tempfile::tempdir().expect("temporary directory");
+    if language_is_built_in(work.path()) {
+        return;
+    }
     let grammar = std::fs::read(build_grammar(work.path())).expect("grammar bytes");
     let first = work.path().join("first");
     use_cache(&first);
@@ -126,6 +144,9 @@ fn should_follow_a_change_of_cache_directory() {
 fn should_verify_the_digest_before_the_first_load_from_a_cache() {
     let _env = ENV_GUARD.lock().unwrap_or_else(std::sync::PoisonError::into_inner);
     let work = tempfile::tempdir().expect("temporary directory");
+    if language_is_built_in(work.path()) {
+        return;
+    }
     let grammar = std::fs::read(build_grammar(work.path())).expect("grammar bytes");
     let good = work.path().join("good");
     use_cache(&good);
@@ -150,6 +171,9 @@ fn should_verify_the_digest_before_the_first_load_from_a_cache() {
 fn should_load_once_when_threads_race_on_the_first_call() {
     let _env = ENV_GUARD.lock().unwrap_or_else(std::sync::PoisonError::into_inner);
     let work = tempfile::tempdir().expect("temporary directory");
+    if language_is_built_in(work.path()) {
+        return;
+    }
     let grammar = std::fs::read(build_grammar(work.path())).expect("grammar bytes");
     let cache = work.path().join("cache");
     use_cache(&cache);
