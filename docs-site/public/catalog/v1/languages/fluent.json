@@ -4,9 +4,9 @@
   "extensions": [
     "ftl"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-fluent@5a922c12b47986da7f38432a2a6a1c3901415c52",
+  "grammar": "github.com/grammar-grove/tree-sitter-fluent@de4a9732510783099dcf8bb0cfc0e9a5a36b3a28",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-fluent@5a922c12b47986da7f38432a2a6a1c3901415c52"
+    "github.com/grammar-grove/tree-sitter-fluent@de4a9732510783099dcf8bb0cfc0e9a5a36b3a28"
   ],
   "queries_hash": "blake3:97c1b3ac3e1354caee004874e3379a6da9a24cb378743f91fa9577dc8253bcf4",
   "query_kinds": [

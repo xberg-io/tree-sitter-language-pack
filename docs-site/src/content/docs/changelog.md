@@ -69,8 +69,7 @@ The pack has 423 languages, down from 426.
     no longer report `{@render name()}` calls, which the grammar keeps as one token. `vhdl` now bundles
     highlights, injections, indents and folds queries, and tags only report calls with named association.
   - `fluent`: a different grammar, with different node names. Names in tags no longer carry the leading `-` of
-    a term, and terms, term references and attributes have their own kinds. Known gap: a select variant whose
-    text starts with `{` gives ERROR nodes.
+    a term, and terms, term references and attributes have their own kinds.
   - `bash`: `coproc` commands parse as a `coproc_statement`.
   - `haskell_persistent`: 25 node types are gone, among them `type_infix`, `constraint`, `forall` and `kind`.
   - The hidden supertypes are gone from `hack`, `hjson`, `mojo` and `systemtap`, for example `_statement`.
@@ -109,6 +108,8 @@ The pack has 423 languages, down from 426.
   - `motoko`: the `byte` and `utf8code` nodes are gone; mixins, `??` and `await?` have new nodes.
   - `linkerscript`, `c`, `kconfig`, `nim`, `nqc`, `koka`, `reason`, `blade`, `typst`, `squirrel` and `systemrdl`:
     new node types for constructs that were errors or folded into other nodes.
+  - `tsql`: the `operator` node is gone; `ALTER INDEX`, `BACKUP` and permission statements have nodes.
+  - `nasm`, `verilog`, `crystal`, `make`, `less`, `hoon`, `norg` and `agda`: new node types.
   - `java`, `julia`, `go`, `python` and `templ`: `node-types.json` groups supertypes differently.
 - Fixes from the forks: `abnf` accepts LF line endings, not only CRLF; `beancount` accepts `date.min` and
   `date.max`; `graphql` parses string escapes; `koka` accepts `ctl op()` without parameters; `tlaplus` accepts

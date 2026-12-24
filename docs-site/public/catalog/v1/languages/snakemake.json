@@ -4,9 +4,9 @@
   "extensions": [
     "smk"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-snakemake@7a69c87a958908abae7e4aff407941439f7b1250",
+  "grammar": "github.com/grammar-grove/tree-sitter-snakemake@cd37cede8f830f1b718cbd44ebb486a897c7e7f4",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-snakemake@7a69c87a958908abae7e4aff407941439f7b1250"
+    "github.com/grammar-grove/tree-sitter-snakemake@cd37cede8f830f1b718cbd44ebb486a897c7e7f4"
   ],
   "queries_hash": "blake3:dbeecad0b59fc450164ce389dd24762d0ac1d4e8a8ef7c2e09dfd25abf1007c8",
   "query_kinds": [

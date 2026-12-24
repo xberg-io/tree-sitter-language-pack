@@ -4,9 +4,9 @@
   "extensions": [
     "mo"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-motoko@cd34b5571de1cf2ea3757fec7d36e689910f969d",
+  "grammar": "github.com/grammar-grove/tree-sitter-motoko@924434361d283cb40247f2eef0cd3420c3313ca2",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-motoko@cd34b5571de1cf2ea3757fec7d36e689910f969d"
+    "github.com/grammar-grove/tree-sitter-motoko@924434361d283cb40247f2eef0cd3420c3313ca2"
   ],
   "queries_hash": "blake3:2b19932926176f5c532beb4589b1cab735fedac2bd573aec63d854c1531ba25c",
   "query_kinds": [

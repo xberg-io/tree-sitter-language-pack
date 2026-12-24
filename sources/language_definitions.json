@@ -18,7 +18,7 @@
   "agda": {
     "extensions": ["agda"],
     "repo": "https://github.com/grammar-grove/tree-sitter-agda",
-    "rev": "17df28a8d6b76c5d2532a7f869927953923d0932"
+    "rev": "6e3082f89aa6fda13f10864c1d805d99b9402da1"
   },
   "al": {
     "extensions": ["al"],
@@ -80,7 +80,7 @@
     "aliases": ["shell"],
     "extensions": ["sh", "bash"],
     "repo": "https://github.com/grammar-grove/tree-sitter-bash",
-    "rev": "c84377e0c8d2c63a7ce244a347dc23018180e44f"
+    "rev": "948afe9e75f12a4fb6771b9aecfb1e8a5776aeee"
   },
   "basic": {
     "repo": "https://github.com/Ra77a3l3-jar/tree-sitter-basic",
@@ -140,7 +140,7 @@
     },
     "extensions": ["c", "h"],
     "repo": "https://github.com/grammar-grove/tree-sitter-c",
-    "rev": "665ae566a7ce33a39e450de9e05199ab3809abfa"
+    "rev": "4c83205f89a80ac16779267fdf19ab51a6b23d45"
   },
   "c3": {
     "extensions": ["c3", "c3i", "c3t"],
@@ -267,7 +267,7 @@
   "crystal": {
     "extensions": ["cr"],
     "repo": "https://github.com/grammar-grove/tree-sitter-crystal",
-    "rev": "e11a860b155d60d8d836681f916208c002b36ee7"
+    "rev": "7ec4ccf2a9575ba0ad9e726ff26d88feb2e76cbe"
   },
   "csharp": {
     "branch": "master",
@@ -350,7 +350,7 @@
   "djot": {
     "extensions": ["dj"],
     "repo": "https://github.com/grammar-grove/tree-sitter-djot",
-    "rev": "83d0fdc0c1bb31c9055a43e178f1c6b82001e24f"
+    "rev": "901be78e08dcb025a98741b11351f12ec012ae0a"
   },
   "dockerfile": {
     "extensions": ["dockerfile"],
@@ -751,7 +751,7 @@
     "extensions": ["hoon"],
     "license": "BSD-3-Clause AND MIT",
     "repo": "https://github.com/grammar-grove/tree-sitter-hoon",
-    "rev": "137fc867ac9dd4004d92ad4360213851ac868d42"
+    "rev": "655d7fc4b839045fe08d508bda396778205e9a14"
   },
   "hosts": {
     "repo": "https://github.com/ath3/tree-sitter-hosts",
@@ -893,7 +893,7 @@
   "kconfig": {
     "extensions": [],
     "repo": "https://github.com/grammar-grove/tree-sitter-kconfig",
-    "rev": "c8581ff215e9197853d6dc3611c018d69751e4da"
+    "rev": "e9d9f0450e4adb24d2126d5433a919cab09fa588"
   },
   "kdl": {
     "extensions": ["kdl"],
@@ -930,7 +930,7 @@
   "less": {
     "extensions": ["less"],
     "repo": "https://github.com/grammar-grove/tree-sitter-less",
-    "rev": "8bdf0d87dfdc03f2adfcbece69bf19f5d68d4b1e"
+    "rev": "a5276a8fec0e0dfec3d34be868a2f0a22c2c30a6"
   },
   "linkerscript": {
     "extensions": ["lds", "ld"],
@@ -993,7 +993,7 @@
     "aliases": ["makefile"],
     "extensions": ["mk", "makefile"],
     "repo": "https://github.com/grammar-grove/tree-sitter-make",
-    "rev": "a7c4d3aa66a727a2dc0f7848980320f781465e6b"
+    "rev": "c3d284f9c8aa13f7aa47f385c81304204a6e634a"
   },
   "markdoc": {
     "extensions": ["markdoc"],
@@ -1055,7 +1055,7 @@
     "extensions": ["nasm", "asm"],
     "license": "BSD-2-Clause AND MIT",
     "repo": "https://github.com/grammar-grove/tree-sitter-nasm",
-    "rev": "08f173d74ffcc78b598acd602a7ba83a9b4a7eeb",
+    "rev": "b20244b0d324b1bfc070035fb429d81348a2e9c7",
     "aliases": ["x86asm"],
     "ambiguous": {
       "asm": ["asm"]
@@ -1107,7 +1107,7 @@
   "norg": {
     "extensions": ["norg"],
     "repo": "https://github.com/grammar-grove/tree-sitter-norg",
-    "rev": "a7c23cd51641fc8cb40d82fadd179277ce60b020"
+    "rev": "cb0ecda58c3d4a84059a78e95aad4611e23e60b5"
   },
   "norg_meta": {
     "extensions": [],
@@ -1117,7 +1117,7 @@
   "nqc": {
     "extensions": ["nqc"],
     "repo": "https://github.com/grammar-grove/tree-sitter-nqc",
-    "rev": "bf869f80a582033a9851af2a295334e71f7d2e7e"
+    "rev": "5f734eff24f1c0cf1201f21ad9a91148f2b4a761"
   },
   "nushell": {
     "c_symbol": "nu",
@@ -1482,7 +1482,7 @@
   "scss": {
     "extensions": ["scss"],
     "repo": "https://github.com/grammar-grove/tree-sitter-scss",
-    "rev": "532876029c7c306222f67d7aab6673a24e0bc939"
+    "rev": "342b54afc8910767dfaf250fa4a08e09e47e66e0"
   },
   "sgf": {
     "extensions": ["sgf"],
@@ -1529,7 +1529,7 @@
   "snakemake": {
     "extensions": ["smk"],
     "repo": "https://github.com/grammar-grove/tree-sitter-snakemake",
-    "rev": "7a69c87a958908abae7e4aff407941439f7b1250"
+    "rev": "cd37cede8f830f1b718cbd44ebb486a897c7e7f4"
   },
   "solidity": {
     "branch": "master",
@@ -1780,7 +1780,7 @@
   "verilog": {
     "extensions": ["verilog", "sv", "svh"],
     "repo": "https://github.com/grammar-grove/tree-sitter-verilog",
-    "rev": "cbb7fb88c70d9f0d20b4403ecaa9adb2facf1288",
+    "rev": "e24c354e4c0109d28c4fd122e21f5ae2d014b2ad",
     "aliases": ["systemverilog"]
   },
   "vhdl": {
@@ -1986,7 +1986,7 @@
   "fluent": {
     "extensions": ["ftl"],
     "repo": "https://github.com/grammar-grove/tree-sitter-fluent",
-    "rev": "5a922c12b47986da7f38432a2a6a1c3901415c52"
+    "rev": "de4a9732510783099dcf8bb0cfc0e9a5a36b3a28"
   },
   "fusion": {
     "extensions": ["fusion"],
@@ -2090,7 +2090,7 @@
     "extensions": ["mo"],
     "license": "Apache-2.0 AND MIT",
     "repo": "https://github.com/grammar-grove/tree-sitter-motoko",
-    "rev": "cd34b5571de1cf2ea3757fec7d36e689910f969d"
+    "rev": "924434361d283cb40247f2eef0cd3420c3313ca2"
   },
   "penrose": {
     "extensions": ["style", "substance", "domain"],
@@ -2230,7 +2230,7 @@
     "extensions": [],
     "license": "BSD-2-Clause AND MIT",
     "repo": "https://github.com/grammar-grove/tree-sitter-tsql",
-    "rev": "aa5fca857f4922a8c3b2144b09407b75f6622ae4"
+    "rev": "6d35101ffe91bc7ec53ab75807cb50ec0a2ac889"
   },
   "unison": {
     "extensions": ["u"],

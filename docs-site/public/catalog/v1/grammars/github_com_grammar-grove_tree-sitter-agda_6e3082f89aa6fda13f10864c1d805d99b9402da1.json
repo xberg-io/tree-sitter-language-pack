@@ -1,8 +1,8 @@
 {
   "kind": "git",
   "repo": "https://github.com/grammar-grove/tree-sitter-agda",
-  "rev": "17df28a8d6b76c5d2532a7f869927953923d0932",
-  "source_hash": "blake3:0573013858744ffe54c61689ca165e97f07dcd79085b3a003f7bb928d22e0d11",
+  "rev": "6e3082f89aa6fda13f10864c1d805d99b9402da1",
+  "source_hash": "blake3:17c7879a7c5e854d075ad4864480eb1f47859f42ed45cd9c3bbe9f7b170c9a20",
   "license": "MIT",
   "abi": 15,
   "patches": [],

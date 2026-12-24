@@ -1,8 +1,8 @@
 {
   "kind": "git",
   "repo": "https://github.com/grammar-grove/tree-sitter-tsql",
-  "rev": "aa5fca857f4922a8c3b2144b09407b75f6622ae4",
-  "source_hash": "blake3:a31f419ac30085a1764774dc009fdb718894fca09d322df1ed080a35feb9f6e7",
+  "rev": "6d35101ffe91bc7ec53ab75807cb50ec0a2ac889",
+  "source_hash": "blake3:9ec3e52471320f9fa4579a7f333f25d834a8626a5937bee61a8ab0eb3cd1b9f7",
   "license": "BSD-2-Clause AND MIT",
   "abi": 15,
   "patches": [],

@@ -7,11 +7,11 @@
     "nasm",
     "asm"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-nasm@08f173d74ffcc78b598acd602a7ba83a9b4a7eeb",
+  "grammar": "github.com/grammar-grove/tree-sitter-nasm@b20244b0d324b1bfc070035fb429d81348a2e9c7",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-nasm@08f173d74ffcc78b598acd602a7ba83a9b4a7eeb"
+    "github.com/grammar-grove/tree-sitter-nasm@b20244b0d324b1bfc070035fb429d81348a2e9c7"
   ],
-  "queries_hash": "blake3:333a178ba9c276acc34fb50d377be40a5c09defd1958d33e390cc89186951e8a",
+  "queries_hash": "blake3:2e95b413962afcf92bc13b1600df1926f05e51776df82329c77974284f780f72",
   "query_kinds": [
     "highlights.scm",
     "injections.scm",

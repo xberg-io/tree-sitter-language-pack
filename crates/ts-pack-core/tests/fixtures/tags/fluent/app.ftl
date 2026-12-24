@@ -5,7 +5,7 @@ welcome = Welcome to { -brand-name }, { $user }!
 
 emails = { $count ->
     [one] One email
-   *[other] Many emails
+   *[other] { $count } emails
 }
 
 about = { welcome } About

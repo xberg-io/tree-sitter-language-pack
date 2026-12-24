@@ -1,4 +1,4 @@
-; The grammar's own query lacks constants, class methods and macro references.
+; The grammar's own query does not report covergroups or properties; this one does.
 (module_declaration
   [
     (module_ansi_header name: (_) @name)

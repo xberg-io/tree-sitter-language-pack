@@ -4,11 +4,11 @@
   "extensions": [
     "agda"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-agda@17df28a8d6b76c5d2532a7f869927953923d0932",
+  "grammar": "github.com/grammar-grove/tree-sitter-agda@6e3082f89aa6fda13f10864c1d805d99b9402da1",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-agda@17df28a8d6b76c5d2532a7f869927953923d0932"
+    "github.com/grammar-grove/tree-sitter-agda@6e3082f89aa6fda13f10864c1d805d99b9402da1"
   ],
-  "queries_hash": "blake3:1b57906c5245a6de284350fd1a0443d8f53993ea4439fa920eec64455261a400",
+  "queries_hash": "blake3:e9d6fb5a00d47c63975a3a122a0188b4429cb195ff6113ffcd49a787308ae3e9",
   "query_kinds": [
     "highlights.scm",
     "tags.scm"

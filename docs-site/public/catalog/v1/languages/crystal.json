@@ -4,11 +4,11 @@
   "extensions": [
     "cr"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-crystal@e11a860b155d60d8d836681f916208c002b36ee7",
+  "grammar": "github.com/grammar-grove/tree-sitter-crystal@7ec4ccf2a9575ba0ad9e726ff26d88feb2e76cbe",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-crystal@e11a860b155d60d8d836681f916208c002b36ee7"
+    "github.com/grammar-grove/tree-sitter-crystal@7ec4ccf2a9575ba0ad9e726ff26d88feb2e76cbe"
   ],
-  "queries_hash": "blake3:5a2cf60399a5b591e81bac020909e086c61d302248182d218cbd3986095536a0",
+  "queries_hash": "blake3:bb75545ca8487b4a13c50d00ee47e8e0f09073e27cff134aedc53a0c97a4feb3",
   "query_kinds": [
     "tags.scm"
   ],
@@ -19,6 +19,7 @@
     "enum",
     "field",
     "function",
+    "macro",
     "method",
     "module",
     "type"

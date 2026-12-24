@@ -1,8 +1,8 @@
 {
   "kind": "git",
   "repo": "https://github.com/grammar-grove/tree-sitter-crystal",
-  "rev": "e11a860b155d60d8d836681f916208c002b36ee7",
-  "source_hash": "blake3:c7103a2668e1f9cf8a031eb04df5d7c131c5c4ef5d066b9c6831858c3bef86ee",
+  "rev": "7ec4ccf2a9575ba0ad9e726ff26d88feb2e76cbe",
+  "source_hash": "blake3:b8bc80fcea00897d3e53ad5cd17ced18ecbb45a8911ea8e387b031faed84c3b6",
   "license": "MIT",
   "abi": 15,
   "patches": [],

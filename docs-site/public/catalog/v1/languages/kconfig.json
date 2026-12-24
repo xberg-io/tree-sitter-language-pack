@@ -2,9 +2,9 @@
   "name": "kconfig",
   "aliases": [],
   "extensions": [],
-  "grammar": "github.com/grammar-grove/tree-sitter-kconfig@c8581ff215e9197853d6dc3611c018d69751e4da",
+  "grammar": "github.com/grammar-grove/tree-sitter-kconfig@e9d9f0450e4adb24d2126d5433a919cab09fa588",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-kconfig@c8581ff215e9197853d6dc3611c018d69751e4da"
+    "github.com/grammar-grove/tree-sitter-kconfig@e9d9f0450e4adb24d2126d5433a919cab09fa588"
   ],
   "queries_hash": "blake3:27038a9f4790f0e55aa2dea47c25da31f58047b65f651d4a69a6595e93cdaf3e",
   "query_kinds": [

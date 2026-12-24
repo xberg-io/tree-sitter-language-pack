@@ -87,7 +87,7 @@ Of 423 languages: tags: **311**, not applicable: **112**, grammar blocked: **0**
 | Corn (`corn`) | Tags | constant |
 | Cpon (`cpon`) | Not applicable | Chainpack object notation: a JSON-like data serialization with no named definitions |
 | Cpp (`cpp`) | Tags | class, constant, constructor, enum, field, function, macro, method, module, type, variable |
-| Crystal (`crystal`) | Tags | class, constant, enum, field, function, method, module, type |
+| Crystal (`crystal`) | Tags | class, constant, enum, field, function, macro, method, module, type |
 | Csharp (`csharp`) | Tags | class, constant, constructor, enum, field, interface, method, module, type |
 | CSS (`css`) | Tags | constant, variable |
 | Cst (`cst`) | Not applicable | textual dump of a tree-sitter concrete syntax tree (node ranges and kinds); diagnostic output, not source |

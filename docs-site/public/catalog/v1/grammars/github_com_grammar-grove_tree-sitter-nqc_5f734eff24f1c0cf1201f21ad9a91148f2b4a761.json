@@ -1,8 +1,8 @@
 {
   "kind": "git",
   "repo": "https://github.com/grammar-grove/tree-sitter-nqc",
-  "rev": "bf869f80a582033a9851af2a295334e71f7d2e7e",
-  "source_hash": "blake3:53da58258b2129bd86ff1f63334d851498280f3802034a33f232ec5a9f4490cc",
+  "rev": "5f734eff24f1c0cf1201f21ad9a91148f2b4a761",
+  "source_hash": "blake3:a14c626868b6ea850a07a4c26598a67b08523b7b5f9e8005de6c1ade57e71c60",
   "license": "MIT",
   "abi": 15,
   "patches": [],
