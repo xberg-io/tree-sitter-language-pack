@@ -2,9 +2,9 @@
   "kind": "git",
   "repo": "https://github.com/uncenter/tree-sitter-tera",
   "rev": "72c5edefc3cb0a1be52a5722dc1daf5e1dab0629",
-  "source_hash": "blake3:80ce55ed0991644ff69b204bb7a6453f70a2179d7f3e24cd680dcd8ae0bf3304",
+  "source_hash": "blake3:a93ff47910c0b69ff8d2c015854eae6ecad7ece4cbbf06b66e6849bf903bbe7e",
   "license": "MIT",
-  "abi": 14,
+  "abi": 15,
   "patches": [],
   "languages": [
     "tera"

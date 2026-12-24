@@ -1,6 +1,6 @@
 //! # tree-sitter-language-pack
 //!
-//! Pre-compiled tree-sitter grammars for 426 programming languages with
+//! Pre-compiled tree-sitter grammars for 423 programming languages with
 //! a unified API for parsing, analysis, and intelligent code chunking.
 //!
 //! ## Quick Start
@@ -219,7 +219,7 @@ pub fn language_sources() -> Vec<GrammarSource> {
     GrammarSource::all()
 }
 
-/// Return all language names available in the remote manifest (426).
+/// Return all language names available in the remote manifest (423).
 ///
 /// Delegates to a default [`Pack`]; use [`Pack::manifest_languages`] to respect a
 /// custom cache directory.

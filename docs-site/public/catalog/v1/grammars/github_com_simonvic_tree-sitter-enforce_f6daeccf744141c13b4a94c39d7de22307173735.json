@@ -2,9 +2,9 @@
   "kind": "git",
   "repo": "https://github.com/simonvic/tree-sitter-enforce",
   "rev": "f6daeccf744141c13b4a94c39d7de22307173735",
-  "source_hash": "blake3:b452f7513d4a8d9ad5fbb672800b9e06a8a68e4164ec0592bfb72468135de820",
+  "source_hash": "blake3:960c7154a4f3e09a25f128817e5901ee3fe2102f117ac00b2f5d7ab20adb29c0",
   "license": "MIT",
-  "abi": 14,
+  "abi": 15,
   "patches": [],
   "languages": [
     "enforce"

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-less",
+  "rev": "8bdf0d87dfdc03f2adfcbece69bf19f5d68d4b1e",
+  "source_hash": "blake3:50143d0b3edaaa071249cfa49a261019819a822b940dc66af1463a6bc099a2e6",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "less"
+  ],
+  "status": "maintained"
+}

@@ -2,9 +2,9 @@
   "kind": "git",
   "repo": "https://github.com/acristoffers/tree-sitter-matlab",
   "rev": "04fc94a9e317dc012e209b9370ec753e69c89834",
-  "source_hash": "blake3:d5c21582c4e94f139ffbc5d33b20a45991504a88adba1bb8862956113d40b3c2",
+  "source_hash": "blake3:d4e8da9843824e6d8d3c01c4d225b4c79975f54e081c40556c6cd4538c66121d",
   "license": "MIT",
-  "abi": 14,
+  "abi": 15,
   "patches": [],
   "languages": [
     "matlab"

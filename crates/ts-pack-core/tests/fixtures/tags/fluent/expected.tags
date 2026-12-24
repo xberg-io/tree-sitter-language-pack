@@ -1,6 +1,7 @@
-definition.variable	-brand-name
+definition.constant	brand-name
 definition.variable	welcome
-reference.variable	-brand-name
+reference.class	brand-name
+definition.field	title
 definition.variable	emails
 definition.variable	about
 reference.variable	welcome

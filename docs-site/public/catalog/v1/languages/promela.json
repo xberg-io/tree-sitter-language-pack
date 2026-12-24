@@ -4,9 +4,9 @@
   "extensions": [
     "pml"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-promela@554b9dfa66f67c67b2d17608e1a0b0a23396c0e9",
+  "grammar": "github.com/grammar-grove/tree-sitter-promela@2729f46ac3d1e4c0640e7474d0c5aa308ade161f",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-promela@554b9dfa66f67c67b2d17608e1a0b0a23396c0e9"
+    "github.com/grammar-grove/tree-sitter-promela@2729f46ac3d1e4c0640e7474d0c5aa308ade161f"
   ],
   "queries_hash": "blake3:3a57272fdf6e69a94d4ebc3f2fc8924346ee8d4061075bba11db01909c39f488",
   "query_kinds": [

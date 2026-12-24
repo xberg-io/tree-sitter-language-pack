@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-djot",
+  "rev": "83d0fdc0c1bb31c9055a43e178f1c6b82001e24f",
+  "source_hash": "blake3:cb9a2cfe958dcc39bbf313773a2a1571a80b6292aeb0670af25c7f2819325175",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "djot"
+  ],
+  "status": "maintained"
+}

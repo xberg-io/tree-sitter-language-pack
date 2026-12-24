@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-koto",
+  "rev": "3309564b8eecd07af99c7c2ecf5cc5e53cb0777c",
+  "source_hash": "blake3:1567a0145e0cb679f2d392844d46ad849d11923d45efb8b1e7b6bc4a1d56ed88",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "koto"
+  ],
+  "status": "maintained"
+}

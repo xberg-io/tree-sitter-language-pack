@@ -2,9 +2,9 @@
   "kind": "git",
   "repo": "https://github.com/nickel-lang/tree-sitter-nickel",
   "rev": "993603d47173b0b6098f92a4d6a89505f719fec2",
-  "source_hash": "blake3:9957fdf19cb5fc4dc8e56641674fc62b830361dc2ed59dc96c0423d35c178cdf",
+  "source_hash": "blake3:8a069928a18c1ba47b6ef0310032e085741a43aa75b64c9e05345c1155b1f46e",
   "license": "MIT",
-  "abi": 14,
+  "abi": 15,
   "patches": [],
   "languages": [
     "nickel"

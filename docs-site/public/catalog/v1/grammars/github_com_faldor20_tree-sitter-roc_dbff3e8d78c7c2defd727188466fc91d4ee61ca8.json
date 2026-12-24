@@ -2,9 +2,9 @@
   "kind": "git",
   "repo": "https://github.com/faldor20/tree-sitter-roc",
   "rev": "dbff3e8d78c7c2defd727188466fc91d4ee61ca8",
-  "source_hash": "blake3:2fdad71b34312481c7b5ac403140d471ec2b1ae873232e25d061c2e0f1b3a18d",
+  "source_hash": "blake3:25674b2e76459515b9b544940ad1fb0916bc8322b47567eb80afc6e37def9510",
   "license": "MIT",
-  "abi": 14,
+  "abi": 15,
   "patches": [],
   "languages": [
     "roc"

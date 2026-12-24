@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-koka",
+  "rev": "199839d1fae52f7ea8d625ff6f36a73450813db0",
+  "source_hash": "blake3:f1006049e475a19a8addd12978cd8cdcbe14ba57ba450aa99acc13da0133369c",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "koka"
+  ],
+  "status": "maintained"
+}

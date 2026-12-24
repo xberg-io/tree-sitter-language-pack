@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-plantuml",
+  "rev": "e56706131604ce99f2f8ee73d20f23c5acbacc6a",
+  "source_hash": "blake3:bf19c7c071157a9ae0540281dc7f350d70584d021832b11fd323f6e8b9c43d89",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "plantuml"
+  ],
+  "status": "maintained"
+}

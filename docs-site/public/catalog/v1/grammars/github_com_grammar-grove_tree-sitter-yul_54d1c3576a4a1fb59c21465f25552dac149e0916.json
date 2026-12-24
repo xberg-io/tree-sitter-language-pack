@@ -2,9 +2,9 @@
   "kind": "git",
   "repo": "https://github.com/grammar-grove/tree-sitter-yul",
   "rev": "54d1c3576a4a1fb59c21465f25552dac149e0916",
-  "source_hash": "blake3:a7fbe7cb77689ca2340e28b3f7443d24862758c69cb5cb8cfc38e22bce8b260c",
+  "source_hash": "blake3:81558d20b718f4894b49336ebe028eba18a7b3a9ced68b9b65b95f6ffef65fab",
   "license": "ISC AND MIT",
-  "abi": 14,
+  "abi": 15,
   "patches": [],
   "languages": [
     "yul"

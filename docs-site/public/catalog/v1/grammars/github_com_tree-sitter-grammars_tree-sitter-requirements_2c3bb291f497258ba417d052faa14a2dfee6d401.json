@@ -2,9 +2,9 @@
   "kind": "git",
   "repo": "https://github.com/tree-sitter-grammars/tree-sitter-requirements",
   "rev": "2c3bb291f497258ba417d052faa14a2dfee6d401",
-  "source_hash": "blake3:e6e1ef4cddaa1504add228ecb4f28ffe1243e2b47f34e1efa9a27013fbb01f9b",
+  "source_hash": "blake3:683ebfd5b5a9cb6657f55fc1deb146d3606461967e3c40a023ed8121f50aa326",
   "license": "MIT",
-  "abi": 14,
+  "abi": 15,
   "patches": [],
   "languages": [
     "requirements"

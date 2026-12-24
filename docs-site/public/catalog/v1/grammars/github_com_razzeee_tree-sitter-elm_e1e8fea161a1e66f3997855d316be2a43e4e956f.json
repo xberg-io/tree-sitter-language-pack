@@ -2,9 +2,9 @@
   "kind": "git",
   "repo": "https://github.com/razzeee/tree-sitter-elm",
   "rev": "e1e8fea161a1e66f3997855d316be2a43e4e956f",
-  "source_hash": "blake3:d8e02732a8cb783bfda6dde5e33e01c2f39b18930cf0c2c9b3a494a0134841fa",
+  "source_hash": "blake3:74ec3f73a3160a2f5849331fbed61be7d42d98c2d0d4507a775bf2faf226f0c7",
   "license": "MIT",
-  "abi": 14,
+  "abi": 15,
   "patches": [],
   "languages": [
     "elm"

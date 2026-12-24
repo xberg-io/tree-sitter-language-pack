@@ -9,8 +9,7 @@ fn should_return_assigned_language_and_all_alternatives_for_ambiguous_extensions
         ("conf", "nginx", &["hocon"]),
         ("m", "objc", &["matlab"]),
         ("pl", "perl", &["prolog"]),
-        ("sv", "systemverilog", &["verilog"]),
-        ("svh", "systemverilog", &["verilog"]),
+        ("asm", "nasm", &["asm"]),
         ("v", "v", &["verilog"]),
     ];
 
@@ -21,6 +20,22 @@ fn should_return_assigned_language_and_all_alternatives_for_ambiguous_extensions
             "ambiguity for {extension}"
         );
         assert_eq!(detect_language_from_extension(extension), Some(assigned));
+    }
+}
+
+#[test]
+fn should_detect_merged_extensions_as_the_surviving_language() {
+    let cases = [
+        ("sv", "verilog"),
+        ("svh", "verilog"),
+        ("s", "asm"),
+        ("asm", "nasm"),
+        ("ld", "linkerscript"),
+        ("lds", "linkerscript"),
+    ];
+
+    for (extension, language) in cases {
+        assert_eq!(detect_language_from_extension(extension), Some(language), "{extension}");
     }
 }
 

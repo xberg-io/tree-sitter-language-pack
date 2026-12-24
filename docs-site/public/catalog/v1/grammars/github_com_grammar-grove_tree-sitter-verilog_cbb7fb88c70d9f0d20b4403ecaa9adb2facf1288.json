@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-verilog",
+  "rev": "cbb7fb88c70d9f0d20b4403ecaa9adb2facf1288",
+  "source_hash": "blake3:153a334f64905a7ef2cf3e94795440708ede082a4d0f56bccfdfa156fe46481a",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "verilog"
+  ],
+  "status": "maintained"
+}

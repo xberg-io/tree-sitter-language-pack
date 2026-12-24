@@ -2,9 +2,9 @@
   "kind": "git",
   "repo": "https://github.com/ValdezFOmar/tree-sitter-desktop",
   "rev": "808dcf17dff1f3525ebee141f457b1620747df9a",
-  "source_hash": "blake3:9870306b67a60b2ccd81615a159d8fcdb1fff3c7ab4e0fc13bde5072d306acab",
+  "source_hash": "blake3:b1dd7ff9a46dab4df8214e5db3bd35940057844d49ecc4ca0238a339e0c7aff9",
   "license": "MIT",
-  "abi": 14,
+  "abi": 15,
   "patches": [],
   "languages": [
     "desktop"

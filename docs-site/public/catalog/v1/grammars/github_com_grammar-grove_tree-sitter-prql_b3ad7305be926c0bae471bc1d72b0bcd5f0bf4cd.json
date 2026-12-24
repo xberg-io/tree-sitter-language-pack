@@ -2,9 +2,9 @@
   "kind": "git",
   "repo": "https://github.com/grammar-grove/tree-sitter-prql",
   "rev": "b3ad7305be926c0bae471bc1d72b0bcd5f0bf4cd",
-  "source_hash": "blake3:5e7894fdd7db7db911a567bef7b91cd1e7698a6819615ccd465285ae8875ffeb",
+  "source_hash": "blake3:0c0a539601358c7a09e7be2d38a4f83ea33b058a6fa55a7581e43ff47cdd55ef",
   "license": "MIT",
-  "abi": 14,
+  "abi": 15,
   "patches": [],
   "languages": [
     "prql"

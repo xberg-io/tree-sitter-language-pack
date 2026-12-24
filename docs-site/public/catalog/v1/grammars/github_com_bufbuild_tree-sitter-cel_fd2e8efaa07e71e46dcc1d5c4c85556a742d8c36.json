@@ -2,9 +2,9 @@
   "kind": "git",
   "repo": "https://github.com/bufbuild/tree-sitter-cel",
   "rev": "fd2e8efaa07e71e46dcc1d5c4c85556a742d8c36",
-  "source_hash": "blake3:79c0894d656685763e9baab9b70176f5f295cae60cf6a82a1f8accec058b7927",
+  "source_hash": "blake3:10d0fafeeb2fda3330afb844919a0ea531a1c8bd95e20b1db91a2e5944d08c3d",
   "license": "Apache-2.0",
-  "abi": 14,
+  "abi": 15,
   "patches": [],
   "languages": [
     "cel"

@@ -2,9 +2,9 @@
   "kind": "git",
   "repo": "https://github.com/euclidianAce/tree-sitter-teal",
   "rev": "ac6b42ffb23d5d52b582c02508dd3524ac0ba3df",
-  "source_hash": "blake3:fe0c80c08a6a416c306b01d3ecd39dc345729636e2b463d0cea4bc264c5c6db3",
+  "source_hash": "blake3:8df593db64cee0c272925d4de4f9034e46c36ba6e9f33cbe2e1b4147984297d3",
   "license": "MIT",
-  "abi": 14,
+  "abi": 15,
   "patches": [],
   "languages": [
     "teal"

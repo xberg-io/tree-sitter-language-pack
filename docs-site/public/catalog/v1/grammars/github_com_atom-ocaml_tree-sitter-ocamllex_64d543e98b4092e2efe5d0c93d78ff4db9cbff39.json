@@ -2,9 +2,9 @@
   "kind": "git",
   "repo": "https://github.com/atom-ocaml/tree-sitter-ocamllex",
   "rev": "64d543e98b4092e2efe5d0c93d78ff4db9cbff39",
-  "source_hash": "blake3:d87c2f16c231cae5fc38398ccc7c06e711506264b4a0f38c0333c5a507e9ab91",
+  "source_hash": "blake3:a187370c649ebe8193367092c174dd9997839fcda28d49674de121475ff58c4c",
   "license": "MIT",
-  "abi": 14,
+  "abi": 15,
   "patches": [],
   "languages": [
     "ocamllex"

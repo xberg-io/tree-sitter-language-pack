@@ -4,11 +4,11 @@
   "extensions": [
     "baml"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-baml@a3c6b6df16e55fb99e06c6bb365863808345ee1e",
+  "grammar": "github.com/grammar-grove/tree-sitter-baml@7402e3eab51c0350bdcc8cad1d93101ca129a856",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-baml@a3c6b6df16e55fb99e06c6bb365863808345ee1e"
+    "github.com/grammar-grove/tree-sitter-baml@7402e3eab51c0350bdcc8cad1d93101ca129a856"
   ],
-  "queries_hash": "blake3:e584fada7939cefa0b85a3a90860771e6c56ae39b56eb9f1d50111093762ff55",
+  "queries_hash": "blake3:85cfc511f31568344a56ea48b8e8e9c75a45dace53e17fedce4024056f59fc15",
   "query_kinds": [
     "highlights.scm",
     "injections.scm",

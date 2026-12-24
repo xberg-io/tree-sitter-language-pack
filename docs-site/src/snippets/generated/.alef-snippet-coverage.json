@@ -328,7 +328,6 @@
     "c/smoke/smoke_kusto.md",
     "c/smoke/smoke_lalrpop.md",
     "c/smoke/smoke_latex.md",
-    "c/smoke/smoke_ld.md",
     "c/smoke/smoke_ldif.md",
     "c/smoke/smoke_lean.md",
     "c/smoke/smoke_ledger.md",
@@ -488,7 +487,6 @@
     "c/smoke/smoke_sysml.md",
     "c/smoke/smoke_systemrdl.md",
     "c/smoke/smoke_systemtap.md",
-    "c/smoke/smoke_systemverilog.md",
     "c/smoke/smoke_t32.md",
     "c/smoke/smoke_tablegen.md",
     "c/smoke/smoke_tact.md",
@@ -541,7 +539,6 @@
     "c/smoke/smoke_wikitext.md",
     "c/smoke/smoke_wit.md",
     "c/smoke/smoke_wolfram.md",
-    "c/smoke/smoke_x86asm.md",
     "c/smoke/smoke_xcompose.md",
     "c/smoke/smoke_xit.md",
     "c/smoke/smoke_xml.md",
@@ -884,7 +881,6 @@
     "csharp/smoke/smoke_kusto.md",
     "csharp/smoke/smoke_lalrpop.md",
     "csharp/smoke/smoke_latex.md",
-    "csharp/smoke/smoke_ld.md",
     "csharp/smoke/smoke_ldif.md",
     "csharp/smoke/smoke_lean.md",
     "csharp/smoke/smoke_ledger.md",
@@ -1044,7 +1040,6 @@
     "csharp/smoke/smoke_sysml.md",
     "csharp/smoke/smoke_systemrdl.md",
     "csharp/smoke/smoke_systemtap.md",
-    "csharp/smoke/smoke_systemverilog.md",
     "csharp/smoke/smoke_t32.md",
     "csharp/smoke/smoke_tablegen.md",
     "csharp/smoke/smoke_tact.md",
@@ -1097,7 +1092,6 @@
     "csharp/smoke/smoke_wikitext.md",
     "csharp/smoke/smoke_wit.md",
     "csharp/smoke/smoke_wolfram.md",
-    "csharp/smoke/smoke_x86asm.md",
     "csharp/smoke/smoke_xcompose.md",
     "csharp/smoke/smoke_xit.md",
     "csharp/smoke/smoke_xml.md",
@@ -1440,7 +1434,6 @@
     "dart/smoke/smoke_kusto.md",
     "dart/smoke/smoke_lalrpop.md",
     "dart/smoke/smoke_latex.md",
-    "dart/smoke/smoke_ld.md",
     "dart/smoke/smoke_ldif.md",
     "dart/smoke/smoke_lean.md",
     "dart/smoke/smoke_ledger.md",
@@ -1600,7 +1593,6 @@
     "dart/smoke/smoke_sysml.md",
     "dart/smoke/smoke_systemrdl.md",
     "dart/smoke/smoke_systemtap.md",
-    "dart/smoke/smoke_systemverilog.md",
     "dart/smoke/smoke_t32.md",
     "dart/smoke/smoke_tablegen.md",
     "dart/smoke/smoke_tact.md",
@@ -1653,7 +1645,6 @@
     "dart/smoke/smoke_wikitext.md",
     "dart/smoke/smoke_wit.md",
     "dart/smoke/smoke_wolfram.md",
-    "dart/smoke/smoke_x86asm.md",
     "dart/smoke/smoke_xcompose.md",
     "dart/smoke/smoke_xit.md",
     "dart/smoke/smoke_xml.md",
@@ -1996,7 +1987,6 @@
     "elixir/smoke/smoke_kusto.md",
     "elixir/smoke/smoke_lalrpop.md",
     "elixir/smoke/smoke_latex.md",
-    "elixir/smoke/smoke_ld.md",
     "elixir/smoke/smoke_ldif.md",
     "elixir/smoke/smoke_lean.md",
     "elixir/smoke/smoke_ledger.md",
@@ -2156,7 +2146,6 @@
     "elixir/smoke/smoke_sysml.md",
     "elixir/smoke/smoke_systemrdl.md",
     "elixir/smoke/smoke_systemtap.md",
-    "elixir/smoke/smoke_systemverilog.md",
     "elixir/smoke/smoke_t32.md",
     "elixir/smoke/smoke_tablegen.md",
     "elixir/smoke/smoke_tact.md",
@@ -2209,7 +2198,6 @@
     "elixir/smoke/smoke_wikitext.md",
     "elixir/smoke/smoke_wit.md",
     "elixir/smoke/smoke_wolfram.md",
-    "elixir/smoke/smoke_x86asm.md",
     "elixir/smoke/smoke_xcompose.md",
     "elixir/smoke/smoke_xit.md",
     "elixir/smoke/smoke_xml.md",
@@ -2552,7 +2540,6 @@
     "go/smoke/smoke_kusto.md",
     "go/smoke/smoke_lalrpop.md",
     "go/smoke/smoke_latex.md",
-    "go/smoke/smoke_ld.md",
     "go/smoke/smoke_ldif.md",
     "go/smoke/smoke_lean.md",
     "go/smoke/smoke_ledger.md",
@@ -2712,7 +2699,6 @@
     "go/smoke/smoke_sysml.md",
     "go/smoke/smoke_systemrdl.md",
     "go/smoke/smoke_systemtap.md",
-    "go/smoke/smoke_systemverilog.md",
     "go/smoke/smoke_t32.md",
     "go/smoke/smoke_tablegen.md",
     "go/smoke/smoke_tact.md",
@@ -2765,7 +2751,6 @@
     "go/smoke/smoke_wikitext.md",
     "go/smoke/smoke_wit.md",
     "go/smoke/smoke_wolfram.md",
-    "go/smoke/smoke_x86asm.md",
     "go/smoke/smoke_xcompose.md",
     "go/smoke/smoke_xit.md",
     "go/smoke/smoke_xml.md",
@@ -3108,7 +3093,6 @@
     "java/smoke/smoke_kusto.md",
     "java/smoke/smoke_lalrpop.md",
     "java/smoke/smoke_latex.md",
-    "java/smoke/smoke_ld.md",
     "java/smoke/smoke_ldif.md",
     "java/smoke/smoke_lean.md",
     "java/smoke/smoke_ledger.md",
@@ -3268,7 +3252,6 @@
     "java/smoke/smoke_sysml.md",
     "java/smoke/smoke_systemrdl.md",
     "java/smoke/smoke_systemtap.md",
-    "java/smoke/smoke_systemverilog.md",
     "java/smoke/smoke_t32.md",
     "java/smoke/smoke_tablegen.md",
     "java/smoke/smoke_tact.md",
@@ -3321,7 +3304,6 @@
     "java/smoke/smoke_wikitext.md",
     "java/smoke/smoke_wit.md",
     "java/smoke/smoke_wolfram.md",
-    "java/smoke/smoke_x86asm.md",
     "java/smoke/smoke_xcompose.md",
     "java/smoke/smoke_xit.md",
     "java/smoke/smoke_xml.md",
@@ -3664,7 +3646,6 @@
     "kotlin-android/smoke/smoke_kusto.md",
     "kotlin-android/smoke/smoke_lalrpop.md",
     "kotlin-android/smoke/smoke_latex.md",
-    "kotlin-android/smoke/smoke_ld.md",
     "kotlin-android/smoke/smoke_ldif.md",
     "kotlin-android/smoke/smoke_lean.md",
     "kotlin-android/smoke/smoke_ledger.md",
@@ -3824,7 +3805,6 @@
     "kotlin-android/smoke/smoke_sysml.md",
     "kotlin-android/smoke/smoke_systemrdl.md",
     "kotlin-android/smoke/smoke_systemtap.md",
-    "kotlin-android/smoke/smoke_systemverilog.md",
     "kotlin-android/smoke/smoke_t32.md",
     "kotlin-android/smoke/smoke_tablegen.md",
     "kotlin-android/smoke/smoke_tact.md",
@@ -3877,7 +3857,6 @@
     "kotlin-android/smoke/smoke_wikitext.md",
     "kotlin-android/smoke/smoke_wit.md",
     "kotlin-android/smoke/smoke_wolfram.md",
-    "kotlin-android/smoke/smoke_x86asm.md",
     "kotlin-android/smoke/smoke_xcompose.md",
     "kotlin-android/smoke/smoke_xit.md",
     "kotlin-android/smoke/smoke_xml.md",
@@ -4220,7 +4199,6 @@
     "php/smoke/smoke_kusto.md",
     "php/smoke/smoke_lalrpop.md",
     "php/smoke/smoke_latex.md",
-    "php/smoke/smoke_ld.md",
     "php/smoke/smoke_ldif.md",
     "php/smoke/smoke_lean.md",
     "php/smoke/smoke_ledger.md",
@@ -4380,7 +4358,6 @@
     "php/smoke/smoke_sysml.md",
     "php/smoke/smoke_systemrdl.md",
     "php/smoke/smoke_systemtap.md",
-    "php/smoke/smoke_systemverilog.md",
     "php/smoke/smoke_t32.md",
     "php/smoke/smoke_tablegen.md",
     "php/smoke/smoke_tact.md",
@@ -4433,7 +4410,6 @@
     "php/smoke/smoke_wikitext.md",
     "php/smoke/smoke_wit.md",
     "php/smoke/smoke_wolfram.md",
-    "php/smoke/smoke_x86asm.md",
     "php/smoke/smoke_xcompose.md",
     "php/smoke/smoke_xit.md",
     "php/smoke/smoke_xml.md",
@@ -4776,7 +4752,6 @@
     "python/smoke/smoke_kusto.md",
     "python/smoke/smoke_lalrpop.md",
     "python/smoke/smoke_latex.md",
-    "python/smoke/smoke_ld.md",
     "python/smoke/smoke_ldif.md",
     "python/smoke/smoke_lean.md",
     "python/smoke/smoke_ledger.md",
@@ -4936,7 +4911,6 @@
     "python/smoke/smoke_sysml.md",
     "python/smoke/smoke_systemrdl.md",
     "python/smoke/smoke_systemtap.md",
-    "python/smoke/smoke_systemverilog.md",
     "python/smoke/smoke_t32.md",
     "python/smoke/smoke_tablegen.md",
     "python/smoke/smoke_tact.md",
@@ -4989,7 +4963,6 @@
     "python/smoke/smoke_wikitext.md",
     "python/smoke/smoke_wit.md",
     "python/smoke/smoke_wolfram.md",
-    "python/smoke/smoke_x86asm.md",
     "python/smoke/smoke_xcompose.md",
     "python/smoke/smoke_xit.md",
     "python/smoke/smoke_xml.md",
@@ -5332,7 +5305,6 @@
     "ruby/smoke/smoke_kusto.md",
     "ruby/smoke/smoke_lalrpop.md",
     "ruby/smoke/smoke_latex.md",
-    "ruby/smoke/smoke_ld.md",
     "ruby/smoke/smoke_ldif.md",
     "ruby/smoke/smoke_lean.md",
     "ruby/smoke/smoke_ledger.md",
@@ -5492,7 +5464,6 @@
     "ruby/smoke/smoke_sysml.md",
     "ruby/smoke/smoke_systemrdl.md",
     "ruby/smoke/smoke_systemtap.md",
-    "ruby/smoke/smoke_systemverilog.md",
     "ruby/smoke/smoke_t32.md",
     "ruby/smoke/smoke_tablegen.md",
     "ruby/smoke/smoke_tact.md",
@@ -5545,7 +5516,6 @@
     "ruby/smoke/smoke_wikitext.md",
     "ruby/smoke/smoke_wit.md",
     "ruby/smoke/smoke_wolfram.md",
-    "ruby/smoke/smoke_x86asm.md",
     "ruby/smoke/smoke_xcompose.md",
     "ruby/smoke/smoke_xit.md",
     "ruby/smoke/smoke_xml.md",
@@ -5888,7 +5858,6 @@
     "rust/smoke/smoke_kusto.md",
     "rust/smoke/smoke_lalrpop.md",
     "rust/smoke/smoke_latex.md",
-    "rust/smoke/smoke_ld.md",
     "rust/smoke/smoke_ldif.md",
     "rust/smoke/smoke_lean.md",
     "rust/smoke/smoke_ledger.md",
@@ -6048,7 +6017,6 @@
     "rust/smoke/smoke_sysml.md",
     "rust/smoke/smoke_systemrdl.md",
     "rust/smoke/smoke_systemtap.md",
-    "rust/smoke/smoke_systemverilog.md",
     "rust/smoke/smoke_t32.md",
     "rust/smoke/smoke_tablegen.md",
     "rust/smoke/smoke_tact.md",
@@ -6101,7 +6069,6 @@
     "rust/smoke/smoke_wikitext.md",
     "rust/smoke/smoke_wit.md",
     "rust/smoke/smoke_wolfram.md",
-    "rust/smoke/smoke_x86asm.md",
     "rust/smoke/smoke_xcompose.md",
     "rust/smoke/smoke_xit.md",
     "rust/smoke/smoke_xml.md",
@@ -6444,7 +6411,6 @@
     "swift/smoke/smoke_kusto.md",
     "swift/smoke/smoke_lalrpop.md",
     "swift/smoke/smoke_latex.md",
-    "swift/smoke/smoke_ld.md",
     "swift/smoke/smoke_ldif.md",
     "swift/smoke/smoke_lean.md",
     "swift/smoke/smoke_ledger.md",
@@ -6604,7 +6570,6 @@
     "swift/smoke/smoke_sysml.md",
     "swift/smoke/smoke_systemrdl.md",
     "swift/smoke/smoke_systemtap.md",
-    "swift/smoke/smoke_systemverilog.md",
     "swift/smoke/smoke_t32.md",
     "swift/smoke/smoke_tablegen.md",
     "swift/smoke/smoke_tact.md",
@@ -6657,7 +6622,6 @@
     "swift/smoke/smoke_wikitext.md",
     "swift/smoke/smoke_wit.md",
     "swift/smoke/smoke_wolfram.md",
-    "swift/smoke/smoke_x86asm.md",
     "swift/smoke/smoke_xcompose.md",
     "swift/smoke/smoke_xit.md",
     "swift/smoke/smoke_xml.md",
@@ -7000,7 +6964,6 @@
     "typescript/smoke/smoke_kusto.md",
     "typescript/smoke/smoke_lalrpop.md",
     "typescript/smoke/smoke_latex.md",
-    "typescript/smoke/smoke_ld.md",
     "typescript/smoke/smoke_ldif.md",
     "typescript/smoke/smoke_lean.md",
     "typescript/smoke/smoke_ledger.md",
@@ -7160,7 +7123,6 @@
     "typescript/smoke/smoke_sysml.md",
     "typescript/smoke/smoke_systemrdl.md",
     "typescript/smoke/smoke_systemtap.md",
-    "typescript/smoke/smoke_systemverilog.md",
     "typescript/smoke/smoke_t32.md",
     "typescript/smoke/smoke_tablegen.md",
     "typescript/smoke/smoke_tact.md",
@@ -7213,7 +7175,6 @@
     "typescript/smoke/smoke_wikitext.md",
     "typescript/smoke/smoke_wit.md",
     "typescript/smoke/smoke_wolfram.md",
-    "typescript/smoke/smoke_x86asm.md",
     "typescript/smoke/smoke_xcompose.md",
     "typescript/smoke/smoke_xit.md",
     "typescript/smoke/smoke_xml.md",
@@ -7556,7 +7517,6 @@
     "wasm/smoke/smoke_kusto.md",
     "wasm/smoke/smoke_lalrpop.md",
     "wasm/smoke/smoke_latex.md",
-    "wasm/smoke/smoke_ld.md",
     "wasm/smoke/smoke_ldif.md",
     "wasm/smoke/smoke_lean.md",
     "wasm/smoke/smoke_ledger.md",
@@ -7716,7 +7676,6 @@
     "wasm/smoke/smoke_sysml.md",
     "wasm/smoke/smoke_systemrdl.md",
     "wasm/smoke/smoke_systemtap.md",
-    "wasm/smoke/smoke_systemverilog.md",
     "wasm/smoke/smoke_t32.md",
     "wasm/smoke/smoke_tablegen.md",
     "wasm/smoke/smoke_tact.md",
@@ -7769,7 +7728,6 @@
     "wasm/smoke/smoke_wikitext.md",
     "wasm/smoke/smoke_wit.md",
     "wasm/smoke/smoke_wolfram.md",
-    "wasm/smoke/smoke_x86asm.md",
     "wasm/smoke/smoke_xcompose.md",
     "wasm/smoke/smoke_xit.md",
     "wasm/smoke/smoke_xml.md",
@@ -8112,7 +8070,6 @@
     "zig/smoke/smoke_kusto.md",
     "zig/smoke/smoke_lalrpop.md",
     "zig/smoke/smoke_latex.md",
-    "zig/smoke/smoke_ld.md",
     "zig/smoke/smoke_ldif.md",
     "zig/smoke/smoke_lean.md",
     "zig/smoke/smoke_ledger.md",
@@ -8272,7 +8229,6 @@
     "zig/smoke/smoke_sysml.md",
     "zig/smoke/smoke_systemrdl.md",
     "zig/smoke/smoke_systemtap.md",
-    "zig/smoke/smoke_systemverilog.md",
     "zig/smoke/smoke_t32.md",
     "zig/smoke/smoke_tablegen.md",
     "zig/smoke/smoke_tact.md",
@@ -8325,7 +8281,6 @@
     "zig/smoke/smoke_wikitext.md",
     "zig/smoke/smoke_wit.md",
     "zig/smoke/smoke_wolfram.md",
-    "zig/smoke/smoke_x86asm.md",
     "zig/smoke/smoke_xcompose.md",
     "zig/smoke/smoke_xit.md",
     "zig/smoke/smoke_xml.md",
@@ -12269,18 +12224,6 @@
     },
     {
       "key": {
-        "fixture_id": "smoke_ld",
-        "language": "ffi"
-      },
-      "path": "c/smoke/smoke_ld.md",
-      "language": "c",
-      "target": "ffi",
-      "session": "ffi",
-      "requires": [],
-      "side_effect": "safe"
-    },
-    {
-      "key": {
         "fixture_id": "smoke_ldif",
         "language": "ffi"
       },
@@ -14189,18 +14132,6 @@
     },
     {
       "key": {
-        "fixture_id": "smoke_systemverilog",
-        "language": "ffi"
-      },
-      "path": "c/smoke/smoke_systemverilog.md",
-      "language": "c",
-      "target": "ffi",
-      "session": "ffi",
-      "requires": [],
-      "side_effect": "safe"
-    },
-    {
-      "key": {
         "fixture_id": "smoke_t32",
         "language": "ffi"
       },
@@ -14817,18 +14748,6 @@
         "language": "ffi"
       },
       "path": "c/smoke/smoke_wolfram.md",
-      "language": "c",
-      "target": "ffi",
-      "session": "ffi",
-      "requires": [],
-      "side_effect": "safe"
-    },
-    {
-      "key": {
-        "fixture_id": "smoke_x86asm",
-        "language": "ffi"
-      },
-      "path": "c/smoke/smoke_x86asm.md",
       "language": "c",
       "target": "ffi",
       "session": "ffi",
@@ -18941,18 +18860,6 @@
     },
     {
       "key": {
-        "fixture_id": "smoke_ld",
-        "language": "csharp"
-      },
-      "path": "csharp/smoke/smoke_ld.md",
-      "language": "csharp",
-      "target": "csharp",
-      "session": "csharp",
-      "requires": [],
-      "side_effect": "safe"
-    },
-    {
-      "key": {
         "fixture_id": "smoke_ldif",
         "language": "csharp"
       },
@@ -20861,18 +20768,6 @@
     },
     {
       "key": {
-        "fixture_id": "smoke_systemverilog",
-        "language": "csharp"
-      },
-      "path": "csharp/smoke/smoke_systemverilog.md",
-      "language": "csharp",
-      "target": "csharp",
-      "session": "csharp",
-      "requires": [],
-      "side_effect": "safe"
-    },
-    {
-      "key": {
         "fixture_id": "smoke_t32",
         "language": "csharp"
       },
@@ -21489,18 +21384,6 @@
         "language": "csharp"
       },
       "path": "csharp/smoke/smoke_wolfram.md",
-      "language": "csharp",
-      "target": "csharp",
-      "session": "csharp",
-      "requires": [],
-      "side_effect": "safe"
-    },
-    {
-      "key": {
-        "fixture_id": "smoke_x86asm",
-        "language": "csharp"
-      },
-      "path": "csharp/smoke/smoke_x86asm.md",
       "language": "csharp",
       "target": "csharp",
       "session": "csharp",
@@ -25613,18 +25496,6 @@
     },
     {
       "key": {
-        "fixture_id": "smoke_ld",
-        "language": "dart"
-      },
-      "path": "dart/smoke/smoke_ld.md",
-      "language": "dart",
-      "target": "dart",
-      "session": "dart",
-      "requires": [],
-      "side_effect": "safe"
-    },
-    {
-      "key": {
         "fixture_id": "smoke_ldif",
         "language": "dart"
       },
@@ -27533,18 +27404,6 @@
     },
     {
       "key": {
-        "fixture_id": "smoke_systemverilog",
-        "language": "dart"
-      },
-      "path": "dart/smoke/smoke_systemverilog.md",
-      "language": "dart",
-      "target": "dart",
-      "session": "dart",
-      "requires": [],
-      "side_effect": "safe"
-    },
-    {
-      "key": {
         "fixture_id": "smoke_t32",
         "language": "dart"
       },
@@ -28161,18 +28020,6 @@
         "language": "dart"
       },
       "path": "dart/smoke/smoke_wolfram.md",
-      "language": "dart",
-      "target": "dart",
-      "session": "dart",
-      "requires": [],
-      "side_effect": "safe"
-    },
-    {
-      "key": {
-        "fixture_id": "smoke_x86asm",
-        "language": "dart"
-      },
-      "path": "dart/smoke/smoke_x86asm.md",
       "language": "dart",
       "target": "dart",
       "session": "dart",
@@ -32285,18 +32132,6 @@
     },
     {
       "key": {
-        "fixture_id": "smoke_ld",
-        "language": "elixir"
-      },
-      "path": "elixir/smoke/smoke_ld.md",
-      "language": "elixir",
-      "target": "elixir",
-      "session": "elixir",
-      "requires": [],
-      "side_effect": "safe"
-    },
-    {
-      "key": {
         "fixture_id": "smoke_ldif",
         "language": "elixir"
       },
@@ -34205,18 +34040,6 @@
     },
     {
       "key": {
-        "fixture_id": "smoke_systemverilog",
-        "language": "elixir"
-      },
-      "path": "elixir/smoke/smoke_systemverilog.md",
-      "language": "elixir",
-      "target": "elixir",
-      "session": "elixir",
-      "requires": [],
-      "side_effect": "safe"
-    },
-    {
-      "key": {
         "fixture_id": "smoke_t32",
         "language": "elixir"
       },
@@ -34833,18 +34656,6 @@
         "language": "elixir"
       },
       "path": "elixir/smoke/smoke_wolfram.md",
-      "language": "elixir",
-      "target": "elixir",
-      "session": "elixir",
-      "requires": [],
-      "side_effect": "safe"
-    },
-    {
-      "key": {
-        "fixture_id": "smoke_x86asm",
-        "language": "elixir"
-      },
-      "path": "elixir/smoke/smoke_x86asm.md",
       "language": "elixir",
       "target": "elixir",
       "session": "elixir",
@@ -38957,18 +38768,6 @@
     },
     {
       "key": {
-        "fixture_id": "smoke_ld",
-        "language": "go"
-      },
-      "path": "go/smoke/smoke_ld.md",
-      "language": "go",
-      "target": "go",
-      "session": "go",
-      "requires": [],
-      "side_effect": "safe"
-    },
-    {
-      "key": {
         "fixture_id": "smoke_ldif",
         "language": "go"
       },
@@ -40877,18 +40676,6 @@
     },
     {
       "key": {
-        "fixture_id": "smoke_systemverilog",
-        "language": "go"
-      },
-      "path": "go/smoke/smoke_systemverilog.md",
-      "language": "go",
-      "target": "go",
-      "session": "go",
-      "requires": [],
-      "side_effect": "safe"
-    },
-    {
-      "key": {
         "fixture_id": "smoke_t32",
         "language": "go"
       },
@@ -41505,18 +41292,6 @@
         "language": "go"
       },
       "path": "go/smoke/smoke_wolfram.md",
-      "language": "go",
-      "target": "go",
-      "session": "go",
-      "requires": [],
-      "side_effect": "safe"
-    },
-    {
-      "key": {
-        "fixture_id": "smoke_x86asm",
-        "language": "go"
-      },
-      "path": "go/smoke/smoke_x86asm.md",
       "language": "go",
       "target": "go",
       "session": "go",
@@ -45629,18 +45404,6 @@
     },
     {
       "key": {
-        "fixture_id": "smoke_ld",
-        "language": "java"
-      },
-      "path": "java/smoke/smoke_ld.md",
-      "language": "java",
-      "target": "java",
-      "session": "java",
-      "requires": [],
-      "side_effect": "safe"
-    },
-    {
-      "key": {
         "fixture_id": "smoke_ldif",
         "language": "java"
       },
@@ -47549,18 +47312,6 @@
     },
     {
       "key": {
-        "fixture_id": "smoke_systemverilog",
-        "language": "java"
-      },
-      "path": "java/smoke/smoke_systemverilog.md",
-      "language": "java",
-      "target": "java",
-      "session": "java",
-      "requires": [],
-      "side_effect": "safe"
-    },
-    {
-      "key": {
         "fixture_id": "smoke_t32",
         "language": "java"
       },
@@ -48177,18 +47928,6 @@
         "language": "java"
       },
       "path": "java/smoke/smoke_wolfram.md",
-      "language": "java",
-      "target": "java",
-      "session": "java",
-      "requires": [],
-      "side_effect": "safe"
-    },
-    {
-      "key": {
-        "fixture_id": "smoke_x86asm",
-        "language": "java"
-      },
-      "path": "java/smoke/smoke_x86asm.md",
       "language": "java",
       "target": "java",
       "session": "java",
@@ -52301,18 +52040,6 @@
     },
     {
       "key": {
-        "fixture_id": "smoke_ld",
-        "language": "kotlin_android"
-      },
-      "path": "kotlin-android/smoke/smoke_ld.md",
-      "language": "kotlin",
-      "target": "kotlin_android",
-      "session": "kotlin_android",
-      "requires": [],
-      "side_effect": "safe"
-    },
-    {
-      "key": {
         "fixture_id": "smoke_ldif",
         "language": "kotlin_android"
       },
@@ -54221,18 +53948,6 @@
     },
     {
       "key": {
-        "fixture_id": "smoke_systemverilog",
-        "language": "kotlin_android"
-      },
-      "path": "kotlin-android/smoke/smoke_systemverilog.md",
-      "language": "kotlin",
-      "target": "kotlin_android",
-      "session": "kotlin_android",
-      "requires": [],
-      "side_effect": "safe"
-    },
-    {
-      "key": {
         "fixture_id": "smoke_t32",
         "language": "kotlin_android"
       },
@@ -54849,18 +54564,6 @@
         "language": "kotlin_android"
       },
       "path": "kotlin-android/smoke/smoke_wolfram.md",
-      "language": "kotlin",
-      "target": "kotlin_android",
-      "session": "kotlin_android",
-      "requires": [],
-      "side_effect": "safe"
-    },
-    {
-      "key": {
-        "fixture_id": "smoke_x86asm",
-        "language": "kotlin_android"
-      },
-      "path": "kotlin-android/smoke/smoke_x86asm.md",
       "language": "kotlin",
       "target": "kotlin_android",
       "session": "kotlin_android",
@@ -58973,18 +58676,6 @@
     },
     {
       "key": {
-        "fixture_id": "smoke_ld",
-        "language": "php"
-      },
-      "path": "php/smoke/smoke_ld.md",
-      "language": "php",
-      "target": "php",
-      "session": "php",
-      "requires": [],
-      "side_effect": "safe"
-    },
-    {
-      "key": {
         "fixture_id": "smoke_ldif",
         "language": "php"
       },
@@ -60893,18 +60584,6 @@
     },
     {
       "key": {
-        "fixture_id": "smoke_systemverilog",
-        "language": "php"
-      },
-      "path": "php/smoke/smoke_systemverilog.md",
-      "language": "php",
-      "target": "php",
-      "session": "php",
-      "requires": [],
-      "side_effect": "safe"
-    },
-    {
-      "key": {
         "fixture_id": "smoke_t32",
         "language": "php"
       },
@@ -61521,18 +61200,6 @@
         "language": "php"
       },
       "path": "php/smoke/smoke_wolfram.md",
-      "language": "php",
-      "target": "php",
-      "session": "php",
-      "requires": [],
-      "side_effect": "safe"
-    },
-    {
-      "key": {
-        "fixture_id": "smoke_x86asm",
-        "language": "php"
-      },
-      "path": "php/smoke/smoke_x86asm.md",
       "language": "php",
       "target": "php",
       "session": "php",
@@ -65645,18 +65312,6 @@
     },
     {
       "key": {
-        "fixture_id": "smoke_ld",
-        "language": "python"
-      },
-      "path": "python/smoke/smoke_ld.md",
-      "language": "python",
-      "target": "python",
-      "session": "python",
-      "requires": [],
-      "side_effect": "safe"
-    },
-    {
-      "key": {
         "fixture_id": "smoke_ldif",
         "language": "python"
       },
@@ -67565,18 +67220,6 @@
     },
     {
       "key": {
-        "fixture_id": "smoke_systemverilog",
-        "language": "python"
-      },
-      "path": "python/smoke/smoke_systemverilog.md",
-      "language": "python",
-      "target": "python",
-      "session": "python",
-      "requires": [],
-      "side_effect": "safe"
-    },
-    {
-      "key": {
         "fixture_id": "smoke_t32",
         "language": "python"
       },
@@ -68193,18 +67836,6 @@
         "language": "python"
       },
       "path": "python/smoke/smoke_wolfram.md",
-      "language": "python",
-      "target": "python",
-      "session": "python",
-      "requires": [],
-      "side_effect": "safe"
-    },
-    {
-      "key": {
-        "fixture_id": "smoke_x86asm",
-        "language": "python"
-      },
-      "path": "python/smoke/smoke_x86asm.md",
       "language": "python",
       "target": "python",
       "session": "python",
@@ -72317,18 +71948,6 @@
     },
     {
       "key": {
-        "fixture_id": "smoke_ld",
-        "language": "ruby"
-      },
-      "path": "ruby/smoke/smoke_ld.md",
-      "language": "ruby",
-      "target": "ruby",
-      "session": "ruby",
-      "requires": [],
-      "side_effect": "safe"
-    },
-    {
-      "key": {
         "fixture_id": "smoke_ldif",
         "language": "ruby"
       },
@@ -74237,18 +73856,6 @@
     },
     {
       "key": {
-        "fixture_id": "smoke_systemverilog",
-        "language": "ruby"
-      },
-      "path": "ruby/smoke/smoke_systemverilog.md",
-      "language": "ruby",
-      "target": "ruby",
-      "session": "ruby",
-      "requires": [],
-      "side_effect": "safe"
-    },
-    {
-      "key": {
         "fixture_id": "smoke_t32",
         "language": "ruby"
       },
@@ -74865,18 +74472,6 @@
         "language": "ruby"
       },
       "path": "ruby/smoke/smoke_wolfram.md",
-      "language": "ruby",
-      "target": "ruby",
-      "session": "ruby",
-      "requires": [],
-      "side_effect": "safe"
-    },
-    {
-      "key": {
-        "fixture_id": "smoke_x86asm",
-        "language": "ruby"
-      },
-      "path": "ruby/smoke/smoke_x86asm.md",
       "language": "ruby",
       "target": "ruby",
       "session": "ruby",
@@ -79563,20 +79158,6 @@
     },
     {
       "key": {
-        "fixture_id": "smoke_ld",
-        "language": "rust"
-      },
-      "path": "rust/smoke/smoke_ld.md",
-      "language": "rust",
-      "target": "rust",
-      "session": "rust",
-      "requires": [
-        "crate:serde_json"
-      ],
-      "side_effect": "safe"
-    },
-    {
-      "key": {
         "fixture_id": "smoke_ldif",
         "language": "rust"
       },
@@ -81803,20 +81384,6 @@
     },
     {
       "key": {
-        "fixture_id": "smoke_systemverilog",
-        "language": "rust"
-      },
-      "path": "rust/smoke/smoke_systemverilog.md",
-      "language": "rust",
-      "target": "rust",
-      "session": "rust",
-      "requires": [
-        "crate:serde_json"
-      ],
-      "side_effect": "safe"
-    },
-    {
-      "key": {
         "fixture_id": "smoke_t32",
         "language": "rust"
       },
@@ -82535,20 +82102,6 @@
         "language": "rust"
       },
       "path": "rust/smoke/smoke_wolfram.md",
-      "language": "rust",
-      "target": "rust",
-      "session": "rust",
-      "requires": [
-        "crate:serde_json"
-      ],
-      "side_effect": "safe"
-    },
-    {
-      "key": {
-        "fixture_id": "smoke_x86asm",
-        "language": "rust"
-      },
-      "path": "rust/smoke/smoke_x86asm.md",
       "language": "rust",
       "target": "rust",
       "session": "rust",
@@ -86693,18 +86246,6 @@
     },
     {
       "key": {
-        "fixture_id": "smoke_ld",
-        "language": "swift"
-      },
-      "path": "swift/smoke/smoke_ld.md",
-      "language": "swift",
-      "target": "swift",
-      "session": "swift",
-      "requires": [],
-      "side_effect": "safe"
-    },
-    {
-      "key": {
         "fixture_id": "smoke_ldif",
         "language": "swift"
       },
@@ -88613,18 +88154,6 @@
     },
     {
       "key": {
-        "fixture_id": "smoke_systemverilog",
-        "language": "swift"
-      },
-      "path": "swift/smoke/smoke_systemverilog.md",
-      "language": "swift",
-      "target": "swift",
-      "session": "swift",
-      "requires": [],
-      "side_effect": "safe"
-    },
-    {
-      "key": {
         "fixture_id": "smoke_t32",
         "language": "swift"
       },
@@ -89241,18 +88770,6 @@
         "language": "swift"
       },
       "path": "swift/smoke/smoke_wolfram.md",
-      "language": "swift",
-      "target": "swift",
-      "session": "swift",
-      "requires": [],
-      "side_effect": "safe"
-    },
-    {
-      "key": {
-        "fixture_id": "smoke_x86asm",
-        "language": "swift"
-      },
-      "path": "swift/smoke/smoke_x86asm.md",
       "language": "swift",
       "target": "swift",
       "session": "swift",
@@ -93365,18 +92882,6 @@
     },
     {
       "key": {
-        "fixture_id": "smoke_ld",
-        "language": "node"
-      },
-      "path": "typescript/smoke/smoke_ld.md",
-      "language": "typescript",
-      "target": "node",
-      "session": "node",
-      "requires": [],
-      "side_effect": "safe"
-    },
-    {
-      "key": {
         "fixture_id": "smoke_ldif",
         "language": "node"
       },
@@ -95285,18 +94790,6 @@
     },
     {
       "key": {
-        "fixture_id": "smoke_systemverilog",
-        "language": "node"
-      },
-      "path": "typescript/smoke/smoke_systemverilog.md",
-      "language": "typescript",
-      "target": "node",
-      "session": "node",
-      "requires": [],
-      "side_effect": "safe"
-    },
-    {
-      "key": {
         "fixture_id": "smoke_t32",
         "language": "node"
       },
@@ -95913,18 +95406,6 @@
         "language": "node"
       },
       "path": "typescript/smoke/smoke_wolfram.md",
-      "language": "typescript",
-      "target": "node",
-      "session": "node",
-      "requires": [],
-      "side_effect": "safe"
-    },
-    {
-      "key": {
-        "fixture_id": "smoke_x86asm",
-        "language": "node"
-      },
-      "path": "typescript/smoke/smoke_x86asm.md",
       "language": "typescript",
       "target": "node",
       "session": "node",
@@ -100037,18 +99518,6 @@
     },
     {
       "key": {
-        "fixture_id": "smoke_ld",
-        "language": "wasm"
-      },
-      "path": "wasm/smoke/smoke_ld.md",
-      "language": "typescript",
-      "target": "wasm",
-      "session": "wasm",
-      "requires": [],
-      "side_effect": "safe"
-    },
-    {
-      "key": {
         "fixture_id": "smoke_ldif",
         "language": "wasm"
       },
@@ -101957,18 +101426,6 @@
     },
     {
       "key": {
-        "fixture_id": "smoke_systemverilog",
-        "language": "wasm"
-      },
-      "path": "wasm/smoke/smoke_systemverilog.md",
-      "language": "typescript",
-      "target": "wasm",
-      "session": "wasm",
-      "requires": [],
-      "side_effect": "safe"
-    },
-    {
-      "key": {
         "fixture_id": "smoke_t32",
         "language": "wasm"
       },
@@ -102585,18 +102042,6 @@
         "language": "wasm"
       },
       "path": "wasm/smoke/smoke_wolfram.md",
-      "language": "typescript",
-      "target": "wasm",
-      "session": "wasm",
-      "requires": [],
-      "side_effect": "safe"
-    },
-    {
-      "key": {
-        "fixture_id": "smoke_x86asm",
-        "language": "wasm"
-      },
-      "path": "wasm/smoke/smoke_x86asm.md",
       "language": "typescript",
       "target": "wasm",
       "session": "wasm",
@@ -106709,18 +106154,6 @@
     },
     {
       "key": {
-        "fixture_id": "smoke_ld",
-        "language": "zig"
-      },
-      "path": "zig/smoke/smoke_ld.md",
-      "language": "zig",
-      "target": "zig",
-      "session": "zig",
-      "requires": [],
-      "side_effect": "safe"
-    },
-    {
-      "key": {
         "fixture_id": "smoke_ldif",
         "language": "zig"
       },
@@ -108629,18 +108062,6 @@
     },
     {
       "key": {
-        "fixture_id": "smoke_systemverilog",
-        "language": "zig"
-      },
-      "path": "zig/smoke/smoke_systemverilog.md",
-      "language": "zig",
-      "target": "zig",
-      "session": "zig",
-      "requires": [],
-      "side_effect": "safe"
-    },
-    {
-      "key": {
         "fixture_id": "smoke_t32",
         "language": "zig"
       },
@@ -109257,18 +108678,6 @@
         "language": "zig"
       },
       "path": "zig/smoke/smoke_wolfram.md",
-      "language": "zig",
-      "target": "zig",
-      "session": "zig",
-      "requires": [],
-      "side_effect": "safe"
-    },
-    {
-      "key": {
-        "fixture_id": "smoke_x86asm",
-        "language": "zig"
-      },
-      "path": "zig/smoke/smoke_x86asm.md",
       "language": "zig",
       "target": "zig",
       "session": "zig",
@@ -128778,66 +128187,6 @@
       "language": "zig"
     },
     {
-      "fixture_id": "smoke_ld",
-      "language": "csharp"
-    },
-    {
-      "fixture_id": "smoke_ld",
-      "language": "dart"
-    },
-    {
-      "fixture_id": "smoke_ld",
-      "language": "elixir"
-    },
-    {
-      "fixture_id": "smoke_ld",
-      "language": "ffi"
-    },
-    {
-      "fixture_id": "smoke_ld",
-      "language": "go"
-    },
-    {
-      "fixture_id": "smoke_ld",
-      "language": "java"
-    },
-    {
-      "fixture_id": "smoke_ld",
-      "language": "kotlin_android"
-    },
-    {
-      "fixture_id": "smoke_ld",
-      "language": "node"
-    },
-    {
-      "fixture_id": "smoke_ld",
-      "language": "php"
-    },
-    {
-      "fixture_id": "smoke_ld",
-      "language": "python"
-    },
-    {
-      "fixture_id": "smoke_ld",
-      "language": "ruby"
-    },
-    {
-      "fixture_id": "smoke_ld",
-      "language": "rust"
-    },
-    {
-      "fixture_id": "smoke_ld",
-      "language": "swift"
-    },
-    {
-      "fixture_id": "smoke_ld",
-      "language": "wasm"
-    },
-    {
-      "fixture_id": "smoke_ld",
-      "language": "zig"
-    },
-    {
       "fixture_id": "smoke_ldif",
       "language": "csharp"
     },
@@ -138378,66 +137727,6 @@
       "language": "zig"
     },
     {
-      "fixture_id": "smoke_systemverilog",
-      "language": "csharp"
-    },
-    {
-      "fixture_id": "smoke_systemverilog",
-      "language": "dart"
-    },
-    {
-      "fixture_id": "smoke_systemverilog",
-      "language": "elixir"
-    },
-    {
-      "fixture_id": "smoke_systemverilog",
-      "language": "ffi"
-    },
-    {
-      "fixture_id": "smoke_systemverilog",
-      "language": "go"
-    },
-    {
-      "fixture_id": "smoke_systemverilog",
-      "language": "java"
-    },
-    {
-      "fixture_id": "smoke_systemverilog",
-      "language": "kotlin_android"
-    },
-    {
-      "fixture_id": "smoke_systemverilog",
-      "language": "node"
-    },
-    {
-      "fixture_id": "smoke_systemverilog",
-      "language": "php"
-    },
-    {
-      "fixture_id": "smoke_systemverilog",
-      "language": "python"
-    },
-    {
-      "fixture_id": "smoke_systemverilog",
-      "language": "ruby"
-    },
-    {
-      "fixture_id": "smoke_systemverilog",
-      "language": "rust"
-    },
-    {
-      "fixture_id": "smoke_systemverilog",
-      "language": "swift"
-    },
-    {
-      "fixture_id": "smoke_systemverilog",
-      "language": "wasm"
-    },
-    {
-      "fixture_id": "smoke_systemverilog",
-      "language": "zig"
-    },
-    {
       "fixture_id": "smoke_t32",
       "language": "csharp"
     },
@@ -141555,66 +140844,6 @@
     },
     {
       "fixture_id": "smoke_wolfram",
-      "language": "zig"
-    },
-    {
-      "fixture_id": "smoke_x86asm",
-      "language": "csharp"
-    },
-    {
-      "fixture_id": "smoke_x86asm",
-      "language": "dart"
-    },
-    {
-      "fixture_id": "smoke_x86asm",
-      "language": "elixir"
-    },
-    {
-      "fixture_id": "smoke_x86asm",
-      "language": "ffi"
-    },
-    {
-      "fixture_id": "smoke_x86asm",
-      "language": "go"
-    },
-    {
-      "fixture_id": "smoke_x86asm",
-      "language": "java"
-    },
-    {
-      "fixture_id": "smoke_x86asm",
-      "language": "kotlin_android"
-    },
-    {
-      "fixture_id": "smoke_x86asm",
-      "language": "node"
-    },
-    {
-      "fixture_id": "smoke_x86asm",
-      "language": "php"
-    },
-    {
-      "fixture_id": "smoke_x86asm",
-      "language": "python"
-    },
-    {
-      "fixture_id": "smoke_x86asm",
-      "language": "ruby"
-    },
-    {
-      "fixture_id": "smoke_x86asm",
-      "language": "rust"
-    },
-    {
-      "fixture_id": "smoke_x86asm",
-      "language": "swift"
-    },
-    {
-      "fixture_id": "smoke_x86asm",
-      "language": "wasm"
-    },
-    {
-      "fixture_id": "smoke_x86asm",
       "language": "zig"
     },
     {
@@ -162140,66 +161369,6 @@
       "language": "zig"
     },
     {
-      "fixture_id": "smoke_ld",
-      "language": "csharp"
-    },
-    {
-      "fixture_id": "smoke_ld",
-      "language": "dart"
-    },
-    {
-      "fixture_id": "smoke_ld",
-      "language": "elixir"
-    },
-    {
-      "fixture_id": "smoke_ld",
-      "language": "ffi"
-    },
-    {
-      "fixture_id": "smoke_ld",
-      "language": "go"
-    },
-    {
-      "fixture_id": "smoke_ld",
-      "language": "java"
-    },
-    {
-      "fixture_id": "smoke_ld",
-      "language": "kotlin_android"
-    },
-    {
-      "fixture_id": "smoke_ld",
-      "language": "node"
-    },
-    {
-      "fixture_id": "smoke_ld",
-      "language": "php"
-    },
-    {
-      "fixture_id": "smoke_ld",
-      "language": "python"
-    },
-    {
-      "fixture_id": "smoke_ld",
-      "language": "ruby"
-    },
-    {
-      "fixture_id": "smoke_ld",
-      "language": "rust"
-    },
-    {
-      "fixture_id": "smoke_ld",
-      "language": "swift"
-    },
-    {
-      "fixture_id": "smoke_ld",
-      "language": "wasm"
-    },
-    {
-      "fixture_id": "smoke_ld",
-      "language": "zig"
-    },
-    {
       "fixture_id": "smoke_ldif",
       "language": "csharp"
     },
@@ -171740,66 +170909,6 @@
       "language": "zig"
     },
     {
-      "fixture_id": "smoke_systemverilog",
-      "language": "csharp"
-    },
-    {
-      "fixture_id": "smoke_systemverilog",
-      "language": "dart"
-    },
-    {
-      "fixture_id": "smoke_systemverilog",
-      "language": "elixir"
-    },
-    {
-      "fixture_id": "smoke_systemverilog",
-      "language": "ffi"
-    },
-    {
-      "fixture_id": "smoke_systemverilog",
-      "language": "go"
-    },
-    {
-      "fixture_id": "smoke_systemverilog",
-      "language": "java"
-    },
-    {
-      "fixture_id": "smoke_systemverilog",
-      "language": "kotlin_android"
-    },
-    {
-      "fixture_id": "smoke_systemverilog",
-      "language": "node"
-    },
-    {
-      "fixture_id": "smoke_systemverilog",
-      "language": "php"
-    },
-    {
-      "fixture_id": "smoke_systemverilog",
-      "language": "python"
-    },
-    {
-      "fixture_id": "smoke_systemverilog",
-      "language": "ruby"
-    },
-    {
-      "fixture_id": "smoke_systemverilog",
-      "language": "rust"
-    },
-    {
-      "fixture_id": "smoke_systemverilog",
-      "language": "swift"
-    },
-    {
-      "fixture_id": "smoke_systemverilog",
-      "language": "wasm"
-    },
-    {
-      "fixture_id": "smoke_systemverilog",
-      "language": "zig"
-    },
-    {
       "fixture_id": "smoke_t32",
       "language": "csharp"
     },
@@ -174917,66 +174026,6 @@
     },
     {
       "fixture_id": "smoke_wolfram",
-      "language": "zig"
-    },
-    {
-      "fixture_id": "smoke_x86asm",
-      "language": "csharp"
-    },
-    {
-      "fixture_id": "smoke_x86asm",
-      "language": "dart"
-    },
-    {
-      "fixture_id": "smoke_x86asm",
-      "language": "elixir"
-    },
-    {
-      "fixture_id": "smoke_x86asm",
-      "language": "ffi"
-    },
-    {
-      "fixture_id": "smoke_x86asm",
-      "language": "go"
-    },
-    {
-      "fixture_id": "smoke_x86asm",
-      "language": "java"
-    },
-    {
-      "fixture_id": "smoke_x86asm",
-      "language": "kotlin_android"
-    },
-    {
-      "fixture_id": "smoke_x86asm",
-      "language": "node"
-    },
-    {
-      "fixture_id": "smoke_x86asm",
-      "language": "php"
-    },
-    {
-      "fixture_id": "smoke_x86asm",
-      "language": "python"
-    },
-    {
-      "fixture_id": "smoke_x86asm",
-      "language": "ruby"
-    },
-    {
-      "fixture_id": "smoke_x86asm",
-      "language": "rust"
-    },
-    {
-      "fixture_id": "smoke_x86asm",
-      "language": "swift"
-    },
-    {
-      "fixture_id": "smoke_x86asm",
-      "language": "wasm"
-    },
-    {
-      "fixture_id": "smoke_x86asm",
       "language": "zig"
     },
     {

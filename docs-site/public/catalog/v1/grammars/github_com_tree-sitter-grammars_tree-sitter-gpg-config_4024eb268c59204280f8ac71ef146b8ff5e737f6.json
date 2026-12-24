@@ -2,9 +2,9 @@
   "kind": "git",
   "repo": "https://github.com/tree-sitter-grammars/tree-sitter-gpg-config",
   "rev": "4024eb268c59204280f8ac71ef146b8ff5e737f6",
-  "source_hash": "blake3:b04bd3675354a2e101b1e94a422040bbe2f9a00abf394224df89ae3ff3ebce86",
+  "source_hash": "blake3:1a53cc49fcf2b7353986e7896b8b3010fdf37cadfcf03e4cd72f327d7569b997",
   "license": "MIT",
-  "abi": 14,
+  "abi": 15,
   "patches": [],
   "languages": [
     "gpg"

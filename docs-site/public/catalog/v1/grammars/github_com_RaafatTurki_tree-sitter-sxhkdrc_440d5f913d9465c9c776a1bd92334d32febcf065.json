@@ -2,9 +2,9 @@
   "kind": "git",
   "repo": "https://github.com/RaafatTurki/tree-sitter-sxhkdrc",
   "rev": "440d5f913d9465c9c776a1bd92334d32febcf065",
-  "source_hash": "blake3:178cdfdfd84dd6a3e177ec447a83ff0fc914a7c496af83a6c7fe05e997d2a0df",
+  "source_hash": "blake3:330f8836c6abc7144a36acabd5be931acbb91ed716f99d23eff7fa9ba08452f4",
   "license": "MIT",
-  "abi": 14,
+  "abi": 15,
   "patches": [],
   "languages": [
     "sxhkdrc"

@@ -4,17 +4,16 @@
   "extensions": [
     "ron"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-ron@4496367ce4f1c825fbacd139f85d30e06594e67f",
+  "grammar": "github.com/grammar-grove/tree-sitter-ron@3fac5e42a87bb94b4c21c7fd5f3162495b2c4c85",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-ron@4496367ce4f1c825fbacd139f85d30e06594e67f"
+    "github.com/grammar-grove/tree-sitter-ron@3fac5e42a87bb94b4c21c7fd5f3162495b2c4c85"
   ],
-  "queries_hash": "blake3:35909e6a9c7a5ccd742675e58457646e028d0f1e428856f6e047e81e17d84c2f",
+  "queries_hash": "blake3:9eee1c8ece1812dd82b0327d1339de9a6184ff962d0354d378ef1c56e2a07ca0",
   "query_kinds": [
     "folds.scm",
     "highlights.scm",
     "indents.scm",
-    "injections.scm",
-    "locals.scm"
+    "injections.scm"
   ],
   "tags_status": "not-applicable",
   "tags_reason": "Rusty Object Notation data serialization; struct names are type tags on values, not declarations",

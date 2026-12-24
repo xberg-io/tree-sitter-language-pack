@@ -5,11 +5,11 @@
     "vala",
     "vapi"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-vala@3811bff901efadae14b5a341499d137fccd0762b",
+  "grammar": "github.com/grammar-grove/tree-sitter-vala@1ba6726def63e9d5d66fa105533e602013877b9c",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-vala@3811bff901efadae14b5a341499d137fccd0762b"
+    "github.com/grammar-grove/tree-sitter-vala@1ba6726def63e9d5d66fa105533e602013877b9c"
   ],
-  "queries_hash": "blake3:8dfcd08ad5e9cccd89915de3c051596d18d7eab4e6bbabd934afa053d7c1d8ed",
+  "queries_hash": "blake3:f2f7e58648165dd2a72d7a6c87b143aea64c0602f842d95d725f06837a412f9f",
   "query_kinds": [
     "highlights.scm",
     "tags.scm"

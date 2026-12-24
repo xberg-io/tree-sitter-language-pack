@@ -2,9 +2,9 @@
   "kind": "git",
   "repo": "https://github.com/airblast-dev/tree-sitter-gdshader",
   "rev": "68268631c8b6dc093985f1246b099f81b30ea7d1",
-  "source_hash": "blake3:b34f0634ae5145de67be50974e5be0debccdae50908b5e2479780a5e2d02b1b2",
+  "source_hash": "blake3:9af6ba944526ee851a042efb676aced900ae122451a95c80a52082175791506d",
   "license": "MIT",
-  "abi": 14,
+  "abi": 15,
   "patches": [],
   "languages": [
     "gdshader"

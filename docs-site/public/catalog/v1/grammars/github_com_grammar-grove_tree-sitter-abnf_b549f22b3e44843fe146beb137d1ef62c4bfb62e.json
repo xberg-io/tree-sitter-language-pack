@@ -2,9 +2,9 @@
   "kind": "git",
   "repo": "https://github.com/grammar-grove/tree-sitter-abnf",
   "rev": "b549f22b3e44843fe146beb137d1ef62c4bfb62e",
-  "source_hash": "blake3:0509e04c8590805ca591a7ac996c72ea155820bc5ac0a4363a2216fab36a9ae4",
+  "source_hash": "blake3:83474cd189afdcbd0980f4ecbf1be4b12deeb0464ae5e978fc92487f807673c4",
   "license": "MIT",
-  "abi": 14,
+  "abi": 15,
   "patches": [],
   "languages": [
     "abnf"

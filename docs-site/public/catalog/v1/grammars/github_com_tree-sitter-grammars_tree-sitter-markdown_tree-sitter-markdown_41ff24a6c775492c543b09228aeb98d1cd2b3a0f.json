@@ -3,9 +3,9 @@
   "repo": "https://github.com/tree-sitter-grammars/tree-sitter-markdown",
   "rev": "41ff24a6c775492c543b09228aeb98d1cd2b3a0f",
   "directory": "tree-sitter-markdown",
-  "source_hash": "blake3:5bc4a65e4fff8bc66c2fc82115ff9a3cc1d93af8de7565eb49b555707ed67f07",
+  "source_hash": "blake3:28af7a05bdb8164ee368991d6f8ae277bc12ac2d0f8e842747b37e947ea2ff88",
   "license": "MIT",
-  "abi": 14,
+  "abi": 15,
   "patches": [],
   "languages": [
     "markdown"

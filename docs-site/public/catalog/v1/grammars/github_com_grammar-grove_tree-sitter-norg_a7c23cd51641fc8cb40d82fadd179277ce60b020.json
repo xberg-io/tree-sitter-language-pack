@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-norg",
+  "rev": "a7c23cd51641fc8cb40d82fadd179277ce60b020",
+  "source_hash": "blake3:687b5e9f5955f749a6294ba91788edcdfe54b53d8695a2b68202d93b4050a314",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "norg"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-kconfig",
+  "rev": "c8581ff215e9197853d6dc3611c018d69751e4da",
+  "source_hash": "blake3:7e9a327cdb57dcc87f2d7eeedc3c2e5bf9df45ac3228ccd02bcccfc2d1156ad3",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "kconfig"
+  ],
+  "status": "maintained"
+}

@@ -1,1 +1,23 @@
-{}
+{
+  "ld": {
+    "reason": "linkerscript parses more of the linker script corpus and now owns .ld",
+    "replaced_by": "linkerscript",
+    "repo": "https://github.com/mtoohey31/tree-sitter-ld",
+    "rev": "0e9695ae0ede47b8744a8e2ad44d4d40c5d4e4c9",
+    "since": "2026-12-24"
+  },
+  "systemverilog": {
+    "reason": "grammar-grove/tree-sitter-verilog is derived from this grammar and serves both names",
+    "replaced_by": "verilog",
+    "repo": "https://github.com/gmlarumbe/tree-sitter-systemverilog",
+    "rev": "b9b112a3035ad764ffae07b9b66fefd63e08fb3f",
+    "since": "2026-12-24"
+  },
+  "x86asm": {
+    "reason": "the grammar is merged into grammar-grove/tree-sitter-nasm",
+    "replaced_by": "nasm",
+    "repo": "https://github.com/grammar-grove/tree-sitter-x86asm",
+    "rev": "509a1628e84e3ff0b0e6d06833387cf3c3cb37d0",
+    "since": "2026-12-24"
+  }
+}

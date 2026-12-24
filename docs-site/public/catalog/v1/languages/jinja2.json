@@ -5,11 +5,11 @@
     "j2",
     "jinja2"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-jinja2@6af5b07abd12da85eca2148e35304352aa25bda0",
+  "grammar": "github.com/grammar-grove/tree-sitter-jinja2@5c65bf9132165c9c8f4aa4e7d6e7bdd15f8cb35e",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-jinja2@6af5b07abd12da85eca2148e35304352aa25bda0"
+    "github.com/grammar-grove/tree-sitter-jinja2@5c65bf9132165c9c8f4aa4e7d6e7bdd15f8cb35e"
   ],
-  "queries_hash": "blake3:e205c202b663f4fe9dd69197c0e337d557a292e93234234da19d602777a561d1",
+  "queries_hash": "blake3:f6181562a7722280047f5bac24ae961892b1876d89492a057fa67d42809aecab",
   "query_kinds": [
     "highlights.scm",
     "tags.scm"

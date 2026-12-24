@@ -2,9 +2,9 @@
   "kind": "git",
   "repo": "https://github.com/opa-oz/tree-sitter-nginx",
   "rev": "7cdf006ed1addef698fc680ae31721950f85e5e9",
-  "source_hash": "blake3:1c8373b539c6dd90d5d618f08b74dd0c656c12d78c00cfc5b07267da7fa166a5",
+  "source_hash": "blake3:2e41e7e01b7d31fc6acbeb2ab3e44484d24158257652c16adde73ce3c06996c1",
   "license": "MIT",
-  "abi": 14,
+  "abi": 15,
   "patches": [],
   "languages": [
     "nginx"

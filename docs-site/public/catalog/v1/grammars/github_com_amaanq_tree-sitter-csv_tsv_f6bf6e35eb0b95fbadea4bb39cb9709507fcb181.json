@@ -3,9 +3,9 @@
   "repo": "https://github.com/amaanq/tree-sitter-csv",
   "rev": "f6bf6e35eb0b95fbadea4bb39cb9709507fcb181",
   "directory": "tsv",
-  "source_hash": "blake3:10abbbf23feaf87404206b6af9b0561b3b82c857b4ddd6f3a1ef9226dbd2acbb",
+  "source_hash": "blake3:382aaf08f9091b31d56fde09210e7335d5fff1cd064a1c4bff654408d8fa774b",
   "license": "MIT",
-  "abi": 14,
+  "abi": 15,
   "patches": [],
   "languages": [
     "tsv"

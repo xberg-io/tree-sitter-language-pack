@@ -2,9 +2,9 @@
   "kind": "git",
   "repo": "https://github.com/tree-sitter/tree-sitter-embedded-template",
   "rev": "3499d85f0a0d937c507a4a65368f2f63772786e1",
-  "source_hash": "blake3:cbe21b4006e3eee8addfe0a077062f4c1ece3edec4bba5df8a39f4a29bc83bb4",
+  "source_hash": "blake3:51a1ee664415b722f7c300df0d4ebc2648dbd14dbc0f6ac47a99ba408aefd3bd",
   "license": "MIT",
-  "abi": 14,
+  "abi": 15,
   "patches": [],
   "languages": [
     "embeddedtemplate"

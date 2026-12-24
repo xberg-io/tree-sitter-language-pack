@@ -6,9 +6,9 @@
     "plantuml",
     "iuml"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-plantuml@1a1baa6b00433281fd5c6d717aeca41f2e8a08ed",
+  "grammar": "github.com/grammar-grove/tree-sitter-plantuml@e56706131604ce99f2f8ee73d20f23c5acbacc6a",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-plantuml@1a1baa6b00433281fd5c6d717aeca41f2e8a08ed"
+    "github.com/grammar-grove/tree-sitter-plantuml@e56706131604ce99f2f8ee73d20f23c5acbacc6a"
   ],
   "queries_hash": "blake3:8413e9896efe75537fdf6fa50e548dd647fc3295d92559125cf46301ec472901",
   "query_kinds": [

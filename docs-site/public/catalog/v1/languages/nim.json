@@ -5,13 +5,14 @@
     "nim",
     "nims"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-nim@10a18cec24b2979d10b25a8a37a428a093850917",
+  "grammar": "github.com/grammar-grove/tree-sitter-nim@dc65c66ed892c1c07047fd205c0cb6a4d28dc8a6",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-nim@10a18cec24b2979d10b25a8a37a428a093850917"
+    "github.com/grammar-grove/tree-sitter-nim@dc65c66ed892c1c07047fd205c0cb6a4d28dc8a6"
   ],
-  "queries_hash": "blake3:fb8e2c046c08b8b2472a778354c442a225db6b3089f5b687f9066bde1a9a8e58",
+  "queries_hash": "blake3:a5bd7109d0e8e93436b67e8fa7fda2f2034dd06fc436cb56cfd7cf4eb7cdf53f",
   "query_kinds": [
     "highlights.scm",
+    "indents.scm",
     "tags.scm"
   ],
   "tags_status": "tags",

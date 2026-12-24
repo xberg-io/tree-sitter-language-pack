@@ -114,7 +114,7 @@ Path to the WASI sysroot when cross-compiling for `wasm32-wasi`. Used by `build.
 
 `build.rs` (in `crates/ts-pack-core/`) runs every time environment variables or source files change. It does these steps:
 
-1. **Reads `sources/language_definitions.json`** — 426 language entries, each specifying the grammar repository, revision, file extensions, and optional C symbol overrides.
+1. **Reads `sources/language_definitions.json`** — 423 language entries, each specifying the grammar repository, revision, file extensions, and optional C symbol overrides.
 
 2. **Compiles selected parsers** — when `TSLP_LANGUAGES` has a value, it invokes the system C compiler on each `parsers/<language>/src/parser.c`. The output format (static archive or shared library) follows from `TSLP_LINK_MODE`.
 

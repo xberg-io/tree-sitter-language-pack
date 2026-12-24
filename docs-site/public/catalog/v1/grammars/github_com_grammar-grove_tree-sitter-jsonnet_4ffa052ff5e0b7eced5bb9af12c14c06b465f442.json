@@ -2,9 +2,9 @@
   "kind": "git",
   "repo": "https://github.com/grammar-grove/tree-sitter-jsonnet",
   "rev": "4ffa052ff5e0b7eced5bb9af12c14c06b465f442",
-  "source_hash": "blake3:a79e53593a0f4ce78c73ab5e4f645adc48dc00997defb0c40349348d431cee07",
+  "source_hash": "blake3:1fd1d13f98157a5966a4ba1a797d5f091a4192bae60162132e4411b9e78fba32",
   "license": "MIT",
-  "abi": 14,
+  "abi": 15,
   "patches": [],
   "languages": [
     "jsonnet"

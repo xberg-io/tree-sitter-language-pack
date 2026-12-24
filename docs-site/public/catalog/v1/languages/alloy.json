@@ -4,11 +4,11 @@
   "extensions": [
     "alloy"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-alloy@0e04228b3c3420059e57c37a6000d05946dcc815",
+  "grammar": "github.com/grammar-grove/tree-sitter-alloy@cf51de8b3fa3df87cd991a50cd9eb671655b9e5e",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-alloy@0e04228b3c3420059e57c37a6000d05946dcc815"
+    "github.com/grammar-grove/tree-sitter-alloy@cf51de8b3fa3df87cd991a50cd9eb671655b9e5e"
   ],
-  "queries_hash": "blake3:2284644d3d74eb8ebd0d56ef34dc9f847ef1643b346f9c5efc01f801975ee22c",
+  "queries_hash": "blake3:1db3c4a90c853044d630ebb2ed806d12d73aabeac1f7b68abf4c71f34d96b882",
   "query_kinds": [
     "highlights.scm",
     "tags.scm"

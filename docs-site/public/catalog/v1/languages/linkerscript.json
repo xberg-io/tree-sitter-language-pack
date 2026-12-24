@@ -2,13 +2,14 @@
   "name": "linkerscript",
   "aliases": [],
   "extensions": [
-    "lds"
+    "lds",
+    "ld"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-linkerscript@1be3dae4da2b854b7b90a08d682a380daed3d1c7",
+  "grammar": "github.com/grammar-grove/tree-sitter-linkerscript@8165ddc602ba5be7034e4e7b09a03f71d232e6b2",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-linkerscript@1be3dae4da2b854b7b90a08d682a380daed3d1c7"
+    "github.com/grammar-grove/tree-sitter-linkerscript@8165ddc602ba5be7034e4e7b09a03f71d232e6b2"
   ],
-  "queries_hash": "blake3:6090bddead2bd2b42bbf0cde92c15ac432796398b7d25c302bda36217551804e",
+  "queries_hash": "blake3:e984af91977d22defadbe533e0cdc5ae00816dcd850e51077ee4466e17cfc6b8",
   "query_kinds": [
     "folds.scm",
     "highlights.scm",

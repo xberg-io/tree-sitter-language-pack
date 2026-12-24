@@ -2,9 +2,9 @@
   "kind": "git",
   "repo": "https://github.com/tree-sitter-grammars/tree-sitter-xcompose",
   "rev": "a51d6366f041dbefec4da39a7eb3168a9b1cbc0e",
-  "source_hash": "blake3:9bb5d13d447e6ae760b8c10f4109851cd923b173110db16ba1fb95a50065c44e",
+  "source_hash": "blake3:586f958e8401c4b03560c37c0a9a6c43c873288d1c20ad76823ab06549419427",
   "license": "MIT",
-  "abi": 14,
+  "abi": 15,
   "patches": [],
   "languages": [
     "xcompose"

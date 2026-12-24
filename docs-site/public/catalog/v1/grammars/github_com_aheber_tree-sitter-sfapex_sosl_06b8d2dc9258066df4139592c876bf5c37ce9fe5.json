@@ -3,9 +3,9 @@
   "repo": "https://github.com/aheber/tree-sitter-sfapex",
   "rev": "06b8d2dc9258066df4139592c876bf5c37ce9fe5",
   "directory": "sosl",
-  "source_hash": "blake3:8911ec422b922e17f68b57c7e58a9ecb7b47eefa030b63b62f0219f8736daf96",
+  "source_hash": "blake3:3c6437c740a9a0a54211376fa98bfe308f87a7524c7c34310e2fd4906b96fd5f",
   "license": "MIT",
-  "abi": 14,
+  "abi": 15,
   "patches": [],
   "languages": [
     "sosl"

@@ -42,7 +42,7 @@ fn should_preserve_nested_calls_containers_and_literal_nodes() {
         ),
         (
             "{{ config(bucket, True, False, 'literal', 1, 1.5) }}",
-            "(bool) (bool) (lit_string) (integer) (float)",
+            "(bool) (bool) (lit_string (string_content)) (integer) (float)",
         ),
         (
             "SELECT '{{bucket}}' AS a, '{{region}}' AS b",

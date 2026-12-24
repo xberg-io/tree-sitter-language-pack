@@ -774,7 +774,7 @@ impl LanguageRegistry {
     /// use tree_sitter_language_pack::{Pack, detect_language_from_extension};
     ///
     /// let pack = Pack::new();
-    /// // Extension detection uses the static ext table for all 426 grammars.
+    /// // Extension detection uses the static ext table for all 423 grammars.
     /// let lang = detect_language_from_extension("feature"); // always returns Some("gherkin")
     /// // Parser availability depends on what is compiled in or cached on disk.
     /// let can_parse = lang.map(|name| pack.has_parser(name)).unwrap_or(false);

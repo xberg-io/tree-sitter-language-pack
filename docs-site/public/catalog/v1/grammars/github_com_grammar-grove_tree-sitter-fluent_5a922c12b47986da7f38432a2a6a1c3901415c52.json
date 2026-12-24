@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-fluent",
+  "rev": "5a922c12b47986da7f38432a2a6a1c3901415c52",
+  "source_hash": "blake3:434ce14e301c158db9450e61ed54b3669289bf7fa0433ab2c7afa4f23a2198dc",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "fluent"
+  ],
+  "status": "maintained"
+}

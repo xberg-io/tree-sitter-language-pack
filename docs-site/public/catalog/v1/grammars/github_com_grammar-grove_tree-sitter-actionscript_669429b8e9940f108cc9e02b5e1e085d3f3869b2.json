@@ -2,9 +2,9 @@
   "kind": "git",
   "repo": "https://github.com/grammar-grove/tree-sitter-actionscript",
   "rev": "669429b8e9940f108cc9e02b5e1e085d3f3869b2",
-  "source_hash": "blake3:165b302cfdd38d06b87b8b9f044f63c340ff39ba69ee5aa117aa64c9253be094",
+  "source_hash": "blake3:c125f9093851d048b01c73e9d286ce7160e168d53b9412569c5485a5d244a60a",
   "license": "MIT",
-  "abi": 14,
+  "abi": 15,
   "patches": [],
   "languages": [
     "actionscript"

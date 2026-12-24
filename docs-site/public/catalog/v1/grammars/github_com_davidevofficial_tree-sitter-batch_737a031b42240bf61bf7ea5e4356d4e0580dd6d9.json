@@ -2,7 +2,7 @@
   "kind": "git",
   "repo": "https://github.com/davidevofficial/tree-sitter-batch",
   "rev": "737a031b42240bf61bf7ea5e4356d4e0580dd6d9",
-  "source_hash": "blake3:032804184a43150c82ae6f43ec5e6d4d92f4e72a9ddc7023c073b14c842b012a",
+  "source_hash": "blake3:3a15d83e773d35bd9728fdd5e031224ad69eab32b42e1dcedbad021b2c1d1e20",
   "license": "MIT",
   "abi": 14,
   "patches": [],

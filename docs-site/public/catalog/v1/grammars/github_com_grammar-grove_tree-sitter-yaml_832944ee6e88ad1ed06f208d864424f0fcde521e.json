@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-yaml",
+  "rev": "832944ee6e88ad1ed06f208d864424f0fcde521e",
+  "source_hash": "blake3:ab55973f6930f4eb83b56508da9895e7ce38dc053607d04bf2d425648869df2f",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "yaml"
+  ],
+  "status": "maintained"
+}

@@ -2,9 +2,9 @@
   "kind": "git",
   "repo": "https://github.com/apple/tree-sitter-pkl",
   "rev": "438dc0ddd3785ffa4d173a91fa956e193957d022",
-  "source_hash": "blake3:9dce46905281c7855b3bdb81e883116ac2b6b37eeb5341b6301e70099c6a704f",
+  "source_hash": "blake3:82fb147d985875052aa1c8823edc548dc63a5840f6885ac1f3d1c26adc44fcb0",
   "license": "Apache-2.0",
-  "abi": 14,
+  "abi": 15,
   "patches": [],
   "languages": [
     "pkl"

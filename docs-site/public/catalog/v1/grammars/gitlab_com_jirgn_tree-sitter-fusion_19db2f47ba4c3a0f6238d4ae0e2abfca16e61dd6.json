@@ -2,9 +2,9 @@
   "kind": "git",
   "repo": "https://gitlab.com/jirgn/tree-sitter-fusion",
   "rev": "19db2f47ba4c3a0f6238d4ae0e2abfca16e61dd6",
-  "source_hash": "blake3:af35365055fac077227bd38720b6d98727c883075d1a8a4923210002db1aefa8",
+  "source_hash": "blake3:db66b3e2101077aea347833885441748a40a6325043d9522ddc82878429db035",
   "license": "MIT",
-  "abi": 14,
+  "abi": 15,
   "patches": [],
   "languages": [
     "fusion"

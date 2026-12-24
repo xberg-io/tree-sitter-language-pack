@@ -2,9 +2,9 @@
   "kind": "git",
   "repo": "https://github.com/tree-sitter/tree-sitter-go",
   "rev": "2346a3ab1bb3857b48b29d779a1ef9799a248cd7",
-  "source_hash": "blake3:c36bcf42e46d57431377856b0433c2321d97d4fda73fbf2da564ecb158af2287",
+  "source_hash": "blake3:bf96ecd89407965f65342d01b69e2c718839ec20047fc104cb3a93b0f3b460d3",
   "license": "MIT",
-  "abi": 14,
+  "abi": 15,
   "patches": [],
   "languages": [
     "go"

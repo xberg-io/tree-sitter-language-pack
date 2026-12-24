@@ -1,15 +1,20 @@
 {
   "name": "verilog",
-  "aliases": [],
+  "aliases": [
+    "systemverilog"
+  ],
   "extensions": [
-    "verilog"
+    "verilog",
+    "sv",
+    "svh"
   ],
-  "grammar": "github.com/tree-sitter/tree-sitter-verilog@227d277b6a1a5e2bf818d6206935722a7503de08",
+  "grammar": "github.com/grammar-grove/tree-sitter-verilog@cbb7fb88c70d9f0d20b4403ecaa9adb2facf1288",
   "grammars": [
-    "github.com/tree-sitter/tree-sitter-verilog@227d277b6a1a5e2bf818d6206935722a7503de08"
+    "github.com/grammar-grove/tree-sitter-verilog@cbb7fb88c70d9f0d20b4403ecaa9adb2facf1288"
   ],
-  "queries_hash": "blake3:baaa9524eaec7b0d19c5bcfa3a8ad72f257129a7dfa89c9456ef08365bb5ed66",
+  "queries_hash": "blake3:74ad4cab5dc0b677e2d7caa7fc7f8986da2326293d0e32ef9ba4b914f8a8bd92",
   "query_kinds": [
+    "highlights.scm",
     "tags.scm"
   ],
   "tags_status": "tags",
@@ -20,7 +25,8 @@
     "interface",
     "macro",
     "method",
-    "module"
+    "module",
+    "type"
   ],
   "status": "maintained"
 }

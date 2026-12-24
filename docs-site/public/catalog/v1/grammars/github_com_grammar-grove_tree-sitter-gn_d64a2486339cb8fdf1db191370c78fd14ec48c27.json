@@ -2,9 +2,9 @@
   "kind": "git",
   "repo": "https://github.com/grammar-grove/tree-sitter-gn",
   "rev": "d64a2486339cb8fdf1db191370c78fd14ec48c27",
-  "source_hash": "blake3:85e9f3faf05675d69a9ee2ae343561a4ec68ae223fa0c93e44814d2e79756d5a",
+  "source_hash": "blake3:63cccadddc7cc100a985f77b1b81eda6be87169f50bdc2d23a5cab30984caa09",
   "license": "MIT",
-  "abi": 14,
+  "abi": 15,
   "patches": [],
   "languages": [
     "gn"

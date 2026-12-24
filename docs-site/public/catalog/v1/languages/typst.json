@@ -4,11 +4,11 @@
   "extensions": [
     "typst"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-typst@d0340d18e9625a9cd579b412870029a9d0b79ed0",
+  "grammar": "github.com/grammar-grove/tree-sitter-typst@72e694610affda793b8982d79a968d392110cfc9",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-typst@d0340d18e9625a9cd579b412870029a9d0b79ed0"
+    "github.com/grammar-grove/tree-sitter-typst@72e694610affda793b8982d79a968d392110cfc9"
   ],
-  "queries_hash": "blake3:4f22b2d70e6a79cd64b2e70b40fee29ccc4591fb417991418e01e15f380c7aca",
+  "queries_hash": "blake3:24d229d19528fd800763ca761c615c467a3b138933c71877511ca622ac868bd2",
   "query_kinds": [
     "highlights.scm",
     "injections.scm",

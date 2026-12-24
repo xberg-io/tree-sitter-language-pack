@@ -2,9 +2,9 @@
   "kind": "git",
   "repo": "https://github.com/tree-sitter-grammars/tree-sitter-hare",
   "rev": "eed7ddf6a66b596906aa8ca3d40521b8278adc6f",
-  "source_hash": "blake3:a4231864d9402ad4ef899d82d91dcd9645c2896f707eddf80d71efb5f9635a5f",
+  "source_hash": "blake3:aa88f7d041b5e6c323b656e39b8814e46c0f681da8d6b8f31838a01bef9c6287",
   "license": "MIT",
-  "abi": 14,
+  "abi": 15,
   "patches": [],
   "languages": [
     "hare"

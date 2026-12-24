@@ -3,9 +3,9 @@
   "repo": "https://github.com/ionide/tree-sitter-fsharp",
   "rev": "2e040feeae1044d9b763b592d83f829de5b4ec82",
   "directory": "fsharp_signature",
-  "source_hash": "blake3:3ff3479c3f40da196b3aaab1752c466d94717678493b56473b70d37bc33a11b7",
+  "source_hash": "blake3:4220cdc794fc9cabf0250eaa967501522a588a10616b2e6fa1b9182834640c52",
   "license": "MIT",
-  "abi": 14,
+  "abi": 15,
   "patches": [],
   "languages": [
     "fsharp_signature"

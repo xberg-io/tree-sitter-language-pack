@@ -4,11 +4,11 @@
   "extensions": [
     "ak"
   ],
-  "grammar": "github.com/aiken-lang/tree-sitter-aiken@229c5fa484468e0fd13f6264710a7f6cbb7436f1",
+  "grammar": "github.com/grammar-grove/tree-sitter-aiken@289dbd7733a0df67b42784a95fa4619f96c7d6a0",
   "grammars": [
-    "github.com/aiken-lang/tree-sitter-aiken@229c5fa484468e0fd13f6264710a7f6cbb7436f1"
+    "github.com/grammar-grove/tree-sitter-aiken@289dbd7733a0df67b42784a95fa4619f96c7d6a0"
   ],
-  "queries_hash": "blake3:1c20e8193597ab7638485a26cf2a18d87298992244033eb20e4b693e0c29b77b",
+  "queries_hash": "blake3:d59ab7d3b91bcd95946566522fe1862330bb70aece9f90f3278998b38fa4044c",
   "query_kinds": [
     "highlights.scm",
     "tags.scm"

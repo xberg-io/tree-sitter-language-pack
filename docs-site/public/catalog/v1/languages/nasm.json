@@ -1,12 +1,15 @@
 {
   "name": "nasm",
-  "aliases": [],
-  "extensions": [
-    "nasm"
+  "aliases": [
+    "x86asm"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-nasm@4700d8e67cbeee63f31515e832a41e5d8668d449",
+  "extensions": [
+    "nasm",
+    "asm"
+  ],
+  "grammar": "github.com/grammar-grove/tree-sitter-nasm@08f173d74ffcc78b598acd602a7ba83a9b4a7eeb",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-nasm@4700d8e67cbeee63f31515e832a41e5d8668d449"
+    "github.com/grammar-grove/tree-sitter-nasm@08f173d74ffcc78b598acd602a7ba83a9b4a7eeb"
   ],
   "queries_hash": "blake3:333a178ba9c276acc34fb50d377be40a5c09defd1958d33e390cc89186951e8a",
   "query_kinds": [

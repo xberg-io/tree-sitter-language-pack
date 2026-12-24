@@ -2,9 +2,9 @@
   "kind": "git",
   "repo": "https://github.com/latex-lsp/tree-sitter-latex",
   "rev": "1d8222213289185a99ca1098c4cd67742e4d71e6",
-  "source_hash": "blake3:958aed2c81d168e21deec7b1f35e45c3610f23500cc8b5e16f2f2572a94d03c4",
+  "source_hash": "blake3:155744cd9007b726866acf84651ffa272a7a7511d1fd827e130b53e3e306049e",
   "license": "MIT",
-  "abi": 14,
+  "abi": 15,
   "patches": [],
   "languages": [
     "latex"

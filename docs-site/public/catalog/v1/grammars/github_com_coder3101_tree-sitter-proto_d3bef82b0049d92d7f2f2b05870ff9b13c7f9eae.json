@@ -2,9 +2,9 @@
   "kind": "git",
   "repo": "https://github.com/coder3101/tree-sitter-proto",
   "rev": "d3bef82b0049d92d7f2f2b05870ff9b13c7f9eae",
-  "source_hash": "blake3:2de9138abaf27c2a336266937c8a2d01efb571b3d4c03bd1b341cced4fa68ec2",
+  "source_hash": "blake3:dbf86d4638293fd86df5a52337d0316317c044bbc53c7fa5f77083f4918ddf14",
   "license": "MIT",
-  "abi": 14,
+  "abi": 15,
   "patches": [],
   "languages": [
     "proto"

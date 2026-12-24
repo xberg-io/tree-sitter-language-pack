@@ -5,9 +5,9 @@
     "wl",
     "wls"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-wolfram@55f2c3c5339672c7c5a3ce814a55baab6f38af02",
+  "grammar": "github.com/grammar-grove/tree-sitter-wolfram@8328ec0ab58e14f8e9bc37c0ca4d346fac59f4cf",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-wolfram@55f2c3c5339672c7c5a3ce814a55baab6f38af02"
+    "github.com/grammar-grove/tree-sitter-wolfram@8328ec0ab58e14f8e9bc37c0ca4d346fac59f4cf"
   ],
   "queries_hash": "blake3:cf40789bd8ad500eec509e5fe33c9a98fa7404e7701733bc363bf4f44ef37706",
   "query_kinds": [

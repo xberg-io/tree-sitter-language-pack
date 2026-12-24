@@ -2,9 +2,9 @@
   "kind": "git",
   "repo": "https://github.com/khiner/tree-sitter-faust",
   "rev": "598a393136ac393839a328e5690c4879d8e040d3",
-  "source_hash": "blake3:97d360898cb32fe3566d78c3288d93b0e31cd901cdc6218079a2c36abe102f86",
+  "source_hash": "blake3:b2e698b23651152cc891a128847bb05a47a5480851d6c31551339bf239a0f8b9",
   "license": "MIT",
-  "abi": 14,
+  "abi": 15,
   "patches": [],
   "languages": [
     "faust"

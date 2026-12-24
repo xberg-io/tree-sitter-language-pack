@@ -6,11 +6,11 @@
     "sig",
     "fun"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-sml@caeeb694c6c53f82bec3c612197cbbf8e86af8fd",
+  "grammar": "github.com/grammar-grove/tree-sitter-sml@c952363d1c3ed6c1a569db83090af6ead4626633",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-sml@caeeb694c6c53f82bec3c612197cbbf8e86af8fd"
+    "github.com/grammar-grove/tree-sitter-sml@c952363d1c3ed6c1a569db83090af6ead4626633"
   ],
-  "queries_hash": "blake3:828f650e330f479df2c08b8d3c120414411c1aecb24b1b26f64c6c4e20a954b0",
+  "queries_hash": "blake3:69b0fcbae74e7fb2b42eb759970793f33039fd6ebe599a4ecb82aa0f65cc2fce",
   "query_kinds": [
     "highlights.scm",
     "tags.scm"

@@ -4,9 +4,9 @@
   "extensions": [
     "norg"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-norg@4496ef708010093d82cc88388fdf3114687998b7",
+  "grammar": "github.com/grammar-grove/tree-sitter-norg@a7c23cd51641fc8cb40d82fadd179277ce60b020",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-norg@4496ef708010093d82cc88388fdf3114687998b7"
+    "github.com/grammar-grove/tree-sitter-norg@a7c23cd51641fc8cb40d82fadd179277ce60b020"
   ],
   "queries_hash": "blake3:888a497dcc0c6e58860e26b1f4b6d914c762abbad3fd6087dccce2307ce9519e",
   "query_kinds": [

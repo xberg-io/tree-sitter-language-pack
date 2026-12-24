@@ -4,11 +4,11 @@
   "extensions": [
     "rdl"
   ],
-  "grammar": "github.com/SystemRDL/tree-sitter-systemrdl@2c27e329f7724e39f40439e68e22133e285a3e3b",
+  "grammar": "github.com/grammar-grove/tree-sitter-systemrdl@a66a55d3ffbbf0ee6679fb9e24bba3f2967ccdc9",
   "grammars": [
-    "github.com/SystemRDL/tree-sitter-systemrdl@2c27e329f7724e39f40439e68e22133e285a3e3b"
+    "github.com/grammar-grove/tree-sitter-systemrdl@a66a55d3ffbbf0ee6679fb9e24bba3f2967ccdc9"
   ],
-  "queries_hash": "blake3:d3b36debe72c8ff3aa4e8e178955d6def56374963784636def515e7a07094a2f",
+  "queries_hash": "blake3:dd63863ff0aa28b917abd75a39772b3cd8a8f2532976511618bcf8f36dae66a7",
   "query_kinds": [
     "tags.scm"
   ],

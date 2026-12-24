@@ -4,11 +4,11 @@
   "extensions": [
     "re"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-re2c@cf2d6f98c852d79df5cf519b28c40c7e1fc91b72",
+  "grammar": "github.com/grammar-grove/tree-sitter-re2c@1c8064cc00f4d3bdc224b3c89a06527f9540c8e8",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-re2c@cf2d6f98c852d79df5cf519b28c40c7e1fc91b72"
+    "github.com/grammar-grove/tree-sitter-re2c@1c8064cc00f4d3bdc224b3c89a06527f9540c8e8"
   ],
-  "queries_hash": "blake3:c9a5560465cd5d92a29af40818c2aec868b6d2cae4aa31f172b7043f5c3885a7",
+  "queries_hash": "blake3:bc75bba53c5957f90f61ca9b12b44b5e6fb0f08a6f1cdb70ba83377522c476b1",
   "query_kinds": [
     "folds.scm",
     "highlights.scm",

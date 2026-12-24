@@ -24,6 +24,18 @@ The bindings are generated with Alef 1.0, which changes what some of them return
 - Node, WebAssembly and Ruby: a synchronous method on an object that an async call still holds fails with
   "the object is busy with an async call" instead of waiting. Await the call first.
 
+### Breaking changes to languages and detection
+
+The pack has 423 languages, down from 426.
+
+- `systemverilog` is now an alias of `verilog`, which is built from Grammar Grove's SystemVerilog grammar and
+  owns the `.sv` and `.svh` extensions as well as `.verilog`. The `systemverilog` parser and its
+  `tree_sitter_systemverilog` symbol are gone, and `.sv` and `.svh` are no longer reported as ambiguous.
+- `.asm` is detected as `nasm` instead of `asm`, and reported as ambiguous with `asm`, which keeps `.s`.
+- `.ld` is detected as `linkerscript`. The `ld` language is removed.
+- `x86asm` is now an alias of `nasm`. Its parser and `tree_sitter_x86asm` symbol are gone, and trees and tags
+  for it are `nasm`'s.
+
 ### Added
 
 - Node: `processConfigDefault`, `processConfigAll`, `processConfigMinimal` and the `processConfigWith*`
@@ -32,25 +44,30 @@ The bindings are generated with Alef 1.0, which changes what some of them return
 
 ### Changed
 
-- Source 75 grammars from the maintained [Grammar Grove](https://github.com/grammar-grove) forks: `abl`, `abnf`,
-  `actionscript`, `agda`, `alloy`, `asciidoc`, `baml`, `bash`, `beancount`, `bicep`, `blade`, `c`, `crystal`, `djot`,
-  `dockerfile`, `ebnf`, `eex`, `flatbuffers`, `gitcommit`, `gitignore`, `gn`, `gotmpl`, `graphql`, `hack`,
+- Source 79 grammars from the maintained [Grammar Grove](https://github.com/grammar-grove) forks: `abl`, `abnf`,
+  `actionscript`, `agda`, `aiken`, `alloy`, `asciidoc`, `baml`, `bash`, `beancount`, `bicep`, `blade`, `c`, `crystal`,
+  `djot`, `dockerfile`, `ebnf`, `eex`, `flatbuffers`, `fluent`, `gitcommit`, `gitignore`, `gn`, `gotmpl`, `graphql`, `hack`,
   `haskell_persistent`, `hjson`, `hoon`, `jinja2`, `jsonnet`, `kconfig`, `koka`, `koto`, `less`, `linkerscript`,
-  `luap`, `luau`, `make`, `mermaid`, `mojo`, `motoko`, `nasm`, `nim`, `norg`, `nqc`, `org`, `perl`, `plantuml`,
-  `postscript`, `promela`, `proverif`, `prql`, `puppet`, `re2c`, `reason`, `ron`, `scss`, `sml`, `snakemake`, `sql`,
-  `squirrel`, `systemtap`, `tlaplus`, `tmux`, `toml`, `tsql`, `typst`, `v`, `vala`, `wgsl`, `wolfram`, `x86asm`,
-  `xit`, `xquery`, `yaml` and `yul`. Their grammar ids in the lock and catalog change. The pack no longer carries
-  grammar sources or source patches, and the `TSLP_SKIP_GRAMMAR_PATCHES` and `TSLP_MSVC_PATCH` build variables are
-  gone.
+  `luap`, `luau`, `make`, `mermaid`, `mojo`, `motoko`, `nasm`, `nim`, `norg`, `nqc`, `openscad`, `org`, `perl`,
+  `plantuml`, `postscript`, `promela`, `proverif`, `prql`, `puppet`, `re2c`, `reason`, `ron`, `scss`, `sml`,
+  `snakemake`, `sql`, `squirrel`, `systemrdl`, `systemtap`, `tlaplus`, `tmux`, `toml`, `tsql`, `typst`, `v`, `vala`,
+  `verilog`, `wgsl`, `wolfram`, `xit`, `xquery`, `yaml` and `yul`. Their grammar ids in the lock and catalog
+  change. The pack no longer carries grammar sources or source patches, and the `TSLP_SKIP_GRAMMAR_PATCHES` and
+  `TSLP_MSVC_PATCH` build variables are gone.
 - Source `svelte` from [tree-sitter-grammars](https://github.com/tree-sitter-grammars/tree-sitter-svelte) and
   `vhdl` from [jpt13653903](https://github.com/jpt13653903/tree-sitter-vhdl).
+- **Breaking:** grammars ship at the tree-sitter ABI their sources commit, which is ABI 15 for most. A host that
+  uses the `Language` passthrough needs a tree-sitter 0.25 or later runtime: Python requires `tree-sitter>=0.25`,
+  Go `go-tree-sitter` v0.25.0, and C and Java a `libtree-sitter` 0.25 or later. Some grammars stay at ABI 14 or 13.
 - **Breaking:** these sources change parse trees, so check queries you wrote yourself:
   - `svelte` and `vhdl` are different grammars with different node names. `svelte` queries cover HTML too; tags
     no longer report `{@render name()}` calls, which the grammar keeps as one token. `vhdl` now bundles
     highlights, injections, indents and folds queries, and tags only report calls with named association.
+  - `fluent`: a different grammar, with different node names. Names in tags no longer carry the leading `-` of
+    a term, and terms, term references and attributes have their own kinds. Known gap: a select variant whose
+    text starts with `{` gives ERROR nodes.
   - `bash`: `coproc` commands parse as a `coproc_statement`.
-  - `haskell_persistent`: 19 node types are gone, among them `import_item`, `export` and `qualified_variable`, and
-    `type_infix` has no `name` field.
+  - `haskell_persistent`: 25 node types are gone, among them `type_infix`, `constraint`, `forall` and `kind`.
   - The hidden supertypes are gone from `hack`, `hjson`, `mojo` and `systemtap`, for example `_statement`.
   - `jinja2`: statements, expressions and filters are now parsed into their own nodes.
   - `jsonnet`: the `objforloop` node is gone; `importbin` is new.
@@ -73,6 +90,21 @@ The bindings are generated with Alef 1.0, which changes what some of them return
     `reference_access` are new; `[%...]` and `[%%...]` extensions parse.
   - `yul`: `functionDefinition` holds its body in a `body` field instead of being followed by a sibling block.
   - `typst`: `⟨...⟩` in math is a `group`.
+  - `verilog` is now built from the SystemVerilog grammar: node names differ, and SystemVerilog reserved words
+    such as `bit` or `logic` are errors as identifiers.
+  - `openscad`: `assert` takes an `arguments` node instead of `condition` and `message` fields; `echo_expression`
+    and `let_clause` are new.
+  - `aiken`: `any_comment` is gone. `nasm`: `assembl_directive_map` and `assembl_directive_warning` are gone.
+  - `proverif`: `def` is gone and `projection` is new. `squirrel`: `var_statement` is gone and class expressions
+    are new. `vala`: `initializer`, `inline_assignment` and `object_initializer` are gone.
+  - `linkerscript`: `overlay_command` and `phdrs_command` have no `address` field.
+  - `hjson`: unquoted keys, quoteless strings, optional commas and braceless roots parse.
+  - `jinja2` strings have a `string_content` child. `tsql`: bracketed and quoted names have a `delimited_name`
+    child, and keyword nodes such as `AS`, `LOGIN` and `NONE` are no longer named nodes.
+  - `motoko`: the `byte` and `utf8code` nodes are gone; mixins, `??` and `await?` have new nodes.
+  - `linkerscript`, `c`, `kconfig`, `nim`, `nqc`, `koka`, `reason`, `blade`, `typst`, `squirrel` and `systemrdl`:
+    new node types for constructs that were errors or folded into other nodes.
+  - `java`, `julia`, `go`, `python` and `templ`: `node-types.json` groups supertypes differently.
 - Fixes from the forks: `abnf` accepts LF line endings, not only CRLF; `beancount` accepts `date.min` and
   `date.max`; `graphql` parses string escapes; `koka` accepts `ctl op()` without parameters; `tlaplus` accepts
   `RECURSIVE` in PlusCal `define` blocks and reports two illegal forms; `wolfram` accepts a trailing `;`;
@@ -82,11 +114,12 @@ The bindings are generated with Alef 1.0, which changes what some of them return
 - The `typst` injections query captures the raw block language as `@injection.language` instead of using a
   Neovim-only directive.
 - `alloy`, `baml`, `blade`, `gotmpl`, `jinja2` and `tsql` bundle tags queries for the first time.
-- `nim` no longer bundles an indents query.
-- `make` is now ABI 14 instead of 13.
+- Tags queries for most Grammar Grove grammars now come from the forks.
+- The `nim` indents query comes from the fork and also indents routine bodies.
+- `make` is now ABI 15 instead of 13.
 - Licences: `flatbuffers`, `jinja2`, `luau`, `baml` and `asciidoc` are `Apache-2.0 AND MIT`, `hoon` is
   `BSD-3-Clause AND MIT`, `tsql`, `postscript` and `nasm` are `BSD-2-Clause AND MIT`, `yul` is `ISC AND MIT`,
-  `motoko` is `Apache-2.0 AND MIT`, `proverif` is `0BSD AND MIT`, `gitcommit` is `MIT` (was WTFPL), and `perl` is
+  `motoko` and `aiken` are `Apache-2.0 AND MIT`, `proverif` is `0BSD AND MIT`, `gitcommit` is `MIT` (was WTFPL), and `perl` is
   `MIT AND BSD-3-Clause AND Artistic-1.0-Perl`, which describes scanner code earlier releases already shipped.
 - No grammar is left out of a WebAssembly build by default; `TSLP_WASM_SKIP_GRAMMARS` still leaves out the ones
   you list.
@@ -111,7 +144,7 @@ The bindings are generated with Alef 1.0, which changes what some of them return
 - Swift: require `swift-tree-sitter` 0.10.0. Upstream deleted its mistaken `0.25.0` tag, so packages
   asking for `from: "0.25.0"` no longer resolve.
 - Tags queries for `amber`, `csharp` (`?.` calls) and `vim` (`const`, user commands) match the updated grammars.
-- Python: the `SupportedLanguage` type lists all 426 languages again instead of omitting the 55 added in 2.0.
+- Python: the `SupportedLanguage` type lists every language again instead of omitting the 55 added in 2.0.
 - Building from a checkout without `parsers/` retries a failing grammar clone for longer before giving up.
 
 ### Licence note

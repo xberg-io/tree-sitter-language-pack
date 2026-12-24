@@ -2,9 +2,9 @@
   "kind": "git",
   "repo": "https://github.com/Wilfred/tree-sitter-elisp",
   "rev": "0cbf0906d9ee707c8c109422fba9cdd17ae13dcf",
-  "source_hash": "blake3:3431a1710109e28de67d32ddc84bccdb77ca858bbf031e0c3c98c82e333bebbd",
+  "source_hash": "blake3:93846565e37999e59c111616f45f24bb9af9252634d937995485b7195f9a42a5",
   "license": "MIT",
-  "abi": 14,
+  "abi": 15,
   "patches": [],
   "languages": [
     "elisp"

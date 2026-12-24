@@ -4,11 +4,11 @@
   "extensions": [
     "hjson"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-hjson@f2be01228cc52fc84cfe3ecae94ce5c31fddbc18",
+  "grammar": "github.com/grammar-grove/tree-sitter-hjson@0f9bb10389e6cf7d4201e2a73ba62ec161952f40",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-hjson@f2be01228cc52fc84cfe3ecae94ce5c31fddbc18"
+    "github.com/grammar-grove/tree-sitter-hjson@0f9bb10389e6cf7d4201e2a73ba62ec161952f40"
   ],
-  "queries_hash": "blake3:e94cdeb3609b9b5e515cbef089e2f60df08720d255aaf2afcbb83c3ec6ef2a7c",
+  "queries_hash": "blake3:490a3a9770194e9277a7eab176769f407b3f62ae9c18e1c89d8f33f7e0f67eb2",
   "query_kinds": [
     "highlights.scm"
   ],

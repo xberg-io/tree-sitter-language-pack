@@ -2,8 +2,7 @@
   "name": "asm",
   "aliases": [],
   "extensions": [
-    "s",
-    "asm"
+    "s"
   ],
   "grammar": "github.com/rush-rs/tree-sitter-asm@839741fef4dab5128952334624905c82b40c7133",
   "grammars": [

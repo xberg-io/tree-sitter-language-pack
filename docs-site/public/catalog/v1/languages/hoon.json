@@ -4,11 +4,11 @@
   "extensions": [
     "hoon"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-hoon@2f621d765f3f188c379de4e1efef0e9136c5e820",
+  "grammar": "github.com/grammar-grove/tree-sitter-hoon@137fc867ac9dd4004d92ad4360213851ac868d42",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-hoon@2f621d765f3f188c379de4e1efef0e9136c5e820"
+    "github.com/grammar-grove/tree-sitter-hoon@137fc867ac9dd4004d92ad4360213851ac868d42"
   ],
-  "queries_hash": "blake3:aba88f078861daa3d2a3ba347cec546bf494c91e258d70da296820d9087e1f2c",
+  "queries_hash": "blake3:8d4228ec153c0a80247a6ea80d9e3da1754086275e07f9870bba43829621ed7f",
   "query_kinds": [
     "highlights.scm",
     "tags.scm"

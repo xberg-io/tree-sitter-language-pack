@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-sml",
+  "rev": "c952363d1c3ed6c1a569db83090af6ead4626633",
+  "source_hash": "blake3:e4cbcd701e9f454b03391170712af41b3a2f9ff21d431432ce00ced3d8321da5",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "sml"
+  ],
+  "status": "maintained"
+}

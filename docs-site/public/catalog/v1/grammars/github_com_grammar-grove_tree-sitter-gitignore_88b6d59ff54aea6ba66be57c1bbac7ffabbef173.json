@@ -2,9 +2,9 @@
   "kind": "git",
   "repo": "https://github.com/grammar-grove/tree-sitter-gitignore",
   "rev": "88b6d59ff54aea6ba66be57c1bbac7ffabbef173",
-  "source_hash": "blake3:8e05571d4f66aaf86d29c0128ff9092e6962636393647f9527976f376cd22a4a",
+  "source_hash": "blake3:0c38480ea9f8ecc2c68b295866e2064d9ecf6404f8f8cf414edee7346bb2e47a",
   "license": "MIT",
-  "abi": 14,
+  "abi": 15,
   "patches": [],
   "languages": [
     "gitignore"

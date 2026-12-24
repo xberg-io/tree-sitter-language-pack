@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-nasm",
+  "rev": "08f173d74ffcc78b598acd602a7ba83a9b4a7eeb",
+  "source_hash": "blake3:7a53371c61509434e16f800a0bccf83a533930629c9bd74eb1c4ccc744dd33b1",
+  "license": "BSD-2-Clause AND MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "nasm"
+  ],
+  "status": "maintained"
+}

@@ -153,10 +153,10 @@
     "status": "maintained"
   },
   "cooklang": {
-    "status": "maintained"
+    "status": "pinned-only"
   },
   "corn": {
-    "status": "maintained"
+    "status": "pinned-only"
   },
   "cpon": {
     "status": "maintained"
@@ -590,9 +590,6 @@
   "latex": {
     "status": "maintained"
   },
-  "ld": {
-    "status": "maintained"
-  },
   "ldif": {
     "status": "maintained"
   },
@@ -687,7 +684,7 @@
     "status": "maintained"
   },
   "move": {
-    "status": "maintained"
+    "status": "pinned-only"
   },
   "nasm": {
     "status": "maintained"
@@ -1070,9 +1067,6 @@
   "systemtap": {
     "status": "maintained"
   },
-  "systemverilog": {
-    "status": "maintained"
-  },
   "t32": {
     "status": "maintained"
   },
@@ -1173,7 +1167,7 @@
     "status": "maintained"
   },
   "vb": {
-    "status": "maintained"
+    "status": "pinned-only"
   },
   "vento": {
     "status": "maintained"
@@ -1227,9 +1221,6 @@
     "status": "maintained"
   },
   "wolfram": {
-    "status": "maintained"
-  },
-  "x86asm": {
     "status": "maintained"
   },
   "xcompose": {

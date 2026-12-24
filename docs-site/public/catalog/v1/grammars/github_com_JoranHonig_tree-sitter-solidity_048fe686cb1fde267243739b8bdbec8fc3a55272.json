@@ -2,9 +2,9 @@
   "kind": "git",
   "repo": "https://github.com/JoranHonig/tree-sitter-solidity",
   "rev": "048fe686cb1fde267243739b8bdbec8fc3a55272",
-  "source_hash": "blake3:6b6ac316034dce92928e4fc75c50a8fcc917db0164f0bf37458db687f6875448",
+  "source_hash": "blake3:36446bad5b44e7d167b9e93ffcf8cc5436d5070b963cc46dbd7262533df6849b",
   "license": "MIT",
-  "abi": 14,
+  "abi": 15,
   "patches": [],
   "languages": [
     "solidity"

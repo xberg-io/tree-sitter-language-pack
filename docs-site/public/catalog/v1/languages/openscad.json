@@ -4,12 +4,13 @@
   "extensions": [
     "scad"
   ],
-  "grammar": "github.com/bollian/tree-sitter-openscad@bb1e12023e59489c0892af0c0c9a5b323af69df6",
+  "grammar": "github.com/grammar-grove/tree-sitter-openscad@1c49ff06f0b46b755813d3a8c46549700d9193bc",
   "grammars": [
-    "github.com/bollian/tree-sitter-openscad@bb1e12023e59489c0892af0c0c9a5b323af69df6"
+    "github.com/grammar-grove/tree-sitter-openscad@1c49ff06f0b46b755813d3a8c46549700d9193bc"
   ],
-  "queries_hash": "blake3:6e5e34a56de468c70c1c4fd1630d3ac33c3d24d4df23c6980eb40b57f8970429",
+  "queries_hash": "blake3:55d7fa919fc640b63c1994b0f5ab349f29a2e944b6c17c485cf284df7a2946aa",
   "query_kinds": [
+    "folds.scm",
     "highlights.scm",
     "indents.scm",
     "injections.scm",

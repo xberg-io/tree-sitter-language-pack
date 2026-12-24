@@ -2,9 +2,9 @@
   "kind": "git",
   "repo": "https://github.com/bytecodealliance/tree-sitter-wit",
   "rev": "f777cdbe11281ccc68ffa30bd7ea34cdf4ddbec6",
-  "source_hash": "blake3:a904c0971a4d9e93a7afd8454b2db7fd5f403fd4f0fd920602bcb821c070c842",
+  "source_hash": "blake3:fe64655f0669c2913c6598a7ce27a52cb3d310d331b4a7f79cd83c6b76095c9e",
   "license": "Apache-2.0",
-  "abi": 14,
+  "abi": 15,
   "patches": [],
   "languages": [
     "wit"

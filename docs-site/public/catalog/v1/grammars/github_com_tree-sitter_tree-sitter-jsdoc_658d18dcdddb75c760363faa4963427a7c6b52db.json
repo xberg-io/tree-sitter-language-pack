@@ -2,9 +2,9 @@
   "kind": "git",
   "repo": "https://github.com/tree-sitter/tree-sitter-jsdoc",
   "rev": "658d18dcdddb75c760363faa4963427a7c6b52db",
-  "source_hash": "blake3:99a95c4713cf657f89febeb7bf76ce7df0f8e453a0a881f1d08835e2ed431359",
+  "source_hash": "blake3:d30501232b1f866ec6410e28d3c91908f82cf3ad10d755832ed9033be1294a2f",
   "license": "MIT",
-  "abi": 14,
+  "abi": 15,
   "patches": [],
   "languages": [
     "jsdoc"

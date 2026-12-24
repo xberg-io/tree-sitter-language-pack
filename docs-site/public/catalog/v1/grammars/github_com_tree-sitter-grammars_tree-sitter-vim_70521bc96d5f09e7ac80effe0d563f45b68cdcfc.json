@@ -2,9 +2,9 @@
   "kind": "git",
   "repo": "https://github.com/tree-sitter-grammars/tree-sitter-vim",
   "rev": "70521bc96d5f09e7ac80effe0d563f45b68cdcfc",
-  "source_hash": "blake3:734ddd65369851667ab578e74d9f183a5596cea72977069f82d7baf228c9f736",
+  "source_hash": "blake3:c287d8a00d256477826e215f7948311cfb7c1d170bd22ae3ba7835d4c3ae94cd",
   "license": "MIT",
-  "abi": 14,
+  "abi": 15,
   "patches": [],
   "languages": [
     "vim"

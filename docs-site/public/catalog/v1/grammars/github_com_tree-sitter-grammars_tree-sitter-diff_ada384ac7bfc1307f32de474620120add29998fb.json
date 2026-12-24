@@ -2,9 +2,9 @@
   "kind": "git",
   "repo": "https://github.com/tree-sitter-grammars/tree-sitter-diff",
   "rev": "ada384ac7bfc1307f32de474620120add29998fb",
-  "source_hash": "blake3:0a20ffc053730ded3135bdb0e8c995b4f436e1edbf24b934d31323c9fcbb4d10",
+  "source_hash": "blake3:337a77cff777e3e8087b699d59fae50818f77fcc0a237e7ee277217e89d47feb",
   "license": "MIT",
-  "abi": 14,
+  "abi": 15,
   "patches": [],
   "languages": [
     "diff"

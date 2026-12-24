@@ -5,11 +5,11 @@
     "ps",
     "eps"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-postscript@2d88ced02818483ac0d0c6d8a5cefed37b0e04b2",
+  "grammar": "github.com/grammar-grove/tree-sitter-postscript@98d0f32e8bf25eed6673ff231a7a92897780e6bb",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-postscript@2d88ced02818483ac0d0c6d8a5cefed37b0e04b2"
+    "github.com/grammar-grove/tree-sitter-postscript@98d0f32e8bf25eed6673ff231a7a92897780e6bb"
   ],
-  "queries_hash": "blake3:536157651101babe24c9486f2bca24c0eb8805f6a17483e2949fac176aae188b",
+  "queries_hash": "blake3:bec8caeadf21ce6d9f354f009498c80ff31e943fc52919e445e92cf2f75a092f",
   "query_kinds": [
     "tags.scm"
   ],

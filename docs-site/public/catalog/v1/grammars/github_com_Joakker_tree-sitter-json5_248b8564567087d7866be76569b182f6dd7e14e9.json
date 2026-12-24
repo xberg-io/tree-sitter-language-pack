@@ -2,9 +2,9 @@
   "kind": "git",
   "repo": "https://github.com/Joakker/tree-sitter-json5",
   "rev": "248b8564567087d7866be76569b182f6dd7e14e9",
-  "source_hash": "blake3:b578fcf66bf164743428d8808abbee63ea89299827a20f54446ebca9aa01a7d3",
+  "source_hash": "blake3:7098efb7c64779d69db47a89b21d0e47e95fa6c851cbbfef73918f194f84e7ef",
   "license": "MIT",
-  "abi": 14,
+  "abi": 15,
   "patches": [],
   "languages": [
     "json5"

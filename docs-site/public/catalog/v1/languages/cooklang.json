@@ -13,5 +13,5 @@
   "tags_status": "not-applicable",
   "tags_reason": "recipe text whose @ingredients, #cookware and ~timers are inline mentions, not named declarations",
   "tags_kinds": [],
-  "status": "maintained"
+  "status": "pinned-only"
 }

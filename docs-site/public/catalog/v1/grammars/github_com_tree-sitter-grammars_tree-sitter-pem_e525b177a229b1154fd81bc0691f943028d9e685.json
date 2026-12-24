@@ -2,9 +2,9 @@
   "kind": "git",
   "repo": "https://github.com/tree-sitter-grammars/tree-sitter-pem",
   "rev": "e525b177a229b1154fd81bc0691f943028d9e685",
-  "source_hash": "blake3:65fc5a09c1cfbd2a462208c9b41b9abf319369ca503504887914a016d1290942",
+  "source_hash": "blake3:3fdc4b6b75116a84f0cba695df4f668c956dc380bc87d16135375b8618c87594",
   "license": "MIT",
-  "abi": 14,
+  "abi": 15,
   "patches": [],
   "languages": [
     "pem"

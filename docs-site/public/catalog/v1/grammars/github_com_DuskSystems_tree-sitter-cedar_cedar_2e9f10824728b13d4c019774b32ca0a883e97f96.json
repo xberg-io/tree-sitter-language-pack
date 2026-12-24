@@ -3,9 +3,9 @@
   "repo": "https://github.com/DuskSystems/tree-sitter-cedar",
   "rev": "2e9f10824728b13d4c019774b32ca0a883e97f96",
   "directory": "cedar",
-  "source_hash": "blake3:168033894dcdf456abdea4b940670fb7da5e622ba47d029d64974210ef337e8f",
+  "source_hash": "blake3:63ca70853ed583a66ee46ffbeeae410e424005a7bb27a5193f03514882ed2363",
   "license": "Apache-2.0",
-  "abi": 14,
+  "abi": 15,
   "patches": [],
   "languages": [
     "cedar"

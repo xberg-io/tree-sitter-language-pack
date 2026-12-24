@@ -2,9 +2,9 @@
   "kind": "git",
   "repo": "https://github.com/Hubro/tree-sitter-robot",
   "rev": "85c0bf63b7146292404974e6b01d3f5cb2c80708",
-  "source_hash": "blake3:a7b597d2de830692b2e46976c967e8cf1cc10df07bf709aea307c70d5da3dbb8",
+  "source_hash": "blake3:cf3f21809c58ad02a801b47a30381594a555cfce563806cd78d6409306d741b7",
   "license": "ISC",
-  "abi": 14,
+  "abi": 15,
   "patches": [],
   "languages": [
     "robot"

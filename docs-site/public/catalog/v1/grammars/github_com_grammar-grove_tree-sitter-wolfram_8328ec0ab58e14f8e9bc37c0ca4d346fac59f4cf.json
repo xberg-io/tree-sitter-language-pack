@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-wolfram",
+  "rev": "8328ec0ab58e14f8e9bc37c0ca4d346fac59f4cf",
+  "source_hash": "blake3:b07d3c22ea5fa609b5d1f0d105af1f94fc42be8939af4baf0d5db95dd99a2f7f",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "wolfram"
+  ],
+  "status": "maintained"
+}
