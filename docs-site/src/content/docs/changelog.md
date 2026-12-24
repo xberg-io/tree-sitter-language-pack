@@ -119,7 +119,8 @@ The pack has 423 languages, down from 426.
     `_type` supertype is gone, and generic methods parse.
   - `julia`: the `_definition` and `_statement` supertypes are gone.
   - `nix` comes from [numtide/tree-sitter-nix](https://github.com/numtide/tree-sitter-nix): `line_comment`,
-    `block_comment` and `doc_comment` nodes are new. It now bundles folds and indents queries.
+    `block_comment` and `doc_comment` nodes are new, and `comment` is now a supertype:
+    no node has that kind, while `(comment)` in a query still matches. It now bundles folds and indents queries.
   - `po` and `gomod` come from [Grammar Orchard](https://github.com/grammar-orchard). Their C symbols are
     `tree_sitter_po_orchard` and `tree_sitter_gomod_orchard`. `gomod` splits the `exclude`, `ignore`,
     `replace`, `require`, `retract` and `tool` directives into `_single` and `_multi` nodes, and parses `godebug`.
