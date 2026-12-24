@@ -118,7 +118,7 @@ void main() {
   group('registry (statically compiled "nim", no network required)', () {
     test('should_report_statically_compiled_language_as_available', () async {
       final result = await (await TreeSitterLanguagePackBridge.packWithConfig())
-          .hasLanguage('nim');
+          .hasLanguage(name: 'nim');
       expect(
         result,
         isTrue,
@@ -128,7 +128,7 @@ void main() {
 
     test('should_report_unknown_language_as_unavailable', () async {
       final result = await (await TreeSitterLanguagePackBridge.packWithConfig())
-          .hasLanguage('totally-bogus-language-name');
+          .hasLanguage(name: 'totally-bogus-language-name');
       expect(result, isFalse);
     });
 
@@ -169,7 +169,7 @@ void main() {
     // assumed from another language's doc example.
     test('should_parse_nim_source_to_a_module_root_node', () async {
       final parser = await (await TreeSitterLanguagePackBridge.packWithConfig())
-          .parser('nim');
+          .parser(name: 'nim');
       final tree = await parser.parse(source: 'echo "hello"');
       expect(
         tree,
@@ -224,7 +224,7 @@ void main() {
       () async {
         await expectLater(
           (await TreeSitterLanguagePackBridge.packWithConfig()).parser(
-            'this-language-does-not-exist-anywhere',
+            name: 'this-language-does-not-exist-anywhere',
           ),
           throwsA(anything),
         );
