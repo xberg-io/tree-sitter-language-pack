@@ -1,5 +1,5 @@
 [workspace]
-alef_version = "1.0.2"
+alef_version = "1.0.3"
 languages = [
   "python",
   "node",
@@ -1131,7 +1131,7 @@ e2e = "cd e2e/python && TSLP_LINK_MODE=static TSLP_LANGUAGES=mojo,nim,norg uv ru
 
 [crates.test.node]
 precondition = "command -v node >/dev/null 2>&1 && command -v pnpm >/dev/null 2>&1 && command -v napi >/dev/null 2>&1"
-before = "cd crates/ts-pack-core-node && TSLP_LINK_MODE=static TSLP_LANGUAGES=mojo,nim,norg napi build --platform --release"
+before = "cd crates/ts-pack-core-node && TSLP_LINK_MODE=static TSLP_LANGUAGES=mojo,nim,norg napi build --platform --release --no-js"
 command = "cd crates/ts-pack-core-node && node -e \"const { Pack } = require('./'); console.log('OK:', Pack.new().availableLanguages().length)\""
 e2e = "cd e2e/node && pnpm install && node ./node_modules/vitest/vitest.mjs run --fileParallelism=false"
 
