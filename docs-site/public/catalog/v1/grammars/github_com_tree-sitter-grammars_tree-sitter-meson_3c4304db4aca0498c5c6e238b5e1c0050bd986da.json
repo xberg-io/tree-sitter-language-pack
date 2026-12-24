@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/tree-sitter-grammars/tree-sitter-meson",
+  "rev": "3c4304db4aca0498c5c6e238b5e1c0050bd986da",
+  "source_hash": "blake3:8883859d5f63204f4966f98e00f3d0d8cdd10746d4e40a94a59c79e35ec78c87",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "meson"
+  ],
+  "status": "maintained"
+}

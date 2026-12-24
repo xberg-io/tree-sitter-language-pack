@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/stefanvanburen/tree-sitter-go",
+  "rev": "cdcf601f23c1101bd614b7cd2077ca4801a4ff65",
+  "source_hash": "blake3:30fa8b5c2cc3e04073df2c5dc7b8e75dba90155fe861db4aa785a77e2863a820",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "go"
+  ],
+  "status": "maintained"
+}

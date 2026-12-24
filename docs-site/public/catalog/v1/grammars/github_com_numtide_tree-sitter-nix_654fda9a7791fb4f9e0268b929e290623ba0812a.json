@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/numtide/tree-sitter-nix",
+  "rev": "654fda9a7791fb4f9e0268b929e290623ba0812a",
+  "source_hash": "blake3:17b14c0eab2ac6e752c401f56939388091bb3b42616ba7d5247405a9b3415258",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "nix"
+  ],
+  "status": "maintained"
+}

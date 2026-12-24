@@ -4,11 +4,11 @@
   "extensions": [
     "mojo"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-mojo@02d4b36ad6b163af93ef94c6f228a684b2c2afb1",
+  "grammar": "github.com/grammar-grove/tree-sitter-mojo@9b25b6983206f9876ab9824ce332eea40165ea0e",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-mojo@02d4b36ad6b163af93ef94c6f228a684b2c2afb1"
+    "github.com/grammar-grove/tree-sitter-mojo@9b25b6983206f9876ab9824ce332eea40165ea0e"
   ],
-  "queries_hash": "blake3:c542a8e2e6c28591b6efe100a4f9b5383c88f1e6f7686d631cb7bac7f07ecf61",
+  "queries_hash": "blake3:3834ff181e9ca12161dad0f224f4299dce8cd90e2fe554cb193dbb8983b59ef5",
   "query_kinds": [
     "highlights.scm",
     "tags.scm"
@@ -16,6 +16,8 @@
   "tags_status": "tags",
   "tags_kinds": [
     "class",
+    "constant",
+    "enum",
     "function",
     "interface",
     "method"

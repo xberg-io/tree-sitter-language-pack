@@ -8,7 +8,7 @@
   "grammars": [
     "github.com/tree-sitter-grammars/tree-sitter-svelte@ae5199db47757f785e43a14b332118a5474de1a2"
   ],
-  "queries_hash": "blake3:d8b2d628ce755da0edbf683e8ece2793c0faade23c43d1aef4380c92f457b25a",
+  "queries_hash": "blake3:0534ac3e3c4275c94393fdacf0ddf474b2a23d7d4108dffeeeba783afd71269b",
   "query_kinds": [
     "folds.scm",
     "highlights.scm",

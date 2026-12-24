@@ -4,9 +4,9 @@
   "extensions": [
     "ldif"
   ],
-  "grammar": "github.com/kepet19/tree-sitter-ldif@0a917207f65ba3e3acfa9cda16142ee39c4c1aaa",
+  "grammar": "github.com/kkmp-dk/tree-sitter-ldif@0a917207f65ba3e3acfa9cda16142ee39c4c1aaa",
   "grammars": [
-    "github.com/kepet19/tree-sitter-ldif@0a917207f65ba3e3acfa9cda16142ee39c4c1aaa"
+    "github.com/kkmp-dk/tree-sitter-ldif@0a917207f65ba3e3acfa9cda16142ee39c4c1aaa"
   ],
   "queries_hash": "blake3:e9e2e11e356395acced36ffeef15b2eb2904f7ba964ca47506e18c32fbf9fb7d",
   "query_kinds": [

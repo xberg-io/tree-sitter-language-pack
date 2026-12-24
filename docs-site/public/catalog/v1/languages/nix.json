@@ -4,13 +4,15 @@
   "extensions": [
     "nix"
   ],
-  "grammar": "github.com/nix-community/tree-sitter-nix@a122db16a4d7886c838f5ecc2183d38e35fdb921",
+  "grammar": "github.com/numtide/tree-sitter-nix@654fda9a7791fb4f9e0268b929e290623ba0812a",
   "grammars": [
-    "github.com/nix-community/tree-sitter-nix@a122db16a4d7886c838f5ecc2183d38e35fdb921"
+    "github.com/numtide/tree-sitter-nix@654fda9a7791fb4f9e0268b929e290623ba0812a"
   ],
-  "queries_hash": "blake3:fef7127eacea9a0b672749014010bca87dcea203621f0a8c2c46e66f582c8b2d",
+  "queries_hash": "blake3:029d23d382c500d8af1b4d540e47b01b68a2e3b1bedb4f16995b949ab3f30a2a",
   "query_kinds": [
+    "folds.scm",
     "highlights.scm",
+    "indents.scm",
     "injections.scm",
     "locals.scm",
     "tags.scm"

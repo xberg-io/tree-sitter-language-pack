@@ -8,7 +8,7 @@
   "grammars": [
     "github.com/JoranHonig/tree-sitter-solidity@048fe686cb1fde267243739b8bdbec8fc3a55272"
   ],
-  "queries_hash": "blake3:a5f4f7f17248eb8a386863f62eba2506f39ddcc46deb9b0a1ba99723e4d8a889",
+  "queries_hash": "blake3:484d35956f15412a73c125fdbbd3805d3cd0fb79edb1daa4ea4f03f30f546b0f",
   "query_kinds": [
     "highlights.scm",
     "locals.scm",

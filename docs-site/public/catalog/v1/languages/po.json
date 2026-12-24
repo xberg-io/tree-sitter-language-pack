@@ -5,9 +5,9 @@
     "po",
     "pot"
   ],
-  "grammar": "github.com/tree-sitter-grammars/tree-sitter-po@bd860a0f57f697162bf28e576674be9c1500db5e",
+  "grammar": "github.com/grammar-orchard/tree-sitter-po-orchard@e1d68d80d3bf6aa12019e941102ab3d1312bf9e0",
   "grammars": [
-    "github.com/tree-sitter-grammars/tree-sitter-po@bd860a0f57f697162bf28e576674be9c1500db5e"
+    "github.com/grammar-orchard/tree-sitter-po-orchard@e1d68d80d3bf6aa12019e941102ab3d1312bf9e0"
   ],
   "queries_hash": "blake3:967d2892ff20cfa71713454a2bc4cf731bcc08e4fb356511a493fe9ba59289cb",
   "query_kinds": [

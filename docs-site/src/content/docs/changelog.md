@@ -14,6 +14,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [2.3.0] - 2026-12-24
 
+2.3.0 is a minor release although it breaks compatibility, which the pack's rule would make a major one. The
+breaking items are the changed binding results, the removed `systemverilog`, `ld` and `x86asm` parsers, the new
+detection of `.asm` and `.ld`, the tree-sitter 0.25 runtime for `Language` passthrough, the changed C symbols of
+`po` and `gomod`, and the parse tree changes listed below.
+
 ### Breaking changes in the bindings
 
 The bindings are generated with Alef 1.0, which changes what some of them return.
@@ -110,6 +115,16 @@ The pack has 423 languages, down from 426.
     new node types for constructs that were errors or folded into other nodes.
   - `tsql`: the `operator` node is gone; `ALTER INDEX`, `BACKUP` and permission statements have nodes.
   - `nasm`, `verilog`, `crystal`, `make`, `less`, `hoon`, `norg` and `agda`: new node types.
+  - `go` comes from [stefanvanburen/tree-sitter-go](https://github.com/stefanvanburen/tree-sitter-go): the
+    `_type` supertype is gone, and generic methods parse.
+  - `julia`: the `_definition` and `_statement` supertypes are gone.
+  - `nix` comes from [numtide/tree-sitter-nix](https://github.com/numtide/tree-sitter-nix): `line_comment`,
+    `block_comment` and `doc_comment` nodes are new. It now bundles folds and indents queries.
+  - `po` and `gomod` come from [Grammar Orchard](https://github.com/grammar-orchard). Their C symbols are
+    `tree_sitter_po_orchard` and `tree_sitter_gomod_orchard`. `gomod` splits the `exclude`, `ignore`,
+    `replace`, `require`, `retract` and `tool` directives into `_single` and `_multi` nodes, and parses `godebug`.
+  - `lua` comes from [tree-sitter-grammars](https://github.com/tree-sitter-grammars/tree-sitter-lua): Lua 5.5
+    syntax and `operator` fields.
   - `java`, `julia`, `go`, `python` and `templ`: `node-types.json` groups supertypes differently.
 - Fixes from the forks: `abnf` accepts LF line endings, not only CRLF; `beancount` accepts `date.min` and
   `date.max`; `graphql` parses string escapes; `koka` accepts `ctl op()` without parameters; `tlaplus` accepts
@@ -127,14 +142,14 @@ The pack has 423 languages, down from 426.
   `BSD-3-Clause AND MIT`, `tsql`, `postscript` and `nasm` are `BSD-2-Clause AND MIT`, `yul` is `ISC AND MIT`,
   `motoko` and `aiken` are `Apache-2.0 AND MIT`, `proverif` is `0BSD AND MIT`, `gitcommit` is `MIT` (was WTFPL), and `perl` is
   `MIT AND BSD-3-Clause AND Artistic-1.0-Perl`, which describes scanner code earlier releases already shipped.
-- No grammar is left out of a WebAssembly build by default; `TSLP_WASM_SKIP_GRAMMARS` still leaves out the ones
-  you list.
+- No grammar is skipped by name in a WebAssembly build by default, but the 48 MiB parser size limit applies and
+  still drops `norg`. `TSLP_WASM_SKIP_GRAMMARS` leaves out the ones you list.
 - The Hermes agent plugin requires `mcp` 1.30.0.
 - Update 46 grammars to their latest revisions. Upstream node changes can affect queries you wrote yourself; the larger ones are in `amber`, `csharp` and `vim`, where `const` now parses as a `let_statement`. `unison` stays on its previous revision: the newer one parses a record type that follows a sum type as a term definition.
 
 ### Fixed
 
-- The `flatbuffers` and `vhdl` highlights queries compile; both failed before.
+- The `flatbuffers`, `vhdl` and `solidity` highlights queries compile; they failed before.
 - Parse valid `bash`, `make` and `sql` input that gave ERROR nodes or the wrong tree (#269): newline-separated
   assignments and three-stage pipelines no longer absorb the next line, `coproc` parses as a statement, `make`
   accepts parentheses inside function calls, and `sql` accepts identity columns and `$name` parameters.

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-vala",
+  "rev": "d5c6a8bd37380e288d8cdb0d61cab41843291fe0",
+  "source_hash": "blake3:4ba71f9057f6f8dedc0cb8637b78618a615ddc67abba9c9c05c6d813806f2f76",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "vala"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/elm-tooling/tree-sitter-elm",
+  "rev": "e1e8fea161a1e66f3997855d316be2a43e4e956f",
+  "source_hash": "blake3:74ec3f73a3160a2f5849331fbed61be7d42d98c2d0d4507a775bf2faf226f0c7",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "elm"
+  ],
+  "status": "maintained"
+}

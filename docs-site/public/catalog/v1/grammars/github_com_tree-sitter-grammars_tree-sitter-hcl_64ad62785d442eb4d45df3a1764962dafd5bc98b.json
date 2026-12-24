@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/tree-sitter-grammars/tree-sitter-hcl",
+  "rev": "64ad62785d442eb4d45df3a1764962dafd5bc98b",
+  "source_hash": "blake3:eceeec071faca457c537a385087afe3f073c74ef5aeae7a31916ccf8044fdab1",
+  "license": "Apache-2.0",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "hcl"
+  ],
+  "status": "maintained"
+}

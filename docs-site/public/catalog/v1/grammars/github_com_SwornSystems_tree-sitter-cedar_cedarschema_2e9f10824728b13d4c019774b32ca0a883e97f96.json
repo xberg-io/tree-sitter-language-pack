@@ -1,0 +1,14 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/SwornSystems/tree-sitter-cedar",
+  "rev": "2e9f10824728b13d4c019774b32ca0a883e97f96",
+  "directory": "cedarschema",
+  "source_hash": "blake3:0530ef700c7d24768c7fd32f995434a1a0d67217a52551f2749331f619556304",
+  "license": "Apache-2.0",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "cedarschema"
+  ],
+  "status": "maintained"
+}

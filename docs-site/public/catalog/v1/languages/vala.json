@@ -5,9 +5,9 @@
     "vala",
     "vapi"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-vala@1ba6726def63e9d5d66fa105533e602013877b9c",
+  "grammar": "github.com/grammar-grove/tree-sitter-vala@d5c6a8bd37380e288d8cdb0d61cab41843291fe0",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-vala@1ba6726def63e9d5d66fa105533e602013877b9c"
+    "github.com/grammar-grove/tree-sitter-vala@d5c6a8bd37380e288d8cdb0d61cab41843291fe0"
   ],
   "queries_hash": "blake3:f2f7e58648165dd2a72d7a6c87b143aea64c0602f842d95d725f06837a412f9f",
   "query_kinds": [

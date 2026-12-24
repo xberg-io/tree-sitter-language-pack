@@ -257,7 +257,7 @@ Of 423 languages: tags: **311**, not applicable: **112**, grammar blocked: **0**
 | Meson (`meson`) | Tags | variable |
 | Metamath (`metamath`) | Tags | function, variable |
 | Mlir (`mlir`) | Tags | function, module |
-| Mojo (`mojo`) | Tags | class, function, interface, method |
+| Mojo (`mojo`) | Tags | class, constant, enum, function, interface, method |
 | Moonbit (`moonbit`) | Tags | class, constant, constructor, enum, field, function, interface, method, type, variable |
 | Motoko (`motoko`) | Tags | class, constant, function, method, module, type, variable |
 | Move (`move`) | Tags | function, module |

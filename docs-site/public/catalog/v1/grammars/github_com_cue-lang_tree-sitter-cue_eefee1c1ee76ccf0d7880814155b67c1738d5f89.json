@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/cue-lang/tree-sitter-cue",
+  "rev": "eefee1c1ee76ccf0d7880814155b67c1738d5f89",
+  "source_hash": "blake3:b1a3f9ccd8b7a398f3c10a20dd5ffd7e33ceb16d1cf54866af06fe8d2f3e22b5",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "cue"
+  ],
+  "status": "maintained"
+}
