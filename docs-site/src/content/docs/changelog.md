@@ -12,7 +12,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-## [2.3.0] - 2026-12-23
+## [2.3.0] - 2026-12-24
 
 ### Breaking changes in the bindings
 
@@ -20,6 +20,8 @@ The bindings are generated with Alef 1.0, which changes what some of them return
 
 - Python: `Pack.process` and `Pack.configuration` return the public `ProcessResult` and `PackConfig` dataclasses
   instead of the native objects. The dataclasses have no `to_json`.
+- Python: `CodeChunk.metadata`, `ProcessResult.metrics` and the `span` field of the result types are typed as
+  required, so type checkers no longer accept or ask for a `None` check on them.
 - Elixir: results with defaults are `%TreeSitterLanguagePack.<Type>{}` structs instead of plain maps.
   `result.field` and map patterns keep working; `result[:field]`, `Enum` functions and `==` against a map do not.
   A defaulted field left unset in a struct you build is `:"$alef_default"` instead of `nil`, and `Jason.encode!`
@@ -59,6 +61,7 @@ The bindings are generated with Alef 1.0, which changes what some of them return
   asking for `from: "0.25.0"` no longer resolve.
 - Tags queries for `amber`, `csharp` (`?.` calls) and `vim` (`const`, user commands) match the updated grammars.
 - Python: the `SupportedLanguage` type lists all 426 languages again instead of omitting the 55 added in 2.0.
+- Building from a checkout without `parsers/` retries a failing grammar clone for longer before giving up.
 
 ## [2.2.0] - 2026-12-11
 
