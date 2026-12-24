@@ -1398,15 +1398,15 @@ jobs:
       - name: Setup Node.js
         uses: xberg-io/actions/setup-mise@v1
         with:
-          install-args: node
+          install-args: node pnpm
 
       - name: Install E2E dependencies
         working-directory: e2e/wasm
-        run: npm install
+        run: pnpm install --frozen-lockfile
 
       - name: Run E2E tests
         working-directory: e2e/wasm
-        run: npx vitest run
+        run: pnpm exec vitest run
 
   test-go:
     name: Test Go
