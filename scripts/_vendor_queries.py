@@ -40,6 +40,7 @@ def _is_skip_path(path: Path) -> bool:
 
 def _get_editor_score(name: str) -> int:
     """Get priority score based on editor name (0 if not editor)."""
+    name = name.lower()
     if "nvim" in name or "neovim" in name:
         return 4
     if "helix" in name:
@@ -190,6 +191,7 @@ def _collect_query_candidates(vendor_repo: Path) -> dict[str, list[Path]]:
         filename = scm_file.name
         if filename in QUERY_TYPES:
             all_scm_files[filename].append(scm_file)
+
     return all_scm_files
 
 
@@ -212,6 +214,12 @@ def _has_own_queries_dir(all_scm_files: dict[str, list[Path]], vendor_repo: Path
         for candidates in all_scm_files.values()
         for candidate in candidates
     )
+
+
+def _is_self_contained_own_query(candidate: Path, relative: Path) -> bool:
+    if "node_modules" in relative.parts:
+        return False
+    return not candidate.read_text(encoding="utf-8", errors="replace").lstrip().startswith("; inherits:")
 
 
 def _select_best_query(
@@ -245,6 +253,12 @@ def _select_best_query(
     if has_own_queries_dir and all(_score_query_candidate(rel, directory) != 1 for _, rel in eligible):
         print(f"Skipping {language_name} {query_type}: not provided by {directory}/queries")
         return None
+
+    # ~keep `generate` runs `npm install` in the checkout, so a base grammar's queries under
+    # ~keep node_modules/ would outrank the grammar's own `queries/<language>/` files. A
+    # ~keep self-contained own file wins; one that only extends its base with `; inherits:` does
+    # ~keep not, because the pack does not resolve that directive.
+    eligible = [(c, r) for c, r in eligible if _is_self_contained_own_query(c, r)] or eligible
 
     scored = [(candidate, _score_query_candidate(rel, directory)) for candidate, rel in eligible]
     scored.sort(key=lambda x: x[1])
