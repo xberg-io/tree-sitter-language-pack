@@ -16,6 +16,10 @@ run = [
   # entries are `link:` deps, so this resolves offline and touches only those specifiers.
   "pnpm install --lockfile-only",
   { task = "alef:regenerate" },
+  # ~keep The shared regenerate task leaves `alef docs` out, but the reference pages carry the
+  # version badge, so without this `alef:verify:strict` below fails on every bump. Snippet
+  # validation is what makes `alef docs` abort half-written; `alef snippets check` runs it in CI. ~keep
+  "alef docs --skip-snippet-validation",
   # Sync the coding-agent plugin: pin plugin/.ai-rulez/config.plugins.toml [plugin].version
   # to core, then regenerate the per-runtime bundles under plugin/ and the public
   # skills export under skills/ from it. ~keep
