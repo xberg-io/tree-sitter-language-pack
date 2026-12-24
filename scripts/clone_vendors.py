@@ -56,10 +56,18 @@ from _vendor_sources import (
     validate_repo_url,
     validate_rev,
 )
-from anyio import Path as AsyncPath
-from anyio import run_process
-from anyio.to_thread import run_sync
-from git import GitCommandError, Repo
+
+try:
+    from anyio import Path as AsyncPath
+    from anyio import run_process
+    from anyio.to_thread import run_sync
+    from git import GitCommandError, Repo
+except ModuleNotFoundError as error:
+    # ~keep build.rs falls back to a bare `python3` after `uv run` fails. A traceback there reads as
+    # ~keep the cause of the failure, when the cause is whatever stopped the `uv run` above it.
+    raise SystemExit(
+        f"{sys.executable} lacks this script's dependencies ({error}); run it with `uv run scripts/clone_vendors.py`"
+    ) from None
 
 _project_root = Path(__file__).parent.parent
 
@@ -433,8 +441,8 @@ async def clone_repository(repo_url: str, branch: str | None, language_name: str
     if not rev:
         kwargs["depth"] = 1
 
-    max_attempts = 3
-    backoff_delays = [2, 4, 8]
+    backoff_delays = [2, 4, 8, 16]
+    max_attempts = len(backoff_delays) + 1
 
     for attempt in range(max_attempts):
         try:
