@@ -54,7 +54,7 @@
     "build-node": "a2b2b3fc053056f110256f1a402ee0f2b70ec12906fb55910b3daaac41aa5c4a",
     "test-node": "6ddbc826177ed4611fb7911de53af721026fdaf53bd7334f0552b690ec7e6615",
     "build-wasm": "5d5e7f4858ce3fd39bd721a854bd9f9daa91f92c7b138cdc77a9dba14a9744d5",
-    "test-wasm": "f60a670490b5d9a1a4cd30165b245de49fa014fc25da8f876d780d1028070dae",
+    "test-wasm": "03e63cee1e21dc165555bb045d07884c74c31e7e8ab7c0067398b313c8e0620e",
     "test-go": "03463c73f946adf76e038f4719d9478efd2881ac2b11f5cea5ecf1f26c60730e",
     "test-java": "85eec00ca7f6cb52c312499eed557d33d59545d80caa3669c00bea25c373fd81",
     "test-csharp": "7a0c1c18cccc7efcb1168b17f5d0eebbfe57fc7b0d4e78a24eb77682818b2e22",
