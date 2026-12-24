@@ -34,6 +34,7 @@ _cache_path = _project_root / "sources" / "license_cache.json"
 PERMISSIVE_LICENSES: set[str] = {
     "0BSD",
     "Apache-2.0",
+    "Artistic-1.0-Perl",
     "BlueOak-1.0.0",
     "BSD-2-Clause",
     "BSD-3-Clause",
@@ -207,18 +208,23 @@ def classify_license(spdx: str | None) -> str:
 
     Handles SPDX choice expressions ("MIT OR Apache-2.0", "MIT/Apache-2.0"):
     a dual license is permissive as long as one alternative is, because the
-    consumer picks the alternative. ~keep
+    consumer picks the alternative. A conjunction ("Apache-2.0 AND MIT") binds
+    the consumer to every part, so each part must be permissive. ~keep
     """
     if not spdx or spdx == "NOASSERTION":
         return "unknown"
 
-    alternatives = [part.strip().strip("()") for part in spdx.replace("/", " OR ").split(" OR ")]
-    alternatives = [part for part in alternatives if part]
-    if any(part in PERMISSIVE_LICENSES for part in alternatives):
+    alternatives = [_classify_conjunction(part) for part in spdx.replace("/", " OR ").split(" OR ")]
+    if "permissive" in alternatives:
         return "permissive"
-    if any(part in COPYLEFT_LICENSES for part in alternatives):
-        return "copyleft"
-    return "unknown"
+    return "copyleft" if "copyleft" in alternatives else "unknown"
+
+
+def _classify_conjunction(expression: str) -> str:
+    parts = [part.strip().strip("()") for part in expression.split(" AND ")]
+    if all(part in PERMISSIVE_LICENSES for part in parts):
+        return "permissive"
+    return "copyleft" if any(part in COPYLEFT_LICENSES for part in parts) else "unknown"
 
 
 def _check_grammars(

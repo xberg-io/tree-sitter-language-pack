@@ -70,7 +70,8 @@ The most common contribution is adding a new tree-sitter grammar.
 The grammar must:
 
 - **Be permissively licensed** — MIT, Apache-2.0, BSD-2-Clause, BSD-3-Clause,
-  ISC, or Unlicense only. We do **not** accept GPL, AGPL, LGPL, MPL, or any
+  ISC, Unlicense and the other permissive SPDX ids in `scripts/lint_grammar_licenses.py`; every part of an
+  `AND` expression must be on that list. We do **not** accept GPL, AGPL, LGPL, MPL, or any
   copyleft license. This ensures tree-sitter-language-pack can be used freely
   in any project without imposing license obligations on downstream users.
 - Have a **public Git repository**.
