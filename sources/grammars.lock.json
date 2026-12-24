@@ -5407,7 +5407,7 @@
     },
     "typst": {
       "grammar": "github.com/grammar-grove/tree-sitter-typst@1f2a377a4c2631140c61a5f5fb7fbf865b3955e1",
-      "queries_hash": "blake3:18fc1112aea7c54fed80b741824994e75aaecddfad757adb6a1babd36d68c493"
+      "queries_hash": "blake3:96421da5e94d4492d0b544d4f4ffdf15e7075e130888cfcf57c61782325844e9"
     },
     "udev": {
       "grammar": "github.com/tree-sitter-grammars/tree-sitter-udev@2fcb563a4d56a6b8e8c129252325fc6335e4acbf",

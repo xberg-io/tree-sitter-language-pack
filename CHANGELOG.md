@@ -55,6 +55,8 @@ The bindings are generated with Alef 1.0, which changes what some of them return
   `yaml` accepts multi-line single-quoted scalars and no longer errors past row 32767.
 - `plantuml` bundles highlights and injections queries, `beancount` an injections query, and the `snakemake`
   highlights cover Snakemake directives in addition to Python.
+- The `typst` injections query captures the raw block language as `@injection.language` instead of using a
+  Neovim-only directive.
 - The Hermes agent plugin requires `mcp` 1.30.0.
 - Update 46 grammars to their latest revisions. Upstream node changes can affect queries you wrote yourself; the larger ones are in `amber`, `csharp` and `vim`, where `const` now parses as a `let_statement`. `unison` stays on its previous revision: the newer one parses a record type that follows a sum type as a term definition.
 

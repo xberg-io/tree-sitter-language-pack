@@ -14767,7 +14767,7 @@
       "grammars": [
         "github.com/grammar-grove/tree-sitter-typst@1f2a377a4c2631140c61a5f5fb7fbf865b3955e1"
       ],
-      "queries_hash": "blake3:18fc1112aea7c54fed80b741824994e75aaecddfad757adb6a1babd36d68c493",
+      "queries_hash": "blake3:96421da5e94d4492d0b544d4f4ffdf15e7075e130888cfcf57c61782325844e9",
       "query_kinds": [
         "highlights.scm",
         "injections.scm",
