@@ -3,14 +3,14 @@
 //! Regression guard for `vec_u32_pop` in the typst external scanner.
 //!
 //! Upstream reads `self->vec[self->len--]`: the post-decrement returns `vec[len]`, one past
-//! the last element, and only then shortens the vector. `patches/typst/vec-u32-pop-off-by-one.patch`
-//! makes it `vec[--self->len]`.
+//! the last element, and only then shortens the vector. The Grammar Grove fork makes it
+//! `vec[--self->len]`.
 //!
 //! Nothing observable at the grammar's C ABI changes, which is why the defect survived: the
 //! length bookkeeping was already correct and every caller in the scanner discards the value.
 //! What is left is a four-byte heap over-read, and reads past the end of an allocation are
 //! usually harmless in practice — they only fault when they cross into an unmapped page. A
-//! test that waits for a signal would pass by luck here, so this file compiles the patched
+//! test that waits for a signal would pass by luck here, so this file compiles the pinned
 //! `scanner.c` into a probe library (`typst_vec_u32_pop_probe.c`) and asserts on the value
 //! `vec_u32_pop` actually returns.
 
@@ -50,7 +50,7 @@ fn scanner_source_dir() -> PathBuf {
             // ~keep A skip here would be a false pass: the whole point of this file is that the
             // ~keep defect is invisible unless this exact source is compiled and run.
             panic!(
-                "no typst scanner.c found. This test reads the patched grammar source, which a \
+                "no typst scanner.c found. This test reads the pinned grammar source, which a \
                  build materialises; run `cargo build` (optionally with TSLP_LANGUAGES=typst) \
                  first. Looked in: {}",
                 candidates
@@ -69,7 +69,7 @@ fn project_root() -> Option<PathBuf> {
     }
     let mut dir: &Path = Path::new(env!("CARGO_MANIFEST_DIR"));
     loop {
-        if dir.join("sources/language_definitions.json").exists() && dir.join("patches").is_dir() {
+        if dir.join("sources/language_definitions.json").exists() && dir.join("query-overlays").is_dir() {
             return Some(dir.to_path_buf());
         }
         dir = dir.parent()?;
@@ -84,7 +84,7 @@ fn probe_library_name() -> &'static str {
     }
 }
 
-/// Compile `typst_vec_u32_pop_probe.c` — and, through its `#include`, the patched
+/// Compile `typst_vec_u32_pop_probe.c` — and, through its `#include`, the pinned
 /// `scanner.c` — into a shared library in a fresh directory.
 fn build_probe(directory: &Path) -> PathBuf {
     let source_dir = scanner_source_dir();
@@ -184,7 +184,7 @@ fn each_pop_shortens_the_vector_by_exactly_one() {
 /// rely on inside `vec_u32_pop` is an `assert()` that this file `#define`s to `while (false);`,
 /// so it enforces nothing. With the index pre-decremented, an unguarded empty pop would take
 /// the length to `SIZE_MAX` and index `vec[SIZE_MAX]`, which is far worse than the four-byte
-/// over-read the patch removes. The vector's buffer is still allocated here, so neither form
+/// over-read the fix removes. The vector's buffer is still allocated here, so neither form
 /// faults and the difference is visible as a value. ~keep
 #[test]
 fn popping_an_empty_vector_leaves_the_length_at_zero() {

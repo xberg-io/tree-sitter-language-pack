@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-tlaplus",
+  "rev": "2667af277858a709cc94ed019e93207faa497e09",
+  "source_hash": "blake3:f3d9e3eeaab7c2ad9cda6cb9ea631a43580a63ba14a6f6dff4df7e510643fd17",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "tlaplus"
+  ],
+  "status": "maintained"
+}

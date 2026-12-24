@@ -29,7 +29,7 @@ use definitions::{
     LanguageDefinition, find_project_root, load_definitions, load_lock, selected_languages, validate_definition_keys,
 };
 use dynamic::compile_parser_dynamic;
-use patches::{apply_msvc_compat_patches, patch_grammar_sources};
+use patches::apply_msvc_compat_patches;
 use shim::{compile_utf8proc_archive, ctype_shim_assets};
 use sources::ensure_parser_sources;
 use static_link::compile_parser_static;
@@ -267,9 +267,6 @@ fn main() {
 
     // ~keep sdist installs lack local parser sources, so fetch release artifacts instead.
     let parsers_dir = ensure_parser_sources(&workspace_parsers_dir, &selected, &out_dir);
-    // ~keep Ordered before the MSVC shim: the committed diffs are exact-context and were
-    // generated against pristine upstream, while the shim is an order-insensitive substitution.
-    patch_grammar_sources(&project_root, &parsers_dir, &definitions, &selected);
     apply_msvc_compat_patches(&parsers_dir);
 
     let outcome = compile_languages(

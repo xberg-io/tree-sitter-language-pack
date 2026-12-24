@@ -10,12 +10,10 @@ name: CI Sanitize
 #   * Instrumenting all 371 grammars on every push is not affordable — clone +
 #     `tree-sitter generate` alone is a 90-minute job, and ASan roughly triples
 #     C compile time. So the surface is split:
-#   * PR/push (`regression` mode): only the grammars under `patches/`, i.e. the
-#     scanners with a committed memory-safety fix. These are the ones a patch
-#     edit or a grammar-rev bump can silently regress, and they are the cheapest
-#     possible set. Triggered only when `patches/`, `build.rs` or the registry
-#     changes, so it costs nothing on unrelated PRs.
-#   * Nightly (`rotating` mode): the patched set PLUS one shard of the registry,
+#   * PR/push (`regression` mode): only the grammars pinned from the
+#     github.com/grammar-grove forks, which carry this project's scanner
+#     memory-safety fixes. A rev bump is what can silently regress them.
+#   * Nightly (`rotating` mode): that set PLUS one shard of the registry,
 #     rotated by day-of-year over SHARD_COUNT shards, so the whole external-scanner
 #     surface is swept every SHARD_COUNT days without any single run being long.
 #
@@ -24,10 +22,6 @@ name: CI Sanitize
 # job on the pinned stable toolchain instead of requiring nightly `-Zsanitizer` +
 # `-Zbuild-std`, and the scanners are the entire target anyway — the Rust side is
 # already covered by clippy and the normal test suite.
-#
-# Patches are applied by `patch_grammar_sources` in build.rs on the default path;
-# TSLP_SKIP_GRAMMAR_PATCHES is deliberately never set here, and the run asserts the
-# patch tree was found, so this job exercises the *patched* sources.
 
 on:
   workflow_dispatch:
@@ -108,20 +102,23 @@ jobs:
           # build. ~keep
           cache-key-prefix: "rust-sanitize"
 
-      # `patches/*/` is the pinned regression set, so adding a patch automatically
-      # widens the per-PR gate with no workflow edit. The rotating shard is a stable
-      # slice of the sorted registry keyed on day-of-year, which sweeps the whole
-      # grammar surface over SHARD_COUNT days. ~keep
+      # The regression set is derived from the manifest, so repointing a grammar at a fork
+      # widens the gate with no workflow edit. The rotating shard is a stable slice of the
+      # sorted registry keyed on day-of-year, which sweeps the whole grammar surface over
+      # SHARD_COUNT days. ~keep
       - name: Select languages
         id: select
         env:
           OVERRIDE: ${{ inputs.languages }}
         run: |
           set -euo pipefail
-          test -d patches || { echo "::error::patches/ missing; the regression set would be empty"; exit 1; }
-
-          PATCHED=$(find patches -mindepth 1 -maxdepth 1 -type d -printf '%f\n' | sort | paste -sd, -)
-          test -n "$PATCHED" || { echo "::error::no patched grammars found under patches/"; exit 1; }
+          FORKS=$(python3 -c "
+          import json
+          definitions = json.load(open('sources/language_definitions.json'))
+          prefix = 'https://github.com/grammar-grove/'
+          print(','.join(sorted(n for n, d in definitions.items() if d.get('repo', '').startswith(prefix))))
+          ")
+          test -n "$FORKS" || { echo "::error::no grammar-grove grammars; the regression set would be empty"; exit 1; }
 
           if [ -n "${OVERRIDE:-}" ]; then
             MODE=override
@@ -138,9 +135,9 @@ jobs:
           print(','.join(names[shard::count]))
           " "$SHARD" "$SHARD_COUNT")
             test -n "$ROTATED" || { echo "::error::shard $SHARD of $SHARD_COUNT is empty"; exit 1; }
-            # ~keep Deduplicating is load-bearing, not cosmetic: PATCHED is a fixed set and
+            # ~keep Deduplicating is load-bearing, not cosmetic: FORKS is a fixed set and
             # ROTATED is a day-of-year shard of the whole registry, so on any day the shard
-            # happens to land on a patched grammar, a naive concatenation duplicates that
+            # happens to land on one of those grammars, a naive concatenation duplicates that
             # language in TSLP_LANGUAGES. build.rs then emits two
             # `extern "C" { fn tree_sitter_<name>() }` blocks for the same symbol and the build
             # dies with E0428 — which language duplicates changes daily with the shard, so it
@@ -157,10 +154,10 @@ jobs:
           day = int(sys.argv[3])
           offset = day % len(names)
           print(','.join(names[offset:] + names[:offset]))
-          " "$PATCHED" "$ROTATED" "$(( 10#$(date -u +%j) ))")
+          " "$FORKS" "$ROTATED" "$(( 10#$(date -u +%j) ))")
           else
             MODE=regression
-            LANGS="$PATCHED"
+            LANGS="$FORKS"
           fi
 
           COUNT=$(echo "$LANGS" | tr ',' '\n' | sort -u | wc -l)
@@ -293,14 +290,6 @@ jobs:
           fi
           if ! nm -C "$BIN" 2>/dev/null | grep -q '__ubsan_'; then
             echo "::error::$BIN contains no __ubsan_ symbols — UBSan did not take effect"
-            exit 1
-          fi
-          if grep -q 'TSLP_SKIP_GRAMMAR_PATCHES is set' build.log; then
-            echo "::error::grammar patches were skipped; this run would sanitize unpatched sources"
-            exit 1
-          fi
-          if grep -q 'grammar patch tree not found' build.log; then
-            echo "::error::patch tree was not located; patched sources were not exercised"
             exit 1
           fi
           # Symbol presence is necessary but NOT sufficient: when libasan is not first in
@@ -444,7 +433,7 @@ jobs:
               # honour `exitcode`. UBSan reaching a fatal signal prints
               # `ERROR: UndefinedBehaviorSanitizer: BUS ...` after a `DEADLYSIGNAL` line and, on
               # a platform where `abort_on_error` defaults to 1, raises SIGABRT instead of
-              # exiting 42 -- the agda indent-stack underflow fixed in `patches/agda/` did
+              # exiting 42 -- the agda indent-stack underflow did
               # exactly that. Matching only `Address|Leak` and `runtime error:` let that whole
               # class through. A parse killed by any signal is likewise a finding: the crash is
               # the result, whether or not a sanitizer got to describe it.

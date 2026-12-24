@@ -333,7 +333,7 @@ def _resolve_spdx(inline: str | None, text: str, owner_repo: str | None) -> tupl
 
 
 def _local_license_files(local: str) -> list[tuple[str, bytes]]:
-    # `local` is a repo-relative path such as ``grammars/graphql``.
+    # `local` is a repo-relative path to an in-tree grammar.
     base = _PROJECT_ROOT / local
     return [
         (str(path.relative_to(_PROJECT_ROOT)), path.read_bytes())

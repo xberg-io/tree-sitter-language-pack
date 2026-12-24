@@ -6,9 +6,9 @@
     "xqy",
     "xquery"
   ],
-  "grammar": "local:grammars/xquery",
+  "grammar": "github.com/grammar-grove/tree-sitter-xquery@f37091bd5dba2b2b409d036525fb3fedabacf6b2",
   "grammars": [
-    "local:grammars/xquery"
+    "github.com/grammar-grove/tree-sitter-xquery@f37091bd5dba2b2b409d036525fb3fedabacf6b2"
   ],
   "queries_hash": "blake3:fdf7c19d7869cf1f60a2af8cf6e1ff617d5c606594f9dfe3a23a485c1f805d93",
   "query_kinds": [

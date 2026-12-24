@@ -3,7 +3,7 @@
 //! Regression guard for the typst external scanner's serialization round-trip.
 //!
 //! `vec_u32_serialize` writes the element-count prefix and `vec_u32_deserialize` reads it back.
-//! The two must agree on the prefix width. They briefly did not: patches/typst/ narrowed the
+//! The two must agree on the prefix width. They briefly did not: a scanner fix narrowed the
 //! written prefix to `uint32_t` (4 bytes) while the reader still took `sizeof self->len`
 //! (8 bytes), so deserialization picked up 4 bytes of adjacent buffer as the high half of the
 //! count and then memmove'd that many elements off the end of tree-sitter's 1 KiB serialization

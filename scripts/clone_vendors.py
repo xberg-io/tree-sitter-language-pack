@@ -885,7 +885,7 @@ async def move_src_folder(language_name: str, directory: str | None, language_de
 async def copy_local_grammar(local_path: str, language_name: str) -> None:
     """Stage an in-repo grammar into the vendor working directory.
 
-    Local grammars are maintained in-tree (e.g. ``grammars/graphql``) instead of
+    Local grammars are maintained in-tree instead of
     being cloned from an upstream repo. Copying them into ``vendor/<lang>`` lets
     the existing generate / move-src / query-discovery pipeline run unchanged.
 
@@ -944,14 +944,6 @@ async def process_repo(
             tree_sitter_cli=tree_sitter_cli,
             force=force,
         )
-    if (
-        not local
-        and language_name == "sql"
-        and language_definition["repo"] == "https://github.com/grammar-grove/tree-sitter-sql"
-    ):
-        validate_rev(language_name, language_definition.get("rev"))
-        sql_root = vendor_directory / language_name
-        await run_process([sys.executable, "scripts/compact-parser.py", "src/parser.c"], cwd=sql_root)
     await move_src_folder(language_name=language_name, directory=directory, language_definition=language_definition)
 
     clone_dir = vendor_directory / language_name

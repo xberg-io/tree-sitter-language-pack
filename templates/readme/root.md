@@ -391,21 +391,12 @@ Contributions are welcome! See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines
 
 Join our [Discord community](https://discord.gg/xt9WY3GnKR) for questions and discussion.
 
-### In-repository grammars
+### Grammar forks
 
-The sources in [`grammars/`](grammars/) are inputs to the parser build. We maintain
-ABNF, GraphQL, Motoko, PlantUML, Promela, Reason, Wolfram Language, XQuery, and Yul
-here because their upstream grammars are effectively unmaintained, and PostScript
-because it carries a local change to its tree shape.
-
-The build fetches other grammars at pinned upstream commits, including CSS,
-Java, JavaScript, Python, and Rust from Grammar Orchard.
-
-Each directory records its upstream GitHub repository and exact import commit in
-`ATTRIBUTIONS.md` and carries the upstream `LICENSE`. Git tracks the grammar
-definitions, hand-written scanners, queries, and tests where present. The
-[vendoring script](scripts/clone_vendors.py) generates and stages the C parsers
-under `parsers/` for compilation.
+The build fetches every grammar at a pinned upstream commit. A grammar whose upstream is
+unmaintained, or that needs a fix its upstream has not taken, is fetched from its fork in
+[Grammar Grove](https://github.com/grammar-grove); report and fix grammar defects there.
+This repository holds no grammar sources or source patches.
 
 ## Sponsors
 

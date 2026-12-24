@@ -4,7 +4,7 @@
 //
 // `vec_u32_pop` is `static` and every caller in the scanner discards its return
 // value, so no built grammar library exports it and no parse can observe what
-// it returns. Compiling the patched scanner.c into this translation unit is the
+// it returns. Compiling the pinned scanner.c into this translation unit is the
 // only way to see the value itself rather than waiting for the one-past-the-end
 // read to land on an unmapped page. ~keep
 #include <stddef.h>

@@ -57,14 +57,10 @@ pub fn hash_query_files(root: &Path, overlays: &Path, language: &str) -> Result<
     Ok(hash_framed(&entries))
 }
 
-/// Hash a named byte sequence, used by the lock's patch digests.
-pub fn hash_bytes(data: &[u8]) -> String {
+/// Hash one byte sequence.
+#[cfg(test)]
+fn hash_bytes(data: &[u8]) -> String {
     format!("blake3:{}", blake3::hash(data).to_hex())
-}
-
-/// Hash a text file after newline normalization.
-pub fn hash_text(data: &[u8]) -> String {
-    hash_bytes(&normalize(data))
 }
 
 /// Frame and hash `(name, bytes)` pairs. Inputs are assumed already sorted.

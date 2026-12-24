@@ -3,16 +3,16 @@
 use anyhow::{Context, Result};
 use std::path::{Path, PathBuf};
 
-/// Walk up from the current directory to the checkout that owns `sources/` and `patches/`.
+/// Walk up from the current directory to the checkout that owns `sources/` and `query-overlays/`.
 pub fn find_project_root() -> Result<PathBuf> {
     let mut directory = std::env::current_dir().context("resolve the current directory")?;
     loop {
-        if directory.join("sources/language_definitions.json").is_file() && directory.join("patches").is_dir() {
+        if directory.join("sources/language_definitions.json").is_file() && directory.join("query-overlays").is_dir() {
             return Ok(directory);
         }
         if !directory.pop() {
             anyhow::bail!(
-                "could not find the repository root from {}; expected sources/language_definitions.json and patches/",
+                "could not find the repository root from {}; expected sources/language_definitions.json and query-overlays/",
                 std::env::current_dir().unwrap_or_default().display()
             );
         }
@@ -21,10 +21,6 @@ pub fn find_project_root() -> Result<PathBuf> {
 
 pub fn parsers_dir(root: &Path) -> PathBuf {
     root.join("parsers")
-}
-
-pub fn patches_dir(root: &Path) -> PathBuf {
-    root.join("patches")
 }
 
 pub fn overlays_dir(root: &Path) -> PathBuf {

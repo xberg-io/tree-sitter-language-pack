@@ -4,11 +4,11 @@
   "extensions": [
     "pml"
   ],
-  "grammar": "local:grammars/promela",
+  "grammar": "github.com/grammar-grove/tree-sitter-promela@554b9dfa66f67c67b2d17608e1a0b0a23396c0e9",
   "grammars": [
-    "local:grammars/promela"
+    "github.com/grammar-grove/tree-sitter-promela@554b9dfa66f67c67b2d17608e1a0b0a23396c0e9"
   ],
-  "queries_hash": "blake3:6027d5474c8b0dae7c2cfed97db7c16cdc3439a4098950f122e2e22e71f8b062",
+  "queries_hash": "blake3:3a57272fdf6e69a94d4ebc3f2fc8924346ee8d4061075bba11db01909c39f488",
   "query_kinds": [
     "highlights.scm",
     "tags.scm"

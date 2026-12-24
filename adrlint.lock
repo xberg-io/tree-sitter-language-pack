@@ -38,8 +38,8 @@ blake3 = "984ad36e1d9ac5410246a0636a6914b2383af88d71c707947594e7c72fd98b6e"
 
 [adrs."adrs/0008-compact-sql-parser-tables-during-vendoring.md"]
 number = 8
-status = "accepted"
-blake3 = "e05e98112263c49d704dfae791adc985224762132691a5b4cf426e4bc38fdd5e"
+status = "superseded"
+blake3 = "4a6ac92ee1309719cc2d99b12125da8f0cf976880e6c09eb1b2d63a049bd267e"
 
 [adrs."adrs/0009-grammar-sources-may-come-from-codeberg-and-sourcehut.md"]
 number = 9
@@ -75,3 +75,13 @@ blake3 = "a72b2b5a85c1497eff498c830c0e988ea44073ad42f1f29f42ce9efa31c5aac5"
 number = 15
 status = "accepted"
 blake3 = "c77d3886ffcdeae758782d20be7160315fa917776cf162cd61b1ab3a193fa6c1"
+
+[adrs."adrs/0018-commit-the-compacted-sql-parser-in-the-grammar-fork.md"]
+number = 18
+status = "accepted"
+blake3 = "94d0b21e9a1d84d3830a466e4c1fb0d366b27297aa67ea8254a583c874e356ff"
+
+[adrs."adrs/0019-carry-grammar-fixes-in-grammar-grove-forks-instead-of-patches.md"]
+number = 19
+status = "accepted"
+blake3 = "7beb798d41570f72a54c8fe881d69ecc2fbdf2911eb26d23d6c81fca0edbcc2b"

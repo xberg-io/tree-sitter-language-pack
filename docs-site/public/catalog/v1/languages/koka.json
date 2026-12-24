@@ -4,11 +4,11 @@
   "extensions": [
     "kk"
   ],
-  "grammar": "github.com/koka-community/tree-sitter-koka@07b1ce29a06656b552f7f198e572499062ccfffe#patches:e35cd899a576",
+  "grammar": "github.com/grammar-grove/tree-sitter-koka@2abb862a9c49886e43256966f67088bb1be502da",
   "grammars": [
-    "github.com/koka-community/tree-sitter-koka@07b1ce29a06656b552f7f198e572499062ccfffe#patches:e35cd899a576"
+    "github.com/grammar-grove/tree-sitter-koka@2abb862a9c49886e43256966f67088bb1be502da"
   ],
-  "queries_hash": "blake3:4229d9643b999794f680a69a95ac7eafdfbdf8a2a5eeb53dc9b6e5ce84436b3f",
+  "queries_hash": "blake3:71b9307f67e991ee035a4f9a81227ef7fc35fff9710053f9a8fbf14ea97ed287",
   "query_kinds": [
     "highlights.scm",
     "indents.scm",

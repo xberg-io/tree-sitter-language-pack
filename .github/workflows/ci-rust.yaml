@@ -20,7 +20,6 @@ on:
       - ".cargo/config.toml"
       - "sources/**"
       - "query-overlays/**"
-      - "patches/**"
       # The validate job's `alef verify` covers every generated binding and snippet.
       - "alef.toml"
       - "scripts/clone_vendors.py"

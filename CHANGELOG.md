@@ -35,6 +35,26 @@ The bindings are generated with Alef 1.0, which changes what some of them return
 - Source the `bash`, `c`, `dockerfile`, `make` and `sql` grammars from the
   [Grammar Grove](https://github.com/grammar-grove) forks. `make` is now ABI 14 instead of 13. `bash` adds the
   `coproc_statement` node, which changes the tree for `coproc` commands.
+- Source `abl`, `abnf`, `agda`, `beancount`, `crystal`, `djot`, `graphql`, `koka`, `koto`, `motoko`, `plantuml`,
+  `postscript`, `promela`, `reason`, `snakemake`, `tlaplus`, `typst`, `wolfram`, `xquery`, `yaml` and `yul` from
+  Grammar Grove forks too. The pack no longer carries grammar sources or source patches, and the
+  `TSLP_SKIP_GRAMMAR_PATCHES` build variable is gone. Their grammar ids in the lock and catalog change.
+- These forks change parse trees, so check queries you wrote yourself:
+  - `agda`: a rewritten layout scanner moves comments into or out of the enclosing module and record blocks.
+  - `djot`: attribute blocks followed by text and standalone inline attributes parse instead of erroring or
+    being dropped, a `class` node is new, and `![[a](b)](c)` is an image instead of a link and emphasis.
+  - `motoko`: a braced function, branch or loop body is a `block`, not an `object`.
+  - `promela`: newlines separate statements, and character literals (`char_literal`) and labels parse.
+  - `reason`: the `let_custom` node is gone; `fun_expression`, `js_member_expression`, `quoted_string` and
+    `reference_access` are new; `[%...]` and `[%%...]` extensions parse.
+  - `yul`: `functionDefinition` holds its body in a `body` field instead of being followed by a sibling block.
+  - `typst`: `⟨...⟩` in math is a `group`.
+- Fixes from the forks: `abnf` accepts LF line endings, not only CRLF; `beancount` accepts `date.min` and
+  `date.max`; `graphql` parses string escapes; `koka` accepts `ctl op()` without parameters; `tlaplus` accepts
+  `RECURSIVE` in PlusCal `define` blocks and reports two illegal forms; `wolfram` accepts a trailing `;`;
+  `yaml` accepts multi-line single-quoted scalars and no longer errors past row 32767.
+- `plantuml` bundles highlights and injections queries, `beancount` an injections query, and the `snakemake`
+  highlights cover Snakemake directives in addition to Python.
 - The Hermes agent plugin requires `mcp` 1.30.0.
 - Update 46 grammars to their latest revisions. Upstream node changes can affect queries you wrote yourself; the larger ones are in `amber`, `csharp` and `vim`, where `const` now parses as a `let_statement`. `unison` stays on its previous revision: the newer one parses a record type that follows a sum type as a term definition.
 

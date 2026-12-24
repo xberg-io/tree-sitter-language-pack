@@ -4,9 +4,9 @@
   "extensions": [
     "dj"
   ],
-  "grammar": "github.com/treeman/tree-sitter-djot@759a61896ccb2200a4becec4443e768638a21d58#patches:53dda4270e99",
+  "grammar": "github.com/grammar-grove/tree-sitter-djot@13e8e39448ce374d63ccd47c62e16d2b16651884",
   "grammars": [
-    "github.com/treeman/tree-sitter-djot@759a61896ccb2200a4becec4443e768638a21d58#patches:53dda4270e99"
+    "github.com/grammar-grove/tree-sitter-djot@13e8e39448ce374d63ccd47c62e16d2b16651884"
   ],
   "queries_hash": "blake3:2942959c5f83b59763036a2b5b999a48bb4ac57028adb7fc8f9211b3b772036f",
   "query_kinds": [

@@ -4,11 +4,11 @@
   "extensions": [
     "smk"
   ],
-  "grammar": "github.com/osthomas/tree-sitter-snakemake@68010430c3e51c0e84c1ce21c6551df0e2469f51#patches:1af902bb8f9f",
+  "grammar": "github.com/grammar-grove/tree-sitter-snakemake@647eee070e7dfea09565353fe9d9776bee798bd1",
   "grammars": [
-    "github.com/osthomas/tree-sitter-snakemake@68010430c3e51c0e84c1ce21c6551df0e2469f51#patches:1af902bb8f9f"
+    "github.com/grammar-grove/tree-sitter-snakemake@647eee070e7dfea09565353fe9d9776bee798bd1"
   ],
-  "queries_hash": "blake3:d9d8ac98d826624c25daf848ca60be04fdd9a60792075c6d3462693811468e34",
+  "queries_hash": "blake3:3bd664cbf466882e702318470e262507d75bdfe2a6b7ceebf061fc7d88b4ca79",
   "query_kinds": [
     "folds.scm",
     "highlights.scm",

@@ -1,5 +1,6 @@
 ---
-status: accepted
+status: superseded
+superseded-by: "0018"
 date: 2026-11-15
 decision-makers: ["Na'aman Hirschfeld"]
 amends: ["0003"]

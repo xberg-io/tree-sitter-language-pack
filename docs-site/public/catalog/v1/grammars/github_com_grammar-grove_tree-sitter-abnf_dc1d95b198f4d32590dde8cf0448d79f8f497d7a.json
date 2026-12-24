@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-abnf",
+  "rev": "dc1d95b198f4d32590dde8cf0448d79f8f497d7a",
+  "source_hash": "blake3:0509e04c8590805ca591a7ac996c72ea155820bc5ac0a4363a2216fab36a9ae4",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "abnf"
+  ],
+  "status": "maintained"
+}

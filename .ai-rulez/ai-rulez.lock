@@ -4,7 +4,7 @@
 version = 1
 ai_rulez_version = '5.20.0'
 scope = 'all'
-tree = 'sha256:2d6324313d401ef4a64c495e7bf7f17240d5b5afd889759c2e9c60595e35d7ed'
+tree = 'sha256:ef8c86283f14f1ad581229fc0574c796f25958bff03b84f2ba34778471e9097f'
 
 [[include]]
 name = 'xberg-bindings'
@@ -513,7 +513,7 @@ digest = 'sha256:c760b65c104a6253ff2aa0c3397fa78dde310297d462157bc16db93a79e5caf
 kind = 'context'
 id = 'area-map'
 path = 'context/area-map.md'
-digest = 'sha256:c4aaf9cc526c66de474eed2f319860424068f62130e4720d2be1c8c193ef3dcb'
+digest = 'sha256:e0806bf7ea38356d24f8eeeaa1263d523cd1705e7d8c0ab7b62cc93942db0775'
 
 [[item]]
 kind = 'rule'
@@ -539,7 +539,7 @@ kind = 'rule'
 id = 'parser-compilation'
 domain = 'parser-compilation'
 path = 'domains/parser-compilation/rules/parser-compilation.md'
-digest = 'sha256:974efd0592a30981e28f43c5665215ebb65b8d02a4364cc1417b70ec1857780e'
+digest = 'sha256:e9b4b44620bb96b3a39448e5c59442477b460995dc3d61aa858009d5f011c359'
 
 [[item]]
 kind = 'settings'

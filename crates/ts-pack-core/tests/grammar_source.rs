@@ -31,14 +31,18 @@ fn should_report_a_git_grammar_identity() {
 }
 
 #[test]
-fn should_report_a_local_grammar_without_repo_or_revision() {
+fn should_report_a_grammar_grove_fork_identity() {
     let source = language_source("graphql").expect("graphql is a known language");
-    assert_eq!(source.language, "graphql");
-    assert!(source.source_hash.starts_with("blake3:"));
-    assert!(source.repo.is_none());
-    assert!(source.rev.is_none());
-    assert!(source.directory.is_none());
-    assert!(source.grammar_id.starts_with("local:"));
+    assert_eq!(
+        source.repo.as_deref(),
+        Some("https://github.com/grammar-grove/tree-sitter-graphql")
+    );
+    assert!(source.rev.as_deref().is_some_and(|rev| rev.len() == 40));
+    assert!(
+        source
+            .grammar_id
+            .starts_with("github.com/grammar-grove/tree-sitter-graphql@")
+    );
 }
 
 #[test]

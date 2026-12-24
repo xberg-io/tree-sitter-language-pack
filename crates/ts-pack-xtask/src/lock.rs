@@ -1,17 +1,17 @@
 //! Generate and verify `sources/grammars.lock.json`.
 //!
 //! The manifest is authored; the lock is resolved state. A lock entry records the
-//! bytes the build will compile after patches, the effective query set, the SPDX
-//! license, the parser ABI, and the patch digests that produced them.
+//! bytes the build will compile, the effective query set, the SPDX license and the
+//! parser ABI.
 
 use anyhow::{Context, Result, bail};
 use schemars::JsonSchema;
 use serde::{Deserialize, Serialize};
 use std::collections::BTreeMap;
 use std::fs;
-use std::path::{Path, PathBuf};
+use std::path::Path;
 
-use crate::hash::{hash_query_files, hash_source_files, hash_text};
+use crate::hash::{hash_query_files, hash_source_files};
 use crate::manifest::{Manifest, ManifestEntry};
 use crate::project;
 
@@ -39,6 +39,8 @@ pub struct GrammarLock {
     pub source_hash: String,
     pub license: String,
     pub abi: u32,
+    /// Always empty: grammar fixes are committed in the grammar repositories. The field
+    /// stays because `grammar-lock/v1` and the catalog's v1 schema require it.
     pub patches: Vec<PatchLock>,
 }
 
@@ -97,76 +99,14 @@ fn license_for(entry: &ManifestEntry, cache: &BTreeMap<String, String>) -> Resul
         .with_context(|| format!("no SPDX license for {slug} in sources/license_cache.json"))
 }
 
-fn patch_files(patch_dir: &Path) -> Result<Vec<PathBuf>> {
-    if !patch_dir.is_dir() {
-        return Ok(Vec::new());
-    }
-    let mut files: Vec<PathBuf> = fs::read_dir(patch_dir)
-        .with_context(|| format!("read {}", patch_dir.display()))?
-        .filter_map(|entry| entry.ok().map(|entry| entry.path()))
-        .filter(|path| path.extension().and_then(|extension| extension.to_str()) == Some("patch"))
-        .collect();
-    files.sort();
-    Ok(files)
-}
-
-fn patch_lock(root: &Path, path: &Path, language: &str, expected_base: Option<&str>) -> Result<PatchLock> {
-    let data = fs::read(path).with_context(|| format!("read {}", path.display()))?;
-    let text = std::str::from_utf8(&data).with_context(|| format!("{} is not UTF-8", path.display()))?;
-    let base_rev = text
-        .lines()
-        .find_map(|line| line.strip_prefix("# tslp-base-rev:"))
-        .map(str::trim)
-        .filter(|value| !value.is_empty())
-        .with_context(|| {
-            format!(
-                "{} has no `# tslp-base-rev: <commit>` header; a patch must declare the pin it was authored against",
-                path.display()
-            )
-        })?;
-    if let Some(expected) = expected_base
-        && base_rev != expected
-    {
-        bail!(
-            "{} declares base rev {base_rev} but {language} is pinned to {expected}; rebase the patch and update its header",
-            path.display()
-        );
-    }
-    Ok(PatchLock {
-        path: path
-            .strip_prefix(root)
-            .with_context(|| format!("{} is outside the repository root", path.display()))?
-            .to_string_lossy()
-            .replace('\\', "/"),
-        blake3: hash_text(&data),
-        base_rev: base_rev.to_string(),
-    })
-}
-
-fn combined_patch_key(patches: &[PatchLock]) -> String {
-    let mut hasher = blake3::Hasher::new();
-    for patch in patches {
-        hasher.update(patch.path.as_bytes());
-        hasher.update(b"\0");
-        hasher.update(patch.blake3.as_bytes());
-        hasher.update(b"\n");
-    }
-    hasher.finalize().to_hex().chars().take(12).collect()
-}
-
-fn grammar_id(entry: &ManifestEntry, patches: &[PatchLock]) -> Result<String> {
-    let mut id = if let Some(local) = &entry.local {
+fn grammar_id(entry: &ManifestEntry) -> Result<String> {
+    Ok(if let Some(local) = &entry.local {
         format!("local:{local}")
     } else if let Some(directory) = entry.directory.as_deref() {
         format!("{}/{directory}@{}", entry.repo_key()?, entry.rev()?)
     } else {
         format!("{}@{}", entry.repo_key()?, entry.rev()?)
-    };
-    if !patches.is_empty() {
-        id.push_str("#patches:");
-        id.push_str(&combined_patch_key(patches));
-    }
-    Ok(id)
+    })
 }
 
 pub(crate) fn abi_from_parser(root: &Path) -> Option<u32> {
@@ -200,7 +140,7 @@ struct LanguageHashes {
     abi: u32,
 }
 
-fn hash_language(root: &Path, language: &str, patches: &[PathBuf]) -> Result<LanguageHashes> {
+fn hash_language(root: &Path, language: &str) -> Result<LanguageHashes> {
     let source_root = project::parsers_dir(root).join(language);
     if !source_root.is_dir() {
         bail!("parsers/{language} is missing; run the vendor clone before generating the lock");
@@ -211,7 +151,7 @@ fn hash_language(root: &Path, language: &str, patches: &[PathBuf]) -> Result<Lan
     // ~keep before `lock`. Apply them to the copy instead, so a fresh CI clone and an
     // ~keep already-built workspace produce the same hash.
     let needs_msvc_patch = crate::patches::msvc_compat_patches(language).is_some();
-    if patches.is_empty() && !needs_msvc_patch {
+    if !needs_msvc_patch {
         let abi = abi_from_parser(&source_root)
             .with_context(|| format!("parsers/{language}/src/parser.c has no LANGUAGE_VERSION"))?;
         return Ok(LanguageHashes {
@@ -227,17 +167,7 @@ fn hash_language(root: &Path, language: &str, patches: &[PathBuf]) -> Result<Lan
     let _ = fs::remove_dir_all(&temp);
     let result = (|| -> Result<LanguageHashes> {
         copy_directory(&source_root, &temp)?;
-        if !patches.is_empty() {
-            let patch_result = std::panic::catch_unwind(std::panic::AssertUnwindSafe(|| {
-                crate::patches::apply_language_patches(&temp, &project::patches_dir(root).join(language), language);
-            }));
-            if patch_result.is_err() {
-                bail!("applying patches for {language} failed");
-            }
-        }
-        if needs_msvc_patch {
-            crate::patches::apply_msvc_compat_patch_for(&temp, language).map_err(|error| anyhow::anyhow!(error))?;
-        }
+        crate::patches::apply_msvc_compat_patch_for(&temp, language).map_err(|error| anyhow::anyhow!(error))?;
         let abi =
             abi_from_parser(&temp).with_context(|| format!("patched {language} parser.c has no LANGUAGE_VERSION"))?;
         Ok(LanguageHashes {
@@ -250,7 +180,7 @@ fn hash_language(root: &Path, language: &str, patches: &[PathBuf]) -> Result<Lan
     result
 }
 
-/// Compute the lock from the manifest, vendored parsers and patches.
+/// Compute the lock from the manifest and the vendored parsers.
 pub fn generate(root: &Path, manifest: &Manifest) -> Result<Lock> {
     let removed = crate::removed::load(root)?;
     crate::removed::validate(manifest, &removed)?;
@@ -260,16 +190,8 @@ pub fn generate(root: &Path, manifest: &Manifest) -> Result<Lock> {
     let mut languages: BTreeMap<String, LanguageLock> = BTreeMap::new();
 
     for (language, entry) in manifest {
-        let patch_dir = project::patches_dir(root).join(language);
-        let files = patch_files(&patch_dir)?;
-        let expected_base = entry.rev.as_deref();
-        let patches: Vec<PatchLock> = files
-            .iter()
-            .map(|path| patch_lock(root, path, language, expected_base))
-            .collect::<Result<Vec<_>>>()?;
-
-        let id = grammar_id(entry, &patches)?;
-        let hashes = hash_language(root, language, &files)?;
+        let id = grammar_id(entry)?;
+        let hashes = hash_language(root, language)?;
         let license = license_for(entry, &licenses)?;
 
         let grammar = GrammarLock {
@@ -285,7 +207,7 @@ pub fn generate(root: &Path, manifest: &Manifest) -> Result<Lock> {
             source_hash: hashes.source_hash,
             license,
             abi: hashes.abi,
-            patches,
+            patches: Vec::new(),
         };
 
         if let Some(existing) = grammars.get(&id) {

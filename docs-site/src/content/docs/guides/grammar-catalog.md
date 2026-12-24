@@ -19,7 +19,7 @@ Each release also attaches `catalog-v1-<version>.json` and
 ## Grammars and languages are separate
 
 A **grammar** is source: repository, revision, source hash, query-independent metadata,
-license, ABI, and patches. A **language** is a name, its aliases and extensions, the
+license and ABI. A **language** is a name, its aliases and extensions, the
 query hash and query kinds it bundles, and a reference to the grammar that parses it.
 
 The split is visible in the real data:
@@ -28,8 +28,6 @@ The split is visible in the real data:
   `aheber/tree-sitter-sfapex`.
 * `typescript` and `tsx` are two languages from two directories in
   `tree-sitter/tree-sitter-typescript`.
-* A single language can have more than one grammar variant when patches differ; the
-  grammar id includes a patch-set suffix so the variants cannot be confused.
 
 ## Resolving a file extension
 

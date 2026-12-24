@@ -6,12 +6,15 @@
     "plantuml",
     "iuml"
   ],
-  "grammar": "local:grammars/plantuml",
+  "grammar": "github.com/grammar-grove/tree-sitter-plantuml@1a1baa6b00433281fd5c6d717aeca41f2e8a08ed",
   "grammars": [
-    "local:grammars/plantuml"
+    "github.com/grammar-grove/tree-sitter-plantuml@1a1baa6b00433281fd5c6d717aeca41f2e8a08ed"
   ],
-  "queries_hash": "blake3:af1349b9f5f9a1a6a0404dea36dcc9499bcb25c9adc112b7cc9a93cae41f3262",
-  "query_kinds": [],
+  "queries_hash": "blake3:8413e9896efe75537fdf6fa50e548dd647fc3295d92559125cf46301ec472901",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm"
+  ],
   "tags_status": "not-applicable",
   "tags_reason": "diagram description; the grammar exposes diagrams as generic command and block nodes with no declaration nodes, and its names are drawing data",
   "tags_kinds": [],
