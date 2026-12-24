@@ -61,6 +61,19 @@ public class CapsulePassthroughTests {
     Assert.Equal("program", rootNode.Type);
   }
 
+  [Fact]
+  public void Test_HostRuntimeLoadsAnAbi15Grammar() {
+    var language = TreeSitterLanguagePackConverter.GetLanguage("toml");
+    Assert.Equal(15u, language.AbiVersion);
+
+    using var parser = new TreeSitter.Parser();
+    parser.Language = language;
+    using var tree = parser.Parse("a = 1\n");
+
+    Assert.Equal("document", tree.RootNode.Type);
+    Assert.False(tree.RootNode.HasError);
+  }
+
   /// <summary>
   /// The capsule contract declared in alef.toml claims the pointer is
   /// borrowed-static and that TreeSitter.DotNet's destructor is an ABI-level

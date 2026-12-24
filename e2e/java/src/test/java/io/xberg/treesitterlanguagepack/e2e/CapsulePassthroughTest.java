@@ -53,4 +53,17 @@ public class CapsulePassthroughTest {
                 "JavaScript root node type must be 'program'");
         }
     }
+
+    @Test
+    void testAbi15GrammarPassthrough() throws Exception {
+        Language tomlLang = TreeSitterLanguagePack.getLanguage("toml");
+        assertEquals(15, tomlLang.getAbiVersion());
+
+        try (var parser = new Parser()) {
+            parser.setLanguage(tomlLang);
+            var tree = parser.parse("a = 1\n", InputEncoding.UTF_8);
+
+            assertEquals("document", tree.get().getRootNode().getType());
+        }
+    }
 }

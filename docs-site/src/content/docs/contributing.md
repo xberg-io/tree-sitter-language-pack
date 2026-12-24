@@ -107,7 +107,8 @@ Available fields:
 | `c_symbol`   | No       | Override for the C symbol name when it differs from the language name  |
 | `generate`   | No       | Regenerate before compiling, except oversized committed parsers |
 | `force_generate` | No | With `generate`, require regeneration even for oversized parsers; a timeout fails instead of using committed output |
-| `abi_version` | No | Generation ABI target (default `14`); the runtime supports ABI 13–15 |
+| `query_dependencies` | No | Install the npm packages of a grammar that is not generated, for queries it takes from a base grammar |
+| `abi_version` | No | Generation ABI target (default `15`); the runtime supports ABI 13–15 |
 
 ### 3. Build and test
 

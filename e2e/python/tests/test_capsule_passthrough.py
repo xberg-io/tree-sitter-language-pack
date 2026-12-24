@@ -24,3 +24,13 @@ def test_distinct_languages_parse_their_own_syntax() -> None:
     tree = parser.parse(b"const x = 1;\n")
 
     assert tree.root_node.type == "program"
+
+
+def test_host_runtime_loads_an_abi_15_grammar() -> None:
+    toml = get_language("toml")
+    assert toml.abi_version == 15
+
+    tree = tree_sitter.Parser(toml).parse(b"a = 1\n")
+
+    assert tree.root_node.type == "document"
+    assert not tree.root_node.has_error

@@ -34,14 +34,12 @@ from dataclasses import dataclass
 from pathlib import Path
 from types import MappingProxyType
 
-DEFAULT_TARGET_ABI = 14
+DEFAULT_TARGET_ABI = 15
 
 # Base URL for linking in-repo (vendored) grammar directories. A GitHub URL keeps
 # the link valid regardless of where the generated table is rendered (docs site,
 # README partials), unlike a repo-relative path.
 VENDORED_GRAMMAR_BASE_URL = "https://github.com/xberg-io/tree-sitter-language-pack/tree/main"
-
-ABI_EXEMPT_PARSER_BYTES = 24 * 1024 * 1024
 
 _ABI_MARKER_SCAN_BYTES = 4096
 
@@ -359,44 +357,35 @@ def verify_parsers_present(project_root: Path, definitions: dict[str, dict[str, 
 
 
 def _grammar_abi(project_root: Path, lang_id: str) -> int:
-    """Compute the tree-sitter ABI the shipped parser.c targets.
+    """Read the tree-sitter ABI the shipped parser.c targets.
 
-    Grammars are regenerated at the pack's default target ABI. The exception is
-    "monster" grammars whose committed ``src/parser.c`` is larger than
-    ABI_EXEMPT_PARSER_BYTES: those ship the committed file as-is, so its ABI is
-    read from the ``LANGUAGE_VERSION`` marker near the top of the file.
+    Most grammars ship the parser their source commits, so the ABI is whatever its
+    ``LANGUAGE_VERSION`` marker says.
 
     Args:
         project_root: Repository root path.
         lang_id: Language identifier matching the parsers subdirectory name.
 
     Returns:
-        The ABI version. Returns DEFAULT_TARGET_ABI only for parsers at or below
-        the exemption threshold, which are regenerated at that ABI by
-        construction -- never as a fallback for a parser it could not read.
+        The ABI version.
 
     Raises:
         FileNotFoundError: If ``parser.c`` is absent (see
             :func:`verify_parsers_present`).
         OSError: If ``parser.c`` exists but cannot be read.
-        ValueError: If an exempt parser carries no ``LANGUAGE_VERSION`` marker,
-            so its shipped ABI cannot be determined.
+        ValueError: If the parser carries no ``LANGUAGE_VERSION`` marker.
     """
     parser_path = project_root / "parsers" / lang_id / "src" / "parser.c"
 
     if not parser_path.is_file():
         raise FileNotFoundError(f"{lang_id}: {parser_path} is missing; run `mise run clone` (full, no TSLP_LANGUAGES)")
-    if parser_path.stat().st_size <= ABI_EXEMPT_PARSER_BYTES:
-        return DEFAULT_TARGET_ABI
     with parser_path.open("rb") as handle:
         head = handle.read(_ABI_MARKER_SCAN_BYTES)
 
     match = _LANGUAGE_VERSION_RE.search(head.decode("utf-8", errors="ignore"))
     if match is None:
         raise ValueError(
-            f"{lang_id}: parser.c is above the {ABI_EXEMPT_PARSER_BYTES}-byte regeneration "
-            f"threshold so it ships as-is, but no LANGUAGE_VERSION marker was found in its "
-            f"first {_ABI_MARKER_SCAN_BYTES} bytes -- its ABI cannot be determined"
+            f"{lang_id}: no LANGUAGE_VERSION marker in the first {_ABI_MARKER_SCAN_BYTES} bytes of parser.c"
         )
     return int(match.group(1))
 

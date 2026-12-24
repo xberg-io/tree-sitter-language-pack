@@ -1,7 +1,8 @@
 ---
-status: accepted
+status: superseded
 date: 2026-06-19
 decision-makers: ["Na'aman Hirschfeld"]
+superseded-by: "0020"
 ---
 
 # Generate grammars at tree-sitter ABI 14

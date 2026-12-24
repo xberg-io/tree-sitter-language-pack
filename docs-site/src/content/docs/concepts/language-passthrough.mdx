@@ -17,15 +17,15 @@ These 9 bindings return the real `Language` type from the host ecosystem's tree-
 
 | Binding     | Returns                                  | Host Package                          | Min Version |
 | ----------- | ---------------------------------------- | ------------------------------------- | ----------- |
-| **Python**  | `tree_sitter.Language` (PyCapsule)       | `tree-sitter`                         | ≥0.23       |
-| **Node.js** | `tree-sitter` npm package `Language`     | `tree-sitter`                         | latest      |
-| **Go**      | `*tree_sitter.Language`                  | `go-tree-sitter`                      | v0.24.0+    |
+| **Python**  | `tree_sitter.Language` (PyCapsule)       | `tree-sitter`                         | ≥0.25       |
+| **Node.js** | `tree-sitter` npm package `Language`     | `tree-sitter`                         | 0.25+      |
+| **Go**      | `*tree_sitter.Language`                  | `go-tree-sitter`                      | v0.25.0+    |
 | **Java**    | `io.github.treesitter.jtreesitter.Language` | `io.github.tree-sitter:jtreesitter` | 0.26.0+     |
 | **C#**      | `TreeSitter.Language`                    | `TreeSitter.DotNet`                   | 1.3.0+      |
 | **Kotlin**  | `io.github.treesitter.ktreesitter.Language` | `io.github.tree-sitter:ktreesitter` | 0.25.0+     |
-| **Swift**   | `SwiftTreeSitter.Language`                | `SwiftTreeSitter` (SwiftPM)           | 0.25.0+     |
+| **Swift**   | `SwiftTreeSitter.Language`                | `SwiftTreeSitter` (SwiftPM)           | 0.10.0+     |
 | **Zig**     | `?*const tree_sitter.Language`            | `zig-tree-sitter`                     | v0.26.0+    |
-| **C FFI**   | `const TSLanguage *`                      | `tree-sitter` (libtree-sitter)        | ABI 14+     |
+| **C FFI**   | `const TSLanguage *`                      | `tree-sitter` (libtree-sitter)        | 0.25+     |
 
 The C FFI surface is the canonical passthrough: `ts_pack_get_language()` (the compatibility
 entry point) returns the bare `const TSLanguage *` that every other C-ABI binding wraps in its
@@ -258,19 +258,12 @@ try {
 A passthrough binding returns the ecosystem's standard tree-sitter `Language`, so:
 
 1. The result works with the existing tree-sitter tooling in that ecosystem — query APIs, tree cursors, and editor integrations — with no wrapper in between.
-2. You choose when to upgrade your host tree-sitter package; the grammars are compiled at a backwards-compatible ABI (see below).
-3. You can use these 426 grammars alongside custom grammars or other tree-sitter packages in the same parser instance.
+2. You choose when to upgrade your host tree-sitter package; the only floor is the ABI the grammars declare (see below).
+3. You can use these 423 grammars alongside custom grammars or other tree-sitter packages in the same parser instance.
 
 ---
 
 ## ABI Compatibility Window
 
-The language pack is compiled at tree-sitter **ABI 14**, with 16 exceptions built at ABI 15
-because no upstream ABI 14 grammar exists (`abl`, `cpp`, `csharp`, `fsharp`, `fortran`,
-`gnuplot`, `haxe`, `jai`, `lean`, `perl`, `postgres`, `razor`, `scala`, `slang`,
-`systemverilog`, `zsh`) — those 16 require a tree-sitter runtime >=0.25. ABI 14 is stable across:
-
-- Tree-sitter runtime versions 0.21 through 0.26
-- All host package versions listed in the table above
-
-This wide compatibility ensures you can use any reasonably recent version of your ecosystem's tree-sitter package without pinning or rebuilding the language pack.
+Most grammars declare tree-sitter **ABI 15** and the rest ABI 14 or 13, so a host tree-sitter runtime
+must be 0.25 or later. The [language list](/languages/#abi-compatibility) records the ABI of every grammar.

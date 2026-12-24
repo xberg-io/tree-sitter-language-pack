@@ -63,3 +63,21 @@ func TestCapsulePassthroughDistinctLanguages(t *testing.T) {
 	require.NotNil(t, root, "RootNode() should return non-nil node")
 	require.Equal(t, "program", root.Kind(), "root node kind should be 'program' for JavaScript source")
 }
+
+// TestCapsulePassthroughLoadsAbi15 verifies that the host runtime loads a grammar at ABI 15.
+func TestCapsulePassthroughLoadsAbi15(t *testing.T) {
+	lang, err := tspack.GetLanguage("toml")
+	require.NoError(t, err, "GetLanguage('toml') should not error")
+	require.Equal(t, uint32(15), lang.AbiVersion())
+
+	parser := tree_sitter.NewParser()
+	defer parser.Close()
+	require.NoError(t, parser.SetLanguage(lang))
+
+	tree := parser.Parse([]byte("a = 1\n"), nil)
+	require.NotNil(t, tree, "Parse() should return non-nil tree")
+	defer tree.Close()
+
+	require.Equal(t, "document", tree.RootNode().Kind())
+	require.False(t, tree.RootNode().HasError())
+}

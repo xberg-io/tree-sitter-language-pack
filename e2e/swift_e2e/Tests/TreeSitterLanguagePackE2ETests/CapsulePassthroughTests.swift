@@ -27,6 +27,18 @@ final class CapsulePassthroughTests: XCTestCase {
     XCTAssertEqual(root.nodeType, "module")
   }
 
+  func testPassthroughAbi15() throws {
+    let tomlLang = try TreeSitterLanguagePack.getLanguage(name: "toml")
+    XCTAssertEqual(tomlLang.ABIVersion, 15)
+
+    var parser = Parser()
+    try parser.setLanguage(tomlLang)
+    let tree = try parser.parse("a = 1\n")
+
+    let root = try XCTUnwrap(tree?.rootNode)
+    XCTAssertEqual(root.nodeType, "document")
+  }
+
   func testPassthroughJavascript() throws {
     // Parse JavaScript code using capsule Language with upstream SwiftTreeSitter.Parser
     let jsLang = try TreeSitterLanguagePack.getLanguage(name: "javascript")

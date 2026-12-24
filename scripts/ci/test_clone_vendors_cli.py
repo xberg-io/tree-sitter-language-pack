@@ -61,7 +61,7 @@ def test_all_generation_uses_one_project_root_resolution(tmp_path: Path, monkeyp
     monkeypatch.setattr(sys, "stdout", Output())
     asyncio.run(vendor.main())
     assert resolved == [str(root)]
-    assert sorted(trace.read_text().splitlines()) == [f"{root}/vendor/{name}|generate --abi 14" for name in ("a", "b")]
+    assert sorted(trace.read_text().splitlines()) == [f"{root}/vendor/{name}|generate --abi 15" for name in ("a", "b")]
 
 
 @pytest.mark.parametrize("output", [b"relative-tree-sitter\n", b"/missing-tree-sitter\n", b"", b"/one\n/two\n"])

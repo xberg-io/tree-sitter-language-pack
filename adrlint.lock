@@ -23,8 +23,8 @@ blake3 = "e83385f79c40b6f72231aceb3a807faeb387c679a2445b81b24d14de6a250a88"
 
 [adrs."adrs/0004-generate-grammars-at-tree-sitter-abi-14.md"]
 number = 4
-status = "accepted"
-blake3 = "8c9536d67b5b3595c9bf5e4898febdaae02068efe936509ff5535ee5c75f1e43"
+status = "superseded"
+blake3 = "170ebe5d8dbe781e3561518387545ce6974ccbe89fbebbca8361766ef5ea973f"
 
 [adrs."adrs/0005-permissively-licensed-grammars-only.md"]
 number = 5
@@ -85,3 +85,8 @@ blake3 = "94d0b21e9a1d84d3830a466e4c1fb0d366b27297aa67ea8254a583c874e356ff"
 number = 19
 status = "accepted"
 blake3 = "7beb798d41570f72a54c8fe881d69ecc2fbdf2911eb26d23d6c81fca0edbcc2b"
+
+[adrs."adrs/0020-ship-grammars-at-the-tree-sitter-abi-their-sources-commit.md"]
+number = 20
+status = "accepted"
+blake3 = "6010a8d2371da89558065db55e5c735375c5df07ea14055bf81aa8cfe30c1f8c"

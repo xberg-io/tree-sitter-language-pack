@@ -105,9 +105,11 @@ GENERATE_CONCURRENCY = int(os.environ.get("TSLP_GENERATE_CONCURRENCY", "3"))
 LANGUAGES_FILTER = set(os.environ.get("TSLP_LANGUAGES", "").split(",")) if os.environ.get("TSLP_LANGUAGES") else set()
 GENERATE_TIMEOUT = int(os.environ.get("TSLP_GENERATE_TIMEOUT", "480"))
 GENERATE_STDERR_BYTES = 8192
+# ~keep The ABI `tree-sitter generate` targets when an entry sets no `abi_version` (ADR 0020).
+DEFAULT_ABI_VERSION = 15
 MIN_COMPATIBLE_ABI = int(os.environ.get("TSLP_MIN_COMPATIBLE_ABI", "13"))
 # ~keep Ceiling on what the vendored `tree-sitter` crate can *load*, independent of any
-# grammar's requested generation target (`abi_version`, which defaults to 14). Grammars
+# grammar's requested generation target (`abi_version`, which defaults to DEFAULT_ABI_VERSION). Grammars
 # exempted from regeneration ship whatever ABI upstream already committed, not a
 # regenerated one, so their compatibility bound is the runtime's load ceiling, not the
 # generation target. 15 matches tree-sitter 0.26's supported LANGUAGE_VERSION range.
@@ -144,6 +146,7 @@ class LanguageDict(TypedDict):
     directory: NotRequired[str]
     generate: NotRequired[bool]
     force_generate: NotRequired[bool]
+    query_dependencies: NotRequired[bool]
     rewrite_targets: NotRequired[bool]
     abi_version: NotRequired[int]
 
@@ -186,11 +189,13 @@ def _language_cache_key(language_definition: LanguageDict) -> str:
         language_definition.get("branch", ""),
         language_definition.get("directory", ""),
         str(language_definition.get("generate", False)),
-        str(language_definition.get("abi_version", 14)),
+        str(language_definition.get("abi_version", DEFAULT_ABI_VERSION)),
         _local_grammar_content_hash(local) if local else "",
     ]
     if language_definition.get("force_generate", False):
         parts.append("force_generate")
+    if language_definition.get("query_dependencies", False):
+        parts.append("query_dependencies")
     return hashlib.sha256("|".join(parts).encode()).hexdigest()[:16]
 
 
@@ -665,7 +670,7 @@ def _tree_sitter_manifest_lacks_metadata(target_dir: Path) -> bool:
 
 
 async def _npm_install_for_generate(language_name: str, npm_root: Path) -> None:
-    """Install a grammar's npm dependencies before `tree-sitter generate`.
+    """Install a grammar's npm dependencies, without running their install scripts.
 
     `npm ci` installs exactly the committed lock file; `npm install` re-resolves semver
     ranges, so the same pinned grammar rev could pull different transitive dependencies on
@@ -933,7 +938,7 @@ async def process_repo(
             rev=language_definition.get("rev"),
         )
     directory = language_definition.get("directory")
-    abi_version = language_definition.get("abi_version", 14)
+    abi_version = language_definition.get("abi_version", DEFAULT_ABI_VERSION)
     force = language_definition.get("force_generate", False)
     if language_definition.get("generate", False) and _should_regenerate(language_name, directory, force=force):
         await handle_generate(
@@ -944,6 +949,9 @@ async def process_repo(
             tree_sitter_cli=tree_sitter_cli,
             force=force,
         )
+    elif language_definition.get("query_dependencies", False):
+        # ~keep The queries to ship come from a base grammar's npm package (`; inherits:`).
+        await _npm_install_for_generate(language_name, vendor_directory / language_name)
     await move_src_folder(language_name=language_name, directory=directory, language_definition=language_definition)
 
     clone_dir = vendor_directory / language_name

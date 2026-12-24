@@ -20,6 +20,15 @@ describe("capsule Language passthrough", () => {
     expect(tree.rootNode.firstNamedChild?.type).toBe("function_definition");
   });
 
+  it("loads an ABI 15 grammar in the host runtime", () => {
+    const parser = new Parser();
+    parser.setLanguage(getLanguage("toml"));
+    const tree = parser.parse("a = 1\n");
+
+    expect(tree.rootNode.type).toBe("document");
+    expect(tree.rootNode.hasError).toBe(false);
+  });
+
   it("returns distinct languages for distinct names", () => {
     const python = getLanguage("python");
     const javascript = getLanguage("javascript");

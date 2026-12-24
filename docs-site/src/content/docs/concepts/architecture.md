@@ -115,7 +115,7 @@ Binding crates contain no parsing logic, no query definitions, and no chunking c
 
 Native packages do not compile the full parser set into the package. Instead:
 
-1. A `parsers.json` manifest (on GitHub releases) lists one bundle per target platform plus per-language metadata for all 426 grammars.
+1. A `parsers.json` manifest (on GitHub releases) lists one bundle per target platform plus per-language metadata for all 423 grammars.
 2. On first use, the matching platform bundle downloads and extracts to the local cache directory.
 3. The runtime opens the relevant grammar binary via `dlopen` / `LoadLibrary` and resolves the `tree_sitter_<language>` symbol.
 
@@ -127,25 +127,25 @@ The WebAssembly package is the exception: it uses a curated static parser subset
 
 ## ABI Compatibility
 
-Bundled grammars are compiled at tree-sitter **ABI version 14**, with 16 exceptions at ABI 15
-whose committed `parser.c` is too large to regenerate: `abl`, `cpp`, `csharp`, `fsharp`,
-`fortran`, `gnuplot`, `haxe`, `jai`, `lean`, `perl`, `postgres`, `razor`, `scala`, `slang`,
-`systemverilog`, and `zsh`. Those 16 require a tree-sitter runtime >=0.25; see
-[Languages](/languages/#abi-compatibility).
+Each grammar ships at the ABI its source commits, which is **ABI 15** for most and 14 or 13 for the rest.
+Grammars the pack generates itself target ABI 15. The [language list](/languages/#abi-compatibility) records
+the ABI of every grammar.
 
-ABI 14 is accepted by tree-sitter runtimes spanning versions 0.21 through 0.26, and by the following host tree-sitter packages (used via host-native Language passthrough):
+Loading an ABI 15 grammar needs a tree-sitter 0.25 or later runtime. For the host-native `Language`
+passthrough this means:
 
-- **Python**: `tree-sitter` >=0.23
-- **Node.js**: `tree-sitter` latest (matches node-tree-sitter's embedded tree-sitter version)
-- **Go**: `go-tree-sitter` v0.24.0+
-- **Java**: `jtreesitter` 0.26.0+
+- **Python**: `tree-sitter` >=0.25
+- **Node.js**: `tree-sitter` 0.25 or later
+- **Go**: `go-tree-sitter` v0.25.0+
+- **Java**: `jtreesitter` 0.26.0+ with a `libtree-sitter` 0.25 or later
 - **C#**: `TreeSitter.DotNet` 1.3.0+
 - **Kotlin/Android**: `ktreesitter` 0.25.0+
-- **Swift**: `SwiftTreeSitter` 0.25.0+
+- **Swift**: `swift-tree-sitter` 0.10.0+
 - **Zig**: `zig-tree-sitter` v0.26.0+
-- **C**: `libtree-sitter` (any ABI 14-compatible runtime; `ts_pack_get_language()` returns the bare `const TSLanguage *`)
+- **C**: `libtree-sitter` 0.25 or later (`ts_pack_get_language()` returns the bare `const TSLanguage *`)
 
-This wide compatibility window ensures the language pack works across a broad ecosystem of tree-sitter consumers without requiring version pinning or ecosystem-specific grammar patches.
+The bindings that parse through the pack itself (Rust, Ruby, PHP, Elixir, Dart, WebAssembly and the CLI)
+link their own tree-sitter and need nothing from the host.
 
 ---
 

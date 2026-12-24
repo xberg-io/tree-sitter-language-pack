@@ -1,7 +1,17 @@
-; Messages and terms (`-name`) a Fluent resource defines, plus the placeables that reference them.
+; The grammar's own tags query, with attributes reported as fields: `definition.property` is not a
+; tag role.
 
-(message (message_identifier) @name) @definition.variable
+(message
+  (identifier) @name) @definition.variable
 
-(term (term_identifier) @name) @definition.variable
+(term
+  (identifier) @name) @definition.constant
 
-(placeable [(message_identifier) (term_identifier)] @name) @reference.variable
+(attribute
+  (identifier) @name) @definition.field
+
+(message_reference
+  name: (identifier) @name) @reference.variable
+
+(term_reference
+  name: (identifier) @name) @reference.class
