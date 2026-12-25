@@ -176,12 +176,14 @@ def test_wasm_staging_resolves_manifest_cli_with_a_stale_global_present(
     crate.mkdir(parents=True)
     executable(
         binaries / "wasm-pack",
-        "mkdir -p pkg/nodejs; touch pkg/nodejs/ts_pack_core_wasm.d.ts",
+        'mkdir -p pkg/nodejs; touch pkg/nodejs/ts_pack_core_wasm.d.ts; echo "$TSLP_LANGUAGES $TSLP_WASM_SKIP_GRAMMARS" > selection',
     )
     if installed:
         Path(environment["TOOL_INSTALLED"]).touch()
     result = subprocess.run(["bash", str(script)], env=environment, capture_output=True, text=True, check=False)
     assert result.returncode == 0, result.stderr
+    selected, skipped = (crate / "selection").read_text().split()
+    assert skipped == selected, "a grammar compiled for wasm32 here needs a wasi-sysroot the validate job lacks"
     assert Path(environment["CLI_RESULT"]).read_text() == "canonical\n"
     log = Path(environment["INSTALL_LOG"])
     assert (log.read_text() if log.exists() else "") == ("" if installed else "install --locked tree-sitter\n")

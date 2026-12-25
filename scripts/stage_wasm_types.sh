@@ -9,16 +9,13 @@
 # '@xberg-io/tree-sitter-language-pack-wasm'" — the failure describes the environment, not the
 # snippet. This script is the wasm snippet session's `before` hook in alef.toml.
 #
-# TSLP_LANGUAGES=json with TSLP_WASM_SKIP_GRAMMARS=json is deliberate: build.rs then compiles no
-# grammar into the wasm32 target. That keeps `static_compiled` empty, which in turn skips compiling
-# the utf8proc archive, so this build needs no wasi-sysroot / wasi-sdk at all, only the
-# `wasm32-unknown-unknown` Rust target. The name still has to be a real grammar whose parser.c is
-# committed upstream (it must be cloned before the skip check runs, and the validate job has no
-# `tree-sitter` CLI), because an unset/empty TSLP_LANGUAGES falls back to build.rs's ~50-language
-# WASM_DEFAULT_LANGUAGES set, which does need wasi-sysroot and takes far longer than this session's
-# timeout budget affords. Snippets are only type-checked, never executed, and the generated TS API
-# surface (`process()`, etc.) does not vary with which grammars are statically linked in, so an
-# empty static language set produces the same public declarations as a full build. ~keep
+# The wasm build selects mojo, nim and norg and skips all three with TSLP_WASM_SKIP_GRAMMARS, so
+# build.rs compiles no grammar for wasm32. That keeps `static_compiled` empty, which also skips the
+# utf8proc archive, so this build needs no wasi-sysroot, only the `wasm32-unknown-unknown` Rust
+# target. Grammars still have to be named: an unset or empty TSLP_LANGUAGES falls back to build.rs's
+# wasm default set, which needs wasi-sysroot and takes far longer than this session's timeout.
+# Snippets are only type-checked, and the generated TS API does not vary with the grammars linked
+# in. ~keep
 set -euo pipefail
 
 ROOT="$(CDPATH='' cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd)"
@@ -55,7 +52,7 @@ export PATH
 
 (
   cd "$CRATE_DIR"
-  PROJECT_ROOT="$ROOT" TSLP_LANGUAGES=mojo,nim,norg TSLP_LINK_MODE=static \
+  PROJECT_ROOT="$ROOT" TSLP_LANGUAGES=mojo,nim,norg TSLP_WASM_SKIP_GRAMMARS=mojo,nim,norg TSLP_LINK_MODE=static \
     wasm-pack build --release --target nodejs --out-dir pkg/nodejs
 )
 
