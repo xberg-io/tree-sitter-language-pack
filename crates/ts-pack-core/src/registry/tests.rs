@@ -48,8 +48,8 @@ fn lib_filename_maps_c_symbol_back_to_language_name() {
         Some("csharp")
     );
     assert_eq!(
-        lang_name_from_lib_filename("libtree_sitter_TSQL.dylib").as_deref(),
-        Some("tsql")
+        lang_name_from_lib_filename("libtree_sitter_gomod_orchard.dylib").as_deref(),
+        Some("gomod")
     );
     assert_eq!(
         lang_name_from_lib_filename("tree_sitter_apache_avro.dll").as_deref(),
@@ -95,7 +95,14 @@ fn available_languages_reports_language_names_not_c_symbols_for_extra_dirs() {
         .prefix("tslp-extra-libs-")
         .tempdir()
         .expect("temporary libs directory should be created");
-    for symbol in ["c_sharp", "TSQL", "apache_avro", "embedded_template", "nu", "vb_dotnet"] {
+    for symbol in [
+        "c_sharp",
+        "gomod_orchard",
+        "apache_avro",
+        "embedded_template",
+        "nu",
+        "vb_dotnet",
+    ] {
         std::fs::write(dir.path().join(format!("libtree_sitter_{symbol}.so")), b"")
             .expect("stub parser library should be written");
     }
@@ -108,7 +115,7 @@ fn available_languages_reports_language_names_not_c_symbols_for_extra_dirs() {
 
     for (symbol, language) in [
         ("c_sharp", "csharp"),
-        ("TSQL", "tsql"),
+        ("gomod_orchard", "gomod"),
         ("apache_avro", "avro"),
         ("embedded_template", "embeddedtemplate"),
         ("nu", "nushell"),

@@ -711,7 +711,7 @@ impl LanguageRegistry {
                 };
                 for entry in entries.flatten() {
                     // ~keep Must map the C symbol back to the language id, otherwise the
-                    // ~keep list reports `c_sharp`/`TSQL`/`apache_avro` instead of the
+                    // ~keep list reports `c_sharp`/`gomod_orchard`/`apache_avro` instead of the
                     // ~keep documented names and inflates `language_count()`.
                     let name = entry.file_name().to_string_lossy().into_owned();
                     let Some(lang) = lang_name_from_lib_filename(&name) else {
