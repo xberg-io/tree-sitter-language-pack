@@ -23,8 +23,9 @@ function parse(language, source) {
 }
 
 for (const [language, source] of Object.entries(SNIPPETS)) {
-  if (!parse(language, source)) {
-    throw new Error(`${language}: process returned nothing`);
+  const errors = parse(language, source).metrics.errorCount;
+  if (errors > 0) {
+    throw new Error(`${language}: parsed with ${errors} error nodes`);
   }
   process.stdout.write(`OK: ${language}\n`);
 }
