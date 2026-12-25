@@ -1481,6 +1481,15 @@ jobs:
           name: language-parsers
           path: parsers
 
+      # ~keep setup-rust restores a cached target/, so it runs before the FFI artifacts are copied there.
+      # ~keep rust is a mise lock gap (rustup script install); rust-toolchain.toml pins it.
+      - name: Setup Rust (for e2e generate)
+        uses: xberg-io/actions/setup-rust@v1
+        with:
+          components: ""
+          use-sccache: "false"
+          install-llvm-cov: "false"
+
       - name: Download FFI artifacts
         uses: actions/download-artifact@v8
         with:
@@ -1529,14 +1538,6 @@ jobs:
       - name: Check Go formatting
         run: mise run go:format:check
 
-      # ~keep rust is a mise lock gap (rustup script install); rust-toolchain.toml pins it.
-      - name: Setup Rust (for e2e generate)
-        uses: xberg-io/actions/setup-rust@v1
-        with:
-          components: ""
-          use-sccache: "false"
-          install-llvm-cov: "false"
-
       - name: Install alef
         uses: xberg-io/actions/install-alef@v1
 
@@ -1583,6 +1584,15 @@ jobs:
         with:
           name: language-parsers
           path: parsers
+
+      # ~keep setup-rust restores a cached target/, so it runs before the FFI artifacts are copied there.
+      # ~keep rust is a mise lock gap (rustup script install); rust-toolchain.toml pins it.
+      - name: Setup Rust (for alef e2e generate)
+        uses: xberg-io/actions/setup-rust@v1
+        with:
+          components: ""
+          use-sccache: "false"
+          install-llvm-cov: "false"
 
       - name: Download FFI artifacts
         uses: actions/download-artifact@v8
@@ -1634,14 +1644,6 @@ jobs:
           path: contract-tests/jvm-capsule/target/surefire-reports
           if-no-files-found: ignore
           retention-days: 7
-
-      # ~keep rust is a mise lock gap (rustup script install); rust-toolchain.toml pins it.
-      - name: Setup Rust (for alef e2e generate)
-        uses: xberg-io/actions/setup-rust@v1
-        with:
-          components: ""
-          use-sccache: "false"
-          install-llvm-cov: "false"
 
       - name: Build libtree-sitter runtime for jtreesitter
         run: python scripts/ci/build_libtree_sitter.py
