@@ -1376,8 +1376,8 @@ jobs:
           CARGO_PROFILE_RELEASE_LTO: "false"
           CARGO_PROFILE_RELEASE_CODEGEN_UNITS: "16"
 
-      # ~keep No other job compiles these scanner-bearing grammars for wasm32, and none is skipped by
-      # ~keep default. Loading the module catches imports that wasm32 cannot satisfy.
+      # ~keep No other job compiles these scanner-bearing grammars for wasm32. Loading the module
+      # ~keep catches imports that wasm32 cannot satisfy; gitcommit checks the default skip list.
       - name: Build WASM with the remaining scanner grammars
         working-directory: crates/ts-pack-core-wasm
         run: wasm-pack build --target nodejs --release --out-dir pkg/scanners

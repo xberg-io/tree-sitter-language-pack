@@ -3,7 +3,6 @@
 const path = require("node:path");
 
 const SNIPPETS = {
-  gitcommit: "feat: add a thing\n\nBody.\n",
   mojo: "fn main():\n    pass\n",
   nim: 'echo "hello"\n',
   perl: "my $x = q{a};\nprint <<END;\nbody\nEND\n",
@@ -30,12 +29,16 @@ for (const [language, source] of Object.entries(SNIPPETS)) {
   process.stdout.write(`OK: ${language}\n`);
 }
 
-let rejected = false;
-try {
-  parse("not-a-language", "x");
-} catch {
-  rejected = true;
-}
-if (!rejected) {
-  throw new Error("an unknown language was accepted, so the checks above prove nothing");
+// gitcommit is selected by the build but on the default wasm skip list.
+for (const language of ["gitcommit", "not-a-language"]) {
+  let rejected = false;
+  try {
+    parse(language, "x");
+  } catch {
+    rejected = true;
+  }
+  if (!rejected) {
+    throw new Error(`${language} was accepted`);
+  }
+  process.stdout.write(`OK: ${language} is absent\n`);
 }

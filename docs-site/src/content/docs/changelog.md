@@ -143,8 +143,8 @@ The pack has 423 languages, down from 426.
   `BSD-3-Clause AND MIT`, `tsql`, `postscript` and `nasm` are `BSD-2-Clause AND MIT`, `yul` is `ISC AND MIT`,
   `motoko` and `aiken` are `Apache-2.0 AND MIT`, `proverif` is `0BSD AND MIT`, `gitcommit` is `MIT` (was WTFPL), and `perl` is
   `MIT AND BSD-3-Clause AND Artistic-1.0-Perl`, which describes scanner code earlier releases already shipped.
-- No grammar is skipped by name in a WebAssembly build by default, but the 48 MiB parser size limit applies and
-  still drops `norg`. `TSLP_WASM_SKIP_GRAMMARS` leaves out the ones you list.
+- A WebAssembly build skips only `gitcommit` by name (clang runs out of memory compiling it), and the 48 MiB
+  parser size limit still drops `norg`. `TSLP_WASM_SKIP_GRAMMARS` replaces the skip list.
 - The Hermes agent plugin requires `mcp` 1.30.0.
 - Update 46 grammars to their latest revisions. Upstream node changes can affect queries you wrote yourself; the larger ones are in `amber`, `csharp` and `vim`, where `const` now parses as a `let_statement`. `unison` stays on its previous revision: the newer one parses a record type that follows a sum type as a term definition.
 
