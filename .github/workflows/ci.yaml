@@ -1297,6 +1297,16 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v7
+      # ~keep Compiling the large scanner grammars for wasm32 exhausts the runner's memory without swap.
+      - name: Add swap space
+        run: |
+          sudo swapoff -a || true
+          sudo fallocate -l 12G /mnt/swapfile
+          sudo chmod 600 /mnt/swapfile
+          sudo mkswap /mnt/swapfile
+          sudo swapon /mnt/swapfile
+          free -h
+
       - name: Download parsers
         uses: actions/download-artifact@v8
         with:
