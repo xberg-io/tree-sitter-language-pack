@@ -863,6 +863,11 @@ jobs:
         id: langs
         uses: xberg-io/actions/list-language-definitions@v1
 
+      # ~keep A cache-restored target/ can hold out/libs/ from an earlier build, which the glob below would pick up.
+      - name: Drop cache-restored parser build outputs
+        shell: bash
+        run: rm -rf target/release/build/tree-sitter-language-pack target/release/build/tree-sitter-language-pack-*
+
       # ~keep Building every parser emits enough output to blow past GitHub's
       # ~keep per-step log archive cap: when this step failed during the v1.14.1
       # ~keep and v1.14.2 publishes, the archived log stopped before the error and
@@ -975,6 +980,10 @@ jobs:
       - name: Get all language names
         id: langs
         uses: xberg-io/actions/list-language-definitions@v1
+
+      - name: Drop cache-restored parser build outputs
+        shell: bash
+        run: rm -rf target/release/build/tree-sitter-language-pack target/release/build/tree-sitter-language-pack-*
 
       # ~keep `--locked` and empty RUSTFLAGS match publish.yaml exactly; without
       # ~keep them this job would validate a different build than the one that ships.

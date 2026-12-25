@@ -170,6 +170,8 @@ The pack has 424 languages, down from 426.
 
 ### Fixed
 
+- Release parser bundles can no longer carry parsers left in the CI build cache: the cleanup step missed cargo's
+  current build directory layout.
 - The `flatbuffers`, `vhdl` and `solidity` highlights queries compile; they failed before.
 - Parse valid `bash`, `make` and `sql` input that gave ERROR nodes or the wrong tree (#269): newline-separated
   assignments and three-stage pipelines no longer absorb the next line, `coproc` parses as a statement, `make`

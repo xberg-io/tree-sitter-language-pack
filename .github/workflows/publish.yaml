@@ -870,7 +870,7 @@ jobs:
       # stale out/libs/ for the glob to find.
       - name: Drop cache-restored parser build outputs
         shell: bash
-        run: rm -rf target/release/build/tree-sitter-language-pack-*
+        run: rm -rf target/release/build/tree-sitter-language-pack target/release/build/tree-sitter-language-pack-*
 
       - name: Build all parsers
         run: cargo build --locked -p tree-sitter-language-pack --release
