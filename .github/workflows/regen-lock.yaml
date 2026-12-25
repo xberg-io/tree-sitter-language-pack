@@ -109,8 +109,8 @@ jobs:
       - name: Collect the regenerated files
         run: |
           set -euo pipefail
-          git add --all --intent-to-add -- . ':!parsers' ':!vendor'
-          git diff --binary -- . ':!parsers' ':!vendor' > "$RUNNER_TEMP/regen.patch"
+          git add --all --intent-to-add
+          git diff --binary > "$RUNNER_TEMP/regen.patch"
           git diff --stat
           test -s "$RUNNER_TEMP/regen.patch"
 
