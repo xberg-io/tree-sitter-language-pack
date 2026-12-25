@@ -1,0 +1,40 @@
+// Loads a wasm-pack nodejs package and parses one snippet per grammar. A scanner that imports a
+// symbol wasm32 does not provide links cleanly and fails only when the module is loaded.
+const path = require("node:path");
+
+const SNIPPETS = {
+  gitcommit: "feat: add a thing\n\nBody.\n",
+  mojo: "fn main():\n    pass\n",
+  nim: 'echo "hello"\n',
+  perl: "my $x = q{a};\nprint <<END;\nbody\nEND\n",
+  tmux: "set -g mouse on\n",
+};
+
+const [packageDir] = process.argv.slice(2);
+if (!packageDir) {
+  throw new Error("usage: wasm_scanner_smoke.cjs <wasm-pack nodejs package directory>");
+}
+const pack = require(path.resolve(packageDir, "ts_pack_core_wasm.js"));
+
+function parse(language, source) {
+  const config = pack.WasmProcessConfig.default();
+  config.language = language;
+  return pack.process(source, config);
+}
+
+for (const [language, source] of Object.entries(SNIPPETS)) {
+  if (!parse(language, source)) {
+    throw new Error(`${language}: process returned nothing`);
+  }
+  process.stdout.write(`OK: ${language}\n`);
+}
+
+let rejected = false;
+try {
+  parse("not-a-language", "x");
+} catch {
+  rejected = true;
+}
+if (!rejected) {
+  throw new Error("an unknown language was accepted, so the checks above prove nothing");
+}

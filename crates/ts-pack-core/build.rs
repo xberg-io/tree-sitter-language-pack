@@ -182,6 +182,7 @@ fn emit_rerun_directives() {
     println!("cargo:rerun-if-env-changed=PROJECT_ROOT");
     println!("cargo:rerun-if-env-changed=TSLP_LINK_MODE");
     println!("cargo:rerun-if-env-changed=TSLP_WASM_MAX_PARSER_BYTES");
+    println!("cargo:rerun-if-env-changed=TSLP_WASM_SKIP_GRAMMARS");
     println!("cargo:rerun-if-env-changed=TSLP_GRAMMAR_CFLAGS");
 
     let (shim_header, _, utf8proc_source) = ctype_shim_assets();

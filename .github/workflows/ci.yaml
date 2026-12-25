@@ -1357,6 +1357,20 @@ jobs:
           CARGO_PROFILE_RELEASE_LTO: "false"
           CARGO_PROFILE_RELEASE_CODEGEN_UNITS: "16"
 
+      # ~keep No other job compiles these scanner-bearing grammars for wasm32, and none is skipped by
+      # ~keep default. Loading the module catches imports that wasm32 cannot satisfy.
+      - name: Build WASM with the remaining scanner grammars
+        working-directory: crates/ts-pack-core-wasm
+        run: wasm-pack build --target nodejs --release --out-dir pkg/scanners
+        env:
+          PROJECT_ROOT: ${{ github.workspace }}
+          CARGO_PROFILE_RELEASE_LTO: "false"
+          CARGO_PROFILE_RELEASE_CODEGEN_UNITS: "16"
+          TSLP_LANGUAGES: "gitcommit,mojo,nim,perl,tmux"
+
+      - name: Load and parse the scanner grammars
+        run: node scripts/ci/wasm_scanner_smoke.cjs crates/ts-pack-core-wasm/pkg/scanners
+
       - name: Upload WASM Node.js artifacts
         uses: actions/upload-artifact@v7
         with:
