@@ -46,7 +46,7 @@
   },
   "jobs": {
     "clone-vendors": "3b51d93124e95f2a318f8992c9972fa522bd81b63a5fe00cb0713069e76a1cce",
-    "build-e2e-bundles": "c5ec963479b20af1bfd48f9bd5206b36f45b450229ab6b73cea1913e12e99a86",
+    "build-e2e-bundles": "2d350336e670320402bb6a279d809bd4be6b24766f646e0f3fde1a68f3f03746",
     "changes": "4266675edf2c63e2486df3313508584eefcc0aa26b608daec1d06d7187e38694",
     "build-ffi": "43a3e4c4262557c4bc0ceb7077d5a922ede7e6deed465a90db1ab5efc7610b20",
     "build-python": "0add0aada25ad39826ac8542e87887756691267a7bc0d0dfedea71cfbffdde67",
@@ -55,8 +55,8 @@
     "test-node": "6ddbc826177ed4611fb7911de53af721026fdaf53bd7334f0552b690ec7e6615",
     "build-wasm": "5d5e7f4858ce3fd39bd721a854bd9f9daa91f92c7b138cdc77a9dba14a9744d5",
     "test-wasm": "03e63cee1e21dc165555bb045d07884c74c31e7e8ab7c0067398b313c8e0620e",
-    "test-go": "bd5e4f2d59a8f0e4fbfad222eb5a8da692add1f891a4828d69565bbb118d2988",
-    "test-java": "85eec00ca7f6cb52c312499eed557d33d59545d80caa3669c00bea25c373fd81",
+    "test-go": "7c9a7e9065c40fc34dc69d894231eb47104fc67350da2efe3662ab2c7e0b5abc",
+    "test-java": "d29049ed9bf6a1e47176aec0e91fb5f5741dbed598845b0bdbcd71fbc178f9b0",
     "test-csharp": "7a0c1c18cccc7efcb1168b17f5d0eebbfe57fc7b0d4e78a24eb77682818b2e22",
     "test-ruby": "3189660e3790d0eb8321feac0746cfef3fadd64f24d742aaf68a8e602fc64433",
     "test-php": "5d222eb00c7725ffa8456ed8cf0fe9bfe5e76e6e2390c942d46bdb82940ea790",
@@ -67,7 +67,7 @@
     "test-swift": "9e4a51a26d768e1bcc24a9ebb6b7099d7cadea936c9426347f3d51a0a7f73504",
     "test-zig": "f8ad345a04fb2dd256b565a1c4087c3d12aaba9f8da5b363bf6f205a6dd904fc"
   },
-  "step_count": 178,
+  "step_count": 177,
   "delegated_jobs": ["test-go", "test-java", "test-csharp", "test-ruby", "test-php", "test-elixir", "test-c-ffi"],
   "intentional_updates": [
     {
@@ -76,7 +76,7 @@
       "previous_job_sha256": "b51502efd40dc2a674b2da9793ad0f53e9b74cdc7e6fe237ce72bf01d0090334",
       "job_sha256": "3b51d93124e95f2a318f8992c9972fa522bd81b63a5fe00cb0713069e76a1cce",
       "previous_step_count": 179,
-      "step_count": 178
+      "step_count": 177
     },
     {
       "job": "test-go",
@@ -84,15 +84,15 @@
       "previous_job_sha256": "24a29549c91ee84f146cf56106fef06c00d350d3399e0e07866ea0a9dcdad308",
       "job_sha256": "03463c73f946adf76e038f4719d9478efd2881ac2b11f5cea5ecf1f26c60730e",
       "previous_step_count": 178,
-      "step_count": 178
+      "step_count": 177
     },
     {
       "job": "test-go",
       "reason": "Install the poly release mise.toml pins.",
       "previous_job_sha256": "03463c73f946adf76e038f4719d9478efd2881ac2b11f5cea5ecf1f26c60730e",
-      "job_sha256": "bd5e4f2d59a8f0e4fbfad222eb5a8da692add1f891a4828d69565bbb118d2988",
+      "job_sha256": "7c9a7e9065c40fc34dc69d894231eb47104fc67350da2efe3662ab2c7e0b5abc",
       "previous_step_count": 178,
-      "step_count": 178
+      "step_count": 177
     },
     {
       "job": "test-elixir",
@@ -100,7 +100,7 @@
       "previous_job_sha256": "c8d423e637c6c6822c8c3de978739a907826cf77973a17a35bc74a77f07d4a92",
       "job_sha256": "6731b4503903eeec4cfa6a22cc8c09ab2ef55a390f72e406404a6afb92ed7200",
       "previous_step_count": 178,
-      "step_count": 178
+      "step_count": 177
     },
     {
       "job": "test-c-ffi",
@@ -108,7 +108,7 @@
       "previous_job_sha256": "878f1f79cb1fa8c1e2e2a43e0315ed1a97863953db8a695c4c6b49d53529e226",
       "job_sha256": "b1ca4525276f1cbb23d99d9ef42cd236eff1fc40b237d0e40e771e9e9ce642c3",
       "previous_step_count": 178,
-      "step_count": 178
+      "step_count": 177
     }
   ]
 }
