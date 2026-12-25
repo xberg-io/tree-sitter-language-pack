@@ -1,4 +1,4 @@
-; JavaScript tags: the vendored tags.scm of grammar-orchard/tree-sitter-javascript-orchard,
+; JavaScript tags: the vendored tags.scm of grammar-grove/tree-sitter-javascript,
 ; plus constructors, class fields, module-level bindings and superclass references.
 
 (

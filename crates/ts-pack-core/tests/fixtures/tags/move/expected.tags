@@ -1,4 +1,10 @@
 definition.module	math
+definition.constant	LIMIT
+definition.class	Point
+definition.class	Handle
+definition.class	Shape
+definition.function	length
+definition.macro	twice
 definition.function	max
 definition.function	square
 definition.function	sum_of_squares

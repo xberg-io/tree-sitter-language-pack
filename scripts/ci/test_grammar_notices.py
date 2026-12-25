@@ -240,3 +240,18 @@ def test_rejects_a_write_mode_with_an_alternate_root(tmp_path: Path) -> None:
     with pytest.raises(SystemExit) as exit_info:
         notices.main(["--check", "--update", "--root", str(tmp_path)])
     assert exit_info.value.code == 2
+
+
+def test_override_supplies_the_text_of_a_manifest_only_grant(
+    patched_root: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    (patched_root / "override.txt").write_text(MIT_TEXT, encoding="utf-8")
+    manifest = [("Cargo.toml", b'license = "MIT"\n')]
+    monkeypatch.setattr(notices, "_discover_files", lambda *_: (manifest, "github-manifest", "a/alpha", "MIT"))
+
+    result = notices.resolve_language("alpha", {}, {"file": "override.txt", "spdx": "MIT"})
+
+    assert result.entry is not None, result.error
+    assert result.entry["resolution"] == "override"
+    assert [item["path"] for item in result.entry["license_files"]] == ["Cargo.toml", "override.txt"]
+    assert MIT_TEXT in result.texts.values()

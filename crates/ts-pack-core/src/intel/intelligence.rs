@@ -309,7 +309,7 @@ pub(super) fn docstring_at(node: &tree_sitter::Node, source: &str, language: &st
 }
 
 /// The first non-comment statement of a Python module, function or class body
-/// can be a docstring. Grammar Orchard uses `docstring` for bare strings,
+/// can be a docstring. The Python grammar uses `docstring` for bare strings,
 /// including those outside docstring positions. ~keep
 fn python_docstring_parts<'tree>(
     node: &tree_sitter::Node<'tree>,
@@ -625,7 +625,7 @@ pub(super) fn doc_comment_at(node: &tree_sitter::Node, source: &str) -> Option<S
         .child_by_field_name("attributes")
         .filter(|child| child.kind() == "attributes")
     {
-        // ~keep Rust Orchard moves outer docs into attributes at the start of the declaration.
+        // ~keep The Rust grammar moves outer docs into attributes at the start of the declaration.
         let declaration = attributes.next_sibling().filter(|sibling| !sibling.is_extra())?;
         let mut cursor = attributes.walk();
         (

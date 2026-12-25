@@ -1,5 +1,5 @@
-; Python tags, written from the grammar-orchard/tree-sitter-python-orchard grammar, which this
-; pack pins. That fork parses a top-level `X = 1` as `module > assignment` (no
+; Python tags, written from the grammar-grove/tree-sitter-python grammar, which this
+; pack pins. It parses a top-level `X = 1` as `module > assignment` (no
 ; expression_statement wrapper), so the vendored constant pattern never matched.
 
 ; Methods: a function directly in a class body, plain or decorated. Listed before the

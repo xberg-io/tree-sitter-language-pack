@@ -1,5 +1,4 @@
-; The grammar's queries extend tree-sitter-html's with `; inherits:`, which the pack does not
-; resolve, so both are written out here. The base patterns cover HTML elements.
+; The grammar ships no query of this kind, so it is written out here. The base patterns cover HTML elements.
 ;
 ; The base patterns are from tree-sitter-html (https://github.com/tree-sitter/tree-sitter-html):
 ;

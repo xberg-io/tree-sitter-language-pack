@@ -48,8 +48,8 @@ fn lib_filename_maps_c_symbol_back_to_language_name() {
         Some("csharp")
     );
     assert_eq!(
-        lang_name_from_lib_filename("libtree_sitter_gomod_orchard.dylib").as_deref(),
-        Some("gomod")
+        lang_name_from_lib_filename("libtree_sitter_vb_dotnet.dylib").as_deref(),
+        Some("vb")
     );
     assert_eq!(
         lang_name_from_lib_filename("tree_sitter_apache_avro.dll").as_deref(),
@@ -61,10 +61,6 @@ fn lib_filename_maps_c_symbol_back_to_language_name() {
     );
     assert_eq!(
         lang_name_from_lib_filename("libtree_sitter_rust.so").as_deref(),
-        Some("rust")
-    );
-    assert_eq!(
-        lang_name_from_lib_filename("libtree_sitter_rust_orchard.so").as_deref(),
         Some("rust")
     );
     assert_eq!(lang_name_from_lib_filename("README.md"), None);
@@ -79,12 +75,9 @@ fn library_file_name_applies_the_c_symbol_override() {
         "{}",
         library_file_name("csharp")
     );
-    for language in ["java", "python", "rust"] {
+    for (language, symbol) in [("embeddedtemplate", "embedded_template"), ("vb", "vb_dotnet")] {
         let filename = library_file_name(language);
-        assert!(
-            filename.contains(&format!("tree_sitter_{language}_orchard.")),
-            "{filename}"
-        );
+        assert!(filename.contains(&format!("tree_sitter_{symbol}.")), "{filename}");
     }
 }
 
@@ -95,14 +88,7 @@ fn available_languages_reports_language_names_not_c_symbols_for_extra_dirs() {
         .prefix("tslp-extra-libs-")
         .tempdir()
         .expect("temporary libs directory should be created");
-    for symbol in [
-        "c_sharp",
-        "gomod_orchard",
-        "apache_avro",
-        "embedded_template",
-        "nu",
-        "vb_dotnet",
-    ] {
+    for symbol in ["c_sharp", "apache_avro", "embedded_template", "nu", "vb_dotnet"] {
         std::fs::write(dir.path().join(format!("libtree_sitter_{symbol}.so")), b"")
             .expect("stub parser library should be written");
     }
@@ -115,7 +101,6 @@ fn available_languages_reports_language_names_not_c_symbols_for_extra_dirs() {
 
     for (symbol, language) in [
         ("c_sharp", "csharp"),
-        ("gomod_orchard", "gomod"),
         ("apache_avro", "avro"),
         ("embedded_template", "embeddedtemplate"),
         ("nu", "nushell"),

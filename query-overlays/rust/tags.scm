@@ -1,4 +1,4 @@
-; Rust (`.rs`). Based on the tags.scm of grammar-orchard/tree-sitter-rust-orchard, with kinds
+; Rust (`.rs`). Based on the tags.scm of grammar-grove/tree-sitter-rust, with kinds
 ; normalized (struct and union are classes, an enum is an enum, a type alias is a type) and the
 ; forms it left out added: constants and statics, enum variants, struct fields, trait method
 ; signatures, extern functions and associated constants and types. A function is a method only

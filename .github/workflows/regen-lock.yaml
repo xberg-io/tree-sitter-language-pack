@@ -1,7 +1,8 @@
 name: Regenerate grammar lock
 
-# Runs the lock and catalog generators on a runner, for a change that moves them without a local Rust build.
-# Download the artifact over the repository root and commit it.
+# Runs the lock, catalog, grammar table and README generators on a runner, for a change that moves them without
+# a local Rust or parser build.
+# Download the patch, `git apply` it at the repository root and commit it.
 on:
   workflow_dispatch:
 
@@ -71,15 +72,52 @@ jobs:
           set -euo pipefail
           cargo run --locked -p ts-pack-xtask -- lock --update
           cargo run --locked -p ts-pack-xtask -- catalog --update
-          git status --short
+
+      - name: Install alef
+        uses: xberg-io/actions/install-alef@v1
+
+      # ~keep Same version as the poly pin in ci.yaml: alef formats through poly.
+      - name: Install poly
+        uses: polylint/polylint@v0
+        with:
+          version: "0.38.0"
+
+      # ~keep BEAM and Dart stay on their setup actions (org toolchain policy). `alef e2e generate`
+      # formats with both, and only warns when one is missing.
+      - name: Setup Elixir
+        uses: xberg-io/actions/setup-elixir@v1
+        with:
+          elixir-version: "1.20.4"
+          otp-version: "29"
+
+      - name: Setup Dart
+        uses: dart-lang/setup-dart@v1
+
+      - name: Regenerate the bindings, docs, READMEs, e2e suites and grammar tables
+        env:
+          POLY_TRUST: "1"
+        run: |
+          set -euo pipefail
+          alef generate
+          alef docs --skip-snippet-validation
+          alef e2e generate
+          uv run --no-sync scripts/generate_grammar_table.py
+          uv run --no-sync scripts/generate_grammar_table.py --mode queries --output templates/readme/partials/grammar_table.md
+          uv run --no-sync scripts/generate_grammar_table.py --mode tags
+          alef readme
+
+      - name: Collect the regenerated files
+        run: |
+          set -euo pipefail
+          git add --all --intent-to-add -- . ':!parsers' ':!vendor'
+          git diff --binary -- . ':!parsers' ':!vendor' > "$RUNNER_TEMP/regen.patch"
+          git diff --stat
+          test -s "$RUNNER_TEMP/regen.patch"
 
       - name: Upload the regenerated files
         uses: actions/upload-artifact@v7
         with:
-          name: grammar-lock
-          path: |
-            sources/grammars.lock.json
-            crates/ts-pack-core/grammars.lock.json
-            docs-site/public/catalog/v1/
+          name: regen-patch
+          path: ${{ runner.temp }}/regen.patch
           if-no-files-found: error
           retention-days: 7

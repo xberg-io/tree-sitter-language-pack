@@ -711,7 +711,7 @@ impl LanguageRegistry {
                 };
                 for entry in entries.flatten() {
                     // ~keep Must map the C symbol back to the language id, otherwise the
-                    // ~keep list reports `c_sharp`/`gomod_orchard`/`apache_avro` instead of the
+                    // ~keep list reports `c_sharp`/`vb_dotnet`/`apache_avro` instead of the
                     // ~keep documented names and inflates `language_count()`.
                     let name = entry.file_name().to_string_lossy().into_owned();
                     let Some(lang) = lang_name_from_lib_filename(&name) else {
@@ -774,7 +774,7 @@ impl LanguageRegistry {
     /// use tree_sitter_language_pack::{Pack, detect_language_from_extension};
     ///
     /// let pack = Pack::new();
-    /// // Extension detection uses the static ext table for all 423 grammars.
+    /// // Extension detection uses the static ext table for all 424 grammars.
     /// let lang = detect_language_from_extension("feature"); // always returns Some("gherkin")
     /// // Parser availability depends on what is compiled in or cached on disk.
     /// let can_parse = lang.map(|name| pack.has_parser(name)).unwrap_or(false);

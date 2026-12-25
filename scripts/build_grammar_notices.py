@@ -447,13 +447,15 @@ def resolve_language(name: str, definition: dict[str, Any], override: dict[str, 
     files, source_kind, owner_repo, manifest_spdx = _discover_files(
         definition.get("local"), definition.get("repo"), definition.get("rev"), definition.get("directory")
     )
-    if not files:
+    # ~keep A manifest grant names a licence but carries none of its text, so an override supplies it
+    # ~keep and the manifest stays retained as evidence of the grant.
+    if not files or (manifest_spdx is not None and override is not None):
         if override is None:
             return LanguageResult(name=name, error=f"{source_kind}: no license text at pinned source")
         override_path = _PROJECT_ROOT / override["file"]
         if not override_path.is_file():
             return LanguageResult(name=name, error=f"override file missing: {override['file']}")
-        files = [(override["file"], override_path.read_bytes())]
+        files = [(override["file"], override_path.read_bytes()), *files]
         source_kind = "override"
 
     texts, license_files, error = _collect_texts(files)

@@ -117,3 +117,30 @@ module fifo_top;
   test_prog u_test (.clk(clk));
   fifo #(.DEPTH(8)) u_fifo (.clk(clk), .rst_n(1'b1), .bus(bus));
 endmodule
+
+module legacy_counter(clk);
+  input clk;
+endmodule
+
+interface legacy_if(clk);
+  input clk;
+endinterface
+
+program legacy_prog(clk);
+  input clk;
+endprogram
+
+virtual class Remote;
+  extern function void ping();
+  extern task pong();
+  pure virtual task drain();
+endclass
+
+function void Remote::ping();
+endfunction
+
+task Remote::pong();
+endtask
+
+import "DPI-C" function int c_add(input int a, input int b);
+import "DPI-C" task c_wait(input int n);

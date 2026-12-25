@@ -153,10 +153,10 @@
     "status": "maintained"
   },
   "cooklang": {
-    "status": "pinned-only"
+    "status": "maintained"
   },
   "corn": {
-    "status": "pinned-only"
+    "status": "maintained"
   },
   "cpon": {
     "status": "maintained"
@@ -684,7 +684,10 @@
     "status": "maintained"
   },
   "move": {
-    "status": "pinned-only"
+    "status": "maintained"
+  },
+  "move_aptos": {
+    "status": "maintained"
   },
   "nasm": {
     "status": "maintained"
@@ -1167,7 +1170,7 @@
     "status": "maintained"
   },
   "vb": {
-    "status": "pinned-only"
+    "status": "maintained"
   },
   "vento": {
     "status": "maintained"

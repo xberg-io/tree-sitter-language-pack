@@ -8,7 +8,7 @@
   "plugins": [
     {
       "name": "tree-sitter-language-pack",
-      "description": "Parse and extract code intelligence from 423 programming languages with tree-sitter — structure, imports, symbols, and syntax-aware chunking.",
+      "description": "Parse and extract code intelligence from 424 programming languages with tree-sitter — structure, imports, symbols, and syntax-aware chunking.",
       "source": "./plugin"
     }
   ]

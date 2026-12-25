@@ -1,0 +1,9 @@
+definition.module	math
+definition.constant	LIMIT
+definition.class	Point
+definition.enum	Shape
+definition.function	square
+definition.function	sum_of_squares
+reference.call	square
+reference.call	square
+definition.module	geometry

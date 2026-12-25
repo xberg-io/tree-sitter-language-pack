@@ -1,4 +1,4 @@
-; Java, written from tree-sitter-java-orchard (github.com/grammar-orchard/tree-sitter-java-orchard),
+; Java, written from grammar-grove/tree-sitter-java,
 ; starting from its vendored queries/tags.scm. Locals, parameters and type parameters are not
 ; definitions.
 

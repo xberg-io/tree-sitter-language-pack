@@ -112,13 +112,13 @@ fn groovy_accepts_left_shift() {
 }
 
 #[test]
-fn orchard_css_and_javascript_accept_common_syntax() {
+fn css_and_javascript_accept_common_syntax() {
     assert_parses_cleanly("css", "@media (min-width: 10px) { .card:hover { color: red; } }\n");
     assert_parses_cleanly("javascript", "export const lookup = (item) => item?.value ?? 0;\n");
 }
 
 #[test]
-fn orchard_java_exposes_string_template_boundaries() {
+fn java_exposes_string_template_boundaries() {
     let sexp = assert_parses_cleanly("java", r#"class X { String f(String s) { return STR."hi \{s}"; } }"#);
     assert!(
         sexp.contains("(string_literal (string_template_begin) (identifier) (string_template_end))"),
@@ -127,7 +127,7 @@ fn orchard_java_exposes_string_template_boundaries() {
 }
 
 #[test]
-fn orchard_python_gives_bitwise_and_precedence_over_xor() {
+fn python_gives_bitwise_and_precedence_over_xor() {
     let sexp = assert_parses_cleanly("python", "value = a ^ b & c\n");
     assert!(
         sexp.contains("(binary_operator left: (identifier) right: (binary_operator"),
@@ -136,7 +136,7 @@ fn orchard_python_gives_bitwise_and_precedence_over_xor() {
 }
 
 #[test]
-fn orchard_rust_accepts_a_trailing_comma_in_macro_declarations() {
+fn rust_accepts_a_trailing_comma_in_macro_declarations() {
     let sexp = assert_parses_cleanly("rust", "macro m($value:expr,) { $value }");
     assert!(
         sexp.starts_with("(source_file (macro_definition_v2 name: (identifier)"),

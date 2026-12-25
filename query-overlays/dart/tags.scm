@@ -153,26 +153,21 @@
 (extension_declaration
   class: (type_identifier) @name) @reference.class
 
-; Calls: a callee followed directly by an argument list, `f(x)`, `obj.m(x)`, `obj?.m(x)`
-; or a cascade `..m(x)`. Fields, parameters and annotations have no argument part.
-((identifier) @name @reference.call
-  .
-  (selector
-    (argument_part)))
+; Calls: `f(x)`, `obj.m(x)`, `obj?.m(x)` and a cascade `..m(x)`. Fields, parameters and
+; annotations are not invocations.
+(method_invocation
+  function: (identifier) @name) @reference.call
 
-((selector
-  [
+(method_invocation
+  function: [
     (unconditional_assignable_selector
-      (identifier) @name)
+      (assignable_operator)
+      (identifier) @name .)
     (conditional_assignable_selector
-      (identifier) @name)
+      (assignable_operator)
+      (identifier) @name .)
   ]) @reference.call
-  .
-  (selector
-    (argument_part)))
 
-(cascade_section
-  (cascade_selector
-    (identifier) @name)
-  .
-  (argument_part)) @reference.call
+(method_invocation
+  function: (cascade_selector
+    (identifier) @name)) @reference.call
