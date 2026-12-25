@@ -4,11 +4,11 @@
   "extensions": [
     "vue"
   ],
-  "grammar": "github.com/tree-sitter-grammars/tree-sitter-vue@ce8011a414fdf8091f4e4071752efc376f4afb08",
+  "grammar": "github.com/grammar-grove/tree-sitter-vue@79580ac8d45884c43b7714f1c38a89c927a0ca78",
   "grammars": [
-    "github.com/tree-sitter-grammars/tree-sitter-vue@ce8011a414fdf8091f4e4071752efc376f4afb08"
+    "github.com/grammar-grove/tree-sitter-vue@79580ac8d45884c43b7714f1c38a89c927a0ca78"
   ],
-  "queries_hash": "blake3:f4b24387ff1a6ee5e6be0c03556b336e4576b9e06075421f171ace47cbcf46a4",
+  "queries_hash": "blake3:17c622d4e35802cf43b33c385954f9b2e6099e657a0452ed808885b20283325a",
   "query_kinds": [
     "folds.scm",
     "highlights.scm",

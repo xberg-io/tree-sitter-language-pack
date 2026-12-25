@@ -4,9 +4,9 @@
   "extensions": [
     "hlsl"
   ],
-  "grammar": "github.com/tree-sitter-grammars/tree-sitter-hlsl@bab9111922d53d43668fabb61869bec51bbcb915",
+  "grammar": "github.com/grammar-grove/tree-sitter-hlsl@8527e8f9f04d2776b00f9958afa6ffff6c638edc",
   "grammars": [
-    "github.com/tree-sitter-grammars/tree-sitter-hlsl@bab9111922d53d43668fabb61869bec51bbcb915"
+    "github.com/grammar-grove/tree-sitter-hlsl@8527e8f9f04d2776b00f9958afa6ffff6c638edc"
   ],
   "queries_hash": "blake3:5d9a73d1ee0fdd0d3a210ccf96a948fb69cff86604d0c9d99036bddeca55421c",
   "query_kinds": [

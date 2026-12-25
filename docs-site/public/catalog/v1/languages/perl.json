@@ -5,9 +5,9 @@
     "pl",
     "pm"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-perl@83bcf8c8a3a0344f5f7145e455b910c18fbb038c",
+  "grammar": "github.com/grammar-grove/tree-sitter-perl@57246cf19151130abec2e80544d1f9cddc2804a8",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-perl@83bcf8c8a3a0344f5f7145e455b910c18fbb038c"
+    "github.com/grammar-grove/tree-sitter-perl@57246cf19151130abec2e80544d1f9cddc2804a8"
   ],
   "queries_hash": "blake3:69fad6f324764f2fcf6cb4226b2cf1bbd612ce17a1e133f6f5939145ea7301dc",
   "query_kinds": [

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-hjson",
+  "rev": "85286f897f4462d3bd39890135783ab0a8f3ef73",
+  "source_hash": "blake3:9b369d3d3e4d69bc6aa75b626d4d6c5ba6108a1fbbbfa3e76b8493c1d009c52d",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "hjson"
+  ],
+  "status": "maintained"
+}

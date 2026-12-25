@@ -7,9 +7,9 @@
     "sh",
     "bash"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-bash@948afe9e75f12a4fb6771b9aecfb1e8a5776aeee",
+  "grammar": "github.com/grammar-grove/tree-sitter-bash@ed2ec6c42a4563c65d78a70612e56d24bfae1034",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-bash@948afe9e75f12a4fb6771b9aecfb1e8a5776aeee"
+    "github.com/grammar-grove/tree-sitter-bash@ed2ec6c42a4563c65d78a70612e56d24bfae1034"
   ],
   "queries_hash": "blake3:eedde6fc6737705dc4ff848ef5c48c854dffcdd6e3a1e0110c64046d1f9594ef",
   "query_kinds": [

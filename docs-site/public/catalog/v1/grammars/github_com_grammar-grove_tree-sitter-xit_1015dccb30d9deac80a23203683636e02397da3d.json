@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-xit",
+  "rev": "1015dccb30d9deac80a23203683636e02397da3d",
+  "source_hash": "blake3:ab3e2d446c22e2bebb238a6978a4481c485816491096a1cb8694858c7556e01a",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "xit"
+  ],
+  "status": "maintained"
+}

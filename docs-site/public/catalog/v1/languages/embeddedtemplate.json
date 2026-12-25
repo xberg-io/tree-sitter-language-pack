@@ -4,11 +4,11 @@
   "extensions": [
     "erb"
   ],
-  "grammar": "github.com/tree-sitter/tree-sitter-embedded-template@3499d85f0a0d937c507a4a65368f2f63772786e1",
+  "grammar": "github.com/grammar-grove/tree-sitter-embedded-template@fb7bd35e81477ac2db886128720da0cc40ee5aa4",
   "grammars": [
-    "github.com/tree-sitter/tree-sitter-embedded-template@3499d85f0a0d937c507a4a65368f2f63772786e1"
+    "github.com/grammar-grove/tree-sitter-embedded-template@fb7bd35e81477ac2db886128720da0cc40ee5aa4"
   ],
-  "queries_hash": "blake3:bcadac447f1f3d1866671d3688ec40128597082cb898e4fb0239f5c27ce85390",
+  "queries_hash": "blake3:904b0336ff2ae1a6c455da124254bc523e7eb85eb7c746359d95f181a32cfe96",
   "query_kinds": [
     "highlights.scm"
   ],

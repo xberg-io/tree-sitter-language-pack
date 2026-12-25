@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-gomod",
+  "rev": "0c556efe3560d9c45805cb23e6ba802101773b13",
+  "source_hash": "blake3:7389eeaecb2204022e06e483809be3bef8246e0109eb16064a97bcfd95af0231",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "gomod"
+  ],
+  "status": "maintained"
+}

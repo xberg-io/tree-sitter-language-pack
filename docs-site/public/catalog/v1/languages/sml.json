@@ -6,9 +6,9 @@
     "sig",
     "fun"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-sml@c952363d1c3ed6c1a569db83090af6ead4626633",
+  "grammar": "github.com/grammar-grove/tree-sitter-sml@87190526d9f7834f7f36669e7219e4d7858e5467",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-sml@c952363d1c3ed6c1a569db83090af6ead4626633"
+    "github.com/grammar-grove/tree-sitter-sml@87190526d9f7834f7f36669e7219e4d7858e5467"
   ],
   "queries_hash": "blake3:69b0fcbae74e7fb2b42eb759970793f33039fd6ebe599a4ecb82aa0f65cc2fce",
   "query_kinds": [

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-graphql",
+  "rev": "0647d83eb68f52ffbff27197ff148574a87a6c5d",
+  "source_hash": "blake3:fab96a65e391762520a20fa04628e810a4ca932695beb6d0d351f098414a9ff8",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "graphql"
+  ],
+  "status": "maintained"
+}

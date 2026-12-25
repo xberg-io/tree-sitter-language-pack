@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-re2c",
+  "rev": "f759a074f636bb616aca60e3966052495abd68ba",
+  "source_hash": "blake3:858ca944b7f63a3270088cb340f39612d34f150dd8875f251c9ada2e8ea85007",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "re2c"
+  ],
+  "status": "maintained"
+}

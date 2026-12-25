@@ -5,9 +5,9 @@
     "nim",
     "nims"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-nim@dc65c66ed892c1c07047fd205c0cb6a4d28dc8a6",
+  "grammar": "github.com/grammar-grove/tree-sitter-nim@f36482441a3ee0166be2956844abbeebe5cd52a1",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-nim@dc65c66ed892c1c07047fd205c0cb6a4d28dc8a6"
+    "github.com/grammar-grove/tree-sitter-nim@f36482441a3ee0166be2956844abbeebe5cd52a1"
   ],
   "queries_hash": "blake3:a5bd7109d0e8e93436b67e8fa7fda2f2034dd06fc436cb56cfd7cf4eb7cdf53f",
   "query_kinds": [

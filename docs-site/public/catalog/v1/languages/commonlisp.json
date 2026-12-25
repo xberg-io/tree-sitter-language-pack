@@ -7,9 +7,9 @@
     "lisp",
     "cl"
   ],
-  "grammar": "github.com/tree-sitter-grammars/tree-sitter-commonlisp@32323509b3d9fe96607d151c2da2c9009eb13a2f",
+  "grammar": "github.com/grammar-grove/tree-sitter-commonlisp@c4c4e2e754a05d60e63893dfbaab549463b2c815",
   "grammars": [
-    "github.com/tree-sitter-grammars/tree-sitter-commonlisp@32323509b3d9fe96607d151c2da2c9009eb13a2f"
+    "github.com/grammar-grove/tree-sitter-commonlisp@c4c4e2e754a05d60e63893dfbaab549463b2c815"
   ],
   "queries_hash": "blake3:4e45dd6785f50faa65589fd61363a8c9b99beec588645846a2c0da047854f2cc",
   "query_kinds": [

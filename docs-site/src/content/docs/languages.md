@@ -1,9 +1,9 @@
 ---
 title: Supported Languages
-description: "The full list of 423 tree-sitter grammars bundled by tree-sitter-language-pack, with file extensions, source repository, and ABI version."
+description: "The full list of 424 tree-sitter grammars bundled by tree-sitter-language-pack, with file extensions, source repository, and ABI version."
 ---
 
-tree-sitter-language-pack supports **423** languages.
+tree-sitter-language-pack supports **424** languages.
 
 | Language | Extensions | Repository | ABI |
 |----------|------------|------------|-----|
@@ -16,13 +16,13 @@ tree-sitter-language-pack supports **423** languages.
 | AL | `.al` | [SShadowS/tree-sitter-al](https://github.com/SShadowS/tree-sitter-al) | 15 |
 | Alloy | `.alloy` | [grammar-grove/tree-sitter-alloy](https://github.com/grammar-grove/tree-sitter-alloy) | 15 |
 | Amber | — | [amber-lang/tree-sitter-amber](https://github.com/amber-lang/tree-sitter-amber) | 14 |
-| Angular | — | [dlvandenberg/tree-sitter-angular](https://github.com/dlvandenberg/tree-sitter-angular) | 15 |
+| Angular | — | [grammar-grove/tree-sitter-angular](https://github.com/grammar-grove/tree-sitter-angular) | 15 |
 | Apex | `.trigger` | [aheber/tree-sitter-sfapex](https://github.com/aheber/tree-sitter-sfapex) | 15 |
 | Applescript | `.applescript`, `.scpt` | [waddie/tree-sitter-applescript](https://github.com/waddie/tree-sitter-applescript) | 15 |
 | Arduino | `.ino` | [tree-sitter-grammars/tree-sitter-arduino](https://github.com/tree-sitter-grammars/tree-sitter-arduino) | 15 |
 | Asciidoc | `.adoc`, `.asciidoc` | [grammar-grove/tree-sitter-asciidoc](https://github.com/grammar-grove/tree-sitter-asciidoc) | 15 |
-| ASM | `.s` | [RubixDev/tree-sitter-asm](https://github.com/RubixDev/tree-sitter-asm) | 14 |
-| Astro | `.astro` | [virchau13/tree-sitter-astro](https://github.com/virchau13/tree-sitter-astro) | 14 |
+| ASM | `.s` | [grammar-grove/tree-sitter-asm](https://github.com/grammar-grove/tree-sitter-asm) | 15 |
+| Astro | `.astro` | [grammar-grove/tree-sitter-astro](https://github.com/grammar-grove/tree-sitter-astro) | 15 |
 | Avro | `.avdl` | [victorhqc/tree-sitter-apache-avro](https://github.com/victorhqc/tree-sitter-apache-avro) | 15 |
 | Awk | `.awk` | [Beaglefoot/tree-sitter-awk](https://github.com/Beaglefoot/tree-sitter-awk) | 14 |
 | Ballerina | `.bal` | [heshanpadmasiri/tree-sitter-ballerina](https://github.com/heshanpadmasiri/tree-sitter-ballerina) | 14 |
@@ -52,19 +52,19 @@ tree-sitter-language-pack supports **423** languages.
 | Chuck | `.ck` | [tymbalodeon/tree-sitter-chuck](https://github.com/tymbalodeon/tree-sitter-chuck) | 14 |
 | Circom | `.circom` | [Decurity/tree-sitter-circom](https://github.com/Decurity/tree-sitter-circom) | 14 |
 | Clarity | `.clar` | [xlittlerag/tree-sitter-clarity](https://github.com/xlittlerag/tree-sitter-clarity) | 14 |
-| Clojure | `.clj`, `.cljs`, `.cljc` | [clj-commons/tree-sitter-clojure](https://github.com/clj-commons/tree-sitter-clojure) | 14 |
+| Clojure | `.clj`, `.cljs`, `.cljc` | [grammar-grove/tree-sitter-clojure](https://github.com/grammar-grove/tree-sitter-clojure) | 15 |
 | Cmake | `.cmake` | [uyha/tree-sitter-cmake](https://github.com/uyha/tree-sitter-cmake) | 14 |
 | Cobol | `.cobol`, `.cob`, `.cbl` | [nolanlwin/tree-sitter-cobol](https://github.com/nolanlwin/tree-sitter-cobol) | 14 |
 | Comment | — | [stsewd/tree-sitter-comment](https://github.com/stsewd/tree-sitter-comment) | 15 |
-| Commonlisp | `.lisp`, `.cl` | [tree-sitter-grammars/tree-sitter-commonlisp](https://github.com/tree-sitter-grammars/tree-sitter-commonlisp) | 14 |
+| Commonlisp | `.lisp`, `.cl` | [grammar-grove/tree-sitter-commonlisp](https://github.com/grammar-grove/tree-sitter-commonlisp) | 15 |
 | Concerto | `.cto` | [accordproject/concerto-tree-sitter](https://github.com/accordproject/concerto-tree-sitter) | 15 |
-| Cooklang | `.cook` | [addcninblue/tree-sitter-cooklang](https://github.com/addcninblue/tree-sitter-cooklang) | 14 |
-| Corn | `.corn` | [corn-config/tree-sitter-corn](https://github.com/corn-config/tree-sitter-corn) | 14 |
+| Cooklang | `.cook` | [grammar-grove/tree-sitter-cooklang](https://github.com/grammar-grove/tree-sitter-cooklang) | 15 |
+| Corn | `.corn` | [grammar-grove/tree-sitter-corn](https://github.com/grammar-grove/tree-sitter-corn) | 15 |
 | Cpon | `.cpon` | [tree-sitter-grammars/tree-sitter-cpon](https://github.com/tree-sitter-grammars/tree-sitter-cpon) | 14 |
 | Cpp | `.cpp`, `.cxx`, `.cc`, `.hpp`, `.hxx` | [tree-sitter/tree-sitter-cpp](https://github.com/tree-sitter/tree-sitter-cpp) | 15 |
 | Crystal | `.cr` | [grammar-grove/tree-sitter-crystal](https://github.com/grammar-grove/tree-sitter-crystal) | 15 |
 | Csharp | `.cs` | [tree-sitter/tree-sitter-c-sharp](https://github.com/tree-sitter/tree-sitter-c-sharp) | 15 |
-| CSS | `.css` | [grammar-orchard/tree-sitter-css-orchard](https://github.com/grammar-orchard/tree-sitter-css-orchard) | 14 |
+| CSS | `.css` | [grammar-grove/tree-sitter-css](https://github.com/grammar-grove/tree-sitter-css) | 15 |
 | Cst | `.cst` | [tree-sitter-grammars/tree-sitter-cst](https://github.com/tree-sitter-grammars/tree-sitter-cst) | 14 |
 | CSV | `.csv` | [tree-sitter-grammars/tree-sitter-csv](https://github.com/tree-sitter-grammars/tree-sitter-csv) | 15 |
 | CUDA | `.cu`, `.cuda` | [tree-sitter-grammars/tree-sitter-cuda](https://github.com/tree-sitter-grammars/tree-sitter-cuda) | 15 |
@@ -74,7 +74,7 @@ tree-sitter-language-pack supports **423** languages.
 | Cython | `.pyx`, `.pxd`, `.pxi` | [b0o/tree-sitter-cython](https://github.com/b0o/tree-sitter-cython) | 15 |
 | D | `.d` | [gdamore/tree-sitter-d](https://github.com/gdamore/tree-sitter-d) | 14 |
 | D2 | `.d2` | [ravsii/tree-sitter-d2](https://github.com/ravsii/tree-sitter-d2) | 15 |
-| Dart | `.dart` | [UserNobody14/tree-sitter-dart](https://github.com/UserNobody14/tree-sitter-dart) | 15 |
+| Dart | `.dart` | [grammar-grove/tree-sitter-dart](https://github.com/grammar-grove/tree-sitter-dart) | 15 |
 | Dbml | `.dbml` | [dynamotn/tree-sitter-dbml](https://github.com/dynamotn/tree-sitter-dbml) | 14 |
 | Debian | `.dsc`, `.changes` | [MggMuggins/tree-sitter-debian](https://gitlab.com/MggMuggins/tree-sitter-debian) | 14 |
 | Desktop | `.desktop` | [ValdezFOmar/tree-sitter-desktop](https://github.com/ValdezFOmar/tree-sitter-desktop) | 15 |
@@ -86,7 +86,7 @@ tree-sitter-language-pack supports **423** languages.
 | Dot | `.dot`, `.gv` | [rydesun/tree-sitter-dot](https://github.com/rydesun/tree-sitter-dot) | 15 |
 | Dotenv | — | [pnx/tree-sitter-dotenv](https://github.com/pnx/tree-sitter-dotenv) | 15 |
 | Doxygen | — | [tree-sitter-grammars/tree-sitter-doxygen](https://github.com/tree-sitter-grammars/tree-sitter-doxygen) | 15 |
-| DTD | `.dtd` | [tree-sitter-grammars/tree-sitter-xml](https://github.com/tree-sitter-grammars/tree-sitter-xml) | 14 |
+| DTD | `.dtd` | [grammar-grove/tree-sitter-xml](https://github.com/grammar-grove/tree-sitter-xml) | 15 |
 | Dunstrc | — | [rotmh/tree-sitter-dunstrc](https://github.com/rotmh/tree-sitter-dunstrc) | 14 |
 | Earthfile | — | [glehmann/tree-sitter-earthfile](https://github.com/glehmann/tree-sitter-earthfile) | 15 |
 | Ebnf | `.ebnf` | [grammar-grove/tree-sitter-ebnf](https://github.com/grammar-grove/tree-sitter-ebnf) | 15 |
@@ -101,7 +101,7 @@ tree-sitter-language-pack supports **423** languages.
 | Elvish | `.elv` | [elves/tree-sitter-elvish](https://github.com/elves/tree-sitter-elvish) | 14 |
 | Emacs Lisp | `.el` | [Wilfred/tree-sitter-elisp](https://github.com/Wilfred/tree-sitter-elisp) | 15 |
 | Embedded Perl | `.ep` | [jobindex-open/tree-sitter-embedded-perl](https://github.com/jobindex-open/tree-sitter-embedded-perl) | 15 |
-| Embeddedtemplate | `.erb` | [tree-sitter/tree-sitter-embedded-template](https://github.com/tree-sitter/tree-sitter-embedded-template) | 15 |
+| Embeddedtemplate | `.erb` | [grammar-grove/tree-sitter-embedded-template](https://github.com/grammar-grove/tree-sitter-embedded-template) | 15 |
 | Enforce | `.enforce` | [simonvic/tree-sitter-enforce](https://github.com/simonvic/tree-sitter-enforce) | 15 |
 | Erlang | `.erl`, `.hrl` | [WhatsApp/tree-sitter-erlang](https://github.com/WhatsApp/tree-sitter-erlang) | 15 |
 | F# | `.fs`, `.fsx` | [ionide/tree-sitter-fsharp](https://github.com/ionide/tree-sitter-fsharp) | 15 |
@@ -136,15 +136,15 @@ tree-sitter-language-pack supports **423** languages.
 | gitignore | `.gitignore` | [grammar-grove/tree-sitter-gitignore](https://github.com/grammar-grove/tree-sitter-gitignore) | 15 |
 | Gleam | `.gleam` | [gleam-lang/tree-sitter-gleam](https://github.com/gleam-lang/tree-sitter-gleam) | 15 |
 | Glimmer | `.hbs` | [ember-tooling/tree-sitter-glimmer](https://github.com/ember-tooling/tree-sitter-glimmer) | 15 |
-| GLSL | `.glsl` | [tree-sitter-grammars/tree-sitter-glsl](https://github.com/tree-sitter-grammars/tree-sitter-glsl) | 14 |
+| GLSL | `.glsl` | [grammar-grove/tree-sitter-glsl](https://github.com/grammar-grove/tree-sitter-glsl) | 15 |
 | GN | `.gn`, `.gni` | [grammar-grove/tree-sitter-gn](https://github.com/grammar-grove/tree-sitter-gn) | 15 |
 | gnuplot | `.gp`, `.gnuplot`, `.plt` | [dpezto/tree-sitter-gnuplot](https://github.com/dpezto/tree-sitter-gnuplot) | 15 |
 | Go | `.go` | [stefanvanburen/tree-sitter-go](https://github.com/stefanvanburen/tree-sitter-go) | 15 |
 | Go Format String | — | [kpbaks/tree-sitter-go-format-string](https://codeberg.org/kpbaks/tree-sitter-go-format-string) | 15 |
 | Goctl | — | [chaozwn/tree-sitter-goctl](https://github.com/chaozwn/tree-sitter-goctl) | 14 |
 | Godot Resource | `.tres`, `.tscn` | [PrestonKnopp/tree-sitter-godot-resource](https://github.com/PrestonKnopp/tree-sitter-godot-resource) | 14 |
-| Gomod | `.mod` | [grammar-orchard/tree-sitter-gomod-orchard](https://github.com/grammar-orchard/tree-sitter-gomod-orchard) | 14 |
-| Gosum | — | [tree-sitter-grammars/tree-sitter-go-sum](https://github.com/tree-sitter-grammars/tree-sitter-go-sum) | 14 |
+| Gomod | `.mod` | [grammar-grove/tree-sitter-gomod](https://github.com/grammar-grove/tree-sitter-gomod) | 15 |
+| Gosum | — | [grammar-grove/tree-sitter-gosum](https://github.com/grammar-grove/tree-sitter-gosum) | 15 |
 | Gotmpl | `.gotmpl` | [grammar-grove/tree-sitter-gotmpl](https://github.com/grammar-grove/tree-sitter-gotmpl) | 15 |
 | Gowork | — | [omertuc/tree-sitter-go-work](https://github.com/omertuc/tree-sitter-go-work) | 13 |
 | Gpg | — | [tree-sitter-grammars/tree-sitter-gpg-config](https://github.com/tree-sitter-grammars/tree-sitter-gpg-config) | 15 |
@@ -155,22 +155,22 @@ tree-sitter-language-pack supports **423** languages.
 | Gstlaunch | — | [tree-sitter-grammars/tree-sitter-gstlaunch](https://github.com/tree-sitter-grammars/tree-sitter-gstlaunch) | 14 |
 | Hack | `.hack` | [grammar-grove/tree-sitter-hack](https://github.com/grammar-grove/tree-sitter-hack) | 15 |
 | Haml | `.haml` | [vitallium/tree-sitter-haml](https://github.com/vitallium/tree-sitter-haml) | 15 |
-| Hare | `.hare` | [tree-sitter-grammars/tree-sitter-hare](https://github.com/tree-sitter-grammars/tree-sitter-hare) | 15 |
+| Hare | `.hare` | [grammar-grove/tree-sitter-hare](https://github.com/grammar-grove/tree-sitter-hare) | 15 |
 | Haskell | `.hs` | [tree-sitter/tree-sitter-haskell](https://github.com/tree-sitter/tree-sitter-haskell) | 15 |
 | Haskell Literate | `.lhs` | [LaurentRDC/tree-sitter-haskell-literate](https://github.com/LaurentRDC/tree-sitter-haskell-literate) | 14 |
 | Haskell Persistent | — | [grammar-grove/tree-sitter-haskell-persistent](https://github.com/grammar-grove/tree-sitter-haskell-persistent) | 15 |
 | Haxe | `.hx` | [vantreeseba/tree-sitter-haxe](https://github.com/vantreeseba/tree-sitter-haxe) | 15 |
-| HCL | `.hcl` | [tree-sitter-grammars/tree-sitter-hcl](https://github.com/tree-sitter-grammars/tree-sitter-hcl) | 15 |
+| HCL | `.hcl` | [grammar-grove/tree-sitter-hcl](https://github.com/grammar-grove/tree-sitter-hcl) | 15 |
 | Hdl | `.hdl` | [quantonganh/tree-sitter-hdl](https://github.com/quantonganh/tree-sitter-hdl) | 14 |
 | Heex | `.heex` | [phoenixframework/tree-sitter-heex](https://github.com/phoenixframework/tree-sitter-heex) | 15 |
 | Hjson | `.hjson` | [grammar-grove/tree-sitter-hjson](https://github.com/grammar-grove/tree-sitter-hjson) | 15 |
-| HLSL | `.hlsl` | [tree-sitter-grammars/tree-sitter-hlsl](https://github.com/tree-sitter-grammars/tree-sitter-hlsl) | 14 |
+| HLSL | `.hlsl` | [grammar-grove/tree-sitter-hlsl](https://github.com/grammar-grove/tree-sitter-hlsl) | 15 |
 | Hocon | `.hocon` | [antosha417/tree-sitter-hocon](https://github.com/antosha417/tree-sitter-hocon) | 14 |
 | Hoon | `.hoon` | [grammar-grove/tree-sitter-hoon](https://github.com/grammar-grove/tree-sitter-hoon) | 15 |
 | Hosts | — | [ath3/tree-sitter-hosts](https://github.com/ath3/tree-sitter-hosts) | 14 |
-| HTML | `.html`, `.htm` | [tree-sitter/tree-sitter-html](https://github.com/tree-sitter/tree-sitter-html) | 14 |
+| HTML | `.html`, `.htm` | [grammar-grove/tree-sitter-html](https://github.com/grammar-grove/tree-sitter-html) | 15 |
 | Htmldjango | — | [interdependence/tree-sitter-htmldjango](https://github.com/interdependence/tree-sitter-htmldjango) | 15 |
-| HTTP | `.http` | [rest-nvim/tree-sitter-http](https://github.com/rest-nvim/tree-sitter-http) | 14 |
+| HTTP | `.http` | [grammar-grove/tree-sitter-http](https://github.com/grammar-grove/tree-sitter-http) | 15 |
 | Hurl | `.hurl` | [pfeiferj/tree-sitter-hurl](https://github.com/pfeiferj/tree-sitter-hurl) | 15 |
 | Hyprlang | — | [tree-sitter-grammars/tree-sitter-hyprlang](https://github.com/tree-sitter-grammars/tree-sitter-hyprlang) | 15 |
 | Idl | `.idl` | [cathaysia/tree-sitter-idl](https://github.com/cathaysia/tree-sitter-idl) | 15 |
@@ -179,20 +179,20 @@ tree-sitter-language-pack supports **423** languages.
 | Ispc | `.ispc` | [tree-sitter-grammars/tree-sitter-ispc](https://github.com/tree-sitter-grammars/tree-sitter-ispc) | 15 |
 | Jai | `.jai` | [constantitus/tree-sitter-jai](https://github.com/constantitus/tree-sitter-jai) | 15 |
 | Janet | `.janet` | [GrayJack/tree-sitter-janet](https://github.com/GrayJack/tree-sitter-janet) | 15 |
-| Java | `.java` | [grammar-orchard/tree-sitter-java-orchard](https://github.com/grammar-orchard/tree-sitter-java-orchard) | 14 |
+| Java | `.java` | [grammar-grove/tree-sitter-java](https://github.com/grammar-grove/tree-sitter-java) | 15 |
 | Javadoc | — | [rmuir/tree-sitter-javadoc](https://github.com/rmuir/tree-sitter-javadoc) | 15 |
-| JavaScript | `.js`, `.jsx`, `.mjs`, `.cjs` | [grammar-orchard/tree-sitter-javascript-orchard](https://github.com/grammar-orchard/tree-sitter-javascript-orchard) | 14 |
+| JavaScript | `.js`, `.jsx`, `.mjs`, `.cjs` | [grammar-grove/tree-sitter-javascript](https://github.com/grammar-grove/tree-sitter-javascript) | 15 |
 | Jinja2 | `.j2`, `.jinja2` | [grammar-grove/tree-sitter-jinja2](https://github.com/grammar-grove/tree-sitter-jinja2) | 15 |
 | Jjdescription | `.jjdescription` | [ribru17/tree-sitter-jjdescription](https://github.com/ribru17/tree-sitter-jjdescription) | 15 |
 | Jjrevset | `.jjrevset` | [bryceberger/tree-sitter-jjrevset](https://github.com/bryceberger/tree-sitter-jjrevset) | 15 |
 | Jjtemplate | `.jjtemplate` | [bryceberger/tree-sitter-jjtemplate](https://github.com/bryceberger/tree-sitter-jjtemplate) | 15 |
-| Jq | `.jq` | [flurie/tree-sitter-jq](https://github.com/flurie/tree-sitter-jq) | 15 |
-| Jsdoc | — | [tree-sitter/tree-sitter-jsdoc](https://github.com/tree-sitter/tree-sitter-jsdoc) | 15 |
+| Jq | `.jq` | [grammar-grove/tree-sitter-jq](https://github.com/grammar-grove/tree-sitter-jq) | 15 |
+| Jsdoc | — | [grammar-grove/tree-sitter-jsdoc](https://github.com/grammar-grove/tree-sitter-jsdoc) | 15 |
 | JSON | `.json` | [tree-sitter/tree-sitter-json](https://github.com/tree-sitter/tree-sitter-json) | 14 |
-| JSON5 | `.json5` | [Joakker/tree-sitter-json5](https://github.com/Joakker/tree-sitter-json5) | 15 |
+| JSON5 | `.json5` | [grammar-grove/tree-sitter-json5](https://github.com/grammar-grove/tree-sitter-json5) | 15 |
 | Jsonnet | `.jsonnet`, `.libsonnet` | [grammar-grove/tree-sitter-jsonnet](https://github.com/grammar-grove/tree-sitter-jsonnet) | 15 |
 | Julia | `.jl` | [tree-sitter-grammars/tree-sitter-julia](https://github.com/tree-sitter-grammars/tree-sitter-julia) | 15 |
-| Just | `.just` | [casey/tree-sitter-just](https://github.com/casey/tree-sitter-just) | 15 |
+| Just | `.just` | [grammar-grove/tree-sitter-just](https://github.com/grammar-grove/tree-sitter-just) | 15 |
 | Kcl | `.k` | [kcl-lang/tree-sitter-kcl](https://github.com/kcl-lang/tree-sitter-kcl) | 15 |
 | Kconfig | — | [grammar-grove/tree-sitter-kconfig](https://github.com/grammar-grove/tree-sitter-kconfig) | 15 |
 | KDL | `.kdl` | [tree-sitter-grammars/tree-sitter-kdl](https://github.com/tree-sitter-grammars/tree-sitter-kdl) | 15 |
@@ -214,14 +214,14 @@ tree-sitter-language-pack supports **423** languages.
 | LLVM | `.ll` | [benwilliamgraham/tree-sitter-llvm](https://github.com/benwilliamgraham/tree-sitter-llvm) | 15 |
 | Llvm Mir | `.mir` | [Flakebi/tree-sitter-llvm-mir](https://github.com/Flakebi/tree-sitter-llvm-mir) | 14 |
 | Log | `.log` | [Tudyx/tree-sitter-log](https://github.com/Tudyx/tree-sitter-log) | 14 |
-| Lua | `.lua` | [tree-sitter-grammars/tree-sitter-lua](https://github.com/tree-sitter-grammars/tree-sitter-lua) | 15 |
+| Lua | `.lua` | [grammar-grove/tree-sitter-lua](https://github.com/grammar-grove/tree-sitter-lua) | 15 |
 | Lua Format String | — | [kpbaks/tree-sitter-lua-format-string](https://codeberg.org/kpbaks/tree-sitter-lua-format-string) | 15 |
-| Luadoc | — | [tree-sitter-grammars/tree-sitter-luadoc](https://github.com/tree-sitter-grammars/tree-sitter-luadoc) | 15 |
+| Luadoc | — | [grammar-grove/tree-sitter-luadoc](https://github.com/grammar-grove/tree-sitter-luadoc) | 15 |
 | Luap | — | [grammar-grove/tree-sitter-luap](https://github.com/grammar-grove/tree-sitter-luap) | 15 |
 | Luau | `.luau` | [grammar-grove/tree-sitter-luau](https://github.com/grammar-grove/tree-sitter-luau) | 15 |
-| M68k | — | [grahambates/tree-sitter-m68k](https://github.com/grahambates/tree-sitter-m68k) | 14 |
+| M68k | — | [grammar-grove/tree-sitter-m68k](https://github.com/grammar-grove/tree-sitter-m68k) | 15 |
 | Magik | `.magik` | [krn-robin/tree-sitter-magik](https://github.com/krn-robin/tree-sitter-magik) | 15 |
-| Mail | `.eml` | [ficd/tree-sitter-mail](https://codeberg.org/ficd/tree-sitter-mail) | 14 |
+| Mail | `.eml` | [grammar-grove/tree-sitter-mail](https://github.com/grammar-grove/tree-sitter-mail) | 15 |
 | Make | `.mk`, `.makefile` | [grammar-grove/tree-sitter-make](https://github.com/grammar-grove/tree-sitter-make) | 15 |
 | Markdoc | `.markdoc` | [mohitsinghs/tree-sitter-markdoc](https://github.com/mohitsinghs/tree-sitter-markdoc) | 14 |
 | Markdown | `.md`, `.markdown` | [tree-sitter-grammars/tree-sitter-markdown](https://github.com/tree-sitter-grammars/tree-sitter-markdown) | 15 |
@@ -235,7 +235,8 @@ tree-sitter-language-pack supports **423** languages.
 | Mojo | `.mojo` | [grammar-grove/tree-sitter-mojo](https://github.com/grammar-grove/tree-sitter-mojo) | 15 |
 | Moonbit | `.mbt`, `.mbti` | [moonbitlang/tree-sitter-moonbit](https://github.com/moonbitlang/tree-sitter-moonbit) | 15 |
 | Motoko | `.mo` | [grammar-grove/tree-sitter-motoko](https://github.com/grammar-grove/tree-sitter-motoko) | 15 |
-| Move | `.move` | [tree-sitter-grammars/tree-sitter-move](https://github.com/tree-sitter-grammars/tree-sitter-move) | 14 |
+| Move | `.move` | [grammar-grove/tree-sitter-move](https://github.com/grammar-grove/tree-sitter-move) | 15 |
+| Move Aptos | — | [grammar-grove/tree-sitter-move-aptos](https://github.com/grammar-grove/tree-sitter-move-aptos) | 15 |
 | NASM | `.nasm`, `.asm` | [grammar-grove/tree-sitter-nasm](https://github.com/grammar-grove/tree-sitter-nasm) | 15 |
 | Nearley | `.ne` | [mi2ebi/tree-sitter-nearley](https://github.com/mi2ebi/tree-sitter-nearley) | 15 |
 | Netlinx | `.axs`, `.axi` | [Norgate-AV/tree-sitter-netlinx](https://github.com/Norgate-AV/tree-sitter-netlinx) | 14 |
@@ -249,11 +250,11 @@ tree-sitter-language-pack supports **423** languages.
 | Norg Meta | — | [nvim-neorg/tree-sitter-norg-meta](https://github.com/nvim-neorg/tree-sitter-norg-meta) | 14 |
 | Nqc | `.nqc` | [grammar-grove/tree-sitter-nqc](https://github.com/grammar-grove/tree-sitter-nqc) | 15 |
 | Nushell | `.nu` | [nushell/tree-sitter-nu](https://github.com/nushell/tree-sitter-nu) | 15 |
-| Objc | `.m` | [tree-sitter-grammars/tree-sitter-objc](https://github.com/tree-sitter-grammars/tree-sitter-objc) | 14 |
+| Objc | `.m` | [grammar-grove/tree-sitter-objc](https://github.com/grammar-grove/tree-sitter-objc) | 15 |
 | OCaml | `.ml` | [tree-sitter/tree-sitter-ocaml](https://github.com/tree-sitter/tree-sitter-ocaml) | 15 |
 | OCaml Interface | `.mli` | [tree-sitter/tree-sitter-ocaml](https://github.com/tree-sitter/tree-sitter-ocaml) | 15 |
 | Ocamllex | `.mll` | [314eter/tree-sitter-ocamllex](https://github.com/314eter/tree-sitter-ocamllex) | 15 |
-| Odin | `.odin` | [tree-sitter-grammars/tree-sitter-odin](https://github.com/tree-sitter-grammars/tree-sitter-odin) | 14 |
+| Odin | `.odin` | [grammar-grove/tree-sitter-odin](https://github.com/grammar-grove/tree-sitter-odin) | 15 |
 | Ohm | `.ohm` | [novusnota/tree-sitter-ohm](https://github.com/novusnota/tree-sitter-ohm) | 14 |
 | Opencl | — | [lefp/tree-sitter-opencl](https://github.com/lefp/tree-sitter-opencl) | 14 |
 | Openscad | `.scad` | [grammar-grove/tree-sitter-openscad](https://github.com/grammar-grove/tree-sitter-openscad) | 15 |
@@ -263,14 +264,14 @@ tree-sitter-language-pack supports **423** languages.
 | Pem | `.pem` | [tree-sitter-grammars/tree-sitter-pem](https://github.com/tree-sitter-grammars/tree-sitter-pem) | 15 |
 | Penrose | `.style`, `.substance`, `.domain` | [klukaszek/tree-sitter-penrose](https://github.com/klukaszek/tree-sitter-penrose) | 15 |
 | Perl | `.pl`, `.pm` | [grammar-grove/tree-sitter-perl](https://github.com/grammar-grove/tree-sitter-perl) | 15 |
-| Pest | `.pest` | [pest-parser/tree-sitter-pest](https://github.com/pest-parser/tree-sitter-pest) | 14 |
+| Pest | `.pest` | [grammar-grove/tree-sitter-pest](https://github.com/grammar-grove/tree-sitter-pest) | 15 |
 | PGN | `.pgn` | [rolandwalker/tree-sitter-pgn](https://github.com/rolandwalker/tree-sitter-pgn) | 15 |
 | PHP | `.php` | [tree-sitter/tree-sitter-php](https://github.com/tree-sitter/tree-sitter-php) | 15 |
 | Phpdoc | — | [claytonrcarter/tree-sitter-phpdoc](https://github.com/claytonrcarter/tree-sitter-phpdoc) | 14 |
 | Picat | `.pi`, `.picat` | [dlr-ft/tree-sitter-picat](https://github.com/dlr-ft/tree-sitter-picat) | 15 |
 | Pkl | `.pkl` | [apple/tree-sitter-pkl](https://github.com/apple/tree-sitter-pkl) | 15 |
 | Plantuml | `.puml`, `.plantuml`, `.iuml` | [grammar-grove/tree-sitter-plantuml](https://github.com/grammar-grove/tree-sitter-plantuml) | 15 |
-| PO | `.po`, `.pot` | [grammar-orchard/tree-sitter-po-orchard](https://github.com/grammar-orchard/tree-sitter-po-orchard) | 14 |
+| PO | `.po`, `.pot` | [grammar-grove/tree-sitter-po](https://github.com/grammar-grove/tree-sitter-po) | 15 |
 | Poe Filter | `.filter` | [tree-sitter-grammars/tree-sitter-poe-filter](https://github.com/tree-sitter-grammars/tree-sitter-poe-filter) | 14 |
 | Pony | `.pony` | [tree-sitter-grammars/tree-sitter-pony](https://github.com/tree-sitter-grammars/tree-sitter-pony) | 14 |
 | Postgres | `.psql`, `.pgsql` | [gmr/tree-sitter-postgres](https://github.com/gmr/tree-sitter-postgres) | 15 |
@@ -281,7 +282,7 @@ tree-sitter-language-pack supports **423** languages.
 | Prolog | `.pro` | [Rukiza/tree-sitter-prolog](https://github.com/Rukiza/tree-sitter-prolog) | 14 |
 | Promela | `.pml` | [grammar-grove/tree-sitter-promela](https://github.com/grammar-grove/tree-sitter-promela) | 15 |
 | Promql | `.promql` | [MichaHoffmann/tree-sitter-promql](https://github.com/MichaHoffmann/tree-sitter-promql) | 14 |
-| Properties | `.properties` | [tree-sitter-grammars/tree-sitter-properties](https://github.com/tree-sitter-grammars/tree-sitter-properties) | 14 |
+| Properties | `.properties` | [grammar-grove/tree-sitter-properties](https://github.com/grammar-grove/tree-sitter-properties) | 15 |
 | Protocol Buffers | `.proto` | [coder3101/tree-sitter-proto](https://github.com/coder3101/tree-sitter-proto) | 15 |
 | Proverif | `.pv` | [grammar-grove/tree-sitter-proverif](https://github.com/grammar-grove/tree-sitter-proverif) | 15 |
 | Prql | `.prql` | [grammar-grove/tree-sitter-prql](https://github.com/grammar-grove/tree-sitter-prql) | 15 |
@@ -289,9 +290,9 @@ tree-sitter-language-pack supports **423** languages.
 | Ptx | `.ptx` | [jer-gremlin/tree-sitter-ptx](https://codeberg.org/jer-gremlin/tree-sitter-ptx) | 14 |
 | Pug | `.pug` | [zealot128/tree-sitter-pug](https://github.com/zealot128/tree-sitter-pug) | 14 |
 | Puppet | `.pp` | [grammar-grove/tree-sitter-puppet](https://github.com/grammar-grove/tree-sitter-puppet) | 15 |
-| PureScript | `.purs` | [postsolar/tree-sitter-purescript](https://github.com/postsolar/tree-sitter-purescript) | 15 |
+| PureScript | `.purs` | [grammar-grove/tree-sitter-purescript](https://github.com/grammar-grove/tree-sitter-purescript) | 15 |
 | Pymanifest | — | [tree-sitter-grammars/tree-sitter-pymanifest](https://github.com/tree-sitter-grammars/tree-sitter-pymanifest) | 14 |
-| Python | `.py`, `.pyi`, `.pyw` | [grammar-orchard/tree-sitter-python-orchard](https://github.com/grammar-orchard/tree-sitter-python-orchard) | 14 |
+| Python | `.py`, `.pyi`, `.pyw` | [grammar-grove/tree-sitter-python](https://github.com/grammar-grove/tree-sitter-python) | 15 |
 | QL | `.ql` | [tree-sitter/tree-sitter-ql](https://github.com/tree-sitter/tree-sitter-ql) | 15 |
 | QML | `.qml` | [yuja/tree-sitter-qmljs](https://github.com/yuja/tree-sitter-qmljs) | 14 |
 | Qmldir | — | [tree-sitter-grammars/tree-sitter-qmldir](https://github.com/tree-sitter-grammars/tree-sitter-qmldir) | 15 |
@@ -307,9 +308,9 @@ tree-sitter-language-pack supports **423** languages.
 | Reason | `.rei` | [grammar-grove/tree-sitter-reason](https://github.com/grammar-grove/tree-sitter-reason) | 15 |
 | Regex | — | [tree-sitter/tree-sitter-regex](https://github.com/tree-sitter/tree-sitter-regex) | 15 |
 | Rego | `.rego` | [FallenAngel97/tree-sitter-rego](https://github.com/FallenAngel97/tree-sitter-rego) | 15 |
-| Requirements | — | [tree-sitter-grammars/tree-sitter-requirements](https://github.com/tree-sitter-grammars/tree-sitter-requirements) | 15 |
+| Requirements | — | [grammar-grove/tree-sitter-requirements](https://github.com/grammar-grove/tree-sitter-requirements) | 15 |
 | Rescript | `.res`, `.resi` | [rescript-lang/tree-sitter-rescript](https://github.com/rescript-lang/tree-sitter-rescript) | 15 |
-| reStructuredText | `.rst` | [stsewd/tree-sitter-rst](https://github.com/stsewd/tree-sitter-rst) | 14 |
+| reStructuredText | `.rst` | [grammar-grove/tree-sitter-rst](https://github.com/grammar-grove/tree-sitter-rst) | 15 |
 | Rifleconf | — | [purarue/tree-sitter-rifleconf](https://github.com/purarue/tree-sitter-rifleconf) | 15 |
 | Robot | `.robot` | [Hubro/tree-sitter-robot](https://github.com/Hubro/tree-sitter-robot) | 15 |
 | Robots Txt | `.robots` | [opa-oz/tree-sitter-robots-txt](https://github.com/opa-oz/tree-sitter-robots-txt) | 15 |
@@ -318,8 +319,8 @@ tree-sitter-language-pack supports **423** languages.
 | Rpmspec | `.spec` | [cryptomilk/tree-sitter-rpmspec](https://gitlab.com/cryptomilk/tree-sitter-rpmspec) | 15 |
 | Rshtml | — | [rshtml/tree-sitter-rshtml](https://github.com/rshtml/tree-sitter-rshtml) | 15 |
 | Rtf | `.rtf` | [GoodNotes/tree-sitter-rtf](https://github.com/GoodNotes/tree-sitter-rtf) | 15 |
-| Ruby | `.rb` | [tree-sitter/tree-sitter-ruby](https://github.com/tree-sitter/tree-sitter-ruby) | 14 |
-| Rust | `.rs` | [grammar-orchard/tree-sitter-rust-orchard](https://github.com/grammar-orchard/tree-sitter-rust-orchard) | 14 |
+| Ruby | `.rb` | [grammar-grove/tree-sitter-ruby](https://github.com/grammar-grove/tree-sitter-ruby) | 15 |
+| Rust | `.rs` | [grammar-grove/tree-sitter-rust](https://github.com/grammar-grove/tree-sitter-rust) | 15 |
 | Sas | `.sas` | [ix-infrastructure/tree-sitter-sas](https://github.com/ix-infrastructure/tree-sitter-sas) | 14 |
 | Scala | `.scala` | [tree-sitter/tree-sitter-scala](https://github.com/tree-sitter/tree-sitter-scala) | 15 |
 | Scfg | `.scfg` | [rockorager/tree-sitter-scfg](https://github.com/rockorager/tree-sitter-scfg) | 15 |
@@ -343,20 +344,20 @@ tree-sitter-language-pack supports **423** languages.
 | Sosl | `.sosl` | [aheber/tree-sitter-sfapex](https://github.com/aheber/tree-sitter-sfapex) | 15 |
 | Souffle | `.dl` | [langston-barrett/tree-sitter-souffle](https://github.com/langston-barrett/tree-sitter-souffle) | 13 |
 | Sourcepawn | `.sp`, `.inc` | [nilshelmig/tree-sitter-sourcepawn](https://github.com/nilshelmig/tree-sitter-sourcepawn) | 15 |
-| Sparql | `.sparql` | [GordianDziwis/tree-sitter-sparql](https://github.com/GordianDziwis/tree-sitter-sparql) | 15 |
+| Sparql | `.sparql` | [grammar-grove/tree-sitter-sparql](https://github.com/grammar-grove/tree-sitter-sparql) | 15 |
 | Spicedb | `.zed` | [authzed/tree-sitter-spicedb](https://github.com/authzed/tree-sitter-spicedb) | 14 |
 | SQL | `.sql` | [grammar-grove/tree-sitter-sql](https://github.com/grammar-grove/tree-sitter-sql) | 15 |
-| Sql Bigquery | `.bq` | [takegue/tree-sitter-sql-bigquery](https://github.com/takegue/tree-sitter-sql-bigquery) | 14 |
+| Sql Bigquery | `.bq` | [grammar-grove/tree-sitter-sql-bigquery](https://github.com/grammar-grove/tree-sitter-sql-bigquery) | 15 |
 | Squirrel | `.squirrel`, `.nut` | [grammar-grove/tree-sitter-squirrel](https://github.com/grammar-grove/tree-sitter-squirrel) | 15 |
 | Ssh Config | — | [tree-sitter-grammars/tree-sitter-ssh-config](https://github.com/tree-sitter-grammars/tree-sitter-ssh-config) | 15 |
 | Stan | `.stan` | [WardBrian/tree-sitter-stan](https://github.com/WardBrian/tree-sitter-stan) | 14 |
-| Starlark | `.star`, `.bzl` | [tree-sitter-grammars/tree-sitter-starlark](https://github.com/tree-sitter-grammars/tree-sitter-starlark) | 14 |
+| Starlark | `.star`, `.bzl` | [grammar-grove/tree-sitter-starlark](https://github.com/grammar-grove/tree-sitter-starlark) | 15 |
 | Strace | `.strace` | [sigmaSd/tree-sitter-strace](https://github.com/sigmaSd/tree-sitter-strace) | 15 |
 | Strictdoc | `.sdoc` | [manueldiagostino/tree-sitter-strictdoc](https://github.com/manueldiagostino/tree-sitter-strictdoc) | 15 |
 | Styled | — | [mskelton/tree-sitter-styled](https://github.com/mskelton/tree-sitter-styled) | 14 |
 | Styx | — | [bearcove/styx](https://github.com/bearcove/styx) | 15 |
 | Superhtml | `.shtml` | [kristoff-it/superhtml](https://github.com/kristoff-it/superhtml) | 14 |
-| Svelte | `.svelte` | [tree-sitter-grammars/tree-sitter-svelte](https://github.com/tree-sitter-grammars/tree-sitter-svelte) | 14 |
+| Svelte | `.svelte` | [grammar-grove/tree-sitter-svelte](https://github.com/grammar-grove/tree-sitter-svelte) | 15 |
 | Sway | `.sw` | [FuelLabs/tree-sitter-sway](https://github.com/FuelLabs/tree-sitter-sway) | 14 |
 | Swift | `.swift` | [alex-pinkus/tree-sitter-swift](https://github.com/alex-pinkus/tree-sitter-swift) | 15 |
 | Sxhkdrc | `.sxhkdrc` | [RaafatTurki/tree-sitter-sxhkdrc](https://github.com/RaafatTurki/tree-sitter-sxhkdrc) | 15 |
@@ -371,7 +372,7 @@ tree-sitter-language-pack supports **423** languages.
 | Teal | `.tl` | [euclidianAce/tree-sitter-teal](https://github.com/euclidianAce/tree-sitter-teal) | 15 |
 | Templ | `.templ` | [vrischmann/tree-sitter-templ](https://github.com/vrischmann/tree-sitter-templ) | 15 |
 | Tera | `.tera` | [uncenter/tree-sitter-tera](https://github.com/uncenter/tree-sitter-tera) | 15 |
-| Terraform | `.tf`, `.tfvars` | [tree-sitter-grammars/tree-sitter-hcl](https://github.com/tree-sitter-grammars/tree-sitter-hcl) | 15 |
+| Terraform | `.tf`, `.tfvars` | [grammar-grove/tree-sitter-hcl](https://github.com/grammar-grove/tree-sitter-hcl) | 15 |
 | Test | — | [tree-sitter-grammars/tree-sitter-test](https://github.com/tree-sitter-grammars/tree-sitter-test) | 14 |
 | Textproto | `.textproto`, `.pbtxt` | [PorterAtGoogle/tree-sitter-textproto](https://github.com/PorterAtGoogle/tree-sitter-textproto) | 14 |
 | Thrift | `.thrift` | [tree-sitter-grammars/tree-sitter-thrift](https://github.com/tree-sitter-grammars/tree-sitter-thrift) | 14 |
@@ -382,10 +383,10 @@ tree-sitter-language-pack supports **423** languages.
 | Tql | `.tql` | [tenzir/tree-sitter-tql](https://github.com/tenzir/tree-sitter-tql) | 15 |
 | Tsql | — | [grammar-grove/tree-sitter-tsql](https://github.com/grammar-grove/tree-sitter-tsql) | 15 |
 | TSV | `.tsv` | [tree-sitter-grammars/tree-sitter-csv](https://github.com/tree-sitter-grammars/tree-sitter-csv) | 15 |
-| TSX | `.tsx` | [tree-sitter/tree-sitter-typescript](https://github.com/tree-sitter/tree-sitter-typescript) | 14 |
+| TSX | `.tsx` | [grammar-grove/tree-sitter-typescript](https://github.com/grammar-grove/tree-sitter-typescript) | 15 |
 | Turtle | `.ttl` | [GordianDziwis/tree-sitter-turtle](https://github.com/GordianDziwis/tree-sitter-turtle) | 14 |
 | Twig | `.twig` | [gbprod/tree-sitter-twig](https://github.com/gbprod/tree-sitter-twig) | 15 |
-| TypeScript | `.ts`, `.mts`, `.cts` | [tree-sitter/tree-sitter-typescript](https://github.com/tree-sitter/tree-sitter-typescript) | 14 |
+| TypeScript | `.ts`, `.mts`, `.cts` | [grammar-grove/tree-sitter-typescript](https://github.com/grammar-grove/tree-sitter-typescript) | 15 |
 | Typespec | `.tsp` | [happenslol/tree-sitter-typespec](https://github.com/happenslol/tree-sitter-typespec) | 15 |
 | Typoscript | `.typoscript`, `.tsconfig` | [Teddytrombone/tree-sitter-typoscript](https://github.com/Teddytrombone/tree-sitter-typoscript) | 15 |
 | Typst | `.typst` | [grammar-grove/tree-sitter-typst](https://github.com/grammar-grove/tree-sitter-typst) | 15 |
@@ -396,15 +397,15 @@ tree-sitter-language-pack supports **423** languages.
 | V | `.v` | [grammar-grove/tree-sitter-v](https://github.com/grammar-grove/tree-sitter-v) | 15 |
 | Vala | `.vala`, `.vapi` | [grammar-grove/tree-sitter-vala](https://github.com/grammar-grove/tree-sitter-vala) | 15 |
 | Varlink | `.varlink` | [bachorp/tree-sitter-varlink](https://github.com/bachorp/tree-sitter-varlink) | 15 |
-| Vb | `.vb` | [CodeAnt-AI/tree-sitter-vb-dotnet](https://github.com/CodeAnt-AI/tree-sitter-vb-dotnet) | 15 |
+| Vb | `.vb` | [grammar-grove/tree-sitter-vb-dotnet](https://github.com/grammar-grove/tree-sitter-vb-dotnet) | 15 |
 | Vento | `.vto` | [ventojs/tree-sitter-vento](https://github.com/ventojs/tree-sitter-vento) | 15 |
 | Verilog | `.verilog`, `.sv`, `.svh` | [grammar-grove/tree-sitter-verilog](https://github.com/grammar-grove/tree-sitter-verilog) | 15 |
 | VHDL | `.vhdl`, `.vhd` | [jpt13653903/tree-sitter-vhdl](https://github.com/jpt13653903/tree-sitter-vhdl) | 15 |
-| Vhs | `.tape` | [charmbracelet/tree-sitter-vhs](https://github.com/charmbracelet/tree-sitter-vhs) | 14 |
+| Vhs | `.tape` | [grammar-grove/tree-sitter-vhs](https://github.com/grammar-grove/tree-sitter-vhs) | 15 |
 | Vim | `.vim` | [tree-sitter-grammars/tree-sitter-vim](https://github.com/tree-sitter-grammars/tree-sitter-vim) | 15 |
 | Vimdoc | `.txt` | [neovim/tree-sitter-vimdoc](https://github.com/neovim/tree-sitter-vimdoc) | 15 |
 | Vrl | `.vrl` | [belltoy/tree-sitter-vrl](https://github.com/belltoy/tree-sitter-vrl) | 15 |
-| Vue | `.vue` | [tree-sitter-grammars/tree-sitter-vue](https://github.com/tree-sitter-grammars/tree-sitter-vue) | 15 |
+| Vue | `.vue` | [grammar-grove/tree-sitter-vue](https://github.com/grammar-grove/tree-sitter-vue) | 15 |
 | Wast | `.wast` | [mkatychev/tree-sitter-wasm](https://github.com/mkatychev/tree-sitter-wasm) | 14 |
 | Wat | `.wat` | [mkatychev/tree-sitter-wasm](https://github.com/mkatychev/tree-sitter-wasm) | 14 |
 | Wdl | `.wdl` | [stjude-rust-labs/tree-sitter-wdl](https://github.com/stjude-rust-labs/tree-sitter-wdl) | 15 |
@@ -417,7 +418,7 @@ tree-sitter-language-pack supports **423** languages.
 | Wolfram | `.wl`, `.wls` | [grammar-grove/tree-sitter-wolfram](https://github.com/grammar-grove/tree-sitter-wolfram) | 15 |
 | Xcompose | — | [tree-sitter-grammars/tree-sitter-xcompose](https://github.com/tree-sitter-grammars/tree-sitter-xcompose) | 15 |
 | Xit | `.xit` | [grammar-grove/tree-sitter-xit](https://github.com/grammar-grove/tree-sitter-xit) | 15 |
-| XML | `.xml`, `.xsl`, `.xslt` | [tree-sitter-grammars/tree-sitter-xml](https://github.com/tree-sitter-grammars/tree-sitter-xml) | 14 |
+| XML | `.xml`, `.xsl`, `.xslt` | [grammar-grove/tree-sitter-xml](https://github.com/grammar-grove/tree-sitter-xml) | 15 |
 | Xquery | `.xq`, `.xqy`, `.xquery` | [grammar-grove/tree-sitter-xquery](https://github.com/grammar-grove/tree-sitter-xquery) | 15 |
 | Xresources | `.xresources`, `.xdefaults` | [ValdezFOmar/tree-sitter-xresources](https://github.com/ValdezFOmar/tree-sitter-xresources) | 15 |
 | Xtc | `.xpc`, `.xtc` | [Alexis-Lapierre/tree-sitter-xtc](https://github.com/Alexis-Lapierre/tree-sitter-xtc) | 14 |
@@ -426,7 +427,7 @@ tree-sitter-language-pack supports **423** languages.
 | Yara | `.yar`, `.yara` | [egibs/tree-sitter-yara](https://github.com/egibs/tree-sitter-yara) | 14 |
 | Yuck | `.yuck` | [tree-sitter-grammars/tree-sitter-yuck](https://github.com/tree-sitter-grammars/tree-sitter-yuck) | 15 |
 | Yul | `.yul` | [grammar-grove/tree-sitter-yul](https://github.com/grammar-grove/tree-sitter-yul) | 15 |
-| Zig | `.zig` | [tree-sitter-grammars/tree-sitter-zig](https://github.com/tree-sitter-grammars/tree-sitter-zig) | 15 |
+| Zig | `.zig` | [grammar-grove/tree-sitter-zig](https://github.com/grammar-grove/tree-sitter-zig) | 15 |
 | Ziggy | `.ziggy` | [kristoff-it/ziggy](https://github.com/kristoff-it/ziggy) | 14 |
 | Ziggy Schema | — | [kristoff-it/ziggy](https://github.com/kristoff-it/ziggy) | 14 |
 | Zsh | `.zsh` | [georgeharker/tree-sitter-zsh](https://github.com/georgeharker/tree-sitter-zsh) | 15 |
@@ -439,8 +440,6 @@ The following grammars ship at a lower ABI than the default (15):
 
 - Ada (ABI 14)
 - Amber (ABI 14)
-- ASM (ABI 14)
-- Astro (ABI 14)
 - Awk (ABI 14)
 - Ballerina (ABI 14)
 - Bass (ABI 14)
@@ -452,20 +451,14 @@ The following grammars ship at a lower ABI than the default (15):
 - Chuck (ABI 14)
 - Circom (ABI 14)
 - Clarity (ABI 14)
-- Clojure (ABI 14)
 - Cmake (ABI 14)
 - Cobol (ABI 14)
-- Commonlisp (ABI 14)
-- Cooklang (ABI 14)
-- Corn (ABI 14)
 - Cpon (ABI 14)
-- CSS (ABI 14)
 - Cst (ABI 14)
 - Cylc (ABI 14)
 - D (ABI 14)
 - Dbml (ABI 14)
 - Debian (ABI 14)
-- DTD (ABI 14)
 - Dunstrc (ABI 14)
 - Edoc (ABI 14)
 - Eds (ABI 14)
@@ -482,23 +475,15 @@ The following grammars ship at a lower ABI than the default (15):
 - Gemini (ABI 14)
 - Gherkin (ABI 14)
 - Git Config (ABI 14)
-- GLSL (ABI 14)
 - Goctl (ABI 14)
 - Godot Resource (ABI 14)
-- Gomod (ABI 14)
-- Gosum (ABI 14)
 - Gowork (ABI 13)
 - Gpr (ABI 14)
 - Gstlaunch (ABI 14)
 - Haskell Literate (ABI 14)
 - Hdl (ABI 14)
-- HLSL (ABI 14)
 - Hocon (ABI 14)
 - Hosts (ABI 14)
-- HTML (ABI 14)
-- HTTP (ABI 14)
-- Java (ABI 14)
-- JavaScript (ABI 14)
 - JSON (ABI 14)
 - Kotlin (ABI 14)
 - Kusto (ABI 14)
@@ -507,50 +492,35 @@ The following grammars ship at a lower ABI than the default (15):
 - Liquid (ABI 14)
 - Llvm Mir (ABI 14)
 - Log (ABI 14)
-- M68k (ABI 14)
-- Mail (ABI 14)
 - Markdoc (ABI 14)
-- Move (ABI 14)
 - Netlinx (ABI 14)
 - Nim Format String (ABI 14)
 - Ninja (ABI 13)
 - Norg Meta (ABI 14)
-- Objc (ABI 14)
-- Odin (ABI 14)
 - Ohm (ABI 14)
 - Opencl (ABI 14)
 - Pascal (ABI 14)
 - Passwd (ABI 14)
-- Pest (ABI 14)
 - Phpdoc (ABI 14)
-- PO (ABI 14)
 - Poe Filter (ABI 14)
 - Pony (ABI 14)
 - Printf (ABI 14)
 - Prisma (ABI 13)
 - Prolog (ABI 14)
 - Promql (ABI 14)
-- Properties (ABI 14)
 - Ptx (ABI 14)
 - Pug (ABI 14)
 - Pymanifest (ABI 14)
-- Python (ABI 14)
 - QML (ABI 14)
 - R (ABI 14)
-- reStructuredText (ABI 14)
-- Ruby (ABI 14)
-- Rust (ABI 14)
 - Sas (ABI 14)
 - Smalltalk (ABI 13)
 - Smithy (ABI 14)
 - Souffle (ABI 13)
 - Spicedb (ABI 14)
-- Sql Bigquery (ABI 14)
 - Stan (ABI 14)
-- Starlark (ABI 14)
 - Styled (ABI 14)
 - Superhtml (ABI 14)
-- Svelte (ABI 14)
 - Sway (ABI 14)
 - Tablegen (ABI 14)
 - Tact (ABI 14)
@@ -558,17 +528,13 @@ The following grammars ship at a lower ABI than the default (15):
 - Textproto (ABI 14)
 - Thrift (ABI 14)
 - Todotxt (ABI 13)
-- TSX (ABI 14)
 - Turtle (ABI 14)
-- TypeScript (ABI 14)
 - Ungrammar (ABI 14)
 - Uxntal (ABI 14)
-- Vhs (ABI 14)
 - Wast (ABI 14)
 - Wat (ABI 14)
 - Werk (ABI 14)
 - Wgsl Bevy (ABI 14)
-- XML (ABI 14)
 - Xtc (ABI 14)
 - Yara (ABI 14)
 - Ziggy (ABI 14)

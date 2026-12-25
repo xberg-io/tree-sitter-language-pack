@@ -2,9 +2,9 @@
   "name": "tmux",
   "aliases": [],
   "extensions": [],
-  "grammar": "github.com/grammar-grove/tree-sitter-tmux@d4aab5cb767739c0ac0c9bad51b9bad0af6f4489",
+  "grammar": "github.com/grammar-grove/tree-sitter-tmux@c97df98a5ef7ac9b2da273e9491859a02dddf6c8",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-tmux@d4aab5cb767739c0ac0c9bad51b9bad0af6f4489"
+    "github.com/grammar-grove/tree-sitter-tmux@c97df98a5ef7ac9b2da273e9491859a02dddf6c8"
   ],
   "queries_hash": "blake3:2d9d038af566b71541f08303fbb3942120405028da31966dd503fa2435586f7f",
   "query_kinds": [

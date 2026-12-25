@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-typst",
+  "rev": "034123f84feeed738db84e72d16dbfc1b93834c1",
+  "source_hash": "blake3:6a0aea9a187719a8cf750600a5039113baff885628fd87050103e011bc6e9c1a",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "typst"
+  ],
+  "status": "maintained"
+}

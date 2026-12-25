@@ -4,9 +4,9 @@
   "extensions": [
     "alloy"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-alloy@cf51de8b3fa3df87cd991a50cd9eb671655b9e5e",
+  "grammar": "github.com/grammar-grove/tree-sitter-alloy@ae65e1c8b251ce1f2ae4e5b78170a0f834b92452",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-alloy@cf51de8b3fa3df87cd991a50cd9eb671655b9e5e"
+    "github.com/grammar-grove/tree-sitter-alloy@ae65e1c8b251ce1f2ae4e5b78170a0f834b92452"
   ],
   "queries_hash": "blake3:1db3c4a90c853044d630ebb2ed806d12d73aabeac1f7b68abf4c71f34d96b882",
   "query_kinds": [

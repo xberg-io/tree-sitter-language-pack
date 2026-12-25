@@ -7,11 +7,11 @@
     "star",
     "bzl"
   ],
-  "grammar": "github.com/tree-sitter-grammars/tree-sitter-starlark@5654e4512e83f3a3f7dfab3de80715c1e2eea4a4",
+  "grammar": "github.com/grammar-grove/tree-sitter-starlark@9a8a90a1f6cdd83a24d4d2152135ae139de77545",
   "grammars": [
-    "github.com/tree-sitter-grammars/tree-sitter-starlark@5654e4512e83f3a3f7dfab3de80715c1e2eea4a4"
+    "github.com/grammar-grove/tree-sitter-starlark@9a8a90a1f6cdd83a24d4d2152135ae139de77545"
   ],
-  "queries_hash": "blake3:c90d746db4cea13bc1c0545c2c045d6ad296caa73b8f8254a36287652b95ba38",
+  "queries_hash": "blake3:a1898fdd2f95e6030076288cbb62a146a293be67a931d3be97239a180750bf6e",
   "query_kinds": [
     "folds.scm",
     "highlights.scm",

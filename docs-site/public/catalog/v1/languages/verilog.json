@@ -8,11 +8,11 @@
     "sv",
     "svh"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-verilog@e24c354e4c0109d28c4fd122e21f5ae2d014b2ad",
+  "grammar": "github.com/grammar-grove/tree-sitter-verilog@193c9593695a6d8594b846eb9cad92628fc78e46",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-verilog@e24c354e4c0109d28c4fd122e21f5ae2d014b2ad"
+    "github.com/grammar-grove/tree-sitter-verilog@193c9593695a6d8594b846eb9cad92628fc78e46"
   ],
-  "queries_hash": "blake3:a45e8c4492787902493080c7ce4edde3b69081b3943f622c1841abceecf41667",
+  "queries_hash": "blake3:eb8786985e96a0d3685b17a87dd2ae3b1a01ac927ffb73faabe77600336d535d",
   "query_kinds": [
     "highlights.scm",
     "tags.scm"

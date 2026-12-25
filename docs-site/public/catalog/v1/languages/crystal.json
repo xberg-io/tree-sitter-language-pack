@@ -4,9 +4,9 @@
   "extensions": [
     "cr"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-crystal@7ec4ccf2a9575ba0ad9e726ff26d88feb2e76cbe",
+  "grammar": "github.com/grammar-grove/tree-sitter-crystal@bddeea9fa993edb0803a821e61460d8041ddc6a6",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-crystal@7ec4ccf2a9575ba0ad9e726ff26d88feb2e76cbe"
+    "github.com/grammar-grove/tree-sitter-crystal@bddeea9fa993edb0803a821e61460d8041ddc6a6"
   ],
   "queries_hash": "blake3:bb75545ca8487b4a13c50d00ee47e8e0f09073e27cff134aedc53a0c97a4feb3",
   "query_kinds": [

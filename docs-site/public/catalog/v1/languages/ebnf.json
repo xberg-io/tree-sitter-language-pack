@@ -4,9 +4,9 @@
   "extensions": [
     "ebnf"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-ebnf@53830a0d196fa3636cad5e9774ff4b298f456d3f",
+  "grammar": "github.com/grammar-grove/tree-sitter-ebnf@5cfca23069793311dea5244908ed7cf1a407b582",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-ebnf@53830a0d196fa3636cad5e9774ff4b298f456d3f"
+    "github.com/grammar-grove/tree-sitter-ebnf@5cfca23069793311dea5244908ed7cf1a407b582"
   ],
   "queries_hash": "blake3:4705526b71f5fcda2b8a8bcbce067e6dd0bcb932e28c184b3fea588054e841a4",
   "query_kinds": [

@@ -4,11 +4,11 @@
   "extensions": [
     "tape"
   ],
-  "grammar": "github.com/charmbracelet/tree-sitter-vhs@0c6fae9d2cfc5b217bfd1fe84a7678f5917116db",
+  "grammar": "github.com/grammar-grove/tree-sitter-vhs@594e39ae4409545565f75188ccd1b5c95e0c4dc1",
   "grammars": [
-    "github.com/charmbracelet/tree-sitter-vhs@0c6fae9d2cfc5b217bfd1fe84a7678f5917116db"
+    "github.com/grammar-grove/tree-sitter-vhs@594e39ae4409545565f75188ccd1b5c95e0c4dc1"
   ],
-  "queries_hash": "blake3:5b96d11819e4a28504c535586f9a868f16da34dd69cfb27b8743c8fcedbc652b",
+  "queries_hash": "blake3:06b769463ae72198189d59caea0ecc1b891e361c69630e5587e9aa0836dc60f5",
   "query_kinds": [
     "highlights.scm"
   ],

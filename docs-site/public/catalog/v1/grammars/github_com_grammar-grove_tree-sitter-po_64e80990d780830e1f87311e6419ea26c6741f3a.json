@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-po",
+  "rev": "64e80990d780830e1f87311e6419ea26c6741f3a",
+  "source_hash": "blake3:b48ad892b2897320902a53fded8fb14bc0702d13f167b7110175e95ec1761f91",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "po"
+  ],
+  "status": "maintained"
+}

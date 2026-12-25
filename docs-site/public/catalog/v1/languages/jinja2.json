@@ -5,9 +5,9 @@
     "j2",
     "jinja2"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-jinja2@5c65bf9132165c9c8f4aa4e7d6e7bdd15f8cb35e",
+  "grammar": "github.com/grammar-grove/tree-sitter-jinja2@2cc72ae4e79fbbe7912bc2faae654894b518b0db",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-jinja2@5c65bf9132165c9c8f4aa4e7d6e7bdd15f8cb35e"
+    "github.com/grammar-grove/tree-sitter-jinja2@2cc72ae4e79fbbe7912bc2faae654894b518b0db"
   ],
   "queries_hash": "blake3:f6181562a7722280047f5bac24ae961892b1876d89492a057fa67d42809aecab",
   "query_kinds": [

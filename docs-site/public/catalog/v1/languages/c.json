@@ -5,9 +5,9 @@
     "c",
     "h"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-c@4c83205f89a80ac16779267fdf19ab51a6b23d45",
+  "grammar": "github.com/grammar-grove/tree-sitter-c@a80224acd350d285c4a375567d60dbad8f82da9f",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-c@4c83205f89a80ac16779267fdf19ab51a6b23d45"
+    "github.com/grammar-grove/tree-sitter-c@a80224acd350d285c4a375567d60dbad8f82da9f"
   ],
   "queries_hash": "blake3:c8115a41c4ea20d75c3863d5ba1585370d40d677095f81b8dc2a0ca3a3bfdc17",
   "query_kinds": [

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-sql-bigquery",
+  "rev": "9d2b8f82de61379b8d4e09b5554b6acdeade62a0",
+  "source_hash": "blake3:76b0b041da8775dadf3204b0a85ba894799fbfdcf22b6fc32fe88364709aa4e7",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "sql_bigquery"
+  ],
+  "status": "maintained"
+}

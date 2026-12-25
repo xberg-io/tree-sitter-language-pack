@@ -4,9 +4,9 @@
   "extensions": [
     "nqc"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-nqc@5f734eff24f1c0cf1201f21ad9a91148f2b4a761",
+  "grammar": "github.com/grammar-grove/tree-sitter-nqc@d220da15321b800adef7cd5d0e792b629f1ed18c",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-nqc@5f734eff24f1c0cf1201f21ad9a91148f2b4a761"
+    "github.com/grammar-grove/tree-sitter-nqc@d220da15321b800adef7cd5d0e792b629f1ed18c"
   ],
   "queries_hash": "blake3:85d345bde8ea77222dc519494a591623a64921a3c6a246445f7f169880455712",
   "query_kinds": [

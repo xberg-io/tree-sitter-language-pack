@@ -4,9 +4,9 @@
   "extensions": [
     "bicep"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-bicep@0017074a77bb67c3c5abfee6ec3699cb9f99a20a",
+  "grammar": "github.com/grammar-grove/tree-sitter-bicep@cf4d354ff1346e39877b4c66ff967b36a6fd410d",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-bicep@0017074a77bb67c3c5abfee6ec3699cb9f99a20a"
+    "github.com/grammar-grove/tree-sitter-bicep@cf4d354ff1346e39877b4c66ff967b36a6fd410d"
   ],
   "queries_hash": "blake3:1c425c313803795247ba34f7105856baaeff49c0fd152f7334eb3dffcf855d9d",
   "query_kinds": [

@@ -4,9 +4,9 @@
   "extensions": [
     "pv"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-proverif@863bd609e4c0464bf31b4f500b6945914f3d49bd",
+  "grammar": "github.com/grammar-grove/tree-sitter-proverif@949ae0fa0e891caba592f1a5e4a5377c04ef570c",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-proverif@863bd609e4c0464bf31b4f500b6945914f3d49bd"
+    "github.com/grammar-grove/tree-sitter-proverif@949ae0fa0e891caba592f1a5e4a5377c04ef570c"
   ],
   "queries_hash": "blake3:3101b3f605eb4bbd8c289e2d1a38ed39a697feaab78bd1192a9b0f95a0fc0d15",
   "query_kinds": [

@@ -5,11 +5,11 @@
     "html",
     "htm"
   ],
-  "grammar": "github.com/tree-sitter/tree-sitter-html@73a3947324f6efddf9e17c0ea58d454843590cc0",
+  "grammar": "github.com/grammar-grove/tree-sitter-html@1847a16cda4fe825a82bf0712a5ddcdeb3e2494e",
   "grammars": [
-    "github.com/tree-sitter/tree-sitter-html@73a3947324f6efddf9e17c0ea58d454843590cc0"
+    "github.com/grammar-grove/tree-sitter-html@1847a16cda4fe825a82bf0712a5ddcdeb3e2494e"
   ],
-  "queries_hash": "blake3:6a163a042842976142ea2e16d039e3fa145cf0aa0d4300a952009933e4217cd4",
+  "queries_hash": "blake3:54be5151b923cfc38846bdc8d01f38b36bfd569e945e316c166fba72b5d3631a",
   "query_kinds": [
     "highlights.scm",
     "injections.scm"

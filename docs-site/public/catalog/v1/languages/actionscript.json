@@ -4,9 +4,9 @@
   "extensions": [
     "as"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-actionscript@669429b8e9940f108cc9e02b5e1e085d3f3869b2",
+  "grammar": "github.com/grammar-grove/tree-sitter-actionscript@fdd1d5aab851d8fe78219750a378ec58288145d4",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-actionscript@669429b8e9940f108cc9e02b5e1e085d3f3869b2"
+    "github.com/grammar-grove/tree-sitter-actionscript@fdd1d5aab851d8fe78219750a378ec58288145d4"
   ],
   "queries_hash": "blake3:aefe0e1606718ba5a86a0210f51bfbcf3c8ca4e21d9b1f23e4ad3e64533a98eb",
   "query_kinds": [

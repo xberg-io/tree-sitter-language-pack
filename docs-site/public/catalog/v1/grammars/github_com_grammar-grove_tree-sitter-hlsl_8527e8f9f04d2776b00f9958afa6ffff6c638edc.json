@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-hlsl",
+  "rev": "8527e8f9f04d2776b00f9958afa6ffff6c638edc",
+  "source_hash": "blake3:c9881a26bae2b9473c90b46b980d50e5da6700a8dbff41418dd1c69b581e3059",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "hlsl"
+  ],
+  "status": "maintained"
+}

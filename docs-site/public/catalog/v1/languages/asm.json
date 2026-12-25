@@ -4,11 +4,11 @@
   "extensions": [
     "s"
   ],
-  "grammar": "github.com/RubixDev/tree-sitter-asm@839741fef4dab5128952334624905c82b40c7133",
+  "grammar": "github.com/grammar-grove/tree-sitter-asm@cd20a5bf8f535bb994f56230de75ed44eac81af4",
   "grammars": [
-    "github.com/RubixDev/tree-sitter-asm@839741fef4dab5128952334624905c82b40c7133"
+    "github.com/grammar-grove/tree-sitter-asm@cd20a5bf8f535bb994f56230de75ed44eac81af4"
   ],
-  "queries_hash": "blake3:111737fb8e26d3a6973889601e7eda5823ca4a0c4b06a053e43c6779f96ac109",
+  "queries_hash": "blake3:cc3447df85038c156e216ce13da59353f6db339b7b545c2dc2ec6765a5d07395",
   "query_kinds": [
     "highlights.scm",
     "injections.scm",

@@ -2,11 +2,11 @@
   "name": "gosum",
   "aliases": [],
   "extensions": [],
-  "grammar": "github.com/tree-sitter-grammars/tree-sitter-go-sum@27816eb6b7315746ae9fcf711e4e1396dc1cf237",
+  "grammar": "github.com/grammar-grove/tree-sitter-gosum@3ede728e01760ce883033d6222159e680930cd5d",
   "grammars": [
-    "github.com/tree-sitter-grammars/tree-sitter-go-sum@27816eb6b7315746ae9fcf711e4e1396dc1cf237"
+    "github.com/grammar-grove/tree-sitter-gosum@3ede728e01760ce883033d6222159e680930cd5d"
   ],
-  "queries_hash": "blake3:f1934b4fdc052eae2390ea12b015cfd16a03e3418f63a577e61dc06babed6a76",
+  "queries_hash": "blake3:ac1b3dc2c8147aa183e08b16a7dec254c72293bb038598918141c39982afa059",
   "query_kinds": [
     "highlights.scm"
   ],

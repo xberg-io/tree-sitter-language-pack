@@ -7,9 +7,9 @@
     "mk",
     "makefile"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-make@c3d284f9c8aa13f7aa47f385c81304204a6e634a",
+  "grammar": "github.com/grammar-grove/tree-sitter-make@d10e794a8deb0f3b1f8a61ffc054a17529aa7252",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-make@c3d284f9c8aa13f7aa47f385c81304204a6e634a"
+    "github.com/grammar-grove/tree-sitter-make@d10e794a8deb0f3b1f8a61ffc054a17529aa7252"
   ],
   "queries_hash": "blake3:48ecb60aeae29e249a2fbbf2fc890c21ff4211ebb6ad69a32d4185ece0174cd3",
   "query_kinds": [

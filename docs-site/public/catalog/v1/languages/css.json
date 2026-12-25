@@ -4,11 +4,11 @@
   "extensions": [
     "css"
   ],
-  "grammar": "github.com/grammar-orchard/tree-sitter-css-orchard@a1a05bdbd7ca374574008d353df91511692d9e3c",
+  "grammar": "github.com/grammar-grove/tree-sitter-css@ab9fa28b04c20f032cc2d2ba64f7417e1f52a363",
   "grammars": [
-    "github.com/grammar-orchard/tree-sitter-css-orchard@a1a05bdbd7ca374574008d353df91511692d9e3c"
+    "github.com/grammar-grove/tree-sitter-css@ab9fa28b04c20f032cc2d2ba64f7417e1f52a363"
   ],
-  "queries_hash": "blake3:f779bf90637462358202995fc047076b5756bcada3a44e34ac95317f2fd48888",
+  "queries_hash": "blake3:818e6d06b08d343981a7d877bc227cc1c06dd571f4ec868cae52e8dd94ae610c",
   "query_kinds": [
     "highlights.scm",
     "tags.scm"

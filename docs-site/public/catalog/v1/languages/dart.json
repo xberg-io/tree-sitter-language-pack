@@ -4,11 +4,11 @@
   "extensions": [
     "dart"
   ],
-  "grammar": "github.com/UserNobody14/tree-sitter-dart@0038280b774b65c1b89ba7fec50624d8baed9fe1",
+  "grammar": "github.com/grammar-grove/tree-sitter-dart@61f630a0b31802abb5cbac4161e6d5597d1e32b6",
   "grammars": [
-    "github.com/UserNobody14/tree-sitter-dart@0038280b774b65c1b89ba7fec50624d8baed9fe1"
+    "github.com/grammar-grove/tree-sitter-dart@61f630a0b31802abb5cbac4161e6d5597d1e32b6"
   ],
-  "queries_hash": "blake3:2756a28604fd0acbaeeb00da37337fe0e0c28a4bc2238d7d5816704f4ab752ce",
+  "queries_hash": "blake3:f99d6dcb00d20f69d66ad9b55c14f8aa7674f05358259dd8af2b4c5b931ba20b",
   "query_kinds": [
     "highlights.scm",
     "tags.scm"

@@ -4,9 +4,9 @@
   "extensions": [
     "hcl"
   ],
-  "grammar": "github.com/tree-sitter-grammars/tree-sitter-hcl@64ad62785d442eb4d45df3a1764962dafd5bc98b",
+  "grammar": "github.com/grammar-grove/tree-sitter-hcl@43edb8bbf24ac72aa0152c7b3f2c2dd6c1758305",
   "grammars": [
-    "github.com/tree-sitter-grammars/tree-sitter-hcl@64ad62785d442eb4d45df3a1764962dafd5bc98b"
+    "github.com/grammar-grove/tree-sitter-hcl@43edb8bbf24ac72aa0152c7b3f2c2dd6c1758305"
   ],
   "queries_hash": "blake3:8cf7defde97b327cf5388d01db200266cdd5113c890565c3f2fd476c77a46a01",
   "query_kinds": [

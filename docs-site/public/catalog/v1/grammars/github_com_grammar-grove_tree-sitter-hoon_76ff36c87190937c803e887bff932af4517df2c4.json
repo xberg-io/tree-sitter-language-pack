@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-hoon",
+  "rev": "76ff36c87190937c803e887bff932af4517df2c4",
+  "source_hash": "blake3:a6f36448927ed27e1143ae30d0ba7a31a125b870a9fc13d9e168fd8f1512ddc4",
+  "license": "BSD-3-Clause AND MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "hoon"
+  ],
+  "status": "maintained"
+}

@@ -7,11 +7,11 @@
     "mjs",
     "cjs"
   ],
-  "grammar": "github.com/grammar-orchard/tree-sitter-javascript-orchard@c1cb25379be133c2ed7b34bf88680ee13136d09c",
+  "grammar": "github.com/grammar-grove/tree-sitter-javascript@3a262918eb4a1731d16242f6a420612f82ff058a",
   "grammars": [
-    "github.com/grammar-orchard/tree-sitter-javascript-orchard@c1cb25379be133c2ed7b34bf88680ee13136d09c"
+    "github.com/grammar-grove/tree-sitter-javascript@3a262918eb4a1731d16242f6a420612f82ff058a"
   ],
-  "queries_hash": "blake3:e716a0820a46d85657a5974db4c22a0cb98da6359ab339d5db451e6405f207e8",
+  "queries_hash": "blake3:bdd23689e2ecfcf4dbc21ea4967f82f5c8e0ee6ca1faf9ac519be3ec92773ac9",
   "query_kinds": [
     "highlights.scm",
     "injections.scm",

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-commonlisp",
+  "rev": "c4c4e2e754a05d60e63893dfbaab549463b2c815",
+  "source_hash": "blake3:ac228fca92f94280a1a5adde2f6903bdc87799ed41e9b33d6ff728fd728c804c",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "commonlisp"
+  ],
+  "status": "maintained"
+}

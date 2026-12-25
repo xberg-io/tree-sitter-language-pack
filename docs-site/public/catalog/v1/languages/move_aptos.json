@@ -1,0 +1,22 @@
+{
+  "name": "move_aptos",
+  "aliases": [],
+  "extensions": [],
+  "grammar": "github.com/grammar-grove/tree-sitter-move-aptos@ce588deaa1fe8753a73973e25518cf432dea3406",
+  "grammars": [
+    "github.com/grammar-grove/tree-sitter-move-aptos@ce588deaa1fe8753a73973e25518cf432dea3406"
+  ],
+  "queries_hash": "blake3:f8ac836b856fe0f2d64552840a76232769fd9d83234d901b7c25ef89d04389ca",
+  "query_kinds": [
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constant",
+    "enum",
+    "function",
+    "module"
+  ],
+  "status": "maintained"
+}

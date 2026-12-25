@@ -4,11 +4,11 @@
   "extensions": [
     "prql"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-prql@b3ad7305be926c0bae471bc1d72b0bcd5f0bf4cd",
+  "grammar": "github.com/grammar-grove/tree-sitter-prql@dc762ac8dbdbb98fce129bb50e6923d08726964b",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-prql@b3ad7305be926c0bae471bc1d72b0bcd5f0bf4cd"
+    "github.com/grammar-grove/tree-sitter-prql@dc762ac8dbdbb98fce129bb50e6923d08726964b"
   ],
-  "queries_hash": "blake3:cbf3ab86979f382ede5c235180703b49b885e78fab02949cb607e0717035add2",
+  "queries_hash": "blake3:dcd2896a570af3d160cc39a56f8ab15dc16e049a0c6c7501202b6abb8aa4fb91",
   "query_kinds": [
     "highlights.scm",
     "injections.scm",
@@ -17,6 +17,8 @@
   "tags_status": "tags",
   "tags_kinds": [
     "function",
+    "module",
+    "type",
     "variable"
   ],
   "status": "maintained"

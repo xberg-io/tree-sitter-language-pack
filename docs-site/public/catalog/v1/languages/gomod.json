@@ -4,11 +4,11 @@
   "extensions": [
     "mod"
   ],
-  "grammar": "github.com/grammar-orchard/tree-sitter-gomod-orchard@97801af57aac43d45fb68dab0ac47f0d0ab18bd1",
+  "grammar": "github.com/grammar-grove/tree-sitter-gomod@0c556efe3560d9c45805cb23e6ba802101773b13",
   "grammars": [
-    "github.com/grammar-orchard/tree-sitter-gomod-orchard@97801af57aac43d45fb68dab0ac47f0d0ab18bd1"
+    "github.com/grammar-grove/tree-sitter-gomod@0c556efe3560d9c45805cb23e6ba802101773b13"
   ],
-  "queries_hash": "blake3:dba951c90ad9bc7d16029e4ac95e817ad7874aa366629665ccbd2088c5bab65b",
+  "queries_hash": "blake3:78b070e32478f6cebbef723969dd2b4858147dc139162ee816a68b4708d8224e",
   "query_kinds": [
     "highlights.scm"
   ],

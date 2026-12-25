@@ -4,9 +4,9 @@
   "extensions": [
     "fbs"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-flatbuffers@c22633f9a5c6f270e48fb7487096575dc2d869f6",
+  "grammar": "github.com/grammar-grove/tree-sitter-flatbuffers@785616a66a6d7d1c14714e0c4c0212f5cc01c879",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-flatbuffers@c22633f9a5c6f270e48fb7487096575dc2d869f6"
+    "github.com/grammar-grove/tree-sitter-flatbuffers@785616a66a6d7d1c14714e0c4c0212f5cc01c879"
   ],
   "queries_hash": "blake3:c6f555b2646d41b012be08ad3bca10b53836ac2d7a40fc341ecf4255dae8ff99",
   "query_kinds": [

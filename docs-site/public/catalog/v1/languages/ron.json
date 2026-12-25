@@ -4,9 +4,9 @@
   "extensions": [
     "ron"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-ron@3fac5e42a87bb94b4c21c7fd5f3162495b2c4c85",
+  "grammar": "github.com/grammar-grove/tree-sitter-ron@85f919a1e742854ecf8ec160b5cff3804270e2f3",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-ron@3fac5e42a87bb94b4c21c7fd5f3162495b2c4c85"
+    "github.com/grammar-grove/tree-sitter-ron@85f919a1e742854ecf8ec160b5cff3804270e2f3"
   ],
   "queries_hash": "blake3:9eee1c8ece1812dd82b0327d1339de9a6184ff962d0354d378ef1c56e2a07ca0",
   "query_kinds": [

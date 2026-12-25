@@ -2,11 +2,11 @@
   "name": "angular",
   "aliases": [],
   "extensions": [],
-  "grammar": "github.com/dlvandenberg/tree-sitter-angular@38a8014ed5452cd6b7cf1399c00177a1f5374256",
+  "grammar": "github.com/grammar-grove/tree-sitter-angular@9c012909d3439d9ce29f29bd05a239f3e82be099",
   "grammars": [
-    "github.com/dlvandenberg/tree-sitter-angular@38a8014ed5452cd6b7cf1399c00177a1f5374256"
+    "github.com/grammar-grove/tree-sitter-angular@9c012909d3439d9ce29f29bd05a239f3e82be099"
   ],
-  "queries_hash": "blake3:d7a5739bfff5bdaae9b9157b65867d2451dc3f1139f38bb6773c2545212c0ef8",
+  "queries_hash": "blake3:5a82163a82515bb8f75fb542e291461aadac2a32ae558a2a104fe0885fd2a148",
   "query_kinds": [
     "folds.scm",
     "highlights.scm",

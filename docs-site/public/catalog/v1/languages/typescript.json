@@ -6,13 +6,14 @@
     "mts",
     "cts"
   ],
-  "grammar": "github.com/tree-sitter/tree-sitter-typescript/typescript@75b3874edb2dc714fb1fd77a32013d0f8699989f",
+  "grammar": "github.com/grammar-grove/tree-sitter-typescript/typescript@74264cd60356b519de0b6f783e6d2e4b5a48e485",
   "grammars": [
-    "github.com/tree-sitter/tree-sitter-typescript/typescript@75b3874edb2dc714fb1fd77a32013d0f8699989f"
+    "github.com/grammar-grove/tree-sitter-typescript/typescript@74264cd60356b519de0b6f783e6d2e4b5a48e485"
   ],
-  "queries_hash": "blake3:88efa8b1f6bf555e3fbcb948b935392aeb977adb272fbb5d002e17f9b4374fcd",
+  "queries_hash": "blake3:5fd7cbab0112388c58785f045b90bbdc0c2cd74a6012398295dee09bc56bf745",
   "query_kinds": [
     "highlights.scm",
+    "injections.scm",
     "locals.scm",
     "tags.scm"
   ],

@@ -4,11 +4,11 @@
   "extensions": [
     "hare"
   ],
-  "grammar": "github.com/tree-sitter-grammars/tree-sitter-hare@eed7ddf6a66b596906aa8ca3d40521b8278adc6f",
+  "grammar": "github.com/grammar-grove/tree-sitter-hare@02b8d7f75c320fc01e2bccf8ca0486fb7c208a1c",
   "grammars": [
-    "github.com/tree-sitter-grammars/tree-sitter-hare@eed7ddf6a66b596906aa8ca3d40521b8278adc6f"
+    "github.com/grammar-grove/tree-sitter-hare@02b8d7f75c320fc01e2bccf8ca0486fb7c208a1c"
   ],
-  "queries_hash": "blake3:4b3bc5bc74ae8879a2c78e372808183c2b41d30664f01971a62f95402b8929e4",
+  "queries_hash": "blake3:99dff45ce6e4deb010798bb01de6b16af20c258a9ef5b643aca18cbc16f72090",
   "query_kinds": [
     "folds.scm",
     "highlights.scm",

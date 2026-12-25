@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-lua",
+  "rev": "4cc744556664e00458c9e3ba11aebaad7ca4a346",
+  "source_hash": "blake3:93decf2c3d0926478e7c1648ecb8a2c563d9c24a9c9e27b2595a6678b24f1810",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "lua"
+  ],
+  "status": "maintained"
+}

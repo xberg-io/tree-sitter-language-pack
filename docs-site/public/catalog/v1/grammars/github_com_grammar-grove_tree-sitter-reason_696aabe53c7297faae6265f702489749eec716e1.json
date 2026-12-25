@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-reason",
+  "rev": "696aabe53c7297faae6265f702489749eec716e1",
+  "source_hash": "blake3:6512bdbc887abe5b6897362162bda97659250c49b058db154c2000d513b70c1b",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "reason"
+  ],
+  "status": "maintained"
+}

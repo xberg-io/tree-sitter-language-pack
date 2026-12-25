@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-vue",
+  "rev": "79580ac8d45884c43b7714f1c38a89c927a0ca78",
+  "source_hash": "blake3:76d305c78b8444804361e8435947479f7cb7beb7b3a37d6a2fb27cd66ca40462",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "vue"
+  ],
+  "status": "maintained"
+}

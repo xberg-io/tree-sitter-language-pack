@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-crystal",
+  "rev": "bddeea9fa993edb0803a821e61460d8041ddc6a6",
+  "source_hash": "blake3:77ab43b7d34fe914b96d59c0407da003c8960567024e4d99fee454ee952d8b56",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "crystal"
+  ],
+  "status": "maintained"
+}

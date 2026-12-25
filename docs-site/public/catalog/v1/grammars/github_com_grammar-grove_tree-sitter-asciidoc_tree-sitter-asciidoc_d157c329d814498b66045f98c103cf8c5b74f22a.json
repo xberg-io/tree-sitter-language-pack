@@ -1,0 +1,14 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-asciidoc",
+  "rev": "d157c329d814498b66045f98c103cf8c5b74f22a",
+  "directory": "tree-sitter-asciidoc",
+  "source_hash": "blake3:89dd62cdff1b3307b7d55a5c966315adb4d6a8586ee9033b16ff23a207c1b9a6",
+  "license": "Apache-2.0 AND MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "asciidoc"
+  ],
+  "status": "maintained"
+}

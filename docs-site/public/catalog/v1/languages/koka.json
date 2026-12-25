@@ -4,9 +4,9 @@
   "extensions": [
     "kk"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-koka@199839d1fae52f7ea8d625ff6f36a73450813db0",
+  "grammar": "github.com/grammar-grove/tree-sitter-koka@ac760b8e3021b558c0a5b7259aed2f47e37a851a",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-koka@199839d1fae52f7ea8d625ff6f36a73450813db0"
+    "github.com/grammar-grove/tree-sitter-koka@ac760b8e3021b558c0a5b7259aed2f47e37a851a"
   ],
   "queries_hash": "blake3:66ba6e31e2a58fb0edd59cf5477f91a35a6a3fc787b0d024801213b6a82264d8",
   "query_kinds": [

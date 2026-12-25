@@ -4,9 +4,9 @@
   "extensions": [
     "rdl"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-systemrdl@a66a55d3ffbbf0ee6679fb9e24bba3f2967ccdc9",
+  "grammar": "github.com/grammar-grove/tree-sitter-systemrdl@d97bef47fa5e771bd35944f1492f899e5c7bec1a",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-systemrdl@a66a55d3ffbbf0ee6679fb9e24bba3f2967ccdc9"
+    "github.com/grammar-grove/tree-sitter-systemrdl@d97bef47fa5e771bd35944f1492f899e5c7bec1a"
   ],
   "queries_hash": "blake3:dd63863ff0aa28b917abd75a39772b3cd8a8f2532976511618bcf8f36dae66a7",
   "query_kinds": [

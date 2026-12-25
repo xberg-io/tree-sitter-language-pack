@@ -6,11 +6,11 @@
     "pyi",
     "pyw"
   ],
-  "grammar": "github.com/grammar-orchard/tree-sitter-python-orchard@6873541d9c4a3a5139fed868e07fab7b7fcf0901",
+  "grammar": "github.com/grammar-grove/tree-sitter-python@ec5a70270a6fa4b50d5eac324e4ba1d05aa7bd76",
   "grammars": [
-    "github.com/grammar-orchard/tree-sitter-python-orchard@6873541d9c4a3a5139fed868e07fab7b7fcf0901"
+    "github.com/grammar-grove/tree-sitter-python@ec5a70270a6fa4b50d5eac324e4ba1d05aa7bd76"
   ],
-  "queries_hash": "blake3:a3e8a3f78fcf523535057da7b2859c5aa0a794436c4426b877930b479001eff1",
+  "queries_hash": "blake3:79eb122dde3bf264c848bd59065125fe5c9b50596d972436c092a36e88a3b22c",
   "query_kinds": [
     "highlights.scm",
     "tags.scm"

@@ -4,11 +4,11 @@
   "extensions": [
     "odin"
   ],
-  "grammar": "github.com/tree-sitter-grammars/tree-sitter-odin@d2ca8efb4487e156a60d5bd6db2598b872629403",
+  "grammar": "github.com/grammar-grove/tree-sitter-odin@8b73713df3a0345a4c87a843b9eef7511e805b49",
   "grammars": [
-    "github.com/tree-sitter-grammars/tree-sitter-odin@d2ca8efb4487e156a60d5bd6db2598b872629403"
+    "github.com/grammar-grove/tree-sitter-odin@8b73713df3a0345a4c87a843b9eef7511e805b49"
   ],
-  "queries_hash": "blake3:c699c5bb870ce52c68cd842f2adab59dc40ce00e108a9e7ba659b73accfc60ce",
+  "queries_hash": "blake3:6152d7992ce0c209f1f80c0a0ca9391eac4d3153329b5a5a478790657b2c0dbe",
   "query_kinds": [
     "folds.scm",
     "highlights.scm",

@@ -4,9 +4,9 @@
   "extensions": [
     "xit"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-xit@0aaedba1ebf93f1ead8c9dfef80918f9b2f017e5",
+  "grammar": "github.com/grammar-grove/tree-sitter-xit@1015dccb30d9deac80a23203683636e02397da3d",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-xit@0aaedba1ebf93f1ead8c9dfef80918f9b2f017e5"
+    "github.com/grammar-grove/tree-sitter-xit@1015dccb30d9deac80a23203683636e02397da3d"
   ],
   "queries_hash": "blake3:af1349b9f5f9a1a6a0404dea36dcc9499bcb25c9adc112b7cc9a93cae41f3262",
   "query_kinds": [],

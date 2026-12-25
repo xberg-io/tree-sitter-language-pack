@@ -4,18 +4,23 @@
   "extensions": [
     "move"
   ],
-  "grammar": "github.com/tree-sitter-grammars/tree-sitter-move@b8ca25518749be10562455fd081a3dab30b93b8b",
+  "grammar": "github.com/grammar-grove/tree-sitter-move@f673b0ef1680c9df71e167f2042f0885c31a976d",
   "grammars": [
-    "github.com/tree-sitter-grammars/tree-sitter-move@b8ca25518749be10562455fd081a3dab30b93b8b"
+    "github.com/grammar-grove/tree-sitter-move@f673b0ef1680c9df71e167f2042f0885c31a976d"
   ],
-  "queries_hash": "blake3:f9b29fc6a653faaddfb7d232fb5eb61cc67180e429a66680e4602e4c66758571",
+  "queries_hash": "blake3:dff7c14ab1ff9027bf30ff615be445c46de1df3314ad11cfe0c3dab81afcd258",
   "query_kinds": [
+    "highlights.scm",
+    "locals.scm",
     "tags.scm"
   ],
   "tags_status": "tags",
   "tags_kinds": [
+    "class",
+    "constant",
     "function",
+    "macro",
     "module"
   ],
-  "status": "pinned-only"
+  "status": "maintained"
 }

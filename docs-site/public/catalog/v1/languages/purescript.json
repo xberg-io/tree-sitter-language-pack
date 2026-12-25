@@ -4,11 +4,11 @@
   "extensions": [
     "purs"
   ],
-  "grammar": "github.com/postsolar/tree-sitter-purescript@f541f95ffd6852fbbe88636317c613285bc105af",
+  "grammar": "github.com/grammar-grove/tree-sitter-purescript@674740cfbc9dbcece4b3b8a552ba28d0f30f3208",
   "grammars": [
-    "github.com/postsolar/tree-sitter-purescript@f541f95ffd6852fbbe88636317c613285bc105af"
+    "github.com/grammar-grove/tree-sitter-purescript@674740cfbc9dbcece4b3b8a552ba28d0f30f3208"
   ],
-  "queries_hash": "blake3:eddd23bc54b993570fd0a3e320f08b20de155855ebaa1a7560d71e2396a59156",
+  "queries_hash": "blake3:9ad25501d9455356b525cda9f7af8dc3dedcd0ebc93c4a153f487430221f5a00",
   "query_kinds": [
     "highlights.scm",
     "injections.scm",

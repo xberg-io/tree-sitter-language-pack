@@ -2,9 +2,9 @@
   "name": "tsql",
   "aliases": [],
   "extensions": [],
-  "grammar": "github.com/grammar-grove/tree-sitter-tsql@d6a2f9534c4224df905f1c46db81b138c5b060c6",
+  "grammar": "github.com/grammar-grove/tree-sitter-tsql@8e2775e1e11aad8b0cc1b124a767b93b3ff8f2b8",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-tsql@d6a2f9534c4224df905f1c46db81b138c5b060c6"
+    "github.com/grammar-grove/tree-sitter-tsql@8e2775e1e11aad8b0cc1b124a767b93b3ff8f2b8"
   ],
   "queries_hash": "blake3:578ab8d9e50e06a57d957ab378a445dd5008f5abb42645713a0db4260589bfb0",
   "query_kinds": [

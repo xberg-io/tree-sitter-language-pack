@@ -4,9 +4,9 @@
   "extensions": [
     "hjson"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-hjson@0f9bb10389e6cf7d4201e2a73ba62ec161952f40",
+  "grammar": "github.com/grammar-grove/tree-sitter-hjson@85286f897f4462d3bd39890135783ab0a8f3ef73",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-hjson@0f9bb10389e6cf7d4201e2a73ba62ec161952f40"
+    "github.com/grammar-grove/tree-sitter-hjson@85286f897f4462d3bd39890135783ab0a8f3ef73"
   ],
   "queries_hash": "blake3:490a3a9770194e9277a7eab176769f407b3f62ae9c18e1c89d8f33f7e0f67eb2",
   "query_kinds": [

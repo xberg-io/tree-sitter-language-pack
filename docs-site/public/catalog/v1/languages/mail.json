@@ -4,11 +4,11 @@
   "extensions": [
     "eml"
   ],
-  "grammar": "codeberg.org/ficd/tree-sitter-mail@5eddbfdbec4c893182c79047499901c196332e78",
+  "grammar": "github.com/grammar-grove/tree-sitter-mail@d278c4ad9e636c84477130e90cb008fb983a7bf8",
   "grammars": [
-    "codeberg.org/ficd/tree-sitter-mail@5eddbfdbec4c893182c79047499901c196332e78"
+    "github.com/grammar-grove/tree-sitter-mail@d278c4ad9e636c84477130e90cb008fb983a7bf8"
   ],
-  "queries_hash": "blake3:bf255d7259a9a4d064fcf9c85f7f857cec33fddcaeda46c66d2581b5c6a2c1f6",
+  "queries_hash": "blake3:edb74978a4e967b0a5b653345170ac7f65002f383e63eefaccfe94661c4a1dd3",
   "query_kinds": [
     "highlights.scm"
   ],

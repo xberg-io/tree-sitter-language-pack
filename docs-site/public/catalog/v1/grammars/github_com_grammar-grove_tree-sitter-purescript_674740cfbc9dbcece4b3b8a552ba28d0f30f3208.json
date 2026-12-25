@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-purescript",
+  "rev": "674740cfbc9dbcece4b3b8a552ba28d0f30f3208",
+  "source_hash": "blake3:b16f563aaea01a4be41c8897e42411c000584e7c3091f1a45517f7f003f6b2d0",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "purescript"
+  ],
+  "status": "maintained"
+}

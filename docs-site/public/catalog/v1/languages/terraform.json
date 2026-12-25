@@ -5,9 +5,9 @@
     "tf",
     "tfvars"
   ],
-  "grammar": "github.com/tree-sitter-grammars/tree-sitter-hcl/dialects/terraform@64ad62785d442eb4d45df3a1764962dafd5bc98b",
+  "grammar": "github.com/grammar-grove/tree-sitter-hcl/dialects/terraform@43edb8bbf24ac72aa0152c7b3f2c2dd6c1758305",
   "grammars": [
-    "github.com/tree-sitter-grammars/tree-sitter-hcl/dialects/terraform@64ad62785d442eb4d45df3a1764962dafd5bc98b"
+    "github.com/grammar-grove/tree-sitter-hcl/dialects/terraform@43edb8bbf24ac72aa0152c7b3f2c2dd6c1758305"
   ],
   "queries_hash": "blake3:8aacf92373ff78cea9e4fa2b143e02cbcfac82d4b63fe0a987f3acca042c778a",
   "query_kinds": [

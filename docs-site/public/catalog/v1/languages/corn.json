@@ -4,11 +4,11 @@
   "extensions": [
     "corn"
   ],
-  "grammar": "github.com/corn-config/tree-sitter-corn@464654742cbfd3a3de560aba120998f1d5dfa844",
+  "grammar": "github.com/grammar-grove/tree-sitter-corn@d1380f9d4736a48d6bcf67cc05a89e4123b3a85f",
   "grammars": [
-    "github.com/corn-config/tree-sitter-corn@464654742cbfd3a3de560aba120998f1d5dfa844"
+    "github.com/grammar-grove/tree-sitter-corn@d1380f9d4736a48d6bcf67cc05a89e4123b3a85f"
   ],
-  "queries_hash": "blake3:9de34f0be86c9bf35cb8a4ee5c9c42be7382aa8572c55b0f7f1f27787d202614",
+  "queries_hash": "blake3:6291e5b6780a48ba223302ef8d047e0704be70e1649a8afa9647df953301a713",
   "query_kinds": [
     "folds.scm",
     "highlights.scm",
@@ -20,5 +20,5 @@
   "tags_kinds": [
     "constant"
   ],
-  "status": "pinned-only"
+  "status": "maintained"
 }

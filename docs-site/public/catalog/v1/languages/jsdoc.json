@@ -2,11 +2,11 @@
   "name": "jsdoc",
   "aliases": [],
   "extensions": [],
-  "grammar": "github.com/tree-sitter/tree-sitter-jsdoc@658d18dcdddb75c760363faa4963427a7c6b52db",
+  "grammar": "github.com/grammar-grove/tree-sitter-jsdoc@5abcbef7c89ab0a4fc932146e3adc21c97e973ea",
   "grammars": [
-    "github.com/tree-sitter/tree-sitter-jsdoc@658d18dcdddb75c760363faa4963427a7c6b52db"
+    "github.com/grammar-grove/tree-sitter-jsdoc@5abcbef7c89ab0a4fc932146e3adc21c97e973ea"
   ],
-  "queries_hash": "blake3:d60092a65b1dba7b1410498891afa2dc6b04a2d2c67e148c12e72533d2552903",
+  "queries_hash": "blake3:843208761e86b5848995f774894c54f4045bb0776e94bf2052c50ef27e154099",
   "query_kinds": [
     "highlights.scm",
     "tags.scm"

@@ -5,11 +5,11 @@
     "po",
     "pot"
   ],
-  "grammar": "github.com/grammar-orchard/tree-sitter-po-orchard@e1d68d80d3bf6aa12019e941102ab3d1312bf9e0",
+  "grammar": "github.com/grammar-grove/tree-sitter-po@64e80990d780830e1f87311e6419ea26c6741f3a",
   "grammars": [
-    "github.com/grammar-orchard/tree-sitter-po-orchard@e1d68d80d3bf6aa12019e941102ab3d1312bf9e0"
+    "github.com/grammar-grove/tree-sitter-po@64e80990d780830e1f87311e6419ea26c6741f3a"
   ],
-  "queries_hash": "blake3:967d2892ff20cfa71713454a2bc4cf731bcc08e4fb356511a493fe9ba59289cb",
+  "queries_hash": "blake3:58f716de601b16d8f213e5dc8ede9ebdb1aac7daed95825e303e0451388302e5",
   "query_kinds": [
     "folds.scm",
     "highlights.scm",

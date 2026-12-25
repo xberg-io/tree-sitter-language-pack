@@ -4,11 +4,11 @@
   "extensions": [
     "mojo"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-mojo@9b25b6983206f9876ab9824ce332eea40165ea0e",
+  "grammar": "github.com/grammar-grove/tree-sitter-mojo@c4dc501a29e8497728047a7e1457f73bde617518",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-mojo@9b25b6983206f9876ab9824ce332eea40165ea0e"
+    "github.com/grammar-grove/tree-sitter-mojo@c4dc501a29e8497728047a7e1457f73bde617518"
   ],
-  "queries_hash": "blake3:3834ff181e9ca12161dad0f224f4299dce8cd90e2fe554cb193dbb8983b59ef5",
+  "queries_hash": "blake3:1f600d818cfc917aaafb064aae53d249becca017d715e01fe700fadbef98925a",
   "query_kinds": [
     "highlights.scm",
     "tags.scm"

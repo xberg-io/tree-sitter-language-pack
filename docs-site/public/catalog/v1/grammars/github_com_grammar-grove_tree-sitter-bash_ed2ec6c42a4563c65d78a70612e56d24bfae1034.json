@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-bash",
+  "rev": "ed2ec6c42a4563c65d78a70612e56d24bfae1034",
+  "source_hash": "blake3:a431793a085011f4d8934d35556bd99f7f456376dadcc11313bda1ca91e0215d",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "bash"
+  ],
+  "status": "maintained"
+}

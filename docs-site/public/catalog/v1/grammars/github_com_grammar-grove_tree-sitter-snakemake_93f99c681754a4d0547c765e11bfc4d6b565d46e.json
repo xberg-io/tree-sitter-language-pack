@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-snakemake",
+  "rev": "93f99c681754a4d0547c765e11bfc4d6b565d46e",
+  "source_hash": "blake3:3d1a2ff8997a212771f47ecd17943bba31a25bde3a3d0cbfeda1fa46ac1a5476",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "snakemake"
+  ],
+  "status": "maintained"
+}

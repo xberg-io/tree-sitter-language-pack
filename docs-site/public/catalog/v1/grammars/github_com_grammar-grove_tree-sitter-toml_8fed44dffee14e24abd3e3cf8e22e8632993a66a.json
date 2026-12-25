@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-toml",
+  "rev": "8fed44dffee14e24abd3e3cf8e22e8632993a66a",
+  "source_hash": "blake3:3c8726f84485f7a36e61938a51302edbef7bd87351a2f113a12152fec3f38a88",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "toml"
+  ],
+  "status": "maintained"
+}

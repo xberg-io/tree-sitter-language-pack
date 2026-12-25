@@ -2,11 +2,11 @@
   "name": "m68k",
   "aliases": [],
   "extensions": [],
-  "grammar": "github.com/grahambates/tree-sitter-m68k@ab9f2ad96db56619d05a6474a52e3dbdd705a637",
+  "grammar": "github.com/grammar-grove/tree-sitter-m68k@4a0cde921a3d2a0da24b45f1d802f556ec69ece0",
   "grammars": [
-    "github.com/grahambates/tree-sitter-m68k@ab9f2ad96db56619d05a6474a52e3dbdd705a637"
+    "github.com/grammar-grove/tree-sitter-m68k@4a0cde921a3d2a0da24b45f1d802f556ec69ece0"
   ],
-  "queries_hash": "blake3:96fca3de0dfea1fbec1be91093c31e5eb5894b96e8946683d252c09dca47a5bb",
+  "queries_hash": "blake3:ca9900038f8e0e1e50974af9b0288ae48cc4805f9c2b1b394bfee75af1c3ca5b",
   "query_kinds": [
     "folds.scm",
     "highlights.scm",

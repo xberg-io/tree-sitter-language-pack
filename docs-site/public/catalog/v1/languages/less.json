@@ -4,9 +4,9 @@
   "extensions": [
     "less"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-less@a5276a8fec0e0dfec3d34be868a2f0a22c2c30a6",
+  "grammar": "github.com/grammar-grove/tree-sitter-less@9ace9f696637419878799d6434531d9d7f09e413",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-less@a5276a8fec0e0dfec3d34be868a2f0a22c2c30a6"
+    "github.com/grammar-grove/tree-sitter-less@9ace9f696637419878799d6434531d9d7f09e413"
   ],
   "queries_hash": "blake3:b2646396b0c9739529a713276d390905a92283b23813cce37012e4eb7271be70",
   "query_kinds": [

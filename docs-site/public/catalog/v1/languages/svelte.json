@@ -4,17 +4,16 @@
   "extensions": [
     "svelte"
   ],
-  "grammar": "github.com/tree-sitter-grammars/tree-sitter-svelte@ae5199db47757f785e43a14b332118a5474de1a2",
+  "grammar": "github.com/grammar-grove/tree-sitter-svelte@ccd394565f3ee82c0fbd0dca377bc670d28368ba",
   "grammars": [
-    "github.com/tree-sitter-grammars/tree-sitter-svelte@ae5199db47757f785e43a14b332118a5474de1a2"
+    "github.com/grammar-grove/tree-sitter-svelte@ccd394565f3ee82c0fbd0dca377bc670d28368ba"
   ],
-  "queries_hash": "blake3:0534ac3e3c4275c94393fdacf0ddf474b2a23d7d4108dffeeeba783afd71269b",
+  "queries_hash": "blake3:92996e0eebdf00f6823d08977006ae69b8048f09ce7702d570231987ef32e4a8",
   "query_kinds": [
     "folds.scm",
     "highlights.scm",
     "indents.scm",
     "injections.scm",
-    "locals.scm",
     "tags.scm"
   ],
   "tags_status": "tags",

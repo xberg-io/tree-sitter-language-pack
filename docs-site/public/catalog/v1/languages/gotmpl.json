@@ -4,9 +4,9 @@
   "extensions": [
     "gotmpl"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-gotmpl@2503feb455b755f5aa801a0f3f4ca597e0c82422",
+  "grammar": "github.com/grammar-grove/tree-sitter-gotmpl@a840d76a0d50046d74d939a40f9ca062707aa78b",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-gotmpl@2503feb455b755f5aa801a0f3f4ca597e0c82422"
+    "github.com/grammar-grove/tree-sitter-gotmpl@a840d76a0d50046d74d939a40f9ca062707aa78b"
   ],
   "queries_hash": "blake3:6b91c5b5c91de0da51e2406b6d40b118b824a500abdb0c58eac067187062a20d",
   "query_kinds": [

@@ -4,11 +4,11 @@
   "extensions": [
     "koto"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-koto@3309564b8eecd07af99c7c2ecf5cc5e53cb0777c",
+  "grammar": "github.com/grammar-grove/tree-sitter-koto@155c3db0bc61c591f70c3eb78cf5b35744fd3176",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-koto@3309564b8eecd07af99c7c2ecf5cc5e53cb0777c"
+    "github.com/grammar-grove/tree-sitter-koto@155c3db0bc61c591f70c3eb78cf5b35744fd3176"
   ],
-  "queries_hash": "blake3:e0970278b13173b16d647b83cd8d2ff41dcb281c2649d6cfa058ba1929e80ca6",
+  "queries_hash": "blake3:511b9ac7778040686fb8de94e6947886ccd974a26f51e16c1c1cf35feb3d0ea9",
   "query_kinds": [
     "folds.scm",
     "highlights.scm",

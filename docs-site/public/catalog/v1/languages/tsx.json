@@ -4,13 +4,14 @@
   "extensions": [
     "tsx"
   ],
-  "grammar": "github.com/tree-sitter/tree-sitter-typescript/tsx@75b3874edb2dc714fb1fd77a32013d0f8699989f",
+  "grammar": "github.com/grammar-grove/tree-sitter-typescript/tsx@74264cd60356b519de0b6f783e6d2e4b5a48e485",
   "grammars": [
-    "github.com/tree-sitter/tree-sitter-typescript/tsx@75b3874edb2dc714fb1fd77a32013d0f8699989f"
+    "github.com/grammar-grove/tree-sitter-typescript/tsx@74264cd60356b519de0b6f783e6d2e4b5a48e485"
   ],
-  "queries_hash": "blake3:3e841c04e1f43521b92bacd63ccadb669150b79f60bf42610070fbc788240a55",
+  "queries_hash": "blake3:a9dfa9a1810d0351328861bd9b6f9221d86ce5a92fa5313d8ded70a33ca2eabd",
   "query_kinds": [
     "highlights.scm",
+    "injections.scm",
     "locals.scm",
     "tags.scm"
   ],

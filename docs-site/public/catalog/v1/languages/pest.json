@@ -4,11 +4,11 @@
   "extensions": [
     "pest"
   ],
-  "grammar": "github.com/pest-parser/tree-sitter-pest@c19629a0c50e6ca2485c3b154b1dde841a08d169",
+  "grammar": "github.com/grammar-grove/tree-sitter-pest@ca5264cbf47ddf458ec44177d5eb783b0c275223",
   "grammars": [
-    "github.com/pest-parser/tree-sitter-pest@c19629a0c50e6ca2485c3b154b1dde841a08d169"
+    "github.com/grammar-grove/tree-sitter-pest@ca5264cbf47ddf458ec44177d5eb783b0c275223"
   ],
-  "queries_hash": "blake3:aecfe3330981d95c933cabad7e4ccd0e14e81d7f1c1043c4aaf832d2ef2491ff",
+  "queries_hash": "blake3:5de295b5f439ffce90d2032b3de0e5f9b434aecc6ad44f009a2d0473b14502ad",
   "query_kinds": [
     "highlights.scm",
     "indents.scm",
