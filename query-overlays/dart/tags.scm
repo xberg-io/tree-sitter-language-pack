@@ -81,6 +81,16 @@
 (function_signature
   name: (identifier) @name) @definition.function
 
+; ~keep: a top-level getter or setter with a body is wrapped in `function_declaration`; a bodiless
+; `external` one is a direct child of `program`.
+(function_declaration
+  signature: [
+    (getter_signature
+      name: (identifier) @name)
+    (setter_signature
+      name: (identifier) @name)
+  ]) @definition.function
+
 (program
   [
     (getter_signature

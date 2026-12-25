@@ -40,6 +40,7 @@ reference.class	Circle
 definition.method	diameter
 definition.function	totalArea
 definition.function	lastShape
+definition.function	externalCount
 definition.function	sumAreas
 reference.call	area
 definition.function	main

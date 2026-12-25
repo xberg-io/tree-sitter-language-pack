@@ -26,6 +26,7 @@ definition.method	display
 definition.class	Transaction
 definition.method	display
 definition.method	send
+reference.call	display
 definition.module	fifo
 definition.constant	DEPTH
 definition.constant	LAST

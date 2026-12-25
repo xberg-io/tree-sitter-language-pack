@@ -37,8 +37,6 @@
 
 ; `load("//tools:defs.bzl", "my_rule", helper = "helper_fn")` references the loaded module label.
 (module
-  (expression_statement
-    (call
-      function: (identifier) @_fn
-      arguments: (argument_list . (string (string_content) @name))) @reference.module
-    (#eq? @_fn "load")))
+  (load_statement
+    module: (string
+      (string_content) @name)) @reference.module)

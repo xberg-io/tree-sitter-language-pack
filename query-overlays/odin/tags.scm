@@ -88,3 +88,8 @@
 ; `add(1, 2)` and `fmt.println(x)`
 (call_expression
   function: (identifier) @name) @reference.call
+
+(call_expression
+  function: (member_expression
+    "."
+    (identifier) @name)) @reference.call

@@ -31,3 +31,9 @@ node 'web01.example.com' {
   include greeter
   greeter::site { 'main': hostname => 'example.com' }
 }
+
+application lamp (String $db) {
+}
+
+plan greeter::deploy(TargetSpec $targets) {
+}

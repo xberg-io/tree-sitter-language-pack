@@ -1,3 +1,9 @@
+module helpers {
+  let double = x -> x * 2
+}
+type user_id = int
+enum status {open = 1, closed = 2}
+
 let add_one x -> x + 1
 
 let big_orders = (

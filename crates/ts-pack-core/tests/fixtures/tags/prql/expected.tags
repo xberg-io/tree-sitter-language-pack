@@ -1,2 +1,5 @@
+definition.module	helpers
+definition.type	user_id
+definition.type	status
 definition.function	add_one
 definition.variable	big_orders

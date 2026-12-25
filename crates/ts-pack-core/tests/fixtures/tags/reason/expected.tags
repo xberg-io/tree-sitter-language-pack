@@ -12,3 +12,6 @@ definition.variable	factor
 definition.function	log
 definition.constructor	NotFound
 definition.variable	response
+definition.class	counter
+definition.method	bump
+definition.interface	countable

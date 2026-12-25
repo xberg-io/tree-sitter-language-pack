@@ -27,3 +27,12 @@ exception NotFound;
 let () = log(string_of_float(area(Circle(1.0))));
 
 let%lwt response = fetch();
+
+class counter = {
+  val mutable count = 0;
+  pub bump = count + 1;
+};
+
+class type countable = {
+  pub bump: int;
+};

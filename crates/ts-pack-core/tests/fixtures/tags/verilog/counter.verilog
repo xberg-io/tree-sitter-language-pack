@@ -78,6 +78,7 @@ class Transaction implements Printable;
   endfunction
 
   task automatic send();
+    this.display();
     #1;
   endtask
 endclass

@@ -58,6 +58,8 @@ double get totalArea => 0;
 
 set lastShape(Shape shape) {}
 
+external int get externalCount;
+
 double sumAreas(List<Shape> shapes) {
   var sum = 0.0;
   for (final shape in shapes) {
