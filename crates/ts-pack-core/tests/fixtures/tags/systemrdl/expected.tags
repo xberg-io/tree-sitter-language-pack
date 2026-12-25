@@ -14,3 +14,4 @@ definition.constant	RUN
 definition.class	buffer_t
 reference.type	buffer_t
 definition.field	buffer
+definition.class	lane_s

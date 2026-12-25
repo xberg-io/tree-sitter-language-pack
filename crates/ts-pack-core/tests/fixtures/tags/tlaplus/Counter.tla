@@ -3,6 +3,8 @@ EXTENDS Naturals
 
 CONSTANT Max
 
+CONSTANT Cost(_)
+
 VARIABLE count
 
 Init == count = 0

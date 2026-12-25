@@ -1,5 +1,6 @@
 definition.module	Counter
 definition.constant	Max
+definition.constant	Cost
 definition.variable	count
 definition.function	Init
 definition.function	Next

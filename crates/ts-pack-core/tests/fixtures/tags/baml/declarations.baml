@@ -25,6 +25,8 @@ function Extract(raw: string) -> Resume {
 //        ^ reference.class
   let c = raw.trim()
 //            ^ reference.call
+  let d = sql`select 1`
+//        ^ reference.call
 }
 class Admin {
   implements Named {}

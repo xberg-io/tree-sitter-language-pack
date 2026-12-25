@@ -29,3 +29,7 @@ validator vesting {
 test signed_by_owner() {
   True
 }
+
+bench empty_datum() {
+  True
+}

@@ -23,3 +23,5 @@ reference.call	printf
 reference.call	add
 reference.call	SQUARE
 reference.call	describe
+definition.constant	max_depth
+definition.variable	current_depth

@@ -1,3 +1,5 @@
+reference.module	base.html
+reference.module	forms.html
 definition.module	forms
 definition.macro	field
 definition.function	content
@@ -5,3 +7,16 @@ definition.constant	total
 definition.constant	body
 reference.call	input
 reference.call	field
+reference.module	parts/nav bar.html
+reference.module	boards/red.html
+reference.module	boards/any.html
+reference.module	wide.html
+reference.module	slim.html
+reference.module	base/wide.html
+reference.module	base/slim.html
+reference.module	macros/wide.html
+reference.module	macros/slim.html
+definition.module	widgets
+reference.module	macros/ui.html
+reference.module	ui/wide.html
+reference.module	ui/slim.html

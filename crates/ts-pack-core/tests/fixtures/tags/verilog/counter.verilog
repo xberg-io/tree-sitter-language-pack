@@ -111,7 +111,7 @@ program automatic test_prog (input logic clk);
   end
 endprogram
 
-module top;
+module fifo_top;
   logic clk;
   fifo_if bus (.clk(clk));
   test_prog u_test (.clk(clk));

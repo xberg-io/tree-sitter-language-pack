@@ -9,3 +9,8 @@ definition.function	add
 definition.function	main
 reference.call	print
 reference.call	add
+definition.interface	Shape
+definition.method	area
+definition.class	Token
+definition.enum	Level
+definition.constant	Width

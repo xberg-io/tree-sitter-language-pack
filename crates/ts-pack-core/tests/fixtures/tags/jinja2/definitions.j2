@@ -14,3 +14,10 @@
 {#       ^ reference.call #}
 {{ field('b') }}
 {# ^ reference.call #}
+{% include 'parts/nav bar.html' ignore missing %}
+{% include ['boards/red.html', "boards/any.html"] %}
+{% include 'wide.html' if wide else 'slim.html' %}
+{% extends 'base/wide.html' if wide else 'base/slim.html' %}
+{% import 'macros/wide.html' if wide else 'macros/slim.html' as widgets %}
+{% from 'macros/ui.html' import button %}
+{% from 'ui/wide.html' if wide else 'ui/slim.html' import link %}

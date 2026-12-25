@@ -1,5 +1,6 @@
 #let title = "Notes"
 #let greet(name) = [Hello, #name!]
+#let square = x => x * x
 
 = Introduction <intro>
 See @usage.

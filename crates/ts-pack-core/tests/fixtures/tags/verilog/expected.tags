@@ -33,7 +33,7 @@ reference.call	next_ptr
 definition.module	fifo_never_overflows
 definition.module	test_prog
 reference.call	display
-definition.module	top
+definition.module	fifo_top
 reference.module	fifo_if
 reference.module	test_prog
 reference.module	fifo

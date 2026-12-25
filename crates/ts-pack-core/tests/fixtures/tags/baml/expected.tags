@@ -12,5 +12,6 @@ reference.call	helper
 reference.class	Resume
 reference.call	trim
 reference.call	trim
+reference.call	sql
 definition.class	Admin
 reference.implementation	Named

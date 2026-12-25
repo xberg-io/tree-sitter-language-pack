@@ -35,3 +35,5 @@ addrmap top {
   };
   buffer_t buffer @ 0x100;
 };
+
+struct lane_s { longint width; };

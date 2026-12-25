@@ -1,5 +1,6 @@
 definition.module	Demo
 definition.constant	MAX
+definition.enum	DemoError
 definition.enum	Color
 definition.class	Point
 definition.field	x

@@ -1,5 +1,6 @@
 definition.variable	title
 definition.function	greet
+definition.function	square
 definition.section	Introduction
 definition.section	Usage
 definition.section	Configuration

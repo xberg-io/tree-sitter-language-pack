@@ -29,3 +29,4 @@ print:
     dec rdx
     jnz .loop
     ret
+0000000000401000 <helper>:

@@ -1,6 +1,10 @@
 namespace Demo {
     public const int MAX = 8;
 
+    public errordomain DemoError {
+        FAILED
+    }
+
     public enum Color {
         RED,
         GREEN

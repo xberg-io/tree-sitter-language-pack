@@ -49,3 +49,16 @@ end
 def describe(shape)
   puts shape.area
 end
+
+macro define_reader(name)
+end
+
+lib LibDemo
+  type Session = Void*
+
+  union Value
+    number : Int64
+  end
+
+  fun open(path : UInt8*)
+end

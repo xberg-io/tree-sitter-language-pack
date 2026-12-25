@@ -52,3 +52,8 @@ int main(void) {
   printf("%d %s\n", add(SQUARE(2), origin_x), describe(&p));
   return 0;
 }
+
+#ifndef SHAPE_LIMITS
+static const int max_depth = 8;
+int current_depth = 0;
+#endif

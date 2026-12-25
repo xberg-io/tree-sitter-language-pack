@@ -23,3 +23,8 @@ definition.method	initialize
 definition.function	describe
 reference.call	puts
 reference.call	area
+definition.macro	define_reader
+definition.module	LibDemo
+definition.type	Session
+definition.class	Value
+definition.function	open

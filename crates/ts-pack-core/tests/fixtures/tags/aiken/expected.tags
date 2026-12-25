@@ -22,3 +22,4 @@ reference.type	OutputReference
 reference.type	Transaction
 reference.call	is_signed
 definition.function	signed_by_owner
+definition.function	empty_datum

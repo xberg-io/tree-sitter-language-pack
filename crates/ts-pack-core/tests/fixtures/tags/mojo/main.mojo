@@ -20,3 +20,19 @@ fn add(a: Int, b: Int) -> Int:
 
 def main():
     print(add(1, 2))
+
+
+trait Shape:
+    fn area(self) -> Float64:
+        pass
+
+
+union Token:
+    case word(String)
+
+
+enum Level:
+    case low
+
+
+comptime Width = 8
