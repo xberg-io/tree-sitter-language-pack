@@ -11,7 +11,7 @@
   "grammars": [
     "github.com/grammar-grove/tree-sitter-starlark@9a8a90a1f6cdd83a24d4d2152135ae139de77545"
   ],
-  "queries_hash": "blake3:a1898fdd2f95e6030076288cbb62a146a293be67a931d3be97239a180750bf6e",
+  "queries_hash": "blake3:15544aa15c367b3cf322499c830170fc4c08c6fc85a639952dfe4d57dc2aeaa1",
   "query_kinds": [
     "folds.scm",
     "highlights.scm",

@@ -8,7 +8,7 @@
   "grammars": [
     "github.com/grammar-grove/tree-sitter-odin@8b73713df3a0345a4c87a843b9eef7511e805b49"
   ],
-  "queries_hash": "blake3:6152d7992ce0c209f1f80c0a0ca9391eac4d3153329b5a5a478790657b2c0dbe",
+  "queries_hash": "blake3:4f6cbcc7fdeb0e07a870aede4047e9231cb2f4d2309e731d1983eb5ac379fd26",
   "query_kinds": [
     "folds.scm",
     "highlights.scm",

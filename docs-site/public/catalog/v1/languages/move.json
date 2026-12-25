@@ -8,7 +8,7 @@
   "grammars": [
     "github.com/grammar-grove/tree-sitter-move@f673b0ef1680c9df71e167f2042f0885c31a976d"
   ],
-  "queries_hash": "blake3:dff7c14ab1ff9027bf30ff615be445c46de1df3314ad11cfe0c3dab81afcd258",
+  "queries_hash": "blake3:c8d297a415ad5a9c68ed88e50ebd8b4d0a031fd12a0a7835cb26a424eed19b1e",
   "query_kinds": [
     "highlights.scm",
     "locals.scm",

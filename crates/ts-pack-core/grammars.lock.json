@@ -4123,7 +4123,7 @@
     },
     "dart": {
       "grammar": "github.com/grammar-grove/tree-sitter-dart@61f630a0b31802abb5cbac4161e6d5597d1e32b6",
-      "queries_hash": "blake3:f99d6dcb00d20f69d66ad9b55c14f8aa7674f05358259dd8af2b4c5b931ba20b"
+      "queries_hash": "blake3:774e072a804cc91d845a38aa17644fac6157b5b92fd9260e4ca6e1900e41fda2"
     },
     "dbml": {
       "grammar": "github.com/dynamotn/tree-sitter-dbml@5066af94a26dabceb2d71fd928ddb7a20f99b8a3",
@@ -4767,7 +4767,7 @@
     },
     "move": {
       "grammar": "github.com/grammar-grove/tree-sitter-move@f673b0ef1680c9df71e167f2042f0885c31a976d",
-      "queries_hash": "blake3:dff7c14ab1ff9027bf30ff615be445c46de1df3314ad11cfe0c3dab81afcd258"
+      "queries_hash": "blake3:c8d297a415ad5a9c68ed88e50ebd8b4d0a031fd12a0a7835cb26a424eed19b1e"
     },
     "move_aptos": {
       "grammar": "github.com/grammar-grove/tree-sitter-move-aptos@ce588deaa1fe8753a73973e25518cf432dea3406",
@@ -4843,7 +4843,7 @@
     },
     "odin": {
       "grammar": "github.com/grammar-grove/tree-sitter-odin@8b73713df3a0345a4c87a843b9eef7511e805b49",
-      "queries_hash": "blake3:6152d7992ce0c209f1f80c0a0ca9391eac4d3153329b5a5a478790657b2c0dbe"
+      "queries_hash": "blake3:4f6cbcc7fdeb0e07a870aede4047e9231cb2f4d2309e731d1983eb5ac379fd26"
     },
     "ohm": {
       "grammar": "github.com/novusnota/tree-sitter-ohm@9b24a72929be9b587d487f765bb44f5aa77cdbb2",
@@ -4883,7 +4883,7 @@
     },
     "pest": {
       "grammar": "github.com/grammar-grove/tree-sitter-pest@ca5264cbf47ddf458ec44177d5eb783b0c275223",
-      "queries_hash": "blake3:5de295b5f439ffce90d2032b3de0e5f9b434aecc6ad44f009a2d0473b14502ad"
+      "queries_hash": "blake3:9d666cc2c0544d5db8c1c1d510e5da53a8717981d6bc42171f5ead1c7f20b4d3"
     },
     "pgn": {
       "grammar": "github.com/rolandwalker/tree-sitter-pgn@85fb5a2f09dbd70b0028c04c4177d2e20979211e",
@@ -5231,7 +5231,7 @@
     },
     "starlark": {
       "grammar": "github.com/grammar-grove/tree-sitter-starlark@9a8a90a1f6cdd83a24d4d2152135ae139de77545",
-      "queries_hash": "blake3:a1898fdd2f95e6030076288cbb62a146a293be67a931d3be97239a180750bf6e"
+      "queries_hash": "blake3:15544aa15c367b3cf322499c830170fc4c08c6fc85a639952dfe4d57dc2aeaa1"
     },
     "strace": {
       "grammar": "github.com/sigmaSd/tree-sitter-strace@ac874ddfcc08d689fee1f4533789e06d88388f29",

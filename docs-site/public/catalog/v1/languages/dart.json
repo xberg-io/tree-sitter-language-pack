@@ -8,7 +8,7 @@
   "grammars": [
     "github.com/grammar-grove/tree-sitter-dart@61f630a0b31802abb5cbac4161e6d5597d1e32b6"
   ],
-  "queries_hash": "blake3:f99d6dcb00d20f69d66ad9b55c14f8aa7674f05358259dd8af2b4c5b931ba20b",
+  "queries_hash": "blake3:774e072a804cc91d845a38aa17644fac6157b5b92fd9260e4ca6e1900e41fda2",
   "query_kinds": [
     "highlights.scm",
     "tags.scm"

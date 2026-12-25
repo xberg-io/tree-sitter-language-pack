@@ -115,7 +115,8 @@ jobs:
       - name: Collect the regenerated files
         run: |
           set -euo pipefail
-          git add --all
+          # ~keep alef writes a copy of the C header beside the Java natives; it is a build output.
+          git add --all -- . ':(exclude)packages/java/src/main/resources/natives'
           git diff --cached --binary > "$RUNNER_TEMP/regen.patch"
           git diff --cached --stat
           test -s "$RUNNER_TEMP/regen.patch"
