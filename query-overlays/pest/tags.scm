@@ -1,11 +1,13 @@
 ; Grammar rules are the declarations; a rule name used in an expression is a reference. Builtins
-; such as `SOI` and `ANY` are not rules.
+; such as `SOI` and `ANY` are not rules, and an all-capitals rule name parses as `const`.
 
 (grammar_rule
-  name: (identifier) @name) @definition.function
+  name: [
+    (identifier)
+    (const)
+  ] @name) @definition.function
 
-; A node tag names a parse-tree node, not a grammar rule.
-(node_tag
-  (identifier) @ignore)
-
-(identifier) @name @reference.call
+[
+  (identifier)
+  (const)
+] @name @reference.call

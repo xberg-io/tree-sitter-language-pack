@@ -118,7 +118,7 @@ jobs:
           expected=$(jq 'keys | length' sources/language_definitions.json)
           [ "$expected" -gt 0 ] || { echo "::error::sources/language_definitions.json lists no languages"; exit 1; }
           log="$RUNNER_TEMP/tags-gate.log"
-          cargo test --locked -p tree-sitter-language-pack --test tags_coverage --test query_compilation \
+          cargo test --locked -p tree-sitter-language-pack --test tags_coverage --test query_compilation --no-fail-fast \
             -- --nocapture --color never 2>&1 | tee "$log"
           suites=$(grep -c '^test result: ok\.' "$log" || true)
           [ "$suites" -eq 2 ] || { echo "::error::expected 2 passing test binaries, saw $suites"; exit 1; }
@@ -170,7 +170,7 @@ jobs:
       # ~keep inside clang 21's x86 intrinsics headers whichever PHP is installed (runs
       # ~keep 45807570763, 45807571406). The crate has no Rust tests; test-php in ci.yaml builds it.
       - name: Run workspace tests
-        run: cargo test --locked --workspace --exclude ts-pack-core-wasm --exclude ts-pack-core-php
+        run: cargo test --locked --no-fail-fast --workspace --exclude ts-pack-core-wasm --exclude ts-pack-core-php
 
       # ~keep The workspace run builds every grammar in, which leaves nothing to load from a cache.
       - name: Test cache loading without built-in grammars
