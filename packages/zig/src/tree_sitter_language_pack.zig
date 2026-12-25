@@ -1101,7 +1101,7 @@ pub fn manifest_groups() Error![]u8 {
     };
 }
 
-/// Return all language names available in the remote manifest (423).
+/// Return all language names available in the remote manifest (424).
 ///
 /// Delegates to a default `Pack`; use `Pack.manifest_languages` to respect a
 /// custom cache directory.

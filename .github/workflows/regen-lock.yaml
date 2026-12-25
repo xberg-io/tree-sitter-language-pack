@@ -93,6 +93,12 @@ jobs:
       - name: Setup Dart
         uses: dart-lang/setup-dart@v1
 
+      # ~keep alef formats the Zig package with `zig fmt`; without it the output fails `alef verify`.
+      - name: Install Zig
+        uses: xberg-io/actions/setup-mise@v1
+        with:
+          install-args: zig
+
       - name: Regenerate the bindings, docs, READMEs, e2e suites and grammar tables
         env:
           POLY_TRUST: "1"
