@@ -37,6 +37,15 @@ jobs:
           name: language-parsers
           path: parsers
 
+      # ~keep rust is a mise lock gap (rustup script install); rust-toolchain.toml pins it.
+      # ~keep It restores a cached target/, so it runs before the FFI artifacts are copied there.
+      - name: Setup Rust (for libtree-sitter build)
+        uses: xberg-io/actions/setup-rust@v1
+        with:
+          components: ""
+          use-sccache: "false"
+          install-llvm-cov: "false"
+
       - name: Download FFI artifacts
         uses: actions/download-artifact@v8
         with:
@@ -49,14 +58,6 @@ jobs:
           cp ffi-artifacts/target/release/libts_pack_core_ffi.* target/release/ 2>/dev/null || true
           mkdir -p crates/ts-pack-core-ffi/include
           cp -r ffi-artifacts/crates/ts-pack-core-ffi/include/* crates/ts-pack-core-ffi/include/ 2>/dev/null || true
-
-      # ~keep rust is a mise lock gap (rustup script install); rust-toolchain.toml pins it.
-      - name: Setup Rust (for libtree-sitter build)
-        uses: xberg-io/actions/setup-rust@v1
-        with:
-          components: ""
-          use-sccache: "false"
-          install-llvm-cov: "false"
 
       - name: Build libtree-sitter runtime for jtreesitter
         run: python scripts/ci/build_libtree_sitter.py
@@ -82,14 +83,6 @@ jobs:
           path: packages/java/target/surefire-reports
           if-no-files-found: ignore
           retention-days: 7
-
-      # ~keep rust is a mise lock gap (rustup script install); rust-toolchain.toml pins it.
-      - name: Setup Rust (for alef e2e generate)
-        uses: xberg-io/actions/setup-rust@v1
-        with:
-          components: ""
-          use-sccache: "false"
-          install-llvm-cov: "false"
 
       - name: Build Java jar
         working-directory: packages/java
