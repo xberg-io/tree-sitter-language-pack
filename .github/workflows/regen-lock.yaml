@@ -109,9 +109,9 @@ jobs:
       - name: Collect the regenerated files
         run: |
           set -euo pipefail
-          git add --all --intent-to-add
-          git diff --binary > "$RUNNER_TEMP/regen.patch"
-          git diff --stat
+          git add --all
+          git diff --cached --binary > "$RUNNER_TEMP/regen.patch"
+          git diff --cached --stat
           test -s "$RUNNER_TEMP/regen.patch"
 
       - name: Upload the regenerated files
