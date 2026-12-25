@@ -86,7 +86,7 @@ public class CapsulePassthroughTests {
     // Read the ABI version through the OTHER runtime — this dereferences our
     // TSLanguage using TreeSitter.DotNet's own struct layout.
     var probe = TreeSitterLanguagePackConverter.GetLanguage("python");
-    Assert.Equal(14u, probe.AbiVersion);
+    Assert.Equal(15u, probe.AbiVersion);
 
     // Explicit dispose, then double-dispose, on a wrapper aliasing the pointer.
     probe.Dispose();
@@ -103,7 +103,7 @@ public class CapsulePassthroughTests {
 
     // The pointer must still be live and parseable after all of the above.
     var revived = TreeSitterLanguagePackConverter.GetLanguage("python");
-    Assert.Equal(14u, revived.AbiVersion);
+    Assert.Equal(15u, revived.AbiVersion);
 
     using var parser = new TreeSitter.Parser();
     parser.Language = revived;
