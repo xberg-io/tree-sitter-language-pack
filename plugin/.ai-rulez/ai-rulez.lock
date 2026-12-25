@@ -5,13 +5,13 @@ version = 1
 ai_rulez_version = '5.20.0'
 scope = 'all'
 outputs_pinned = true
-tree = 'sha256:76415e92f6b904a611a81ded89fe22cc0d7097e1a1ddd49ab0e4a1eaa41119ae'
+tree = 'sha256:45829fa1cc4d221e928bc08b9a6ca6c13ffeaa6b69e6efd8db7f364b0ed147f3'
 
 [[item]]
 kind = 'skill'
 id = 'tree-sitter-language-pack'
 path = 'skills/tree-sitter-language-pack'
-digest = 'sha256:3101364cce0c2dc046224d674aac4558fd295e68bfccf5ad85c9dabc7e9412a1'
+digest = 'sha256:8e249618878e8bef35245483e01dcedd1862a81d07e00fe827f2415c84914c34'
 
 [[item]]
 kind = 'skill'
@@ -23,7 +23,7 @@ digest = 'sha256:7e05bd46112694de61eba4d85404e371eb7af8ea0c79d105e5151e7d8debd0e
 kind = 'skill'
 id = 'tree-sitter-language-pack-detecting-languages'
 path = 'skills/tree-sitter-language-pack-detecting-languages'
-digest = 'sha256:ca61652c934d617b98dab213f4cbd5dd04cdfd8881bb92124bc7ffe77af016a2'
+digest = 'sha256:30a8729468abfa94a38d568c57a4db557f0f435250846c083545237c96072c95'
 
 [[item]]
 kind = 'skill'
