@@ -1,0 +1,85 @@
+name: Regenerate grammar lock
+
+# Runs the lock and catalog generators on a runner, for a change that moves them without a local Rust build.
+# Download the artifact over the repository root and commit it.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  CARGO_TERM_COLOR: always
+  CARGO_INCREMENTAL: 0
+  CARGO_PROFILE_DEV_DEBUG: 0
+
+jobs:
+  regenerate:
+    name: Regenerate lock and catalog
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Add swap space
+        run: |
+          sudo swapoff -a || true
+          sudo fallocate -l 12G /mnt/swapfile
+          sudo chmod 600 /mnt/swapfile
+          sudo mkswap /mnt/swapfile
+          sudo swapon /mnt/swapfile
+          free -h
+
+      - name: Setup Node.js
+        uses: xberg-io/actions/setup-mise@v1
+        with:
+          install-args: node tree-sitter
+
+      - name: Setup Python environment
+        uses: xberg-io/actions/setup-python-env@v1
+        with:
+          python-version: "3.14"
+          install-command: "uv sync --no-install-project --no-install-workspace"
+
+      - name: Cache parsers
+        uses: actions/cache@v6
+        with:
+          path: parsers
+          key: parsers-${{ hashFiles('sources/language_definitions.json') }}
+          restore-keys: |
+            parsers-
+
+      - name: Clone vendors
+        env:
+          TSLP_GENERATE_CONCURRENCY: "1"
+        run: |
+          mkdir -p parsers
+          tree_sitter_cli=$(mise which tree-sitter)
+          PATH="$(dirname "$tree_sitter_cli"):$PATH" uv run --script scripts/clone_vendors.py
+
+      # ~keep rust is a mise lock gap (rustup script install); rust-toolchain.toml pins it.
+      - name: Setup Rust
+        uses: xberg-io/actions/setup-rust@v1
+        with:
+          components: ""
+          use-sccache: "false"
+          install-llvm-cov: "false"
+
+      - name: Regenerate the lock and the catalog
+        run: |
+          set -euo pipefail
+          cargo run --locked -p ts-pack-xtask -- lock --update
+          cargo run --locked -p ts-pack-xtask -- catalog --update
+          git status --short
+
+      - name: Upload the regenerated files
+        uses: actions/upload-artifact@v7
+        with:
+          name: grammar-lock
+          path: |
+            sources/grammars.lock.json
+            crates/ts-pack-core/grammars.lock.json
+            docs-site/public/catalog/v1/
+          if-no-files-found: error
+          retention-days: 7
