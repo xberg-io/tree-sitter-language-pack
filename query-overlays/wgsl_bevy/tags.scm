@@ -2,11 +2,6 @@
 ; declarations: functions, structs (classes) and their members, type aliases, constants and
 ; overrides, and global variables, plus the import path a shader module defines. Declarations
 ; inside function bodies (`let`, `var`) are locals.
-;
-; The vendored grammar (tree-sitter-grammars/tree-sitter-wgsl-bevy, derived from
-; szebniok/tree-sitter-wgsl) predates the current WGSL syntax: module-scope `const` and `alias`
-; declarations do not parse, so the fixture uses the deprecated `let` and `type` forms this
-; grammar accepts. gpuweb/tree-sitter-wgsl tracks the current specification.
 
 ; `#define_import_path my_shaders::lighting`
 (define_import_path
@@ -39,7 +34,8 @@
       name: (identifier) @name))) @definition.variable
 
 ; `lambert(n, sun)` and `max(a, b)`; constructors of built-in types such as `vec3<f32>(...)`
-; carry no identifier and are not tagged.
-(type_constructor_or_function_call_expression
+; are not tagged.
+((type_constructor_or_function_call_expression
   (type_declaration
     (identifier) @name)) @reference.call
+  (#not-match? @name "^(bool|u32|i32|u64|i64|f16|f32|f64|array|vec[234][fhiu]?|mat[234]x[234][fh]?)$"))
