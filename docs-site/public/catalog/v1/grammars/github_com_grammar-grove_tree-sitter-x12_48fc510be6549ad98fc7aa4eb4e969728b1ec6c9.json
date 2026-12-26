@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-x12",
+  "rev": "48fc510be6549ad98fc7aa4eb4e969728b1ec6c9",
+  "source_hash": "blake3:f850af07c5fe531cd1ea60f09778c3f1f2f86ec563615343e8b0db19d767187f",
+  "license": "BSD-3-Clause AND MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "x12"
+  ],
+  "status": "maintained"
+}

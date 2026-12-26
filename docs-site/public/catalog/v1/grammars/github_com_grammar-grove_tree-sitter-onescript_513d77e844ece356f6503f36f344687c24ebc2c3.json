@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-onescript",
+  "rev": "513d77e844ece356f6503f36f344687c24ebc2c3",
+  "source_hash": "blake3:983fbdcf7ebe487cb6f8300ba53f543cc294de9fdae62cb1ee642869523fa127",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "onescript"
+  ],
+  "status": "maintained"
+}

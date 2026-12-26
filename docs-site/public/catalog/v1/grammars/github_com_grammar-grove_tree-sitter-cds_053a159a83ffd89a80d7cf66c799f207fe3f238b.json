@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-cds",
+  "rev": "053a159a83ffd89a80d7cf66c799f207fe3f238b",
+  "source_hash": "blake3:ce71d778cc51c94fa6e0a1ba9779913529425a149b5c3de2fb358989156b308e",
+  "license": "Apache-2.0 AND MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "cds"
+  ],
+  "status": "maintained"
+}

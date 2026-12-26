@@ -1,0 +1,20 @@
+{
+  "name": "hygen_template",
+  "aliases": [],
+  "extensions": [
+    "hygen"
+  ],
+  "grammar": "github.com/grammar-grove/tree-sitter-hygen-template@b2feb22103e2b88688e8f1cf520a208fbaf5e7d8",
+  "grammars": [
+    "github.com/grammar-grove/tree-sitter-hygen-template@b2feb22103e2b88688e8f1cf520a208fbaf5e7d8"
+  ],
+  "queries_hash": "blake3:65daae935a2ce33b0ad6cc22d81fc36a1de6d7835b00534c8c2220a232abf1dc",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "Hygen front matter and embedded JavaScript in a code generator template",
+  "tags_kinds": [],
+  "status": "maintained"
+}

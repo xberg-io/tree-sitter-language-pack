@@ -1,0 +1,19 @@
+{
+  "name": "carp",
+  "aliases": [],
+  "extensions": [
+    "carp"
+  ],
+  "grammar": "github.com/grammar-grove/tree-sitter-carp@7e259a8d343fd63cfff2b3f388ebdf3097fe553d",
+  "grammars": [
+    "github.com/grammar-grove/tree-sitter-carp@7e259a8d343fd63cfff2b3f388ebdf3097fe553d"
+  ],
+  "queries_hash": "blake3:22674b65eda7536e805d26e28a6472b93e01144db99e392966c05bab83cdfd58",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the grammar repository ships no tags query and the pack has not written one yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

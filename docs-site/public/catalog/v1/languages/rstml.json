@@ -1,0 +1,27 @@
+{
+  "name": "rstml",
+  "aliases": [],
+  "extensions": [],
+  "grammar": "github.com/grammar-grove/tree-sitter-rstml/rstml@0d4e60a94bc4b9d232477a06056f6070bf7074ff",
+  "grammars": [
+    "github.com/grammar-grove/tree-sitter-rstml/rstml@0d4e60a94bc4b9d232477a06056f6070bf7074ff"
+  ],
+  "queries_hash": "blake3:dbc83cf4c03776473c93dbaa2604604667c5e17a9d4c28e14b4be2e77f784c7b",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "indents.scm",
+    "injections.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "function",
+    "interface",
+    "macro",
+    "method",
+    "module"
+  ],
+  "status": "maintained"
+}

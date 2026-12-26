@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-perm",
+  "rev": "4b6424fb1e7be0bb229d87fa4864412410a7a5c4",
+  "source_hash": "blake3:5664b62f83c30809e7df9fa6038807073c38691dd538ee4f2965d11d6c990e66",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "perm"
+  ],
+  "status": "maintained"
+}

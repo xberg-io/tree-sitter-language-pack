@@ -1,0 +1,23 @@
+{
+  "name": "context",
+  "aliases": [],
+  "extensions": [
+    "mkiv",
+    "mkxl",
+    "mklx",
+    "ctx"
+  ],
+  "grammar": "github.com/grammar-grove/tree-sitter-context@c041988fa9a4b3eed19c531586830f3b66459d90",
+  "grammars": [
+    "github.com/grammar-grove/tree-sitter-context@c041988fa9a4b3eed19c531586830f3b66459d90"
+  ],
+  "queries_hash": "blake3:f77432c83f09de8931bb833f806b56903fd4d5b1d7ea0029ae35367afafbb806",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the grammar repository ships no tags query and the pack has not written one yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

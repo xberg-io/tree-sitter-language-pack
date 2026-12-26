@@ -28,6 +28,7 @@
 | Basic | [Ra77a3l3-jar/tree-sitter-basic](https://github.com/Ra77a3l3-jar/tree-sitter-basic) | 15 | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ |
 | Bass | [vito/tree-sitter-bass](https://github.com/vito/tree-sitter-bass) | 14 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Batch | [davidevofficial/tree-sitter-batch](https://github.com/davidevofficial/tree-sitter-batch) | 14 | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ |
+| Bazelrc | [grammar-grove/tree-sitter-bazelrc](https://github.com/grammar-grove/tree-sitter-bazelrc) | 15 | ✅ | ❌ | ❌ | ❌ | ❌ | n/a |
 | Beancount | [grammar-grove/tree-sitter-beancount](https://github.com/grammar-grove/tree-sitter-beancount) | 15 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Bibtex | [latex-lsp/tree-sitter-bibtex](https://github.com/latex-lsp/tree-sitter-bibtex) | 15 | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ |
 | Bicep | [grammar-grove/tree-sitter-bicep](https://github.com/grammar-grove/tree-sitter-bicep) | 15 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
@@ -41,6 +42,8 @@
 | Caddy | [Samonitari/tree-sitter-caddy](https://github.com/Samonitari/tree-sitter-caddy) | 14 | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ |
 | Cairo | [tree-sitter-grammars/tree-sitter-cairo](https://github.com/tree-sitter-grammars/tree-sitter-cairo) | 14 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Cap'n Proto | [grammar-grove/tree-sitter-capnp](https://github.com/grammar-grove/tree-sitter-capnp) | 15 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Carp | [grammar-grove/tree-sitter-carp](https://github.com/grammar-grove/tree-sitter-carp) | 15 | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| Cds | [grammar-grove/tree-sitter-cds](https://github.com/grammar-grove/tree-sitter-cds) | 15 | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ |
 | Cedar | [SwornSystems/tree-sitter-cedar](https://github.com/SwornSystems/tree-sitter-cedar) | 15 | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ |
 | Cedarschema | [SwornSystems/tree-sitter-cedar](https://github.com/SwornSystems/tree-sitter-cedar) | 15 | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ |
 | Cel | [bufbuild/tree-sitter-cel](https://github.com/bufbuild/tree-sitter-cel) | 15 | ✅ | ✅ | ✅ | ✅ | ✅ | n/a |
@@ -54,7 +57,9 @@
 | Cobol | [nolanlwin/tree-sitter-cobol](https://github.com/nolanlwin/tree-sitter-cobol) | 14 | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ |
 | Comment | [stsewd/tree-sitter-comment](https://github.com/stsewd/tree-sitter-comment) | 15 | ❌ | ❌ | ❌ | ❌ | ❌ | n/a |
 | Commonlisp | [grammar-grove/tree-sitter-commonlisp](https://github.com/grammar-grove/tree-sitter-commonlisp) | 15 | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ |
+| Compact | [grammar-grove/tree-sitter-compact](https://github.com/grammar-grove/tree-sitter-compact) | 15 | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | Concerto | [accordproject/concerto-tree-sitter](https://github.com/accordproject/concerto-tree-sitter) | 15 | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |
+| Context | [grammar-grove/tree-sitter-context](https://github.com/grammar-grove/tree-sitter-context) | 15 | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |
 | Cooklang | [grammar-grove/tree-sitter-cooklang](https://github.com/grammar-grove/tree-sitter-cooklang) | 15 | ✅ | ❌ | ❌ | ❌ | ❌ | n/a |
 | Corn | [grammar-grove/tree-sitter-corn](https://github.com/grammar-grove/tree-sitter-corn) | 15 | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |
 | Cpon | [grammar-grove/tree-sitter-cpon](https://github.com/grammar-grove/tree-sitter-cpon) | 15 | ✅ | ✅ | ✅ | ✅ | ✅ | n/a |
@@ -77,6 +82,7 @@
 | Debian | [MggMuggins/tree-sitter-debian](https://gitlab.com/MggMuggins/tree-sitter-debian) | 14 | ✅ | ❌ | ❌ | ❌ | ❌ | n/a |
 | Desktop | [ValdezFOmar/tree-sitter-desktop](https://github.com/ValdezFOmar/tree-sitter-desktop) | 15 | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ |
 | Devicetree | [joelspadin/tree-sitter-devicetree](https://github.com/joelspadin/tree-sitter-devicetree) | 15 | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ |
+| Dfraw | [grammar-grove/tree-sitter-dfraw](https://github.com/grammar-grove/tree-sitter-dfraw) | 15 | ✅ | ❌ | ❌ | ❌ | ❌ | n/a |
 | Dhall | [waves/tree-sitter-dhall](https://github.com/waves/tree-sitter-dhall) | 15 | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ |
 | Diff | [tree-sitter-grammars/tree-sitter-diff](https://github.com/tree-sitter-grammars/tree-sitter-diff) | 15 | ✅ | ✅ | ❌ | ❌ | ❌ | n/a |
 | Djot | [grammar-grove/tree-sitter-djot](https://github.com/grammar-grove/tree-sitter-djot) | 15 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
@@ -101,9 +107,13 @@
 | Embedded Perl | [jobindex-open/tree-sitter-embedded-perl](https://github.com/jobindex-open/tree-sitter-embedded-perl) | 15 | ✅ | ✅ | ❌ | ✅ | ❌ | n/a |
 | Embeddedtemplate | [grammar-grove/tree-sitter-embedded-template](https://github.com/grammar-grove/tree-sitter-embedded-template) | 15 | ✅ | ❌ | ❌ | ❌ | ❌ | n/a |
 | Enforce | [simonvic/tree-sitter-enforce](https://github.com/simonvic/tree-sitter-enforce) | 15 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Eno | [grammar-grove/tree-sitter-eno](https://github.com/grammar-grove/tree-sitter-eno) | 15 | ❌ | ❌ | ❌ | ❌ | ❌ | n/a |
+| Epics Msi Template | [grammar-grove/tree-sitter-epics-msi-template](https://github.com/grammar-grove/tree-sitter-epics-msi-template) | 15 | ✅ | ❌ | ❌ | ❌ | ❌ | n/a |
 | Erlang | [WhatsApp/tree-sitter-erlang](https://github.com/WhatsApp/tree-sitter-erlang) | 15 | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ |
+| Esdl | [grammar-grove/tree-sitter-esdl](https://github.com/grammar-grove/tree-sitter-esdl) | 15 | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | F# | [ionide/tree-sitter-fsharp](https://github.com/ionide/tree-sitter-fsharp) | 15 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Facility | [FacilityApi/tree-sitter-facility](https://github.com/FacilityApi/tree-sitter-facility) | 14 | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ |
+| Fastbuild | [grammar-grove/tree-sitter-fastbuild](https://github.com/grammar-grove/tree-sitter-fastbuild) | 15 | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ |
 | Faust | [khiner/tree-sitter-faust](https://github.com/khiner/tree-sitter-faust) | 15 | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ |
 | Fennel | [TravonteD/tree-sitter-fennel](https://github.com/TravonteD/tree-sitter-fennel) | 14 | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ |
 | Fga | [matoous/tree-sitter-fga](https://github.com/matoous/tree-sitter-fga) | 15 | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ |
@@ -170,16 +180,20 @@
 | Htmldjango | [grammar-grove/tree-sitter-htmldjango](https://github.com/grammar-grove/tree-sitter-htmldjango) | 15 | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ |
 | HTTP | [grammar-grove/tree-sitter-http](https://github.com/grammar-grove/tree-sitter-http) | 15 | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ |
 | Hurl | [pfeiferj/tree-sitter-hurl](https://github.com/pfeiferj/tree-sitter-hurl) | 15 | ✅ | ✅ | ❌ | ✅ | ✅ | n/a |
+| Hygen Template | [grammar-grove/tree-sitter-hygen-template](https://github.com/grammar-grove/tree-sitter-hygen-template) | 15 | ✅ | ✅ | ❌ | ❌ | ❌ | n/a |
 | Hyprlang | [tree-sitter-grammars/tree-sitter-hyprlang](https://github.com/tree-sitter-grammars/tree-sitter-hyprlang) | 15 | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ |
 | Idl | [cathaysia/tree-sitter-idl](https://github.com/cathaysia/tree-sitter-idl) | 15 | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ |
 | Idris | [kayhide/tree-sitter-idris](https://github.com/kayhide/tree-sitter-idris) | 15 | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ |
+| Iex | [grammar-grove/tree-sitter-iex](https://github.com/grammar-grove/tree-sitter-iex) | 15 | ✅ | ✅ | ❌ | ❌ | ❌ | n/a |
 | Ini | [justinmk/tree-sitter-ini](https://github.com/justinmk/tree-sitter-ini) | 15 | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ |
 | Ispc | [tree-sitter-grammars/tree-sitter-ispc](https://github.com/tree-sitter-grammars/tree-sitter-ispc) | 15 | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ |
 | Jai | [constantitus/tree-sitter-jai](https://github.com/constantitus/tree-sitter-jai) | 15 | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ |
+| Jakt | [grammar-grove/tree-sitter-jakt](https://github.com/grammar-grove/tree-sitter-jakt) | 15 | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |
 | Janet | [GrayJack/tree-sitter-janet](https://github.com/GrayJack/tree-sitter-janet) | 15 | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ |
 | Java | [grammar-grove/tree-sitter-java](https://github.com/grammar-grove/tree-sitter-java) | 15 | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ |
 | Javadoc | [rmuir/tree-sitter-javadoc](https://github.com/rmuir/tree-sitter-javadoc) | 15 | ✅ | ✅ | ❌ | ❌ | ❌ | n/a |
 | JavaScript | [grammar-grove/tree-sitter-javascript](https://github.com/grammar-grove/tree-sitter-javascript) | 15 | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ |
+| Jelly | [grammar-grove/tree-sitter-jelly](https://github.com/grammar-grove/tree-sitter-jelly) | 15 | ✅ | ❌ | ❌ | ❌ | ❌ | n/a |
 | Jinja2 | [grammar-grove/tree-sitter-jinja2](https://github.com/grammar-grove/tree-sitter-jinja2) | 15 | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ |
 | Jjdescription | [ribru17/tree-sitter-jjdescription](https://github.com/ribru17/tree-sitter-jjdescription) | 15 | ✅ | ✅ | ❌ | ❌ | ❌ | n/a |
 | Jjrevset | [bryceberger/tree-sitter-jjrevset](https://github.com/bryceberger/tree-sitter-jjrevset) | 15 | ❌ | ❌ | ❌ | ❌ | ❌ | n/a |
@@ -189,6 +203,7 @@
 | JSON | [grammar-grove/tree-sitter-json](https://github.com/grammar-grove/tree-sitter-json) | 15 | ✅ | ❌ | ❌ | ❌ | ❌ | n/a |
 | JSON5 | [grammar-grove/tree-sitter-json5](https://github.com/grammar-grove/tree-sitter-json5) | 15 | ✅ | ❌ | ❌ | ❌ | ❌ | n/a |
 | Jsonnet | [grammar-grove/tree-sitter-jsonnet](https://github.com/grammar-grove/tree-sitter-jsonnet) | 15 | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ |
+| Jsp | [grammar-grove/tree-sitter-jsp](https://github.com/grammar-grove/tree-sitter-jsp) | 15 | ✅ | ✅ | ❌ | ❌ | ❌ | n/a |
 | Julia | [tree-sitter-grammars/tree-sitter-julia](https://github.com/tree-sitter-grammars/tree-sitter-julia) | 15 | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ |
 | Just | [grammar-grove/tree-sitter-just](https://github.com/grammar-grove/tree-sitter-just) | 15 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Kcl | [kcl-lang/tree-sitter-kcl](https://github.com/kcl-lang/tree-sitter-kcl) | 15 | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ |
@@ -221,15 +236,18 @@
 | Magik | [krn-robin/tree-sitter-magik](https://github.com/krn-robin/tree-sitter-magik) | 15 | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ |
 | Mail | [grammar-grove/tree-sitter-mail](https://github.com/grammar-grove/tree-sitter-mail) | 15 | ✅ | ❌ | ❌ | ❌ | ❌ | n/a |
 | Make | [grammar-grove/tree-sitter-make](https://github.com/grammar-grove/tree-sitter-make) | 15 | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ |
+| Man | [grammar-grove/tree-sitter-man](https://github.com/grammar-grove/tree-sitter-man) | 15 | ✅ | ✅ | ❌ | ❌ | ✅ | n/a |
 | Markdoc | [mohitsinghs/tree-sitter-markdoc](https://github.com/mohitsinghs/tree-sitter-markdoc) | 14 | ✅ | ✅ | ❌ | ❌ | ❌ | n/a |
 | Markdown | [tree-sitter-grammars/tree-sitter-markdown](https://github.com/tree-sitter-grammars/tree-sitter-markdown) | 15 | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ |
 | Markdown Inline | [tree-sitter-grammars/tree-sitter-markdown](https://github.com/tree-sitter-grammars/tree-sitter-markdown) | 15 | ✅ | ✅ | ❌ | ❌ | ❌ | n/a |
 | MATLAB | [acristoffers/tree-sitter-matlab](https://github.com/acristoffers/tree-sitter-matlab) | 15 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Mdx | [grammar-grove/tree-sitter-mdx](https://github.com/grammar-grove/tree-sitter-mdx) | 15 | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ |
 | Menhir | [Kerl13/tree-sitter-menhir](https://github.com/Kerl13/tree-sitter-menhir) | 15 | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ |
 | Mermaid | [grammar-grove/tree-sitter-mermaid](https://github.com/grammar-grove/tree-sitter-mermaid) | 15 | ✅ | ✅ | ❌ | ❌ | ❌ | n/a |
 | Meson | [tree-sitter-grammars/tree-sitter-meson](https://github.com/tree-sitter-grammars/tree-sitter-meson) | 15 | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ |
 | Metamath | [~m4dh0rs3/tree-sitter-metamath](https://git.sr.ht/~m4dh0rs3/tree-sitter-metamath) | 15 | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ |
 | Mlir | [artagnon/tree-sitter-mlir](https://github.com/artagnon/tree-sitter-mlir) | 15 | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ |
+| Modelica | [grammar-grove/tree-sitter-modelica](https://github.com/grammar-grove/tree-sitter-modelica) | 15 | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | Mojo | [grammar-grove/tree-sitter-mojo](https://github.com/grammar-grove/tree-sitter-mojo) | 15 | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ |
 | Moonbit | [moonbitlang/tree-sitter-moonbit](https://github.com/moonbitlang/tree-sitter-moonbit) | 15 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Motoko | [grammar-grove/tree-sitter-motoko](https://github.com/grammar-grove/tree-sitter-motoko) | 15 | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ |
@@ -254,14 +272,17 @@
 | Ocamllex | [314eter/tree-sitter-ocamllex](https://github.com/314eter/tree-sitter-ocamllex) | 15 | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ |
 | Odin | [grammar-grove/tree-sitter-odin](https://github.com/grammar-grove/tree-sitter-odin) | 15 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Ohm | [novusnota/tree-sitter-ohm](https://github.com/novusnota/tree-sitter-ohm) | 14 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Onescript | [grammar-grove/tree-sitter-onescript](https://github.com/grammar-grove/tree-sitter-onescript) | 15 | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | Opencl | [lefp/tree-sitter-opencl](https://github.com/lefp/tree-sitter-opencl) | 14 | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ |
 | Openscad | [grammar-grove/tree-sitter-openscad](https://github.com/grammar-grove/tree-sitter-openscad) | 15 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Org | [grammar-grove/tree-sitter-org](https://github.com/grammar-grove/tree-sitter-org) | 15 | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ |
+| Pact | [grammar-grove/tree-sitter-pact](https://github.com/grammar-grove/tree-sitter-pact) | 15 | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |
 | Pascal | [Isopod/tree-sitter-pascal](https://github.com/Isopod/tree-sitter-pascal) | 14 | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ |
 | Passwd | [ath3/tree-sitter-passwd](https://github.com/ath3/tree-sitter-passwd) | 14 | ❌ | ❌ | ❌ | ❌ | ❌ | n/a |
 | Pem | [grammar-grove/tree-sitter-pem](https://github.com/grammar-grove/tree-sitter-pem) | 15 | ✅ | ❌ | ❌ | ❌ | ❌ | n/a |
 | Penrose | [klukaszek/tree-sitter-penrose](https://github.com/klukaszek/tree-sitter-penrose) | 15 | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ |
 | Perl | [grammar-grove/tree-sitter-perl](https://github.com/grammar-grove/tree-sitter-perl) | 15 | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ |
+| Perm | [grammar-grove/tree-sitter-perm](https://github.com/grammar-grove/tree-sitter-perm) | 15 | ✅ | ❌ | ❌ | ❌ | ✅ | ❌ |
 | Pest | [grammar-grove/tree-sitter-pest](https://github.com/grammar-grove/tree-sitter-pest) | 15 | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ |
 | PGN | [rolandwalker/tree-sitter-pgn](https://github.com/rolandwalker/tree-sitter-pgn) | 15 | ✅ | ❌ | ❌ | ❌ | ❌ | n/a |
 | PHP | [grammar-grove/tree-sitter-php](https://github.com/grammar-grove/tree-sitter-php) | 15 | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ |
@@ -291,10 +312,12 @@
 | PureScript | [grammar-grove/tree-sitter-purescript](https://github.com/grammar-grove/tree-sitter-purescript) | 15 | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ |
 | Pymanifest | [grammar-grove/tree-sitter-pymanifest](https://github.com/grammar-grove/tree-sitter-pymanifest) | 15 | ✅ | ❌ | ❌ | ❌ | ❌ | n/a |
 | Python | [grammar-grove/tree-sitter-python](https://github.com/grammar-grove/tree-sitter-python) | 15 | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ |
+| Qf | [grammar-grove/tree-sitter-qf](https://github.com/grammar-grove/tree-sitter-qf) | 15 | ✅ | ✅ | ❌ | ❌ | ❌ | n/a |
 | QL | [tree-sitter/tree-sitter-ql](https://github.com/tree-sitter/tree-sitter-ql) | 15 | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ |
 | Ql Dbscheme | [grammar-grove/tree-sitter-ql-dbscheme](https://github.com/grammar-grove/tree-sitter-ql-dbscheme) | 15 | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ |
 | QML | [yuja/tree-sitter-qmljs](https://github.com/yuja/tree-sitter-qmljs) | 14 | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ |
 | Qmldir | [tree-sitter-grammars/tree-sitter-qmldir](https://github.com/tree-sitter-grammars/tree-sitter-qmldir) | 15 | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ |
+| Quakec | [grammar-grove/tree-sitter-quakec](https://github.com/grammar-grove/tree-sitter-quakec) | 15 | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ |
 | Query | [tree-sitter-grammars/tree-sitter-query](https://github.com/tree-sitter-grammars/tree-sitter-query) | 15 | ✅ | ✅ | ❌ | ❌ | ✅ | n/a |
 | Quint | [gruhn/tree-sitter-quint](https://github.com/gruhn/tree-sitter-quint) | 15 | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ |
 | R | [r-lib/tree-sitter-r](https://github.com/r-lib/tree-sitter-r) | 14 | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ |
@@ -317,14 +340,20 @@
 | Ron | [grammar-grove/tree-sitter-ron](https://github.com/grammar-grove/tree-sitter-ron) | 15 | ✅ | ✅ | ❌ | ✅ | ✅ | n/a |
 | Rpmspec | [cryptomilk/tree-sitter-rpmspec](https://gitlab.com/cryptomilk/tree-sitter-rpmspec) | 15 | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ |
 | Rshtml | [rshtml/tree-sitter-rshtml](https://github.com/rshtml/tree-sitter-rshtml) | 15 | ✅ | ✅ | ❌ | ❌ | ❌ | n/a |
+| Rstml | [grammar-grove/tree-sitter-rstml](https://github.com/grammar-grove/tree-sitter-rstml) | 15 | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ |
 | Rtf | [GoodNotes/tree-sitter-rtf](https://github.com/GoodNotes/tree-sitter-rtf) | 15 | ❌ | ❌ | ❌ | ❌ | ❌ | n/a |
 | Ruby | [grammar-grove/tree-sitter-ruby](https://github.com/grammar-grove/tree-sitter-ruby) | 15 | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ |
 | Rust | [grammar-grove/tree-sitter-rust](https://github.com/grammar-grove/tree-sitter-rust) | 15 | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ |
+| Rust Format Args | [grammar-grove/tree-sitter-rust-format-args](https://github.com/grammar-grove/tree-sitter-rust-format-args) | 15 | ❌ | ❌ | ❌ | ❌ | ❌ | n/a |
+| Rust With Rstml | [grammar-grove/tree-sitter-rstml](https://github.com/grammar-grove/tree-sitter-rstml) | 15 | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ |
+| Sage | [grammar-grove/tree-sitter-sage](https://github.com/grammar-grove/tree-sitter-sage) | 15 | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | Sas | [ix-infrastructure/tree-sitter-sas](https://github.com/ix-infrastructure/tree-sitter-sas) | 14 | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ |
 | Scala | [tree-sitter/tree-sitter-scala](https://github.com/tree-sitter/tree-sitter-scala) | 15 | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ |
 | Scfg | [rockorager/tree-sitter-scfg](https://github.com/rockorager/tree-sitter-scfg) | 15 | ✅ | ❌ | ❌ | ❌ | ❌ | n/a |
 | Scheme | [6cdh/tree-sitter-scheme](https://github.com/6cdh/tree-sitter-scheme) | 15 | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ |
+| Scilab | [grammar-grove/tree-sitter-scilab](https://github.com/grammar-grove/tree-sitter-scilab) | 15 | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | SCSS | [grammar-grove/tree-sitter-scss](https://github.com/grammar-grove/tree-sitter-scss) | 15 | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ |
+| Seed7 | [grammar-grove/tree-sitter-seed7](https://github.com/grammar-grove/tree-sitter-seed7) | 15 | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | Sflog | [aheber/tree-sitter-sfapex](https://github.com/aheber/tree-sitter-sfapex) | 15 | ✅ | ❌ | ❌ | ❌ | ❌ | n/a |
 | Sgf | [lykahb/tree-sitter-sgf](https://github.com/lykahb/tree-sitter-sgf) | 15 | ✅ | ❌ | ❌ | ✅ | ❌ | n/a |
 | Shellcheckrc | [kpbaks/tree-sitter-shellcheckrc](https://codeberg.org/kpbaks/tree-sitter-shellcheckrc) | 15 | ✅ | ✅ | ❌ | ❌ | ❌ | n/a |
@@ -352,6 +381,7 @@
 | Stan | [WardBrian/tree-sitter-stan](https://github.com/WardBrian/tree-sitter-stan) | 14 | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ |
 | Starlark | [grammar-grove/tree-sitter-starlark](https://github.com/grammar-grove/tree-sitter-starlark) | 15 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Strace | [sigmaSd/tree-sitter-strace](https://github.com/sigmaSd/tree-sitter-strace) | 15 | ✅ | ❌ | ❌ | ❌ | ❌ | n/a |
+| Streamdevice Proto | [grammar-grove/tree-sitter-streamdevice-proto](https://github.com/grammar-grove/tree-sitter-streamdevice-proto) | 15 | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |
 | Strictdoc | [manueldiagostino/tree-sitter-strictdoc](https://github.com/manueldiagostino/tree-sitter-strictdoc) | 15 | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ |
 | Styled | [mskelton/tree-sitter-styled](https://github.com/mskelton/tree-sitter-styled) | 14 | ❌ | ❌ | ❌ | ❌ | ❌ | n/a |
 | Styx | [bearcove/styx](https://github.com/bearcove/styx) | 15 | ✅ | ✅ | ❌ | ✅ | ❌ | n/a |
@@ -363,6 +393,7 @@
 | Sysml | [nomograph/tree-sitter-sysml](https://gitlab.com/nomograph/tree-sitter-sysml) | 15 | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |
 | Systemrdl | [grammar-grove/tree-sitter-systemrdl](https://github.com/grammar-grove/tree-sitter-systemrdl) | 15 | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ |
 | Systemtap | [grammar-grove/tree-sitter-systemtap](https://github.com/grammar-grove/tree-sitter-systemtap) | 15 | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ |
+| Syzlang | [grammar-grove/tree-sitter-syzlang](https://github.com/grammar-grove/tree-sitter-syzlang) | 15 | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | T32 | [xasc/tree-sitter-t32](https://github.com/xasc/tree-sitter-t32) | 15 | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
 | Tablegen | [Flakebi/tree-sitter-tablegen](https://github.com/Flakebi/tree-sitter-tablegen) | 14 | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ |
 | Tact | [tact-lang/tree-sitter-tact](https://github.com/tact-lang/tree-sitter-tact) | 14 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
@@ -415,6 +446,7 @@
 | Wikitext | [wikimedia/tree-sitter-wikitext](https://github.com/wikimedia/tree-sitter-wikitext) | 15 | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ |
 | Wit | [bytecodealliance/tree-sitter-wit](https://github.com/bytecodealliance/tree-sitter-wit) | 15 | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ |
 | Wolfram | [grammar-grove/tree-sitter-wolfram](https://github.com/grammar-grove/tree-sitter-wolfram) | 15 | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ |
+| X12 | [grammar-grove/tree-sitter-x12](https://github.com/grammar-grove/tree-sitter-x12) | 15 | ✅ | ❌ | ❌ | ❌ | ❌ | n/a |
 | Xcompose | [grammar-grove/tree-sitter-xcompose](https://github.com/grammar-grove/tree-sitter-xcompose) | 15 | ✅ | ❌ | ❌ | ❌ | ❌ | n/a |
 | Xit | [grammar-grove/tree-sitter-xit](https://github.com/grammar-grove/tree-sitter-xit) | 15 | ❌ | ❌ | ❌ | ❌ | ❌ | n/a |
 | XML | [grammar-grove/tree-sitter-xml](https://github.com/grammar-grove/tree-sitter-xml) | 15 | ✅ | ❌ | ❌ | ❌ | ❌ | n/a |

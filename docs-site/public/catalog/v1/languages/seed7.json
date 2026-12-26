@@ -1,0 +1,19 @@
+{
+  "name": "seed7",
+  "aliases": [],
+  "extensions": [
+    "sd7"
+  ],
+  "grammar": "github.com/grammar-grove/tree-sitter-seed7@22b0160fb56c5a35fba0593230ffaa9081729b43",
+  "grammars": [
+    "github.com/grammar-grove/tree-sitter-seed7@22b0160fb56c5a35fba0593230ffaa9081729b43"
+  ],
+  "queries_hash": "blake3:5e4d84c3a1f4bbfd3b8fd3b7f04a745fa48fdd58d8b2e772701d25fe35cdb7ec",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the grammar repository ships no tags query and the pack has not written one yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

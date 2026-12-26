@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-jakt",
+  "rev": "c4d449c8f4bd64cf0a94e092fea448af1b16836b",
+  "source_hash": "blake3:bc04154d3693ca4e133a5f346da896e7b758766bfbbdcf74071d7815272e76ce",
+  "license": "BSD-2-Clause AND MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "jakt"
+  ],
+  "status": "maintained"
+}

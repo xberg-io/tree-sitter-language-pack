@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-pact",
+  "rev": "dcd1f7d39e584b25677836f0d65ca39f17650c30",
+  "source_hash": "blake3:d6448aea738f59fdb8a97cc20a4bfccd4ae9e5ab379812a8592d09d636409485",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "pact"
+  ],
+  "status": "maintained"
+}

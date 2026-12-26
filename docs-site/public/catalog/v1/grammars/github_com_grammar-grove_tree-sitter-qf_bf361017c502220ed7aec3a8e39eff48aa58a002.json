@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-qf",
+  "rev": "bf361017c502220ed7aec3a8e39eff48aa58a002",
+  "source_hash": "blake3:fd36947be524a38c0077726b97e82e9ebf1d4fe46a85e661442f4807acdf9c08",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "qf"
+  ],
+  "status": "maintained"
+}

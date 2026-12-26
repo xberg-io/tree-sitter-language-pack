@@ -1,0 +1,17 @@
+{
+  "name": "modelica",
+  "aliases": [],
+  "extensions": [],
+  "grammar": "github.com/grammar-grove/tree-sitter-modelica@6f40f24e6220ca5a7dbde8f6868377d4ce78ddde",
+  "grammars": [
+    "github.com/grammar-grove/tree-sitter-modelica@6f40f24e6220ca5a7dbde8f6868377d4ce78ddde"
+  ],
+  "queries_hash": "blake3:249ee62cfcea0741396d32f6083ccd4fe210fa60a8a21f1f6daf2c2ac2b2be98",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the grammar repository ships no tags query and the pack has not written one yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

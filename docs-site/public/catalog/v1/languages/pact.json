@@ -1,0 +1,27 @@
+{
+  "name": "pact",
+  "aliases": [],
+  "extensions": [
+    "pact",
+    "repl"
+  ],
+  "grammar": "github.com/grammar-grove/tree-sitter-pact@dcd1f7d39e584b25677836f0d65ca39f17650c30",
+  "grammars": [
+    "github.com/grammar-grove/tree-sitter-pact@dcd1f7d39e584b25677836f0d65ca39f17650c30"
+  ],
+  "queries_hash": "blake3:90e80c43c2d3f6e560ba717eb7c099e03ae668acbc60803f2bc9cbb673f6f23a",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "indents.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "function",
+    "interface",
+    "module"
+  ],
+  "status": "maintained"
+}

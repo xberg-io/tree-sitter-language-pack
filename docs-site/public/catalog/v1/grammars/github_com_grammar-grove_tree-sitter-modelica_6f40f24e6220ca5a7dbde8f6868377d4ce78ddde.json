@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-modelica",
+  "rev": "6f40f24e6220ca5a7dbde8f6868377d4ce78ddde",
+  "source_hash": "blake3:1c0a8869c1aab0fa017520f0a2ed6906443ada17bff7b48abc3bbb5b5b5b2757",
+  "license": "BSD-3-Clause AND MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "modelica"
+  ],
+  "status": "maintained"
+}

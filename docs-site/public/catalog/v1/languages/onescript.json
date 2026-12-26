@@ -1,0 +1,17 @@
+{
+  "name": "onescript",
+  "aliases": [],
+  "extensions": [
+    "os"
+  ],
+  "grammar": "github.com/grammar-grove/tree-sitter-onescript@513d77e844ece356f6503f36f344687c24ebc2c3",
+  "grammars": [
+    "github.com/grammar-grove/tree-sitter-onescript@513d77e844ece356f6503f36f344687c24ebc2c3"
+  ],
+  "queries_hash": "blake3:af1349b9f5f9a1a6a0404dea36dcc9499bcb25c9adc112b7cc9a93cae41f3262",
+  "query_kinds": [],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the grammar repository ships no tags query and the pack has not written one yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "scilab",
+  "aliases": [],
+  "extensions": [
+    "sci",
+    "sce"
+  ],
+  "grammar": "github.com/grammar-grove/tree-sitter-scilab@9943ec924eac728a926a4993907d88a39c2cab3a",
+  "grammars": [
+    "github.com/grammar-grove/tree-sitter-scilab@9943ec924eac728a926a4993907d88a39c2cab3a"
+  ],
+  "queries_hash": "blake3:fb9f594457d4e7cf4f0be7beba0a38882d0daa33184c5b38e4fd3d534b93954d",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the grammar repository ships no tags query and the pack has not written one yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

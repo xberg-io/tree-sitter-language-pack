@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-syzlang",
+  "rev": "89dcdb62b98a8faed4dfc0c852ad84dcdac6041e",
+  "source_hash": "blake3:6b99c5226b64df762bd71a911ddaa1cf618d764283e79a38870f2257328ac371",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "syzlang"
+  ],
+  "status": "maintained"
+}

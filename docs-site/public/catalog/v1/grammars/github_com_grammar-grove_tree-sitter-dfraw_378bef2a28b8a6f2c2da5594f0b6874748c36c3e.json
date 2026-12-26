@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-dfraw",
+  "rev": "378bef2a28b8a6f2c2da5594f0b6874748c36c3e",
+  "source_hash": "blake3:fd5b8d2ecf4340590e162ef62b54d60c3399f92d8f0e57c9b103b1454dda76fd",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "dfraw"
+  ],
+  "status": "maintained"
+}

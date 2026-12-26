@@ -1,0 +1,19 @@
+{
+  "name": "jelly",
+  "aliases": [],
+  "extensions": [
+    "jelly"
+  ],
+  "grammar": "github.com/grammar-grove/tree-sitter-jelly@6f2352ba9c2c92046b2093ba067be0b389dcb51b",
+  "grammars": [
+    "github.com/grammar-grove/tree-sitter-jelly@6f2352ba9c2c92046b2093ba067be0b389dcb51b"
+  ],
+  "queries_hash": "blake3:1d6cb69d603f0228272970408620e387a983e796fe4dc75bcadfd7df9dad2576",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "Apache Jelly XML scripts; markup, not declarations",
+  "tags_kinds": [],
+  "status": "maintained"
+}

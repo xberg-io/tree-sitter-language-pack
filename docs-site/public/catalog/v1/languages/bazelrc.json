@@ -1,0 +1,19 @@
+{
+  "name": "bazelrc",
+  "aliases": [],
+  "extensions": [
+    "bazelrc"
+  ],
+  "grammar": "github.com/grammar-grove/tree-sitter-bazelrc@12d3273ee499c4d8a32c1ef9c959419e03b227c9",
+  "grammars": [
+    "github.com/grammar-grove/tree-sitter-bazelrc@12d3273ee499c4d8a32c1ef9c959419e03b227c9"
+  ],
+  "queries_hash": "blake3:635333b9d7703b042858b95e9494fb70d3a5e28200ed89e7dcf5242db72d2b43",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "bazelrc command lines that set build flags; no declarations",
+  "tags_kinds": [],
+  "status": "maintained"
+}

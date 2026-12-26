@@ -1,0 +1,19 @@
+{
+  "name": "syzlang",
+  "aliases": [],
+  "extensions": [
+    "syzlang"
+  ],
+  "grammar": "github.com/grammar-grove/tree-sitter-syzlang@89dcdb62b98a8faed4dfc0c852ad84dcdac6041e",
+  "grammars": [
+    "github.com/grammar-grove/tree-sitter-syzlang@89dcdb62b98a8faed4dfc0c852ad84dcdac6041e"
+  ],
+  "queries_hash": "blake3:e89857e3b50dcf6ca3a42a04790e0aedfdbf80c8c119eb559513af89eb276a4a",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the grammar repository ships no tags query and the pack has not written one yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

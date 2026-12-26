@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-esdl",
+  "rev": "a1059ba3d54c1934f96c3bd2c551ca2387757bfc",
+  "source_hash": "blake3:e3eb103a134aae3067551e1137609f99db3f63696616da7436b8005991593e5a",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "esdl"
+  ],
+  "status": "maintained"
+}

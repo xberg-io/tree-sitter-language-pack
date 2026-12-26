@@ -1,0 +1,21 @@
+{
+  "name": "man",
+  "aliases": [],
+  "extensions": [
+    "man"
+  ],
+  "grammar": "github.com/grammar-grove/tree-sitter-man@8d0711cfa17259b173a140b80959824d1f0893e2",
+  "grammars": [
+    "github.com/grammar-grove/tree-sitter-man@8d0711cfa17259b173a140b80959824d1f0893e2"
+  ],
+  "queries_hash": "blake3:08fe0c91b9f3d4758d226cd1c2aaa77befdc5ef0f3e89d3b5a9b5c783a3c95c1",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "injections.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "man page markup",
+  "tags_kinds": [],
+  "status": "maintained"
+}

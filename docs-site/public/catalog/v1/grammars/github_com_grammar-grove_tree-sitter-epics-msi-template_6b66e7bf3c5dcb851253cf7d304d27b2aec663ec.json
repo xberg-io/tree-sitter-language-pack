@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-epics-msi-template",
+  "rev": "6b66e7bf3c5dcb851253cf7d304d27b2aec663ec",
+  "source_hash": "blake3:140c80d37e7208372b5dcbca7bee8da5da1de914408557a866a1d56cce23db15",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "epics_msi_template"
+  ],
+  "status": "maintained"
+}

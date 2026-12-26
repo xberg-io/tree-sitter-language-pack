@@ -1,0 +1,20 @@
+{
+  "name": "perm",
+  "aliases": [],
+  "extensions": [
+    "perm"
+  ],
+  "grammar": "github.com/grammar-grove/tree-sitter-perm@4b6424fb1e7be0bb229d87fa4864412410a7a5c4",
+  "grammars": [
+    "github.com/grammar-grove/tree-sitter-perm@4b6424fb1e7be0bb229d87fa4864412410a7a5c4"
+  ],
+  "queries_hash": "blake3:bed3899d4ce38902a7791f5f60b14e36a3d9d4633661376d4a97a814b04a9d90",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the grammar repository ships no tags query and the pack has not written one yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

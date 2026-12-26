@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-fastbuild",
+  "rev": "87cc584eafd41ceb49254d009c0b8ba0a1555be8",
+  "source_hash": "blake3:2a8ecfd0357a914534ae329423f6728eeb694c0e6370940e9a2bbf2fa034e182",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "fastbuild"
+  ],
+  "status": "maintained"
+}

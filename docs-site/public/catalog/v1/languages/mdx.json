@@ -1,0 +1,26 @@
+{
+  "name": "mdx",
+  "aliases": [],
+  "extensions": [
+    "mdx"
+  ],
+  "grammar": "github.com/grammar-grove/tree-sitter-mdx@f48a36f43990e61cf41dcd1cddcfc89a4059920d",
+  "grammars": [
+    "github.com/grammar-grove/tree-sitter-mdx@f48a36f43990e61cf41dcd1cddcfc89a4059920d"
+  ],
+  "queries_hash": "blake3:9faeed2b94c42a56b840d92b0c0d240eca978f54741c25e259d2e72c5e20a444",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constant",
+    "function",
+    "method"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-jelly",
+  "rev": "6f2352ba9c2c92046b2093ba067be0b389dcb51b",
+  "source_hash": "blake3:e0e5a88edcfb395b6eb24384b3355c6f8a61ab336272ac1048386c0b75cdd754",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "jelly"
+  ],
+  "status": "maintained"
+}

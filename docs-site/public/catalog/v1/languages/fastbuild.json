@@ -1,0 +1,22 @@
+{
+  "name": "fastbuild",
+  "aliases": [],
+  "extensions": [
+    "bff"
+  ],
+  "grammar": "github.com/grammar-grove/tree-sitter-fastbuild@87cc584eafd41ceb49254d009c0b8ba0a1555be8",
+  "grammars": [
+    "github.com/grammar-grove/tree-sitter-fastbuild@87cc584eafd41ceb49254d009c0b8ba0a1555be8"
+  ],
+  "queries_hash": "blake3:1c2522a71f7c055e161924ed67eda5c5437f09ff1e6c308ec33b7865b278192d",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "indents.scm",
+    "locals.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the grammar repository ships no tags query and the pack has not written one yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

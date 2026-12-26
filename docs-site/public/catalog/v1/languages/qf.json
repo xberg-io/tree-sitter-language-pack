@@ -1,0 +1,20 @@
+{
+  "name": "qf",
+  "aliases": [],
+  "extensions": [
+    "qf"
+  ],
+  "grammar": "github.com/grammar-grove/tree-sitter-qf@bf361017c502220ed7aec3a8e39eff48aa58a002",
+  "grammars": [
+    "github.com/grammar-grove/tree-sitter-qf@bf361017c502220ed7aec3a8e39eff48aa58a002"
+  ],
+  "queries_hash": "blake3:bbcdc946997dab094321555091ba4819a6ff0bf2f7a6931f2bc6d1727c132fee",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "quickfix list output",
+  "tags_kinds": [],
+  "status": "maintained"
+}

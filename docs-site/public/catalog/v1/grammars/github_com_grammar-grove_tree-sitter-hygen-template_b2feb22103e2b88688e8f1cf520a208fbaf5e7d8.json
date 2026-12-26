@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-hygen-template",
+  "rev": "b2feb22103e2b88688e8f1cf520a208fbaf5e7d8",
+  "source_hash": "blake3:283bed535d304c6b0e12ca0f9be93d93350dc64c4826b418da09c9373335083b",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "hygen_template"
+  ],
+  "status": "maintained"
+}

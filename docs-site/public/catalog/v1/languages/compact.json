@@ -1,0 +1,19 @@
+{
+  "name": "compact",
+  "aliases": [],
+  "extensions": [
+    "compact"
+  ],
+  "grammar": "github.com/grammar-grove/tree-sitter-compact@622070f9257103a579f181f9b5d4fc7ff649a4c5",
+  "grammars": [
+    "github.com/grammar-grove/tree-sitter-compact@622070f9257103a579f181f9b5d4fc7ff649a4c5"
+  ],
+  "queries_hash": "blake3:2ef464a965879fb287743c97382c78a8cd76acc931f35646bd69468cf0188e66",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the grammar repository ships no tags query and the pack has not written one yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

@@ -1,0 +1,27 @@
+{
+  "name": "cds",
+  "aliases": [],
+  "extensions": [
+    "cds",
+    "cdl"
+  ],
+  "grammar": "github.com/grammar-grove/tree-sitter-cds@053a159a83ffd89a80d7cf66c799f207fe3f238b",
+  "grammars": [
+    "github.com/grammar-grove/tree-sitter-cds@053a159a83ffd89a80d7cf66c799f207fe3f238b"
+  ],
+  "queries_hash": "blake3:4dc0cfd9d7aa9171a24095d6833e3d2b59675ee82b9be719e435142ed2b6dff5",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "function",
+    "module",
+    "type"
+  ],
+  "status": "maintained"
+}

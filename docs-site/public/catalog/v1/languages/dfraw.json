@@ -1,0 +1,19 @@
+{
+  "name": "dfraw",
+  "aliases": [],
+  "extensions": [
+    "dfraw"
+  ],
+  "grammar": "github.com/grammar-grove/tree-sitter-dfraw@378bef2a28b8a6f2c2da5594f0b6874748c36c3e",
+  "grammars": [
+    "github.com/grammar-grove/tree-sitter-dfraw@378bef2a28b8a6f2c2da5594f0b6874748c36c3e"
+  ],
+  "queries_hash": "blake3:9ca02a741ca8d41cf3671b9221a2677b42f32f279fffb891716b1e8815d11d94",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "Dwarf Fortress raw data files; tokens describe game objects as data",
+  "tags_kinds": [],
+  "status": "maintained"
+}

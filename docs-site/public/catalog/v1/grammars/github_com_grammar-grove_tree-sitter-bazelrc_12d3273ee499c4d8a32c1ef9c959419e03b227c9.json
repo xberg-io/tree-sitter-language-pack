@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-bazelrc",
+  "rev": "12d3273ee499c4d8a32c1ef9c959419e03b227c9",
+  "source_hash": "blake3:2c355e4dd9daac22f1c4b0c4fceeb2feeaf39e2e4dca806c95383c8a1df4a753",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "bazelrc"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-eno",
+  "rev": "00b307fd787bac70264c9d4b1e742fe34a2c6c73",
+  "source_hash": "blake3:03bdfdfdb09fa7af6f556a99ffe90a052aad5c96a4af11fef02b96e562fdf079",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "eno"
+  ],
+  "status": "maintained"
+}

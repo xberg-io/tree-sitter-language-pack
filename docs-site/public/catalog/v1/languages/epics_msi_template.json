@@ -1,0 +1,17 @@
+{
+  "name": "epics_msi_template",
+  "aliases": [],
+  "extensions": [],
+  "grammar": "github.com/grammar-grove/tree-sitter-epics-msi-template@6b66e7bf3c5dcb851253cf7d304d27b2aec663ec",
+  "grammars": [
+    "github.com/grammar-grove/tree-sitter-epics-msi-template@6b66e7bf3c5dcb851253cf7d304d27b2aec663ec"
+  ],
+  "queries_hash": "blake3:432f4f97d560ce79edc1a499e0cf1b97dba2f6e88e39c21a1d1dee3b763c7de5",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "EPICS msi template substitution layered over another file format",
+  "tags_kinds": [],
+  "status": "maintained"
+}

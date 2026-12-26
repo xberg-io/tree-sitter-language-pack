@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-mdx",
+  "rev": "f48a36f43990e61cf41dcd1cddcfc89a4059920d",
+  "source_hash": "blake3:89ccb86006a9775b9ab03476eee1a3829970bb873e39626d665a1fbc4b05df8f",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "mdx"
+  ],
+  "status": "maintained"
+}

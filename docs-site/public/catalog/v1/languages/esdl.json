@@ -1,0 +1,20 @@
+{
+  "name": "esdl",
+  "aliases": [],
+  "extensions": [
+    "esdl",
+    "gel"
+  ],
+  "grammar": "github.com/grammar-grove/tree-sitter-esdl@a1059ba3d54c1934f96c3bd2c551ca2387757bfc",
+  "grammars": [
+    "github.com/grammar-grove/tree-sitter-esdl@a1059ba3d54c1934f96c3bd2c551ca2387757bfc"
+  ],
+  "queries_hash": "blake3:e2921b178f33e8ef1db346ce32187846f31e9ba9085f5f294afc1cc25c7696b8",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the grammar repository ships no tags query and the pack has not written one yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

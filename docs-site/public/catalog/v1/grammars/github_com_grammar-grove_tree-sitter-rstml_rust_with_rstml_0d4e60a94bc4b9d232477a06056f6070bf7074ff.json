@@ -1,0 +1,14 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-rstml",
+  "rev": "0d4e60a94bc4b9d232477a06056f6070bf7074ff",
+  "directory": "rust_with_rstml",
+  "source_hash": "blake3:3b157d305caae53b6c85e9b317a972fa3c3dad19c3fc42a743f607055ff94df1",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "rust_with_rstml"
+  ],
+  "status": "maintained"
+}

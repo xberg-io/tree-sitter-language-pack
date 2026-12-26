@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-quakec",
+  "rev": "0d41d35301e0bb52c3793c0de14f67c5a1aab19b",
+  "source_hash": "blake3:b9ed94a66561528ef363a885cd355f1db84a6eb738c4055f6701e6c1b8c4fafd",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "quakec"
+  ],
+  "status": "maintained"
+}

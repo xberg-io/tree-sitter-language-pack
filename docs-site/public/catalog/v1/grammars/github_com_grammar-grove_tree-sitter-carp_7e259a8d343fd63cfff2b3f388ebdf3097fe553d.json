@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-carp",
+  "rev": "7e259a8d343fd63cfff2b3f388ebdf3097fe553d",
+  "source_hash": "blake3:4030fcf72a685ae5a60bf60f43512389d7a542bdd37c5dae73b26e210b3fcaf0",
+  "license": "BSD-3-Clause AND MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "carp"
+  ],
+  "status": "maintained"
+}

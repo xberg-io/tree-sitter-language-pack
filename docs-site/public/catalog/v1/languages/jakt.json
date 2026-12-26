@@ -1,0 +1,20 @@
+{
+  "name": "jakt",
+  "aliases": [],
+  "extensions": [
+    "jakt"
+  ],
+  "grammar": "github.com/grammar-grove/tree-sitter-jakt@c4d449c8f4bd64cf0a94e092fea448af1b16836b",
+  "grammars": [
+    "github.com/grammar-grove/tree-sitter-jakt@c4d449c8f4bd64cf0a94e092fea448af1b16836b"
+  ],
+  "queries_hash": "blake3:09c62e6e6fb3e05f4334450e7fddf1c492d17b15febdb7b794e9674921edee6d",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the grammar repository ships no tags query and the pack has not written one yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

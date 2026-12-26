@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-sage",
+  "rev": "38d0470ef71f416e5c5035d0a0d45d1e88901f33",
+  "source_hash": "blake3:d4569806f532b3c85eae91159b47b24a6ffea61b054fd72def1fbbd978f6b2b1",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "sage"
+  ],
+  "status": "maintained"
+}

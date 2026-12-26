@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-compact",
+  "rev": "622070f9257103a579f181f9b5d4fc7ff649a4c5",
+  "source_hash": "blake3:82ddbfd7278d8a63440a0e71769b1824420a7b1548bb8775179ec2ebb8748169",
+  "license": "Apache-2.0 AND MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "compact"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,18 @@
+{
+  "name": "streamdevice_proto",
+  "aliases": [],
+  "extensions": [],
+  "grammar": "github.com/grammar-grove/tree-sitter-streamdevice-proto@551f10b8b58f3b4889f965d0db96b9f69506472f",
+  "grammars": [
+    "github.com/grammar-grove/tree-sitter-streamdevice-proto@551f10b8b58f3b4889f965d0db96b9f69506472f"
+  ],
+  "queries_hash": "blake3:856dde34f4c08283acb45e9b5fe3a8213740aa9256ea837f5407499054168eb5",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the grammar repository ships no tags query and the pack has not written one yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

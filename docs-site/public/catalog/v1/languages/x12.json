@@ -1,0 +1,19 @@
+{
+  "name": "x12",
+  "aliases": [],
+  "extensions": [
+    "x12"
+  ],
+  "grammar": "github.com/grammar-grove/tree-sitter-x12@48fc510be6549ad98fc7aa4eb4e969728b1ec6c9",
+  "grammars": [
+    "github.com/grammar-grove/tree-sitter-x12@48fc510be6549ad98fc7aa4eb4e969728b1ec6c9"
+  ],
+  "queries_hash": "blake3:af8ca2e5ce87fb0dca81bdd1e584303f46fb29eea89c7ef03b75c5f19487e960",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "ANSI X12 interchange data",
+  "tags_kinds": [],
+  "status": "maintained"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "sage",
+  "aliases": [],
+  "extensions": [
+    "sage"
+  ],
+  "grammar": "github.com/grammar-grove/tree-sitter-sage@38d0470ef71f416e5c5035d0a0d45d1e88901f33",
+  "grammars": [
+    "github.com/grammar-grove/tree-sitter-sage@38d0470ef71f416e5c5035d0a0d45d1e88901f33"
+  ],
+  "queries_hash": "blake3:af1349b9f5f9a1a6a0404dea36dcc9499bcb25c9adc112b7cc9a93cae41f3262",
+  "query_kinds": [],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the grammar repository ships no tags query and the pack has not written one yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

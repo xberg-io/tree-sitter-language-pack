@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-streamdevice-proto",
+  "rev": "551f10b8b58f3b4889f965d0db96b9f69506472f",
+  "source_hash": "blake3:09dbe10230fdde6bad42f4658020e9536e01f5280a4bf92aa13e63e2df408462",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "streamdevice_proto"
+  ],
+  "status": "maintained"
+}

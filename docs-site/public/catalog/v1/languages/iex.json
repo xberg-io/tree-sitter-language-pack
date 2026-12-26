@@ -1,0 +1,20 @@
+{
+  "name": "iex",
+  "aliases": [],
+  "extensions": [
+    "iex"
+  ],
+  "grammar": "github.com/grammar-grove/tree-sitter-iex@650382faf8bed3507ae4b0617d9257f13a662ee9",
+  "grammars": [
+    "github.com/grammar-grove/tree-sitter-iex@650382faf8bed3507ae4b0617d9257f13a662ee9"
+  ],
+  "queries_hash": "blake3:c072fb0d20ef2fd84ea93884e9a35152efe651240701830624c8acef25cc07a5",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "an IEx session transcript; the Elixir code is injected and tagged as Elixir",
+  "tags_kinds": [],
+  "status": "maintained"
+}

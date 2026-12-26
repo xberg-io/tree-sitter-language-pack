@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-rust-format-args",
+  "rev": "19c2dc7ca849b1782047ef1665733cbc6124ae1c",
+  "source_hash": "blake3:0fe3c9bc1afaf7c77ed72abdddd67f0367544cc30fb87193ec6f471c8fb428df",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "rust_format_args"
+  ],
+  "status": "maintained"
+}

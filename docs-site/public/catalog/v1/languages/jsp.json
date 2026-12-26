@@ -1,0 +1,22 @@
+{
+  "name": "jsp",
+  "aliases": [],
+  "extensions": [
+    "jsp",
+    "jspf",
+    "tag"
+  ],
+  "grammar": "github.com/grammar-grove/tree-sitter-jsp@0045e4532b556f951eb9113b64fc3915ced39be6",
+  "grammars": [
+    "github.com/grammar-grove/tree-sitter-jsp@0045e4532b556f951eb9113b64fc3915ced39be6"
+  ],
+  "queries_hash": "blake3:0f51a7691227fe0e69f9fb3f6e60908e5bf40f491f3b26157a4297c038139650",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "JSP markup; declarations live in the injected Java",
+  "tags_kinds": [],
+  "status": "maintained"
+}
