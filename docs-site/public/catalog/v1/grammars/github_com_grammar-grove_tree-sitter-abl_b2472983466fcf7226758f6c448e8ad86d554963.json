@@ -1,8 +1,8 @@
 {
   "kind": "git",
   "repo": "https://github.com/grammar-grove/tree-sitter-abl",
-  "rev": "a8f050c9c5e3aba09e8e9c5fdead1d686b21014b",
-  "source_hash": "blake3:c71c4b18e723599581b440be4231200deb98e7d3a177d74ccfa828ebfacbde01",
+  "rev": "b2472983466fcf7226758f6c448e8ad86d554963",
+  "source_hash": "blake3:a13a5f4ee2f63db9720f5f199be24e282a6d6e7fcccefa9e7d8c93833fa72314",
   "license": "MIT",
   "abi": 15,
   "patches": [],

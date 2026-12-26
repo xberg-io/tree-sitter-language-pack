@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-ungrammar",
+  "rev": "5e10fc5e9f5f26eab5c9e35472241a0a107e8bdd",
+  "source_hash": "blake3:2edaa092bed920d20d924efe57afeb1d914a438adefc1d6e95966099d65bedb3",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "ungrammar"
+  ],
+  "status": "maintained"
+}

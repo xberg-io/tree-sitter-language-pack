@@ -2,11 +2,11 @@
   "name": "ungrammar",
   "aliases": [],
   "extensions": [],
-  "grammar": "github.com/tree-sitter-grammars/tree-sitter-ungrammar@debd26fed283d80456ebafa33a06957b0c52e451",
+  "grammar": "github.com/grammar-grove/tree-sitter-ungrammar@5e10fc5e9f5f26eab5c9e35472241a0a107e8bdd",
   "grammars": [
-    "github.com/tree-sitter-grammars/tree-sitter-ungrammar@debd26fed283d80456ebafa33a06957b0c52e451"
+    "github.com/grammar-grove/tree-sitter-ungrammar@5e10fc5e9f5f26eab5c9e35472241a0a107e8bdd"
   ],
-  "queries_hash": "blake3:65117f62c14d9e358d4472792c18378de4cd93d65442ec37835690ce5ef54a18",
+  "queries_hash": "blake3:71ed89ce9db4ab128c49f560505afcc5dc580c0a5ec0eb55dad94948095576c8",
   "query_kinds": [
     "folds.scm",
     "highlights.scm",

@@ -4,9 +4,9 @@
   "extensions": [
     "csv"
   ],
-  "grammar": "github.com/tree-sitter-grammars/tree-sitter-csv/csv@f6bf6e35eb0b95fbadea4bb39cb9709507fcb181",
+  "grammar": "github.com/grammar-grove/tree-sitter-csv/csv@b60a7483caa7a8bebf17766ced17bf1884dac190",
   "grammars": [
-    "github.com/tree-sitter-grammars/tree-sitter-csv/csv@f6bf6e35eb0b95fbadea4bb39cb9709507fcb181"
+    "github.com/grammar-grove/tree-sitter-csv/csv@b60a7483caa7a8bebf17766ced17bf1884dac190"
   ],
   "queries_hash": "blake3:e6f66181622369b8fb52d5dc031b00e6d89fed878cba04b99f11f7b88e994e44",
   "query_kinds": [

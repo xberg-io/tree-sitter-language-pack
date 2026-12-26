@@ -4,9 +4,9 @@
   "extensions": [
     "filter"
   ],
-  "grammar": "github.com/tree-sitter-grammars/tree-sitter-poe-filter@205a7d576984feb38a9fc2d8cfe729617f9e0548",
+  "grammar": "github.com/grammar-grove/tree-sitter-poe-filter@588010ebeca9bc6e908dd8287c27b02451f1a280",
   "grammars": [
-    "github.com/tree-sitter-grammars/tree-sitter-poe-filter@205a7d576984feb38a9fc2d8cfe729617f9e0548"
+    "github.com/grammar-grove/tree-sitter-poe-filter@588010ebeca9bc6e908dd8287c27b02451f1a280"
   ],
   "queries_hash": "blake3:05638cb17be37f50a44dcce3cedea8c4f908fa06c00a875bc46ff1ee486ce4a0",
   "query_kinds": [

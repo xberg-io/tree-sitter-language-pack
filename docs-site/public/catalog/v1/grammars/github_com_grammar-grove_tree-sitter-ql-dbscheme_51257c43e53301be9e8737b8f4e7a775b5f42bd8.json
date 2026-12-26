@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-ql-dbscheme",
+  "rev": "51257c43e53301be9e8737b8f4e7a775b5f42bd8",
+  "source_hash": "blake3:3780ea9ef7b516d381eee696daa72d6140580ca873e67d6b8fe4a305581348d2",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "ql_dbscheme"
+  ],
+  "status": "maintained"
+}

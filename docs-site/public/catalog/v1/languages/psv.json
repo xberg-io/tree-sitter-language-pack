@@ -4,9 +4,9 @@
   "extensions": [
     "psv"
   ],
-  "grammar": "github.com/tree-sitter-grammars/tree-sitter-csv/psv@f6bf6e35eb0b95fbadea4bb39cb9709507fcb181",
+  "grammar": "github.com/grammar-grove/tree-sitter-csv/psv@b60a7483caa7a8bebf17766ced17bf1884dac190",
   "grammars": [
-    "github.com/tree-sitter-grammars/tree-sitter-csv/psv@f6bf6e35eb0b95fbadea4bb39cb9709507fcb181"
+    "github.com/grammar-grove/tree-sitter-csv/psv@b60a7483caa7a8bebf17766ced17bf1884dac190"
   ],
   "queries_hash": "blake3:cb107f053bdc1b7c5c29dcd4346dfd1dcaacb27daf50fea1e4ea6f81f9b21537",
   "query_kinds": [

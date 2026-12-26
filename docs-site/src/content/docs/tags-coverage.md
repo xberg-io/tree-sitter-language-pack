@@ -299,7 +299,7 @@ Of 426 languages: tags: **313**, not applicable: **113**, grammar blocked: **0**
 | Plantuml (`plantuml`) | Not applicable | diagram description; the grammar exposes diagrams as generic command and block nodes with no declaration nodes, and its names are drawing data |
 | PO (`po`) | Not applicable | gettext translation catalog keyed by source text (msgid); entries are translations, not named definitions |
 | Poe Filter (`poe_filter`) | Not applicable | Path of Exile loot filter of anonymous Show/Hide condition blocks; nothing is named |
-| Pony (`pony`) | Tags | class, constructor, field, interface, method, type |
+| Pony (`pony`) | Tags | class, interface, method |
 | Postgres (`postgres`) | Tags | class, enum, field, function, module, type, variable |
 | Postscript (`postscript`) | Tags | function, variable |
 | Powershell (`powershell`) | Tags | class, constant, constructor, enum, function, method, variable |
@@ -439,7 +439,7 @@ Of 426 languages: tags: **313**, not applicable: **113**, grammar blocked: **0**
 | Werk (`werk`) | Tags | function |
 | Wesl (`wesl`) | Tags | class, constant, field, function, type, variable |
 | WGSL (`wgsl`) | Tags | class, constant, field, function, type, variable |
-| Wgsl Bevy (`wgsl_bevy`) | Tags | class, constant, field, function, module, type, variable |
+| Wgsl Bevy (`wgsl_bevy`) | Tags | class, constant, field, function, type, variable |
 | Wikitext (`wikitext`) | Tags | section |
 | Wit (`wit`) | Tags | class, constant, enum, function, interface, method, module, type |
 | Wolfram (`wolfram`) | Tags | function, variable |

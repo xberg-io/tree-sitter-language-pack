@@ -4,9 +4,9 @@
   "extensions": [
     "dockerfile"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-dockerfile@27ecc27d90318ebbc96ae3107cf469a3da7842b8",
+  "grammar": "github.com/grammar-grove/tree-sitter-dockerfile@b117152d96ee827e20f2491d99e4b3aa28190c6d",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-dockerfile@27ecc27d90318ebbc96ae3107cf469a3da7842b8"
+    "github.com/grammar-grove/tree-sitter-dockerfile@b117152d96ee827e20f2491d99e4b3aa28190c6d"
   ],
   "queries_hash": "blake3:3dc4042a93eb92af23337e7b7d614401c6cb289e41b4b36a78c169842e785a4a",
   "query_kinds": [

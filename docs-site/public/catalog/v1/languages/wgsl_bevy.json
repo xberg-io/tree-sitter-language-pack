@@ -2,12 +2,14 @@
   "name": "wgsl_bevy",
   "aliases": [],
   "extensions": [],
-  "grammar": "github.com/tree-sitter-grammars/tree-sitter-wgsl-bevy@d9306a798ede627001a8e5752f775858c8edd7e4",
+  "grammar": "github.com/grammar-grove/tree-sitter-wgsl-bevy@72837f6c38d90cf6f13c00ac8700f2c2211666ab",
   "grammars": [
-    "github.com/tree-sitter-grammars/tree-sitter-wgsl-bevy@d9306a798ede627001a8e5752f775858c8edd7e4"
+    "github.com/grammar-grove/tree-sitter-wgsl-bevy@72837f6c38d90cf6f13c00ac8700f2c2211666ab"
   ],
-  "queries_hash": "blake3:16b43f8908a23725ad20983f65a4cdf086331329087a148566795c62d13b0db3",
+  "queries_hash": "blake3:a17406103249ac567215589f18994a3409e4866367f450fe1c0ea1c4aeab0101",
   "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
     "tags.scm"
   ],
   "tags_status": "tags",
@@ -16,7 +18,6 @@
     "constant",
     "field",
     "function",
-    "module",
     "type",
     "variable"
   ],

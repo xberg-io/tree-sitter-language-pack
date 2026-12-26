@@ -60,13 +60,13 @@ tree-sitter-language-pack supports **426** languages.
 | Concerto | `.cto` | [accordproject/concerto-tree-sitter](https://github.com/accordproject/concerto-tree-sitter) | 15 |
 | Cooklang | `.cook` | [grammar-grove/tree-sitter-cooklang](https://github.com/grammar-grove/tree-sitter-cooklang) | 15 |
 | Corn | `.corn` | [grammar-grove/tree-sitter-corn](https://github.com/grammar-grove/tree-sitter-corn) | 15 |
-| Cpon | `.cpon` | [tree-sitter-grammars/tree-sitter-cpon](https://github.com/tree-sitter-grammars/tree-sitter-cpon) | 14 |
+| Cpon | `.cpon` | [grammar-grove/tree-sitter-cpon](https://github.com/grammar-grove/tree-sitter-cpon) | 15 |
 | Cpp | `.cpp`, `.cxx`, `.cc`, `.hpp`, `.hxx` | [tree-sitter/tree-sitter-cpp](https://github.com/tree-sitter/tree-sitter-cpp) | 15 |
 | Crystal | `.cr` | [grammar-grove/tree-sitter-crystal](https://github.com/grammar-grove/tree-sitter-crystal) | 15 |
 | Csharp | `.cs` | [tree-sitter/tree-sitter-c-sharp](https://github.com/tree-sitter/tree-sitter-c-sharp) | 15 |
 | CSS | `.css` | [grammar-grove/tree-sitter-css](https://github.com/grammar-grove/tree-sitter-css) | 15 |
-| Cst | `.cst` | [tree-sitter-grammars/tree-sitter-cst](https://github.com/tree-sitter-grammars/tree-sitter-cst) | 14 |
-| CSV | `.csv` | [tree-sitter-grammars/tree-sitter-csv](https://github.com/tree-sitter-grammars/tree-sitter-csv) | 15 |
+| Cst | `.cst` | [grammar-grove/tree-sitter-cst](https://github.com/grammar-grove/tree-sitter-cst) | 15 |
+| CSV | `.csv` | [grammar-grove/tree-sitter-csv](https://github.com/grammar-grove/tree-sitter-csv) | 15 |
 | CUDA | `.cu`, `.cuda` | [tree-sitter-grammars/tree-sitter-cuda](https://github.com/tree-sitter-grammars/tree-sitter-cuda) | 15 |
 | Cue | `.cue` | [cue-lang/tree-sitter-cue](https://github.com/cue-lang/tree-sitter-cue) | 15 |
 | Cyberchef | `.chef` | [tree-sitter-grammars/tree-sitter-cyberchef](https://github.com/tree-sitter-grammars/tree-sitter-cyberchef) | 15 |
@@ -111,7 +111,7 @@ tree-sitter-language-pack supports **426** languages.
 | Fennel | `.fnl` | [TravonteD/tree-sitter-fennel](https://github.com/TravonteD/tree-sitter-fennel) | 14 |
 | Fga | `.fga` | [matoous/tree-sitter-fga](https://github.com/matoous/tree-sitter-fga) | 15 |
 | Fidl | `.fidl` | [google/tree-sitter-fidl](https://github.com/google/tree-sitter-fidl) | 15 |
-| Firrtl | `.fir` | [tree-sitter-grammars/tree-sitter-firrtl](https://github.com/tree-sitter-grammars/tree-sitter-firrtl) | 14 |
+| Firrtl | `.fir` | [grammar-grove/tree-sitter-firrtl](https://github.com/grammar-grove/tree-sitter-firrtl) | 15 |
 | Fish | `.fish` | [ram02z/tree-sitter-fish](https://github.com/ram02z/tree-sitter-fish) | 14 |
 | Flatbuffers | `.fbs` | [grammar-grove/tree-sitter-flatbuffers](https://github.com/grammar-grove/tree-sitter-flatbuffers) | 15 |
 | Fluent | `.ftl` | [grammar-grove/tree-sitter-fluent](https://github.com/grammar-grove/tree-sitter-fluent) | 15 |
@@ -189,7 +189,7 @@ tree-sitter-language-pack supports **426** languages.
 | Jjtemplate | `.jjtemplate` | [bryceberger/tree-sitter-jjtemplate](https://github.com/bryceberger/tree-sitter-jjtemplate) | 15 |
 | Jq | `.jq` | [grammar-grove/tree-sitter-jq](https://github.com/grammar-grove/tree-sitter-jq) | 15 |
 | Jsdoc | — | [grammar-grove/tree-sitter-jsdoc](https://github.com/grammar-grove/tree-sitter-jsdoc) | 15 |
-| JSON | `.json` | [tree-sitter/tree-sitter-json](https://github.com/tree-sitter/tree-sitter-json) | 14 |
+| JSON | `.json` | [grammar-grove/tree-sitter-json](https://github.com/grammar-grove/tree-sitter-json) | 15 |
 | JSON5 | `.json5` | [grammar-grove/tree-sitter-json5](https://github.com/grammar-grove/tree-sitter-json5) | 15 |
 | Jsonnet | `.jsonnet`, `.libsonnet` | [grammar-grove/tree-sitter-jsonnet](https://github.com/grammar-grove/tree-sitter-jsonnet) | 15 |
 | Julia | `.jl` | [tree-sitter-grammars/tree-sitter-julia](https://github.com/tree-sitter-grammars/tree-sitter-julia) | 15 |
@@ -262,7 +262,7 @@ tree-sitter-language-pack supports **426** languages.
 | Org | `.org` | [grammar-grove/tree-sitter-org](https://github.com/grammar-grove/tree-sitter-org) | 15 |
 | Pascal | `.pas` | [Isopod/tree-sitter-pascal](https://github.com/Isopod/tree-sitter-pascal) | 14 |
 | Passwd | — | [ath3/tree-sitter-passwd](https://github.com/ath3/tree-sitter-passwd) | 14 |
-| Pem | `.pem` | [tree-sitter-grammars/tree-sitter-pem](https://github.com/tree-sitter-grammars/tree-sitter-pem) | 15 |
+| Pem | `.pem` | [grammar-grove/tree-sitter-pem](https://github.com/grammar-grove/tree-sitter-pem) | 15 |
 | Penrose | `.style`, `.substance`, `.domain` | [klukaszek/tree-sitter-penrose](https://github.com/klukaszek/tree-sitter-penrose) | 15 |
 | Perl | `.pl`, `.pm` | [grammar-grove/tree-sitter-perl](https://github.com/grammar-grove/tree-sitter-perl) | 15 |
 | Pest | `.pest` | [grammar-grove/tree-sitter-pest](https://github.com/grammar-grove/tree-sitter-pest) | 15 |
@@ -273,8 +273,8 @@ tree-sitter-language-pack supports **426** languages.
 | Pkl | `.pkl` | [apple/tree-sitter-pkl](https://github.com/apple/tree-sitter-pkl) | 15 |
 | Plantuml | `.puml`, `.plantuml`, `.iuml` | [grammar-grove/tree-sitter-plantuml](https://github.com/grammar-grove/tree-sitter-plantuml) | 15 |
 | PO | `.po`, `.pot` | [grammar-grove/tree-sitter-po](https://github.com/grammar-grove/tree-sitter-po) | 15 |
-| Poe Filter | `.filter` | [tree-sitter-grammars/tree-sitter-poe-filter](https://github.com/tree-sitter-grammars/tree-sitter-poe-filter) | 14 |
-| Pony | `.pony` | [tree-sitter-grammars/tree-sitter-pony](https://github.com/tree-sitter-grammars/tree-sitter-pony) | 14 |
+| Poe Filter | `.filter` | [grammar-grove/tree-sitter-poe-filter](https://github.com/grammar-grove/tree-sitter-poe-filter) | 15 |
+| Pony | `.pony` | [grammar-grove/tree-sitter-pony](https://github.com/grammar-grove/tree-sitter-pony) | 15 |
 | Postgres | `.psql`, `.pgsql` | [gmr/tree-sitter-postgres](https://github.com/gmr/tree-sitter-postgres) | 15 |
 | Postscript | `.ps`, `.eps` | [grammar-grove/tree-sitter-postscript](https://github.com/grammar-grove/tree-sitter-postscript) | 15 |
 | Powershell | `.ps1`, `.psm1`, `.psd1` | [airbus-cert/tree-sitter-powershell](https://github.com/airbus-cert/tree-sitter-powershell) | 15 |
@@ -287,7 +287,7 @@ tree-sitter-language-pack supports **426** languages.
 | Protocol Buffers | `.proto` | [coder3101/tree-sitter-proto](https://github.com/coder3101/tree-sitter-proto) | 15 |
 | Proverif | `.pv` | [grammar-grove/tree-sitter-proverif](https://github.com/grammar-grove/tree-sitter-proverif) | 15 |
 | Prql | `.prql` | [grammar-grove/tree-sitter-prql](https://github.com/grammar-grove/tree-sitter-prql) | 15 |
-| PSV | `.psv` | [tree-sitter-grammars/tree-sitter-csv](https://github.com/tree-sitter-grammars/tree-sitter-csv) | 15 |
+| PSV | `.psv` | [grammar-grove/tree-sitter-csv](https://github.com/grammar-grove/tree-sitter-csv) | 15 |
 | Ptx | `.ptx` | [jer-gremlin/tree-sitter-ptx](https://codeberg.org/jer-gremlin/tree-sitter-ptx) | 14 |
 | Pug | `.pug` | [zealot128/tree-sitter-pug](https://github.com/zealot128/tree-sitter-pug) | 14 |
 | Puppet | `.pp` | [grammar-grove/tree-sitter-puppet](https://github.com/grammar-grove/tree-sitter-puppet) | 15 |
@@ -295,7 +295,7 @@ tree-sitter-language-pack supports **426** languages.
 | Pymanifest | — | [tree-sitter-grammars/tree-sitter-pymanifest](https://github.com/tree-sitter-grammars/tree-sitter-pymanifest) | 14 |
 | Python | `.py`, `.pyi`, `.pyw` | [grammar-grove/tree-sitter-python](https://github.com/grammar-grove/tree-sitter-python) | 15 |
 | QL | `.ql` | [tree-sitter/tree-sitter-ql](https://github.com/tree-sitter/tree-sitter-ql) | 15 |
-| Ql Dbscheme | `.dbscheme` | [tree-sitter/tree-sitter-ql-dbscheme](https://github.com/tree-sitter/tree-sitter-ql-dbscheme) | 14 |
+| Ql Dbscheme | `.dbscheme` | [grammar-grove/tree-sitter-ql-dbscheme](https://github.com/grammar-grove/tree-sitter-ql-dbscheme) | 15 |
 | QML | `.qml` | [yuja/tree-sitter-qmljs](https://github.com/yuja/tree-sitter-qmljs) | 14 |
 | Qmldir | — | [tree-sitter-grammars/tree-sitter-qmldir](https://github.com/tree-sitter-grammars/tree-sitter-qmldir) | 15 |
 | Query | — | [tree-sitter-grammars/tree-sitter-query](https://github.com/tree-sitter-grammars/tree-sitter-query) | 15 |
@@ -384,7 +384,7 @@ tree-sitter-language-pack supports **426** languages.
 | TOML | `.toml` | [grammar-grove/tree-sitter-toml](https://github.com/grammar-grove/tree-sitter-toml) | 15 |
 | Tql | `.tql` | [tenzir/tree-sitter-tql](https://github.com/tenzir/tree-sitter-tql) | 15 |
 | Tsql | — | [grammar-grove/tree-sitter-tsql](https://github.com/grammar-grove/tree-sitter-tsql) | 15 |
-| TSV | `.tsv` | [tree-sitter-grammars/tree-sitter-csv](https://github.com/tree-sitter-grammars/tree-sitter-csv) | 15 |
+| TSV | `.tsv` | [grammar-grove/tree-sitter-csv](https://github.com/grammar-grove/tree-sitter-csv) | 15 |
 | TSX | `.tsx` | [grammar-grove/tree-sitter-typescript](https://github.com/grammar-grove/tree-sitter-typescript) | 15 |
 | Turtle | `.ttl` | [GordianDziwis/tree-sitter-turtle](https://github.com/GordianDziwis/tree-sitter-turtle) | 14 |
 | Twig | `.twig` | [gbprod/tree-sitter-twig](https://github.com/gbprod/tree-sitter-twig) | 15 |
@@ -392,8 +392,8 @@ tree-sitter-language-pack supports **426** languages.
 | Typespec | `.tsp` | [happenslol/tree-sitter-typespec](https://github.com/happenslol/tree-sitter-typespec) | 15 |
 | Typoscript | `.typoscript`, `.tsconfig` | [Teddytrombone/tree-sitter-typoscript](https://github.com/Teddytrombone/tree-sitter-typoscript) | 15 |
 | Typst | `.typst` | [grammar-grove/tree-sitter-typst](https://github.com/grammar-grove/tree-sitter-typst) | 15 |
-| udev | — | [tree-sitter-grammars/tree-sitter-udev](https://github.com/tree-sitter-grammars/tree-sitter-udev) | 15 |
-| Ungrammar | — | [tree-sitter-grammars/tree-sitter-ungrammar](https://github.com/tree-sitter-grammars/tree-sitter-ungrammar) | 14 |
+| udev | — | [grammar-grove/tree-sitter-udev](https://github.com/grammar-grove/tree-sitter-udev) | 15 |
+| Ungrammar | — | [grammar-grove/tree-sitter-ungrammar](https://github.com/grammar-grove/tree-sitter-ungrammar) | 15 |
 | Unison | `.u` | [kylegoetz/tree-sitter-unison](https://github.com/kylegoetz/tree-sitter-unison) | 15 |
 | Uxntal | `.tal` | [tree-sitter-grammars/tree-sitter-uxntal](https://github.com/tree-sitter-grammars/tree-sitter-uxntal) | 14 |
 | V | `.v` | [grammar-grove/tree-sitter-v](https://github.com/grammar-grove/tree-sitter-v) | 15 |
@@ -414,7 +414,7 @@ tree-sitter-language-pack supports **426** languages.
 | Werk | `.werk` | [little-bonsai/tree-sitter-werk](https://github.com/little-bonsai/tree-sitter-werk) | 14 |
 | Wesl | `.wesl` | [webgpu-tools/tree-sitter-wesl](https://github.com/webgpu-tools/tree-sitter-wesl) | 15 |
 | WGSL | `.wgsl` | [grammar-grove/tree-sitter-wgsl](https://github.com/grammar-grove/tree-sitter-wgsl) | 15 |
-| Wgsl Bevy | — | [tree-sitter-grammars/tree-sitter-wgsl-bevy](https://github.com/tree-sitter-grammars/tree-sitter-wgsl-bevy) | 14 |
+| Wgsl Bevy | — | [grammar-grove/tree-sitter-wgsl-bevy](https://github.com/grammar-grove/tree-sitter-wgsl-bevy) | 15 |
 | Wikitext | `.wikitext` | [wikimedia/tree-sitter-wikitext](https://github.com/wikimedia/tree-sitter-wikitext) | 15 |
 | Wit | `.wit` | [bytecodealliance/tree-sitter-wit](https://github.com/bytecodealliance/tree-sitter-wit) | 15 |
 | Wolfram | `.wl`, `.wls` | [grammar-grove/tree-sitter-wolfram](https://github.com/grammar-grove/tree-sitter-wolfram) | 15 |
@@ -455,8 +455,6 @@ The following grammars ship at a lower ABI than the default (15):
 - Clarity (ABI 14)
 - Cmake (ABI 14)
 - Cobol (ABI 14)
-- Cpon (ABI 14)
-- Cst (ABI 14)
 - Cylc (ABI 14)
 - Dbml (ABI 14)
 - Debian (ABI 14)
@@ -468,7 +466,6 @@ The following grammars ship at a lower ABI than the default (15):
 - Elvish (ABI 14)
 - Facility (ABI 14)
 - Fennel (ABI 14)
-- Firrtl (ABI 14)
 - Fish (ABI 14)
 - Func (ABI 14)
 - Gaptst (ABI 14)
@@ -485,7 +482,6 @@ The following grammars ship at a lower ABI than the default (15):
 - Hdl (ABI 14)
 - Hocon (ABI 14)
 - Hosts (ABI 14)
-- JSON (ABI 14)
 - Kotlin (ABI 14)
 - Kusto (ABI 14)
 - Ldif (ABI 14)
@@ -503,8 +499,6 @@ The following grammars ship at a lower ABI than the default (15):
 - Pascal (ABI 14)
 - Passwd (ABI 14)
 - Phpdoc (ABI 14)
-- Poe Filter (ABI 14)
-- Pony (ABI 14)
 - Printf (ABI 14)
 - Prisma (ABI 13)
 - Prolog (ABI 14)
@@ -512,7 +506,6 @@ The following grammars ship at a lower ABI than the default (15):
 - Ptx (ABI 14)
 - Pug (ABI 14)
 - Pymanifest (ABI 14)
-- Ql Dbscheme (ABI 14)
 - QML (ABI 14)
 - R (ABI 14)
 - Sas (ABI 14)
@@ -531,12 +524,10 @@ The following grammars ship at a lower ABI than the default (15):
 - Thrift (ABI 14)
 - Todotxt (ABI 13)
 - Turtle (ABI 14)
-- Ungrammar (ABI 14)
 - Uxntal (ABI 14)
 - Wast (ABI 14)
 - Wat (ABI 14)
 - Werk (ABI 14)
-- Wgsl Bevy (ABI 14)
 - Xtc (ABI 14)
 - Yara (ABI 14)
 - Ziggy (ABI 14)

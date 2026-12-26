@@ -1,0 +1,14 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-csv",
+  "rev": "b60a7483caa7a8bebf17766ced17bf1884dac190",
+  "directory": "psv",
+  "source_hash": "blake3:c072ef3cd92c0ad2a607e02a99499769e1afb2386181ec0503e30dbb8f0aede6",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "psv"
+  ],
+  "status": "maintained"
+}

@@ -4,9 +4,9 @@
   "extensions": [
     "pem"
   ],
-  "grammar": "github.com/tree-sitter-grammars/tree-sitter-pem@e525b177a229b1154fd81bc0691f943028d9e685",
+  "grammar": "github.com/grammar-grove/tree-sitter-pem@fc8d88a5c51c3acd9f7b44842015331ea71edc47",
   "grammars": [
-    "github.com/tree-sitter-grammars/tree-sitter-pem@e525b177a229b1154fd81bc0691f943028d9e685"
+    "github.com/grammar-grove/tree-sitter-pem@fc8d88a5c51c3acd9f7b44842015331ea71edc47"
   ],
   "queries_hash": "blake3:68bba89e6b4629767e96ba37ec4a401b81eb872ec632d73550380dd0d7205bb6",
   "query_kinds": [
