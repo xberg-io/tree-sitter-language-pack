@@ -1,9 +1,9 @@
 ---
 title: Supported Languages
-description: "The full list of 424 tree-sitter grammars bundled by tree-sitter-language-pack, with file extensions, source repository, and ABI version."
+description: "The full list of 426 tree-sitter grammars bundled by tree-sitter-language-pack, with file extensions, source repository, and ABI version."
 ---
 
-tree-sitter-language-pack supports **424** languages.
+tree-sitter-language-pack supports **426** languages.
 
 | Language | Extensions | Repository | ABI |
 |----------|------------|------------|-----|
@@ -69,6 +69,7 @@ tree-sitter-language-pack supports **424** languages.
 | CSV | `.csv` | [tree-sitter-grammars/tree-sitter-csv](https://github.com/tree-sitter-grammars/tree-sitter-csv) | 15 |
 | CUDA | `.cu`, `.cuda` | [tree-sitter-grammars/tree-sitter-cuda](https://github.com/tree-sitter-grammars/tree-sitter-cuda) | 15 |
 | Cue | `.cue` | [cue-lang/tree-sitter-cue](https://github.com/cue-lang/tree-sitter-cue) | 15 |
+| Cyberchef | `.chef` | [tree-sitter-grammars/tree-sitter-cyberchef](https://github.com/tree-sitter-grammars/tree-sitter-cyberchef) | 15 |
 | Cylc | `.cylc`, `.rc` | [elliotfontaine/tree-sitter-cylc](https://github.com/elliotfontaine/tree-sitter-cylc) | 14 |
 | Cypher | `.cypher`, `.cql` | [taekwombo/tree-sitter-cypher](https://github.com/taekwombo/tree-sitter-cypher) | 15 |
 | Cython | `.pyx`, `.pxd`, `.pxi` | [grammar-grove/tree-sitter-cython](https://github.com/grammar-grove/tree-sitter-cython) | 15 |
@@ -266,7 +267,7 @@ tree-sitter-language-pack supports **424** languages.
 | Perl | `.pl`, `.pm` | [grammar-grove/tree-sitter-perl](https://github.com/grammar-grove/tree-sitter-perl) | 15 |
 | Pest | `.pest` | [grammar-grove/tree-sitter-pest](https://github.com/grammar-grove/tree-sitter-pest) | 15 |
 | PGN | `.pgn` | [rolandwalker/tree-sitter-pgn](https://github.com/rolandwalker/tree-sitter-pgn) | 15 |
-| PHP | `.php` | [tree-sitter/tree-sitter-php](https://github.com/tree-sitter/tree-sitter-php) | 15 |
+| PHP | `.php` | [grammar-grove/tree-sitter-php](https://github.com/grammar-grove/tree-sitter-php) | 15 |
 | Phpdoc | — | [claytonrcarter/tree-sitter-phpdoc](https://github.com/claytonrcarter/tree-sitter-phpdoc) | 14 |
 | Picat | `.pi`, `.picat` | [dlr-ft/tree-sitter-picat](https://github.com/dlr-ft/tree-sitter-picat) | 15 |
 | Pkl | `.pkl` | [apple/tree-sitter-pkl](https://github.com/apple/tree-sitter-pkl) | 15 |
@@ -294,6 +295,7 @@ tree-sitter-language-pack supports **424** languages.
 | Pymanifest | — | [tree-sitter-grammars/tree-sitter-pymanifest](https://github.com/tree-sitter-grammars/tree-sitter-pymanifest) | 14 |
 | Python | `.py`, `.pyi`, `.pyw` | [grammar-grove/tree-sitter-python](https://github.com/grammar-grove/tree-sitter-python) | 15 |
 | QL | `.ql` | [tree-sitter/tree-sitter-ql](https://github.com/tree-sitter/tree-sitter-ql) | 15 |
+| Ql Dbscheme | `.dbscheme` | [tree-sitter/tree-sitter-ql-dbscheme](https://github.com/tree-sitter/tree-sitter-ql-dbscheme) | 14 |
 | QML | `.qml` | [yuja/tree-sitter-qmljs](https://github.com/yuja/tree-sitter-qmljs) | 14 |
 | Qmldir | — | [tree-sitter-grammars/tree-sitter-qmldir](https://github.com/tree-sitter-grammars/tree-sitter-qmldir) | 15 |
 | Query | — | [tree-sitter-grammars/tree-sitter-query](https://github.com/tree-sitter-grammars/tree-sitter-query) | 15 |
@@ -510,6 +512,7 @@ The following grammars ship at a lower ABI than the default (15):
 - Ptx (ABI 14)
 - Pug (ABI 14)
 - Pymanifest (ABI 14)
+- Ql Dbscheme (ABI 14)
 - QML (ABI 14)
 - R (ABI 14)
 - Sas (ABI 14)

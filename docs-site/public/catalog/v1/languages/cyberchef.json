@@ -1,0 +1,19 @@
+{
+  "name": "cyberchef",
+  "aliases": [],
+  "extensions": [
+    "chef"
+  ],
+  "grammar": "github.com/tree-sitter-grammars/tree-sitter-cyberchef@8bad395b98253324085b4b5227b14d4988f374b7",
+  "grammars": [
+    "github.com/tree-sitter-grammars/tree-sitter-cyberchef@8bad395b98253324085b4b5227b14d4988f374b7"
+  ],
+  "queries_hash": "blake3:f2255eb135e55494a1410ccb2d0da727d8552dcfc524d386fb62664a38142486",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "a CyberChef recipe: a list of operation invocations with their arguments; no declarations",
+  "tags_kinds": [],
+  "status": "maintained"
+}

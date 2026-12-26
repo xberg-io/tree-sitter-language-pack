@@ -1351,7 +1351,7 @@
       "repo": "https://github.com/grammar-grove/tree-sitter-dart",
       "rev": "a9c2ed00c11686945e4f0a38b7dd270ccb975e22",
       "source_hash": "blake3:3301acc808d9e2d9d39b04aa7534b54ced64e7b28e6b7365e444edaea88395b2",
-      "license": "MIT AND BSD-3-Clause",
+      "license": "MIT",
       "abi": 15,
       "patches": []
     },
@@ -1910,6 +1910,16 @@
       "repo": "https://github.com/grammar-grove/tree-sitter-pest",
       "rev": "a6d9a5847183216007ad682067511cc5675aa548",
       "source_hash": "blake3:a4719e36d914d4efc297d43423ce3081dee0354e04e15ad8dc58e241161c64fd",
+      "license": "MIT",
+      "abi": 15,
+      "patches": []
+    },
+    "github.com/grammar-grove/tree-sitter-php/php@b7d4ea1f3f0006af4bed1eba03abe60f298a266d": {
+      "kind": "git",
+      "repo": "https://github.com/grammar-grove/tree-sitter-php",
+      "rev": "b7d4ea1f3f0006af4bed1eba03abe60f298a266d",
+      "directory": "php",
+      "source_hash": "blake3:fa83ee80b56b57e33dec6f8278c562895c67f37e1c00b57ad51e344e09db6fe1",
       "license": "MIT",
       "abi": 15,
       "patches": []
@@ -3233,6 +3243,15 @@
       "abi": 15,
       "patches": []
     },
+    "github.com/tree-sitter-grammars/tree-sitter-cyberchef@8bad395b98253324085b4b5227b14d4988f374b7": {
+      "kind": "git",
+      "repo": "https://github.com/tree-sitter-grammars/tree-sitter-cyberchef",
+      "rev": "8bad395b98253324085b4b5227b14d4988f374b7",
+      "source_hash": "blake3:886b27c22b501c3b72e0c80f7bd7126b1e0f9a7c6a1093e5034987a8d75cdcf8",
+      "license": "MIT",
+      "abi": 15,
+      "patches": []
+    },
     "github.com/tree-sitter-grammars/tree-sitter-diff@ada384ac7bfc1307f32de474620120add29998fb": {
       "kind": "git",
       "repo": "https://github.com/tree-sitter-grammars/tree-sitter-diff",
@@ -3606,14 +3625,13 @@
       "abi": 15,
       "patches": []
     },
-    "github.com/tree-sitter/tree-sitter-php/php@c1e13490bd656b8869cd47e6f74997ed46750a08": {
+    "github.com/tree-sitter/tree-sitter-ql-dbscheme@15baf01feb5f20bb3d668d27abc0a36e944b183f": {
       "kind": "git",
-      "repo": "https://github.com/tree-sitter/tree-sitter-php",
-      "rev": "c1e13490bd656b8869cd47e6f74997ed46750a08",
-      "directory": "php",
-      "source_hash": "blake3:bcc127ad2cd8ddd78d0296bf3d8bd1493fc434836ba063f10312c92081106214",
+      "repo": "https://github.com/tree-sitter/tree-sitter-ql-dbscheme",
+      "rev": "15baf01feb5f20bb3d668d27abc0a36e944b183f",
+      "source_hash": "blake3:b16668cb13c8d4865d7d9b6bfb90aafced4b4b9fc958cc3f2e38e01d8e7ea698",
       "license": "MIT",
-      "abi": 15,
+      "abi": 14,
       "patches": []
     },
     "github.com/tree-sitter/tree-sitter-ql@d9d6c853caf0f882e6371e4d4da5817c48c8a8d8": {
@@ -4100,6 +4118,10 @@
     "cue": {
       "grammar": "github.com/cue-lang/tree-sitter-cue@eefee1c1ee76ccf0d7880814155b67c1738d5f89",
       "queries_hash": "blake3:c160c41e25fb9a77198bea161185215998cc5a594feb247a74fbe829ee4306b7"
+    },
+    "cyberchef": {
+      "grammar": "github.com/tree-sitter-grammars/tree-sitter-cyberchef@8bad395b98253324085b4b5227b14d4988f374b7",
+      "queries_hash": "blake3:f2255eb135e55494a1410ccb2d0da727d8552dcfc524d386fb62664a38142486"
     },
     "cylc": {
       "grammar": "github.com/elliotfontaine/tree-sitter-cylc@6d1d81137112299324b526477ce1db989ab58fb8",
@@ -4890,7 +4912,7 @@
       "queries_hash": "blake3:cd7628b5d06a42dc0061d7a53bf4132f57fb13adadc3587e08a04e1d0d908fd5"
     },
     "php": {
-      "grammar": "github.com/tree-sitter/tree-sitter-php/php@c1e13490bd656b8869cd47e6f74997ed46750a08",
+      "grammar": "github.com/grammar-grove/tree-sitter-php/php@b7d4ea1f3f0006af4bed1eba03abe60f298a266d",
       "queries_hash": "blake3:9b8ea8e470df12e374677dd05f450a70fee74dc697e9082ba64cc822a2d48905"
     },
     "phpdoc": {
@@ -5000,6 +5022,10 @@
     "ql": {
       "grammar": "github.com/tree-sitter/tree-sitter-ql@d9d6c853caf0f882e6371e4d4da5817c48c8a8d8",
       "queries_hash": "blake3:8f4e2f43df769c28b293abfb8aa7a48622c7cd1d05fb5cad0da83bae162d14ba"
+    },
+    "ql_dbscheme": {
+      "grammar": "github.com/tree-sitter/tree-sitter-ql-dbscheme@15baf01feb5f20bb3d668d27abc0a36e944b183f",
+      "queries_hash": "blake3:eb17413b0414cbdec4f69642ca4824a3346c5fb7e1aedc0dd87e9f1af6236e1c"
     },
     "qmldir": {
       "grammar": "github.com/tree-sitter-grammars/tree-sitter-qmldir@c57e00865a1a6f1cca83340d6dad91f13df55479",

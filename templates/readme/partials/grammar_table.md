@@ -66,6 +66,7 @@
 | CSV | [tree-sitter-grammars/tree-sitter-csv](https://github.com/tree-sitter-grammars/tree-sitter-csv) | 15 | ✅ | ❌ | ❌ | ❌ | ❌ | n/a |
 | CUDA | [tree-sitter-grammars/tree-sitter-cuda](https://github.com/tree-sitter-grammars/tree-sitter-cuda) | 15 | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ |
 | Cue | [cue-lang/tree-sitter-cue](https://github.com/cue-lang/tree-sitter-cue) | 15 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Cyberchef | [tree-sitter-grammars/tree-sitter-cyberchef](https://github.com/tree-sitter-grammars/tree-sitter-cyberchef) | 15 | ✅ | ❌ | ❌ | ❌ | ❌ | n/a |
 | Cylc | [elliotfontaine/tree-sitter-cylc](https://github.com/elliotfontaine/tree-sitter-cylc) | 14 | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ |
 | Cypher | [taekwombo/tree-sitter-cypher](https://github.com/taekwombo/tree-sitter-cypher) | 15 | ✅ | ❌ | ❌ | ❌ | ❌ | n/a |
 | Cython | [grammar-grove/tree-sitter-cython](https://github.com/grammar-grove/tree-sitter-cython) | 15 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
@@ -263,7 +264,7 @@
 | Perl | [grammar-grove/tree-sitter-perl](https://github.com/grammar-grove/tree-sitter-perl) | 15 | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ |
 | Pest | [grammar-grove/tree-sitter-pest](https://github.com/grammar-grove/tree-sitter-pest) | 15 | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ |
 | PGN | [rolandwalker/tree-sitter-pgn](https://github.com/rolandwalker/tree-sitter-pgn) | 15 | ✅ | ❌ | ❌ | ❌ | ❌ | n/a |
-| PHP | [tree-sitter/tree-sitter-php](https://github.com/tree-sitter/tree-sitter-php) | 15 | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ |
+| PHP | [grammar-grove/tree-sitter-php](https://github.com/grammar-grove/tree-sitter-php) | 15 | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ |
 | Phpdoc | [claytonrcarter/tree-sitter-phpdoc](https://github.com/claytonrcarter/tree-sitter-phpdoc) | 14 | ❌ | ❌ | ❌ | ❌ | ❌ | n/a |
 | Picat | [dlr-ft/tree-sitter-picat](https://github.com/dlr-ft/tree-sitter-picat) | 15 | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ |
 | Pkl | [apple/tree-sitter-pkl](https://github.com/apple/tree-sitter-pkl) | 15 | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ |
@@ -291,6 +292,7 @@
 | Pymanifest | [tree-sitter-grammars/tree-sitter-pymanifest](https://github.com/tree-sitter-grammars/tree-sitter-pymanifest) | 14 | ✅ | ❌ | ❌ | ❌ | ❌ | n/a |
 | Python | [grammar-grove/tree-sitter-python](https://github.com/grammar-grove/tree-sitter-python) | 15 | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ |
 | QL | [tree-sitter/tree-sitter-ql](https://github.com/tree-sitter/tree-sitter-ql) | 15 | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ |
+| Ql Dbscheme | [tree-sitter/tree-sitter-ql-dbscheme](https://github.com/tree-sitter/tree-sitter-ql-dbscheme) | 14 | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ |
 | QML | [yuja/tree-sitter-qmljs](https://github.com/yuja/tree-sitter-qmljs) | 14 | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ |
 | Qmldir | [tree-sitter-grammars/tree-sitter-qmldir](https://github.com/tree-sitter-grammars/tree-sitter-qmldir) | 15 | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ |
 | Query | [tree-sitter-grammars/tree-sitter-query](https://github.com/tree-sitter-grammars/tree-sitter-query) | 15 | ✅ | ✅ | ❌ | ❌ | ✅ | n/a |
