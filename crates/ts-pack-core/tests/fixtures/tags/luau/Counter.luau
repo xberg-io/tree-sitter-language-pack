@@ -50,11 +50,11 @@ counter:increment(1)
 report(counter)
 Signal.fire(handlers, format(counter))
 
-return Counter
-
 local class Point
 	public x: number
 	function norm(self)
 		return self.x
 	end
 end
+
+return Counter
