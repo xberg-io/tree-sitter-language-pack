@@ -1,5 +1,5 @@
 {
-  "definitions_sha256": "54cbe8af52d66f11e944906f79ea70fcb4c79da3d75ab4a0f1b3c67416b52ca2",
+  "definitions_sha256": "7e4a863622936d2723e1e70275c856108580bac434f8f0d8a34347d5027f9461",
   "languages": {
     "abl": {
       "branch": null,
@@ -13,7 +13,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-abl",
       "resolution": "github-license",
-      "rev": "2acf13b1ed43b1b101ca44be3dc282f5f78abc6d",
+      "rev": "a8f050c9c5e3aba09e8e9c5fdead1d686b21014b",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -29,7 +29,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-abnf",
       "resolution": "github-license",
-      "rev": "7c7d93a63b944c03154589ee21fcaa327607dfcd",
+      "rev": "f5025af7cd1cca55fef2ccbed22df592d483691a",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -45,7 +45,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-actionscript",
       "resolution": "github-license",
-      "rev": "fdd1d5aab851d8fe78219750a378ec58288145d4",
+      "rev": "0f3f7cc6127ebd2057a01be030a64a494d43912e",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -77,7 +77,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-agda",
       "resolution": "github-license",
-      "rev": "389d63d8e6a47aecd83cf3532951994cef9d3239",
+      "rev": "4125ec21ae1b861a7d81e345f4b58afa232336e5",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -101,7 +101,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-aiken",
       "resolution": "github-license",
-      "rev": "daf8f401654ead3ccb54f7eaceb191667a2ce4c3",
+      "rev": "81d4641131402ba5474ccdc3e628ea53738510d7",
       "spdx": "Apache-2.0 AND MIT",
       "spdx_source": "inline"
     },
@@ -133,7 +133,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-alloy",
       "resolution": "github-license",
-      "rev": "ae65e1c8b251ce1f2ae4e5b78170a0f834b92452",
+      "rev": "b8bee6c5ec8fef96ecfbd57eda4f8ec5c5128058",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -165,7 +165,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-angular",
       "resolution": "github-license",
-      "rev": "9c012909d3439d9ce29f29bd05a239f3e82be099",
+      "rev": "56353fd724906c3e30048981ccec64778ea13ba4",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -233,7 +233,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-asciidoc",
       "resolution": "github-license",
-      "rev": "d157c329d814498b66045f98c103cf8c5b74f22a",
+      "rev": "8558964db4dc77047b48f8d6edf27fdec76ae040",
       "spdx": "Apache-2.0 AND MIT",
       "spdx_source": "inline"
     },
@@ -249,7 +249,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-asm",
       "resolution": "github-license",
-      "rev": "cd20a5bf8f535bb994f56230de75ed44eac81af4",
+      "rev": "ae005fd8f2ccd129c241bdf7ccaac9e58d66dee5",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -265,7 +265,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-astro",
       "resolution": "github-license",
-      "rev": "081e7512a078c1bddf428ce25e97f82a2b0e2609",
+      "rev": "f54160195767bf62eb6dd0f837e05b21e9e3f224",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -331,13 +331,13 @@
         },
         {
           "path": "NOTICE",
-          "sha256": "20d0f4e097fb3a05189ba963decee8652e8f75d644da4ae601ebe5a9defcb4b6"
+          "sha256": "f47d35212452f9526c8f6d48152d63317746ae0884b0a49631d65f6d9e865be3"
         }
       ],
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-baml",
       "resolution": "github-license",
-      "rev": "ba3029c7902820b39a453836873f019a7d0dc15a",
+      "rev": "41fcbc24fb035ca0104662d828fa8a93efde0536",
       "spdx": "Apache-2.0 AND MIT",
       "spdx_source": "inline"
     },
@@ -353,7 +353,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-bash",
       "resolution": "github-license",
-      "rev": "ed2ec6c42a4563c65d78a70612e56d24bfae1034",
+      "rev": "812287fc9fa923ac0335ed3c8d8c4e7967d521ea",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -417,7 +417,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-beancount",
       "resolution": "github-license",
-      "rev": "231bbe43f9f9384514d4bfb04ef2b633b141b0dd",
+      "rev": "2b961b0c5b1aba31dff0b8a1a7480f388e8c9635",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -449,7 +449,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-bicep",
       "resolution": "github-license",
-      "rev": "cf4d354ff1346e39877b4c66ff967b36a6fd410d",
+      "rev": "e5cb979b691e78dd71488cef250344ef4c98d2b3",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -481,7 +481,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-blade",
       "resolution": "github-license",
-      "rev": "d090b2b438d5b8929b35f1c11f51c11ac531525c",
+      "rev": "70bdbb8e2869ee655a779d8bce4a311efbadba44",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -554,7 +554,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-c",
       "resolution": "github-license",
-      "rev": "a80224acd350d285c4a375567d60dbad8f82da9f",
+      "rev": "5158eb0df7685415aba1eee4e36c1400d5b6b3c3",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -770,7 +770,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-clojure",
       "resolution": "github-license",
-      "rev": "08f810a1dbdaf2f263d28682ddfd12e90a3d8b27",
+      "rev": "e05be31cb7e649472cc4c8fc220d09f76c2749d2",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -834,7 +834,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-commonlisp",
       "resolution": "github-license",
-      "rev": "c4c4e2e754a05d60e63893dfbaab549463b2c815",
+      "rev": "7d4bd69b3876c676a554b61539444e5cd64b0524",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -870,7 +870,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-cooklang",
       "resolution": "github-license",
-      "rev": "20a0037c573d65fd64e9593f57232c9023ec351e",
+      "rev": "62a7e2d9b03b1ef875290c9c38ac5ef008f9f08b",
       "spdx": "ISC AND MIT",
       "spdx_source": "inline"
     },
@@ -886,7 +886,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-corn",
       "resolution": "github-license",
-      "rev": "d1380f9d4736a48d6bcf67cc05a89e4123b3a85f",
+      "rev": "6641b86bb7d32cc95362db309d44050fa46597c1",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -934,7 +934,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-crystal",
       "resolution": "github-license",
-      "rev": "bddeea9fa993edb0803a821e61460d8041ddc6a6",
+      "rev": "3457f8747f57c485205aa9377fcbcfd79daf32b8",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -966,7 +966,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-css",
       "resolution": "github-license",
-      "rev": "ab9fa28b04c20f032cc2d2ba64f7417e1f52a363",
+      "rev": "676d03f92efadd0ed4dfd931fd745abd5200b573",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -1072,14 +1072,18 @@
       "license_files": [
         {
           "path": "LICENSE",
-          "sha256": "099c44248f8cf353123211318680e93465587c005a4b3730ce8cb5334de043d6"
+          "sha256": "c9bd15013c733fce9e3af7ee6d99cddb8297d2ddb1efacb9fd25883793ed04c4"
+        },
+        {
+          "path": "LICENSE-Apache-2.0",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
         }
       ],
       "local": null,
-      "repo": "https://github.com/b0o/tree-sitter-cython",
+      "repo": "https://github.com/grammar-grove/tree-sitter-cython",
       "resolution": "github-license",
-      "rev": "756a20c4d601b715f7b321eaad144f4cb14031bf",
-      "spdx": "MIT",
+      "rev": "f3a8dec39f7bc642d0015b17cf6735c1ac61620b",
+      "spdx": "Apache-2.0",
       "spdx_source": "detected"
     },
     "d": {
@@ -1087,14 +1091,14 @@
       "directory": null,
       "license_files": [
         {
-          "path": "LICENSE.txt",
-          "sha256": "ecf206b1a27e8e4ea07f1e1529cb111b4be5ce8420bd27b8269981d9c0c389f8"
+          "path": "LICENSE",
+          "sha256": "f94a6bcf85afc4ff309b21d4689d05fd354b3c4fa9b27abba7e485c65ebe38c2"
         }
       ],
       "local": null,
-      "repo": "https://github.com/gdamore/tree-sitter-d",
+      "repo": "https://github.com/grammar-grove/tree-sitter-d",
       "resolution": "github-license",
-      "rev": "64f27931b4e6fdd75af1102c79bacbca68a8dacc",
+      "rev": "2478e2707d3b9fa0f2de46a5822fdb5d20dad7e1",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -1130,7 +1134,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-dart",
       "resolution": "github-license",
-      "rev": "61f630a0b31802abb5cbac4161e6d5597d1e32b6",
+      "rev": "a9c2ed00c11686945e4f0a38b7dd270ccb975e22",
       "spdx": "MIT AND BSD-3-Clause",
       "spdx_source": "inline"
     },
@@ -1246,7 +1250,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-djot",
       "resolution": "github-license",
-      "rev": "80e1c98587b3d4cb794d99cd485814f30ac2aff0",
+      "rev": "cf3cec504e495aeadd1af36dcf68205728b8dc9c",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -1262,7 +1266,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-dockerfile",
       "resolution": "github-license",
-      "rev": "f51fd10993d8d1afff0442449badd900e1928816",
+      "rev": "27ecc27d90318ebbc96ae3107cf469a3da7842b8",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -1326,7 +1330,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-xml",
       "resolution": "github-license",
-      "rev": "a11cb4370fb9e57d993eb1af8a5f828c6881fa92",
+      "rev": "d5871c451d5860a70425d1b564cece4ff238b54a",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -1374,7 +1378,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-ebnf",
       "resolution": "github-license",
-      "rev": "5cfca23069793311dea5244908ed7cf1a407b582",
+      "rev": "fb686b4cb9b9ad9944688372d536c1bf891c3ca8",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -1447,7 +1451,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-eex",
       "resolution": "github-license",
-      "rev": "f1c0f2bee53109d49374f6e2962432d18a00a17d",
+      "rev": "2902998bc6a61fc19178a57a792807c245d9429b",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -1588,7 +1592,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-embedded-template",
       "resolution": "github-license",
-      "rev": "fb7bd35e81477ac2db886128720da0cc40ee5aa4",
+      "rev": "ef4c1e6076e2c163702f39d275f72a5068874425",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -1761,7 +1765,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-flatbuffers",
       "resolution": "github-license",
-      "rev": "785616a66a6d7d1c14714e0c4c0212f5cc01c879",
+      "rev": "d317e585cc8c18e319c5372115f593983e6287a1",
       "spdx": "Apache-2.0 AND MIT",
       "spdx_source": "inline"
     },
@@ -1777,7 +1781,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-fluent",
       "resolution": "github-license",
-      "rev": "d2dc745084415a14fd70d0767f735e037355ff99",
+      "rev": "1bb11a2ae7d1af5d95150cb93c3378152d045bdd",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -2101,7 +2105,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-gitcommit",
       "resolution": "github-license",
-      "rev": "1b13a663acd3a4b881b8e56ee22d83ab7cab289e",
+      "rev": "64dc262fae2f6d9ce457a5817012f675ae8d2f99",
       "spdx": "MIT",
       "spdx_source": "inline"
     },
@@ -2117,7 +2121,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-gitignore",
       "resolution": "github-license",
-      "rev": "c0869fa0e5757877c70c38298f6cddd09bb2416a",
+      "rev": "a43633db711cbd66c912c92c9c59a2117888e4f2",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -2165,7 +2169,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-glsl",
       "resolution": "github-license",
-      "rev": "1cec784182c92634636a85949f906154998a1711",
+      "rev": "412309eb56af466c11f5ad454a0292ad127060dc",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -2181,7 +2185,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-gn",
       "resolution": "github-license",
-      "rev": "822046d2a29b13beabedea74dc32d7414cb074e2",
+      "rev": "04fb19064ad06982891219220afe7422beb348d1",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -2277,7 +2281,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-gomod",
       "resolution": "github-license",
-      "rev": "0c556efe3560d9c45805cb23e6ba802101773b13",
+      "rev": "bf2400dc13ed27dde0016f6cb696ef458864dab4",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -2293,7 +2297,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-gosum",
       "resolution": "github-license",
-      "rev": "3ede728e01760ce883033d6222159e680930cd5d",
+      "rev": "547c4fcc24bb228248eaf7c15dddfa0e196f3898",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -2309,7 +2313,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-gotmpl",
       "resolution": "github-license",
-      "rev": "a840d76a0d50046d74d939a40f9ca062707aa78b",
+      "rev": "c7b95c85b26bcf52c892bfb8f40f6bddc69ce9fa",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -2373,7 +2377,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-graphql",
       "resolution": "github-license",
-      "rev": "0647d83eb68f52ffbff27197ff148574a87a6c5d",
+      "rev": "5fd7bc0565f29fa785dc2c4d63f171cab840c791",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -2382,14 +2386,14 @@
       "directory": null,
       "license_files": [
         {
-          "path": "LICENSE.md",
-          "sha256": "26f7bf09693dd895ea64777316bad0133b131a8478a660b4785d4b9d1322f9a1"
+          "path": "LICENSE",
+          "sha256": "6c08018412c854a62b5371383fc26c3d19ce7c4d5770a1e1982853e549495007"
         }
       ],
       "local": null,
-      "repo": "https://github.com/gren-lang/tree-sitter-gren",
+      "repo": "https://github.com/grammar-grove/tree-sitter-gren",
       "resolution": "github-license",
-      "rev": "cecd8ce9b18f1803d37682f33b6224978fd04d31",
+      "rev": "18835cdb7df5400d0db0e129331a10c17709b190",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -2437,7 +2441,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-hack",
       "resolution": "github-license",
-      "rev": "fb8c9eed0ee86ade5d0b82a3b9c4603be1cbc889",
+      "rev": "5a8734fa7d6d1a4088e374e000eae018f084beeb",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -2469,7 +2473,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-hare",
       "resolution": "github-license",
-      "rev": "02b8d7f75c320fc01e2bccf8ca0486fb7c208a1c",
+      "rev": "61b70f3b446a960f42198f60a8c0597479bbfa6d",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -2517,7 +2521,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-haskell-persistent",
       "resolution": "github-license",
-      "rev": "047829a64b22d22631e04f3d4743e621aa107a98",
+      "rev": "3d5d84003557f5e74dc1a7b2a72ba117a19c73e0",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -2553,7 +2557,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-hcl",
       "resolution": "github-license",
-      "rev": "43edb8bbf24ac72aa0152c7b3f2c2dd6c1758305",
+      "rev": "7819c031801edb127186c6c748b1a99c3b989ff3",
       "spdx": "Apache-2.0 AND MIT",
       "spdx_source": "inline"
     },
@@ -2617,7 +2621,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-hlsl",
       "resolution": "github-license",
-      "rev": "8527e8f9f04d2776b00f9958afa6ffff6c638edc",
+      "rev": "bca40a656b707d0eb33210e7d01ebf799f225d2d",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -2653,7 +2657,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-hoon",
       "resolution": "github-license",
-      "rev": "76ff36c87190937c803e887bff932af4517df2c4",
+      "rev": "b7196826b6da0bd0190238d1c092fba1e5836d78",
       "spdx": "BSD-3-Clause AND MIT",
       "spdx_source": "inline"
     },
@@ -2685,7 +2689,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-html",
       "resolution": "github-license",
-      "rev": "1847a16cda4fe825a82bf0712a5ddcdeb3e2494e",
+      "rev": "3ec486401e0991a83e4067c69b1fab5d72e661a9",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -2695,13 +2699,13 @@
       "license_files": [
         {
           "path": "LICENSE",
-          "sha256": "a11f343a58a83685c597cfb365a52b132ca30b56caa098e8f3f716ed57c73c3c"
+          "sha256": "0a30c849117dd2b4c51db5716dd8f11bd29a535a1c12e8c51bc727a9793d53ed"
         }
       ],
       "local": null,
-      "repo": "https://github.com/interdependence/tree-sitter-htmldjango",
+      "repo": "https://github.com/grammar-grove/tree-sitter-htmldjango",
       "resolution": "github-license",
-      "rev": "a10318892603d9a0b925df7cc7771a840304b997",
+      "rev": "e5c4a6b327a89162f23ff77f8b3e37fb7e8303d4",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -2717,7 +2721,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-http",
       "resolution": "github-license",
-      "rev": "ae1201e1a8a5d667391988b48e88a1742143faba",
+      "rev": "a1922c7cd24544646b94262da3367c575f8c4d3d",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -2861,7 +2865,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-java",
       "resolution": "github-license",
-      "rev": "a4f44aee1e8bb89fabae9421a84c7e66e8e641b0",
+      "rev": "f1660d43a6e9ebb7a0e361450a07ca81f326edab",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -2893,7 +2897,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-javascript",
       "resolution": "github-license",
-      "rev": "3a262918eb4a1731d16242f6a420612f82ff058a",
+      "rev": "9b480c3e7d6d6ce8f00a5841e9d58d0f0d1cc74e",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -2917,7 +2921,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-jinja2",
       "resolution": "github-license",
-      "rev": "2cc72ae4e79fbbe7912bc2faae654894b518b0db",
+      "rev": "9967d02f5cb97aeb66be90db808a4c0cca541bde",
       "spdx": "Apache-2.0 AND MIT",
       "spdx_source": "inline"
     },
@@ -2985,7 +2989,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-jq",
       "resolution": "github-license",
-      "rev": "55b2c19fe8b73e15b0f8526452f2c98a30cd54be",
+      "rev": "badda3183b3b5eef56996bbf0c317c7d73fd3792",
       "spdx": "BSD-3-Clause AND MIT",
       "spdx_source": "inline"
     },
@@ -3001,7 +3005,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-jsdoc",
       "resolution": "github-license",
-      "rev": "5abcbef7c89ab0a4fc932146e3adc21c97e973ea",
+      "rev": "7427564497ec7aa5253c0fe46fde98835ddb0e16",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -3033,7 +3037,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-json5",
       "resolution": "github-license",
-      "rev": "e20c1bae37102dd9095fd19878a182abcbd3a131",
+      "rev": "54961a9a8f9c50df5d585c866e247cbf4b68b0aa",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -3049,7 +3053,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-jsonnet",
       "resolution": "github-license",
-      "rev": "4ffa052ff5e0b7eced5bb9af12c14c06b465f442",
+      "rev": "6ac3c327520d9ba5c63ba205257b201c6eea28ad",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -3085,7 +3089,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-just",
       "resolution": "github-license",
-      "rev": "6e3b149e3dbe90db5474409e3d93b876030b4f60",
+      "rev": "de481af9ba15c19e19b1d533544f2dace3613f8c",
       "spdx": "Apache-2.0 AND MIT",
       "spdx_source": "inline"
     },
@@ -3117,7 +3121,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-kconfig",
       "resolution": "github-license",
-      "rev": "f32f901eb793c431168252e6a429e7a1bc40a6da",
+      "rev": "af8dd0192ce5a1d336ee3c5963748fb0816fc531",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -3181,7 +3185,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-koka",
       "resolution": "github-license",
-      "rev": "ac760b8e3021b558c0a5b7259aed2f47e37a851a",
+      "rev": "68b3c1de3c0425be41961e782e7b4cb68fb961ee",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -3213,7 +3217,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-koto",
       "resolution": "github-license",
-      "rev": "155c3db0bc61c591f70c3eb78cf5b35744fd3176",
+      "rev": "2cdeb1ddb0ab94e34c653d4192d89d71a18b949a",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -3341,7 +3345,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-less",
       "resolution": "github-license",
-      "rev": "9ace9f696637419878799d6434531d9d7f09e413",
+      "rev": "dab3ff7119f17561c520b54f1823ce7c7d46df04",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -3357,7 +3361,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-linkerscript",
       "resolution": "github-license",
-      "rev": "5f5eea34848e1b7e8d200d80e68bafd0644474f4",
+      "rev": "6b3b500bcebc7408e6f22081088c268f12690914",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -3437,7 +3441,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-lua",
       "resolution": "github-license",
-      "rev": "4cc744556664e00458c9e3ba11aebaad7ca4a346",
+      "rev": "72be922415f6928d397a632aba23f5daf30e101c",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -3469,7 +3473,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-luadoc",
       "resolution": "github-license",
-      "rev": "9eb501295edf172f7effd8e038a2e8171c727727",
+      "rev": "ac407abc8cbafc22e2864ffeb3aa76decc01952c",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -3485,7 +3489,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-luap",
       "resolution": "github-license",
-      "rev": "103ed55d9bbb79d250015f57c07716f7689e8c66",
+      "rev": "bce583de600faea14a9acda0f71daf209ef8fd91",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -3505,7 +3509,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-luau",
       "resolution": "github-license",
-      "rev": "bd06ef52857b668ff70abb80a91bb648ed5494aa",
+      "rev": "943ef940abfb95451c9b966fe6f670cf05886501",
       "spdx": "Apache-2.0 AND MIT",
       "spdx_source": "inline"
     },
@@ -3521,7 +3525,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-m68k",
       "resolution": "github-license",
-      "rev": "4a0cde921a3d2a0da24b45f1d802f556ec69ece0",
+      "rev": "26d1105f0893a88ec50ddda4b59edf7683e1f194",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -3553,7 +3557,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-mail",
       "resolution": "github-license",
-      "rev": "d278c4ad9e636c84477130e90cb008fb983a7bf8",
+      "rev": "c1c2279e14c603a3ad5b7860e84f3dd9747c0ed3",
       "spdx": "MIT",
       "spdx_source": "inline"
     },
@@ -3569,7 +3573,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-make",
       "resolution": "github-license",
-      "rev": "d10e794a8deb0f3b1f8a61ffc054a17529aa7252",
+      "rev": "8ce38896d9e8c2e5a23b9a5e9414dc68e7b38374",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -3665,7 +3669,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-mermaid",
       "resolution": "github-license",
-      "rev": "932e4e6779b630b9a943346a0aeaf8148f8cf1c0",
+      "rev": "5e94d47e49bfa76cb8e1ef1b2b798d7410075b64",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -3729,7 +3733,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-mojo",
       "resolution": "github-license",
-      "rev": "c4dc501a29e8497728047a7e1457f73bde617518",
+      "rev": "95980d7a57113a0f9770ed8034b5daaccc4e4d4b",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -3769,7 +3773,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-motoko",
       "resolution": "github-license",
-      "rev": "ee3e85ebe5175fafdc40add1b292dc5ba2517907",
+      "rev": "dc1dbe3ab7ead3d7ad2cb39851f5b7026e991a4e",
       "spdx": "Apache-2.0 AND MIT",
       "spdx_source": "inline"
     },
@@ -3793,7 +3797,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-move",
       "resolution": "github-license",
-      "rev": "f673b0ef1680c9df71e167f2042f0885c31a976d",
+      "rev": "c6c1b4acb7db20a46154112c06c9216917e3084e",
       "spdx": "Apache-2.0 AND MIT",
       "spdx_source": "inline"
     },
@@ -3813,7 +3817,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-move-aptos",
       "resolution": "github-license",
-      "rev": "ce588deaa1fe8753a73973e25518cf432dea3406",
+      "rev": "841441a9f6144fa8ff71d9269e88c49972e820a2",
       "spdx": "Apache-2.0 AND MIT",
       "spdx_source": "inline"
     },
@@ -3837,7 +3841,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-nasm",
       "resolution": "github-license",
-      "rev": "262b85e22eb09339871fe038ebc2ed9a266f1f38",
+      "rev": "4ba8e03b7b97825cc89e5f37750c73c9dcba6a09",
       "spdx": "BSD-2-Clause AND MIT",
       "spdx_source": "inline"
     },
@@ -3917,7 +3921,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-nim",
       "resolution": "github-license",
-      "rev": "f36482441a3ee0166be2956844abbeebe5cd52a1",
+      "rev": "d27b078c94b500f4635e3614bf637cc07fd509a7",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -3981,7 +3985,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-norg",
       "resolution": "github-license",
-      "rev": "879aa52e2812640025ccfa1e02ac804d14d164ae",
+      "rev": "857fc215fe98dba6f9ecc08fc9c7353de2759157",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -4013,7 +4017,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-nqc",
       "resolution": "github-license",
-      "rev": "d220da15321b800adef7cd5d0e792b629f1ed18c",
+      "rev": "4effa3a9107f3d584b4e0c15bb91d489dda633b0",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -4045,7 +4049,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-objc",
       "resolution": "github-license",
-      "rev": "d84dc4747ba8c86318d58d85f2f1c58c8e3648e1",
+      "rev": "c89a953fe5652cce4a78e8a742ce3d5112708478",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -4109,7 +4113,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-odin",
       "resolution": "github-license",
-      "rev": "8b73713df3a0345a4c87a843b9eef7511e805b49",
+      "rev": "f1c213b7707a923497c9cf3747b6f4fb4f369e7f",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -4157,7 +4161,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-openscad",
       "resolution": "github-license",
-      "rev": "51bcd3a4d191884a0093e0d125006300d1b0f82a",
+      "rev": "e3fbbf556eaf69c5a66ed9b5b81b9c004a68f6fd",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -4173,7 +4177,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-org",
       "resolution": "github-license",
-      "rev": "ba1dab94b786c93c57c298275701827510ab34c6",
+      "rev": "412bea8f10b67654ad0588c46007faa40c6127e8",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -4265,7 +4269,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-perl",
       "resolution": "github-license",
-      "rev": "57246cf19151130abec2e80544d1f9cddc2804a8",
+      "rev": "6cfd4d4a9dd6ceb7074583ffb3abcff7c357c687",
       "spdx": "MIT AND BSD-3-Clause AND Artistic-1.0-Perl",
       "spdx_source": "inline"
     },
@@ -4281,7 +4285,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-pest",
       "resolution": "github-license",
-      "rev": "ca5264cbf47ddf458ec44177d5eb783b0c275223",
+      "rev": "a6d9a5847183216007ad682067511cc5675aa548",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -4394,7 +4398,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-plantuml",
       "resolution": "github-license",
-      "rev": "b95112dc8e91fe0d3dbb743e1fb6263229b304c6",
+      "rev": "66be7d0835c276a8e3a0008d84bc92eae0ca829e",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -4410,7 +4414,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-po",
       "resolution": "github-license",
-      "rev": "64e80990d780830e1f87311e6419ea26c6741f3a",
+      "rev": "77060d385f2061d4d39ac44e7f01d12119f5c73c",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -4476,13 +4480,13 @@
         },
         {
           "path": "NOTICE",
-          "sha256": "a30243c77a8a21edd86cf19821d80164ef5d12b0bcb4fffae92b910724e10e08"
+          "sha256": "61f63e4ff99c99a566f6e375dcd8d2470f7ba0692eb04f1f63f1b37c0467254b"
         }
       ],
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-postscript",
       "resolution": "github-license",
-      "rev": "2fe0966a260eaca03183aa313bd6da8f6bbd092d",
+      "rev": "a8812cf221ac0035aec53f28ff7a9d975b49dd81",
       "spdx": "BSD-2-Clause AND MIT",
       "spdx_source": "inline"
     },
@@ -4562,7 +4566,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-promela",
       "resolution": "github-license",
-      "rev": "e1d517bb6166e0fa861a1cc327fcd35b29b6ad8d",
+      "rev": "efb99d4f57f1fd7a8c3411d4f67b0fc00ecafb39",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -4594,7 +4598,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-properties",
       "resolution": "github-license",
-      "rev": "1ad12151ccc3edee44f710ee948f82672e4b48cf",
+      "rev": "343e793bec7c139ccec25ffbecf661e63fbb4704",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -4626,7 +4630,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-proverif",
       "resolution": "github-license",
-      "rev": "949ae0fa0e891caba592f1a5e4a5377c04ef570c",
+      "rev": "de3f8845ef2a1afc7c9b4717a6df90c9c21d6f64",
       "spdx": "0BSD AND MIT",
       "spdx_source": "inline"
     },
@@ -4642,7 +4646,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-prql",
       "resolution": "github-license",
-      "rev": "dc762ac8dbdbb98fce129bb50e6923d08726964b",
+      "rev": "abb003a5d7b28c00a4843e34037a1f772eab5fbb",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -4706,7 +4710,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-puppet",
       "resolution": "github-license",
-      "rev": "f51a2aa6b558c558c24aaac3d151acd57a2a0677",
+      "rev": "25e1a4b60c0b2941d647cfce8c294fdbd25088ee",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -4722,7 +4726,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-purescript",
       "resolution": "github-license",
-      "rev": "674740cfbc9dbcece4b3b8a552ba28d0f30f3208",
+      "rev": "2f4371127b7c00afcd45407129d3232de9b889bd",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -4754,7 +4758,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-python",
       "resolution": "github-license",
-      "rev": "ec5a70270a6fa4b50d5eac324e4ba1d05aa7bd76",
+      "rev": "09a09388be98d0e149bdfd068652d9deafc19635",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -4930,7 +4934,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-re2c",
       "resolution": "github-license",
-      "rev": "f759a074f636bb616aca60e3966052495abd68ba",
+      "rev": "758edbcd7b5c3fdf843f8e089566f2679dda5a46",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -4962,7 +4966,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-reason",
       "resolution": "github-license",
-      "rev": "696aabe53c7297faae6265f702489749eec716e1",
+      "rev": "ce01e58964c25ab5e1aeb181462238279de2c7c5",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -5010,7 +5014,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-requirements",
       "resolution": "github-license",
-      "rev": "10ed55fd6ee2cb402ccda8420e185f615723c4b4",
+      "rev": "2e76a810e9f8b1dbc0bf259a8c6b286f989457db",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -5110,7 +5114,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-ron",
       "resolution": "github-license",
-      "rev": "85f919a1e742854ecf8ec160b5cff3804270e2f3",
+      "rev": "c3ba5dbe14e0ee64cda0f2cf968e024984d4c99c",
       "spdx": "MIT OR Apache-2.0",
       "spdx_source": "inline"
     },
@@ -5166,7 +5170,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-rst",
       "resolution": "github-license",
-      "rev": "31735e800d14cb06a8057e0e5827db557ff9036f",
+      "rev": "48e833d839da311b2cc0a8213ded666c80dc0f50",
       "spdx": "MIT AND BSD-2-Clause",
       "spdx_source": "inline"
     },
@@ -5198,7 +5202,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-ruby",
       "resolution": "github-license",
-      "rev": "0e4f4b576bb493e08f3fd1051cff35aa9794deaf",
+      "rev": "5753bfaf6bae6f11d17a9344a912fa74e5c438f6",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -5214,7 +5218,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-rust",
       "resolution": "github-license",
-      "rev": "8664a35738b5c0ade2a8e1fc57258124cc6f77ca",
+      "rev": "881e864e501ace3249607b4dd81b85312f3bb9bc",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -5294,7 +5298,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-scss",
       "resolution": "github-license",
-      "rev": "abda658cdda06acd8fd5d733979b93293329d834",
+      "rev": "cf25d7ab21795f696cc49e3c95f401f2694453fd",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -5470,7 +5474,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-sml",
       "resolution": "github-license",
-      "rev": "87190526d9f7834f7f36669e7219e4d7858e5467",
+      "rev": "4783d87808d63de5af43f57a040ce14e83380465",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -5486,7 +5490,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-snakemake",
       "resolution": "github-license",
-      "rev": "93f99c681754a4d0547c765e11bfc4d6b565d46e",
+      "rev": "5c7b8a76c73c6163ea13fc77c33b39736db9c2c1",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -5598,7 +5602,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-sparql",
       "resolution": "github-license",
-      "rev": "395d582b4272344c8c6116249cadb74be5c78c21",
+      "rev": "7ee1f26a994d4ff1656f2882a2f9b843b70bcb45",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -5630,7 +5634,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-sql",
       "resolution": "github-license",
-      "rev": "2f3e9815bf8dfe03405a845d4e6a32721e5a0f84",
+      "rev": "b556d7a6919b273f09cb2856ab9fd5c3324e45a2",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -5646,7 +5650,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-sql-bigquery",
       "resolution": "github-license",
-      "rev": "9d2b8f82de61379b8d4e09b5554b6acdeade62a0",
+      "rev": "90beb1efd068f8dd69fd60187aaff997c0caf130",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -5662,7 +5666,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-squirrel",
       "resolution": "github-license",
-      "rev": "d1125490b58b400912e68231bcbcd7f6858e7dd7",
+      "rev": "2c0ddebc48fdf14a2e1e7df19b625c26fc263a00",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -5710,7 +5714,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-starlark",
       "resolution": "github-license",
-      "rev": "9a8a90a1f6cdd83a24d4d2152135ae139de77545",
+      "rev": "c24398383845c3059db865515463d862108f0fbf",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -5822,7 +5826,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-svelte",
       "resolution": "github-license",
-      "rev": "ccd394565f3ee82c0fbd0dca377bc670d28368ba",
+      "rev": "fecd796ab8bfde7e329c1d287516d24c060d951b",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -5902,7 +5906,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-systemrdl",
       "resolution": "github-license",
-      "rev": "d97bef47fa5e771bd35944f1492f899e5c7bec1a",
+      "rev": "bbe001e43892c041040a0ce5fd0e4ceaf0eee479",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -5918,7 +5922,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-systemtap",
       "resolution": "github-license",
-      "rev": "cdc4d2f6017e80a4d1bffc5d0879b51e2d9df368",
+      "rev": "a41016c10930449d9704b084529a8c68193c86c5",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -6066,7 +6070,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-hcl",
       "resolution": "github-license",
-      "rev": "43edb8bbf24ac72aa0152c7b3f2c2dd6c1758305",
+      "rev": "7819c031801edb127186c6c748b1a99c3b989ff3",
       "spdx": "Apache-2.0 AND MIT",
       "spdx_source": "inline"
     },
@@ -6130,7 +6134,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-tlaplus",
       "resolution": "github-license",
-      "rev": "4354f47a0998a481811a621cddd3427cfce451bf",
+      "rev": "da70d246d94c662d2b37c861bb8fb87c26218ad3",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -6146,7 +6150,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-tmux",
       "resolution": "github-license",
-      "rev": "c97df98a5ef7ac9b2da273e9491859a02dddf6c8",
+      "rev": "44abd7406cb015137a3c9954f6776deaccf42e50",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -6214,7 +6218,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-tsql",
       "resolution": "github-license",
-      "rev": "8e2775e1e11aad8b0cc1b124a767b93b3ff8f2b8",
+      "rev": "ac46f8a58dd04eaa09315fa01c99fed03e6b310e",
       "spdx": "BSD-2-Clause AND MIT",
       "spdx_source": "inline"
     },
@@ -6246,7 +6250,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-typescript",
       "resolution": "github-license",
-      "rev": "74264cd60356b519de0b6f783e6d2e4b5a48e485",
+      "rev": "e32cd90a4ff1d9d734be0102679480123452e1a5",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -6294,7 +6298,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-typescript",
       "resolution": "github-license",
-      "rev": "74264cd60356b519de0b6f783e6d2e4b5a48e485",
+      "rev": "e32cd90a4ff1d9d734be0102679480123452e1a5",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -6342,7 +6346,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-typst",
       "resolution": "github-license",
-      "rev": "034123f84feeed738db84e72d16dbfc1b93834c1",
+      "rev": "f299f55b90443acdb0361704cb6a89cd7fcfaa01",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -6422,7 +6426,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-v",
       "resolution": "github-license",
-      "rev": "93e6daf5f3023df27ab229156e7a44d55cd77fcd",
+      "rev": "c025a57e294ec70c274494b9edcdd16b0cc2dac3",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -6470,7 +6474,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-vb-dotnet",
       "resolution": "github-license",
-      "rev": "9d309625d6e0f0decf176673a8f64141a276d4c0",
+      "rev": "9462ba1e9d6540cac0f3513a976acb76abc1345d",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -6502,7 +6506,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-verilog",
       "resolution": "github-license",
-      "rev": "193c9593695a6d8594b846eb9cad92628fc78e46",
+      "rev": "b3b7f207a840715619f24bbb25cdf10adbffcf30",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -6534,7 +6538,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-vhs",
       "resolution": "github-license",
-      "rev": "594e39ae4409545565f75188ccd1b5c95e0c4dc1",
+      "rev": "3a6f91c14f3fe71d7928d842497deaa38415c057",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -6598,7 +6602,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-vue",
       "resolution": "github-license",
-      "rev": "79580ac8d45884c43b7714f1c38a89c927a0ca78",
+      "rev": "9265fedcc4895491e0e0b321b5813dbdb9aa03f6",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -6710,7 +6714,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-wgsl",
       "resolution": "github-license",
-      "rev": "da6e2faca9998c54a25b279c4f348123c321c8d1",
+      "rev": "b0d79a07d479fd39e8e3eaffc5a217af0e0594be",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -6774,7 +6778,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-wolfram",
       "resolution": "github-license",
-      "rev": "a98acd4b02ac07b24932a506bff87ce331451709",
+      "rev": "02e03f65c39d641786abc24f9c8ddc86ec9e6be2",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -6806,7 +6810,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-xit",
       "resolution": "github-license",
-      "rev": "1015dccb30d9deac80a23203683636e02397da3d",
+      "rev": "6652845aa24f3ae7d5fb60f3d34984b8c1ca9d94",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -6822,7 +6826,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-xml",
       "resolution": "github-license",
-      "rev": "a11cb4370fb9e57d993eb1af8a5f828c6881fa92",
+      "rev": "d5871c451d5860a70425d1b564cece4ff238b54a",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -6838,7 +6842,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-xquery",
       "resolution": "github-license",
-      "rev": "6f7914e425724de054935045395879189ac808a2",
+      "rev": "46383f2416b1c5b5aaa6bca4f66aef0d71900d08",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -6886,7 +6890,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-yaml",
       "resolution": "github-license",
-      "rev": "cea5f14f5ecc76a0d412ff97f44f927a72ef9854",
+      "rev": "ae0c226c150f68d7c12e7e02cbbe9b5ebaf3a5a7",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -6954,7 +6958,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-yul",
       "resolution": "github-license",
-      "rev": "cd8a90f7e714bb3b9dc3fc5abd5f7ac6542dad3c",
+      "rev": "e8490c5e0fd2df64dad97510c1ba3d733c5426b2",
       "spdx": "ISC AND MIT",
       "spdx_source": "inline"
     },
@@ -6974,7 +6978,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-zig",
       "resolution": "github-license",
-      "rev": "a07335b95bcfc78fc69928e4f19725e6e78b0fca",
+      "rev": "6d629faeed6ae7bd7158332ce51c3ce375ba1c9f",
       "spdx": "Apache-2.0 AND MIT",
       "spdx_source": "inline"
     },
@@ -7049,6 +7053,7 @@
     "07c75695999da8a8cec3e4294f5d3315c03fb3ed0a99262f282cbe199bc561fa": "MIT License\n\nCopyright (c) 2024 Elliot Fontaine <elliot.fontaine@gmail.com>\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
     "099c44248f8cf353123211318680e93465587c005a4b3730ce8cb5334de043d6": "The MIT License (MIT)\n\nCopyright (c) 2023 Amaan Qureshi <amaanq12@gmail.com>\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
     "0a2516bf4c83816650d1bb9cc8b5af95f7b8c33525334aba5beb95dc88a66993": "MIT License\n\nCopyright (c) 2025 Stanislaw Gruszka\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+    "0a30c849117dd2b4c51db5716dd8f11bd29a535a1c12e8c51bc727a9793d53ed": "MIT License\n\nCopyright (c) 2023 William Vandervalk\nCopyright (c) 2026 Grammar Grove contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
     "0a60f6abf768f9a79b9790acc150533081d70440515893caa321a169fd16c5ff": "MIT License\n\nCopyright (c) 2015-2017 Ivan Kochurkin (kvanttt@gmail.com), Positive Technologies\nCopyright (c) 2016 Scott Ure (scott@redstormsoftware.com)\nCopyright (c) 2016 Rui Zhang (ruizhang.ccs@gmail.com)\nCopyright (c) 2016 Marcus Henriksson (kuseman80@gmail.com)\nCopyright (c) 2017 Mark Adams (madams51703@gmail.com)\nCopyright (c) 2026 Grammar Grove contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
     "0b588c5bf253e1d422472ca6f88ce3eff176ff4b5743fdef5f1a7710008d154f": "{\n  \"grammars\": [\n    {\n      \"name\": \"facility\",\n      \"camelcase\": \"Facility\",\n      \"scope\": \"source.fsd\",\n      \"path\": \".\",\n      \"file-types\": [\n        \"fsd\"\n      ]\n    }\n  ],\n  \"metadata\": {\n    \"version\": \"0.1.0\",\n    \"license\": \"MIT\",\n    \"description\": \"tree-sitter grammer for Facility Service Definitions\",\n    \"authors\": [\n      {\n        \"name\": \"Bryan Kenote\"\n      }\n    ],\n    \"links\": {\n      \"repository\": \"https://github.com/tree-sitter/tree-sitter-facility\"\n    }\n  },\n  \"bindings\": {\n    \"c\": true,\n    \"go\": true,\n    \"node\": true,\n    \"python\": true,\n    \"rust\": true,\n    \"swift\": true\n  }\n}\n",
     "0b82b8337068cebccc767f44f6fa0ea92e7d50750bf65cf85a47cc7590bfe832": "The MIT License (MIT)\n\nCopyright (c) 2024 Amaan Qureshi <amaanq12@gmail.com>\nCopyright (c) 2014 Max Brunsfeld\nCopyright (c) 2026 Grammar Grove contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
@@ -7085,7 +7090,6 @@
     "1f95ed26e1f4074074c9c7083e61c0a9e4c3b9f435745044995f3beb4ed28575": "The MIT License (MIT)\n\nCopyright (c) 2018 Max Brunsfeld and GitHub\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
     "1fca8454c0d77a73f9922a52d39e1f7c339f5da5d03f2766eff66b859fa19477": "MIT License\n\nCopyright (c) 2023 Airbus CERT\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
     "20856151aec7db0d8db4792a3af5f6b6772c9beba8600a6f417c40bdd9591786": "MIT License\n\nCopyright (c) 2017 Maxim Sokolov\nCopyright (c) 2026 Saeid Ghafari\nCopyright (c) 2026 Grammar Grove contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
-    "20d0f4e097fb3a05189ba963decee8652e8f75d644da4ae601ebe5a9defcb4b6": "tree-sitter-baml\n\nThis product includes the tree-sitter grammar of BAML by BoundaryML (https://github.com/BoundaryML/baml, directory\ntypescript2/pkg-grammar-treesitter), licensed under the Apache License, Version 2.0; see LICENSE-Apache-2.0.\n\nModifications were made to upstream's files at commit 5609d6ad8c4208bdf5c300c53503d362d7767a78:\n\n- grammar.js: `@` of a function's companion is a plain token, so that names no longer include the preceding space\n  (upstream pull request 5785).\n- grammar.js: an unterminated block comment is scanned once; an unneeded conflict was removed.\n- grammar.js: the block comment tokens were rewritten from the language's definition of a block comment, replacing a\n  regular expression copied from elsewhere.\n- grammar.js, queries/highlights.scm: newer syntax and the parser's line-break rules, answered by src/scanner.c, which\n  is not part of upstream's work.\n- test/corpus/: new and updated cases.\n- tree-sitter.json: metadata updated. The files under src/ are generated.\n\nqueries/tags.scm and test/tags/ are not part of upstream's work and are licensed under the MIT License; see LICENSE,\nwhich also covers the modifications listed above.\n",
     "20fa0123f5f496532462816fd2e2258ae1f2869bc518bba396beed026a945584": "MIT License\n\nCopyright (c) 2021 Camden Cheek\nCopyright (c) 2026 Grammar Grove contributors\nCopyright (c) 2025-2026 Kreuzberg, Inc. (queries/tags.scm)\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
     "210c2a91a3e813f6802418159c3da1e311e937ad53d8d5119339e82714c8f3dc": " The MIT License (MIT)\n\nCopyright © 2025 Victor Quiroz\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and\nassociated documentation files (the “Software”), to deal in the Software without restriction,\nincluding without limitation the rights to use, copy, modify, merge, publish, distribute,\nsublicense, and/or sell copies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all copies or substantial\nportions of the Software.\n\nTHE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT\nNOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES\nOR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN\nCONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n",
     "21a2121221d2a35df2d8d333d00a61ed240446b6107092741ff996941acdc919": "Permission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.",
@@ -7172,6 +7176,7 @@
     "6006234e50fd45f51e22fd6f5aa1ed6dc84f3b37a8b37fafa58fc64973d8dd1e": "The MIT License (MIT)\n\nCopyright (c) 2016 Max Brunsfeld\nCopyright 2025-2026 Kreuzberg, Inc.\nCopyright (c) 2026 Grammar Grove contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
     "602cb03f171cf10db2a3df072e98e16c6e1341ba5398253f5117c3f1b8ce5885": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined by Sections 1 through 9 of this document.\n\n      \"Licensor\" shall mean the copyright owner or entity authorized by\n      the copyright owner that is granting the License.\n\n      \"Legal Entity\" shall mean the union of the acting entity and all\n      other entities that control, are controlled by, or are under common\n      control with that entity. For the purposes of this definition,\n      \"control\" means (i) the power, direct or indirect, to cause the\n      direction or management of such entity, whether by contract or\n      otherwise, or (ii) ownership of fifty percent (50%) or more of the\n      outstanding shares, or (iii) beneficial ownership of such entity.\n\n      \"You\" (or \"Your\") shall mean an individual or Legal Entity\n      exercising permissions granted by this License.\n\n      \"Source\" form shall mean the preferred form for making modifications,\n      including but not limited to software source code, documentation\n      source, and configuration files.\n\n      \"Object\" form shall mean any form resulting from mechanical\n      transformation or translation of a Source form, including but\n      not limited to compiled object code, generated documentation,\n      and conversions to other media types.\n\n      \"Work\" shall mean the work of authorship, whether in Source or\n      Object form, made available under the License, as indicated by a\n      copyright notice that is included in or attached to the work\n      (an example is provided in the Appendix below).\n\n      \"Derivative Works\" shall mean any work, whether in Source or Object\n      form, that is based on (or derived from) the Work and for which the\n      editorial revisions, annotations, elaborations, or other modifications\n      represent, as a whole, an original work of authorship. For the purposes\n      of this License, Derivative Works shall not include works that remain\n      separable from, or merely link (or bind by name) to the interfaces of,\n      the Work and Derivative Works thereof.\n\n      \"Contribution\" shall mean any work of authorship, including\n      the original version of the Work and any modifications or additions\n      to that Work or Derivative Works thereof, that is intentionally\n      submitted to Licensor for inclusion in the Work by the copyright owner\n      or by an individual or Legal Entity authorized to submit on behalf of\n      the copyright owner. For the purposes of this definition, \"submitted\"\n      means any form of electronic, verbal, or written communication sent\n      to the Licensor or its representatives, including but not limited to\n      communication on electronic mailing lists, source code control systems,\n      and issue tracking systems that are managed by, or on behalf of, the\n      Licensor for the purpose of discussing and improving the Work, but\n      excluding communication that is conspicuously marked or otherwise\n      designated in writing by the copyright owner as \"Not a Contribution.\"\n\n      \"Contributor\" shall mean Licensor and any individual or Legal Entity\n      on behalf of whom a Contribution has been received by Licensor and\n      subsequently incorporated within the Work.\n\n   2. Grant of Copyright License. Subject to the terms and conditions of\n      this License, each Contributor hereby grants to You a perpetual,\n      worldwide, non-exclusive, no-charge, royalty-free, irrevocable\n      copyright license to reproduce, prepare Derivative Works of,\n      publicly display, publicly perform, sublicense, and distribute the\n      Work and such Derivative Works in Source or Object form.\n\n   3. Grant of Patent License. Subject to the terms and conditions of\n      this License, each Contributor hereby grants to You a perpetual,\n      worldwide, non-exclusive, no-charge, royalty-free, irrevocable\n      (except as stated in this section) patent license to make, have made,\n      use, offer to sell, sell, import, and otherwise transfer the Work,\n      where such license applies only to those patent claims licensable\n      by such Contributor that are necessarily infringed by their\n      Contribution(s) alone or by combination of their Contribution(s)\n      with the Work to which such Contribution(s) was submitted. If You\n      institute patent litigation against any entity (including a\n      cross-claim or counterclaim in a lawsuit) alleging that the Work\n      or a Contribution incorporated within the Work constitutes direct\n      or contributory patent infringement, then any patent licenses\n      granted to You under this License for that Work shall terminate\n      as of the date such litigation is filed.\n\n   4. Redistribution. You may reproduce and distribute copies of the\n      Work or Derivative Works thereof in any medium, with or without\n      modifications, and in Source or Object form, provided that You\n      meet the following conditions:\n\n      (a) You must give any other recipients of the Work or\n          Derivative Works a copy of this License; and\n\n      (b) You must cause any modified files to carry prominent notices\n          stating that You changed the files; and\n\n      (c) You must retain, in the Source form of any Derivative Works\n          that You distribute, all copyright, patent, trademark, and\n          attribution notices from the Source form of the Work,\n          excluding those notices that do not pertain to any part of\n          the Derivative Works; and\n\n      (d) If the Work includes a \"NOTICE\" text file as part of its\n          distribution, then any Derivative Works that You distribute must\n          include a readable copy of the attribution notices contained\n          within such NOTICE file, excluding those notices that do not\n          pertain to any part of the Derivative Works, in at least one\n          of the following places: within a NOTICE text file distributed\n          as part of the Derivative Works; within the Source form or\n          documentation, if provided along with the Derivative Works; or,\n          within a display generated by the Derivative Works, if and\n          wherever such third-party notices normally appear. The contents\n          of the NOTICE file are for informational purposes only and\n          do not modify the License. You may add Your own attribution\n          notices within Derivative Works that You distribute, alongside\n          or as an addendum to the NOTICE text from the Work, provided\n          that such additional attribution notices cannot be construed\n          as modifying the License.\n\n      You may add Your own copyright statement to Your modifications and\n      may provide additional or different license terms and conditions\n      for use, reproduction, or distribution of Your modifications, or\n      for any such Derivative Works as a whole, provided Your use,\n      reproduction, and distribution of the Work otherwise complies with\n      the conditions stated in this License.\n\n   5. Submission of Contributions. Unless You explicitly state otherwise,\n      any Contribution intentionally submitted for inclusion in the Work\n      by You to the Licensor shall be under the terms and conditions of\n      this License, without any additional terms or conditions.\n      Notwithstanding the above, nothing herein shall supersede or modify\n      the terms of any separate license agreement you may have executed\n      with Licensor regarding such Contributions.\n\n   6. Trademarks. This License does not grant permission to use the trade\n      names, trademarks, service marks, or product names of the Licensor,\n      except as required for reasonable and customary use in describing the\n      origin of the Work and reproducing the content of the NOTICE file.\n\n   7. Disclaimer of Warranty. Unless required by applicable law or\n      agreed to in writing, Licensor provides the Work (and each\n      Contributor provides its Contributions) on an \"AS IS\" BASIS,\n      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or\n      implied, including, without limitation, any warranties or conditions\n      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A\n      PARTICULAR PURPOSE. You are solely responsible for determining the\n      appropriateness of using or redistributing the Work and assume any\n      risks associated with Your exercise of permissions under this License.\n\n   8. Limitation of Liability. In no event and under no legal theory,\n      whether in tort (including negligence), contract, or otherwise,\n      unless required by applicable law (such as deliberate and grossly\n      negligent acts) or agreed to in writing, shall any Contributor be\n      liable to You for damages, including any direct, indirect, special,\n      incidental, or consequential damages of any character arising as a\n      result of this License or out of the use or inability to use the\n      Work (including but not limited to damages for loss of goodwill,\n      work stoppage, computer failure or malfunction, or any and all\n      other commercial damages or losses), even if such Contributor\n      has been advised of the possibility of such damages.\n\n   9. Accepting Warranty or Additional Liability. While redistributing\n      the Work or Derivative Works thereof, You may choose to offer,\n      and charge a fee for, acceptance of support, warranty, indemnity,\n      or other liability obligations and/or rights consistent with this\n      License. However, in accepting such obligations, You may act only\n      on Your own behalf and on Your sole responsibility, not on behalf\n      of any other Contributor, and only if You agree to indemnify,\n      defend, and hold each Contributor harmless for any liability\n      incurred by, or claims asserted against, such Contributor by reason\n      of your accepting any such warranty or additional liability.\n\n   END OF TERMS AND CONDITIONS\n\n   APPENDIX: How to apply the Apache License to your work.\n\n      To apply the Apache License to your work, attach the following\n      boilerplate notice, with the fields enclosed by brackets \"[]\"\n      replaced with your own identifying information. (Don't include\n      the brackets!)  The text should be enclosed in the appropriate\n      comment syntax for the file format. We also recommend that a\n      file or class name and description of purpose be included on the\n      same \"printed page\" as the copyright notice for easier\n      identification within third-party archives.\n\n   Copyright 2022 Jacob Pfeifer\n\n   Licensed under the Apache License, Version 2.0 (the \"License\");\n   you may not use this file except in compliance with the License.\n   You may obtain a copy of the License at\n\n       http://www.apache.org/licenses/LICENSE-2.0\n\n   Unless required by applicable law or agreed to in writing, software\n   distributed under the License is distributed on an \"AS IS\" BASIS,\n   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n   See the License for the specific language governing permissions and\n   limitations under the License.\n",
     "616f6dd042987a369f7962ee7a1f4fd9ab136c89f0677c6b2f4f1a5a34a30a2b": "MIT License\n\nCopyright (c) 2023 AlexanderBrevig\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+    "61f63e4ff99c99a566f6e375dcd8d2470f7ba0692eb04f1f63f1b37c0467254b": "tree-sitter-postscript\n\nThis product includes tree-sitter-postscript by Stefan Möding (https://github.com/smoeding/tree-sitter-postscript),\nlicensed under the BSD 2-Clause License; see LICENSE-BSD-2-Clause.\n\nModifications were made to upstream's files at commit d352ed652a2b39cfa1567c1b77a44e275399bacf:\n\n- grammar.js: `literal` has a `name` child, the literal without its leading slash (changed by\n  tree-sitter-language-pack, Kreuzberg, Inc.). The corpus expects the new node.\n- grammar.js, src/scanner.c: formatting; unpaired `[`, `]`, `<<` and `>>` are operators; names, numbers, structure\n  comments and line endings follow the language more closely; `eexec` text and XMP packets are `data`, PJL wrappers\n  are `job_control`, and a run of unpaired marks is read once.\n- tree-sitter.json: metadata updated. The files under src/ other than scanner.c are regenerated.\n\nqueries/tags.scm is not part of upstream's work and is licensed under the MIT License; see LICENSE, which also covers\nthe modifications listed above.\n",
     "623ed734dd3a0ace52aa470557ad4944c2038bef5f2532b76de2c25a373070a1": "\nThe MIT License (MIT)\n\nCopyright (c) 2024 Vitaly Slobodin <vitaliy.slobodin@gmail.com>\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
     "62bca3ac5aaf95fdebc7f3d22f061dfa2fabd069c21b89cf18f704ef428f92b9": "MIT License\n\nCopyright (c) 2023 Decodertalkers\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
     "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a": "                              Apache License\n                        Version 2.0, January 2004\n                     http://www.apache.org/licenses/\n\nTERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n1. Definitions.\n\n   \"License\" shall mean the terms and conditions for use, reproduction,\n   and distribution as defined by Sections 1 through 9 of this document.\n\n   \"Licensor\" shall mean the copyright owner or entity authorized by\n   the copyright owner that is granting the License.\n\n   \"Legal Entity\" shall mean the union of the acting entity and all\n   other entities that control, are controlled by, or are under common\n   control with that entity. For the purposes of this definition,\n   \"control\" means (i) the power, direct or indirect, to cause the\n   direction or management of such entity, whether by contract or\n   otherwise, or (ii) ownership of fifty percent (50%) or more of the\n   outstanding shares, or (iii) beneficial ownership of such entity.\n\n   \"You\" (or \"Your\") shall mean an individual or Legal Entity\n   exercising permissions granted by this License.\n\n   \"Source\" form shall mean the preferred form for making modifications,\n   including but not limited to software source code, documentation\n   source, and configuration files.\n\n   \"Object\" form shall mean any form resulting from mechanical\n   transformation or translation of a Source form, including but\n   not limited to compiled object code, generated documentation,\n   and conversions to other media types.\n\n   \"Work\" shall mean the work of authorship, whether in Source or\n   Object form, made available under the License, as indicated by a\n   copyright notice that is included in or attached to the work\n   (an example is provided in the Appendix below).\n\n   \"Derivative Works\" shall mean any work, whether in Source or Object\n   form, that is based on (or derived from) the Work and for which the\n   editorial revisions, annotations, elaborations, or other modifications\n   represent, as a whole, an original work of authorship. For the purposes\n   of this License, Derivative Works shall not include works that remain\n   separable from, or merely link (or bind by name) to the interfaces of,\n   the Work and Derivative Works thereof.\n\n   \"Contribution\" shall mean any work of authorship, including\n   the original version of the Work and any modifications or additions\n   to that Work or Derivative Works thereof, that is intentionally\n   submitted to Licensor for inclusion in the Work by the copyright owner\n   or by an individual or Legal Entity authorized to submit on behalf of\n   the copyright owner. For the purposes of this definition, \"submitted\"\n   means any form of electronic, verbal, or written communication sent\n   to the Licensor or its representatives, including but not limited to\n   communication on electronic mailing lists, source code control systems,\n   and issue tracking systems that are managed by, or on behalf of, the\n   Licensor for the purpose of discussing and improving the Work, but\n   excluding communication that is conspicuously marked or otherwise\n   designated in writing by the copyright owner as \"Not a Contribution.\"\n\n   \"Contributor\" shall mean Licensor and any individual or Legal Entity\n   on behalf of whom a Contribution has been received by Licensor and\n   subsequently incorporated within the Work.\n\n2. Grant of Copyright License. Subject to the terms and conditions of\n   this License, each Contributor hereby grants to You a perpetual,\n   worldwide, non-exclusive, no-charge, royalty-free, irrevocable\n   copyright license to reproduce, prepare Derivative Works of,\n   publicly display, publicly perform, sublicense, and distribute the\n   Work and such Derivative Works in Source or Object form.\n\n3. Grant of Patent License. Subject to the terms and conditions of\n   this License, each Contributor hereby grants to You a perpetual,\n   worldwide, non-exclusive, no-charge, royalty-free, irrevocable\n   (except as stated in this section) patent license to make, have made,\n   use, offer to sell, sell, import, and otherwise transfer the Work,\n   where such license applies only to those patent claims licensable\n   by such Contributor that are necessarily infringed by their\n   Contribution(s) alone or by combination of their Contribution(s)\n   with the Work to which such Contribution(s) was submitted. If You\n   institute patent litigation against any entity (including a\n   cross-claim or counterclaim in a lawsuit) alleging that the Work\n   or a Contribution incorporated within the Work constitutes direct\n   or contributory patent infringement, then any patent licenses\n   granted to You under this License for that Work shall terminate\n   as of the date such litigation is filed.\n\n4. Redistribution. You may reproduce and distribute copies of the\n   Work or Derivative Works thereof in any medium, with or without\n   modifications, and in Source or Object form, provided that You\n   meet the following conditions:\n\n   (a) You must give any other recipients of the Work or\n       Derivative Works a copy of this License; and\n\n   (b) You must cause any modified files to carry prominent notices\n       stating that You changed the files; and\n\n   (c) You must retain, in the Source form of any Derivative Works\n       that You distribute, all copyright, patent, trademark, and\n       attribution notices from the Source form of the Work,\n       excluding those notices that do not pertain to any part of\n       the Derivative Works; and\n\n   (d) If the Work includes a \"NOTICE\" text file as part of its\n       distribution, then any Derivative Works that You distribute must\n       include a readable copy of the attribution notices contained\n       within such NOTICE file, excluding those notices that do not\n       pertain to any part of the Derivative Works, in at least one\n       of the following places: within a NOTICE text file distributed\n       as part of the Derivative Works; within the Source form or\n       documentation, if provided along with the Derivative Works; or,\n       within a display generated by the Derivative Works, if and\n       wherever such third-party notices normally appear. The contents\n       of the NOTICE file are for informational purposes only and\n       do not modify the License. You may add Your own attribution\n       notices within Derivative Works that You distribute, alongside\n       or as an addendum to the NOTICE text from the Work, provided\n       that such additional attribution notices cannot be construed\n       as modifying the License.\n\n   You may add Your own copyright statement to Your modifications and\n   may provide additional or different license terms and conditions\n   for use, reproduction, or distribution of Your modifications, or\n   for any such Derivative Works as a whole, provided Your use,\n   reproduction, and distribution of the Work otherwise complies with\n   the conditions stated in this License.\n\n5. Submission of Contributions. Unless You explicitly state otherwise,\n   any Contribution intentionally submitted for inclusion in the Work\n   by You to the Licensor shall be under the terms and conditions of\n   this License, without any additional terms or conditions.\n   Notwithstanding the above, nothing herein shall supersede or modify\n   the terms of any separate license agreement you may have executed\n   with Licensor regarding such Contributions.\n\n6. Trademarks. This License does not grant permission to use the trade\n   names, trademarks, service marks, or product names of the Licensor,\n   except as required for reasonable and customary use in describing the\n   origin of the Work and reproducing the content of the NOTICE file.\n\n7. Disclaimer of Warranty. Unless required by applicable law or\n   agreed to in writing, Licensor provides the Work (and each\n   Contributor provides its Contributions) on an \"AS IS\" BASIS,\n   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or\n   implied, including, without limitation, any warranties or conditions\n   of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A\n   PARTICULAR PURPOSE. You are solely responsible for determining the\n   appropriateness of using or redistributing the Work and assume any\n   risks associated with Your exercise of permissions under this License.\n\n8. Limitation of Liability. In no event and under no legal theory,\n   whether in tort (including negligence), contract, or otherwise,\n   unless required by applicable law (such as deliberate and grossly\n   negligent acts) or agreed to in writing, shall any Contributor be\n   liable to You for damages, including any direct, indirect, special,\n   incidental, or consequential damages of any character arising as a\n   result of this License or out of the use or inability to use the\n   Work (including but not limited to damages for loss of goodwill,\n   work stoppage, computer failure or malfunction, or any and all\n   other commercial damages or losses), even if such Contributor\n   has been advised of the possibility of such damages.\n\n9. Accepting Warranty or Additional Liability. While redistributing\n   the Work or Derivative Works thereof, You may choose to offer,\n   and charge a fee for, acceptance of support, warranty, indemnity,\n   or other liability obligations and/or rights consistent with this\n   License. However, in accepting such obligations, You may act only\n   on Your own behalf and on Your sole responsibility, not on behalf\n   of any other Contributor, and only if You agree to indemnify,\n   defend, and hold each Contributor harmless for any liability\n   incurred by, or claims asserted against, such Contributor by reason\n   of your accepting any such warranty or additional liability.\n\nEND OF TERMS AND CONDITIONS\n",
@@ -7188,6 +7193,7 @@
     "69cde5f7d6a2e04dd67e1bd2523eff47c9281063872aac6c9665a061df9a24b9": "MIT License\n\nCopyright (c) 2026 Riley Bruins\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
     "6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e": "This is free and unencumbered software released into the public domain.\n\nAnyone is free to copy, modify, publish, use, compile, sell, or\ndistribute this software, either in source code form or as a compiled\nbinary, for any purpose, commercial or non-commercial, and by any\nmeans.\n\nIn jurisdictions that recognize copyright laws, the author or authors\nof this software dedicate any and all copyright interest in the\nsoftware to the public domain. We make this dedication for the benefit\nof the public at large and to the detriment of our heirs and\nsuccessors. We intend this dedication to be an overt act of\nrelinquishment in perpetuity of all present and future rights to this\nsoftware under copyright law.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.\nIN NO EVENT SHALL THE AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES OR\nOTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,\nARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR\nOTHER DEALINGS IN THE SOFTWARE.\n\nFor more information, please refer to <https://unlicense.org>\n",
     "6b277f6ba866046abb28339537ca6c55a4942ed55a73ad3db8ddc568b2b27b54": "The MIT License (MIT)\n\nCopyright © 2022 Brian Langston Barrett\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the “Software”), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in\nall copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN\nTHE SOFTWARE.",
+    "6c08018412c854a62b5371383fc26c3d19ce7c4d5770a1e1982853e549495007": "MIT License\n\nCopyright (c) 2018 Kolja Lampe\nCopyright (c) 2026 Grammar Grove contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
     "6cf438c437514c224cd2ebb3a86df98690077499e054a778827b463d5928c2f7": "MIT License\n\nCopyright (c) 2024 Christian Buttner\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
     "6e6faec2583301028484af37d10c2ae877f902a5d4db348e836a565369b59cc9": "[package]\nname = \"tree-sitter-elsa\"\ndescription = \"Elsa grammar for the tree-sitter parsing library\"\nversion = \"1.1.0\"\nauthor = [\n\t\"Miles Glapa-Grossklag <miles@glapa-grossklag.com>\",\n\t\"Amaan Qureshi <amaanq12@gmail.com>\",\n]\nkeywords = [\"incremental\", \"parsing\", \"elsa\"]\ncategories = [\"parsing\", \"text-editors\"]\nrepository = \"https://github.com/tree-sitter/tree-sitter-elsa\"\nedition = \"2021\"\nlicense = \"MIT\"\n\nbuild = \"bindings/rust/build.rs\"\ninclude = [\"bindings/rust/*\", \"grammar.js\", \"queries/*\", \"src/*\"]\n\n[lib]\npath = \"bindings/rust/lib.rs\"\n\n[dependencies]\ntree-sitter = \"~0.20\"\n\n[build-dependencies]\ncc = \"1.0\"\n",
     "6f25934c1ce70bcd1934fc7a2a81a1002835ae49f8dfe36acec740145ac40665": "Copyright (c) 2025 Pascal Bachor\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
@@ -7257,7 +7263,6 @@
     "9d65ce763fc8041bf860b52fe8e2e91bad4034deb1d93fe8a303f31b3217ecc0": "MIT License \n\nCopyright (c) 2023 Tim Zakian\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n\n---------------------------------------------------------------------------\n\nMIT License\n\nCopyright (c) 2020 nonsense0202\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
     "9e8f96f7faf85d30a3c744f7c3b745d36d168db81aa7c380cd2d67973741a892": "MIT License\n\nCopyright (c) 2016 Max Brunsfeld\nCopyright (c) 2023 Oliver Thomas\nCopyright (c) 2026 Grammar Grove contributors\nCopyright (c) 2025-2026 Kreuzberg, Inc. (queries/snakemake/tags.scm)\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of\nthis software and associated documentation files (the \"Software\"), to deal in\nthe Software without restriction, including without limitation the rights to\nuse, copy, modify, merge, publish, distribute, sublicense, and/or sell copies\nof the Software, and to permit persons to whom the Software is furnished to do\nso, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
     "9fb5a5b400b55671f25108542c3515923c84659e81367f592991c24f46dfa649": "MIT License\n\nCopyright (c) 2023 Amaan Qureshi <amaanq12@gmail.com>\nCopyright (c) 2026 Grammar Grove contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
-    "a11f343a58a83685c597cfb365a52b132ca30b56caa098e8f3f716ed57c73c3c": "MIT License\n\nCopyright (c) 2023 William Vandervalk\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
     "a12601d91a691cebace8efe6483abaff935de8c551ddc715c6b18d229bcc566a": "The MIT License (MIT)\n\nCopyright (c) 2023 Amaan Qureshi <amaanq12@gmail.com>\nCopyright (c) 2026 Grammar Grove contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
     "a177d67a98004ba99015e6ee5566933b8b1618fb760a5bd00465695348284011": "MIT License\n\nCopyright (c) 2026-Present St. Jude Children's Research Hospital\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
     "a1eee79c5aa489fec7d24990420439ec573142692c2e8d586a0ee7568d640de3": "The MIT License (MIT)\n\nCopyright (c) 2023 Amaan Qureshi <amaanq12@gmail.com>\nCopyright (c) 2014 Max Brunsfeld (precedence table and line comment rule in grammar.js, from tree-sitter-c)\nCopyright 2025-2026 Kreuzberg, Inc. (queries/tags.scm)\nCopyright (c) 2026 Grammar Grove contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
@@ -7265,7 +7270,6 @@
     "a1fa478ae00a62f54bfd795e642442ac8170f36dca1b54bd2deb61b1d6f94eaa": "BSD 3-Clause License\n\nCopyright (c) 2020, Eric Shimizu Karbstein\nAll rights reserved.\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are met:\n\n1. Redistributions of source code must retain the above copyright notice, this\n   list of conditions and the following disclaimer.\n\n2. Redistributions in binary form must reproduce the above copyright notice,\n   this list of conditions and the following disclaimer in the documentation\n   and/or other materials provided with the distribution.\n\n3. Neither the name of the copyright holder nor the names of its\n   contributors may be used to endorse or promote products derived from\n   this software without specific prior written permission.\n\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\"\nAND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\nIMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE\nDISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE\nFOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL\nDAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR\nSERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER\nCAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,\nOR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE\nOF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.\n",
     "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499": "Creative Commons Legal Code\n\nCC0 1.0 Universal\n\n    CREATIVE COMMONS CORPORATION IS NOT A LAW FIRM AND DOES NOT PROVIDE\n    LEGAL SERVICES. DISTRIBUTION OF THIS DOCUMENT DOES NOT CREATE AN\n    ATTORNEY-CLIENT RELATIONSHIP. CREATIVE COMMONS PROVIDES THIS\n    INFORMATION ON AN \"AS-IS\" BASIS. CREATIVE COMMONS MAKES NO WARRANTIES\n    REGARDING THE USE OF THIS DOCUMENT OR THE INFORMATION OR WORKS\n    PROVIDED HEREUNDER, AND DISCLAIMS LIABILITY FOR DAMAGES RESULTING FROM\n    THE USE OF THIS DOCUMENT OR THE INFORMATION OR WORKS PROVIDED\n    HEREUNDER.\n\nStatement of Purpose\n\nThe laws of most jurisdictions throughout the world automatically confer\nexclusive Copyright and Related Rights (defined below) upon the creator\nand subsequent owner(s) (each and all, an \"owner\") of an original work of\nauthorship and/or a database (each, a \"Work\").\n\nCertain owners wish to permanently relinquish those rights to a Work for\nthe purpose of contributing to a commons of creative, cultural and\nscientific works (\"Commons\") that the public can reliably and without fear\nof later claims of infringement build upon, modify, incorporate in other\nworks, reuse and redistribute as freely as possible in any form whatsoever\nand for any purposes, including without limitation commercial purposes.\nThese owners may contribute to the Commons to promote the ideal of a free\nculture and the further production of creative, cultural and scientific\nworks, or to gain reputation or greater distribution for their Work in\npart through the use and efforts of others.\n\nFor these and/or other purposes and motivations, and without any\nexpectation of additional consideration or compensation, the person\nassociating CC0 with a Work (the \"Affirmer\"), to the extent that he or she\nis an owner of Copyright and Related Rights in the Work, voluntarily\nelects to apply CC0 to the Work and publicly distribute the Work under its\nterms, with knowledge of his or her Copyright and Related Rights in the\nWork and the meaning and intended legal effect of CC0 on those rights.\n\n1. Copyright and Related Rights. A Work made available under CC0 may be\nprotected by copyright and related or neighboring rights (\"Copyright and\nRelated Rights\"). Copyright and Related Rights include, but are not\nlimited to, the following:\n\n  i. the right to reproduce, adapt, distribute, perform, display,\n     communicate, and translate a Work;\n ii. moral rights retained by the original author(s) and/or performer(s);\niii. publicity and privacy rights pertaining to a person's image or\n     likeness depicted in a Work;\n iv. rights protecting against unfair competition in regards to a Work,\n     subject to the limitations in paragraph 4(a), below;\n  v. rights protecting the extraction, dissemination, use and reuse of data\n     in a Work;\n vi. database rights (such as those arising under Directive 96/9/EC of the\n     European Parliament and of the Council of 11 March 1996 on the legal\n     protection of databases, and under any national implementation\n     thereof, including any amended or successor version of such\n     directive); and\nvii. other similar, equivalent or corresponding rights throughout the\n     world based on applicable law or treaty, and any national\n     implementations thereof.\n\n2. Waiver. To the greatest extent permitted by, but not in contravention\nof, applicable law, Affirmer hereby overtly, fully, permanently,\nirrevocably and unconditionally waives, abandons, and surrenders all of\nAffirmer's Copyright and Related Rights and associated claims and causes\nof action, whether now known or unknown (including existing as well as\nfuture claims and causes of action), in the Work (i) in all territories\nworldwide, (ii) for the maximum duration provided by applicable law or\ntreaty (including future time extensions), (iii) in any current or future\nmedium and for any number of copies, and (iv) for any purpose whatsoever,\nincluding without limitation commercial, advertising or promotional\npurposes (the \"Waiver\"). Affirmer makes the Waiver for the benefit of each\nmember of the public at large and to the detriment of Affirmer's heirs and\nsuccessors, fully intending that such Waiver shall not be subject to\nrevocation, rescission, cancellation, termination, or any other legal or\nequitable action to disrupt the quiet enjoyment of the Work by the public\nas contemplated by Affirmer's express Statement of Purpose.\n\n3. Public License Fallback. Should any part of the Waiver for any reason\nbe judged legally invalid or ineffective under applicable law, then the\nWaiver shall be preserved to the maximum extent permitted taking into\naccount Affirmer's express Statement of Purpose. In addition, to the\nextent the Waiver is so judged Affirmer hereby grants to each affected\nperson a royalty-free, non transferable, non sublicensable, non exclusive,\nirrevocable and unconditional license to exercise Affirmer's Copyright and\nRelated Rights in the Work (i) in all territories worldwide, (ii) for the\nmaximum duration provided by applicable law or treaty (including future\ntime extensions), (iii) in any current or future medium and for any number\nof copies, and (iv) for any purpose whatsoever, including without\nlimitation commercial, advertising or promotional purposes (the\n\"License\"). The License shall be deemed effective as of the date CC0 was\napplied by Affirmer to the Work. Should any part of the License for any\nreason be judged legally invalid or ineffective under applicable law, such\npartial invalidity or ineffectiveness shall not invalidate the remainder\nof the License, and in such case Affirmer hereby affirms that he or she\nwill not (i) exercise any of his or her remaining Copyright and Related\nRights in the Work or (ii) assert any associated claims and causes of\naction with respect to the Work, in either case contrary to Affirmer's\nexpress Statement of Purpose.\n\n4. Limitations and Disclaimers.\n\n a. No trademark or patent rights held by Affirmer are waived, abandoned,\n    surrendered, licensed or otherwise affected by this document.\n b. Affirmer offers the Work as-is and makes no representations or\n    warranties of any kind concerning the Work, express, implied,\n    statutory or otherwise, including without limitation warranties of\n    title, merchantability, fitness for a particular purpose, non\n    infringement, or the absence of latent or other defects, accuracy, or\n    the present or absence of errors, whether or not discoverable, all to\n    the greatest extent permissible under applicable law.\n c. Affirmer disclaims responsibility for clearing rights of other persons\n    that may apply to the Work or any use thereof, including without\n    limitation any person's Copyright and Related Rights in the Work.\n    Further, Affirmer disclaims responsibility for obtaining any necessary\n    consents, permissions or other rights required for any use of the\n    Work.\n d. Affirmer understands and acknowledges that Creative Commons is not a\n    party to this document and has no duty or obligation with respect to\n    this CC0 or use of the Work.\n",
     "a292ff39c53d0d2af3a0804ec291737508f1c888efb148f8f2bd3030e7cfdc48": "MIT License\n\nCopyright (c) 2022 Benjamin Graham\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
-    "a30243c77a8a21edd86cf19821d80164ef5d12b0bcb4fffae92b910724e10e08": "tree-sitter-postscript\n\nThis product includes tree-sitter-postscript by Stefan Möding (https://github.com/smoeding/tree-sitter-postscript),\nlicensed under the BSD 2-Clause License; see LICENSE-BSD-2-Clause.\n\nModifications were made to upstream's files at commit d352ed652a2b39cfa1567c1b77a44e275399bacf:\n\n- grammar.js: `literal` has a `name` child, the literal without its leading slash (changed by\n  tree-sitter-language-pack, Kreuzberg, Inc.). The corpus expects the new node.\n- grammar.js, src/scanner.c: formatting; unpaired `[`, `]`, `<<` and `>>` are operators; names, numbers, structure\n  comments and line endings follow the language more closely.\n- tree-sitter.json: metadata updated. The files under src/ other than scanner.c are regenerated.\n\nqueries/tags.scm is not part of upstream's work and is licensed under the MIT License; see LICENSE, which also covers\nthe modifications listed above.\n",
     "a36f89fb6cebf85bfb6702c9a8bf39a17ea0fa7b98d1b2d8f4b281e9bdcd4994": "# MIT License\n\nCopyright (c) 2022 Connor Lay\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
     "a3d00c00c65452ff7a6c5b1968a729a4f1e4257f99aa6be5688b3f6a37f33f90": "MIT License\n\nCopyright (c) 2023 Amaan Qureshi <amaanq12@gmail.com>\nCopyright 2025-2026 Kreuzberg, Inc.\nCopyright (c) 2026 Grammar Grove contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
     "a4823cf3058740efd4b39de28ec67083c41ef759e4f68ad6bcbe0813f9b268f8": "MIT License\nCopyright (c) 2023 Decodetalkers\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
@@ -7330,6 +7334,7 @@
     "c9550220794fefca094276e55503cf8c9dd737053db2e413b487cc0f7d6d7672": "MIT License\n\nCopyright (c) 2021 vhyrro\nCopyright 2025-2026 Kreuzberg, Inc. (queries/tags.scm)\nCopyright (c) 2026 Grammar Grove contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
     "c957f8f48029ea461f1f9b08e85e5eef194a739690330f91296695ab97518799": "The MIT License (MIT)\n\nCopyright (c) 2023 Troy Brown\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
     "c9917b675c1c98576e3b9a5c5958e2cb0f515f0c26ac7446359f5064484cb7a0": "SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception\n",
+    "c9bd15013c733fce9e3af7ee6d99cddb8297d2ddb1efacb9fd25883793ed04c4": "The MIT License (MIT)\n\nCopyright (c) 2016 Max Brunsfeld\nCopyright (c) 2023 Amaan Qureshi <amaanq12@gmail.com>\nCopyright (c) 2026 Grammar Grove contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
     "ca82c26a799f8f78f2322e640c24fa13b8bcee0f7e467e57e16879fce9ff48d2": "MIT License\n\nCopyright (c) 2016 Max Brunsfeld\nCopyright (c) 2021 Maksim Novikov\nCopyright (c) 2022 takegue\nCopyright (c) 2026 Grammar Grove contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
     "cb35e29b2573e50c2ce9de0d00cebb2583e1403ca5527a3d6069ca6f3006555e": "{\n  \"grammars\": [\n    {\n      \"name\": \"eds\",\n      \"camelcase\": \"Eds\",\n      \"scope\": \"source.eds\",\n      \"path\": \".\",\n      \"file-types\": null,\n      \"injection-regex\": \"^eds$\"\n    }\n  ],\n  \"metadata\": {\n    \"version\": \"0.0.1\",\n    \"license\": \"MIT\",\n    \"description\": \"eds grammar for tree-sitter\",\n    \"links\": {\n      \"repository\": \"https://github.com/tree-sitter/tree-sitter-eds\"\n    }\n  },\n  \"bindings\": {\n    \"c\": true,\n    \"go\": true,\n    \"node\": true,\n    \"python\": true,\n    \"rust\": true,\n    \"swift\": true\n  }\n}",
     "cb46fedee6f9957c8614898c88d8c79a6562beaa686e95347578ad09b244a491": "MIT License\n\nCopyright (c) 2023 Borys Lykah and Mercury\nCopyright (c) 2014 Max Brunsfeld (rules adapted from tree-sitter-haskell)\nCopyright 2025-2026 Kreuzberg, Inc. (queries/tags.scm)\nCopyright (c) 2026 Grammar Grove contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
@@ -7384,7 +7389,6 @@
     "ea55b4ab0ebe27feba8768890819df5e831f7bbbfb00a475a1364dfe0b58c923": "MIT License\n\nCopyright (c) 2023 Alexis Lapierre\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
     "ec9f9f3aca84863e4df8c1ebc6218c5fddc9bb59ac39b6a02f7799faa7d143bd": "MIT License\n\nCopyright (c) 2024 Hilmar Wiegand\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
     "ecdf41a597edc1ec5b82b85a56e050ae9a4f036d0b8135128893ff939c37d47b": "BSD 2-Clause License\n\nCopyright (c) 2024, Crary Systems\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are met:\n\n1. Redistributions of source code must retain the above copyright notice, this\n   list of conditions and the following disclaimer.\n\n2. Redistributions in binary form must reproduce the above copyright notice,\n   this list of conditions and the following disclaimer in the documentation\n   and/or other materials provided with the distribution.\n\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\"\nAND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\nIMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE\nDISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE\nFOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL\nDAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR\nSERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER\nCAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,\nOR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE\nOF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.\n",
-    "ecf206b1a27e8e4ea07f1e1529cb111b4be5ce8420bd27b8269981d9c0c389f8": "The MIT License\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"),\nto deal in the Software without restriction, including without limitation\nthe rights to use, copy, modify, merge, publish, distribute, sublicense,\nand/or sell copies of the Software, and to permit persons to whom\nthe Software is furnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included\nin all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL\nTHE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS\nIN THE SOFTWARE.\n",
     "edd13e669f8edbc8c59273a7d99ff4c9f46ae7bd4ad9d7416f8d1aec5d25effa": "MIT License\n\nCopyright (c) 2020 Antonio de Jesus Ochoa Solano\nCopyright (c) 2013-present, Facebook, Inc.\nCopyright (c) 2014 Max Brunsfeld\nCopyright (c) 2017 Josh Vera, GitHub\nCopyright (c) 2025-2026 Kreuzberg, Inc.\nCopyright (c) 2026 Grammar Grove contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
     "ee006f02a3d856df282e409be2a86e24a65bb573a98b9c28343771141351bb6b": "The MIT License (MIT)\n\nCopyright (c) 2016 Rob Rix\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n\n",
     "ee6c801f2f6f36d410a229e992791be72a3c57fe914e1cf6bdfeca57bf2fdf0e": "MIT License\n\nCopyright (c) 2024 Eli Dowling\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
@@ -7402,6 +7406,7 @@
     "f3293fa5662a966a7c5a51a4360e578cbd9847c2e7b866e433b3a894ca342557": "The MIT License (MIT)\n\nCopyright (c) 2023 Jimmy Zelinskie\nCopyright (c) 2014 Max Brunsfeld\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
     "f411fdd59d5961ae5fd73e5f83483af3f09e791940263c7a46d1abcdf8816c6f": "The MIT License (MIT)\n\nCopyright (c) 2021 rydesun\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of\nthis software and associated documentation files (the \"Software\"), to deal in\nthe Software without restriction, including without limitation the rights to\nuse, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of\nthe Software, and to permit persons to whom the Software is furnished to do so,\nsubject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS\nFOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR\nCOPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER\nIN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN\nCONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n",
     "f44d7107a33801260dc82624c91a71ebf5918b4038a0fb0e3ef60e2dd9ba1999": "The MIT License (MIT)\n\nCopyright (c) 2014 Max Brunsfield\nCopyright (c) 2021 Stephan Seitz\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+    "f47d35212452f9526c8f6d48152d63317746ae0884b0a49631d65f6d9e865be3": "tree-sitter-baml\n\nThis product includes the tree-sitter grammar of BAML by BoundaryML (https://github.com/BoundaryML/baml, directory\ntypescript2/pkg-grammar-treesitter), licensed under the Apache License, Version 2.0; see LICENSE-Apache-2.0.\n\nModifications were made to upstream's files at commit 5609d6ad8c4208bdf5c300c53503d362d7767a78:\n\n- grammar.js: `@` of a function's companion is a plain token, so that names no longer include the preceding space\n  (upstream pull request 5785).\n- grammar.js: an unterminated block comment is scanned once; an unneeded conflict was removed.\n- grammar.js: the block comment tokens were rewritten from the language's definition of a block comment, replacing a\n  regular expression copied from elsewhere.\n- grammar.js, queries/highlights.scm: newer syntax and the parser's line-break rules, answered by src/scanner.c, which\n  is not part of upstream's work.\n- test/corpus/: new and updated cases.\n- tree-sitter.json: metadata updated. The files under src/ are generated.\n\nqueries/tags.scm and test/tags/ are not part of upstream's work and are licensed under the MIT License; see LICENSE,\nwhich also covers the modifications listed above.\n- grammar.js: an inferred `_` parameter of a function type, and an or-pattern that binds a name after a bare one.\n",
     "f5772e104c67df4573c5e441155939f35c189749109c71b3a345e1e521882690": "The MIT License (MIT)\n\nCopyright (c) 2023 Amaan Qureshi <amaanq12@gmail.com>\nCopyright (c) 2016 Max Brunsfeld\nCopyright (c) 2026 Grammar Grove contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
     "f68594e7c25ae94657384cf891210755bdc80f32b78592bd15bc327d9181a163": "MIT License\n\nCopyright (c) 2024 tree-sitter-slim contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
     "f6d95cbf349fd8ae8c13c957afe14775fb04875558af8b2c108b610fb307c807": "MIT License\n\nCopyright (c) 2022 traxys\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
@@ -7409,6 +7414,7 @@
     "f7d440114acea14bf9f510bb2e4b93f2aac6a51baf271acc112009b9b2ebe55e": "MIT License\n\nCopyright (c) 2021 Wilfred Hughes\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
     "f8030448dcba6e50b46f8723eba2194a8aae030f984860071e16821b11148084": "MIT License\n\nCopyright (c) 2025 Tayfun Bocek\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
     "f9352b63e87252b282b252bf27530027c8ca69829e0023f8b8b682a736f271fd": "MIT License\n\nCopyright (c) 2023 Nikolaj Sidorenco\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+    "f94a6bcf85afc4ff309b21d4689d05fd354b3c4fa9b27abba7e485c65ebe38c2": "MIT License\n\nCopyright (c) 2024 Garrett D'Amore\nCopyright (c) 2026 Grammar Grove contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"),\nto deal in the Software without restriction, including without limitation\nthe rights to use, copy, modify, merge, publish, distribute, sublicense,\nand/or sell copies of the Software, and to permit persons to whom\nthe Software is furnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included\nin all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL\nTHE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS\nIN THE SOFTWARE.\n",
     "f977a20805dd6e275f14bc090a5f8e638401dad4df366841c1060f12c75b74ae": "MIT License\n\nCopyright (c) 2020 Max Brunsfeld and Pieter Goetschalckx\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
     "fa4c5b9dbf74c06a0034d675bad0248ba55cd678e91eb870c101eae2b004a726": "tree-sitter-perl\n\nThis product includes tree-sitter-perl by Avishai \"Veesh\" Goldman and contributors\n(https://github.com/tree-sitter-perl/tree-sitter-perl), licensed under the MIT License; see LICENSE.\n\nIt includes code from two other projects, each under its own license:\n\n- src/tsp_intuit_more.h is a port of S_intuit_more() (toke.c) and S_regcurly() (regcomp.c) from Perl\n  (https://github.com/Perl/perl5), distributed under the Artistic License; see LICENSE-Artistic-1.0-Perl.\n- src/bsearch.h is the BSD bsearch(), Copyright (c) 1990 Regents of the University of California; see\n  LICENSE-BSD-3-Clause.\n\nModifications were made to upstream's files at commit 5298c166808f680500070244d50df47c7d6144da:\n\n- src/scanner.c: whitespace is tested with the scanner's own table instead of the C library's iswspace(), which a\n  wasm32 build cannot link; deserializing an empty state also resets the previously sent token.\n- test/: example code in the map and grep cases was rewritten.\n- tree-sitter.json: metadata updated. The files under src/ are regenerated.\n\nFiles under other terms. The MIT License above does not cover them.\n\ngrammar.js\n    The main rules and precedence list follow Perl's perly.y, as its comments\n    say. To the extent they derive from it, they are distributed under the\n    Artistic License option of Perl's terms. See LICENSE-Artistic-1.0-Perl.\n\nsrc/tsp_intuit_more.h\n    A port of S_intuit_more() (toke.c) and S_regcurly() (regcomp.c) from Perl,\n    Copyright (C) 1991 and later by Larry Wall and others. Perl is distributed\n    under the GNU General Public License or the Artistic License; this file is\n    distributed under the Artistic License option only. See\n    LICENSE-Artistic-1.0-Perl. It is compiled into the parser through\n    src/scanner.c.\n\nsrc/bsearch.h\n    Copyright (c) 1990 Regents of the University of California, BSD 3-Clause.\n    See LICENSE-BSD-3-Clause.\n",
     "fae98d2598d2c1e56fab0a9658aed7f9f0339caa5b5f8a70436609e8f778053f": "MIT License\n\nCopyright (c) 2022 Anton\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",

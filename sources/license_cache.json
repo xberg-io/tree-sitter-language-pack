@@ -545,5 +545,9 @@
   "xlittlerag/tree-sitter-clarity": "MIT",
   "yuanchenxi95/tree-sitter-flatbuffers": "MIT",
   "yuja/tree-sitter-qmljs": "MIT",
-  "zealot128/tree-sitter-pug": "MIT"
+  "zealot128/tree-sitter-pug": "MIT",
+  "grammar-grove/tree-sitter-cython": "MIT",
+  "grammar-grove/tree-sitter-d": "MIT",
+  "grammar-grove/tree-sitter-gren": "MIT",
+  "grammar-grove/tree-sitter-htmldjango": "MIT"
 }
