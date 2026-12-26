@@ -5,9 +5,9 @@
     "gn",
     "gni"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-gn@04fb19064ad06982891219220afe7422beb348d1",
+  "grammar": "github.com/grammar-grove/tree-sitter-gn@429af117e179aa99aac7073c6e702800cc3b1211",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-gn@04fb19064ad06982891219220afe7422beb348d1"
+    "github.com/grammar-grove/tree-sitter-gn@429af117e179aa99aac7073c6e702800cc3b1211"
   ],
   "queries_hash": "blake3:2131031578ff55fa40eda354dd471b69d6824e4fb221ae5272c1e5400e6d8063",
   "query_kinds": [

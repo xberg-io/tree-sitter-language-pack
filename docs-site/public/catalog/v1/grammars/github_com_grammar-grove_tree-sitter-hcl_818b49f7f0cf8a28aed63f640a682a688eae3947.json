@@ -1,7 +1,7 @@
 {
   "kind": "git",
   "repo": "https://github.com/grammar-grove/tree-sitter-hcl",
-  "rev": "7819c031801edb127186c6c748b1a99c3b989ff3",
+  "rev": "818b49f7f0cf8a28aed63f640a682a688eae3947",
   "source_hash": "blake3:a9bee50cf7f2aa112f768cee5e321b4aebcc3210aedc7512d66cfb7e9a08fa5c",
   "license": "Apache-2.0 AND MIT",
   "abi": 15,

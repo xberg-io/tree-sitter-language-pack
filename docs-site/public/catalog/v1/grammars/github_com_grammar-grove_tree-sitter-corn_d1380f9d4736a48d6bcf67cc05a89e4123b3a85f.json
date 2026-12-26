@@ -1,7 +1,7 @@
 {
   "kind": "git",
   "repo": "https://github.com/grammar-grove/tree-sitter-corn",
-  "rev": "6641b86bb7d32cc95362db309d44050fa46597c1",
+  "rev": "d1380f9d4736a48d6bcf67cc05a89e4123b3a85f",
   "source_hash": "blake3:da01b53d048dfa526fd6cd1dc408066f59687ef351ac15c5cd4668201d1117a7",
   "license": "MIT",
   "abi": 15,

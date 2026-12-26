@@ -1,7 +1,7 @@
 {
   "kind": "git",
   "repo": "https://github.com/grammar-grove/tree-sitter-gn",
-  "rev": "04fb19064ad06982891219220afe7422beb348d1",
+  "rev": "429af117e179aa99aac7073c6e702800cc3b1211",
   "source_hash": "blake3:9455f0995b02400110e948fbf166232330b0965b6cb2e59947b5ac8769d59001",
   "license": "MIT",
   "abi": 15,

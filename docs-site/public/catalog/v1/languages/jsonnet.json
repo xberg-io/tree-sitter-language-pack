@@ -5,9 +5,9 @@
     "jsonnet",
     "libsonnet"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-jsonnet@6ac3c327520d9ba5c63ba205257b201c6eea28ad",
+  "grammar": "github.com/grammar-grove/tree-sitter-jsonnet@496c6c3483652dc2888eaee5c7c35158a303ebbb",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-jsonnet@6ac3c327520d9ba5c63ba205257b201c6eea28ad"
+    "github.com/grammar-grove/tree-sitter-jsonnet@496c6c3483652dc2888eaee5c7c35158a303ebbb"
   ],
   "queries_hash": "blake3:02dba4eaff2bed7d72b6c6c7ea24283c66640c6659d75494671a801cbe8c07ff",
   "query_kinds": [

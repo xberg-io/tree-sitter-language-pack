@@ -4,9 +4,9 @@
   "extensions": [
     "corn"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-corn@6641b86bb7d32cc95362db309d44050fa46597c1",
+  "grammar": "github.com/grammar-grove/tree-sitter-corn@d1380f9d4736a48d6bcf67cc05a89e4123b3a85f",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-corn@6641b86bb7d32cc95362db309d44050fa46597c1"
+    "github.com/grammar-grove/tree-sitter-corn@d1380f9d4736a48d6bcf67cc05a89e4123b3a85f"
   ],
   "queries_hash": "blake3:6291e5b6780a48ba223302ef8d047e0704be70e1649a8afa9647df953301a713",
   "query_kinds": [

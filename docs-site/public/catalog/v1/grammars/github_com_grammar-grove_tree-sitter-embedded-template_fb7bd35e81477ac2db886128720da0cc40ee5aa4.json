@@ -1,7 +1,7 @@
 {
   "kind": "git",
   "repo": "https://github.com/grammar-grove/tree-sitter-embedded-template",
-  "rev": "ef4c1e6076e2c163702f39d275f72a5068874425",
+  "rev": "fb7bd35e81477ac2db886128720da0cc40ee5aa4",
   "source_hash": "blake3:558635370b4acb250c649d8d6808d5cabc40deb0d6535d6c1ea56568c99534ce",
   "license": "MIT",
   "abi": 15,
