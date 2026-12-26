@@ -549,5 +549,17 @@
   "grammar-grove/tree-sitter-cython": "MIT",
   "grammar-grove/tree-sitter-d": "MIT",
   "grammar-grove/tree-sitter-gren": "MIT",
-  "grammar-grove/tree-sitter-htmldjango": "MIT"
+  "grammar-grove/tree-sitter-htmldjango": "MIT",
+  "grammar-grove/tree-sitter-cpon": "MIT",
+  "grammar-grove/tree-sitter-csv": "MIT",
+  "grammar-grove/tree-sitter-cst": "MIT",
+  "grammar-grove/tree-sitter-firrtl": "Apache-2.0 AND MIT",
+  "grammar-grove/tree-sitter-json": "MIT",
+  "grammar-grove/tree-sitter-pem": "MIT",
+  "grammar-grove/tree-sitter-poe-filter": "MIT",
+  "grammar-grove/tree-sitter-pony": "MIT",
+  "grammar-grove/tree-sitter-ql-dbscheme": "MIT",
+  "grammar-grove/tree-sitter-ungrammar": "MIT",
+  "grammar-grove/tree-sitter-udev": "MIT",
+  "grammar-grove/tree-sitter-wgsl-bevy": "MIT"
 }
