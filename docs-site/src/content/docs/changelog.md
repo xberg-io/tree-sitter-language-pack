@@ -12,12 +12,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-## [2.3.0] - 2026-12-24
+## [2.3.0] - 2026-12-25
 
 2.3.0 is a minor release although it breaks compatibility, which the pack's rule would make a major one. The
 breaking items are the changed binding results, the removed `systemverilog`, `ld` and `x86asm` parsers, the new
 detection of `.asm` and `.ld`, the tree-sitter 0.25 runtime for `Language` passthrough, the changed C symbols of
-`po` and `gomod`, and the parse tree changes listed below.
+`css`, `java`, `javascript`, `python` and `rust`, `move` becoming the Sui dialect, and the parse tree changes
+listed below.
 
 ### Breaking changes in the bindings
 
@@ -36,7 +37,7 @@ The bindings are generated with Alef 1.0, which changes what some of them return
 
 ### Breaking changes to languages and detection
 
-The pack has 423 languages, down from 426.
+The pack has 424 languages, down from 426.
 
 - `systemverilog` is now an alias of `verilog`, which is built from Grammar Grove's SystemVerilog grammar and
   owns the `.sv` and `.svh` extensions as well as `.verilog`. The `systemverilog` parser and its
@@ -48,24 +49,34 @@ The pack has 423 languages, down from 426.
 
 ### Added
 
+- `move_aptos`, the Aptos dialect of Move, from `grammar-grove/tree-sitter-move-aptos`. It claims no file
+  extension: select it by name.
 - Node: `processConfigDefault`, `processConfigAll`, `processConfigMinimal` and the `processConfigWith*`
   functions.
 - Python: the native classes and enums have `to_json()`.
 
 ### Changed
 
-- Source 79 grammars from the maintained [Grammar Grove](https://github.com/grammar-grove) forks: `abl`, `abnf`,
-  `actionscript`, `agda`, `aiken`, `alloy`, `asciidoc`, `baml`, `bash`, `beancount`, `bicep`, `blade`, `c`, `crystal`,
-  `djot`, `dockerfile`, `ebnf`, `eex`, `flatbuffers`, `fluent`, `gitcommit`, `gitignore`, `gn`, `gotmpl`, `graphql`, `hack`,
-  `haskell_persistent`, `hjson`, `hoon`, `jinja2`, `jsonnet`, `kconfig`, `koka`, `koto`, `less`, `linkerscript`,
-  `luap`, `luau`, `make`, `mermaid`, `mojo`, `motoko`, `nasm`, `nim`, `norg`, `nqc`, `openscad`, `org`, `perl`,
-  `plantuml`, `postscript`, `promela`, `proverif`, `prql`, `puppet`, `re2c`, `reason`, `ron`, `scss`, `sml`,
-  `snakemake`, `sql`, `squirrel`, `systemrdl`, `systemtap`, `tlaplus`, `tmux`, `toml`, `tsql`, `typst`, `v`, `vala`,
-  `verilog`, `wgsl`, `wolfram`, `xit`, `xquery`, `yaml` and `yul`. Their grammar ids in the lock and catalog
-  change. The pack no longer carries grammar sources or source patches, and the `TSLP_SKIP_GRAMMAR_PATCHES` and
-  `TSLP_MSVC_PATCH` build variables are gone.
-- Source `svelte` from [tree-sitter-grammars](https://github.com/tree-sitter-grammars/tree-sitter-svelte) and
-  `vhdl` from [jpt13653903](https://github.com/jpt13653903/tree-sitter-vhdl).
+- Source 137 grammars from the maintained [Grammar Grove](https://github.com/grammar-grove) forks, all at ABI 15:
+  `abl`, `abnf`, `actionscript`, `agda`, `aiken`, `alloy`, `angular`, `asciidoc`, `asm`, `astro`, `baml`, `bash`,
+  `beancount`, `bicep`, `blade`, `c`, `clojure`, `commonlisp`, `cooklang`, `corn`, `crystal`, `css`, `cython`, `d`, `dart`, `djot`,
+  `dockerfile`, `dtd`, `ebnf`, `eex`, `embeddedtemplate`, `flatbuffers`, `fluent`, `gitcommit`, `gitignore`, `glsl`,
+  `gn`, `gomod`, `gosum`, `gotmpl`, `graphql`, `gren`, `hack`, `hare`, `haskell_persistent`, `hcl`, `hjson`, `hlsl`, `hoon`,
+  `html`, `htmldjango`, `http`, `java`, `javascript`, `jinja2`, `jq`, `jsdoc`, `json5`, `jsonnet`, `just`, `kconfig`, `koka`,
+  `koto`, `less`, `linkerscript`, `lua`, `luadoc`, `luap`, `luau`, `m68k`, `mail`, `make`, `mermaid`, `mojo`,
+  `motoko`, `move`, `move_aptos`, `nasm`, `nim`, `norg`, `nqc`, `objc`, `odin`, `openscad`, `org`, `perl`, `pest`,
+  `plantuml`, `po`, `postscript`, `promela`, `properties`, `proverif`, `prql`, `puppet`, `purescript`, `python`,
+  `re2c`, `reason`, `requirements`, `ron`, `rst`, `ruby`, `rust`, `scss`, `sml`, `snakemake`, `sparql`, `sql`,
+  `sql_bigquery`, `squirrel`, `starlark`, `svelte`, `systemrdl`, `systemtap`, `terraform`, `tlaplus`, `tmux`, `toml`,
+  `tsql`, `tsx`, `typescript`, `typst`, `v`, `vala`, `vb`, `verilog`, `vhs`, `vue`, `wgsl`, `wolfram`, `xit`, `xml`,
+  `xquery`, `yaml`, `yul` and `zig`. Their grammar ids in the lock and catalog change. No grammar comes from Grammar
+  Orchard any more. The pack no longer carries grammar sources or source patches, and the `TSLP_SKIP_GRAMMAR_PATCHES`
+  and `TSLP_MSVC_PATCH` build variables are gone.
+- **Breaking:** `css`, `java`, `javascript`, `python` and `rust` export `tree_sitter_<name>` instead of
+  `tree_sitter_<name>_orchard`, so libraries built for 2.2.0 are not interchangeable.
+- **Breaking:** `move` is the Sui dialect, taken from [MystenLabs/sui](https://github.com/MystenLabs/sui), and its
+  trees differ completely. `.move` files are parsed as Sui Move; use `move_aptos` for Aptos sources.
+- Source `vhdl` from [jpt13653903](https://github.com/jpt13653903/tree-sitter-vhdl).
 - **Breaking:** grammars ship at the tree-sitter ABI their sources commit, which is ABI 15 for most. A host that
   uses the `Language` passthrough needs a tree-sitter 0.25 or later runtime: Python requires `tree-sitter>=0.25`,
   Go `go-tree-sitter` v0.25.0, and C and Java a `libtree-sitter` 0.25 or later. Some grammars stay at ABI 14 or 13.
@@ -121,16 +132,25 @@ The pack has 423 languages, down from 426.
   - `nix` comes from [numtide/tree-sitter-nix](https://github.com/numtide/tree-sitter-nix): `line_comment`,
     `block_comment` and `doc_comment` nodes are new, and `comment` is now a supertype:
     no node has that kind, while `(comment)` in a query still matches. It now bundles folds and indents queries.
-  - `po` and `gomod` come from [Grammar Orchard](https://github.com/grammar-orchard). Their C symbols are
-    `tree_sitter_po_orchard` and `tree_sitter_gomod_orchard`. `gomod` splits the `exclude`, `ignore`,
-    `replace`, `require`, `retract` and `tool` directives into `_single` and `_multi` nodes, and parses `godebug`.
-  - `lua` comes from [tree-sitter-grammars](https://github.com/tree-sitter-grammars/tree-sitter-lua): Lua 5.5
-    syntax and `operator` fields.
+  - `po` and `gomod` have new node types; `gomod` splits the `exclude`, `ignore`, `replace`, `require`, `retract` and
+    `tool` directives into `_single` and `_multi` nodes, and parses `godebug`.
+  - `lua`: Lua 5.5 syntax and `operator` fields.
+  - `angular` drops `concatenation_expression` and several fields and operator tokens. `starlark` is rewritten
+    from its specification, without the Python-only nodes. `dart` drops `cascade_section` and parses every call
+    as `method_invocation`. `odin` drops `field_identifier`. `css` parses `url(...)` as `url_expression`.
+    `java` drops the `_simple_type` supertype. `xml` wraps references inside attribute values. `gosum` drops
+    `number`. `glsl`, `hare`, `commonlisp`, `jq`, `astro` and `mail` are rebuilt grammars with new node types.
+  - `vb` is built from a fork of [repowise-dev/tree-sitter-vb-dotnet](https://github.com/grammar-grove/tree-sitter-vb-dotnet),
+    which contains the previously pinned CodeAnt-AI history.
+  - `html`, `ruby`, `typescript`, `tsx`, `python`, `svelte`, `vue`, `zig`, `objc`, `rst`, `requirements`, `hcl`,
+    `terraform`, `xml`, `dtd`, `luadoc` and `m68k` move to newer sources; check queries you wrote yourself.
+  - `svelte` ships highlights, injections, indents and folds, and no locals query.
   - `java`, `julia`, `go`, `python` and `templ`: `node-types.json` groups supertypes differently.
 - Fixes from the forks: `abnf` accepts LF line endings, not only CRLF; `beancount` accepts `date.min` and
   `date.max`; `graphql` parses string escapes; `koka` accepts `ctl op()` without parameters; `tlaplus` accepts
   `RECURSIVE` in PlusCal `define` blocks and reports two illegal forms; `wolfram` accepts a trailing `;`;
-  `yaml` accepts multi-line single-quoted scalars and no longer errors past row 32767.
+  `yaml` accepts multi-line single-quoted scalars and no longer errors past row 32767; `gren` no longer overflows a
+  scanner buffer.
 - `plantuml` bundles highlights and injections queries, `beancount` an injections query, and the `snakemake`
   highlights cover Snakemake directives in addition to Python.
 - The `typst` injections query captures the raw block language as `@injection.language` instead of using a
@@ -139,6 +159,11 @@ The pack has 423 languages, down from 426.
 - Tags queries for most Grammar Grove grammars now come from the forks.
 - The `nim` indents query comes from the fork and also indents routine bodies.
 - `make` is now ABI 15 instead of 13.
+- `verilog` tags come from the grammar, which now reports constants, methods and macros itself. `move` tags come
+  from the grammar and also cover constants, types and macros.
+- `hcl`, `terraform`, `jq`, `rst`, `zig`, `just`, `ron` and `move` carry new SPDX expressions, and the
+  redistribution notices for `elsa`, `eds`, `facility`, `pgn` and `brightscript`, whose sources ship no licence
+  file, now contain the licence text (#278).
 - Licences: `flatbuffers`, `jinja2`, `luau`, `baml` and `asciidoc` are `Apache-2.0 AND MIT`, `hoon` is
   `BSD-3-Clause AND MIT`, `tsql`, `postscript` and `nasm` are `BSD-2-Clause AND MIT`, `yul` is `ISC AND MIT`,
   `motoko` and `aiken` are `Apache-2.0 AND MIT`, `proverif` is `0BSD AND MIT`, `gitcommit` is `MIT` (was WTFPL), and `perl` is
@@ -150,6 +175,8 @@ The pack has 423 languages, down from 426.
 
 ### Fixed
 
+- Release parser bundles can no longer carry parsers left in the CI build cache: the cleanup step missed cargo's
+  current build directory layout.
 - The `flatbuffers`, `vhdl` and `solidity` highlights queries compile; they failed before.
 - Parse valid `bash`, `make` and `sql` input that gave ERROR nodes or the wrong tree (#269): newline-separated
   assignments and three-stage pipelines no longer absorb the next line, `coproc` parses as a statement, `make`

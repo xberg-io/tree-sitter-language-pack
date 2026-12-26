@@ -24,6 +24,7 @@ definition.interface	fifo_if
 definition.interface	Printable
 definition.method	display
 definition.class	Transaction
+definition.class	data_cg
 definition.method	display
 definition.method	send
 reference.call	display
@@ -31,6 +32,7 @@ definition.module	fifo
 definition.constant	DEPTH
 definition.constant	LAST
 reference.call	next_ptr
+definition.module	fifo_never_overflows
 definition.module	test_prog
 reference.call	display
 definition.module	fifo_top

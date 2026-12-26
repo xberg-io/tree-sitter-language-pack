@@ -52,12 +52,12 @@ The pack has 424 languages, down from 426.
 
 ### Changed
 
-- Source 133 grammars from the maintained [Grammar Grove](https://github.com/grammar-grove) forks, all at ABI 15:
+- Source 137 grammars from the maintained [Grammar Grove](https://github.com/grammar-grove) forks, all at ABI 15:
   `abl`, `abnf`, `actionscript`, `agda`, `aiken`, `alloy`, `angular`, `asciidoc`, `asm`, `astro`, `baml`, `bash`,
-  `beancount`, `bicep`, `blade`, `c`, `clojure`, `commonlisp`, `cooklang`, `corn`, `crystal`, `css`, `dart`, `djot`,
+  `beancount`, `bicep`, `blade`, `c`, `clojure`, `commonlisp`, `cooklang`, `corn`, `crystal`, `css`, `cython`, `d`, `dart`, `djot`,
   `dockerfile`, `dtd`, `ebnf`, `eex`, `embeddedtemplate`, `flatbuffers`, `fluent`, `gitcommit`, `gitignore`, `glsl`,
-  `gn`, `gomod`, `gosum`, `gotmpl`, `graphql`, `hack`, `hare`, `haskell_persistent`, `hcl`, `hjson`, `hlsl`, `hoon`,
-  `html`, `http`, `java`, `javascript`, `jinja2`, `jq`, `jsdoc`, `json5`, `jsonnet`, `just`, `kconfig`, `koka`,
+  `gn`, `gomod`, `gosum`, `gotmpl`, `graphql`, `gren`, `hack`, `hare`, `haskell_persistent`, `hcl`, `hjson`, `hlsl`, `hoon`,
+  `html`, `htmldjango`, `http`, `java`, `javascript`, `jinja2`, `jq`, `jsdoc`, `json5`, `jsonnet`, `just`, `kconfig`, `koka`,
   `koto`, `less`, `linkerscript`, `lua`, `luadoc`, `luap`, `luau`, `m68k`, `mail`, `make`, `mermaid`, `mojo`,
   `motoko`, `move`, `move_aptos`, `nasm`, `nim`, `norg`, `nqc`, `objc`, `odin`, `openscad`, `org`, `perl`, `pest`,
   `plantuml`, `po`, `postscript`, `promela`, `properties`, `proverif`, `prql`, `puppet`, `purescript`, `python`,
@@ -144,7 +144,8 @@ The pack has 424 languages, down from 426.
 - Fixes from the forks: `abnf` accepts LF line endings, not only CRLF; `beancount` accepts `date.min` and
   `date.max`; `graphql` parses string escapes; `koka` accepts `ctl op()` without parameters; `tlaplus` accepts
   `RECURSIVE` in PlusCal `define` blocks and reports two illegal forms; `wolfram` accepts a trailing `;`;
-  `yaml` accepts multi-line single-quoted scalars and no longer errors past row 32767.
+  `yaml` accepts multi-line single-quoted scalars and no longer errors past row 32767; `gren` no longer overflows a
+  scanner buffer.
 - `plantuml` bundles highlights and injections queries, `beancount` an injections query, and the `snakemake`
   highlights cover Snakemake directives in addition to Python.
 - The `typst` injections query captures the raw block language as `@injection.language` instead of using a
@@ -153,9 +154,8 @@ The pack has 424 languages, down from 426.
 - Tags queries for most Grammar Grove grammars now come from the forks.
 - The `nim` indents query comes from the fork and also indents routine bodies.
 - `make` is now ABI 15 instead of 13.
-- `verilog` tags come from the grammar, which now reports constants, methods and macros itself. `covergroup` and
-  `checker` declarations are no longer tagged. `move` tags come from the grammar and also cover constants, types
-  and macros.
+- `verilog` tags come from the grammar, which now reports constants, methods and macros itself. `move` tags come
+  from the grammar and also cover constants, types and macros.
 - `hcl`, `terraform`, `jq`, `rst`, `zig`, `just`, `ron` and `move` carry new SPDX expressions, and the
   redistribution notices for `elsa`, `eds`, `facility`, `pgn` and `brightscript`, whose sources ship no licence
   file, now contain the licence text (#278).
