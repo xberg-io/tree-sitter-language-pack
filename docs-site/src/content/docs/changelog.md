@@ -37,7 +37,7 @@ The bindings are generated with Alef 1.0, which changes what some of them return
 
 ### Breaking changes to languages and detection
 
-The pack has 425 languages, down from 426.
+The pack has 426 languages, the same count as before: the removals below are offset by the additions.
 
 - `systemverilog` is now an alias of `verilog`, which is built from Grammar Grove's SystemVerilog grammar and
   owns the `.sv` and `.svh` extensions as well as `.verilog`. The `systemverilog` parser and its
@@ -49,6 +49,7 @@ The pack has 425 languages, down from 426.
 
 ### Added
 
+- `cyberchef` parses CyberChef recipes (`.chef`). It ships at tree-sitter ABI 15.
 - `ql_dbscheme` parses CodeQL database schema files (`.dbscheme`), with a tags query for tables, columns and
   database types. It ships at tree-sitter ABI 14.
 - `move_aptos`, the Aptos dialect of Move, from `grammar-grove/tree-sitter-move-aptos`. It claims no file

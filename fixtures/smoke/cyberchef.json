@@ -1,0 +1,24 @@
+{
+  "id": "smoke_cyberchef",
+  "description": "Smoke test: load cyberchef and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "From_Base64('A-Za-z0-9+/=',true)\n",
+    "config": {
+      "language": "cyberchef"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_cyberchef",
+    "title": "Smoke test: load cyberchef and parse a simple snippet"
+  }
+}

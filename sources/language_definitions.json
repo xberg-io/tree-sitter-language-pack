@@ -302,6 +302,12 @@
     "repo": "https://github.com/cue-lang/tree-sitter-cue",
     "rev": "eefee1c1ee76ccf0d7880814155b67c1738d5f89"
   },
+  "cyberchef": {
+    "extensions": ["chef"],
+    "license": "MIT",
+    "repo": "https://github.com/tree-sitter-grammars/tree-sitter-cyberchef",
+    "rev": "8bad395b98253324085b4b5227b14d4988f374b7"
+  },
   "d": {
     "extensions": ["d"],
     "repo": "https://github.com/grammar-grove/tree-sitter-d",
