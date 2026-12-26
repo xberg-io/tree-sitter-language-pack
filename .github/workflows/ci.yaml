@@ -1297,16 +1297,6 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v7
-      # ~keep Compiling the large scanner grammars for wasm32 exhausts the runner's memory without swap.
-      - name: Add swap space
-        run: |
-          sudo swapoff -a || true
-          sudo fallocate -l 12G /mnt/swapfile
-          sudo chmod 600 /mnt/swapfile
-          sudo mkswap /mnt/swapfile
-          sudo swapon /mnt/swapfile
-          free -h
-
       - name: Download parsers
         uses: actions/download-artifact@v8
         with:
@@ -1376,8 +1366,8 @@ jobs:
           CARGO_PROFILE_RELEASE_LTO: "false"
           CARGO_PROFILE_RELEASE_CODEGEN_UNITS: "16"
 
-      # ~keep No other job compiles these scanner-bearing grammars for wasm32. Loading the module
-      # ~keep catches imports that wasm32 cannot satisfy; gitcommit checks the default skip list.
+      # ~keep No other job compiles these scanner-bearing grammars for wasm32, and none is skipped by
+      # ~keep default. Loading the module catches imports that wasm32 cannot satisfy.
       - name: Build WASM with the remaining scanner grammars
         working-directory: crates/ts-pack-core-wasm
         run: wasm-pack build --target nodejs --release --out-dir pkg/scanners

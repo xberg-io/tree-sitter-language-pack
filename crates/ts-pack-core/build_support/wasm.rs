@@ -69,16 +69,11 @@ pub(crate) fn wasm_parser_size_limit() -> Option<u64> {
     }
 }
 
-/// Grammars left out of a wasm32 build by default. The `gitcommit` `parser.c` is only 3 MB, but
-/// clang's wasm32 backend exhausts a 16 GB runner on it at `-O1`, `-O2` and `-Os`, so the size gate
-/// cannot catch it.
-const DEFAULT_WASM_SKIP_GRAMMARS: &str = "gitcommit";
-
 /// Grammars to leave out of a wasm32 build, from the comma-separated
-/// `TSLP_WASM_SKIP_GRAMMARS`, which replaces the default. An empty value skips nothing.
+/// `TSLP_WASM_SKIP_GRAMMARS`. Nothing is skipped when it is unset.
 pub(crate) fn wasm_skip_grammars() -> Vec<String> {
     env::var("TSLP_WASM_SKIP_GRAMMARS")
-        .unwrap_or_else(|_| DEFAULT_WASM_SKIP_GRAMMARS.to_string())
+        .unwrap_or_default()
         .split(',')
         .map(|s| s.trim().to_string())
         .filter(|s| !s.is_empty())

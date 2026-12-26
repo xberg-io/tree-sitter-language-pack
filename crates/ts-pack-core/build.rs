@@ -85,7 +85,7 @@ impl LanguageCompiler<'_> {
     fn skipped_for_wasm(&self, name: &str, parser_c: &Path) -> bool {
         if self.wasm_skip.iter().any(|g| g == name) {
             println!(
-                "cargo:warning=wasm32: skipping grammar '{}', on the wasm skip list (TSLP_WASM_SKIP_GRAMMARS).",
+                "cargo:warning=wasm32: skipping grammar '{}', listed in TSLP_WASM_SKIP_GRAMMARS.",
                 name,
             );
             return true;
