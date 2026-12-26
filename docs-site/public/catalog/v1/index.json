@@ -356,7 +356,7 @@
     "github.com/kristoff-it/ziggy/tree-sitter-ziggy-schema@7fc62a537ba3e3a84287025b5b794e0cfaadef2f": "grammars/github_com_kristoff-it_ziggy_tree-sitter-ziggy-schema_7fc62a537ba3e3a84287025b5b794e0cfaadef2f.json",
     "github.com/kristoff-it/ziggy/tree-sitter-ziggy@7fc62a537ba3e3a84287025b5b794e0cfaadef2f": "grammars/github_com_kristoff-it_ziggy_tree-sitter-ziggy_7fc62a537ba3e3a84287025b5b794e0cfaadef2f.json",
     "github.com/krn-robin/tree-sitter-magik@f22f0213179287d1e95b9488de55aef949c3e9e0": "grammars/github_com_krn-robin_tree-sitter-magik_f22f0213179287d1e95b9488de55aef949c3e9e0.json",
-    "github.com/kylegoetz/tree-sitter-unison@b08375429ed3a226fd9ed2376c59960bfd3d70b5": "grammars/github_com_kylegoetz_tree-sitter-unison_b08375429ed3a226fd9ed2376c59960bfd3d70b5.json",
+    "github.com/kylegoetz/tree-sitter-unison@bd385224a50baa039d0390fc749be0a0a3071b75": "grammars/github_com_kylegoetz_tree-sitter-unison_bd385224a50baa039d0390fc749be0a0a3071b75.json",
     "github.com/langston-barrett/tree-sitter-souffle@0ca94fad4422bc9a391f81418b5716e3af00ed2f": "grammars/github_com_langston-barrett_tree-sitter-souffle_0ca94fad4422bc9a391f81418b5716e3af00ed2f.json",
     "github.com/latex-lsp/tree-sitter-bibtex@8d04ed27b3bc7929f14b7df9236797dab9f3fa66": "grammars/github_com_latex-lsp_tree-sitter-bibtex_8d04ed27b3bc7929f14b7df9236797dab9f3fa66.json",
     "github.com/latex-lsp/tree-sitter-latex@1d8222213289185a99ca1098c4cd67742e4d71e6": "grammars/github_com_latex-lsp_tree-sitter-latex_1d8222213289185a99ca1098c4cd67742e4d71e6.json",

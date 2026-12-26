@@ -4519,11 +4519,11 @@
       ],
       "status": "maintained"
     },
-    "github.com/kylegoetz/tree-sitter-unison@b08375429ed3a226fd9ed2376c59960bfd3d70b5": {
+    "github.com/kylegoetz/tree-sitter-unison@bd385224a50baa039d0390fc749be0a0a3071b75": {
       "kind": "git",
       "repo": "https://github.com/kylegoetz/tree-sitter-unison",
-      "rev": "b08375429ed3a226fd9ed2376c59960bfd3d70b5",
-      "source_hash": "blake3:58a8b5329b12b5895428ca4d5aaaa45aef0ac50e3eeab8e3beda67856909d19f",
+      "rev": "bd385224a50baa039d0390fc749be0a0a3071b75",
+      "source_hash": "blake3:88c572789c9cad8b107f87b367e5461c9bf28319bc659c7935a5776379329f46",
       "license": "MIT",
       "abi": 15,
       "patches": [],
@@ -15945,9 +15945,9 @@
       "extensions": [
         "u"
       ],
-      "grammar": "github.com/kylegoetz/tree-sitter-unison@b08375429ed3a226fd9ed2376c59960bfd3d70b5",
+      "grammar": "github.com/kylegoetz/tree-sitter-unison@bd385224a50baa039d0390fc749be0a0a3071b75",
       "grammars": [
-        "github.com/kylegoetz/tree-sitter-unison@b08375429ed3a226fd9ed2376c59960bfd3d70b5"
+        "github.com/kylegoetz/tree-sitter-unison@bd385224a50baa039d0390fc749be0a0a3071b75"
       ],
       "queries_hash": "blake3:c924831a81e4a4af10d946ae61278c702edf0fad69b9f2c5442c1e0c679a1d61",
       "query_kinds": [
