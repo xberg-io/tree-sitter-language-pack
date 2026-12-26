@@ -70,21 +70,6 @@
 #define exit(code) __builtin_trap()
 #endif
 
-/* ~keep wasm32-unknown-unknown links no libc, so a scanner's `tolower`/`toupper` (dockerfile) would
- * be left unresolved. ASCII mapping is what the "C" locale does. */
-#if defined(__wasi__) && !defined(__cplusplus)
-#include <ctype.h>
-static inline int ts_pack_tolower(int c) {
-    return (c >= 'A' && c <= 'Z') ? c + ('a' - 'A') : c;
-}
-
-static inline int ts_pack_toupper(int c) {
-    return (c >= 'a' && c <= 'z') ? c - ('a' - 'A') : c;
-}
-#define tolower(c) ts_pack_tolower((c))
-#define toupper(c) ts_pack_toupper((c))
-#endif
-
 #include "utf8proc.h"
 
 /* ~keep Unicode range guard: utf8proc classifies out-of-range as unassigned. */

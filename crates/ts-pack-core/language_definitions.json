@@ -2,7 +2,7 @@
   "abl": {
     "extensions": ["p", "cls", "w"],
     "repo": "https://github.com/grammar-grove/tree-sitter-abl",
-    "rev": "a8f050c9c5e3aba09e8e9c5fdead1d686b21014b"
+    "rev": "b2472983466fcf7226758f6c448e8ad86d554963"
   },
   "actionscript": {
     "extensions": ["as"],
@@ -254,8 +254,8 @@
   },
   "cpon": {
     "extensions": ["cpon"],
-    "repo": "https://github.com/tree-sitter-grammars/tree-sitter-cpon",
-    "rev": "594289eadfec719198e560f9d7fd243c4db678d5"
+    "repo": "https://github.com/grammar-grove/tree-sitter-cpon",
+    "rev": "7b86ccc1b5573420f358b7cdb3aae7e3f464d5d6"
   },
   "cpp": {
     "branch": "master",
@@ -282,15 +282,14 @@
   },
   "cst": {
     "extensions": ["cst"],
-    "repo": "https://github.com/tree-sitter-grammars/tree-sitter-cst",
-    "rev": "d58f8a6a4fb60789fab750e86b1976cffc1528e1"
+    "repo": "https://github.com/grammar-grove/tree-sitter-cst",
+    "rev": "f0771b053314c0bf085ac19d6a27409b51acb45d"
   },
   "csv": {
-    "branch": "master",
     "directory": "csv",
     "extensions": ["csv"],
-    "repo": "https://github.com/tree-sitter-grammars/tree-sitter-csv",
-    "rev": "f6bf6e35eb0b95fbadea4bb39cb9709507fcb181"
+    "repo": "https://github.com/grammar-grove/tree-sitter-csv",
+    "rev": "b60a7483caa7a8bebf17766ced17bf1884dac190"
   },
   "cuda": {
     "extensions": ["cu", "cuda"],
@@ -358,7 +357,7 @@
   "dockerfile": {
     "extensions": ["dockerfile"],
     "repo": "https://github.com/grammar-grove/tree-sitter-dockerfile",
-    "rev": "27ecc27d90318ebbc96ae3107cf469a3da7842b8"
+    "rev": "b117152d96ee827e20f2491d99e4b3aa28190c6d"
   },
   "dot": {
     "extensions": ["dot", "gv"],
@@ -484,8 +483,8 @@
   },
   "firrtl": {
     "extensions": ["fir"],
-    "repo": "https://github.com/tree-sitter-grammars/tree-sitter-firrtl",
-    "rev": "8503d3a0fe0f9e427863cb0055699ff2d29ae5f5"
+    "repo": "https://github.com/grammar-grove/tree-sitter-firrtl",
+    "rev": "9befc7c299100069ae46ee0cb8ab070e947081ad"
   },
   "fish": {
     "branch": "master",
@@ -856,10 +855,9 @@
     "rev": "7427564497ec7aa5253c0fe46fde98835ddb0e16"
   },
   "json": {
-    "branch": "master",
     "extensions": ["json"],
-    "repo": "https://github.com/tree-sitter/tree-sitter-json",
-    "rev": "254c42a6476413b776221e03982ac8ae159eeb72"
+    "repo": "https://github.com/grammar-grove/tree-sitter-json",
+    "rev": "73db9bf8db95e1cc55d1306cf0d0d2da11d0d246"
   },
   "json5": {
     "extensions": ["json5"],
@@ -1191,8 +1189,8 @@
   },
   "pem": {
     "extensions": ["pem"],
-    "repo": "https://github.com/tree-sitter-grammars/tree-sitter-pem",
-    "rev": "e525b177a229b1154fd81bc0691f943028d9e685"
+    "repo": "https://github.com/grammar-grove/tree-sitter-pem",
+    "rev": "fc8d88a5c51c3acd9f7b44842015331ea71edc47"
   },
   "perl": {
     "ambiguous": {
@@ -1239,13 +1237,13 @@
   },
   "poe_filter": {
     "extensions": ["filter"],
-    "repo": "https://github.com/tree-sitter-grammars/tree-sitter-poe-filter",
-    "rev": "205a7d576984feb38a9fc2d8cfe729617f9e0548"
+    "repo": "https://github.com/grammar-grove/tree-sitter-poe-filter",
+    "rev": "588010ebeca9bc6e908dd8287c27b02451f1a280"
   },
   "pony": {
     "extensions": ["pony"],
-    "repo": "https://github.com/tree-sitter-grammars/tree-sitter-pony",
-    "rev": "73ff874ae4c9e9b45462673cbc0a1e350e2522a7"
+    "repo": "https://github.com/grammar-grove/tree-sitter-pony",
+    "rev": "60acd4399bc152c05daa3220232d8142f4dc8548"
   },
   "postscript": {
     "extensions": ["ps", "eps"],
@@ -1301,11 +1299,10 @@
     "rev": "abb003a5d7b28c00a4843e34037a1f772eab5fbb"
   },
   "psv": {
-    "branch": "master",
     "directory": "psv",
     "extensions": ["psv"],
-    "repo": "https://github.com/tree-sitter-grammars/tree-sitter-csv",
-    "rev": "f6bf6e35eb0b95fbadea4bb39cb9709507fcb181"
+    "repo": "https://github.com/grammar-grove/tree-sitter-csv",
+    "rev": "b60a7483caa7a8bebf17766ced17bf1884dac190"
   },
   "ptx": {
     "license": "MIT",
@@ -1346,8 +1343,8 @@
   "ql_dbscheme": {
     "extensions": ["dbscheme"],
     "license": "MIT",
-    "repo": "https://github.com/tree-sitter/tree-sitter-ql-dbscheme",
-    "rev": "15baf01feb5f20bb3d668d27abc0a36e944b183f"
+    "repo": "https://github.com/grammar-grove/tree-sitter-ql-dbscheme",
+    "rev": "51257c43e53301be9e8737b8f4e7a775b5f42bd8"
   },
   "qmldir": {
     "extensions": [],
@@ -1457,7 +1454,7 @@
     "extensions": ["rst"],
     "license": "MIT AND BSD-2-Clause",
     "repo": "https://github.com/grammar-grove/tree-sitter-rst",
-    "rev": "48e833d839da311b2cc0a8213ded666c80dc0f50"
+    "rev": "7de3e4ab096b0d40529c9d43a7417413ed265542"
   },
   "rtf": {
     "extensions": ["rtf"],
@@ -1703,11 +1700,10 @@
     "rev": "8fed44dffee14e24abd3e3cf8e22e8632993a66a"
   },
   "tsv": {
-    "branch": "master",
     "directory": "tsv",
     "extensions": ["tsv"],
-    "repo": "https://github.com/tree-sitter-grammars/tree-sitter-csv",
-    "rev": "f6bf6e35eb0b95fbadea4bb39cb9709507fcb181"
+    "repo": "https://github.com/grammar-grove/tree-sitter-csv",
+    "rev": "b60a7483caa7a8bebf17766ced17bf1884dac190"
   },
   "tsx": {
     "directory": "tsx",
@@ -1753,13 +1749,13 @@
   },
   "udev": {
     "extensions": [],
-    "repo": "https://github.com/tree-sitter-grammars/tree-sitter-udev",
-    "rev": "2fcb563a4d56a6b8e8c129252325fc6335e4acbf"
+    "repo": "https://github.com/grammar-grove/tree-sitter-udev",
+    "rev": "b1aa306921fbb0af267086417729d4601468e5fd"
   },
   "ungrammar": {
     "extensions": [],
-    "repo": "https://github.com/tree-sitter-grammars/tree-sitter-ungrammar",
-    "rev": "debd26fed283d80456ebafa33a06957b0c52e451"
+    "repo": "https://github.com/grammar-grove/tree-sitter-ungrammar",
+    "rev": "5e10fc5e9f5f26eab5c9e35472241a0a107e8bdd"
   },
   "uxntal": {
     "extensions": ["tal"],
@@ -1850,8 +1846,8 @@
   },
   "wgsl_bevy": {
     "extensions": [],
-    "repo": "https://github.com/tree-sitter-grammars/tree-sitter-wgsl-bevy",
-    "rev": "d9306a798ede627001a8e5752f775858c8edd7e4"
+    "repo": "https://github.com/grammar-grove/tree-sitter-wgsl-bevy",
+    "rev": "72837f6c38d90cf6f13c00ac8700f2c2211666ab"
   },
   "wikitext": {
     "extensions": ["wikitext"],

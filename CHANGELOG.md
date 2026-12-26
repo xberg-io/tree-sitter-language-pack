@@ -46,7 +46,7 @@ The pack has 426 languages, the same count as before: the removals below are off
 
 - `cyberchef` parses CyberChef recipes (`.chef`). It ships at tree-sitter ABI 15.
 - `ql_dbscheme` parses CodeQL database schema files (`.dbscheme`), with a tags query for tables, columns and
-  database types. It ships at tree-sitter ABI 14.
+  database types.
 - `move_aptos`, the Aptos dialect of Move, from `grammar-grove/tree-sitter-move-aptos`. It claims no file
   extension: select it by name.
 - Node: `processConfigDefault`, `processConfigAll`, `processConfigMinimal` and the `processConfigWith*`
@@ -55,18 +55,18 @@ The pack has 426 languages, the same count as before: the removals below are off
 
 ### Changed
 
-- Source 138 grammars from the maintained [Grammar Grove](https://github.com/grammar-grove) forks, all at ABI 15:
+- Source 152 grammars from the maintained [Grammar Grove](https://github.com/grammar-grove) forks, all at ABI 15:
   `abl`, `abnf`, `actionscript`, `agda`, `aiken`, `alloy`, `angular`, `asciidoc`, `asm`, `astro`, `baml`, `bash`,
-  `beancount`, `bicep`, `blade`, `c`, `clojure`, `commonlisp`, `cooklang`, `corn`, `crystal`, `css`, `cython`, `d`, `dart`, `djot`,
-  `dockerfile`, `dtd`, `ebnf`, `eex`, `embeddedtemplate`, `flatbuffers`, `fluent`, `gitcommit`, `gitignore`, `glsl`,
+  `beancount`, `bicep`, `blade`, `c`, `clojure`, `commonlisp`, `cooklang`, `corn`, `crystal`, `css`, `cpon`, `cst`, `csv`, `cython`, `d`, `dart`, `djot`,
+  `dockerfile`, `dtd`, `ebnf`, `eex`, `embeddedtemplate`, `firrtl`, `flatbuffers`, `fluent`, `gitcommit`, `gitignore`, `glsl`,
   `gn`, `gomod`, `gosum`, `gotmpl`, `graphql`, `gren`, `hack`, `hare`, `haskell_persistent`, `hcl`, `hjson`, `hlsl`, `hoon`,
-  `html`, `htmldjango`, `http`, `java`, `javascript`, `jinja2`, `jq`, `jsdoc`, `json5`, `jsonnet`, `just`, `kconfig`, `koka`,
+  `html`, `htmldjango`, `http`, `java`, `javascript`, `jinja2`, `jq`, `jsdoc`, `json`, `json5`, `jsonnet`, `just`, `kconfig`, `koka`,
   `koto`, `less`, `linkerscript`, `lua`, `luadoc`, `luap`, `luau`, `m68k`, `mail`, `make`, `mermaid`, `mojo`,
-  `motoko`, `move`, `move_aptos`, `nasm`, `nim`, `norg`, `nqc`, `objc`, `odin`, `openscad`, `org`, `perl`, `php`, `pest`,
-  `plantuml`, `po`, `postscript`, `promela`, `properties`, `proverif`, `prql`, `puppet`, `purescript`, `python`,
-  `re2c`, `reason`, `requirements`, `ron`, `rst`, `ruby`, `rust`, `scss`, `sml`, `snakemake`, `sparql`, `sql`,
+  `motoko`, `move`, `move_aptos`, `nasm`, `nim`, `norg`, `nqc`, `objc`, `odin`, `openscad`, `org`, `pem`, `perl`, `php`, `pest`,
+  `plantuml`, `po`, `poe_filter`, `pony`, `postscript`, `promela`, `properties`, `proverif`, `prql`, `psv`, `puppet`, `purescript`, `python`,
+  `ql_dbscheme`, `re2c`, `reason`, `requirements`, `ron`, `rst`, `ruby`, `rust`, `scss`, `sml`, `snakemake`, `sparql`, `sql`,
   `sql_bigquery`, `squirrel`, `starlark`, `svelte`, `systemrdl`, `systemtap`, `terraform`, `tlaplus`, `tmux`, `toml`,
-  `tsql`, `tsx`, `typescript`, `typst`, `v`, `vala`, `vb`, `verilog`, `vhs`, `vue`, `wgsl`, `wolfram`, `xit`, `xml`,
+  `tsql`, `tsv`, `tsx`, `typescript`, `typst`, `udev`, `ungrammar`, `v`, `vala`, `vb`, `verilog`, `vhs`, `vue`, `wgsl`, `wgsl_bevy`, `wolfram`, `xit`, `xml`,
   `xquery`, `yaml`, `yul` and `zig`. Their grammar ids in the lock and catalog change. No grammar comes from Grammar
   Orchard any more. The pack no longer carries grammar sources or source patches, and the `TSLP_SKIP_GRAMMAR_PATCHES`
   and `TSLP_MSVC_PATCH` build variables are gone.
