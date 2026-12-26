@@ -1,5 +1,5 @@
 {
-  "definitions_sha256": "046c56aaffcf19fb3fce1403f24bee67b17bcf292d7b689d2c16378d295e107d",
+  "definitions_sha256": "2444c459ec468fd830c207cea2d25902cc729d6d30a1198ec63da74a8f13c7d9",
   "languages": {
     "abl": {
       "branch": null,
@@ -1046,7 +1046,7 @@
       "local": null,
       "repo": "https://github.com/tree-sitter/tree-sitter-c-sharp",
       "resolution": "github-license",
-      "rev": "d029bdbb8484e1fcbf87fc702cf269a9dfb3539f",
+      "rev": "5d0a9d993d8b6d0c531979d3d27158c17a033679",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -1490,7 +1490,7 @@
       "local": null,
       "repo": "https://github.com/glehmann/tree-sitter-earthfile",
       "resolution": "github-license",
-      "rev": "19724a996d344665aac0a3901badb2e278796bf7",
+      "rev": "64ab242bda32567a0107ecce6408eab0f77718fb",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -2413,7 +2413,7 @@
       "local": null,
       "repo": "https://github.com/stefanvanburen/tree-sitter-go",
       "resolution": "github-license",
-      "rev": "cdcf601f23c1101bd614b7cd2077ca4801a4ff65",
+      "rev": "fde9a653e31cc9d2f35d41aeaec1599a4720efcb",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -3361,7 +3361,7 @@
       "local": null,
       "repo": "https://github.com/tree-sitter-grammars/tree-sitter-julia",
       "resolution": "github-license",
-      "rev": "9b92fddcedb55003b32601238653b121bc46f544",
+      "rev": "6a23d82eed30a608be3092a3097f0cb9ea7c8ffb",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -3589,7 +3589,7 @@
       "local": null,
       "repo": "https://github.com/Julian/tree-sitter-lean",
       "resolution": "github-license",
-      "rev": "eb87b4b1387e7962652075f5d1506119a8dfdea4",
+      "rev": "c7642ea8d749a4b03c836afeb339601426c9ab0b",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -3945,7 +3945,7 @@
       "local": null,
       "repo": "https://github.com/acristoffers/tree-sitter-matlab",
       "resolution": "github-license",
-      "rev": "04fc94a9e317dc012e209b9370ec753e69c89834",
+      "rev": "057bdcc339a102c17e6fe33573e098fa46ffd49e",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -4041,7 +4041,7 @@
       "local": null,
       "repo": "https://github.com/artagnon/tree-sitter-mlir",
       "resolution": "github-license",
-      "rev": "883387b78a17aa5c259753a4bcf78ad26ebe1fae",
+      "rev": "1750e08d16bade35bae71d980abb8c21e8244b83",
       "spdx": "Apache-2.0",
       "spdx_source": "detected"
     },
@@ -4093,7 +4093,7 @@
       "local": null,
       "repo": "https://github.com/moonbitlang/tree-sitter-moonbit",
       "resolution": "github-license",
-      "rev": "98afc8aa436f1dba3eb7f8bcd8a77322a5af7d33",
+      "rev": "6cf40c415f7627c118c5f3735175d00aa2fb59aa",
       "spdx": "Apache-2.0",
       "spdx_source": "detected"
     },
@@ -4313,7 +4313,7 @@
       "local": null,
       "repo": "https://github.com/numtide/tree-sitter-nix",
       "resolution": "github-license",
-      "rev": "654fda9a7791fb4f9e0268b929e290623ba0812a",
+      "rev": "381ec8d119d9d24fd345174e2dc7b2e90f5d2b05",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -5474,7 +5474,7 @@
       "local": null,
       "repo": "https://github.com/rescript-lang/tree-sitter-rescript",
       "resolution": "github-license",
-      "rev": "d93f5cb4187bc233e8d76d2b19f4a2fe3084bce7",
+      "rev": "d23cd687d509a5f8adeda8207bae71f704da7c5b",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -5950,7 +5950,7 @@
       "local": null,
       "repo": "https://git.sr.ht/~xguerin/tree-sitter-slisp",
       "resolution": "srht-license",
-      "rev": "b6acec50cdbfe0880b38fb3059de8aa9673d566e",
+      "rev": "2105d4c2e030d3db3d98c47634bb704862e114a9",
       "spdx": "BSD-2-Clause",
       "spdx_source": "inline"
     },
@@ -6446,7 +6446,7 @@
       "local": null,
       "repo": "https://gitlab.com/nomograph/tree-sitter-sysml",
       "resolution": "gitlab-license",
-      "rev": "c979283820d9e9d0717c67a3383267552aab7920",
+      "rev": "caf0427e01162bc4fde0662c0abd3ba0e5aedcfb",
       "spdx": "MIT",
       "spdx_source": "inline"
     },
@@ -6966,7 +6966,7 @@
       "local": null,
       "repo": "https://github.com/kylegoetz/tree-sitter-unison",
       "resolution": "github-license",
-      "rev": "bd385224a50baa039d0390fc749be0a0a3071b75",
+      "rev": "b08375429ed3a226fd9ed2376c59960bfd3d70b5",
       "spdx": "MIT",
       "spdx_source": "detected"
     },
@@ -7142,7 +7142,7 @@
       "local": null,
       "repo": "https://github.com/neovim/tree-sitter-vimdoc",
       "resolution": "github-license",
-      "rev": "cf5f03718e699c0e37e4f26a4417fb744c714ba2",
+      "rev": "b2d85c1f9d6a756d1d594c49f20cf1a6ee0da03a",
       "spdx": "Apache-2.0",
       "spdx_source": "detected"
     },

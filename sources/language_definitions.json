@@ -302,7 +302,7 @@
     "c_symbol": "c_sharp",
     "extensions": ["cs"],
     "repo": "https://github.com/tree-sitter/tree-sitter-c-sharp",
-    "rev": "d029bdbb8484e1fcbf87fc702cf269a9dfb3539f"
+    "rev": "5d0a9d993d8b6d0c531979d3d27158c17a033679"
   },
   "css": {
     "extensions": ["css"],
@@ -419,7 +419,7 @@
   "earthfile": {
     "extensions": [],
     "repo": "https://github.com/glehmann/tree-sitter-earthfile",
-    "rev": "19724a996d344665aac0a3901badb2e278796bf7"
+    "rev": "64ab242bda32567a0107ecce6408eab0f77718fb"
   },
   "ebnf": {
     "extensions": ["ebnf"],
@@ -684,7 +684,7 @@
   "go": {
     "extensions": ["go"],
     "repo": "https://github.com/stefanvanburen/tree-sitter-go",
-    "rev": "cdcf601f23c1101bd614b7cd2077ca4801a4ff65"
+    "rev": "fde9a653e31cc9d2f35d41aeaec1599a4720efcb"
   },
   "go_format_string": {
     "license": "MIT",
@@ -959,9 +959,10 @@
     "rev": "0045e4532b556f951eb9113b64fc3915ced39be6"
   },
   "julia": {
+    "generate": true,
     "extensions": ["jl"],
     "repo": "https://github.com/tree-sitter-grammars/tree-sitter-julia",
-    "rev": "9b92fddcedb55003b32601238653b121bc46f544"
+    "rev": "6a23d82eed30a608be3092a3097f0cb9ea7c8ffb"
   },
   "just": {
     "extensions": ["just"],
@@ -1004,7 +1005,7 @@
   "lean": {
     "extensions": ["lean"],
     "repo": "https://github.com/Julian/tree-sitter-lean",
-    "rev": "eb87b4b1387e7962652075f5d1506119a8dfdea4"
+    "rev": "c7642ea8d749a4b03c836afeb339601426c9ab0b"
   },
   "ledger": {
     "extensions": ["ldg", "ledger", "journal"],
@@ -1107,7 +1108,7 @@
   "matlab": {
     "extensions": ["matlab"],
     "repo": "https://github.com/acristoffers/tree-sitter-matlab",
-    "rev": "04fc94a9e317dc012e209b9370ec753e69c89834"
+    "rev": "057bdcc339a102c17e6fe33573e098fa46ffd49e"
   },
   "mdx": {
     "extensions": ["mdx"],
@@ -1135,7 +1136,7 @@
   "mlir": {
     "extensions": ["mlir"],
     "repo": "https://github.com/artagnon/tree-sitter-mlir",
-    "rev": "883387b78a17aa5c259753a4bcf78ad26ebe1fae"
+    "rev": "1750e08d16bade35bae71d980abb8c21e8244b83"
   },
   "modelica": {
     "extensions": [],
@@ -1210,7 +1211,7 @@
   "nix": {
     "extensions": ["nix"],
     "repo": "https://github.com/numtide/tree-sitter-nix",
-    "rev": "654fda9a7791fb4f9e0268b929e290623ba0812a"
+    "rev": "381ec8d119d9d24fd345174e2dc7b2e90f5d2b05"
   },
   "norg": {
     "extensions": ["norg"],
@@ -1561,7 +1562,7 @@
   "rescript": {
     "extensions": ["res", "resi"],
     "repo": "https://github.com/rescript-lang/tree-sitter-rescript",
-    "rev": "d93f5cb4187bc233e8d76d2b19f4a2fe3084bce7"
+    "rev": "d23cd687d509a5f8adeda8207bae71f704da7c5b"
   },
   "rifleconf": {
     "repo": "https://github.com/purarue/tree-sitter-rifleconf",
@@ -1684,7 +1685,7 @@
     "license": "BSD-2-Clause",
     "extensions": ["sl"],
     "repo": "https://git.sr.ht/~xguerin/tree-sitter-slisp",
-    "rev": "b6acec50cdbfe0880b38fb3059de8aa9673d566e"
+    "rev": "2105d4c2e030d3db3d98c47634bb704862e114a9"
   },
   "smali": {
     "extensions": ["smali"],
@@ -1993,7 +1994,7 @@
   "vimdoc": {
     "extensions": ["txt"],
     "repo": "https://github.com/neovim/tree-sitter-vimdoc",
-    "rev": "cf5f03718e699c0e37e4f26a4417fb744c714ba2"
+    "rev": "b2d85c1f9d6a756d1d594c49f20cf1a6ee0da03a"
   },
   "vrl": {
     "extensions": ["vrl"],
@@ -2282,7 +2283,7 @@
   "moonbit": {
     "extensions": ["mbt", "mbti"],
     "repo": "https://github.com/moonbitlang/tree-sitter-moonbit",
-    "rev": "98afc8aa436f1dba3eb7f8bcd8a77322a5af7d33"
+    "rev": "6cf40c415f7627c118c5f3735175d00aa2fb59aa"
   },
   "motoko": {
     "ambiguous": { "mo": ["modelica"] },
@@ -2406,7 +2407,7 @@
     "extensions": ["sysml"],
     "license": "MIT",
     "repo": "https://gitlab.com/nomograph/tree-sitter-sysml",
-    "rev": "c979283820d9e9d0717c67a3383267552aab7920"
+    "rev": "caf0427e01162bc4fde0662c0abd3ba0e5aedcfb"
   },
   "systemtap": {
     "extensions": ["stp", "stpm"],
@@ -2434,7 +2435,7 @@
   "unison": {
     "extensions": ["u"],
     "repo": "https://github.com/kylegoetz/tree-sitter-unison",
-    "rev": "bd385224a50baa039d0390fc749be0a0a3071b75"
+    "rev": "b08375429ed3a226fd9ed2376c59960bfd3d70b5"
   },
   "vala": {
     "extensions": ["vala", "vapi"],
