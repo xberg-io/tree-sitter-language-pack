@@ -433,7 +433,7 @@
 | VHDL | [jpt13653903/tree-sitter-vhdl](https://github.com/jpt13653903/tree-sitter-vhdl) | 15 | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ |
 | Vhs | [grammar-grove/tree-sitter-vhs](https://github.com/grammar-grove/tree-sitter-vhs) | 15 | ✅ | ❌ | ❌ | ❌ | ❌ | n/a |
 | Vim | [tree-sitter-grammars/tree-sitter-vim](https://github.com/tree-sitter-grammars/tree-sitter-vim) | 15 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Vimdoc | [neovim/tree-sitter-vimdoc](https://github.com/neovim/tree-sitter-vimdoc) | 15 | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ |
+| Vimdoc | [neovim/tree-sitter-vimdoc](https://github.com/neovim/tree-sitter-vimdoc) | 15 | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ |
 | Vrl | [belltoy/tree-sitter-vrl](https://github.com/belltoy/tree-sitter-vrl) | 15 | ✅ | ✅ | ✅ | ✅ | ✅ | n/a |
 | Vue | [grammar-grove/tree-sitter-vue](https://github.com/grammar-grove/tree-sitter-vue) | 15 | ✅ | ✅ | ❌ | ✅ | ✅ | n/a |
 | Wast | [mkatychev/tree-sitter-wasm](https://github.com/mkatychev/tree-sitter-wasm) | 14 | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ |

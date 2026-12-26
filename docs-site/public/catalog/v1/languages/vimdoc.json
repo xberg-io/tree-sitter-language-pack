@@ -4,12 +4,13 @@
   "extensions": [
     "txt"
   ],
-  "grammar": "github.com/neovim/tree-sitter-vimdoc@cf5f03718e699c0e37e4f26a4417fb744c714ba2",
+  "grammar": "github.com/neovim/tree-sitter-vimdoc@b2d85c1f9d6a756d1d594c49f20cf1a6ee0da03a",
   "grammars": [
-    "github.com/neovim/tree-sitter-vimdoc@cf5f03718e699c0e37e4f26a4417fb744c714ba2"
+    "github.com/neovim/tree-sitter-vimdoc@b2d85c1f9d6a756d1d594c49f20cf1a6ee0da03a"
   ],
-  "queries_hash": "blake3:c179dd6a28c3976d976b0739816efccf5a7ca4a5dd9b7f5735b208ae578755d3",
+  "queries_hash": "blake3:f5e7fc5c88e6147baed3080fb2fb9feb373c9d868e51b8e5b2678dc442943e63",
   "query_kinds": [
+    "folds.scm",
     "highlights.scm",
     "injections.scm",
     "tags.scm"

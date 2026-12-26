@@ -5,11 +5,11 @@
     "mbt",
     "mbti"
   ],
-  "grammar": "github.com/moonbitlang/tree-sitter-moonbit@98afc8aa436f1dba3eb7f8bcd8a77322a5af7d33",
+  "grammar": "github.com/moonbitlang/tree-sitter-moonbit@6cf40c415f7627c118c5f3735175d00aa2fb59aa",
   "grammars": [
-    "github.com/moonbitlang/tree-sitter-moonbit@98afc8aa436f1dba3eb7f8bcd8a77322a5af7d33"
+    "github.com/moonbitlang/tree-sitter-moonbit@6cf40c415f7627c118c5f3735175d00aa2fb59aa"
   ],
-  "queries_hash": "blake3:5ff91fb530e8e5ccb49ecd51f372e1d425b54fbd2d2304d83ff836004bf44326",
+  "queries_hash": "blake3:dc38a10a15ca9acd9fc3d19e7fdfdcad35cfb4b950db6aec3855777474952914",
   "query_kinds": [
     "folds.scm",
     "highlights.scm",

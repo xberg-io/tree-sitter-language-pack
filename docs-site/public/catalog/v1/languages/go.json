@@ -4,11 +4,11 @@
   "extensions": [
     "go"
   ],
-  "grammar": "github.com/stefanvanburen/tree-sitter-go@cdcf601f23c1101bd614b7cd2077ca4801a4ff65",
+  "grammar": "github.com/stefanvanburen/tree-sitter-go@fde9a653e31cc9d2f35d41aeaec1599a4720efcb",
   "grammars": [
-    "github.com/stefanvanburen/tree-sitter-go@cdcf601f23c1101bd614b7cd2077ca4801a4ff65"
+    "github.com/stefanvanburen/tree-sitter-go@fde9a653e31cc9d2f35d41aeaec1599a4720efcb"
   ],
-  "queries_hash": "blake3:7f754606417259821c011b71c44834d025ffb71ad1de48edf06dc4c07c1c09cd",
+  "queries_hash": "blake3:e597d31096d182dce5f8fa9d6acc296c271d8722a4cfda1fc94bc985221dfe84",
   "query_kinds": [
     "highlights.scm",
     "tags.scm"

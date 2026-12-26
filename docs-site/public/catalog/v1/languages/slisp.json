@@ -4,11 +4,11 @@
   "extensions": [
     "sl"
   ],
-  "grammar": "git.sr.ht/~xguerin/tree-sitter-slisp@b6acec50cdbfe0880b38fb3059de8aa9673d566e",
+  "grammar": "git.sr.ht/~xguerin/tree-sitter-slisp@2105d4c2e030d3db3d98c47634bb704862e114a9",
   "grammars": [
-    "git.sr.ht/~xguerin/tree-sitter-slisp@b6acec50cdbfe0880b38fb3059de8aa9673d566e"
+    "git.sr.ht/~xguerin/tree-sitter-slisp@2105d4c2e030d3db3d98c47634bb704862e114a9"
   ],
-  "queries_hash": "blake3:8ac6a578cef050cfd4cfd3d39754520af25c602a333755ba50cd9af04a7807a1",
+  "queries_hash": "blake3:21aa5c92db4ab9c0b4cf9883560abea8405c6387ca8f8e780294c4bfda8f6289",
   "query_kinds": [
     "highlights.scm",
     "indents.scm",

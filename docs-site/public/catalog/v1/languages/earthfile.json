@@ -2,9 +2,9 @@
   "name": "earthfile",
   "aliases": [],
   "extensions": [],
-  "grammar": "github.com/glehmann/tree-sitter-earthfile@19724a996d344665aac0a3901badb2e278796bf7",
+  "grammar": "github.com/glehmann/tree-sitter-earthfile@64ab242bda32567a0107ecce6408eab0f77718fb",
   "grammars": [
-    "github.com/glehmann/tree-sitter-earthfile@19724a996d344665aac0a3901badb2e278796bf7"
+    "github.com/glehmann/tree-sitter-earthfile@64ab242bda32567a0107ecce6408eab0f77718fb"
   ],
   "queries_hash": "blake3:135e062309f9f6392a8145fb9c33587aceb4a261e80e11e578861be22a9fbb23",
   "query_kinds": [

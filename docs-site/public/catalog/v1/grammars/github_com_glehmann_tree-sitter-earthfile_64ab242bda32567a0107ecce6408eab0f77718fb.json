@@ -1,8 +1,8 @@
 {
   "kind": "git",
   "repo": "https://github.com/glehmann/tree-sitter-earthfile",
-  "rev": "19724a996d344665aac0a3901badb2e278796bf7",
-  "source_hash": "blake3:08920b23bbb5cf1544acadcdb916a12b1818b27091950309cd5ba2eb2ee9fd82",
+  "rev": "64ab242bda32567a0107ecce6408eab0f77718fb",
+  "source_hash": "blake3:f286b36fb8a1de7d4deec52505b1d42bcf6df3d89f80f4afbd181eb34f6c0191",
   "license": "MIT",
   "abi": 15,
   "patches": [],

@@ -4,11 +4,11 @@
   "extensions": [
     "jl"
   ],
-  "grammar": "github.com/tree-sitter-grammars/tree-sitter-julia@9b92fddcedb55003b32601238653b121bc46f544",
+  "grammar": "github.com/tree-sitter-grammars/tree-sitter-julia@6a23d82eed30a608be3092a3097f0cb9ea7c8ffb",
   "grammars": [
-    "github.com/tree-sitter-grammars/tree-sitter-julia@9b92fddcedb55003b32601238653b121bc46f544"
+    "github.com/tree-sitter-grammars/tree-sitter-julia@6a23d82eed30a608be3092a3097f0cb9ea7c8ffb"
   ],
-  "queries_hash": "blake3:063fdf3a276628fa4aff1bbd323a19414e30672291d8828441fcab647fa28ff0",
+  "queries_hash": "blake3:5d11594a3541d86b8f8edce29a3ef220c70e0c34e6b614bd2cc92a7c0ddcafcb",
   "query_kinds": [
     "highlights.scm",
     "injections.scm",

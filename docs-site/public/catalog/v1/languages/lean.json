@@ -4,9 +4,9 @@
   "extensions": [
     "lean"
   ],
-  "grammar": "github.com/Julian/tree-sitter-lean@eb87b4b1387e7962652075f5d1506119a8dfdea4",
+  "grammar": "github.com/Julian/tree-sitter-lean@c7642ea8d749a4b03c836afeb339601426c9ab0b",
   "grammars": [
-    "github.com/Julian/tree-sitter-lean@eb87b4b1387e7962652075f5d1506119a8dfdea4"
+    "github.com/Julian/tree-sitter-lean@c7642ea8d749a4b03c836afeb339601426c9ab0b"
   ],
   "queries_hash": "blake3:e9a9a1ed536be6a8c7b11e668bd0ff7ec7778bf5579cd0a761df3a0de7f81f47",
   "query_kinds": [

@@ -1,8 +1,8 @@
 {
   "kind": "git",
   "repo": "https://github.com/tree-sitter/tree-sitter-c-sharp",
-  "rev": "d029bdbb8484e1fcbf87fc702cf269a9dfb3539f",
-  "source_hash": "blake3:84962ba84b1d1cbaec96084bb3f35919e1424b5260c2447fb624d9e5884f9288",
+  "rev": "5d0a9d993d8b6d0c531979d3d27158c17a033679",
+  "source_hash": "blake3:7ba477a2b9b1c1a282412e0da52b6da259db0a1c5681b6eaf150d5097d8033e1",
   "license": "MIT",
   "abi": 15,
   "patches": [],

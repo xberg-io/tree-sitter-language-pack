@@ -1,8 +1,8 @@
 {
   "kind": "git",
   "repo": "https://github.com/neovim/tree-sitter-vimdoc",
-  "rev": "cf5f03718e699c0e37e4f26a4417fb744c714ba2",
-  "source_hash": "blake3:289c3c122d75a41d56cd386206bdd5b63c970f5baaf1cca663aabaf6b8b58f58",
+  "rev": "b2d85c1f9d6a756d1d594c49f20cf1a6ee0da03a",
+  "source_hash": "blake3:17525c3ee8d829f0dceb33f100e27098b92ad227640df87686cc8f460d95c2ec",
   "license": "Apache-2.0",
   "abi": 15,
   "patches": [],
