@@ -491,7 +491,7 @@
     "rev": "00b307fd787bac70264c9d4b1e742fe34a2c6c73"
   },
   "epics_msi_template": {
-    "extensions": ["epics-msi-template"],
+    "extensions": [],
     "license": "MIT",
     "repo": "https://github.com/grammar-grove/tree-sitter-epics-msi-template",
     "rev": "6b66e7bf3c5dcb851253cf7d304d27b2aec663ec"
