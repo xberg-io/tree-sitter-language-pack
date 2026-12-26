@@ -45,7 +45,7 @@
     }
   },
   "jobs": {
-    "clone-vendors": "3b51d93124e95f2a318f8992c9972fa522bd81b63a5fe00cb0713069e76a1cce",
+    "clone-vendors": "2a3df09371533f15d1696e5f1c26c49e41b9fc396ce7fc1647f9fe0699ec14b8",
     "build-e2e-bundles": "2d350336e670320402bb6a279d809bd4be6b24766f646e0f3fde1a68f3f03746",
     "changes": "4266675edf2c63e2486df3313508584eefcc0aa26b608daec1d06d7187e38694",
     "build-ffi": "43a3e4c4262557c4bc0ceb7077d5a922ede7e6deed465a90db1ab5efc7610b20",
@@ -74,7 +74,7 @@
       "job": "clone-vendors",
       "reason": "Select the canonical mise CLI and reject stale global executables.",
       "previous_job_sha256": "b51502efd40dc2a674b2da9793ad0f53e9b74cdc7e6fe237ce72bf01d0090334",
-      "job_sha256": "3b51d93124e95f2a318f8992c9972fa522bd81b63a5fe00cb0713069e76a1cce",
+      "job_sha256": "2a3df09371533f15d1696e5f1c26c49e41b9fc396ce7fc1647f9fe0699ec14b8",
       "previous_step_count": 179,
       "step_count": 177
     },

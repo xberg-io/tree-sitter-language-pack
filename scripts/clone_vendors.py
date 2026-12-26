@@ -176,6 +176,15 @@ def _save_cache_manifest(manifest: dict[str, str]) -> None:
     CACHE_MANIFEST_FILE.write_text(dumps(manifest, indent=2, sort_keys=True) + "\n")
 
 
+def _vendoring_scripts_hash() -> str:
+    """Hash the scripts that decide what a vendored grammar contains."""
+    scripts = Path(__file__).resolve().parent
+    digest = hashlib.sha256()
+    for path in sorted([scripts / "clone_vendors.py", *scripts.glob("_vendor_*.py")]):
+        digest.update(path.read_bytes())
+    return digest.hexdigest()
+
+
 def _language_cache_key(language_definition: LanguageDict) -> str:
     """Produce a deterministic cache key for a language definition.
 
@@ -194,6 +203,7 @@ def _language_cache_key(language_definition: LanguageDict) -> str:
         str(language_definition.get("generate", False)),
         str(language_definition.get("abi_version", DEFAULT_ABI_VERSION)),
         _local_grammar_content_hash(local) if local else "",
+        _vendoring_scripts_hash(),
     ]
     if language_definition.get("force_generate", False):
         parts.append("force_generate")

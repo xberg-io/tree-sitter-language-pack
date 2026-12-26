@@ -516,7 +516,7 @@ jobs:
         uses: actions/cache@v6
         with:
           path: parsers
-          key: parsers-shard${{ matrix.shard }}of4-${{ hashFiles('sources/language_definitions.json') }}
+          key: parsers-shard${{ matrix.shard }}of4-${{ hashFiles('sources/language_definitions.json', 'scripts/clone_vendors.py', 'scripts/_vendor_*.py') }}
           restore-keys: |
             parsers-shard${{ matrix.shard }}of4-
 

@@ -54,7 +54,7 @@ jobs:
         uses: actions/cache@v6
         with:
           path: parsers
-          key: parsers-${{ hashFiles('sources/language_definitions.json') }}
+          key: parsers-${{ hashFiles('sources/language_definitions.json', 'scripts/clone_vendors.py', 'scripts/_vendor_*.py') }}
           restore-keys: |
             parsers-
 
