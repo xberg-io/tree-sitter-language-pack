@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-angular",
+  "rev": "56353fd724906c3e30048981ccec64778ea13ba4",
+  "source_hash": "blake3:76bae18f464a9419de3b8a7e9b32df7c4948c942f6ecca962731808676612d91",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "angular"
+  ],
+  "status": "maintained"
+}

@@ -243,7 +243,7 @@ Of 424 languages: tags: **312**, not applicable: **112**, grammar blocked: **0**
 | Lua Format String (`lua_format_string`) | Not applicable | Lua string.format syntax injected inside a string literal; it declares nothing |
 | Luadoc (`luadoc`) | Tags | class, enum, type |
 | Luap (`luap`) | Not applicable | Lua pattern (regex-like) strings; no declarations |
-| Luau (`luau`) | Tags | constant, field, function, method, type, variable |
+| Luau (`luau`) | Tags | class, constant, field, function, method, type, variable |
 | M68k (`m68k`) | Tags | constant, label, macro |
 | Magik (`magik`) | Tags | constant, function, method, variable |
 | Mail (`mail`) | Not applicable | an RFC 5322 message: header fields and body text, where header names select metadata rather than declare symbols |

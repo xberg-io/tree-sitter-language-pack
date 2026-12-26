@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-squirrel",
+  "rev": "2c0ddebc48fdf14a2e1e7df19b625c26fc263a00",
+  "source_hash": "blake3:bcfd36d04fc437dc3c264e8318434b6dd27dc010889bcdde5b469df0f31bc28e",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "squirrel"
+  ],
+  "status": "maintained"
+}

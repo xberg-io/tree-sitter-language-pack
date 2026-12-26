@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-cooklang",
+  "rev": "62a7e2d9b03b1ef875290c9c38ac5ef008f9f08b",
+  "source_hash": "blake3:30bc27fd4b91a1254a3d2a8dda548516222e721d054ff3321dfbe769af920b56",
+  "license": "ISC AND MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "cooklang"
+  ],
+  "status": "maintained"
+}

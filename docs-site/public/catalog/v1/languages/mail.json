@@ -4,9 +4,9 @@
   "extensions": [
     "eml"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-mail@d278c4ad9e636c84477130e90cb008fb983a7bf8",
+  "grammar": "github.com/grammar-grove/tree-sitter-mail@c1c2279e14c603a3ad5b7860e84f3dd9747c0ed3",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-mail@d278c4ad9e636c84477130e90cb008fb983a7bf8"
+    "github.com/grammar-grove/tree-sitter-mail@c1c2279e14c603a3ad5b7860e84f3dd9747c0ed3"
   ],
   "queries_hash": "blake3:edb74978a4e967b0a5b653345170ac7f65002f383e63eefaccfe94661c4a1dd3",
   "query_kinds": [

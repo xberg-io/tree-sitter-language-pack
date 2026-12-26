@@ -4,11 +4,11 @@
   "extensions": [
     "wgsl"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-wgsl@da6e2faca9998c54a25b279c4f348123c321c8d1",
+  "grammar": "github.com/grammar-grove/tree-sitter-wgsl@b0d79a07d479fd39e8e3eaffc5a217af0e0594be",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-wgsl@da6e2faca9998c54a25b279c4f348123c321c8d1"
+    "github.com/grammar-grove/tree-sitter-wgsl@b0d79a07d479fd39e8e3eaffc5a217af0e0594be"
   ],
-  "queries_hash": "blake3:41b516be9609ce32a6e118523153bfe719fde170029895c4ca1aaec9c6a66f70",
+  "queries_hash": "blake3:1d73d7fdb8969c48e6bde7c5cf61a08f8d31f38c083b13cb9f5accda99e87bee",
   "query_kinds": [
     "folds.scm",
     "highlights.scm",

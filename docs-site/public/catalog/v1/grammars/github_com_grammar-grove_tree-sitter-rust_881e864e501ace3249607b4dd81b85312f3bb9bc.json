@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-rust",
+  "rev": "881e864e501ace3249607b4dd81b85312f3bb9bc",
+  "source_hash": "blake3:f2bd61a682b4bcaed0bf6a14e85783e1a6ef0674895f16decf486f07171c5d80",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "rust"
+  ],
+  "status": "maintained"
+}

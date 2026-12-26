@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-flatbuffers",
+  "rev": "d317e585cc8c18e319c5372115f593983e6287a1",
+  "source_hash": "blake3:996c88ade60e0575e650892ff640f98d881fd63526ddfe8e4703c15862caa162",
+  "license": "Apache-2.0 AND MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "flatbuffers"
+  ],
+  "status": "maintained"
+}

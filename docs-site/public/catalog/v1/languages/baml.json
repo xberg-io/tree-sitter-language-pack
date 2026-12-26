@@ -4,9 +4,9 @@
   "extensions": [
     "baml"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-baml@ba3029c7902820b39a453836873f019a7d0dc15a",
+  "grammar": "github.com/grammar-grove/tree-sitter-baml@41fcbc24fb035ca0104662d828fa8a93efde0536",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-baml@ba3029c7902820b39a453836873f019a7d0dc15a"
+    "github.com/grammar-grove/tree-sitter-baml@41fcbc24fb035ca0104662d828fa8a93efde0536"
   ],
   "queries_hash": "blake3:85cfc511f31568344a56ea48b8e8e9c75a45dace53e17fedce4024056f59fc15",
   "query_kinds": [

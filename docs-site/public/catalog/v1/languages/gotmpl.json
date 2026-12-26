@@ -4,11 +4,11 @@
   "extensions": [
     "gotmpl"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-gotmpl@a840d76a0d50046d74d939a40f9ca062707aa78b",
+  "grammar": "github.com/grammar-grove/tree-sitter-gotmpl@c7b95c85b26bcf52c892bfb8f40f6bddc69ce9fa",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-gotmpl@a840d76a0d50046d74d939a40f9ca062707aa78b"
+    "github.com/grammar-grove/tree-sitter-gotmpl@c7b95c85b26bcf52c892bfb8f40f6bddc69ce9fa"
   ],
-  "queries_hash": "blake3:6b91c5b5c91de0da51e2406b6d40b118b824a500abdb0c58eac067187062a20d",
+  "queries_hash": "blake3:e70d10cba83a76df0843ee1dfee18eb1864a4eeb93f12b3653eb401434da75d4",
   "query_kinds": [
     "highlights.scm",
     "tags.scm"

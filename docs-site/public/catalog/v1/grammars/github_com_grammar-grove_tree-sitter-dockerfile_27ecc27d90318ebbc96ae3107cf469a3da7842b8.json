@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-dockerfile",
+  "rev": "27ecc27d90318ebbc96ae3107cf469a3da7842b8",
+  "source_hash": "blake3:d95e891f615d6ee5588ac701c484b0744210ff591164db5d53f4a0051fabbe02",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "dockerfile"
+  ],
+  "status": "maintained"
+}

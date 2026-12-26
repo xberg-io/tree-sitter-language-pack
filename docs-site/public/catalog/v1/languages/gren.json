@@ -4,14 +4,13 @@
   "extensions": [
     "gren"
   ],
-  "grammar": "github.com/gren-lang/tree-sitter-gren@cecd8ce9b18f1803d37682f33b6224978fd04d31",
+  "grammar": "github.com/grammar-grove/tree-sitter-gren@18835cdb7df5400d0db0e129331a10c17709b190",
   "grammars": [
-    "github.com/gren-lang/tree-sitter-gren@cecd8ce9b18f1803d37682f33b6224978fd04d31"
+    "github.com/grammar-grove/tree-sitter-gren@18835cdb7df5400d0db0e129331a10c17709b190"
   ],
-  "queries_hash": "blake3:145f881353be815d21752dff3c5d2dd188afa84dd884d78a1b868c73b74b13b0",
+  "queries_hash": "blake3:ab0141308b12e7bcec5e889b0ab03020d9d1c137f5f898506f721d0f47084fe8",
   "query_kinds": [
     "highlights.scm",
-    "indents.scm",
     "injections.scm",
     "locals.scm",
     "tags.scm"

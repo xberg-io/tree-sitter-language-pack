@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-yul",
+  "rev": "e8490c5e0fd2df64dad97510c1ba3d733c5426b2",
+  "source_hash": "blake3:59bfa5512f24d7ac026feec0f213e2714f67f04f125d9c35a140299e6b63d0f8",
+  "license": "ISC AND MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "yul"
+  ],
+  "status": "maintained"
+}

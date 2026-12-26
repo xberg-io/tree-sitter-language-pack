@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-m68k",
+  "rev": "26d1105f0893a88ec50ddda4b59edf7683e1f194",
+  "source_hash": "blake3:7176f7d7f75c91e594357632ab3190cf6e984ffa20affec8a4ed3f1bf7fa660f",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "m68k"
+  ],
+  "status": "maintained"
+}

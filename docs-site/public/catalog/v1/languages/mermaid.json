@@ -5,11 +5,11 @@
     "mmd",
     "mermaid"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-mermaid@932e4e6779b630b9a943346a0aeaf8148f8cf1c0",
+  "grammar": "github.com/grammar-grove/tree-sitter-mermaid@5e94d47e49bfa76cb8e1ef1b2b798d7410075b64",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-mermaid@932e4e6779b630b9a943346a0aeaf8148f8cf1c0"
+    "github.com/grammar-grove/tree-sitter-mermaid@5e94d47e49bfa76cb8e1ef1b2b798d7410075b64"
   ],
-  "queries_hash": "blake3:68a1e244a92bee38613f6b2fe03f0ac4e6d220e55b281a5a24c24305bfce9601",
+  "queries_hash": "blake3:a5e3b42cf79ea039f759236c93e8006ae9770e4917aa3f22c7b2ac4b813cb327",
   "query_kinds": [
     "highlights.scm",
     "injections.scm"

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-luadoc",
+  "rev": "ac407abc8cbafc22e2864ffeb3aa76decc01952c",
+  "source_hash": "blake3:5901f1ce207f449a449769c579c628e19e50851eb47496ce750a008fde63a7c3",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "luadoc"
+  ],
+  "status": "maintained"
+}

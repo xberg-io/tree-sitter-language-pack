@@ -2,9 +2,9 @@
   "name": "requirements",
   "aliases": [],
   "extensions": [],
-  "grammar": "github.com/grammar-grove/tree-sitter-requirements@10ed55fd6ee2cb402ccda8420e185f615723c4b4",
+  "grammar": "github.com/grammar-grove/tree-sitter-requirements@2e76a810e9f8b1dbc0bf259a8c6b286f989457db",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-requirements@10ed55fd6ee2cb402ccda8420e185f615723c4b4"
+    "github.com/grammar-grove/tree-sitter-requirements@2e76a810e9f8b1dbc0bf259a8c6b286f989457db"
   ],
   "queries_hash": "blake3:7f07f3f92e6cbc90aefecefe8d29581894e9536ffdf9f5469e341ca2b0b8bea6",
   "query_kinds": [

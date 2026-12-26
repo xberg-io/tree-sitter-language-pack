@@ -4,9 +4,9 @@
   "extensions": [
     "http"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-http@ae1201e1a8a5d667391988b48e88a1742143faba",
+  "grammar": "github.com/grammar-grove/tree-sitter-http@a1922c7cd24544646b94262da3367c575f8c4d3d",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-http@ae1201e1a8a5d667391988b48e88a1742143faba"
+    "github.com/grammar-grove/tree-sitter-http@a1922c7cd24544646b94262da3367c575f8c4d3d"
   ],
   "queries_hash": "blake3:7956b230fd3928a92d7aed6529e99877f3462248c299c92a461517d19ebcb8c2",
   "query_kinds": [

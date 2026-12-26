@@ -2,9 +2,9 @@
   "name": "gitcommit",
   "aliases": [],
   "extensions": [],
-  "grammar": "github.com/grammar-grove/tree-sitter-gitcommit@1b13a663acd3a4b881b8e56ee22d83ab7cab289e",
+  "grammar": "github.com/grammar-grove/tree-sitter-gitcommit@64dc262fae2f6d9ce457a5817012f675ae8d2f99",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-gitcommit@1b13a663acd3a4b881b8e56ee22d83ab7cab289e"
+    "github.com/grammar-grove/tree-sitter-gitcommit@64dc262fae2f6d9ce457a5817012f675ae8d2f99"
   ],
   "queries_hash": "blake3:2cf1134b0605cee2641c32083b62732d56fce2781963b48d1e1f1260f06b142e",
   "query_kinds": [

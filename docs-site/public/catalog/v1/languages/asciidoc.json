@@ -5,11 +5,11 @@
     "adoc",
     "asciidoc"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-asciidoc/tree-sitter-asciidoc@d157c329d814498b66045f98c103cf8c5b74f22a",
+  "grammar": "github.com/grammar-grove/tree-sitter-asciidoc/tree-sitter-asciidoc@8558964db4dc77047b48f8d6edf27fdec76ae040",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-asciidoc/tree-sitter-asciidoc@d157c329d814498b66045f98c103cf8c5b74f22a"
+    "github.com/grammar-grove/tree-sitter-asciidoc/tree-sitter-asciidoc@8558964db4dc77047b48f8d6edf27fdec76ae040"
   ],
-  "queries_hash": "blake3:6be207058afc04b5e9efa58c0a6da01bfbf8ad54c4c01de8b378322c610c3f63",
+  "queries_hash": "blake3:ccfb7b86fd5fea6dde2fb70197e4be5317ee3f8a2ca5974691e7ac7957c7b1b6",
   "query_kinds": [
     "highlights.scm",
     "injections.scm",

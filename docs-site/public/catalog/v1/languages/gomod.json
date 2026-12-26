@@ -4,9 +4,9 @@
   "extensions": [
     "mod"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-gomod@0c556efe3560d9c45805cb23e6ba802101773b13",
+  "grammar": "github.com/grammar-grove/tree-sitter-gomod@bf2400dc13ed27dde0016f6cb696ef458864dab4",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-gomod@0c556efe3560d9c45805cb23e6ba802101773b13"
+    "github.com/grammar-grove/tree-sitter-gomod@bf2400dc13ed27dde0016f6cb696ef458864dab4"
   ],
   "queries_hash": "blake3:78b070e32478f6cebbef723969dd2b4858147dc139162ee816a68b4708d8224e",
   "query_kinds": [

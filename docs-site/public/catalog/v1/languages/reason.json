@@ -4,11 +4,11 @@
   "extensions": [
     "rei"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-reason@696aabe53c7297faae6265f702489749eec716e1",
+  "grammar": "github.com/grammar-grove/tree-sitter-reason@ce01e58964c25ab5e1aeb181462238279de2c7c5",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-reason@696aabe53c7297faae6265f702489749eec716e1"
+    "github.com/grammar-grove/tree-sitter-reason@ce01e58964c25ab5e1aeb181462238279de2c7c5"
   ],
-  "queries_hash": "blake3:da4feddc2113135b4f7c3afa9361f8aaaf0558d1c7e67f36fa53e0117ceb0930",
+  "queries_hash": "blake3:5e31a56e296448551f11709b7f34dadeb020a5d2b8b64df8cf2baf128b6b63a6",
   "query_kinds": [
     "highlights.scm",
     "injections.scm",

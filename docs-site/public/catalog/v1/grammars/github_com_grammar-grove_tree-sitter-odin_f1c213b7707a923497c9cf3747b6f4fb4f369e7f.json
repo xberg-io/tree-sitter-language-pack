@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-odin",
+  "rev": "f1c213b7707a923497c9cf3747b6f4fb4f369e7f",
+  "source_hash": "blake3:dbf7106fa3455ab55bb8e8e3cace4bdb08d7a5f4a53d56fb1d896e394cb9c7f1",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "odin"
+  ],
+  "status": "maintained"
+}

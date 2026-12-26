@@ -4,11 +4,11 @@
   "extensions": [
     "bq"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-sql-bigquery@9d2b8f82de61379b8d4e09b5554b6acdeade62a0",
+  "grammar": "github.com/grammar-grove/tree-sitter-sql-bigquery@90beb1efd068f8dd69fd60187aaff997c0caf130",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-sql-bigquery@9d2b8f82de61379b8d4e09b5554b6acdeade62a0"
+    "github.com/grammar-grove/tree-sitter-sql-bigquery@90beb1efd068f8dd69fd60187aaff997c0caf130"
   ],
-  "queries_hash": "blake3:9f3cdf71774a60125afdaf0b5187c3478e20bc70e3777b424e0c61c8b9fea5b0",
+  "queries_hash": "blake3:87099a9f43dcd2fb61d6079571827e60851fd0963d3b77d5728976a2177b50b4",
   "query_kinds": [
     "highlights.scm",
     "tags.scm"

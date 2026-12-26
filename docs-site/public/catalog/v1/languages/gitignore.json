@@ -6,9 +6,9 @@
   "extensions": [
     "gitignore"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-gitignore@c0869fa0e5757877c70c38298f6cddd09bb2416a",
+  "grammar": "github.com/grammar-grove/tree-sitter-gitignore@a43633db711cbd66c912c92c9c59a2117888e4f2",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-gitignore@c0869fa0e5757877c70c38298f6cddd09bb2416a"
+    "github.com/grammar-grove/tree-sitter-gitignore@a43633db711cbd66c912c92c9c59a2117888e4f2"
   ],
   "queries_hash": "blake3:e4057b78da07e69f66dbc7b2b03e28e759b1c212e2e53f9549f1653da4ee59d5",
   "query_kinds": [

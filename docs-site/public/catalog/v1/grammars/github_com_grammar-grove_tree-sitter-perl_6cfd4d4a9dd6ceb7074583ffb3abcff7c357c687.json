@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-perl",
+  "rev": "6cfd4d4a9dd6ceb7074583ffb3abcff7c357c687",
+  "source_hash": "blake3:9439dcf67776005422e91f81ab270ed7243f3c111c4790f537ea9a0620ae2c3a",
+  "license": "MIT AND BSD-3-Clause AND Artistic-1.0-Perl",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "perl"
+  ],
+  "status": "maintained"
+}

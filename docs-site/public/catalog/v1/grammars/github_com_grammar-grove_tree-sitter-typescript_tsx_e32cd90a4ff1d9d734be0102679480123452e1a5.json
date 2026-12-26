@@ -1,0 +1,14 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-typescript",
+  "rev": "e32cd90a4ff1d9d734be0102679480123452e1a5",
+  "directory": "tsx",
+  "source_hash": "blake3:3cbe4adc6001daf59eed9ec55d919cceb2b483dcf02c893f3ec0ff20e7a37730",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "tsx"
+  ],
+  "status": "maintained"
+}

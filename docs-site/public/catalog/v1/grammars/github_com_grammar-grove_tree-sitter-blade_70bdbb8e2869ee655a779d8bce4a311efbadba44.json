@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-blade",
+  "rev": "70bdbb8e2869ee655a779d8bce4a311efbadba44",
+  "source_hash": "blake3:d9412b7db939e4defb9ab85421965e302619f7ab9e2b9e74ef79d739e8b564af",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "blade"
+  ],
+  "status": "maintained"
+}

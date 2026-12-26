@@ -4,9 +4,9 @@
   "extensions": [
     "rst"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-rst@31735e800d14cb06a8057e0e5827db557ff9036f",
+  "grammar": "github.com/grammar-grove/tree-sitter-rst@48e833d839da311b2cc0a8213ded666c80dc0f50",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-rst@31735e800d14cb06a8057e0e5827db557ff9036f"
+    "github.com/grammar-grove/tree-sitter-rst@48e833d839da311b2cc0a8213ded666c80dc0f50"
   ],
   "queries_hash": "blake3:bb05db6d25dd1b57888dd6e923467d14a36fd58c50a4dcbc5746ef3dc27e977d",
   "query_kinds": [

@@ -4,11 +4,11 @@
   "extensions": [
     "luau"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-luau@bd06ef52857b668ff70abb80a91bb648ed5494aa",
+  "grammar": "github.com/grammar-grove/tree-sitter-luau@943ef940abfb95451c9b966fe6f670cf05886501",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-luau@bd06ef52857b668ff70abb80a91bb648ed5494aa"
+    "github.com/grammar-grove/tree-sitter-luau@943ef940abfb95451c9b966fe6f670cf05886501"
   ],
-  "queries_hash": "blake3:e7987344811eddbb87e3cdaafe9735041dc5516a40e35f51a5123f4fe1163399",
+  "queries_hash": "blake3:c3887f73fb785469de707f7d4157fa4ca3798fa7b29c132a4ffe7fa19f355e81",
   "query_kinds": [
     "folds.scm",
     "highlights.scm",
@@ -19,6 +19,7 @@
   ],
   "tags_status": "tags",
   "tags_kinds": [
+    "class",
     "constant",
     "field",
     "function",

@@ -5,9 +5,9 @@
     "eex",
     "leex"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-eex@f1c0f2bee53109d49374f6e2962432d18a00a17d",
+  "grammar": "github.com/grammar-grove/tree-sitter-eex@2902998bc6a61fc19178a57a792807c245d9429b",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-eex@f1c0f2bee53109d49374f6e2962432d18a00a17d"
+    "github.com/grammar-grove/tree-sitter-eex@2902998bc6a61fc19178a57a792807c245d9429b"
   ],
   "queries_hash": "blake3:926199c33be82369de8f63608c57e94def201217a7d831871ec2d532a887f5d4",
   "query_kinds": [

@@ -1,0 +1,14 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-xml",
+  "rev": "d5871c451d5860a70425d1b564cece4ff238b54a",
+  "directory": "dtd",
+  "source_hash": "blake3:e78331641269f94a1a8d2941164aadf5f45e26b34b8f3e48c555f9c4e5207920",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "dtd"
+  ],
+  "status": "maintained"
+}

@@ -4,9 +4,9 @@
   "extensions": [
     "purs"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-purescript@674740cfbc9dbcece4b3b8a552ba28d0f30f3208",
+  "grammar": "github.com/grammar-grove/tree-sitter-purescript@2f4371127b7c00afcd45407129d3232de9b889bd",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-purescript@674740cfbc9dbcece4b3b8a552ba28d0f30f3208"
+    "github.com/grammar-grove/tree-sitter-purescript@2f4371127b7c00afcd45407129d3232de9b889bd"
   ],
   "queries_hash": "blake3:9ad25501d9455356b525cda9f7af8dc3dedcd0ebc93c4a153f487430221f5a00",
   "query_kinds": [

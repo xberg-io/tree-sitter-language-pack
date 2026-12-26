@@ -4,11 +4,11 @@
   "extensions": [
     "rs"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-rust@8664a35738b5c0ade2a8e1fc57258124cc6f77ca",
+  "grammar": "github.com/grammar-grove/tree-sitter-rust@881e864e501ace3249607b4dd81b85312f3bb9bc",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-rust@8664a35738b5c0ade2a8e1fc57258124cc6f77ca"
+    "github.com/grammar-grove/tree-sitter-rust@881e864e501ace3249607b4dd81b85312f3bb9bc"
   ],
-  "queries_hash": "blake3:edb836ffec19b7812ff93743e5ad0448858db023f4b142e6600dae1c1d7de946",
+  "queries_hash": "blake3:c78dfeb10e015b53077d4cdf88ddd410a7d10441173d3e7c16338f5e355e1bfb",
   "query_kinds": [
     "highlights.scm",
     "injections.scm",

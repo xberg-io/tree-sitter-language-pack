@@ -2,11 +2,11 @@
   "name": "htmldjango",
   "aliases": [],
   "extensions": [],
-  "grammar": "github.com/interdependence/tree-sitter-htmldjango@a10318892603d9a0b925df7cc7771a840304b997",
+  "grammar": "github.com/grammar-grove/tree-sitter-htmldjango@e5c4a6b327a89162f23ff77f8b3e37fb7e8303d4",
   "grammars": [
-    "github.com/interdependence/tree-sitter-htmldjango@a10318892603d9a0b925df7cc7771a840304b997"
+    "github.com/grammar-grove/tree-sitter-htmldjango@e5c4a6b327a89162f23ff77f8b3e37fb7e8303d4"
   ],
-  "queries_hash": "blake3:18466194c8765a0b46b22490e1127110ebbf7310d927d05274d89b45c822a5c8",
+  "queries_hash": "blake3:d9e1a1ba078b5618a8e106f59257fb6a4d2e0f669c5168c81807c9e8dce0ce8d",
   "query_kinds": [
     "highlights.scm",
     "injections.scm",

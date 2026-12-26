@@ -4,9 +4,9 @@
   "extensions": [
     "java"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-java@a4f44aee1e8bb89fabae9421a84c7e66e8e641b0",
+  "grammar": "github.com/grammar-grove/tree-sitter-java@f1660d43a6e9ebb7a0e361450a07ca81f326edab",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-java@a4f44aee1e8bb89fabae9421a84c7e66e8e641b0"
+    "github.com/grammar-grove/tree-sitter-java@f1660d43a6e9ebb7a0e361450a07ca81f326edab"
   ],
   "queries_hash": "blake3:4082ed7caba7676d0b0356f5dd3190e1a3b7ef2d21fe89bc7bf4a7bff50d9e40",
   "query_kinds": [

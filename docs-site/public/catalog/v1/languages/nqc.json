@@ -4,11 +4,11 @@
   "extensions": [
     "nqc"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-nqc@d220da15321b800adef7cd5d0e792b629f1ed18c",
+  "grammar": "github.com/grammar-grove/tree-sitter-nqc@4effa3a9107f3d584b4e0c15bb91d489dda633b0",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-nqc@d220da15321b800adef7cd5d0e792b629f1ed18c"
+    "github.com/grammar-grove/tree-sitter-nqc@4effa3a9107f3d584b4e0c15bb91d489dda633b0"
   ],
-  "queries_hash": "blake3:85d345bde8ea77222dc519494a591623a64921a3c6a246445f7f169880455712",
+  "queries_hash": "blake3:ee8ff8e91eeb4be60fc0ef5677c0537384b3cc277ff533e93fde9537000cab72",
   "query_kinds": [
     "highlights.scm",
     "tags.scm"

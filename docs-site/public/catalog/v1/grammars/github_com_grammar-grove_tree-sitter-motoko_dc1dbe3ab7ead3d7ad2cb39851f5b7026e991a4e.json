@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-motoko",
+  "rev": "dc1dbe3ab7ead3d7ad2cb39851f5b7026e991a4e",
+  "source_hash": "blake3:3ef1fbbd29a460276783281ada1be75eb9c11279d937520b4547cfd8e4d9d5cd",
+  "license": "Apache-2.0 AND MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "motoko"
+  ],
+  "status": "maintained"
+}

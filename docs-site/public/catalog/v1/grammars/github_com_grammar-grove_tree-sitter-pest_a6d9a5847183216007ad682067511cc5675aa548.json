@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-pest",
+  "rev": "a6d9a5847183216007ad682067511cc5675aa548",
+  "source_hash": "blake3:a4719e36d914d4efc297d43423ce3081dee0354e04e15ad8dc58e241161c64fd",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "pest"
+  ],
+  "status": "maintained"
+}

@@ -5,9 +5,9 @@
     "lds",
     "ld"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-linkerscript@5f5eea34848e1b7e8d200d80e68bafd0644474f4",
+  "grammar": "github.com/grammar-grove/tree-sitter-linkerscript@6b3b500bcebc7408e6f22081088c268f12690914",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-linkerscript@5f5eea34848e1b7e8d200d80e68bafd0644474f4"
+    "github.com/grammar-grove/tree-sitter-linkerscript@6b3b500bcebc7408e6f22081088c268f12690914"
   ],
   "queries_hash": "blake3:e984af91977d22defadbe533e0cdc5ae00816dcd850e51077ee4466e17cfc6b8",
   "query_kinds": [

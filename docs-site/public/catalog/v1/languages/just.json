@@ -4,11 +4,11 @@
   "extensions": [
     "just"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-just@6e3b149e3dbe90db5474409e3d93b876030b4f60",
+  "grammar": "github.com/grammar-grove/tree-sitter-just@de481af9ba15c19e19b1d533544f2dace3613f8c",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-just@6e3b149e3dbe90db5474409e3d93b876030b4f60"
+    "github.com/grammar-grove/tree-sitter-just@de481af9ba15c19e19b1d533544f2dace3613f8c"
   ],
-  "queries_hash": "blake3:a4a73f65a8295f87c4f74e440a1a7b59e59eb55a01dbd2bbb9d5a1d8fc86bfc0",
+  "queries_hash": "blake3:731c0bab047c8f2d2876bf284f9cfca578f7651fec5a7de665c4c8ecba2e6b4f",
   "query_kinds": [
     "folds.scm",
     "highlights.scm",

@@ -4,9 +4,9 @@
   "extensions": [
     "dart"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-dart@61f630a0b31802abb5cbac4161e6d5597d1e32b6",
+  "grammar": "github.com/grammar-grove/tree-sitter-dart@a9c2ed00c11686945e4f0a38b7dd270ccb975e22",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-dart@61f630a0b31802abb5cbac4161e6d5597d1e32b6"
+    "github.com/grammar-grove/tree-sitter-dart@a9c2ed00c11686945e4f0a38b7dd270ccb975e22"
   ],
   "queries_hash": "blake3:774e072a804cc91d845a38aa17644fac6157b5b92fd9260e4ca6e1900e41fda2",
   "query_kinds": [

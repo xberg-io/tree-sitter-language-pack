@@ -4,9 +4,9 @@
   "extensions": [
     "beancount"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-beancount@231bbe43f9f9384514d4bfb04ef2b633b141b0dd",
+  "grammar": "github.com/grammar-grove/tree-sitter-beancount@2b961b0c5b1aba31dff0b8a1a7480f388e8c9635",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-beancount@231bbe43f9f9384514d4bfb04ef2b633b141b0dd"
+    "github.com/grammar-grove/tree-sitter-beancount@2b961b0c5b1aba31dff0b8a1a7480f388e8c9635"
   ],
   "queries_hash": "blake3:24d9018d9ec42203a9924846f5d07e6a7d9f91ae6b2bb9fdb9e9ae9695992d1a",
   "query_kinds": [

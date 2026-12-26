@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-htmldjango",
+  "rev": "e5c4a6b327a89162f23ff77f8b3e37fb7e8303d4",
+  "source_hash": "blake3:e3e882bbf2c9eeff90002d487cfee5f29ea975a3604bbacbd4af27accbb430e6",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "htmldjango"
+  ],
+  "status": "maintained"
+}

@@ -4,11 +4,11 @@
   "extensions": [
     "ron"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-ron@85f919a1e742854ecf8ec160b5cff3804270e2f3",
+  "grammar": "github.com/grammar-grove/tree-sitter-ron@c3ba5dbe14e0ee64cda0f2cf968e024984d4c99c",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-ron@85f919a1e742854ecf8ec160b5cff3804270e2f3"
+    "github.com/grammar-grove/tree-sitter-ron@c3ba5dbe14e0ee64cda0f2cf968e024984d4c99c"
   ],
-  "queries_hash": "blake3:9eee1c8ece1812dd82b0327d1339de9a6184ff962d0354d378ef1c56e2a07ca0",
+  "queries_hash": "blake3:8d9693059c88edfd538ae94d36a42394462b6f2f6aa8c8b323b550b235605884",
   "query_kinds": [
     "folds.scm",
     "highlights.scm",

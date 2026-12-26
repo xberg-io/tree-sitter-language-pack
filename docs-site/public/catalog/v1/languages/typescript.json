@@ -6,11 +6,11 @@
     "mts",
     "cts"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-typescript/typescript@74264cd60356b519de0b6f783e6d2e4b5a48e485",
+  "grammar": "github.com/grammar-grove/tree-sitter-typescript/typescript@e32cd90a4ff1d9d734be0102679480123452e1a5",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-typescript/typescript@74264cd60356b519de0b6f783e6d2e4b5a48e485"
+    "github.com/grammar-grove/tree-sitter-typescript/typescript@e32cd90a4ff1d9d734be0102679480123452e1a5"
   ],
-  "queries_hash": "blake3:5fd7cbab0112388c58785f045b90bbdc0c2cd74a6012398295dee09bc56bf745",
+  "queries_hash": "blake3:0a7412ac3764c5c89234620e91a7d51e18d0120e6f02a68a01818468bb5bcf6e",
   "query_kinds": [
     "highlights.scm",
     "injections.scm",

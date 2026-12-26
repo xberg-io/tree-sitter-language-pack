@@ -6,11 +6,11 @@
     "pxd",
     "pxi"
   ],
-  "grammar": "github.com/b0o/tree-sitter-cython@756a20c4d601b715f7b321eaad144f4cb14031bf",
+  "grammar": "github.com/grammar-grove/tree-sitter-cython@f3a8dec39f7bc642d0015b17cf6735c1ac61620b",
   "grammars": [
-    "github.com/b0o/tree-sitter-cython@756a20c4d601b715f7b321eaad144f4cb14031bf"
+    "github.com/grammar-grove/tree-sitter-cython@f3a8dec39f7bc642d0015b17cf6735c1ac61620b"
   ],
-  "queries_hash": "blake3:5872a9cb11c9ee999503eb6fd973a8bdd2cb7ab44989d88fb5ffc245e306eea5",
+  "queries_hash": "blake3:df9a14ab90de1fa57b6773f8ea2ffde4d302987cd88ec7633f9f24bbd79ea165",
   "query_kinds": [
     "folds.scm",
     "highlights.scm",

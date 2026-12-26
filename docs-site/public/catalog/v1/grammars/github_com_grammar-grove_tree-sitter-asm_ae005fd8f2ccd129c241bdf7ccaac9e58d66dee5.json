@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-asm",
+  "rev": "ae005fd8f2ccd129c241bdf7ccaac9e58d66dee5",
+  "source_hash": "blake3:576cc9f8599b485f97882e0508cdcb6b423c2d9686bb53fa98a579c11b3849bd",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "asm"
+  ],
+  "status": "maintained"
+}

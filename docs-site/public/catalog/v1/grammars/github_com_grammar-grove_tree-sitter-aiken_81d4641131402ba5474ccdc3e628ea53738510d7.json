@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-aiken",
+  "rev": "81d4641131402ba5474ccdc3e628ea53738510d7",
+  "source_hash": "blake3:131f3a8469d36a77df1e80c208a67da6643e258554f991470922e27d96ae9d0e",
+  "license": "Apache-2.0 AND MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "aiken"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-move-aptos",
+  "rev": "841441a9f6144fa8ff71d9269e88c49972e820a2",
+  "source_hash": "blake3:def483549d7c8ae8186a4482a745d6e7ffb62b32ecb7d30cb13e23fa9f172964",
+  "license": "Apache-2.0 AND MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "move_aptos"
+  ],
+  "status": "maintained"
+}

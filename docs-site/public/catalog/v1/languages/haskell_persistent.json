@@ -2,9 +2,9 @@
   "name": "haskell_persistent",
   "aliases": [],
   "extensions": [],
-  "grammar": "github.com/grammar-grove/tree-sitter-haskell-persistent@047829a64b22d22631e04f3d4743e621aa107a98",
+  "grammar": "github.com/grammar-grove/tree-sitter-haskell-persistent@3d5d84003557f5e74dc1a7b2a72ba117a19c73e0",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-haskell-persistent@047829a64b22d22631e04f3d4743e621aa107a98"
+    "github.com/grammar-grove/tree-sitter-haskell-persistent@3d5d84003557f5e74dc1a7b2a72ba117a19c73e0"
   ],
   "queries_hash": "blake3:8ea1c81a5ca0343a49f763d6a84834a3eb2be248403d988298294d8e647d7a6c",
   "query_kinds": [

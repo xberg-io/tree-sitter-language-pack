@@ -4,9 +4,9 @@
   "extensions": [
     "ak"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-aiken@daf8f401654ead3ccb54f7eaceb191667a2ce4c3",
+  "grammar": "github.com/grammar-grove/tree-sitter-aiken@81d4641131402ba5474ccdc3e628ea53738510d7",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-aiken@daf8f401654ead3ccb54f7eaceb191667a2ce4c3"
+    "github.com/grammar-grove/tree-sitter-aiken@81d4641131402ba5474ccdc3e628ea53738510d7"
   ],
   "queries_hash": "blake3:d59ab7d3b91bcd95946566522fe1862330bb70aece9f90f3278998b38fa4044c",
   "query_kinds": [

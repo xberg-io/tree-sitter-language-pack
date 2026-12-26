@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-agda",
+  "rev": "4125ec21ae1b861a7d81e345f4b58afa232336e5",
+  "source_hash": "blake3:7641dfe586fcbb7f344463998f90c6fc16330d598e5dee51427f0205276e697b",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "agda"
+  ],
+  "status": "maintained"
+}

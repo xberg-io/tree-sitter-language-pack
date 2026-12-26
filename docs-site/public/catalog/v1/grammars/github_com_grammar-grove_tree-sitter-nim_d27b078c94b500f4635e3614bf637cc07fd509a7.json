@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-nim",
+  "rev": "d27b078c94b500f4635e3614bf637cc07fd509a7",
+  "source_hash": "blake3:2bdc496162b656ed39ec08614ed2f3f3c89a52a05b83707cfc903999924d9f05",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "nim"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-gosum",
+  "rev": "547c4fcc24bb228248eaf7c15dddfa0e196f3898",
+  "source_hash": "blake3:8b53141b07a71f15d6ac88077898b6bdef08e1518e8267e3f620156ca767cd14",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "gosum"
+  ],
+  "status": "maintained"
+}

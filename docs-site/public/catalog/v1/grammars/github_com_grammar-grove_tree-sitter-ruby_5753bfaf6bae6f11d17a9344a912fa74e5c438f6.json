@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-ruby",
+  "rev": "5753bfaf6bae6f11d17a9344a912fa74e5c438f6",
+  "source_hash": "blake3:a69abc0c4a9926b63eaeb4a0964358a0f20152d3ece45bb398ea579f3d57fd2c",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "ruby"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-proverif",
+  "rev": "de3f8845ef2a1afc7c9b4717a6df90c9c21d6f64",
+  "source_hash": "blake3:e38866b29828dca3632fd0c93bc3381a546a8e377b30264a85941b9c7e96a08c",
+  "license": "0BSD AND MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "proverif"
+  ],
+  "status": "maintained"
+}

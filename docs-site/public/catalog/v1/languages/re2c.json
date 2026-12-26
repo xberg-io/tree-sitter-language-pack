@@ -4,9 +4,9 @@
   "extensions": [
     "re"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-re2c@f759a074f636bb616aca60e3966052495abd68ba",
+  "grammar": "github.com/grammar-grove/tree-sitter-re2c@758edbcd7b5c3fdf843f8e089566f2679dda5a46",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-re2c@f759a074f636bb616aca60e3966052495abd68ba"
+    "github.com/grammar-grove/tree-sitter-re2c@758edbcd7b5c3fdf843f8e089566f2679dda5a46"
   ],
   "queries_hash": "blake3:bc75bba53c5957f90f61ca9b12b44b5e6fb0f08a6f1cdb70ba83377522c476b1",
   "query_kinds": [

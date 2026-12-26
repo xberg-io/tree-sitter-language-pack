@@ -4,9 +4,9 @@
   "extensions": [
     "hoon"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-hoon@76ff36c87190937c803e887bff932af4517df2c4",
+  "grammar": "github.com/grammar-grove/tree-sitter-hoon@b7196826b6da0bd0190238d1c092fba1e5836d78",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-hoon@76ff36c87190937c803e887bff932af4517df2c4"
+    "github.com/grammar-grove/tree-sitter-hoon@b7196826b6da0bd0190238d1c092fba1e5836d78"
   ],
   "queries_hash": "blake3:b10e7094079cee3c32317ba0493f04c46ee680481e3e4d7df1464b10fe7c24de",
   "query_kinds": [

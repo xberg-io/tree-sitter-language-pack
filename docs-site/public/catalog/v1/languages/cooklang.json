@@ -4,11 +4,11 @@
   "extensions": [
     "cook"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-cooklang@20a0037c573d65fd64e9593f57232c9023ec351e",
+  "grammar": "github.com/grammar-grove/tree-sitter-cooklang@62a7e2d9b03b1ef875290c9c38ac5ef008f9f08b",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-cooklang@20a0037c573d65fd64e9593f57232c9023ec351e"
+    "github.com/grammar-grove/tree-sitter-cooklang@62a7e2d9b03b1ef875290c9c38ac5ef008f9f08b"
   ],
-  "queries_hash": "blake3:1b1d93a2c65298a0bb3c0f3d14899fc1501d887d69b81c1ec2b81085837a96be",
+  "queries_hash": "blake3:df5601e7f0c80d192281773f90c21db5c5a6abd496f70d75b8da5241182eedbb",
   "query_kinds": [
     "highlights.scm"
   ],

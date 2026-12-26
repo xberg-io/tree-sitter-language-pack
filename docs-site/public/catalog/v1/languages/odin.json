@@ -4,9 +4,9 @@
   "extensions": [
     "odin"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-odin@8b73713df3a0345a4c87a843b9eef7511e805b49",
+  "grammar": "github.com/grammar-grove/tree-sitter-odin@f1c213b7707a923497c9cf3747b6f4fb4f369e7f",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-odin@8b73713df3a0345a4c87a843b9eef7511e805b49"
+    "github.com/grammar-grove/tree-sitter-odin@f1c213b7707a923497c9cf3747b6f4fb4f369e7f"
   ],
   "queries_hash": "blake3:4f6cbcc7fdeb0e07a870aede4047e9231cb2f4d2309e731d1983eb5ac379fd26",
   "query_kinds": [

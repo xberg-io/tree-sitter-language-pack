@@ -4,9 +4,9 @@
   "extensions": [
     "json5"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-json5@e20c1bae37102dd9095fd19878a182abcbd3a131",
+  "grammar": "github.com/grammar-grove/tree-sitter-json5@54961a9a8f9c50df5d585c866e247cbf4b68b0aa",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-json5@e20c1bae37102dd9095fd19878a182abcbd3a131"
+    "github.com/grammar-grove/tree-sitter-json5@54961a9a8f9c50df5d585c866e247cbf4b68b0aa"
   ],
   "queries_hash": "blake3:abc94465cb0baaa6d9550ab748e4f2f9e88e9ab28f8a69afe6caae331db0fb3e",
   "query_kinds": [

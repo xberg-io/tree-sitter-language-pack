@@ -2,9 +2,9 @@
   "name": "luap",
   "aliases": [],
   "extensions": [],
-  "grammar": "github.com/grammar-grove/tree-sitter-luap@103ed55d9bbb79d250015f57c07716f7689e8c66",
+  "grammar": "github.com/grammar-grove/tree-sitter-luap@bce583de600faea14a9acda0f71daf209ef8fd91",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-luap@103ed55d9bbb79d250015f57c07716f7689e8c66"
+    "github.com/grammar-grove/tree-sitter-luap@bce583de600faea14a9acda0f71daf209ef8fd91"
   ],
   "queries_hash": "blake3:3ef7c20bf68a7309b49bd54c9a8d78e3c543fe169e44aff22438e5c882789787",
   "query_kinds": [

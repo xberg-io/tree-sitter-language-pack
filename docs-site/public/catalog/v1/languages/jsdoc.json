@@ -2,9 +2,9 @@
   "name": "jsdoc",
   "aliases": [],
   "extensions": [],
-  "grammar": "github.com/grammar-grove/tree-sitter-jsdoc@5abcbef7c89ab0a4fc932146e3adc21c97e973ea",
+  "grammar": "github.com/grammar-grove/tree-sitter-jsdoc@7427564497ec7aa5253c0fe46fde98835ddb0e16",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-jsdoc@5abcbef7c89ab0a4fc932146e3adc21c97e973ea"
+    "github.com/grammar-grove/tree-sitter-jsdoc@7427564497ec7aa5253c0fe46fde98835ddb0e16"
   ],
   "queries_hash": "blake3:843208761e86b5848995f774894c54f4045bb0776e94bf2052c50ef27e154099",
   "query_kinds": [

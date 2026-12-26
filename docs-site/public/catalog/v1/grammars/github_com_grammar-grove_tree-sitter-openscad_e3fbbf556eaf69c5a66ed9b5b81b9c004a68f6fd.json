@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-openscad",
+  "rev": "e3fbbf556eaf69c5a66ed9b5b81b9c004a68f6fd",
+  "source_hash": "blake3:c14262fe04bfba9f5c0b154cfa9bc5bece052ab0cfa37fe03749aeb34919b40b",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "openscad"
+  ],
+  "status": "maintained"
+}

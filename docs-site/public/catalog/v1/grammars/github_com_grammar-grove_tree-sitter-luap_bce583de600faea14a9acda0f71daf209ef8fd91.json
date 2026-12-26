@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-luap",
+  "rev": "bce583de600faea14a9acda0f71daf209ef8fd91",
+  "source_hash": "blake3:e7dab805e5ab9da227c1c6d16926032149541ff29b576aef34057cd9f93419dc",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "luap"
+  ],
+  "status": "maintained"
+}

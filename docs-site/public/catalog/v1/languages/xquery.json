@@ -6,11 +6,11 @@
     "xqy",
     "xquery"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-xquery@6f7914e425724de054935045395879189ac808a2",
+  "grammar": "github.com/grammar-grove/tree-sitter-xquery@46383f2416b1c5b5aaa6bca4f66aef0d71900d08",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-xquery@6f7914e425724de054935045395879189ac808a2"
+    "github.com/grammar-grove/tree-sitter-xquery@46383f2416b1c5b5aaa6bca4f66aef0d71900d08"
   ],
-  "queries_hash": "blake3:fdf7c19d7869cf1f60a2af8cf6e1ff617d5c606594f9dfe3a23a485c1f805d93",
+  "queries_hash": "blake3:0f4a2a6dce95da8c71b24fadb6e79f2b5ae8c929eaa3f3af12e9ef4eb356d36f",
   "query_kinds": [
     "highlights.scm",
     "tags.scm"

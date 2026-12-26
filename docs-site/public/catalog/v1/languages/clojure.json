@@ -6,9 +6,9 @@
     "cljs",
     "cljc"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-clojure@08f810a1dbdaf2f263d28682ddfd12e90a3d8b27",
+  "grammar": "github.com/grammar-grove/tree-sitter-clojure@e05be31cb7e649472cc4c8fc220d09f76c2749d2",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-clojure@08f810a1dbdaf2f263d28682ddfd12e90a3d8b27"
+    "github.com/grammar-grove/tree-sitter-clojure@e05be31cb7e649472cc4c8fc220d09f76c2749d2"
   ],
   "queries_hash": "blake3:ad258cd16b58a34caafbc0a19ee9c4ed8645a8b204b7f815ace15eb11227738d",
   "query_kinds": [

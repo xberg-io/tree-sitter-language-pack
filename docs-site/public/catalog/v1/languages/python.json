@@ -6,9 +6,9 @@
     "pyi",
     "pyw"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-python@ec5a70270a6fa4b50d5eac324e4ba1d05aa7bd76",
+  "grammar": "github.com/grammar-grove/tree-sitter-python@09a09388be98d0e149bdfd068652d9deafc19635",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-python@ec5a70270a6fa4b50d5eac324e4ba1d05aa7bd76"
+    "github.com/grammar-grove/tree-sitter-python@09a09388be98d0e149bdfd068652d9deafc19635"
   ],
   "queries_hash": "blake3:79eb122dde3bf264c848bd59065125fe5c9b50596d972436c092a36e88a3b22c",
   "query_kinds": [

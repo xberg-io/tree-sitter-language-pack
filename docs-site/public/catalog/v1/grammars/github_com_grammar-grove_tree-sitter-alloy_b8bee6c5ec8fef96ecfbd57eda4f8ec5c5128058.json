@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-alloy",
+  "rev": "b8bee6c5ec8fef96ecfbd57eda4f8ec5c5128058",
+  "source_hash": "blake3:894c9fc21d178e18e83d6a104e573ba2f4d61335a7e313e035698d0d72d83696",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "alloy"
+  ],
+  "status": "maintained"
+}

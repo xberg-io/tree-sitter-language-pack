@@ -4,9 +4,9 @@
   "extensions": [
     "vue"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-vue@79580ac8d45884c43b7714f1c38a89c927a0ca78",
+  "grammar": "github.com/grammar-grove/tree-sitter-vue@9265fedcc4895491e0e0b321b5813dbdb9aa03f6",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-vue@79580ac8d45884c43b7714f1c38a89c927a0ca78"
+    "github.com/grammar-grove/tree-sitter-vue@9265fedcc4895491e0e0b321b5813dbdb9aa03f6"
   ],
   "queries_hash": "blake3:17c622d4e35802cf43b33c385954f9b2e6099e657a0452ed808885b20283325a",
   "query_kinds": [

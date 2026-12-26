@@ -4,9 +4,9 @@
   "extensions": [
     "blade"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-blade@d090b2b438d5b8929b35f1c11f51c11ac531525c",
+  "grammar": "github.com/grammar-grove/tree-sitter-blade@70bdbb8e2869ee655a779d8bce4a311efbadba44",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-blade@d090b2b438d5b8929b35f1c11f51c11ac531525c"
+    "github.com/grammar-grove/tree-sitter-blade@70bdbb8e2869ee655a779d8bce4a311efbadba44"
   ],
   "queries_hash": "blake3:d4133c712fc83d968228c10d408347ff628c2197ee1c02e304a669dcd799bea3",
   "query_kinds": [

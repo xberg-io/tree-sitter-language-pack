@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-mail",
+  "rev": "c1c2279e14c603a3ad5b7860e84f3dd9747c0ed3",
+  "source_hash": "blake3:5ba63b1203090624ce48c209855f01af4711cf3359adbe68e861510db77f76fb",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "mail"
+  ],
+  "status": "maintained"
+}

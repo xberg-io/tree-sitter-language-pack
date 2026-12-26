@@ -4,9 +4,9 @@
   "extensions": [
     "dtd"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-xml/dtd@a11cb4370fb9e57d993eb1af8a5f828c6881fa92",
+  "grammar": "github.com/grammar-grove/tree-sitter-xml/dtd@d5871c451d5860a70425d1b564cece4ff238b54a",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-xml/dtd@a11cb4370fb9e57d993eb1af8a5f828c6881fa92"
+    "github.com/grammar-grove/tree-sitter-xml/dtd@d5871c451d5860a70425d1b564cece4ff238b54a"
   ],
   "queries_hash": "blake3:09429ec2fb2c4b18223e5132d1a8e1584d3684228a9d93685d6d55eb7888e44f",
   "query_kinds": [

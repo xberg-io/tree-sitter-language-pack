@@ -71,8 +71,8 @@ tree-sitter-language-pack supports **424** languages.
 | Cue | `.cue` | [cue-lang/tree-sitter-cue](https://github.com/cue-lang/tree-sitter-cue) | 15 |
 | Cylc | `.cylc`, `.rc` | [elliotfontaine/tree-sitter-cylc](https://github.com/elliotfontaine/tree-sitter-cylc) | 14 |
 | Cypher | `.cypher`, `.cql` | [taekwombo/tree-sitter-cypher](https://github.com/taekwombo/tree-sitter-cypher) | 15 |
-| Cython | `.pyx`, `.pxd`, `.pxi` | [b0o/tree-sitter-cython](https://github.com/b0o/tree-sitter-cython) | 15 |
-| D | `.d` | [gdamore/tree-sitter-d](https://github.com/gdamore/tree-sitter-d) | 14 |
+| Cython | `.pyx`, `.pxd`, `.pxi` | [grammar-grove/tree-sitter-cython](https://github.com/grammar-grove/tree-sitter-cython) | 15 |
+| D | `.d` | [grammar-grove/tree-sitter-d](https://github.com/grammar-grove/tree-sitter-d) | 15 |
 | D2 | `.d2` | [ravsii/tree-sitter-d2](https://github.com/ravsii/tree-sitter-d2) | 15 |
 | Dart | `.dart` | [grammar-grove/tree-sitter-dart](https://github.com/grammar-grove/tree-sitter-dart) | 15 |
 | Dbml | `.dbml` | [dynamotn/tree-sitter-dbml](https://github.com/dynamotn/tree-sitter-dbml) | 14 |
@@ -150,7 +150,7 @@ tree-sitter-language-pack supports **424** languages.
 | Gpg | — | [tree-sitter-grammars/tree-sitter-gpg-config](https://github.com/tree-sitter-grammars/tree-sitter-gpg-config) | 15 |
 | Gpr | `.gpr` | [brownts/tree-sitter-gpr](https://github.com/brownts/tree-sitter-gpr) | 14 |
 | Graphql | `.graphql`, `.gql` | [grammar-grove/tree-sitter-graphql](https://github.com/grammar-grove/tree-sitter-graphql) | 15 |
-| Gren | `.gren` | [gren-lang/tree-sitter-gren](https://github.com/gren-lang/tree-sitter-gren) | 15 |
+| Gren | `.gren` | [grammar-grove/tree-sitter-gren](https://github.com/grammar-grove/tree-sitter-gren) | 15 |
 | Groovy | `.groovy`, `.gradle` | [Decodetalkers/tree-sitter-groovy](https://github.com/Decodetalkers/tree-sitter-groovy) | 15 |
 | Gstlaunch | — | [tree-sitter-grammars/tree-sitter-gstlaunch](https://github.com/tree-sitter-grammars/tree-sitter-gstlaunch) | 14 |
 | Hack | `.hack` | [grammar-grove/tree-sitter-hack](https://github.com/grammar-grove/tree-sitter-hack) | 15 |
@@ -169,7 +169,7 @@ tree-sitter-language-pack supports **424** languages.
 | Hoon | `.hoon` | [grammar-grove/tree-sitter-hoon](https://github.com/grammar-grove/tree-sitter-hoon) | 15 |
 | Hosts | — | [ath3/tree-sitter-hosts](https://github.com/ath3/tree-sitter-hosts) | 14 |
 | HTML | `.html`, `.htm` | [grammar-grove/tree-sitter-html](https://github.com/grammar-grove/tree-sitter-html) | 15 |
-| Htmldjango | — | [interdependence/tree-sitter-htmldjango](https://github.com/interdependence/tree-sitter-htmldjango) | 15 |
+| Htmldjango | — | [grammar-grove/tree-sitter-htmldjango](https://github.com/grammar-grove/tree-sitter-htmldjango) | 15 |
 | HTTP | `.http` | [grammar-grove/tree-sitter-http](https://github.com/grammar-grove/tree-sitter-http) | 15 |
 | Hurl | `.hurl` | [pfeiferj/tree-sitter-hurl](https://github.com/pfeiferj/tree-sitter-hurl) | 15 |
 | Hyprlang | — | [tree-sitter-grammars/tree-sitter-hyprlang](https://github.com/tree-sitter-grammars/tree-sitter-hyprlang) | 15 |
@@ -456,7 +456,6 @@ The following grammars ship at a lower ABI than the default (15):
 - Cpon (ABI 14)
 - Cst (ABI 14)
 - Cylc (ABI 14)
-- D (ABI 14)
 - Dbml (ABI 14)
 - Debian (ABI 14)
 - Dunstrc (ABI 14)

@@ -6,11 +6,11 @@
     "plantuml",
     "iuml"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-plantuml@b95112dc8e91fe0d3dbb743e1fb6263229b304c6",
+  "grammar": "github.com/grammar-grove/tree-sitter-plantuml@66be7d0835c276a8e3a0008d84bc92eae0ca829e",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-plantuml@b95112dc8e91fe0d3dbb743e1fb6263229b304c6"
+    "github.com/grammar-grove/tree-sitter-plantuml@66be7d0835c276a8e3a0008d84bc92eae0ca829e"
   ],
-  "queries_hash": "blake3:8413e9896efe75537fdf6fa50e548dd647fc3295d92559125cf46301ec472901",
+  "queries_hash": "blake3:e0281ca5bacdd4757429b98f919d8dc6ea1d75b49e185cb2c501abd29aaa2933",
   "query_kinds": [
     "highlights.scm",
     "injections.scm"

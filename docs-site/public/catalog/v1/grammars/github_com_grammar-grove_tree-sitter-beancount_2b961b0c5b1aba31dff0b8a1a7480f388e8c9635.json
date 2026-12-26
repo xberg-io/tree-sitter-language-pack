@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-beancount",
+  "rev": "2b961b0c5b1aba31dff0b8a1a7480f388e8c9635",
+  "source_hash": "blake3:6bde18c42e4cd8b0bdb434c4c5baaa7c9c675f65f60a0d9a63bfc24c2303b34d",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "beancount"
+  ],
+  "status": "maintained"
+}

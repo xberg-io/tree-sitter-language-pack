@@ -4,9 +4,9 @@
   "extensions": [
     "pp"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-puppet@f51a2aa6b558c558c24aaac3d151acd57a2a0677",
+  "grammar": "github.com/grammar-grove/tree-sitter-puppet@25e1a4b60c0b2941d647cfce8c294fdbd25088ee",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-puppet@f51a2aa6b558c558c24aaac3d151acd57a2a0677"
+    "github.com/grammar-grove/tree-sitter-puppet@25e1a4b60c0b2941d647cfce8c294fdbd25088ee"
   ],
   "queries_hash": "blake3:d27874b0452be0c7cd4b5e9419d2d6397cbdb050c0c0e5df62f23bf44ccb15c1",
   "query_kinds": [

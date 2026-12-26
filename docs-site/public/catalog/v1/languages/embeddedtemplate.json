@@ -4,9 +4,9 @@
   "extensions": [
     "erb"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-embedded-template@fb7bd35e81477ac2db886128720da0cc40ee5aa4",
+  "grammar": "github.com/grammar-grove/tree-sitter-embedded-template@ef4c1e6076e2c163702f39d275f72a5068874425",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-embedded-template@fb7bd35e81477ac2db886128720da0cc40ee5aa4"
+    "github.com/grammar-grove/tree-sitter-embedded-template@ef4c1e6076e2c163702f39d275f72a5068874425"
   ],
   "queries_hash": "blake3:904b0336ff2ae1a6c455da124254bc523e7eb85eb7c746359d95f181a32cfe96",
   "query_kinds": [

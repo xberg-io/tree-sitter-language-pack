@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-zig",
+  "rev": "6d629faeed6ae7bd7158332ce51c3ce375ba1c9f",
+  "source_hash": "blake3:cc47a857ffb5b48fb021423a37d1534106b9402349bc3d4184ceb6b21d84487f",
+  "license": "Apache-2.0 AND MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "zig"
+  ],
+  "status": "maintained"
+}

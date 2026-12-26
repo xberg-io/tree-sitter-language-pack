@@ -2,9 +2,9 @@
   "name": "gosum",
   "aliases": [],
   "extensions": [],
-  "grammar": "github.com/grammar-grove/tree-sitter-gosum@3ede728e01760ce883033d6222159e680930cd5d",
+  "grammar": "github.com/grammar-grove/tree-sitter-gosum@547c4fcc24bb228248eaf7c15dddfa0e196f3898",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-gosum@3ede728e01760ce883033d6222159e680930cd5d"
+    "github.com/grammar-grove/tree-sitter-gosum@547c4fcc24bb228248eaf7c15dddfa0e196f3898"
   ],
   "queries_hash": "blake3:ac1b3dc2c8147aa183e08b16a7dec254c72293bb038598918141c39982afa059",
   "query_kinds": [

@@ -4,9 +4,9 @@
   "extensions": [
     "prql"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-prql@dc762ac8dbdbb98fce129bb50e6923d08726964b",
+  "grammar": "github.com/grammar-grove/tree-sitter-prql@abb003a5d7b28c00a4843e34037a1f772eab5fbb",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-prql@dc762ac8dbdbb98fce129bb50e6923d08726964b"
+    "github.com/grammar-grove/tree-sitter-prql@abb003a5d7b28c00a4843e34037a1f772eab5fbb"
   ],
   "queries_hash": "blake3:dcd2896a570af3d160cc39a56f8ab15dc16e049a0c6c7501202b6abb8aa4fb91",
   "query_kinds": [

@@ -4,11 +4,11 @@
   "extensions": [
     "zig"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-zig@a07335b95bcfc78fc69928e4f19725e6e78b0fca",
+  "grammar": "github.com/grammar-grove/tree-sitter-zig@6d629faeed6ae7bd7158332ce51c3ce375ba1c9f",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-zig@a07335b95bcfc78fc69928e4f19725e6e78b0fca"
+    "github.com/grammar-grove/tree-sitter-zig@6d629faeed6ae7bd7158332ce51c3ce375ba1c9f"
   ],
-  "queries_hash": "blake3:57e1090921b58732c6647051c70e9bba45a372c328eb016e6a1011853b7a939f",
+  "queries_hash": "blake3:b92016288879c4e0487b773ded04557bb09f28e95c803b529ec5377705f35074",
   "query_kinds": [
     "folds.scm",
     "highlights.scm",

@@ -5,11 +5,11 @@
     "wl",
     "wls"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-wolfram@a98acd4b02ac07b24932a506bff87ce331451709",
+  "grammar": "github.com/grammar-grove/tree-sitter-wolfram@02e03f65c39d641786abc24f9c8ddc86ec9e6be2",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-wolfram@a98acd4b02ac07b24932a506bff87ce331451709"
+    "github.com/grammar-grove/tree-sitter-wolfram@02e03f65c39d641786abc24f9c8ddc86ec9e6be2"
   ],
-  "queries_hash": "blake3:cf40789bd8ad500eec509e5fe33c9a98fa7404e7701733bc363bf4f44ef37706",
+  "queries_hash": "blake3:4f765d4684ec5623770253755ea121533d6355cb8d603539fe60b79fdf1ef920",
   "query_kinds": [
     "highlights.scm",
     "tags.scm"

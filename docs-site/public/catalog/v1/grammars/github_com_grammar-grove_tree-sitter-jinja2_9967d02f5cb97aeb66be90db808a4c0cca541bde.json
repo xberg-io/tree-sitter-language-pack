@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-jinja2",
+  "rev": "9967d02f5cb97aeb66be90db808a4c0cca541bde",
+  "source_hash": "blake3:01a55ad77b6a08f566acd2f7f0c6c202117627443d6d7b357b78b678a3d9a300",
+  "license": "Apache-2.0 AND MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "jinja2"
+  ],
+  "status": "maintained"
+}

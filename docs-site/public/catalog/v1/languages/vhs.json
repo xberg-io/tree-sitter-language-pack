@@ -4,9 +4,9 @@
   "extensions": [
     "tape"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-vhs@594e39ae4409545565f75188ccd1b5c95e0c4dc1",
+  "grammar": "github.com/grammar-grove/tree-sitter-vhs@3a6f91c14f3fe71d7928d842497deaa38415c057",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-vhs@594e39ae4409545565f75188ccd1b5c95e0c4dc1"
+    "github.com/grammar-grove/tree-sitter-vhs@3a6f91c14f3fe71d7928d842497deaa38415c057"
   ],
   "queries_hash": "blake3:06b769463ae72198189d59caea0ecc1b891e361c69630e5587e9aa0836dc60f5",
   "query_kinds": [

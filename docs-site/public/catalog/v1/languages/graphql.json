@@ -5,9 +5,9 @@
     "graphql",
     "gql"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-graphql@0647d83eb68f52ffbff27197ff148574a87a6c5d",
+  "grammar": "github.com/grammar-grove/tree-sitter-graphql@5fd7bc0565f29fa785dc2c4d63f171cab840c791",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-graphql@0647d83eb68f52ffbff27197ff148574a87a6c5d"
+    "github.com/grammar-grove/tree-sitter-graphql@5fd7bc0565f29fa785dc2c4d63f171cab840c791"
   ],
   "queries_hash": "blake3:0166a6c43ed6ce275b9c55b9599d403ce38d330cd57152ecae4a73222afb26bd",
   "query_kinds": [

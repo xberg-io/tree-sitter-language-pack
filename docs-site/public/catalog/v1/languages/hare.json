@@ -4,9 +4,9 @@
   "extensions": [
     "hare"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-hare@02b8d7f75c320fc01e2bccf8ca0486fb7c208a1c",
+  "grammar": "github.com/grammar-grove/tree-sitter-hare@61b70f3b446a960f42198f60a8c0597479bbfa6d",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-hare@02b8d7f75c320fc01e2bccf8ca0486fb7c208a1c"
+    "github.com/grammar-grove/tree-sitter-hare@61b70f3b446a960f42198f60a8c0597479bbfa6d"
   ],
   "queries_hash": "blake3:99dff45ce6e4deb010798bb01de6b16af20c258a9ef5b643aca18cbc16f72090",
   "query_kinds": [

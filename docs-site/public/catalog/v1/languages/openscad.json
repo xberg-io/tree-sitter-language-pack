@@ -4,9 +4,9 @@
   "extensions": [
     "scad"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-openscad@51bcd3a4d191884a0093e0d125006300d1b0f82a",
+  "grammar": "github.com/grammar-grove/tree-sitter-openscad@e3fbbf556eaf69c5a66ed9b5b81b9c004a68f6fd",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-openscad@51bcd3a4d191884a0093e0d125006300d1b0f82a"
+    "github.com/grammar-grove/tree-sitter-openscad@e3fbbf556eaf69c5a66ed9b5b81b9c004a68f6fd"
   ],
   "queries_hash": "blake3:55d7fa919fc640b63c1994b0f5ab349f29a2e944b6c17c485cf284df7a2946aa",
   "query_kinds": [

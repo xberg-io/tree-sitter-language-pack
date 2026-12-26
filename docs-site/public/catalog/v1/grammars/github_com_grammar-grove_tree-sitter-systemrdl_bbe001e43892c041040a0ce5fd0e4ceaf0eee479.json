@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-systemrdl",
+  "rev": "bbe001e43892c041040a0ce5fd0e4ceaf0eee479",
+  "source_hash": "blake3:ed94b4a570c43480cab6c9b8274ef4022f2e157ecbee09cef7b8d0bfe920974b",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "systemrdl"
+  ],
+  "status": "maintained"
+}

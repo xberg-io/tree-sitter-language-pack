@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-clojure",
+  "rev": "e05be31cb7e649472cc4c8fc220d09f76c2749d2",
+  "source_hash": "blake3:1c0225e31f556e6ab5f1418c13ab97ce8ad6cba619f9bf003d7e89dddb7d4847",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "clojure"
+  ],
+  "status": "maintained"
+}

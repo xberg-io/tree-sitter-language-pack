@@ -4,9 +4,9 @@
   "extensions": [
     "pest"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-pest@ca5264cbf47ddf458ec44177d5eb783b0c275223",
+  "grammar": "github.com/grammar-grove/tree-sitter-pest@a6d9a5847183216007ad682067511cc5675aa548",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-pest@ca5264cbf47ddf458ec44177d5eb783b0c275223"
+    "github.com/grammar-grove/tree-sitter-pest@a6d9a5847183216007ad682067511cc5675aa548"
   ],
   "queries_hash": "blake3:9d666cc2c0544d5db8c1c1d510e5da53a8717981d6bc42171f5ead1c7f20b4d3",
   "query_kinds": [

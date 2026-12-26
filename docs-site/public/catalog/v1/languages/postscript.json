@@ -5,9 +5,9 @@
     "ps",
     "eps"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-postscript@2fe0966a260eaca03183aa313bd6da8f6bbd092d",
+  "grammar": "github.com/grammar-grove/tree-sitter-postscript@a8812cf221ac0035aec53f28ff7a9d975b49dd81",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-postscript@2fe0966a260eaca03183aa313bd6da8f6bbd092d"
+    "github.com/grammar-grove/tree-sitter-postscript@a8812cf221ac0035aec53f28ff7a9d975b49dd81"
   ],
   "queries_hash": "blake3:bec8caeadf21ce6d9f354f009498c80ff31e943fc52919e445e92cf2f75a092f",
   "query_kinds": [

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-sparql",
+  "rev": "7ee1f26a994d4ff1656f2882a2f9b843b70bcb45",
+  "source_hash": "blake3:fda90028de34eed94ba1e4b21c9771bbd8f638016fe3d136f216a1375b6ffc6e",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "sparql"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-just",
+  "rev": "de481af9ba15c19e19b1d533544f2dace3613f8c",
+  "source_hash": "blake3:069cc00a86dcabdf8b6dd29006b642bc1f3e0c7e37fdac59f3dce240d685f76c",
+  "license": "Apache-2.0 AND MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "just"
+  ],
+  "status": "maintained"
+}

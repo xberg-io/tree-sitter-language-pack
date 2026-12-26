@@ -4,9 +4,9 @@
   "extensions": [
     "sql"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-sql@2f3e9815bf8dfe03405a845d4e6a32721e5a0f84",
+  "grammar": "github.com/grammar-grove/tree-sitter-sql@b556d7a6919b273f09cb2856ab9fd5c3324e45a2",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-sql@2f3e9815bf8dfe03405a845d4e6a32721e5a0f84"
+    "github.com/grammar-grove/tree-sitter-sql@b556d7a6919b273f09cb2856ab9fd5c3324e45a2"
   ],
   "queries_hash": "blake3:e8214f8b93f41926b40134550f1d4e32825444d3ca85276169c2d6cce4301c52",
   "query_kinds": [

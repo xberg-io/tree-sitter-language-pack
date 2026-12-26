@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-cython",
+  "rev": "f3a8dec39f7bc642d0015b17cf6735c1ac61620b",
+  "source_hash": "blake3:732f506f8fb4245550769139cc6a3e9b32e61227a115c3f7c6cc2b6769b2bbc5",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "cython"
+  ],
+  "status": "maintained"
+}

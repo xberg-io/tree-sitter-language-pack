@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-vhs",
+  "rev": "3a6f91c14f3fe71d7928d842497deaa38415c057",
+  "source_hash": "blake3:1196dca43ada8ffe7512dd5f19e3bbaaddee4ed7dbf2455759748dcbd0a5a215",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "vhs"
+  ],
+  "status": "maintained"
+}

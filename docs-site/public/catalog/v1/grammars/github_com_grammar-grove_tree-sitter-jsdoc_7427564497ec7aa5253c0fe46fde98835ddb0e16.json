@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-jsdoc",
+  "rev": "7427564497ec7aa5253c0fe46fde98835ddb0e16",
+  "source_hash": "blake3:27604bdeffcf78d41cfd625fd1e3d6524402a8ba4dc5d92bf8fd327b40131f2f",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "jsdoc"
+  ],
+  "status": "maintained"
+}

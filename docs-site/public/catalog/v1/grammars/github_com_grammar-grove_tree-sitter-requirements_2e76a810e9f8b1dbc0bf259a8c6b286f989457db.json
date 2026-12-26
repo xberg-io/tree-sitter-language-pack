@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-requirements",
+  "rev": "2e76a810e9f8b1dbc0bf259a8c6b286f989457db",
+  "source_hash": "blake3:57590257f1de54f1d7c9fe4de027f3aa665f5e6f3b555b37963a01e8df97da77",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "requirements"
+  ],
+  "status": "maintained"
+}

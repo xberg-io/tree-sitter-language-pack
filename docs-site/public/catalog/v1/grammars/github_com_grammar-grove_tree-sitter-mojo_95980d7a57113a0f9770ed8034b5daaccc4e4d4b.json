@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-mojo",
+  "rev": "95980d7a57113a0f9770ed8034b5daaccc4e4d4b",
+  "source_hash": "blake3:489f9387bbd1aeb6794fbbd9af3c98d22b301a1a919bc889ec78fd6c6a05e303",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "mojo"
+  ],
+  "status": "maintained"
+}

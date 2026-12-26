@@ -4,11 +4,11 @@
   "extensions": [
     "tsx"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-typescript/tsx@74264cd60356b519de0b6f783e6d2e4b5a48e485",
+  "grammar": "github.com/grammar-grove/tree-sitter-typescript/tsx@e32cd90a4ff1d9d734be0102679480123452e1a5",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-typescript/tsx@74264cd60356b519de0b6f783e6d2e4b5a48e485"
+    "github.com/grammar-grove/tree-sitter-typescript/tsx@e32cd90a4ff1d9d734be0102679480123452e1a5"
   ],
-  "queries_hash": "blake3:a9dfa9a1810d0351328861bd9b6f9221d86ce5a92fa5313d8ded70a33ca2eabd",
+  "queries_hash": "blake3:402f324275063a6a2ab508779104c62c1e1524a72e7107051d2e21f680a41ecd",
   "query_kinds": [
     "highlights.scm",
     "injections.scm",

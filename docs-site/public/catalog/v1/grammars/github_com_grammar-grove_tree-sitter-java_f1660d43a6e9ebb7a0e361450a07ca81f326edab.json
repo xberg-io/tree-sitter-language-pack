@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-java",
+  "rev": "f1660d43a6e9ebb7a0e361450a07ca81f326edab",
+  "source_hash": "blake3:375651db6ed7e577fa4d1a3617b39c08fd789d64e4737c5bd6233e9874fa561e",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "java"
+  ],
+  "status": "maintained"
+}

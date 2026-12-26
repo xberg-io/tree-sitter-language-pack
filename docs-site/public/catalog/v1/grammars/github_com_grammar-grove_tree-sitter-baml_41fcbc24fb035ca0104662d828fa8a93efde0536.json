@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-baml",
+  "rev": "41fcbc24fb035ca0104662d828fa8a93efde0536",
+  "source_hash": "blake3:2060832aa17dce785a0e708eff01973975ccb6565514ec15f494c87abdaec646",
+  "license": "Apache-2.0 AND MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "baml"
+  ],
+  "status": "maintained"
+}

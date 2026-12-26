@@ -4,11 +4,11 @@
   "extensions": [
     "hack"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-hack@fb8c9eed0ee86ade5d0b82a3b9c4603be1cbc889",
+  "grammar": "github.com/grammar-grove/tree-sitter-hack@5a8734fa7d6d1a4088e374e000eae018f084beeb",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-hack@fb8c9eed0ee86ade5d0b82a3b9c4603be1cbc889"
+    "github.com/grammar-grove/tree-sitter-hack@5a8734fa7d6d1a4088e374e000eae018f084beeb"
   ],
-  "queries_hash": "blake3:2569c85ee42bcfb58f9af64473ec6d71e67867616cc626823d9bf2dd004a5d7d",
+  "queries_hash": "blake3:ac04b432294a7764d71c557840d1696cfd29cb7180cea2569c0c8ea3725f1ec3",
   "query_kinds": [
     "highlights.scm",
     "tags.scm"

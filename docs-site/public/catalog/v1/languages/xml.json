@@ -6,9 +6,9 @@
     "xsl",
     "xslt"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-xml/xml@a11cb4370fb9e57d993eb1af8a5f828c6881fa92",
+  "grammar": "github.com/grammar-grove/tree-sitter-xml/xml@d5871c451d5860a70425d1b564cece4ff238b54a",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-xml/xml@a11cb4370fb9e57d993eb1af8a5f828c6881fa92"
+    "github.com/grammar-grove/tree-sitter-xml/xml@d5871c451d5860a70425d1b564cece4ff238b54a"
   ],
   "queries_hash": "blake3:493bbac0cd05d294bac608fdaaf16453ddb7a592ca9a3d3c6fb54e19a542f461",
   "query_kinds": [

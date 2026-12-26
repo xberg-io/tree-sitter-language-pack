@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-dart",
+  "rev": "a9c2ed00c11686945e4f0a38b7dd270ccb975e22",
+  "source_hash": "blake3:3301acc808d9e2d9d39b04aa7534b54ced64e7b28e6b7365e444edaea88395b2",
+  "license": "MIT AND BSD-3-Clause",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "dart"
+  ],
+  "status": "maintained"
+}

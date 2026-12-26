@@ -4,11 +4,11 @@
   "extensions": [
     "lua"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-lua@4cc744556664e00458c9e3ba11aebaad7ca4a346",
+  "grammar": "github.com/grammar-grove/tree-sitter-lua@72be922415f6928d397a632aba23f5daf30e101c",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-lua@4cc744556664e00458c9e3ba11aebaad7ca4a346"
+    "github.com/grammar-grove/tree-sitter-lua@72be922415f6928d397a632aba23f5daf30e101c"
   ],
-  "queries_hash": "blake3:44eb442e4f9ccb91b80e7f49a8f2d17ac4460e4f0f8550a0ebf495d2aac6d3f3",
+  "queries_hash": "blake3:9ca893b0b4dff8729393fc1323c98d0bdb3f066130b0da61cd4fef3626bd4ce7",
   "query_kinds": [
     "highlights.scm",
     "injections.scm",

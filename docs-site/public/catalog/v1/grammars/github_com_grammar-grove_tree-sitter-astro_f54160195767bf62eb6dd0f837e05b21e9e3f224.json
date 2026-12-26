@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-astro",
+  "rev": "f54160195767bf62eb6dd0f837e05b21e9e3f224",
+  "source_hash": "blake3:a2eb5fb96f33f5be9e552b18991f134a1e7da8296f7d3f2085a4ab8e8ed816bf",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "astro"
+  ],
+  "status": "maintained"
+}

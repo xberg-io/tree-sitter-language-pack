@@ -4,9 +4,9 @@
   "extensions": [
     "koto"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-koto@155c3db0bc61c591f70c3eb78cf5b35744fd3176",
+  "grammar": "github.com/grammar-grove/tree-sitter-koto@2cdeb1ddb0ab94e34c653d4192d89d71a18b949a",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-koto@155c3db0bc61c591f70c3eb78cf5b35744fd3176"
+    "github.com/grammar-grove/tree-sitter-koto@2cdeb1ddb0ab94e34c653d4192d89d71a18b949a"
   ],
   "queries_hash": "blake3:511b9ac7778040686fb8de94e6947886ccd974a26f51e16c1c1cf35feb3d0ea9",
   "query_kinds": [

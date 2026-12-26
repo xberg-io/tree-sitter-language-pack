@@ -4,11 +4,11 @@
   "extensions": [
     "v"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-v@93e6daf5f3023df27ab229156e7a44d55cd77fcd",
+  "grammar": "github.com/grammar-grove/tree-sitter-v@c025a57e294ec70c274494b9edcdd16b0cc2dac3",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-v@93e6daf5f3023df27ab229156e7a44d55cd77fcd"
+    "github.com/grammar-grove/tree-sitter-v@c025a57e294ec70c274494b9edcdd16b0cc2dac3"
   ],
-  "queries_hash": "blake3:ac2290b2084c2cd5e0220d6428880a96ec01e2c15f83a4ebf16a37a261425d3f",
+  "queries_hash": "blake3:068e0b0533202de606cca94066fc43e3d7a4a9c0d5862311708ec25a4f92c6c8",
   "query_kinds": [
     "highlights.scm",
     "tags.scm"

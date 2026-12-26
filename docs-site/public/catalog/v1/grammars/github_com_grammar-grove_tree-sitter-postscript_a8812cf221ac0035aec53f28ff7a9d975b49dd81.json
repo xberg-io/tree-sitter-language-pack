@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-postscript",
+  "rev": "a8812cf221ac0035aec53f28ff7a9d975b49dd81",
+  "source_hash": "blake3:20c4eac16451246a9b6eb097bf85a7d4fb027bd69b3445f46626cf2df2cf1309",
+  "license": "BSD-2-Clause AND MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "postscript"
+  ],
+  "status": "maintained"
+}

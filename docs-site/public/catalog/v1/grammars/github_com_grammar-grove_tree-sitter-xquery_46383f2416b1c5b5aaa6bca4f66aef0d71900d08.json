@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-xquery",
+  "rev": "46383f2416b1c5b5aaa6bca4f66aef0d71900d08",
+  "source_hash": "blake3:fcc43cf04d983f9b660dfd0581faeb2037473c2727981d4586441be60899e715",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "xquery"
+  ],
+  "status": "maintained"
+}

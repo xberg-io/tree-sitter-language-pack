@@ -4,11 +4,11 @@
   "extensions": [
     "rb"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-ruby@0e4f4b576bb493e08f3fd1051cff35aa9794deaf",
+  "grammar": "github.com/grammar-grove/tree-sitter-ruby@5753bfaf6bae6f11d17a9344a912fa74e5c438f6",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-ruby@0e4f4b576bb493e08f3fd1051cff35aa9794deaf"
+    "github.com/grammar-grove/tree-sitter-ruby@5753bfaf6bae6f11d17a9344a912fa74e5c438f6"
   ],
-  "queries_hash": "blake3:c55615afdb5bade9f260a868ff1d135580f67ec3e4c6567e8a2c602f197c8fbf",
+  "queries_hash": "blake3:b2e9a9357c16ce331545c25be55c509ad5d8938b44459baadd6ef1d9880b311c",
   "query_kinds": [
     "highlights.scm",
     "injections.scm",
