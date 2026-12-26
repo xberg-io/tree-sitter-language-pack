@@ -12,7 +12,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-## [2.3.0] - 2026-12-25
+## [2.3.0] - 2026-12-26
 
 2.3.0 is a minor release although it breaks compatibility, which the pack's rule would make a major one. The
 breaking items are the changed binding results, the removed `systemverilog`, `ld` and `x86asm` parsers, the new

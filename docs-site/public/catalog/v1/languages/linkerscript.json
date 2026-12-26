@@ -1,6 +1,8 @@
 {
   "name": "linkerscript",
-  "aliases": [],
+  "aliases": [
+    "ld"
+  ],
   "extensions": [
     "lds",
     "ld"
