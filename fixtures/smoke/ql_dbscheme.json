@@ -1,0 +1,24 @@
+{
+  "id": "smoke_ql_dbscheme",
+  "description": "Smoke test: load ql_dbscheme and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "files(unique int id: @file);\n",
+    "config": {
+      "language": "ql_dbscheme"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_ql_dbscheme",
+    "title": "Smoke test: load ql_dbscheme and parse a simple snippet"
+  }
+}

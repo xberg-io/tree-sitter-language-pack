@@ -860,6 +860,9 @@
   "ql": {
     "status": "maintained"
   },
+  "ql_dbscheme": {
+    "status": "maintained"
+  },
   "qmldir": {
     "status": "maintained"
   },

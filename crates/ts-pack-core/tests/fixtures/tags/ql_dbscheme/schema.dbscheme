@@ -1,0 +1,21 @@
+/** The files of the database. */
+files(
+  unique int id: @file,
+  varchar(900) name: string ref
+);
+
+folders(
+  unique int id: @folder,
+  varchar(900) name: string ref
+);
+
+@container = @file | @folder
+
+containerparent(
+  int parent: @container ref,
+  unique int child: @container ref
+);
+
+case @item.kind of
+  0 = @unknown_item
+| 1 = @known_item;
