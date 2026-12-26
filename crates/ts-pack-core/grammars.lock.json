@@ -1202,6 +1202,16 @@
       "abi": 15,
       "patches": []
     },
+    "github.com/grammar-grove/tree-sitter-asciidoc/tree-sitter-asciidoc_inline@8558964db4dc77047b48f8d6edf27fdec76ae040": {
+      "kind": "git",
+      "repo": "https://github.com/grammar-grove/tree-sitter-asciidoc",
+      "rev": "8558964db4dc77047b48f8d6edf27fdec76ae040",
+      "directory": "tree-sitter-asciidoc_inline",
+      "source_hash": "blake3:ac97c45c85540bc87ab5980c98f027a3592ed1496a356b9e42e463f82059a4d7",
+      "license": "Apache-2.0 AND MIT",
+      "abi": 15,
+      "patches": []
+    },
     "github.com/grammar-grove/tree-sitter-asm@ae005fd8f2ccd129c241bdf7ccaac9e58d66dee5": {
       "kind": "git",
       "repo": "https://github.com/grammar-grove/tree-sitter-asm",
@@ -1307,6 +1317,16 @@
       "rev": "053a159a83ffd89a80d7cf66c799f207fe3f238b",
       "source_hash": "blake3:ce71d778cc51c94fa6e0a1ba9779913529425a149b5c3de2fb358989156b308e",
       "license": "Apache-2.0 AND MIT",
+      "abi": 15,
+      "patches": []
+    },
+    "github.com/grammar-grove/tree-sitter-chatito/extensions/chatl@bdeae7f66bf03dba028f94b5f21a56e27ebf539f": {
+      "kind": "git",
+      "repo": "https://github.com/grammar-grove/tree-sitter-chatito",
+      "rev": "bdeae7f66bf03dba028f94b5f21a56e27ebf539f",
+      "directory": "extensions/chatl",
+      "source_hash": "blake3:23d4337d0c5b89b3cf6e6900a245b1917e2b58c391cf8d646108e05cf6462813",
+      "license": "MIT",
       "abi": 15,
       "patches": []
     },
@@ -2229,6 +2249,16 @@
       "rev": "7b77dc42652bc0e747786455c5f7913bbec324ba",
       "directory": "php",
       "source_hash": "blake3:fa83ee80b56b57e33dec6f8278c562895c67f37e1c00b57ad51e344e09db6fe1",
+      "license": "MIT",
+      "abi": 15,
+      "patches": []
+    },
+    "github.com/grammar-grove/tree-sitter-php/php_only@7b77dc42652bc0e747786455c5f7913bbec324ba": {
+      "kind": "git",
+      "repo": "https://github.com/grammar-grove/tree-sitter-php",
+      "rev": "7b77dc42652bc0e747786455c5f7913bbec324ba",
+      "directory": "php_only",
+      "source_hash": "blake3:cc5b6035c99c62a847798a0702af7048e0426c07d2eadad026555b65d828069f",
       "license": "MIT",
       "abi": 15,
       "patches": []
@@ -4217,6 +4247,10 @@
       "grammar": "github.com/grammar-grove/tree-sitter-asciidoc/tree-sitter-asciidoc@8558964db4dc77047b48f8d6edf27fdec76ae040",
       "queries_hash": "blake3:ccfb7b86fd5fea6dde2fb70197e4be5317ee3f8a2ca5974691e7ac7957c7b1b6"
     },
+    "asciidoc_inline": {
+      "grammar": "github.com/grammar-grove/tree-sitter-asciidoc/tree-sitter-asciidoc_inline@8558964db4dc77047b48f8d6edf27fdec76ae040",
+      "queries_hash": "blake3:f5dbafeaae61e0b5937b20d2bfd4684531b722ad832700da46a07ffd5fb466c9"
+    },
     "asm": {
       "grammar": "github.com/grammar-grove/tree-sitter-asm@ae005fd8f2ccd129c241bdf7ccaac9e58d66dee5",
       "queries_hash": "blake3:c2b33520567eb445c416005e9407dfbaabd2b610d14be737a5b2d7f57c52f121"
@@ -4340,6 +4374,10 @@
     "chatito": {
       "grammar": "github.com/grammar-grove/tree-sitter-chatito@bdeae7f66bf03dba028f94b5f21a56e27ebf539f",
       "queries_hash": "blake3:bce1bbbaa4862c20a23fade4f7be3e754576f8bf42e03ba03f08ace8f7860ef3"
+    },
+    "chatl": {
+      "grammar": "github.com/grammar-grove/tree-sitter-chatito/extensions/chatl@bdeae7f66bf03dba028f94b5f21a56e27ebf539f",
+      "queries_hash": "blake3:b9156e50bec237ae82129b6780ee554d9ad8a9df5858f9c72220b9b7fb4e3620"
     },
     "chuck": {
       "grammar": "github.com/tymbalodeon/tree-sitter-chuck@68fb7bdba480915d87177feaa5593a666c0bb602",
@@ -5287,6 +5325,10 @@
     },
     "php": {
       "grammar": "github.com/grammar-grove/tree-sitter-php/php@7b77dc42652bc0e747786455c5f7913bbec324ba",
+      "queries_hash": "blake3:9b8ea8e470df12e374677dd05f450a70fee74dc697e9082ba64cc822a2d48905"
+    },
+    "php_only": {
+      "grammar": "github.com/grammar-grove/tree-sitter-php/php_only@7b77dc42652bc0e747786455c5f7913bbec324ba",
       "queries_hash": "blake3:9b8ea8e470df12e374677dd05f450a70fee74dc697e9082ba64cc822a2d48905"
     },
     "phpdoc": {

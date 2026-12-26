@@ -1,0 +1,14 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-php",
+  "rev": "7b77dc42652bc0e747786455c5f7913bbec324ba",
+  "directory": "php_only",
+  "source_hash": "blake3:cc5b6035c99c62a847798a0702af7048e0426c07d2eadad026555b65d828069f",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "php_only"
+  ],
+  "status": "maintained"
+}

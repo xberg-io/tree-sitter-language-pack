@@ -6,8 +6,8 @@
     "tree_sitter": "0.27.1"
   },
   "counts": {
-    "grammars": 458,
-    "languages": 458
+    "grammars": 461,
+    "languages": 461
   },
   "catalog": "catalog.json",
   "grammars": {
@@ -143,6 +143,7 @@
     "github.com/grammar-grove/tree-sitter-alloy@b8bee6c5ec8fef96ecfbd57eda4f8ec5c5128058": "grammars/github_com_grammar-grove_tree-sitter-alloy_b8bee6c5ec8fef96ecfbd57eda4f8ec5c5128058.json",
     "github.com/grammar-grove/tree-sitter-angular@56353fd724906c3e30048981ccec64778ea13ba4": "grammars/github_com_grammar-grove_tree-sitter-angular_56353fd724906c3e30048981ccec64778ea13ba4.json",
     "github.com/grammar-grove/tree-sitter-asciidoc/tree-sitter-asciidoc@8558964db4dc77047b48f8d6edf27fdec76ae040": "grammars/github_com_grammar-grove_tree-sitter-asciidoc_tree-sitter-asciidoc_8558964db4dc77047b48f8d6edf27fdec76ae040.json",
+    "github.com/grammar-grove/tree-sitter-asciidoc/tree-sitter-asciidoc_inline@8558964db4dc77047b48f8d6edf27fdec76ae040": "grammars/github_com_grammar-grove_tree-sitter-asciidoc_tree-sitter-asciidoc_inline_8558964db4dc77047b48f8d6edf27fdec76ae040.json",
     "github.com/grammar-grove/tree-sitter-asm@ae005fd8f2ccd129c241bdf7ccaac9e58d66dee5": "grammars/github_com_grammar-grove_tree-sitter-asm_ae005fd8f2ccd129c241bdf7ccaac9e58d66dee5.json",
     "github.com/grammar-grove/tree-sitter-astro@f54160195767bf62eb6dd0f837e05b21e9e3f224": "grammars/github_com_grammar-grove_tree-sitter-astro_f54160195767bf62eb6dd0f837e05b21e9e3f224.json",
     "github.com/grammar-grove/tree-sitter-baml@41fcbc24fb035ca0104662d828fa8a93efde0536": "grammars/github_com_grammar-grove_tree-sitter-baml_41fcbc24fb035ca0104662d828fa8a93efde0536.json",
@@ -155,6 +156,7 @@
     "github.com/grammar-grove/tree-sitter-capnp@f19bcc3ec5778d35449ce163c1332e935baba41f": "grammars/github_com_grammar-grove_tree-sitter-capnp_f19bcc3ec5778d35449ce163c1332e935baba41f.json",
     "github.com/grammar-grove/tree-sitter-carp@7e259a8d343fd63cfff2b3f388ebdf3097fe553d": "grammars/github_com_grammar-grove_tree-sitter-carp_7e259a8d343fd63cfff2b3f388ebdf3097fe553d.json",
     "github.com/grammar-grove/tree-sitter-cds@053a159a83ffd89a80d7cf66c799f207fe3f238b": "grammars/github_com_grammar-grove_tree-sitter-cds_053a159a83ffd89a80d7cf66c799f207fe3f238b.json",
+    "github.com/grammar-grove/tree-sitter-chatito/extensions/chatl@bdeae7f66bf03dba028f94b5f21a56e27ebf539f": "grammars/github_com_grammar-grove_tree-sitter-chatito_extensions_chatl_bdeae7f66bf03dba028f94b5f21a56e27ebf539f.json",
     "github.com/grammar-grove/tree-sitter-chatito@bdeae7f66bf03dba028f94b5f21a56e27ebf539f": "grammars/github_com_grammar-grove_tree-sitter-chatito_bdeae7f66bf03dba028f94b5f21a56e27ebf539f.json",
     "github.com/grammar-grove/tree-sitter-clojure@e05be31cb7e649472cc4c8fc220d09f76c2749d2": "grammars/github_com_grammar-grove_tree-sitter-clojure_e05be31cb7e649472cc4c8fc220d09f76c2749d2.json",
     "github.com/grammar-grove/tree-sitter-commonlisp@e3f3bed15ab2a8f50b7d5ade49f478ac5baf7f94": "grammars/github_com_grammar-grove_tree-sitter-commonlisp_e3f3bed15ab2a8f50b7d5ade49f478ac5baf7f94.json",
@@ -257,6 +259,7 @@
     "github.com/grammar-grove/tree-sitter-perm@4b6424fb1e7be0bb229d87fa4864412410a7a5c4": "grammars/github_com_grammar-grove_tree-sitter-perm_4b6424fb1e7be0bb229d87fa4864412410a7a5c4.json",
     "github.com/grammar-grove/tree-sitter-pest@a6d9a5847183216007ad682067511cc5675aa548": "grammars/github_com_grammar-grove_tree-sitter-pest_a6d9a5847183216007ad682067511cc5675aa548.json",
     "github.com/grammar-grove/tree-sitter-php/php@7b77dc42652bc0e747786455c5f7913bbec324ba": "grammars/github_com_grammar-grove_tree-sitter-php_php_7b77dc42652bc0e747786455c5f7913bbec324ba.json",
+    "github.com/grammar-grove/tree-sitter-php/php_only@7b77dc42652bc0e747786455c5f7913bbec324ba": "grammars/github_com_grammar-grove_tree-sitter-php_php_only_7b77dc42652bc0e747786455c5f7913bbec324ba.json",
     "github.com/grammar-grove/tree-sitter-plantuml@66be7d0835c276a8e3a0008d84bc92eae0ca829e": "grammars/github_com_grammar-grove_tree-sitter-plantuml_66be7d0835c276a8e3a0008d84bc92eae0ca829e.json",
     "github.com/grammar-grove/tree-sitter-po@64e80990d780830e1f87311e6419ea26c6741f3a": "grammars/github_com_grammar-grove_tree-sitter-po_64e80990d780830e1f87311e6419ea26c6741f3a.json",
     "github.com/grammar-grove/tree-sitter-poe-filter@588010ebeca9bc6e908dd8287c27b02451f1a280": "grammars/github_com_grammar-grove_tree-sitter-poe-filter_588010ebeca9bc6e908dd8287c27b02451f1a280.json",
@@ -485,6 +488,7 @@
     "applescript": "languages/applescript.json",
     "arduino": "languages/arduino.json",
     "asciidoc": "languages/asciidoc.json",
+    "asciidoc_inline": "languages/asciidoc_inline.json",
     "asm": "languages/asm.json",
     "astro": "languages/astro.json",
     "avro": "languages/avro.json",
@@ -516,6 +520,7 @@
     "cel": "languages/cel.json",
     "cfml": "languages/cfml.json",
     "chatito": "languages/chatito.json",
+    "chatl": "languages/chatl.json",
     "chuck": "languages/chuck.json",
     "circom": "languages/circom.json",
     "clarity": "languages/clarity.json",
@@ -753,6 +758,7 @@
     "pest": "languages/pest.json",
     "pgn": "languages/pgn.json",
     "php": "languages/php.json",
+    "php_only": "languages/php_only.json",
     "phpdoc": "languages/phpdoc.json",
     "picat": "languages/picat.json",
     "pkl": "languages/pkl.json",

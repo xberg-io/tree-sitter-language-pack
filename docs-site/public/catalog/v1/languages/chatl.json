@@ -1,0 +1,22 @@
+{
+  "name": "chatl",
+  "aliases": [],
+  "extensions": [
+    "chatl"
+  ],
+  "grammar": "github.com/grammar-grove/tree-sitter-chatito/extensions/chatl@bdeae7f66bf03dba028f94b5f21a56e27ebf539f",
+  "grammars": [
+    "github.com/grammar-grove/tree-sitter-chatito/extensions/chatl@bdeae7f66bf03dba028f94b5f21a56e27ebf539f"
+  ],
+  "queries_hash": "blake3:b9156e50bec237ae82129b6780ee554d9ad8a9df5858f9c72220b9b7fb4e3620",
+  "query_kinds": [
+    "highlights.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "function",
+    "variable"
+  ],
+  "status": "maintained"
+}

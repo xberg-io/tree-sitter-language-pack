@@ -1,0 +1,28 @@
+{
+  "name": "php_only",
+  "aliases": [],
+  "extensions": [],
+  "grammar": "github.com/grammar-grove/tree-sitter-php/php_only@7b77dc42652bc0e747786455c5f7913bbec324ba",
+  "grammars": [
+    "github.com/grammar-grove/tree-sitter-php/php_only@7b77dc42652bc0e747786455c5f7913bbec324ba"
+  ],
+  "queries_hash": "blake3:9b8ea8e470df12e374677dd05f450a70fee74dc697e9082ba64cc822a2d48905",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constant",
+    "constructor",
+    "enum",
+    "field",
+    "function",
+    "interface",
+    "method",
+    "module"
+  ],
+  "status": "maintained"
+}

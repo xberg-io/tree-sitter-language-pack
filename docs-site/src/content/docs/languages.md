@@ -1,9 +1,9 @@
 ---
 title: Supported Languages
-description: "The full list of 458 tree-sitter grammars bundled by tree-sitter-language-pack, with file extensions, source repository, and ABI version."
+description: "The full list of 461 tree-sitter grammars bundled by tree-sitter-language-pack, with file extensions, source repository, and ABI version."
 ---
 
-tree-sitter-language-pack supports **458** languages.
+tree-sitter-language-pack supports **461** languages.
 
 | Language | Extensions | Repository | ABI |
 |----------|------------|------------|-----|
@@ -21,6 +21,7 @@ tree-sitter-language-pack supports **458** languages.
 | Applescript | `.applescript`, `.scpt` | [waddie/tree-sitter-applescript](https://github.com/waddie/tree-sitter-applescript) | 15 |
 | Arduino | `.ino` | [tree-sitter-grammars/tree-sitter-arduino](https://github.com/tree-sitter-grammars/tree-sitter-arduino) | 15 |
 | Asciidoc | `.adoc`, `.asciidoc` | [grammar-grove/tree-sitter-asciidoc](https://github.com/grammar-grove/tree-sitter-asciidoc) | 15 |
+| Asciidoc Inline | — | [grammar-grove/tree-sitter-asciidoc](https://github.com/grammar-grove/tree-sitter-asciidoc) | 15 |
 | ASM | `.s` | [grammar-grove/tree-sitter-asm](https://github.com/grammar-grove/tree-sitter-asm) | 15 |
 | Astro | `.astro` | [grammar-grove/tree-sitter-astro](https://github.com/grammar-grove/tree-sitter-astro) | 15 |
 | Avro | `.avdl` | [victorhqc/tree-sitter-apache-avro](https://github.com/victorhqc/tree-sitter-apache-avro) | 15 |
@@ -52,6 +53,7 @@ tree-sitter-language-pack supports **458** languages.
 | Cel | `.cel` | [bufbuild/tree-sitter-cel](https://github.com/bufbuild/tree-sitter-cel) | 15 |
 | Cfml | `.cfc` | [cfmleditor/tree-sitter-cfml](https://github.com/cfmleditor/tree-sitter-cfml) | 15 |
 | Chatito | `.chatito` | [grammar-grove/tree-sitter-chatito](https://github.com/grammar-grove/tree-sitter-chatito) | 15 |
+| Chatl | `.chatl` | [grammar-grove/tree-sitter-chatito](https://github.com/grammar-grove/tree-sitter-chatito) | 15 |
 | Chuck | `.ck` | [tymbalodeon/tree-sitter-chuck](https://github.com/tymbalodeon/tree-sitter-chuck) | 14 |
 | Circom | `.circom` | [Decurity/tree-sitter-circom](https://github.com/Decurity/tree-sitter-circom) | 14 |
 | Clarity | `.clar` | [xlittlerag/tree-sitter-clarity](https://github.com/xlittlerag/tree-sitter-clarity) | 14 |
@@ -289,6 +291,7 @@ tree-sitter-language-pack supports **458** languages.
 | Pest | `.pest` | [grammar-grove/tree-sitter-pest](https://github.com/grammar-grove/tree-sitter-pest) | 15 |
 | PGN | `.pgn` | [rolandwalker/tree-sitter-pgn](https://github.com/rolandwalker/tree-sitter-pgn) | 15 |
 | PHP | `.php` | [grammar-grove/tree-sitter-php](https://github.com/grammar-grove/tree-sitter-php) | 15 |
+| PHP (only) | — | [grammar-grove/tree-sitter-php](https://github.com/grammar-grove/tree-sitter-php) | 15 |
 | Phpdoc | — | [claytonrcarter/tree-sitter-phpdoc](https://github.com/claytonrcarter/tree-sitter-phpdoc) | 14 |
 | Picat | `.pi`, `.picat` | [dlr-ft/tree-sitter-picat](https://github.com/dlr-ft/tree-sitter-picat) | 15 |
 | Pkl | `.pkl` | [apple/tree-sitter-pkl](https://github.com/apple/tree-sitter-pkl) | 15 |

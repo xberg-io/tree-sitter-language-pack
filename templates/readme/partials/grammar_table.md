@@ -18,6 +18,7 @@
 | Applescript | [waddie/tree-sitter-applescript](https://github.com/waddie/tree-sitter-applescript) | 15 | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ |
 | Arduino | [tree-sitter-grammars/tree-sitter-arduino](https://github.com/tree-sitter-grammars/tree-sitter-arduino) | 15 | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ |
 | Asciidoc | [grammar-grove/tree-sitter-asciidoc](https://github.com/grammar-grove/tree-sitter-asciidoc) | 15 | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ |
+| Asciidoc Inline | [grammar-grove/tree-sitter-asciidoc](https://github.com/grammar-grove/tree-sitter-asciidoc) | 15 | ✅ | ✅ | ❌ | ❌ | ❌ | n/a |
 | ASM | [grammar-grove/tree-sitter-asm](https://github.com/grammar-grove/tree-sitter-asm) | 15 | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ |
 | Astro | [grammar-grove/tree-sitter-astro](https://github.com/grammar-grove/tree-sitter-astro) | 15 | ✅ | ✅ | ❌ | ❌ | ❌ | n/a |
 | Avro | [victorhqc/tree-sitter-apache-avro](https://github.com/victorhqc/tree-sitter-apache-avro) | 15 | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ |
@@ -49,6 +50,7 @@
 | Cel | [bufbuild/tree-sitter-cel](https://github.com/bufbuild/tree-sitter-cel) | 15 | ✅ | ✅ | ✅ | ✅ | ✅ | n/a |
 | Cfml | [cfmleditor/tree-sitter-cfml](https://github.com/cfmleditor/tree-sitter-cfml) | 15 | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ |
 | Chatito | [grammar-grove/tree-sitter-chatito](https://github.com/grammar-grove/tree-sitter-chatito) | 15 | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ |
+| Chatl | [grammar-grove/tree-sitter-chatito](https://github.com/grammar-grove/tree-sitter-chatito) | 15 | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ |
 | Chuck | [tymbalodeon/tree-sitter-chuck](https://github.com/tymbalodeon/tree-sitter-chuck) | 14 | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ |
 | Circom | [Decurity/tree-sitter-circom](https://github.com/Decurity/tree-sitter-circom) | 14 | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ |
 | Clarity | [xlittlerag/tree-sitter-clarity](https://github.com/xlittlerag/tree-sitter-clarity) | 14 | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ |
@@ -286,6 +288,7 @@
 | Pest | [grammar-grove/tree-sitter-pest](https://github.com/grammar-grove/tree-sitter-pest) | 15 | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ |
 | PGN | [rolandwalker/tree-sitter-pgn](https://github.com/rolandwalker/tree-sitter-pgn) | 15 | ✅ | ❌ | ❌ | ❌ | ❌ | n/a |
 | PHP | [grammar-grove/tree-sitter-php](https://github.com/grammar-grove/tree-sitter-php) | 15 | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ |
+| PHP (only) | [grammar-grove/tree-sitter-php](https://github.com/grammar-grove/tree-sitter-php) | 15 | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ |
 | Phpdoc | [claytonrcarter/tree-sitter-phpdoc](https://github.com/claytonrcarter/tree-sitter-phpdoc) | 14 | ❌ | ❌ | ❌ | ❌ | ❌ | n/a |
 | Picat | [dlr-ft/tree-sitter-picat](https://github.com/dlr-ft/tree-sitter-picat) | 15 | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ |
 | Pkl | [apple/tree-sitter-pkl](https://github.com/apple/tree-sitter-pkl) | 15 | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ |

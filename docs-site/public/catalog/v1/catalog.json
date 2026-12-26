@@ -1734,6 +1734,20 @@
       ],
       "status": "maintained"
     },
+    "github.com/grammar-grove/tree-sitter-asciidoc/tree-sitter-asciidoc_inline@8558964db4dc77047b48f8d6edf27fdec76ae040": {
+      "kind": "git",
+      "repo": "https://github.com/grammar-grove/tree-sitter-asciidoc",
+      "rev": "8558964db4dc77047b48f8d6edf27fdec76ae040",
+      "directory": "tree-sitter-asciidoc_inline",
+      "source_hash": "blake3:ac97c45c85540bc87ab5980c98f027a3592ed1496a356b9e42e463f82059a4d7",
+      "license": "Apache-2.0 AND MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "asciidoc_inline"
+      ],
+      "status": "maintained"
+    },
     "github.com/grammar-grove/tree-sitter-asm@ae005fd8f2ccd129c241bdf7ccaac9e58d66dee5": {
       "kind": "git",
       "repo": "https://github.com/grammar-grove/tree-sitter-asm",
@@ -1887,6 +1901,20 @@
       "patches": [],
       "languages": [
         "cds"
+      ],
+      "status": "maintained"
+    },
+    "github.com/grammar-grove/tree-sitter-chatito/extensions/chatl@bdeae7f66bf03dba028f94b5f21a56e27ebf539f": {
+      "kind": "git",
+      "repo": "https://github.com/grammar-grove/tree-sitter-chatito",
+      "rev": "bdeae7f66bf03dba028f94b5f21a56e27ebf539f",
+      "directory": "extensions/chatl",
+      "source_hash": "blake3:23d4337d0c5b89b3cf6e6900a245b1917e2b58c391cf8d646108e05cf6462813",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "chatl"
       ],
       "status": "maintained"
     },
@@ -3218,6 +3246,20 @@
       "patches": [],
       "languages": [
         "php"
+      ],
+      "status": "maintained"
+    },
+    "github.com/grammar-grove/tree-sitter-php/php_only@7b77dc42652bc0e747786455c5f7913bbec324ba": {
+      "kind": "git",
+      "repo": "https://github.com/grammar-grove/tree-sitter-php",
+      "rev": "7b77dc42652bc0e747786455c5f7913bbec324ba",
+      "directory": "php_only",
+      "source_hash": "blake3:cc5b6035c99c62a847798a0702af7048e0426c07d2eadad026555b65d828069f",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "php_only"
       ],
       "status": "maintained"
     },
@@ -6365,6 +6407,24 @@
       ],
       "status": "maintained"
     },
+    "asciidoc_inline": {
+      "name": "asciidoc_inline",
+      "aliases": [],
+      "extensions": [],
+      "grammar": "github.com/grammar-grove/tree-sitter-asciidoc/tree-sitter-asciidoc_inline@8558964db4dc77047b48f8d6edf27fdec76ae040",
+      "grammars": [
+        "github.com/grammar-grove/tree-sitter-asciidoc/tree-sitter-asciidoc_inline@8558964db4dc77047b48f8d6edf27fdec76ae040"
+      ],
+      "queries_hash": "blake3:f5dbafeaae61e0b5937b20d2bfd4684531b722ad832700da46a07ffd5fb466c9",
+      "query_kinds": [
+        "highlights.scm",
+        "injections.scm"
+      ],
+      "tags_status": "not-applicable",
+      "tags_reason": "inline-span layer injected into AsciiDoc paragraphs; headings are tagged by the asciidoc block grammar",
+      "tags_kinds": [],
+      "status": "maintained"
+    },
     "asm": {
       "name": "asm",
       "aliases": [],
@@ -7120,6 +7180,28 @@
         "github.com/grammar-grove/tree-sitter-chatito@bdeae7f66bf03dba028f94b5f21a56e27ebf539f"
       ],
       "queries_hash": "blake3:bce1bbbaa4862c20a23fade4f7be3e754576f8bf42e03ba03f08ace8f7860ef3",
+      "query_kinds": [
+        "highlights.scm",
+        "tags.scm"
+      ],
+      "tags_status": "tags",
+      "tags_kinds": [
+        "function",
+        "variable"
+      ],
+      "status": "maintained"
+    },
+    "chatl": {
+      "name": "chatl",
+      "aliases": [],
+      "extensions": [
+        "chatl"
+      ],
+      "grammar": "github.com/grammar-grove/tree-sitter-chatito/extensions/chatl@bdeae7f66bf03dba028f94b5f21a56e27ebf539f",
+      "grammars": [
+        "github.com/grammar-grove/tree-sitter-chatito/extensions/chatl@bdeae7f66bf03dba028f94b5f21a56e27ebf539f"
+      ],
+      "queries_hash": "blake3:b9156e50bec237ae82129b6780ee554d9ad8a9df5858f9c72220b9b7fb4e3620",
       "query_kinds": [
         "highlights.scm",
         "tags.scm"
@@ -12693,6 +12775,34 @@
       "grammar": "github.com/grammar-grove/tree-sitter-php/php@7b77dc42652bc0e747786455c5f7913bbec324ba",
       "grammars": [
         "github.com/grammar-grove/tree-sitter-php/php@7b77dc42652bc0e747786455c5f7913bbec324ba"
+      ],
+      "queries_hash": "blake3:9b8ea8e470df12e374677dd05f450a70fee74dc697e9082ba64cc822a2d48905",
+      "query_kinds": [
+        "highlights.scm",
+        "injections.scm",
+        "tags.scm"
+      ],
+      "tags_status": "tags",
+      "tags_kinds": [
+        "class",
+        "constant",
+        "constructor",
+        "enum",
+        "field",
+        "function",
+        "interface",
+        "method",
+        "module"
+      ],
+      "status": "maintained"
+    },
+    "php_only": {
+      "name": "php_only",
+      "aliases": [],
+      "extensions": [],
+      "grammar": "github.com/grammar-grove/tree-sitter-php/php_only@7b77dc42652bc0e747786455c5f7913bbec324ba",
+      "grammars": [
+        "github.com/grammar-grove/tree-sitter-php/php_only@7b77dc42652bc0e747786455c5f7913bbec324ba"
       ],
       "queries_hash": "blake3:9b8ea8e470df12e374677dd05f450a70fee74dc697e9082ba64cc822a2d48905",
       "query_kinds": [
