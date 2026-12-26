@@ -234,7 +234,7 @@
     },
     "extensions": ["lisp", "cl"],
     "repo": "https://github.com/grammar-grove/tree-sitter-commonlisp",
-    "rev": "7d4bd69b3876c676a554b61539444e5cd64b0524"
+    "rev": "e3f3bed15ab2a8f50b7d5ade49f478ac5baf7f94"
   },
   "concerto": {
     "extensions": ["cto"],
@@ -250,7 +250,7 @@
   "corn": {
     "extensions": ["corn"],
     "repo": "https://github.com/grammar-grove/tree-sitter-corn",
-    "rev": "6641b86bb7d32cc95362db309d44050fa46597c1"
+    "rev": "d1380f9d4736a48d6bcf67cc05a89e4123b3a85f"
   },
   "cpon": {
     "extensions": ["cpon"],
@@ -437,7 +437,7 @@
     "c_symbol": "embedded_template",
     "extensions": ["erb"],
     "repo": "https://github.com/grammar-grove/tree-sitter-embedded-template",
-    "rev": "ef4c1e6076e2c163702f39d275f72a5068874425"
+    "rev": "fb7bd35e81477ac2db886128720da0cc40ee5aa4"
   },
   "enforce": {
     "extensions": ["enforce"],
@@ -610,7 +610,7 @@
   "gn": {
     "extensions": ["gn", "gni"],
     "repo": "https://github.com/grammar-grove/tree-sitter-gn",
-    "rev": "04fb19064ad06982891219220afe7422beb348d1"
+    "rev": "429af117e179aa99aac7073c6e702800cc3b1211"
   },
   "gnuplot": {
     "extensions": ["gp", "gnuplot", "plt"],
@@ -701,7 +701,7 @@
   "hare": {
     "extensions": ["hare"],
     "repo": "https://github.com/grammar-grove/tree-sitter-hare",
-    "rev": "61b70f3b446a960f42198f60a8c0597479bbfa6d"
+    "rev": "02b8d7f75c320fc01e2bccf8ca0486fb7c208a1c"
   },
   "haskell": {
     "extensions": ["hs"],
@@ -717,7 +717,7 @@
     "extensions": ["hcl"],
     "license": "Apache-2.0 AND MIT",
     "repo": "https://github.com/grammar-grove/tree-sitter-hcl",
-    "rev": "7819c031801edb127186c6c748b1a99c3b989ff3"
+    "rev": "818b49f7f0cf8a28aed63f640a682a688eae3947"
   },
   "hdl": {
     "extensions": ["hdl"],
@@ -858,12 +858,12 @@
   "json5": {
     "extensions": ["json5"],
     "repo": "https://github.com/grammar-grove/tree-sitter-json5",
-    "rev": "54961a9a8f9c50df5d585c866e247cbf4b68b0aa"
+    "rev": "e20c1bae37102dd9095fd19878a182abcbd3a131"
   },
   "jsonnet": {
     "extensions": ["jsonnet", "libsonnet"],
     "repo": "https://github.com/grammar-grove/tree-sitter-jsonnet",
-    "rev": "6ac3c327520d9ba5c63ba205257b201c6eea28ad"
+    "rev": "496c6c3483652dc2888eaee5c7c35158a303ebbb"
   },
   "julia": {
     "extensions": ["jl"],
@@ -961,7 +961,7 @@
   "luap": {
     "extensions": [],
     "repo": "https://github.com/grammar-grove/tree-sitter-luap",
-    "rev": "bce583de600faea14a9acda0f71daf209ef8fd91"
+    "rev": "f91d4e9a1d753106cd9cef6a47006d7253a0f10c"
   },
   "luau": {
     "extensions": ["luau"],
@@ -1228,7 +1228,7 @@
   "po": {
     "extensions": ["po", "pot"],
     "repo": "https://github.com/grammar-grove/tree-sitter-po",
-    "rev": "77060d385f2061d4d39ac44e7f01d12119f5c73c"
+    "rev": "64e80990d780830e1f87311e6419ea26c6741f3a"
   },
   "poe_filter": {
     "extensions": ["filter"],
@@ -1523,7 +1523,7 @@
   "snakemake": {
     "extensions": ["smk"],
     "repo": "https://github.com/grammar-grove/tree-sitter-snakemake",
-    "rev": "5c7b8a76c73c6163ea13fc77c33b39736db9c2c1"
+    "rev": "2f74a291663eb775b9f6c691379c070cf3670fe9"
   },
   "solidity": {
     "branch": "master",
@@ -1549,7 +1549,7 @@
   "sql": {
     "extensions": ["sql"],
     "repo": "https://github.com/grammar-grove/tree-sitter-sql",
-    "rev": "b556d7a6919b273f09cb2856ab9fd5c3324e45a2"
+    "rev": "f0384a27255c26649cd55cea7217751a60b77cb3"
   },
   "sql_bigquery": {
     "extensions": ["bq"],
@@ -1652,7 +1652,7 @@
     "extensions": ["tf", "tfvars"],
     "license": "Apache-2.0 AND MIT",
     "repo": "https://github.com/grammar-grove/tree-sitter-hcl",
-    "rev": "7819c031801edb127186c6c748b1a99c3b989ff3"
+    "rev": "818b49f7f0cf8a28aed63f640a682a688eae3947"
   },
   "test": {
     "extensions": [],
@@ -1902,7 +1902,7 @@
   "abnf": {
     "extensions": ["abnf"],
     "repo": "https://github.com/grammar-grove/tree-sitter-abnf",
-    "rev": "f5025af7cd1cca55fef2ccbed22df592d483691a"
+    "rev": "c9e8912dd89f545ff8170cbe24aac295908eaf07"
   },
   "aiken": {
     "extensions": ["ak"],
