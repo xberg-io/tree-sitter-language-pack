@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-thrift",
+  "rev": "2ac810d1d9141f7a9a19145d90f962f06e6c3d51",
+  "source_hash": "blake3:529a6f9fde6e846de0f3bfcf9499465a76571a05fc5bc0563dce27d901d2f54a",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "thrift"
+  ],
+  "status": "maintained"
+}

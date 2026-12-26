@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-cpp",
+  "rev": "62eb57c94aecfd08b5709a7197b9dc2eb91a6ac3",
+  "source_hash": "blake3:330fe1c2d2a889eedf0baa7ad49f3d26959f98bee7410d92b0edd13a8fcfd9e1",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "cpp"
+  ],
+  "status": "maintained"
+}

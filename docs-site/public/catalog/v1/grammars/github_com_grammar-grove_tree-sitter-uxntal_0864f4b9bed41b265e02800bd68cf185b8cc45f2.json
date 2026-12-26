@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-uxntal",
+  "rev": "0864f4b9bed41b265e02800bd68cf185b8cc45f2",
+  "source_hash": "blake3:6e61d37403528588ca67605a984be2e2e9a2309e57b3690f33a74b4a660346a9",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "uxntal"
+  ],
+  "status": "maintained"
+}

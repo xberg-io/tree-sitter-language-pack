@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-xcompose",
+  "rev": "821cf576d9883353f4490a0b758918813018809e",
+  "source_hash": "blake3:0f08dc17262ace2945901d3d73992725e6021ef2c61600c47d1339b37028cbbc",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "xcompose"
+  ],
+  "status": "maintained"
+}

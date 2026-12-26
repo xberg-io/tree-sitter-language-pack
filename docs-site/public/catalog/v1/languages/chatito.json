@@ -4,9 +4,9 @@
   "extensions": [
     "chatito"
   ],
-  "grammar": "github.com/tree-sitter-grammars/tree-sitter-chatito@c0ed82c665b732395073f635c74c300f09530a7f",
+  "grammar": "github.com/grammar-grove/tree-sitter-chatito@bdeae7f66bf03dba028f94b5f21a56e27ebf539f",
   "grammars": [
-    "github.com/tree-sitter-grammars/tree-sitter-chatito@c0ed82c665b732395073f635c74c300f09530a7f"
+    "github.com/grammar-grove/tree-sitter-chatito@bdeae7f66bf03dba028f94b5f21a56e27ebf539f"
   ],
   "queries_hash": "blake3:bce1bbbaa4862c20a23fade4f7be3e754576f8bf42e03ba03f08ace8f7860ef3",
   "query_kinds": [

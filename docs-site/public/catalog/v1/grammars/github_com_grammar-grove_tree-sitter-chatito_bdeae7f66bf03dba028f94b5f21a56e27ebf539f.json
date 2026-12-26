@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-chatito",
+  "rev": "bdeae7f66bf03dba028f94b5f21a56e27ebf539f",
+  "source_hash": "blake3:7a20fd478d38b036007c82fb709246447f78ac182d048f93a9f5fac38e4e3c0d",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "chatito"
+  ],
+  "status": "maintained"
+}

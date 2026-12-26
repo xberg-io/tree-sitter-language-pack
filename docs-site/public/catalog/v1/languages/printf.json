@@ -2,9 +2,9 @@
   "name": "printf",
   "aliases": [],
   "extensions": [],
-  "grammar": "github.com/tree-sitter-grammars/tree-sitter-printf@ec4e5674573d5554fccb87a887c97d4aec489da7",
+  "grammar": "github.com/grammar-grove/tree-sitter-printf@5adf54edf955fcc2f7a3d0ded0c07b087b2d2f59",
   "grammars": [
-    "github.com/tree-sitter-grammars/tree-sitter-printf@ec4e5674573d5554fccb87a887c97d4aec489da7"
+    "github.com/grammar-grove/tree-sitter-printf@5adf54edf955fcc2f7a3d0ded0c07b087b2d2f59"
   ],
   "queries_hash": "blake3:5e4a2a00cf55e2f97abb83a8de2abc503327ccac1f72b8921816c1988dc124d8",
   "query_kinds": [

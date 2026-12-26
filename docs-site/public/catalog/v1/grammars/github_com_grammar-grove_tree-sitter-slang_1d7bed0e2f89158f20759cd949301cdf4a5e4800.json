@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-slang",
+  "rev": "1d7bed0e2f89158f20759cd949301cdf4a5e4800",
+  "source_hash": "blake3:c29e8b48d671d442693120c49d0225a45a5b18d85ccf3cb035698a31e5022ba8",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "slang"
+  ],
+  "status": "maintained"
+}

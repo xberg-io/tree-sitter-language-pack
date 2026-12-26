@@ -4,11 +4,11 @@
   "extensions": [
     "thrift"
   ],
-  "grammar": "github.com/tree-sitter-grammars/tree-sitter-thrift@68fd0d80943a828d9e6f49c58a74be1e9ca142cf",
+  "grammar": "github.com/grammar-grove/tree-sitter-thrift@2ac810d1d9141f7a9a19145d90f962f06e6c3d51",
   "grammars": [
-    "github.com/tree-sitter-grammars/tree-sitter-thrift@68fd0d80943a828d9e6f49c58a74be1e9ca142cf"
+    "github.com/grammar-grove/tree-sitter-thrift@2ac810d1d9141f7a9a19145d90f962f06e6c3d51"
   ],
-  "queries_hash": "blake3:f62db96171209e845b2eca487bbdce93a597c8c8cebb6cc7993517e188db6d29",
+  "queries_hash": "blake3:831fc78d9d19b8cbb33e825238c07b0e3c98880f40e136dcd7741793045123df",
   "query_kinds": [
     "folds.scm",
     "highlights.scm",

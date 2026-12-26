@@ -2,9 +2,9 @@
   "name": "gstlaunch",
   "aliases": [],
   "extensions": [],
-  "grammar": "github.com/tree-sitter-grammars/tree-sitter-gstlaunch@549aef253fd38a53995cda1bf55c501174372bf7",
+  "grammar": "github.com/grammar-grove/tree-sitter-gstlaunch@658d91ca763f5a69bdc614cd8a23553d70fb2b32",
   "grammars": [
-    "github.com/tree-sitter-grammars/tree-sitter-gstlaunch@549aef253fd38a53995cda1bf55c501174372bf7"
+    "github.com/grammar-grove/tree-sitter-gstlaunch@658d91ca763f5a69bdc614cd8a23553d70fb2b32"
   ],
   "queries_hash": "blake3:af1349b9f5f9a1a6a0404dea36dcc9499bcb25c9adc112b7cc9a93cae41f3262",
   "query_kinds": [],

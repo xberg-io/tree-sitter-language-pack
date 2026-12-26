@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-gpg-config",
+  "rev": "9de694dcebe8b5d316496e4d7a5fddbdf4403a53",
+  "source_hash": "blake3:4a9d0fad416c88099a2e9af1de444d2df2c288292df51e487bde8d585363bc6c",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "gpg"
+  ],
+  "status": "maintained"
+}

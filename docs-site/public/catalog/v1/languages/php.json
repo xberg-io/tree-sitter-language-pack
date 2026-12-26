@@ -4,9 +4,9 @@
   "extensions": [
     "php"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-php/php@b7d4ea1f3f0006af4bed1eba03abe60f298a266d",
+  "grammar": "github.com/grammar-grove/tree-sitter-php/php@7b77dc42652bc0e747786455c5f7913bbec324ba",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-php/php@b7d4ea1f3f0006af4bed1eba03abe60f298a266d"
+    "github.com/grammar-grove/tree-sitter-php/php@7b77dc42652bc0e747786455c5f7913bbec324ba"
   ],
   "queries_hash": "blake3:9b8ea8e470df12e374677dd05f450a70fee74dc697e9082ba64cc822a2d48905",
   "query_kinds": [
