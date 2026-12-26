@@ -12,4 +12,4 @@
     (step (debit "a" amount)))
 
   (defun debit:string (id:string amount:decimal)
-    (coin.details id)))
+    (read coin.ledger id)))

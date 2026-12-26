@@ -1,1 +1,15 @@
-definition.function	pending
+definition.module	ui
+definition.class	Panel
+definition.class	Mode
+definition.class	Raw
+definition.class	Id
+definition.interface	Draw
+reference.implementation	Draw
+definition.method	draw
+reference.call	helper
+reference.call	update
+reference.call	println
+reference.implementation	Panel
+definition.method	update
+definition.macro	ping
+definition.function	helper

@@ -1,4 +1,4 @@
-enum
+enum class State
 {
     STATE_IDLE,
     STATE_RUN

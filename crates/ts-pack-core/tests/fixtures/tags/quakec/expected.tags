@@ -1,1 +1,14 @@
-definition.function	pending
+definition.type	State
+definition.variable	counter
+definition.variable	health
+definition.function	think
+definition.function	spawn_it
+definition.variable	e
+reference.variable	counter
+reference.variable	counter
+reference.variable	counter
+reference.variable	health
+reference.variable	counter
+reference.variable	counter
+reference.call	think
+reference.call	think

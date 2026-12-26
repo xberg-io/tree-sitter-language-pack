@@ -1,1 +1,10 @@
-definition.function	pending
+definition.module	catalog
+definition.type	Amount
+definition.class	managed
+definition.class	Books
+definition.class	Cheap
+reference.class	Books
+definition.type	Ordered
+definition.module	CatalogService
+definition.function	order
+definition.function	total

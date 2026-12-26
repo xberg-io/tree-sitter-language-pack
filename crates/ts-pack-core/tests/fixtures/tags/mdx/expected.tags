@@ -1,1 +1,11 @@
-definition.function	pending
+definition.function	greet
+reference.call	format
+definition.function	Card
+definition.class	Panel
+definition.method	render
+reference.call	draw
+definition.function	legacy
+definition.function	pick
+reference.class	Store
+definition.constant	VERSION
+definition.function	save
