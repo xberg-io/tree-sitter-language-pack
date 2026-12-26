@@ -6,7 +6,7 @@ name: tree-sitter-language-pack-chunking-for-llms
 <!--
 AI-RULEZ :: GENERATED FILE — DO NOT EDIT
 Content-Hash: blake3:486f7c079b8d09bf90a58cadd7a2ca17bd67ab5e4e26a2b76d71527371807364
-Source-Hash: blake3:bd5ce17bd914d1e70cb7b7c7008438cea03ee985f3d8a62854a9f5f6f18c38a1
+Source-Hash: blake3:56740844984ad18585d9574d9ecb6cf1073e9d2b6e83d5127b5c1fe019bbcdc5
 Schema-Version: v1
 -->
 

@@ -4,6 +4,6 @@
 // To verify freshness: alef verify
 
 /**
- * Pre-compiled tree-sitter grammars for 458 programming languages
+ * Pre-compiled tree-sitter grammars for 461 programming languages
  */
 package io.xberg.treesitterlanguagepack;

@@ -12,8 +12,8 @@ Gem::Specification.new do |spec|
   spec.version = "2.3.0"
   spec.authors       = ["Na'aman Hirschfeld", "Tobias Perlstein"]
   spec.email         = ["naaman@xberg.io", "tobias@xberg.io"]
-  spec.summary       = "Pre-compiled tree-sitter grammars for 458 programming languages"
-  spec.description   = "Pre-compiled tree-sitter grammars for 458 programming languages"
+  spec.summary       = "Pre-compiled tree-sitter grammars for 461 programming languages"
+  spec.description   = "Pre-compiled tree-sitter grammars for 461 programming languages"
   spec.homepage      = "https://github.com/xberg-io/tree-sitter-language-pack"
 
   spec.license       = "MIT"

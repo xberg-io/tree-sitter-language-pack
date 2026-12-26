@@ -38,7 +38,8 @@ The pack has 461 languages, up from 426: the removals below are offset by the ad
   owns the `.sv` and `.svh` extensions as well as `.verilog`. The `systemverilog` parser and its
   `tree_sitter_systemverilog` symbol are gone, and `.sv` and `.svh` are no longer reported as ambiguous.
 - `.asm` is detected as `nasm` instead of `asm`, and reported as ambiguous with `asm`, which keeps `.s`.
-- `.ld` is detected as `linkerscript`. The `ld` language is removed.
+- `.ld` is detected as `linkerscript`. `ld` is now an alias of `linkerscript`: its parser and
+  `tree_sitter_ld` symbol are gone, and trees and tags for it are `linkerscript`'s.
 - `x86asm` is now an alias of `nasm`. Its parser and `tree_sitter_x86asm` symbol are gone, and trees and tags
   for it are `nasm`'s.
 

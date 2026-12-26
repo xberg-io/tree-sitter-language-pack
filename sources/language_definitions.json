@@ -1031,6 +1031,7 @@
     "rev": "dab3ff7119f17561c520b54f1823ce7c7d46df04"
   },
   "linkerscript": {
+    "aliases": ["ld"],
     "extensions": ["lds", "ld"],
     "repo": "https://github.com/grammar-grove/tree-sitter-linkerscript",
     "rev": "6b3b500bcebc7408e6f22081088c268f12690914"

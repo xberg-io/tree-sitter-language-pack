@@ -26,7 +26,7 @@ defmodule TreeSitterLanguagePack.MixProject do
           ]
         ]
       ],
-      description: "Pre-compiled tree-sitter grammars for 458 programming languages",
+      description: "Pre-compiled tree-sitter grammars for 461 programming languages",
       package: package(),
       deps: deps()
     ]

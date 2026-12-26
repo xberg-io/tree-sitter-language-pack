@@ -297,7 +297,7 @@ mavenPublishing {
 
     pom {
         name.set("tree-sitter-language-pack-android")
-        description.set("Pre-compiled tree-sitter grammars for 458 programming languages")
+        description.set("Pre-compiled tree-sitter grammars for 461 programming languages")
         url.set("https://github.com/xberg-io/tree-sitter-language-pack")
         licenses {
             license {

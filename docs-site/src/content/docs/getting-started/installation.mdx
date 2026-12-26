@@ -56,8 +56,8 @@ ts-pack list           # language names, then a blank line and an "N language(s)
 plus any already in your download cache, plus their aliases. That differs by install method:
 
 - **Homebrew, Scoop, and `cargo binstall`** fetch the prebuilt release binary, which has all 461
-  grammars statically linked. `ts-pack list` prints 469 names (461 grammars + 8 aliases), so
-  `ts-pack list | wc -l` is 471 — the 469 names, a blank line, and the `469 language(s)` total.
+  grammars statically linked. `ts-pack list` prints 470 names (461 grammars + 9 aliases), so
+  `ts-pack list | wc -l` is 472 — the 470 names, a blank line, and the `470 language(s)` total.
 - **`cargo install ts-pack-cli`** compiles from source on your machine with no grammars linked
   in, so a fresh install prints `0 language(s)` until you run `ts-pack download --all`.
 
