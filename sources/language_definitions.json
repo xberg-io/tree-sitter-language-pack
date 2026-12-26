@@ -315,7 +315,7 @@
   },
   "dart": {
     "extensions": ["dart"],
-    "license": "MIT AND BSD-3-Clause",
+    "license": "MIT",
     "repo": "https://github.com/grammar-grove/tree-sitter-dart",
     "rev": "a9c2ed00c11686945e4f0a38b7dd270ccb975e22"
   },
@@ -1218,8 +1218,9 @@
   "php": {
     "directory": "php",
     "extensions": ["php"],
-    "repo": "https://github.com/tree-sitter/tree-sitter-php",
-    "rev": "c1e13490bd656b8869cd47e6f74997ed46750a08"
+    "license": "MIT",
+    "repo": "https://github.com/grammar-grove/tree-sitter-php",
+    "rev": "b7d4ea1f3f0006af4bed1eba03abe60f298a266d"
   },
   "phpdoc": {
     "extensions": [],

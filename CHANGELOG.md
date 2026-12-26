@@ -55,14 +55,14 @@ The pack has 426 languages, the same count as before: the removals below are off
 
 ### Changed
 
-- Source 137 grammars from the maintained [Grammar Grove](https://github.com/grammar-grove) forks, all at ABI 15:
+- Source 138 grammars from the maintained [Grammar Grove](https://github.com/grammar-grove) forks, all at ABI 15:
   `abl`, `abnf`, `actionscript`, `agda`, `aiken`, `alloy`, `angular`, `asciidoc`, `asm`, `astro`, `baml`, `bash`,
   `beancount`, `bicep`, `blade`, `c`, `clojure`, `commonlisp`, `cooklang`, `corn`, `crystal`, `css`, `cython`, `d`, `dart`, `djot`,
   `dockerfile`, `dtd`, `ebnf`, `eex`, `embeddedtemplate`, `flatbuffers`, `fluent`, `gitcommit`, `gitignore`, `glsl`,
   `gn`, `gomod`, `gosum`, `gotmpl`, `graphql`, `gren`, `hack`, `hare`, `haskell_persistent`, `hcl`, `hjson`, `hlsl`, `hoon`,
   `html`, `htmldjango`, `http`, `java`, `javascript`, `jinja2`, `jq`, `jsdoc`, `json5`, `jsonnet`, `just`, `kconfig`, `koka`,
   `koto`, `less`, `linkerscript`, `lua`, `luadoc`, `luap`, `luau`, `m68k`, `mail`, `make`, `mermaid`, `mojo`,
-  `motoko`, `move`, `move_aptos`, `nasm`, `nim`, `norg`, `nqc`, `objc`, `odin`, `openscad`, `org`, `perl`, `pest`,
+  `motoko`, `move`, `move_aptos`, `nasm`, `nim`, `norg`, `nqc`, `objc`, `odin`, `openscad`, `org`, `perl`, `php`, `pest`,
   `plantuml`, `po`, `postscript`, `promela`, `properties`, `proverif`, `prql`, `puppet`, `purescript`, `python`,
   `re2c`, `reason`, `requirements`, `ron`, `rst`, `ruby`, `rust`, `scss`, `sml`, `snakemake`, `sparql`, `sql`,
   `sql_bigquery`, `squirrel`, `starlark`, `svelte`, `systemrdl`, `systemtap`, `terraform`, `tlaplus`, `tmux`, `toml`,
@@ -173,6 +173,8 @@ The pack has 426 languages, the same count as before: the removals below are off
 
 ### Fixed
 
+- `php` comes from `grammar-grove/tree-sitter-php`, which parses valid input that the upstream grammar read
+  as `ERROR` or as a float (#280).
 - Release parser bundles can no longer carry parsers left in the CI build cache: the cleanup step missed cargo's
   current build directory layout.
 - The `flatbuffers`, `vhdl` and `solidity` highlights queries compile; they failed before.
