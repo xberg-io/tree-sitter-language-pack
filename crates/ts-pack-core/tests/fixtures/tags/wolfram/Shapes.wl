@@ -19,3 +19,5 @@ TotalArea[radii_List] := Total[CircleArea /@ radii]
 End[]
 
 EndPackage[]
+
+positive[x_] /; x > 0 := x

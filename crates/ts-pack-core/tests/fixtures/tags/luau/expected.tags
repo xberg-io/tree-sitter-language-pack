@@ -27,3 +27,5 @@ reference.call	increment
 reference.call	report
 reference.call	fire
 reference.call	format
+definition.class	Point
+definition.method	norm

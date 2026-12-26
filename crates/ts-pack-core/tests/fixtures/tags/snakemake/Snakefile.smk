@@ -40,3 +40,6 @@ rule process:
         "results/{sample}.txt"
     shell:
         "cp {input} {output}"
+
+subworkflow other:
+    workdir: "../other"

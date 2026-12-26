@@ -65,3 +65,9 @@ function total_area(vec<Shape> $shapes): float {
   }
   return $sum + Circle::unit()->area();
 }
+
+new module geometry {}
+
+case type Scalar = int | float;
+
+newctx Logging as [write_props];

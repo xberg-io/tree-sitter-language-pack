@@ -75,9 +75,8 @@
         name: (identifier) @name))) @definition.variable)
 
 (module
-  (expression_statement
-    (assignment
-      left: (identifier) @name) @definition.constant))
+  (assignment
+    left: (identifier) @name) @definition.constant)
 
 (call
   function: [

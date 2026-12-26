@@ -30,3 +30,6 @@ definition.function	total_area
 reference.call	area
 reference.call	unit
 reference.call	area
+definition.module	geometry
+definition.type	Scalar
+definition.type	Logging

@@ -1,4 +1,5 @@
 definition.module	math
+reference.module	vector
 definition.constant	LIMIT
 definition.class	Point
 definition.class	Handle

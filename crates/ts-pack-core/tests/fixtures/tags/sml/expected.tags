@@ -11,3 +11,4 @@ definition.interface	SHAPE
 definition.method	area
 definition.module	MakeShape
 definition.variable	f
+definition.interface	MAKE

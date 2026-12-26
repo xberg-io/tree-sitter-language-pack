@@ -28,3 +28,5 @@ functor MakeShape (S : SHAPE) =
 struct
   val f = S.area
 end
+
+funsig MAKE (S : SHAPE) = sig end

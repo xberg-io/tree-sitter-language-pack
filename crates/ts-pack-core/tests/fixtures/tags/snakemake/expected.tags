@@ -9,3 +9,4 @@ reference.call	expand
 definition.function	split
 reference.call	directory
 definition.function	process
+definition.module	other

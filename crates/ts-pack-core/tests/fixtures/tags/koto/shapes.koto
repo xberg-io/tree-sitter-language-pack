@@ -8,8 +8,8 @@ area = |radius|
 make_circle = |radius|
   {
     radius: radius,
-    area: |self| area(self.radius),
-    @display: |self| 'Circle({self.radius})',
+    area: || area(self.radius),
+    @display: || 'Circle({self.radius})',
   }
 
 export circle_area = |r| area(r)
