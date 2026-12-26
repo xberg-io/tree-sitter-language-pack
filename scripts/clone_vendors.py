@@ -127,6 +127,9 @@ BUILD_OUTPUT_SUFFIXES = (".o", ".obj", ".a", ".lib", ".so", ".dylib", ".dll")
 
 COMMON_RE_PATTERN = re.compile(r"\.\.[/\\](?:\.\.[/\\])*common[/\\]")
 
+SHARED_SOURCE_INCLUDE = re.compile(r'(#include\s+")\.\./\.\./src/')
+"""An include that reaches from a dialect's ``src`` into the ``src`` at the repository root."""
+
 _lfs_bundle_lock = asyncio.Lock()
 
 
@@ -827,6 +830,20 @@ def _remove_build_outputs(target_dir: Path) -> list[str]:
     return [path.relative_to(target_dir).as_posix() for path in removed]
 
 
+def _move_shared_sources(language_name: str, target_source_dir: Path) -> None:
+    """Vendor the repository's root ``src`` as ``common`` when a dialect's sources include from it."""
+    sources = list((target_source_dir / "src").glob("**/*.c"))
+    if not any(SHARED_SOURCE_INCLUDE.search(file.read_text()) for file in sources):
+        return
+    target_common = target_source_dir / "common"
+    if target_common.exists():
+        rmtree(target_common)
+    move(vendor_directory / language_name / "src", target_common)
+    for file in sources:
+        relative = os.path.relpath(target_common, file.parent).replace("\\", "/")
+        file.write_text(SHARED_SOURCE_INCLUDE.sub(rf"\g<1>{relative}/", file.read_text()))
+
+
 async def move_src_folder(language_name: str, directory: str | None, language_definition: LanguageDict) -> None:
     """Move the src folder to the parsers directory, copy its licences and discover/copy queries.
 
@@ -851,6 +868,9 @@ async def move_src_folder(language_name: str, directory: str | None, language_de
     await AsyncPath(target_source_dir).mkdir(parents=True, exist_ok=True)
     await run_sync(move, source_dir, target_source_dir)
     print(f"Moved {language_name} parser files successfully")
+
+    if directory:
+        await run_sync(_move_shared_sources, language_name, target_source_dir)
 
     common_source_dir = vendor_directory / language_name / "common"
 

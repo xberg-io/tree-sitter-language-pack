@@ -93,3 +93,22 @@ def test_manifest_metadata_detection(tmp_path: Path) -> None:
     assert vendor._tree_sitter_manifest_lacks_metadata(tmp_path) is True
     manifest.write_text("not json")
     assert vendor._tree_sitter_manifest_lacks_metadata(tmp_path) is True
+
+
+def test_move_src_folder_vendors_the_root_sources_a_dialect_includes(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    monkeypatch.setattr(vendor, "vendor_directory", tmp_path / "vendor")
+    monkeypatch.setattr(vendor, "parsers_directory", tmp_path / "parsers")
+    repo = tmp_path / "vendor" / "rstml"
+    (repo / "rstml" / "src").mkdir(parents=True)
+    (repo / "src" / "rust").mkdir(parents=True)
+    (repo / "LICENSE").write_text("MIT\n")
+    (repo / "rstml" / "src" / "scanner.c").write_text('#include "../../src/rust/scanner.c"\n')
+    (repo / "src" / "rust" / "scanner.c").write_text("int x;\n")
+
+    asyncio.run(vendor.move_src_folder("rstml", "rstml", language_definition={"repo": "https://github.com/x/y"}))
+
+    target = tmp_path / "parsers" / "rstml"
+    assert (target / "src" / "scanner.c").read_text() == '#include "../common/rust/scanner.c"\n'
+    assert (target / "common" / "rust" / "scanner.c").read_text() == "int x;\n"
