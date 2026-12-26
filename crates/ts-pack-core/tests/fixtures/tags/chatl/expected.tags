@@ -1,1 +1,14 @@
-definition.function	pending
+definition.function	greet
+reference.call	hi
+reference.variable	name
+reference.call	hi
+reference.call	please
+reference.variable	name
+definition.function	order_drink
+reference.call	please
+reference.variable	drink
+reference.variable	name
+definition.function	hi
+definition.function	please
+definition.variable	name
+definition.variable	drink
