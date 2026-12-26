@@ -1,5 +1,5 @@
 {
-  "definitions_sha256": "4411778d6915c343457dc37c1ac75de1bb8c00e44772766d8d703ef7b22312ba",
+  "definitions_sha256": "45ce55c59cceebd60cea9ea66e2198ed45e2ecfe6a113eb969c3c3fc07c1b722",
   "languages": {
     "abl": {
       "branch": null,
@@ -220,6 +220,26 @@
     "asciidoc": {
       "branch": null,
       "directory": "tree-sitter-asciidoc",
+      "license_files": [
+        {
+          "path": "LICENSE",
+          "sha256": "5a732aa35fc58889d489227a9d2c7319e931ffe4d6223a5be5c72b3fa7e201dd"
+        },
+        {
+          "path": "LICENSE-Apache-2.0",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        }
+      ],
+      "local": null,
+      "repo": "https://github.com/grammar-grove/tree-sitter-asciidoc",
+      "resolution": "github-license",
+      "rev": "8558964db4dc77047b48f8d6edf27fdec76ae040",
+      "spdx": "Apache-2.0 AND MIT",
+      "spdx_source": "inline"
+    },
+    "asciidoc_inline": {
+      "branch": null,
+      "directory": "tree-sitter-asciidoc_inline",
       "license_files": [
         {
           "path": "LICENSE",
@@ -757,6 +777,22 @@
     "chatito": {
       "branch": null,
       "directory": null,
+      "license_files": [
+        {
+          "path": "LICENSE",
+          "sha256": "0b138862e6fb1a57d420d4091acc39b72882ca2d18f92576c24f2a8cfdfe37dc"
+        }
+      ],
+      "local": null,
+      "repo": "https://github.com/grammar-grove/tree-sitter-chatito",
+      "resolution": "github-license",
+      "rev": "bdeae7f66bf03dba028f94b5f21a56e27ebf539f",
+      "spdx": "MIT",
+      "spdx_source": "detected"
+    },
+    "chatl": {
+      "branch": null,
+      "directory": "extensions/chatl",
       "license_files": [
         {
           "path": "LICENSE",
@@ -4709,6 +4745,22 @@
     "php": {
       "branch": null,
       "directory": "php",
+      "license_files": [
+        {
+          "path": "LICENSE",
+          "sha256": "90c4175773baec56f8da931df439f299b29138762c0a8bb26d982815f564d77f"
+        }
+      ],
+      "local": null,
+      "repo": "https://github.com/grammar-grove/tree-sitter-php",
+      "resolution": "github-license",
+      "rev": "7b77dc42652bc0e747786455c5f7913bbec324ba",
+      "spdx": "MIT",
+      "spdx_source": "inline"
+    },
+    "php_only": {
+      "branch": null,
+      "directory": "php_only",
       "license_files": [
         {
           "path": "LICENSE",

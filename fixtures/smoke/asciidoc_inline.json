@@ -1,0 +1,24 @@
+{
+  "id": "smoke_asciidoc_inline",
+  "description": "Smoke test: load asciidoc_inline and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "*bold* and _italic_",
+    "config": {
+      "language": "asciidoc_inline"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_asciidoc_inline",
+    "title": "Smoke test: load asciidoc_inline and parse a simple snippet"
+  }
+}

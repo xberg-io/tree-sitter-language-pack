@@ -41,6 +41,9 @@
   "asciidoc": {
     "status": "maintained"
   },
+  "asciidoc_inline": {
+    "status": "maintained"
+  },
   "asm": {
     "status": "maintained"
   },
@@ -132,6 +135,9 @@
     "status": "maintained"
   },
   "chatito": {
+    "status": "maintained"
+  },
+  "chatl": {
     "status": "maintained"
   },
   "chuck": {
@@ -843,6 +849,9 @@
     "status": "maintained"
   },
   "php": {
+    "status": "maintained"
+  },
+  "php_only": {
     "status": "maintained"
   },
   "phpdoc": {

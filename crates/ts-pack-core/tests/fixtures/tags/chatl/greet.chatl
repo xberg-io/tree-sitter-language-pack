@@ -1,0 +1,21 @@
+%[greet]
+    ~[hi] @[name]
+    ~[hi] ~[please?] I am @[name]
+
+%[order_drink]
+    ~[please?] a @[drink] for @[name]
+
+~[hi]
+    hello
+    hi
+
+~[please]
+    please
+
+@[name]
+    Alice
+    Bob
+
+@[drink]
+    coffee
+    tea

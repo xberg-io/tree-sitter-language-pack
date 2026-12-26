@@ -1,0 +1,24 @@
+{
+  "id": "smoke_php_only",
+  "description": "Smoke test: load php_only and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "echo 1;\n",
+    "config": {
+      "language": "php_only"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_php_only",
+    "title": "Smoke test: load php_only and parse a simple snippet"
+  }
+}

@@ -3,6 +3,7 @@
   "not_applicable": {
     "angular": "Angular component templates; the component classes, inputs and methods are declared in the TypeScript file that owns the template",
     "astro": "HTML layer of an Astro component; its declarations live in the frontmatter and script blocks, which are injected TypeScript",
+    "asciidoc_inline": "inline-span layer injected into AsciiDoc paragraphs; headings are tagged by the asciidoc block grammar",
     "bazelrc": "bazelrc command lines that set build flags; no declarations",
     "cel": "a single Common Expression Language expression evaluated by a host; no declarations",
     "comment": "parses TODO/FIXME/NOTE annotations inside comments of a host language; it has no declarations of its own",
