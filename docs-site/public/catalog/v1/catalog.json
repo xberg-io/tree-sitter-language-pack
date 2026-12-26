@@ -12006,7 +12006,7 @@
       "grammars": [
         "github.com/grammar-grove/tree-sitter-pony@60acd4399bc152c05daa3220232d8142f4dc8548"
       ],
-      "queries_hash": "blake3:c3c35784348a22849829ee58ae3304dac57209871f58199567ea2bbf63fa49b6",
+      "queries_hash": "blake3:99c632f162d7c7cc7f83e5db4d8a35b496720372d13d2951d0e418e45d5da713",
       "query_kinds": [
         "folds.scm",
         "highlights.scm",
@@ -12018,8 +12018,11 @@
       "tags_status": "tags",
       "tags_kinds": [
         "class",
+        "constructor",
+        "field",
         "interface",
-        "method"
+        "method",
+        "type"
       ],
       "status": "maintained"
     },
@@ -15398,7 +15401,7 @@
       "grammars": [
         "github.com/grammar-grove/tree-sitter-wgsl-bevy@72837f6c38d90cf6f13c00ac8700f2c2211666ab"
       ],
-      "queries_hash": "blake3:a17406103249ac567215589f18994a3409e4866367f450fe1c0ea1c4aeab0101",
+      "queries_hash": "blake3:497ba6d9de60b927cf63b061b7c908fbd5a1faf66d92ce780764032b8158ddf8",
       "query_kinds": [
         "folds.scm",
         "highlights.scm",
@@ -15410,6 +15413,7 @@
         "constant",
         "field",
         "function",
+        "module",
         "type",
         "variable"
       ],

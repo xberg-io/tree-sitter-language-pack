@@ -4941,7 +4941,7 @@
     },
     "pony": {
       "grammar": "github.com/grammar-grove/tree-sitter-pony@60acd4399bc152c05daa3220232d8142f4dc8548",
-      "queries_hash": "blake3:c3c35784348a22849829ee58ae3304dac57209871f58199567ea2bbf63fa49b6"
+      "queries_hash": "blake3:99c632f162d7c7cc7f83e5db4d8a35b496720372d13d2951d0e418e45d5da713"
     },
     "postgres": {
       "grammar": "github.com/gmr/tree-sitter-postgres/postgres@efc03235e040e23a9d919ebec9dc38dabe003f3f",
@@ -5501,7 +5501,7 @@
     },
     "wgsl_bevy": {
       "grammar": "github.com/grammar-grove/tree-sitter-wgsl-bevy@72837f6c38d90cf6f13c00ac8700f2c2211666ab",
-      "queries_hash": "blake3:a17406103249ac567215589f18994a3409e4866367f450fe1c0ea1c4aeab0101"
+      "queries_hash": "blake3:497ba6d9de60b927cf63b061b7c908fbd5a1faf66d92ce780764032b8158ddf8"
     },
     "wikitext": {
       "grammar": "github.com/wikimedia/tree-sitter-wikitext@ed3827f9bde7ef77ab8ba71554d66ab2ba0b7fe2",
