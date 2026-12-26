@@ -10,7 +10,7 @@
   "grammars": [
     "github.com/grammar-grove/tree-sitter-cython@f3a8dec39f7bc642d0015b17cf6735c1ac61620b"
   ],
-  "queries_hash": "blake3:df9a14ab90de1fa57b6773f8ea2ffde4d302987cd88ec7633f9f24bbd79ea165",
+  "queries_hash": "blake3:9c1b20f7674e73eca8579facfb84d4bfa504ad387746884ca7189b6b8a2eba32",
   "query_kinds": [
     "folds.scm",
     "highlights.scm",
