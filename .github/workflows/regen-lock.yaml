@@ -107,6 +107,7 @@ jobs:
           alef generate
           alef docs --skip-snippet-validation
           alef e2e generate
+          alef test-apps generate
           uv run --no-sync scripts/generate_grammar_table.py
           uv run --no-sync scripts/generate_grammar_table.py --mode queries --output templates/readme/partials/grammar_table.md
           uv run --no-sync scripts/generate_grammar_table.py --mode tags

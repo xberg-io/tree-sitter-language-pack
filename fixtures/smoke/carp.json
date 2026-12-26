@@ -1,0 +1,24 @@
+{
+  "id": "smoke_carp",
+  "description": "Smoke test: load carp and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "(defn main [] 0)\n",
+    "config": {
+      "language": "carp"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_carp",
+    "title": "Smoke test: load carp and parse a simple snippet"
+  }
+}

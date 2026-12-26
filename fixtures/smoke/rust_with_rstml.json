@@ -1,0 +1,24 @@
+{
+  "id": "smoke_rust_with_rstml",
+  "description": "Smoke test: load rust_with_rstml and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "fn main() {}\n",
+    "config": {
+      "language": "rust_with_rstml"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_rust_with_rstml",
+    "title": "Smoke test: load rust_with_rstml and parse a simple snippet"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "smoke_perm",
+  "description": "Smoke test: load perm and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "entity user {}\n",
+    "config": {
+      "language": "perm"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_perm",
+    "title": "Smoke test: load perm and parse a simple snippet"
+  }
+}

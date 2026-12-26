@@ -1,0 +1,24 @@
+{
+  "id": "smoke_modelica",
+  "description": "Smoke test: load modelica and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "model M end M;\n",
+    "config": {
+      "language": "modelica"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_modelica",
+    "title": "Smoke test: load modelica and parse a simple snippet"
+  }
+}

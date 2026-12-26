@@ -1,0 +1,24 @@
+{
+  "id": "smoke_rstml",
+  "description": "Smoke test: load rstml and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "<div></div>\n",
+    "config": {
+      "language": "rstml"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_rstml",
+    "title": "Smoke test: load rstml and parse a simple snippet"
+  }
+}

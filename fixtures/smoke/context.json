@@ -1,0 +1,24 @@
+{
+  "id": "smoke_context",
+  "description": "Smoke test: load context and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "\\starttext\nHello\n\\stoptext\n",
+    "config": {
+      "language": "context"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_context",
+    "title": "Smoke test: load context and parse a simple snippet"
+  }
+}

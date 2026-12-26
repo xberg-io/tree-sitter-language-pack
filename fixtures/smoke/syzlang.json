@@ -1,0 +1,24 @@
+{
+  "id": "smoke_syzlang",
+  "description": "Smoke test: load syzlang and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "resource fd[int32]\n",
+    "config": {
+      "language": "syzlang"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_syzlang",
+    "title": "Smoke test: load syzlang and parse a simple snippet"
+  }
+}

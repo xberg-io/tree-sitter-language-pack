@@ -1,0 +1,24 @@
+{
+  "id": "smoke_jelly",
+  "description": "Smoke test: load jelly and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "<j:jelly xmlns:j=\"jelly:core\"/>\n",
+    "config": {
+      "language": "jelly"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_jelly",
+    "title": "Smoke test: load jelly and parse a simple snippet"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "smoke_hygen_template",
+  "description": "Smoke test: load hygen_template and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "---\nto: x.js\n---\n",
+    "config": {
+      "language": "hygen_template"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_hygen_template",
+    "title": "Smoke test: load hygen_template and parse a simple snippet"
+  }
+}

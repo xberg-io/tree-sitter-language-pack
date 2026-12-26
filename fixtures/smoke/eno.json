@@ -1,0 +1,24 @@
+{
+  "id": "smoke_eno",
+  "description": "Smoke test: load eno and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "name: value\n",
+    "config": {
+      "language": "eno"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_eno",
+    "title": "Smoke test: load eno and parse a simple snippet"
+  }
+}

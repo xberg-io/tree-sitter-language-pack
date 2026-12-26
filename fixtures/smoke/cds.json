@@ -1,0 +1,24 @@
+{
+  "id": "smoke_cds",
+  "description": "Smoke test: load cds and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "entity Books { key ID : Integer; }\n",
+    "config": {
+      "language": "cds"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_cds",
+    "title": "Smoke test: load cds and parse a simple snippet"
+  }
+}

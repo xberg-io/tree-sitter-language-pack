@@ -191,6 +191,8 @@ it. A new grammar with neither fails `every_language_requiring_tags_has_a_fixtur
   parsed as one opaque token). The reason names the defect. List it here instead of shipping
   wrong names.
 
+- **`not_provided`**: tags apply, but the grammar ships no query and none has been written yet.
+
 A classified language has no overlay and no fixture, and the test fails once it bundles a tags
 query, so the entry is revisited when the grammar changes.
 

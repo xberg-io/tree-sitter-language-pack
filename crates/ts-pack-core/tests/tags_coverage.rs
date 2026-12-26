@@ -1,7 +1,8 @@
 //! Gate for `sources/tags_coverage.json`: every language needs a working `tags.scm` unless that
 //! file lists it under `not_applicable` (tags do not apply) or `grammar_blocked` (tags apply, but
 //! the vendored grammar cannot produce correct names) with a reason, so a newly added grammar is a
-//! tags gap by default. Both lists are enforced in both directions: a listed language must ship
+//! tags gap by default. `not_provided` records a language tags apply to but that has no query yet.
+//! All lists are enforced in both directions: a listed language must ship
 //! no tags query and no fixture, and one that starts bundling a tags query fails until its entry
 //! is revisited.
 //!
@@ -118,6 +119,7 @@ fn all_languages() -> Vec<String> {
 
 const NOT_APPLICABLE: &str = "not_applicable";
 const GRAMMAR_BLOCKED: &str = "grammar_blocked";
+const NOT_PROVIDED: &str = "not_provided";
 const UNEXERCISED_PATTERNS: &str = "unexercised_patterns";
 
 /// A `{language: reason}` section of `sources/tags_coverage.json`.
@@ -141,6 +143,11 @@ fn coverage_section(section: &str) -> BTreeMap<String, String> {
 /// Languages where tags do not apply: language to reason.
 fn not_applicable() -> BTreeMap<String, String> {
     coverage_section(NOT_APPLICABLE)
+}
+
+/// Languages where tags apply but nothing provides a query yet: language to reason.
+fn not_provided() -> BTreeMap<String, String> {
+    coverage_section(NOT_PROVIDED)
 }
 
 /// Languages where tags apply but the vendored grammar cannot produce correct names: language to
@@ -688,9 +695,14 @@ fn tags_coverage_names_real_languages_with_reasons_and_no_tags() {
     let languages = all_languages();
     let not_applicable = not_applicable();
     let grammar_blocked = grammar_blocked();
+    let not_provided = not_provided();
     let mut problems = Vec::new();
 
-    for (section, entries) in [(NOT_APPLICABLE, &not_applicable), (GRAMMAR_BLOCKED, &grammar_blocked)] {
+    for (section, entries) in [
+        (NOT_APPLICABLE, &not_applicable),
+        (GRAMMAR_BLOCKED, &grammar_blocked),
+        (NOT_PROVIDED, &not_provided),
+    ] {
         for (language, reason) in entries {
             if !languages.contains(language) {
                 problems.push(format!(
@@ -719,6 +731,13 @@ fn tags_coverage_names_real_languages_with_reasons_and_no_tags() {
         problems.push(format!(
             "{language}: listed both {NOT_APPLICABLE} and {GRAMMAR_BLOCKED}; tags either apply or do not"
         ));
+    }
+
+    for language in not_provided
+        .keys()
+        .filter(|l| not_applicable.contains_key(*l) || grammar_blocked.contains_key(*l))
+    {
+        problems.push(format!("{language}: {NOT_PROVIDED} and listed in another section"));
     }
 
     let (opt_outs, opt_out_problems) = unexercised_patterns();
@@ -764,11 +783,13 @@ fn tags_coverage_names_real_languages_with_reasons_and_no_tags() {
 fn every_language_requiring_tags_has_a_fixture() {
     let not_applicable = not_applicable();
     let grammar_blocked = grammar_blocked();
+    let not_provided = not_provided();
     let mut gaps: Vec<String> = all_languages()
         .into_iter()
         .filter(|language| {
             !not_applicable.contains_key(language)
                 && !grammar_blocked.contains_key(language)
+                && !not_provided.contains_key(language)
                 && !fixtures_root().join(language).is_dir()
         })
         .collect();
@@ -776,7 +797,7 @@ fn every_language_requiring_tags_has_a_fixture() {
     assert!(
         gaps.is_empty(),
         "{} language(s) need a tags.scm and a fixture under tests/fixtures/tags/<lang>/, or a \
-         not_applicable or grammar_blocked entry with a reason in sources/tags_coverage.json:\n{}",
+         not_applicable, not_provided or grammar_blocked entry with a reason in sources/tags_coverage.json:\n{}",
         gaps.len(),
         gaps.join("\n")
     );
@@ -788,6 +809,10 @@ fn listed_language_problem(language: &str, section: &str) -> Option<String> {
         Ok(None) => None,
         _ if section == NOT_APPLICABLE => Some(format!(
             "listed {NOT_APPLICABLE} in sources/tags_coverage.json but bundles a tags.scm; \
+             remove the entry and add a fixture"
+        )),
+        _ if section == NOT_PROVIDED => Some(format!(
+            "listed {NOT_PROVIDED} in sources/tags_coverage.json but bundles a tags.scm; \
              remove the entry and add a fixture"
         )),
         _ => Some(format!(
@@ -809,6 +834,7 @@ fn every_built_language_matches_its_tags_classification() {
         .collect();
     let not_applicable = not_applicable();
     let grammar_blocked = grammar_blocked();
+    let not_provided = not_provided();
     let (opt_outs, _) = unexercised_patterns();
     let bless = std::env::var_os("TSLP_TAGS_BLESS").is_some();
 
@@ -820,6 +846,8 @@ fn every_built_language_matches_its_tags_classification() {
             Some(NOT_APPLICABLE)
         } else if grammar_blocked.contains_key(language) {
             Some(GRAMMAR_BLOCKED)
+        } else if not_provided.contains_key(language) {
+            Some(NOT_PROVIDED)
         } else {
             None
         };

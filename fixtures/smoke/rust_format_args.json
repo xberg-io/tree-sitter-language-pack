@@ -1,0 +1,24 @@
+{
+  "id": "smoke_rust_format_args",
+  "description": "Smoke test: load rust_format_args and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "{name:>8}",
+    "config": {
+      "language": "rust_format_args"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_rust_format_args",
+    "title": "Smoke test: load rust_format_args and parse a simple snippet"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "smoke_mdx",
+  "description": "Smoke test: load mdx and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "# Title\n",
+    "config": {
+      "language": "mdx"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_mdx",
+    "title": "Smoke test: load mdx and parse a simple snippet"
+  }
+}

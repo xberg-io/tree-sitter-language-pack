@@ -1,0 +1,24 @@
+{
+  "id": "smoke_bazelrc",
+  "description": "Smoke test: load bazelrc and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "build --jobs=4\n",
+    "config": {
+      "language": "bazelrc"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_bazelrc",
+    "title": "Smoke test: load bazelrc and parse a simple snippet"
+  }
+}

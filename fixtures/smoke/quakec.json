@@ -1,0 +1,24 @@
+{
+  "id": "smoke_quakec",
+  "description": "Smoke test: load quakec and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "float x;\n",
+    "config": {
+      "language": "quakec"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_quakec",
+    "title": "Smoke test: load quakec and parse a simple snippet"
+  }
+}

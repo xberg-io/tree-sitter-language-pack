@@ -1,0 +1,24 @@
+{
+  "id": "smoke_epics_msi_template",
+  "description": "Smoke test: load epics_msi_template and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "record(ai, \"$(P)x\") {}\n",
+    "config": {
+      "language": "epics_msi_template"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_epics_msi_template",
+    "title": "Smoke test: load epics_msi_template and parse a simple snippet"
+  }
+}

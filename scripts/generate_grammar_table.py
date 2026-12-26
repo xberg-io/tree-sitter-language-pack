@@ -478,6 +478,7 @@ def generate_query_table(
 _STATUS_TAGS = "Tags"
 _STATUS_NOT_APPLICABLE = "Not applicable"
 _STATUS_BLOCKED = "Grammar blocked"
+_STATUS_NOT_PROVIDED = "No query yet"
 _STATUS_MISSING = "Missing"
 
 _ROLE_CAPTURE_RE = re.compile(r"@(definition|reference)\.([A-Za-z_]+)")
@@ -489,16 +490,17 @@ class TagsCoverage:
 
     not_applicable: Mapping[str, str]
     grammar_blocked: Mapping[str, str]
+    not_provided: Mapping[str, str]
 
 
 def load_tags_coverage(project_root: Path) -> TagsCoverage:
-    """Load the not-applicable and grammar-blocked sections of tags_coverage.json.
+    """Load the not-applicable, grammar-blocked and not-provided sections of tags_coverage.json.
 
     Args:
         project_root: Repository root path.
 
     Returns:
-        The two ``{language: reason}`` sections.
+        The ``{language: reason}`` sections.
 
     Raises:
         FileNotFoundError: If the coverage file does not exist.
@@ -510,12 +512,12 @@ def load_tags_coverage(project_root: Path) -> TagsCoverage:
     with path.open(encoding="utf-8") as handle:
         data = json.load(handle)
     sections: dict[str, dict[str, str]] = {}
-    for section in ("not_applicable", "grammar_blocked"):
+    for section in ("not_applicable", "grammar_blocked", "not_provided"):
         entries = data.get(section)
         if not isinstance(entries, dict) or not all(isinstance(reason, str) for reason in entries.values()):
             raise ValueError(f"tags_coverage.json `{section}` must map languages to reason strings")
         sections[section] = entries
-    return TagsCoverage(sections["not_applicable"], sections["grammar_blocked"])
+    return TagsCoverage(sections["not_applicable"], sections["grammar_blocked"], sections["not_provided"])
 
 
 def _tags_status(coverage: TagsCoverage, lang_id: str, bundles_tags: bool) -> str:
@@ -530,6 +532,8 @@ def _tags_status(coverage: TagsCoverage, lang_id: str, bundles_tags: bool) -> st
         listed = _STATUS_NOT_APPLICABLE
     elif lang_id in coverage.grammar_blocked:
         listed = _STATUS_BLOCKED
+    elif lang_id in coverage.not_provided:
+        listed = _STATUS_NOT_PROVIDED
     if listed is not None and bundles_tags:
         raise ValueError(f"{lang_id}: listed as {listed.lower()} in tags_coverage.json but bundles a tags.scm")
     if listed is not None:
@@ -582,6 +586,7 @@ Each language has one status:
   markup, injection-only template layers); the reason says why.
 - **Grammar blocked**: tags apply, but the vendored grammar cannot yield correct names; the
   reason names the defect.
+- **No query yet**: tags apply, but the grammar ships no query and the pack has not written one.
 - **Missing**: none of the above yet; the `tags_coverage` test fails until it is resolved.
 """
 
@@ -603,11 +608,14 @@ def generate_tags_page(
     """
     coverage = load_tags_coverage(project_root) if catalog is None else None
     rows: list[str] = []
-    counts: dict[str, int] = dict.fromkeys((_STATUS_TAGS, _STATUS_NOT_APPLICABLE, _STATUS_BLOCKED, _STATUS_MISSING), 0)
+    counts: dict[str, int] = dict.fromkeys(
+        (_STATUS_TAGS, _STATUS_NOT_APPLICABLE, _STATUS_BLOCKED, _STATUS_NOT_PROVIDED, _STATUS_MISSING), 0
+    )
     status_names = {
         "tags": _STATUS_TAGS,
         "not-applicable": _STATUS_NOT_APPLICABLE,
         "grammar-blocked": _STATUS_BLOCKED,
+        "not-provided": _STATUS_NOT_PROVIDED,
         "missing": _STATUS_MISSING,
     }
     for lang_id, name in sorted(((lid, _display_name(lid)) for lid in definitions), key=lambda x: x[1].lower()):
@@ -620,7 +628,7 @@ def generate_tags_page(
                 detail = (
                     ", ".join(str(kind) for kind in raw_kinds) if isinstance(raw_kinds, list) and raw_kinds else "—"
                 )
-            elif status in (_STATUS_NOT_APPLICABLE, _STATUS_BLOCKED):
+            elif status in (_STATUS_NOT_APPLICABLE, _STATUS_BLOCKED, _STATUS_NOT_PROVIDED):
                 detail = str(entry.get("tags_reason") or "—")
             else:
                 detail = "no tags.scm and no entry in sources/tags_coverage.json"
@@ -634,6 +642,8 @@ def generate_tags_page(
                 detail = coverage.not_applicable[lang_id]
             elif status == _STATUS_BLOCKED:
                 detail = coverage.grammar_blocked[lang_id]
+            elif status == _STATUS_NOT_PROVIDED:
+                detail = coverage.not_provided[lang_id]
             else:
                 detail = "no tags.scm and no entry in sources/tags_coverage.json"
         rows.append(f"| {name} (`{lang_id}`) | {status} | {_table_cell(detail)} |")

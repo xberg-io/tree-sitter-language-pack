@@ -1,0 +1,24 @@
+{
+  "id": "smoke_fastbuild",
+  "description": "Smoke test: load fastbuild and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": ".Value = 1\n",
+    "config": {
+      "language": "fastbuild"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_fastbuild",
+    "title": "Smoke test: load fastbuild and parse a simple snippet"
+  }
+}

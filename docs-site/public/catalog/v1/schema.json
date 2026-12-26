@@ -257,6 +257,7 @@
         "tags",
         "not-applicable",
         "grammar-blocked",
+        "not-provided",
         "missing"
       ],
       "type": "string"

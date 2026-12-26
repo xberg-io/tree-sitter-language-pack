@@ -1,0 +1,24 @@
+{
+  "id": "smoke_iex",
+  "description": "Smoke test: load iex and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "iex> 1 + 1\n2\n",
+    "config": {
+      "language": "iex"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_iex",
+    "title": "Smoke test: load iex and parse a simple snippet"
+  }
+}

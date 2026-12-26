@@ -1,0 +1,24 @@
+{
+  "id": "smoke_compact",
+  "description": "Smoke test: load compact and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "pragma language_version >= 0.14.0;\n",
+    "config": {
+      "language": "compact"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_compact",
+    "title": "Smoke test: load compact and parse a simple snippet"
+  }
+}

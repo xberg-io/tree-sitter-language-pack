@@ -1,0 +1,24 @@
+{
+  "id": "smoke_jsp",
+  "description": "Smoke test: load jsp and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "<p><%= name %></p>\n",
+    "config": {
+      "language": "jsp"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_jsp",
+    "title": "Smoke test: load jsp and parse a simple snippet"
+  }
+}

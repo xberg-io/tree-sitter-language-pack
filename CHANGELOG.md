@@ -32,7 +32,7 @@ The bindings are generated with Alef 1.0, which changes what some of them return
 
 ### Breaking changes to languages and detection
 
-The pack has 426 languages, the same count as before: the removals below are offset by the additions.
+The pack has 458 languages, up from 426: the removals below are offset by the additions.
 
 - `systemverilog` is now an alias of `verilog`, which is built from Grammar Grove's SystemVerilog grammar and
   owns the `.sv` and `.svh` extensions as well as `.verilog`. The `systemverilog` parser and its
@@ -44,6 +44,8 @@ The pack has 426 languages, the same count as before: the removals below are off
 
 ### Added
 
+- 32 languages from new Grammar Grove grammars, all at tree-sitter ABI 15: `bazelrc`, `carp`, `cds`, `compact`, `context`, `dfraw`, `eno`, `epics_msi_template`, `esdl`, `fastbuild`, `hygen_template`, `iex`, `jakt`, `jelly`, `jsp`, `man`, `mdx`, `modelica`, `onescript`, `pact`, `perm`, `qf`, `quakec`, `rstml`, `rust_format_args`, `rust_with_rstml`, `sage`, `scilab`, `seed7`, `streamdevice_proto`, `syzlang`, `x12`.
+- Tags coverage distinguishes languages that have no tags query yet from those where tags do not apply.
 - `cyberchef` parses CyberChef recipes (`.chef`). It ships at tree-sitter ABI 15.
 - `ql_dbscheme` parses CodeQL database schema files (`.dbscheme`), with a tags query for tables, columns and
   database types.

@@ -71,6 +71,9 @@
   "batch": {
     "status": "maintained"
   },
+  "bazelrc": {
+    "status": "maintained"
+  },
   "beancount": {
     "status": "maintained"
   },
@@ -108,6 +111,12 @@
     "status": "maintained"
   },
   "capnp": {
+    "status": "maintained"
+  },
+  "carp": {
+    "status": "maintained"
+  },
+  "cds": {
     "status": "maintained"
   },
   "cedar": {
@@ -149,7 +158,13 @@
   "commonlisp": {
     "status": "maintained"
   },
+  "compact": {
+    "status": "maintained"
+  },
   "concerto": {
+    "status": "maintained"
+  },
+  "context": {
     "status": "maintained"
   },
   "cooklang": {
@@ -216,6 +231,9 @@
     "status": "maintained"
   },
   "devicetree": {
+    "status": "maintained"
+  },
+  "dfraw": {
     "status": "maintained"
   },
   "dhall": {
@@ -290,10 +308,22 @@
   "enforce": {
     "status": "maintained"
   },
+  "eno": {
+    "status": "maintained"
+  },
+  "epics_msi_template": {
+    "status": "maintained"
+  },
   "erlang": {
     "status": "maintained"
   },
+  "esdl": {
+    "status": "maintained"
+  },
   "facility": {
+    "status": "maintained"
+  },
+  "fastbuild": {
     "status": "maintained"
   },
   "faust": {
@@ -497,6 +527,9 @@
   "hurl": {
     "status": "maintained"
   },
+  "hygen_template": {
+    "status": "maintained"
+  },
   "hyprlang": {
     "status": "maintained"
   },
@@ -506,6 +539,9 @@
   "idris": {
     "status": "maintained"
   },
+  "iex": {
+    "status": "maintained"
+  },
   "ini": {
     "status": "maintained"
   },
@@ -513,6 +549,9 @@
     "status": "maintained"
   },
   "jai": {
+    "status": "maintained"
+  },
+  "jakt": {
     "status": "maintained"
   },
   "janet": {
@@ -525,6 +564,9 @@
     "status": "maintained"
   },
   "javascript": {
+    "status": "maintained"
+  },
+  "jelly": {
     "status": "maintained"
   },
   "jinja2": {
@@ -552,6 +594,9 @@
     "status": "maintained"
   },
   "jsonnet": {
+    "status": "maintained"
+  },
+  "jsp": {
     "status": "maintained"
   },
   "julia": {
@@ -650,6 +695,9 @@
   "make": {
     "status": "maintained"
   },
+  "man": {
+    "status": "maintained"
+  },
   "markdoc": {
     "status": "maintained"
   },
@@ -660,6 +708,9 @@
     "status": "maintained"
   },
   "matlab": {
+    "status": "maintained"
+  },
+  "mdx": {
     "status": "maintained"
   },
   "menhir": {
@@ -675,6 +726,9 @@
     "status": "maintained"
   },
   "mlir": {
+    "status": "maintained"
+  },
+  "modelica": {
     "status": "maintained"
   },
   "mojo": {
@@ -749,6 +803,9 @@
   "ohm": {
     "status": "maintained"
   },
+  "onescript": {
+    "status": "maintained"
+  },
   "opencl": {
     "status": "maintained"
   },
@@ -756,6 +813,9 @@
     "status": "maintained"
   },
   "org": {
+    "status": "maintained"
+  },
+  "pact": {
     "status": "maintained"
   },
   "pascal": {
@@ -771,6 +831,9 @@
     "status": "maintained"
   },
   "perl": {
+    "status": "maintained"
+  },
+  "perm": {
     "status": "maintained"
   },
   "pest": {
@@ -860,6 +923,9 @@
   "python": {
     "status": "maintained"
   },
+  "qf": {
+    "status": "maintained"
+  },
   "ql": {
     "status": "maintained"
   },
@@ -870,6 +936,9 @@
     "status": "maintained"
   },
   "qmljs": {
+    "status": "maintained"
+  },
+  "quakec": {
     "status": "maintained"
   },
   "query": {
@@ -938,6 +1007,9 @@
   "rst": {
     "status": "maintained"
   },
+  "rstml": {
+    "status": "maintained"
+  },
   "rtf": {
     "status": "maintained"
   },
@@ -945,6 +1017,15 @@
     "status": "maintained"
   },
   "rust": {
+    "status": "maintained"
+  },
+  "rust_format_args": {
+    "status": "maintained"
+  },
+  "rust_with_rstml": {
+    "status": "maintained"
+  },
+  "sage": {
     "status": "maintained"
   },
   "sas": {
@@ -959,7 +1040,13 @@
   "scheme": {
     "status": "maintained"
   },
+  "scilab": {
+    "status": "maintained"
+  },
   "scss": {
+    "status": "maintained"
+  },
+  "seed7": {
     "status": "maintained"
   },
   "sflog": {
@@ -1043,6 +1130,9 @@
   "strace": {
     "status": "maintained"
   },
+  "streamdevice_proto": {
+    "status": "maintained"
+  },
   "strictdoc": {
     "status": "maintained"
   },
@@ -1074,6 +1164,9 @@
     "status": "maintained"
   },
   "systemtap": {
+    "status": "maintained"
+  },
+  "syzlang": {
     "status": "maintained"
   },
   "t32": {
@@ -1230,6 +1323,9 @@
     "status": "maintained"
   },
   "wolfram": {
+    "status": "maintained"
+  },
+  "x12": {
     "status": "maintained"
   },
   "xcompose": {

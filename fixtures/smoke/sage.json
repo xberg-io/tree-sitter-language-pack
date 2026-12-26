@@ -1,0 +1,24 @@
+{
+  "id": "smoke_sage",
+  "description": "Smoke test: load sage and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "x = 2^3\n",
+    "config": {
+      "language": "sage"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_sage",
+    "title": "Smoke test: load sage and parse a simple snippet"
+  }
+}

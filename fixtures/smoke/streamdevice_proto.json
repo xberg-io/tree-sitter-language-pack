@@ -1,0 +1,24 @@
+{
+  "id": "smoke_streamdevice_proto",
+  "description": "Smoke test: load streamdevice_proto and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "get { out \"x\"; }\n",
+    "config": {
+      "language": "streamdevice_proto"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_streamdevice_proto",
+    "title": "Smoke test: load streamdevice_proto and parse a simple snippet"
+  }
+}

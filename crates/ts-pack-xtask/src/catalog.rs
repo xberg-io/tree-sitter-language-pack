@@ -123,6 +123,7 @@ pub enum TagsStatus {
     Tags,
     NotApplicable,
     GrammarBlocked,
+    NotProvided,
     Missing,
 }
 
@@ -132,6 +133,8 @@ struct TagsCoverage {
     not_applicable: BTreeMap<String, String>,
     #[serde(default)]
     grammar_blocked: BTreeMap<String, String>,
+    #[serde(default)]
+    not_provided: BTreeMap<String, String>,
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize, JsonSchema)]
@@ -268,6 +271,12 @@ fn tag_status(language: &str, coverage: &TagsCoverage, bundles_tags: bool) -> Re
             bail!("'{language}' is grammar-blocked for tags but bundles a tags.scm");
         }
         return Ok((TagsStatus::GrammarBlocked, Some(reason.clone())));
+    }
+    if let Some(reason) = coverage.not_provided.get(language) {
+        if bundles_tags {
+            bail!("'{language}' is not-provided for tags but bundles a tags.scm");
+        }
+        return Ok((TagsStatus::NotProvided, Some(reason.clone())));
     }
     if bundles_tags {
         return Ok((TagsStatus::Tags, None));
