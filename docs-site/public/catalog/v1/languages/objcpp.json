@@ -6,7 +6,7 @@
   "grammars": [
     "github.com/VladimirMakaev/tree-sitter-objcpp@eeef22e310ea16e2156a398190e7a326341950f8"
   ],
-  "queries_hash": "blake3:9056692b0899d3df46619e1bfa10870d25310fee8c6d92c1c0562b256cc85eef",
+  "queries_hash": "blake3:6153dd7b6c02f74d761db092d46d0bda146b553efc97708d0017d9460fb27b79",
   "query_kinds": [
     "highlights.scm",
     "tags.scm"
@@ -15,8 +15,10 @@
   "tags_kinds": [
     "class",
     "field",
+    "function",
     "interface",
-    "method"
+    "method",
+    "type"
   ],
   "status": "maintained"
 }

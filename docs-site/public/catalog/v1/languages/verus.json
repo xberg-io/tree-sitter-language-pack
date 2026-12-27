@@ -6,7 +6,7 @@
   "grammars": [
     "github.com/secure-foundations/tree-sitter-verus@0c939ef2ec0a188c3cf24518474fb8082db02ec4"
   ],
-  "queries_hash": "blake3:eb4dca8bbadc383f114b11819eec09e4e187d361de9f67ec9571d1a701275414",
+  "queries_hash": "blake3:c002d860bf67a3b8cd510d14265622a62ab4da25d29f0ab6359f3ed3b3ad084b",
   "query_kinds": [
     "highlights.scm",
     "injections.scm",

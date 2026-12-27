@@ -8,7 +8,7 @@
   "grammars": [
     "github.com/lupomikti/tree-sitter-migoto@8695aab48f97c6075907d55cc06f8e5c5064c535"
   ],
-  "queries_hash": "blake3:9851a15dd3db59a628124ae09932b38ad734c17039fcac887812d6669bc69d25",
+  "queries_hash": "blake3:2c5ae607179cba8d7295204912064ebf8cf40fca91834062a145ce22ea95df68",
   "query_kinds": [
     "folds.scm",
     "highlights.scm",

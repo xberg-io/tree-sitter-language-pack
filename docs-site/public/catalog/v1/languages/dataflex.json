@@ -8,7 +8,7 @@
   "grammars": [
     "github.com/sonnyfalk/tree-sitter-dataflex@84e63002bbc077c33d6f2f44ba6b1c16cafd31ad"
   ],
-  "queries_hash": "blake3:8d6eedc52051eb2997b3885d3b1dded5ba6861b6a87b874000d15be3ac614810",
+  "queries_hash": "blake3:86462c9b0a2b9b519c387e315807508091ab580ed4e16fe0306fa1e810ef60c6",
   "query_kinds": [
     "highlights.scm",
     "tags.scm"

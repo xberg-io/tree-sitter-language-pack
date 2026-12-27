@@ -44,7 +44,7 @@ Of 566 languages: tags: **348**, not applicable: **139**, grammar blocked: **0**
 | Alloy (`alloy`) | Tags | module |
 | Amber (`amber`) | Tags | constant, function, variable |
 | Amdgpuasm (`amdgpuasm`) | No query yet | tags apply; the pack has not written a tags query yet |
-| Angelscript (`angelscript`) | Tags | class, enum, function, interface, method, module, property, type |
+| Angelscript (`angelscript`) | Tags | class, enum, field, function, interface, method, module, type |
 | Angular (`angular`) | Not applicable | Angular component templates; the component classes, inputs and methods are declared in the TypeScript file that owns the template |
 | Apex (`apex`) | Tags | class, constant, constructor, enum, field, interface, method |
 | Applescript (`applescript`) | Tags | class, field, function |
@@ -152,7 +152,7 @@ Of 566 languages: tags: **348**, not applicable: **139**, grammar blocked: **0**
 | Dotenv (`dotenv`) | Tags | variable |
 | Doxygen (`doxygen`) | Not applicable | doc-comment markup injected into C/C++ comments; the documented symbols are tagged by the host language |
 | DTD (`dtd`) | Tags | constant, field, macro, type |
-| Dune (`dune`) | Tags | public_name, target |
+| Dune (`dune`) | Tags | function, module |
 | Dunstrc (`dunstrc`) | Not applicable | dunst notification-daemon configuration: `[section]` headers and `key = value` assignments set built-in options; keys and section names are configuration data, not declarations |
 | Earthfile (`earthfile`) | Tags | function, module, variable |
 | Ebnf (`ebnf`) | Tags | function |
@@ -184,7 +184,7 @@ Of 566 languages: tags: **348**, not applicable: **139**, grammar blocked: **0**
 | Firrtl (`firrtl`) | Tags | module |
 | Fish (`fish`) | Tags | function, variable |
 | Flatbuffers (`flatbuffers`) | Tags | class, constant, enum, interface, method, module |
-| Flix (`flix`) | Tags | class, enum, enumerator, field, function, implementation, interface, method, module, type |
+| Flix (`flix`) | Tags | class, constant, enum, field, function, interface, method, module, type |
 | Fluent (`fluent`) | Tags | constant, field, variable |
 | Fluentbit (`fluentbit`) | Not applicable | Fluent Bit configuration; sections of settings, no definitions |
 | Foam (`foam`) | Not applicable | OpenFOAM dictionary data files; nested keyed sub-dictionaries are configuration values, as in JSON or HOCON |
@@ -213,7 +213,7 @@ Of 566 languages: tags: **348**, not applicable: **139**, grammar blocked: **0**
 | gitignore (`gitignore`) | Not applicable | list of path patterns to ignore; patterns select files and declare nothing |
 | Gleam (`gleam`) | Tags | class, constant, enum, field, function, type |
 | Glimmer (`glimmer`) | Not applicable | Handlebars/Glimmer templates; components and helpers are declared in the backing JavaScript or TypeScript |
-| Glimmer Javascript (`glimmer_javascript`) | Tags | — |
+| Glimmer Javascript (`glimmer_javascript`) | Tags | class, constant, function, method |
 | Glimmer Typescript (`glimmer_typescript`) | Tags | class, function, interface, method, module |
 | GLSL (`glsl`) | Tags | class, function, interface, macro, variable |
 | GN (`gn`) | Tags | class, function, module, variable |
@@ -257,12 +257,12 @@ Of 566 languages: tags: **348**, not applicable: **139**, grammar blocked: **0**
 | Htmlmustache (`htmlmustache`) | Not applicable | HTML with Mustache tags; a markup layer that declares nothing |
 | HTTP (`http`) | Tags | function, variable |
 | Hurl (`hurl`) | Not applicable | sequence of HTTP request/response entries; captures are runtime extractions from responses, not declarations |
-| Hxml (`hxml`) | Tags | constant, resource |
+| Hxml (`hxml`) | Tags | constant |
 | Hygen Template (`hygen_template`) | Not applicable | Hygen front matter and embedded JavaScript in a code generator template |
 | Hyprlang (`hyprlang`) | Tags | module, variable |
 | Idl (`idl`) | Tags | class, constant, enum, interface, method, module, type |
 | Idris (`idris`) | Tags | class, constructor, field, function, interface, method, module, type |
-| Iec61131 3 St (`iec61131_3_st`) | Tags | class, constant, field, function, interface, method, module, namespace, property, type, variable |
+| Iec61131 3 St (`iec61131_3_st`) | Tags | class, constant, field, function, interface, method, module, type, variable |
 | Iex (`iex`) | Not applicable | an IEx session transcript; the Elixir code is injected and tagged as Elixir |
 | Ifc (`ifc`) | Not applicable | IFC STEP exchange files are numbered data records, not source code |
 | Ini (`ini`) | Tags | module |
@@ -364,7 +364,7 @@ Of 566 languages: tags: **348**, not applicable: **139**, grammar blocked: **0**
 | Nqc (`nqc`) | Tags | function, macro, variable |
 | Nushell (`nushell`) | Tags | constant, function, module, variable |
 | Objc (`objc`) | Tags | class, constant, enum, field, function, interface, macro, method, type, variable |
-| Objcpp (`objcpp`) | Tags | class, field, interface, method |
+| Objcpp (`objcpp`) | Tags | class, field, function, interface, method, type |
 | Objectscript Routine (`objectscript_routine`) | No query yet | tags apply; the pack has not written a tags query yet |
 | Objectscript Udl (`objectscript_udl`) | No query yet | tags apply; the pack has not written a tags query yet |
 | OCaml (`ocaml`) | Tags | class, constant, enum, field, function, interface, method, module, type, variable |
@@ -373,7 +373,7 @@ Of 566 languages: tags: **348**, not applicable: **139**, grammar blocked: **0**
 | Odin (`odin`) | Tags | class, constant, enum, field, function, module, type, variable |
 | Ohm (`ohm`) | Tags | class, method |
 | Onescript (`onescript`) | No query yet | tags apply; the grammar repository ships no tags query and the pack has not written one yet |
-| Opam (`opam`) | Tags | package, section, variable, version |
+| Opam (`opam`) | Tags | section, variable |
 | Opencl (`opencl`) | Tags | class, constant, enum, function, macro, type, variable |
 | Opengoal (`opengoal`) | No query yet | tags apply; the pack has not written a tags query yet |
 | Openscad (`openscad`) | Tags | function, module, variable |
@@ -452,7 +452,7 @@ Of 566 languages: tags: **348**, not applicable: **139**, grammar blocked: **0**
 | Robots Txt (`robots_txt`) | Not applicable | robots.txt crawler directives: user-agent tokens, allow and disallow path patterns and sitemap URLs configure crawling rather than declare named entities |
 | Roc (`roc`) | Tags | constant, enum, function, type |
 | Ron (`ron`) | Not applicable | Rusty Object Notation data serialization; struct names are type tags on values, not declarations |
-| Roto (`roto`) | Tags | function, type |
+| Roto (`roto`) | Tags | class, enum, function |
 | Rpmspec (`rpmspec`) | Tags | macro, module |
 | Rshtml (`rshtml`) | Not applicable | RsHtml template layer; logic and definitions live in the injected Rust |
 | Rstml (`rstml`) | Tags | class, function, interface, macro, method, module |
@@ -556,8 +556,8 @@ Of 566 languages: tags: **348**, not applicable: **139**, grammar blocked: **0**
 | Vala (`vala`) | Tags | class, constant, constructor, enum, field, function, interface, method, module, type |
 | Varlink (`varlink`) | Tags | constant, interface, method, type |
 | Vb (`vb`) | Tags | class, constant, enum, field, interface, method, module, type |
-| Vb6 (`vb6`) | Tags | constant, enum, function, label, method, type, var |
-| Vba (`vba`) | Tags | constant, enum, function, label, method, type, var |
+| Vb6 (`vb6`) | Tags | constant, enum, function, label, method, type, variable |
+| Vba (`vba`) | Tags | constant, enum, function, label, method, type, variable |
 | Vcl (`vcl`) | No query yet | tags apply; the pack has not written a tags query yet |
 | Vento (`vento`) | Tags | function, variable |
 | Verilog (`verilog`) | Tags | class, constant, function, interface, macro, method, module, type |

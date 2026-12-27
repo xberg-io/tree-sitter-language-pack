@@ -8,7 +8,7 @@
   "grammars": [
     "github.com/Relrin/tree-sitter-angelscript@4595504ef9ae3fc7d597a14fd09d9aebc5eaf8e6"
   ],
-  "queries_hash": "blake3:9f4beaf1c61381c6560c31d474eca24248155cab2eb6f6b136b837a14cc9b4e3",
+  "queries_hash": "blake3:4746ecaee3dc2bbbd10698f41c94f035d21babc20cc6b6f1bf4faa572a60854f",
   "query_kinds": [
     "highlights.scm",
     "locals.scm",
@@ -18,11 +18,11 @@
   "tags_kinds": [
     "class",
     "enum",
+    "field",
     "function",
     "interface",
     "method",
     "module",
-    "property",
     "type"
   ],
   "status": "maintained"

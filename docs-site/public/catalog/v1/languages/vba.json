@@ -8,7 +8,7 @@
   "grammars": [
     "github.com/harumiWeb/tree-sitter-vba/vba@ec6e767a4ea943ae069dd36ff5ffc40897575096"
   ],
-  "queries_hash": "blake3:8e13bf77fcb5bba2d37a2bc6fea8f85f922b6b4c0202d1f083ac58f9f9263580",
+  "queries_hash": "blake3:17952a97ac20d1dd3af536799166b7c0bb6d8ad2e0b83239dd89459908762662",
   "query_kinds": [
     "folds.scm",
     "highlights.scm",
@@ -22,7 +22,7 @@
     "label",
     "method",
     "type",
-    "var"
+    "variable"
   ],
   "status": "maintained"
 }

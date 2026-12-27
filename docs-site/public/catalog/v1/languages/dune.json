@@ -8,7 +8,7 @@
   "grammars": [
     "github.com/ocaml-dune/tree-sitter-dune@85420ce227000091fe759add76f73d088f6b79c4"
   ],
-  "queries_hash": "blake3:c7eddf5f2dba713493ea01a3a66bc23c4733d24233abb2204d65a03a07007d7a",
+  "queries_hash": "blake3:60c49d124dbed1286a231436db7cd2c48fb11439559a139bee0b220bcb33d04a",
   "query_kinds": [
     "highlights.scm",
     "injections.scm",
@@ -16,8 +16,8 @@
   ],
   "tags_status": "tags",
   "tags_kinds": [
-    "public_name",
-    "target"
+    "function",
+    "module"
   ],
   "status": "maintained"
 }

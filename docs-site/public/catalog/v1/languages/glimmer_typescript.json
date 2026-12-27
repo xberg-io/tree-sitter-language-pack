@@ -8,7 +8,7 @@
   "grammars": [
     "github.com/ember-tooling/tree-sitter-glimmer-typescript@d4485f6d69392428cd8bbb4cbc035ddea5520ad5"
   ],
-  "queries_hash": "blake3:2a21f1b9d9752dfe34a0bff7f09e3181b160b78743d73c6f616a7308aa2bc86b",
+  "queries_hash": "blake3:cc96699fcc4bffdef4ed03c4e2dd83315745da249ce691dcbcb2958c6faec3d1",
   "query_kinds": [
     "highlights.scm",
     "indents.scm",
