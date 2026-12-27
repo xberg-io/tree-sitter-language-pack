@@ -1,9 +1,9 @@
 ---
 title: Supported Languages
-description: "The full list of 566 tree-sitter grammars bundled by tree-sitter-language-pack, with file extensions, source repository, and ABI version."
+description: "The full list of 567 tree-sitter grammars bundled by tree-sitter-language-pack, with file extensions, source repository, and ABI version."
 ---
 
-tree-sitter-language-pack supports **566** languages.
+tree-sitter-language-pack supports **567** languages.
 
 | Language | Extensions | Repository | ABI |
 |----------|------------|------------|-----|
@@ -218,6 +218,7 @@ tree-sitter-language-pack supports **566** languages.
 | HCL | `.hcl` | [grammar-grove/tree-sitter-hcl](https://github.com/grammar-grove/tree-sitter-hcl) | 15 |
 | Hdl | `.hdl` | [quantonganh/tree-sitter-hdl](https://github.com/quantonganh/tree-sitter-hdl) | 14 |
 | Heex | `.heex` | [phoenixframework/tree-sitter-heex](https://github.com/phoenixframework/tree-sitter-heex) | 15 |
+| Helm | `.helm` | [ngalaiko/tree-sitter-go-template](https://github.com/ngalaiko/tree-sitter-go-template) | 15 |
 | Hjson | `.hjson` | [grammar-grove/tree-sitter-hjson](https://github.com/grammar-grove/tree-sitter-hjson) | 15 |
 | Hledger | `.hledger` | [chrislloyd/tree-sitter-hledger](https://github.com/chrislloyd/tree-sitter-hledger) | 15 |
 | HLSL | `.hlsl` | [grammar-grove/tree-sitter-hlsl](https://github.com/grammar-grove/tree-sitter-hlsl) | 15 |

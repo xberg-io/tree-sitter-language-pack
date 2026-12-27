@@ -215,6 +215,7 @@
 | HCL | [grammar-grove/tree-sitter-hcl](https://github.com/grammar-grove/tree-sitter-hcl) | 15 | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ |
 | Hdl | [quantonganh/tree-sitter-hdl](https://github.com/quantonganh/tree-sitter-hdl) | 14 | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ |
 | Heex | [phoenixframework/tree-sitter-heex](https://github.com/phoenixframework/tree-sitter-heex) | 15 | ✅ | ✅ | ❌ | ❌ | ❌ | n/a |
+| Helm | [ngalaiko/tree-sitter-go-template](https://github.com/ngalaiko/tree-sitter-go-template) | 15 | ✅ | ❌ | ❌ | ❌ | ❌ | blocked |
 | Hjson | [grammar-grove/tree-sitter-hjson](https://github.com/grammar-grove/tree-sitter-hjson) | 15 | ✅ | ❌ | ❌ | ❌ | ❌ | n/a |
 | Hledger | [chrislloyd/tree-sitter-hledger](https://github.com/chrislloyd/tree-sitter-hledger) | 15 | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | HLSL | [grammar-grove/tree-sitter-hlsl](https://github.com/grammar-grove/tree-sitter-hlsl) | 15 | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ |

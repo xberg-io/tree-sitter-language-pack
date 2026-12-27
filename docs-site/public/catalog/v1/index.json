@@ -6,8 +6,8 @@
     "tree_sitter": "0.27.1"
   },
   "counts": {
-    "grammars": 566,
-    "languages": 566
+    "grammars": 567,
+    "languages": 567
   },
   "catalog": "catalog.json",
   "grammars": {
@@ -444,6 +444,7 @@
     "github.com/nbeibitov/tree-sitter-plplus@3fe17d86ac4dacc18b1533cfe86a53555e6bda07": "grammars/github_com_nbeibitov_tree-sitter-plplus_3fe17d86ac4dacc18b1533cfe86a53555e6bda07.json",
     "github.com/neovim/tree-sitter-vimdoc@b2d85c1f9d6a756d1d594c49f20cf1a6ee0da03a": "grammars/github_com_neovim_tree-sitter-vimdoc_b2d85c1f9d6a756d1d594c49f20cf1a6ee0da03a.json",
     "github.com/nextflow-io/tree-sitter-nextflow@b27430d88bf201d559dc1be426988388da8e5a54": "grammars/github_com_nextflow-io_tree-sitter-nextflow_b27430d88bf201d559dc1be426988388da8e5a54.json",
+    "github.com/ngalaiko/tree-sitter-go-template/dialects/helm@06b2fd2ac32a7be71cdcf925eeeb868a68e2acde": "grammars/github_com_ngalaiko_tree-sitter-go-template_dialects_helm_06b2fd2ac32a7be71cdcf925eeeb868a68e2acde.json",
     "github.com/nickel-lang/tree-sitter-nickel@993603d47173b0b6098f92a4d6a89505f719fec2": "grammars/github_com_nickel-lang_tree-sitter-nickel_993603d47173b0b6098f92a4d6a89505f719fec2.json",
     "github.com/nilshelmig/tree-sitter-sourcepawn@2ef2d389c29b952f8b23909783f7d3c7972046f5": "grammars/github_com_nilshelmig_tree-sitter-sourcepawn_2ef2d389c29b952f8b23909783f7d3c7972046f5.json",
     "github.com/njank/tree-sitter-plsql@c22a1beb528690ead578d0e80c32486d084371f0": "grammars/github_com_njank_tree-sitter-plsql_c22a1beb528690ead578d0e80c32486d084371f0.json",
@@ -790,6 +791,7 @@
     "hcl": "languages/hcl.json",
     "hdl": "languages/hdl.json",
     "heex": "languages/heex.json",
+    "helm": "languages/helm.json",
     "hjson": "languages/hjson.json",
     "hledger": "languages/hledger.json",
     "hlsl": "languages/hlsl.json",

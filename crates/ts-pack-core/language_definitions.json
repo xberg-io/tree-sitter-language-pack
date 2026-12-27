@@ -1050,6 +1050,12 @@
     "repo": "https://github.com/phoenixframework/tree-sitter-heex",
     "rev": "5842537f734d7c12685bf27d6005313e3e5a47a0"
   },
+  "helm": {
+    "directory": "dialects/helm",
+    "extensions": ["helm"],
+    "repo": "https://github.com/ngalaiko/tree-sitter-go-template",
+    "rev": "06b2fd2ac32a7be71cdcf925eeeb868a68e2acde"
+  },
   "hjson": {
     "extensions": ["hjson"],
     "repo": "https://github.com/grammar-grove/tree-sitter-hjson",
