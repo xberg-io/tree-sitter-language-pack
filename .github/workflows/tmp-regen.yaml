@@ -1,0 +1,38 @@
+# Temporary: regenerates the registry-mode test apps. Remove before merge.
+name: Temporary regen
+
+on:
+  push:
+    branches: [feat/permissive-grammars-2-4]
+
+permissions:
+  contents: read
+
+jobs:
+  test-apps:
+    name: Regenerate test apps
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      POLY_TRUST: "1"
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: dart-lang/setup-dart@v1
+      - uses: xberg-io/actions/install-alef@v1
+      - uses: polylint/polylint@v0
+        with:
+          version: "0.38.0"
+      - name: Regenerate
+        run: |
+          set -euo pipefail
+          mkdir -p out
+          alef test-apps generate
+          git add -A -- . ':!out'
+          git diff --cached --binary > out/test-apps.patch
+          git diff --cached --stat | tail -30
+      - uses: actions/upload-artifact@v7
+        with:
+          name: test-apps
+          path: out
