@@ -102,6 +102,8 @@ const COMPOUND_EXTENSIONS: &[(&str, &str)] = &[
     // ~keep dotfiles and multi-dot names have no plain extension, so they only resolve here.
     (".rs.html", "rshtml"),
     ("kitty.conf", "kitty"),
+    // ~keep Helm's conventional partials file; other `.tpl` and `.yaml` files are not claimed.
+    ("_helpers.tpl", "helm"),
     (".env", "dotenv"),
 ];
 
@@ -281,6 +283,9 @@ mod tests {
 
     #[test]
     fn test_compound_extensions_for_multi_dot_and_dotfiles() {
+        assert_eq!(detect_language_from_path("chart/templates/_helpers.tpl"), Some("helm"));
+        assert_eq!(detect_language_from_path("chart/templates/other.tpl"), None);
+        assert_eq!(detect_language_from_path("chart/values.yaml"), Some("yaml"));
         // rshtml uses `.rs.html`, which must win over the plain `.html` mapping.
         assert_eq!(detect_language_from_path("templates/page.rs.html"), Some("rshtml"));
         assert_eq!(detect_language_from_path("page.html"), Some("html"));

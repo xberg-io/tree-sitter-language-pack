@@ -629,6 +629,9 @@
   "hdl": {
     "status": "maintained"
   },
+  "helm": {
+    "status": "maintained"
+  },
   "heex": {
     "status": "maintained"
   },

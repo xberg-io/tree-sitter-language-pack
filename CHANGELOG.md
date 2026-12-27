@@ -21,6 +21,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   `roto`, `sass`, `shen`, `spicy`, `stencil`, `structured_text`, `structurizr`, `surrealql`, `talon`, `tmuxf`,
   `tolk`, `toon`, `umka`, `unrealscript`, `vb6`, `vba`, `vcl`, `verse`, `verus`, `wren`, `xonsh`, `yarnspinner`,
   `zathurarc`.
+- `helm`, for Helm chart templates, from the Helm dialect of `ngalaiko/tree-sitter-go-template`. It is detected
+  from `.helm` files and `_helpers.tpl`; other `.tpl` and `.yaml` files are not claimed. It has no tags query.
 
 ### Changed
 

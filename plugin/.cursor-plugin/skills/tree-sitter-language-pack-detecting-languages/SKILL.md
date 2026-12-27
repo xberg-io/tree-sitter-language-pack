@@ -5,14 +5,14 @@ name: tree-sitter-language-pack-detecting-languages
 
 <!--
 AI-RULEZ :: GENERATED FILE — DO NOT EDIT
-Content-Hash: blake3:dd48feb575dbd412a662ed9e6a86471cab931d7792f4020af58dd693fbd434e5
-Source-Hash: blake3:e03dcd6bb607cf3f11292766eb2ec062c04b69449799c23d792b2980be020170
+Content-Hash: blake3:b83e640ebd455be9cff53975cb3c2cfe979d343695b308d7bc488c041ca660cf
+Source-Hash: blake3:f3c84a01dca93bdd08072214c9b25eded6213a8e648211f6e9372509a31e6fcc
 Schema-Version: v1
 -->
 
 # Detecting languages
 
-tree-sitter-language-pack maps a file to one of 566 supported languages.
+tree-sitter-language-pack maps a file to one of 567 supported languages.
 Detection works from a file path, a bare extension, or — via the SDK — the
 file content itself.
 

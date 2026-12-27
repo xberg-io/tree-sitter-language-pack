@@ -222,7 +222,9 @@
     "wren": "tags apply; the pack has not written a tags query yet",
     "xonsh": "tags apply; the pack has not written a tags query yet"
   },
-  "grammar_blocked": {},
+  "grammar_blocked": {
+    "helm": "the upstream helm dialect hides the text of define, block and template names in an anonymous token, so a tag name would carry its quotes"
+  },
   "unexercised_patterns": {
     "luadoc": [
       {
