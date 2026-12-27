@@ -1664,10 +1664,10 @@ name = "tree_sitter_language_pack"
 version = "2.3.0"
 
 [crates.e2e.registry.packages.zig.platform_hashes]
-"aarch64-apple-darwin" = "STALE_HASH_REGENERATE"
-"aarch64-unknown-linux-gnu" = "STALE_HASH_REGENERATE"
-"x86_64-pc-windows-msvc" = "STALE_HASH_REGENERATE"
-"x86_64-unknown-linux-gnu" = "STALE_HASH_REGENERATE"
+"aarch64-apple-darwin" = "tree_sitter_language_pack-2.3.0-jCz0Y6O2XgDY1GqykdLaV0ccJWyXmd89Lqs2vhUgbPcL"
+"aarch64-unknown-linux-gnu" = "tree_sitter_language_pack-2.3.0-jCz0Y6OfZQANdFC_CR_sX8CGirTNeKA12U7EqbqRKU6i"
+"x86_64-pc-windows-msvc" = "tree_sitter_language_pack-2.3.0-jCz0Y73ddAAeVFrsWrufW5oG_CtpTgiiOHCAd_i3bcP8"
+"x86_64-unknown-linux-gnu" = "tree_sitter_language_pack-2.3.0-jCz0YwNubgDEI59fYsHOkjAN9pi5_B5cogu-Mxh5_OXc"
 
 [crates.e2e.registry.packages.swift]
 name = "TreeSitterLanguagePack"
