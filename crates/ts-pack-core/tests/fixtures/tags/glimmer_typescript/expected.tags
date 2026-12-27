@@ -1,0 +1,8 @@
+definition.function	loadCard
+definition.interface	Titled
+definition.method	title
+definition.class	BaseCard
+definition.method	render
+definition.module	Legacy
+reference.type	Card
+reference.class	Card

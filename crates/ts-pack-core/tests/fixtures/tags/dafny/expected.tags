@@ -1,0 +1,15 @@
+definition.module	Shapes
+definition.interface	Shape
+definition.function	Sides
+definition.class	Color
+definition.class	Small
+definition.class	Id
+definition.field	Origin
+definition.class	Square
+reference.type	Shape
+definition.field	side
+definition.method	Init
+definition.function	Area
+definition.method	Paint
+reference.type	Color
+definition.function	Count

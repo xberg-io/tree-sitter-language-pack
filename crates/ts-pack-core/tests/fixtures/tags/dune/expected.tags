@@ -1,0 +1,6 @@
+definition.module	mylib
+reference.module	base
+reference.module	stdio
+definition.function	generated.ml
+reference.module	ocaml
+reference.module	dune

@@ -1,0 +1,17 @@
+definition.variable	gMaxSpeed
+definition.type	TDriveMode
+definition.constant	Idle
+definition.constant	Running
+definition.type	TDriveData
+definition.field	current
+definition.module	Utils
+definition.function	Clamp
+definition.interface	IDrive
+definition.method	Enable
+definition.field	Speed
+definition.class	Drive
+definition.method	Reset
+definition.field	Position
+reference.call	Clamp
+definition.module	Main
+reference.call	Reset

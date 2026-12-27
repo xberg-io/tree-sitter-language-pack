@@ -35,8 +35,8 @@ mod Geometry {
     pub def interop(): String \ IO = {
         let sb = new StringBuilder();
         sb.append("x");
-        new Runnable {
-            def run(): Unit = ()
+        new AutoCloseable {
+            def close(): Unit = ()
         };
         sb.toString()
     }

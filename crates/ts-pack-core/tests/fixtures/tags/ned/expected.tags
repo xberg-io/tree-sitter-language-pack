@@ -1,0 +1,14 @@
+definition.interface	ILink
+definition.class	FastLink
+reference.class	ned.DatarateChannel
+reference.implementation	ILink
+definition.interface	ISink
+definition.class	Source
+definition.class	Sink
+reference.implementation	ISink
+definition.class	Node
+definition.class	QueueNet
+definition.field	source
+reference.class	Source
+definition.field	sink
+reference.class	ISink

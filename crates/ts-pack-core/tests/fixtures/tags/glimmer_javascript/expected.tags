@@ -1,0 +1,15 @@
+definition.class	Greeting
+definition.method	greet
+reference.call	format
+definition.function	format
+reference.call	trim
+definition.function	identifiers
+definition.function	shout
+reference.call	toUpperCase
+definition.function	legacy
+reference.call	shout
+definition.function	lookup
+reference.call	get
+definition.function	onSelect
+reference.class	Greeting
+definition.constant	fallbackName
