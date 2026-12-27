@@ -8340,7 +8340,7 @@
       "grammars": [
         "github.com/eclipse-biscuit/tree-sitter-biscuit@ebdfbb5f98e1655cbd56953c22b7078a0a0a5c28"
       ],
-      "queries_hash": "blake3:a126fef02c9f64c675b03b0f963dee3640ffc2c8483f19a1e0aaf7292450ea43",
+      "queries_hash": "blake3:9440a954137ce36f9113891a6adde2b60f223f1e8365d77536dedbb9c695574d",
       "query_kinds": [
         "highlights.scm",
         "tags.scm"
@@ -19637,7 +19637,7 @@
       "grammars": [
         "github.com/harumiWeb/tree-sitter-vba/vb6@ec6e767a4ea943ae069dd36ff5ffc40897575096"
       ],
-      "queries_hash": "blake3:17952a97ac20d1dd3af536799166b7c0bb6d8ad2e0b83239dd89459908762662",
+      "queries_hash": "blake3:64bc41f32873727d31868e22e76118d35d244f0a6d934e6ac9bef4d66096f16e",
       "query_kinds": [
         "folds.scm",
         "highlights.scm",

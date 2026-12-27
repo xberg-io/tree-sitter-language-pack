@@ -8,7 +8,7 @@
   "grammars": [
     "github.com/eclipse-biscuit/tree-sitter-biscuit@ebdfbb5f98e1655cbd56953c22b7078a0a0a5c28"
   ],
-  "queries_hash": "blake3:a126fef02c9f64c675b03b0f963dee3640ffc2c8483f19a1e0aaf7292450ea43",
+  "queries_hash": "blake3:9440a954137ce36f9113891a6adde2b60f223f1e8365d77536dedbb9c695574d",
   "query_kinds": [
     "highlights.scm",
     "tags.scm"

@@ -41,6 +41,7 @@ reference.type	String
 reference.type	IO
 reference.call	StringBuilder
 reference.call	append
-reference.type	Runnable
+reference.type	AutoCloseable
+definition.method	close
 reference.type	Unit
 reference.call	toString
