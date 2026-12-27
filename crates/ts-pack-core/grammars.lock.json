@@ -1766,10 +1766,10 @@
       "abi": 15,
       "patches": []
     },
-    "github.com/grammar-grove/tree-sitter-cpon@7b86ccc1b5573420f358b7cdb3aae7e3f464d5d6": {
+    "github.com/grammar-grove/tree-sitter-cpon@9ddfb2ea9dacea74b3b5238bf41c77b7b927a547": {
       "kind": "git",
       "repo": "https://github.com/grammar-grove/tree-sitter-cpon",
-      "rev": "7b86ccc1b5573420f358b7cdb3aae7e3f464d5d6",
+      "rev": "9ddfb2ea9dacea74b3b5238bf41c77b7b927a547",
       "source_hash": "blake3:5503760d23c7f27242a30c3fa7e9977cba36776c0064ec67cc7175647b5e63f4",
       "license": "MIT",
       "abi": 15,
@@ -5478,7 +5478,7 @@
       "queries_hash": "blake3:6291e5b6780a48ba223302ef8d047e0704be70e1649a8afa9647df953301a713"
     },
     "cpon": {
-      "grammar": "github.com/grammar-grove/tree-sitter-cpon@7b86ccc1b5573420f358b7cdb3aae7e3f464d5d6",
+      "grammar": "github.com/grammar-grove/tree-sitter-cpon@9ddfb2ea9dacea74b3b5238bf41c77b7b927a547",
       "queries_hash": "blake3:44277f3bbd41d83678ab657765dae5835c5315d82813fd6e5db43d9bfb20a5ce"
     },
     "cpp": {

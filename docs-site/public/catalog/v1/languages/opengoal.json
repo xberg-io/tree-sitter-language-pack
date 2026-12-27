@@ -2,8 +2,7 @@
   "name": "opengoal",
   "aliases": [],
   "extensions": [
-    "gc",
-    "gs"
+    "gc"
   ],
   "grammar": "github.com/open-goal/tree-sitter-opengoal@3333640fe4cedf04e02ddc3dbdcd180d8f9f04f7",
   "grammars": [

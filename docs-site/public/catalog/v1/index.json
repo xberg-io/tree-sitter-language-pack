@@ -205,7 +205,7 @@
     "github.com/grammar-grove/tree-sitter-context@c041988fa9a4b3eed19c531586830f3b66459d90": "grammars/github_com_grammar-grove_tree-sitter-context_c041988fa9a4b3eed19c531586830f3b66459d90.json",
     "github.com/grammar-grove/tree-sitter-cooklang@62a7e2d9b03b1ef875290c9c38ac5ef008f9f08b": "grammars/github_com_grammar-grove_tree-sitter-cooklang_62a7e2d9b03b1ef875290c9c38ac5ef008f9f08b.json",
     "github.com/grammar-grove/tree-sitter-corn@d1380f9d4736a48d6bcf67cc05a89e4123b3a85f": "grammars/github_com_grammar-grove_tree-sitter-corn_d1380f9d4736a48d6bcf67cc05a89e4123b3a85f.json",
-    "github.com/grammar-grove/tree-sitter-cpon@7b86ccc1b5573420f358b7cdb3aae7e3f464d5d6": "grammars/github_com_grammar-grove_tree-sitter-cpon_7b86ccc1b5573420f358b7cdb3aae7e3f464d5d6.json",
+    "github.com/grammar-grove/tree-sitter-cpon@9ddfb2ea9dacea74b3b5238bf41c77b7b927a547": "grammars/github_com_grammar-grove_tree-sitter-cpon_9ddfb2ea9dacea74b3b5238bf41c77b7b927a547.json",
     "github.com/grammar-grove/tree-sitter-cpp@62eb57c94aecfd08b5709a7197b9dc2eb91a6ac3": "grammars/github_com_grammar-grove_tree-sitter-cpp_62eb57c94aecfd08b5709a7197b9dc2eb91a6ac3.json",
     "github.com/grammar-grove/tree-sitter-crystal@3457f8747f57c485205aa9377fcbcfd79daf32b8": "grammars/github_com_grammar-grove_tree-sitter-crystal_3457f8747f57c485205aa9377fcbcfd79daf32b8.json",
     "github.com/grammar-grove/tree-sitter-css@676d03f92efadd0ed4dfd931fd745abd5200b573": "grammars/github_com_grammar-grove_tree-sitter-css_676d03f92efadd0ed4dfd931fd745abd5200b573.json",

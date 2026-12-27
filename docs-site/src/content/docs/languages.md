@@ -349,7 +349,7 @@ tree-sitter-language-pack supports **566** languages.
 | Onescript | `.os` | [grammar-grove/tree-sitter-onescript](https://github.com/grammar-grove/tree-sitter-onescript) | 15 |
 | Opam | `.opam` | [tmcgilchrist/tree-sitter-opam](https://github.com/tmcgilchrist/tree-sitter-opam) | 14 |
 | Opencl | — | [lefp/tree-sitter-opencl](https://github.com/lefp/tree-sitter-opencl) | 14 |
-| Opengoal | `.gc`, `.gs` | [open-goal/tree-sitter-opengoal](https://github.com/open-goal/tree-sitter-opengoal) | 14 |
+| Opengoal | `.gc` | [open-goal/tree-sitter-opengoal](https://github.com/open-goal/tree-sitter-opengoal) | 14 |
 | Openscad | `.scad` | [grammar-grove/tree-sitter-openscad](https://github.com/grammar-grove/tree-sitter-openscad) | 15 |
 | Org | `.org` | [grammar-grove/tree-sitter-org](https://github.com/grammar-grove/tree-sitter-org) | 15 |
 | Pact | `.pact`, `.repl` | [grammar-grove/tree-sitter-pact](https://github.com/grammar-grove/tree-sitter-pact) | 15 |
