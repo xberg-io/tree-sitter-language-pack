@@ -1,0 +1,26 @@
+record Range {
+    low: u32,
+    high: u32,
+}
+
+enum Decision {
+    Allow,
+    Deny,
+}
+
+fn contains(range: Range, value: u32) -> bool {
+    value >= range.low && value <= range.high
+}
+
+filtermap main(value: u32) {
+    let range = Range { low: 1, high: 10 };
+    if contains(range, value) {
+        accept
+    } else {
+        reject
+    }
+}
+
+test contains_the_bounds {
+    accept
+}

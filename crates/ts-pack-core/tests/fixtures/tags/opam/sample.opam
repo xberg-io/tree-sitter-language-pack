@@ -1,0 +1,16 @@
+# sample package
+opam-version: "2.0"
+synopsis: "A sample package"
+depends: [
+  "ocaml" {>= "4.14"}
+  "dune"
+]
+build: [
+  ["dune" "build"]
+]
+url {
+  src: "https://example.com/sample.tar.gz"
+}
+extra-source "fix.patch" {
+  src: "https://example.com/fix.patch"
+}

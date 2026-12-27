@@ -1,0 +1,6 @@
+Use Windows.pkg
+
+Class cCounter is a cObject
+    Procedure Increment
+    End_Procedure
+End_Class

@@ -1,0 +1,53 @@
+// drive control
+VAR_GLOBAL
+    gMaxSpeed : REAL := 100.0;
+END_VAR
+
+TYPE
+    TDriveMode : (Idle, Running);
+    TDriveData : STRUCT
+        current : REAL;
+    END_STRUCT;
+END_TYPE
+
+NAMESPACE Utils
+    FUNCTION Clamp : REAL
+    VAR_INPUT
+        value : REAL;
+    END_VAR
+        Clamp := value;
+    END_FUNCTION
+END_NAMESPACE
+
+INTERFACE IDrive
+METHOD Enable : BOOL
+END_METHOD
+PROPERTY Speed : REAL
+GET END_GET
+END_PROPERTY
+END_INTERFACE
+
+FUNCTION_BLOCK Drive IMPLEMENTS IDrive
+VAR
+    speedValue : REAL;
+END_VAR
+
+METHOD PUBLIC Reset : BOOL
+    Reset := TRUE;
+END_METHOD
+
+PROPERTY PUBLIC Position : REAL
+GET
+    Position := speedValue;
+END_GET
+END_PROPERTY
+
+    speedValue := Clamp(speedValue);
+END_FUNCTION_BLOCK
+
+PROGRAM Main
+VAR
+    motor : Drive;
+END_VAR
+    motor.Reset();
+END_PROGRAM

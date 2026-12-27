@@ -1,0 +1,103 @@
+meta {
+  name: List users
+}
+
+get {
+  url: https://example.com/users
+}
+
+query {
+  page: 1
+}
+
+headers {
+  accept: application/json
+}
+
+auth:awsv4 {
+  region: us-east-1
+}
+
+auth:basic {
+  username: alice
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+auth:digest {
+  username: alice
+}
+
+auth:oauth2 {
+  grant_type: client_credentials
+}
+
+body {
+  plain payload
+}
+
+body:json {
+  "page": 1
+}
+
+body:text {
+  hello
+}
+
+body:xml {
+  <user>alice</user>
+}
+
+body:sparql {
+  SELECT ?s WHERE { ?s ?p ?o }
+}
+
+body:graphql {
+  query { users { id } }
+}
+
+body:graphql:vars {
+  "limit": 10
+}
+
+vars {
+  host: example.com
+}
+
+vars:pre-request {
+  page: 1
+}
+
+vars:post-response {
+  total: res.body.total
+}
+
+params:query {
+  page: 1
+}
+
+params:path {
+  id: 42
+}
+
+assert {
+  res.status: eq 200
+}
+
+script:pre-request {
+  const page = 1;
+}
+
+script:post-response {
+  const total = res.body.total;
+}
+
+tests {
+  test("ok", function() {});
+}
+
+docs {
+  Lists the users.
+}

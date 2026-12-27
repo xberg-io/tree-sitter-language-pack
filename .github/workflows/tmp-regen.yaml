@@ -119,3 +119,39 @@ jobs:
         with:
           name: test
           path: out
+
+  alef:
+    name: Regenerate alef outputs
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      POLY_TRUST: "1"
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: xberg-io/actions/setup-rust@v1
+        with:
+          use-sccache: "false"
+          install-llvm-cov: "false"
+      - uses: dart-lang/setup-dart@v1
+      - uses: xberg-io/actions/install-alef@v1
+      - uses: polylint/polylint@v0
+        with:
+          version: "0.38.0"
+      - name: Regenerate
+        run: |
+          set -euo pipefail
+          mkdir -p out
+          sed -i 's/\b461\b/566/g' alef.toml
+          alef generate
+          alef readme
+          alef e2e generate
+          git add -A -- . ':!out'
+          git diff --cached --binary > out/alef.patch
+          git diff --cached --stat | tail -40
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: alef
+          path: out

@@ -1,0 +1,49 @@
+; sample mod
+[Constants]
+global $active = 0
+
+[Logging]
+calls = 0
+
+[ResourceDiffuse]
+filename = diffuse.dds
+
+[PoolBones]
+pool_size = 4
+
+[KeyToggle]
+key = VK_F1
+type = cycle
+run = CommandListHelper
+
+[PresetQuality]
+convergence = 1.5
+
+[CommandListMain]
+run = CommandListHelper
+run = CustomShaderBlur
+ps-t0 = ResourceDiffuse
+PoolBones[0] = ref ResourceDiffuse
+FilterSkin = null
+x1 = 1
+
+[CommandListHelper]
+x0 = 1
+
+[CustomShaderBlur]
+draw = 3, 0
+
+[Present]
+run = CommandListMain
+
+[ShaderRegexFix]
+shader_model = ps_5_0
+
+[ShaderRegexFix.Pattern]
+(?P<Tail>ret)
+
+[ShaderRegexFix.Pattern.Replace]
+mov r0.x, l(0)\n
+
+[ShaderRegexFix.InsertDeclarations]
+dcl_sampler s15, mode_default

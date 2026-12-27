@@ -1,0 +1,65 @@
+CREATE TABLE emp (id NUMBER);
+
+CREATE VIEW emp_view AS SELECT id FROM emp;
+
+CREATE JSON RELATIONAL DUALITY VIEW team_dv AS team {id : team_id};
+
+CREATE OR REPLACE TYPE point_t AS OBJECT (
+  x NUMBER,
+  MEMBER PROCEDURE move(dx NUMBER),
+  MEMBER FUNCTION dist RETURN NUMBER
+);
+/
+
+CREATE OR REPLACE TYPE BODY circle_t IS
+  CONSTRUCTOR FUNCTION circle_t(radius NUMBER) RETURN SELF AS RESULT IS
+  BEGIN
+    RETURN;
+  END;
+END;
+/
+
+CREATE OR REPLACE PACKAGE hr_api AS
+  TYPE emp_rec IS RECORD (id NUMBER);
+  TYPE name_list IS TABLE OF VARCHAR2(100);
+  TYPE emp_cur IS REF CURSOR;
+  SUBTYPE pos_int IS PLS_INTEGER;
+  PROCEDURE fire(p_emp emp_rec);
+  FUNCTION salary_of(p_id NUMBER) RETURN NUMBER;
+END hr_api;
+/
+
+CREATE OR REPLACE PACKAGE BODY hr_impl AS
+  PROCEDURE hire(p_id NUMBER) IS
+    v_point point_t;
+  BEGIN
+    v_point := NEW point_t;
+    v_point := NEW shape_t(p_id);
+    write_log(p_id);
+    flush_log;
+  END hire;
+
+  FUNCTION headcount RETURN NUMBER IS
+  BEGIN
+    RETURN 0;
+  END headcount;
+END hr_impl;
+/
+
+CREATE OR REPLACE PROCEDURE audit_emp IS
+BEGIN
+  NULL;
+END;
+/
+
+CREATE OR REPLACE FUNCTION net_pay RETURN NUMBER IS
+BEGIN
+  RETURN 1;
+END;
+/
+
+CREATE OR REPLACE TRIGGER emp_trg BEFORE INSERT ON emp FOR EACH ROW
+BEGIN
+  NULL;
+END;
+/
