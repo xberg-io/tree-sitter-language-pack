@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/rems-project/tree-sitter-cn",
+  "rev": "1a002801194095f6f5c4c5f250823ff50f32b075",
+  "source_hash": "blake3:d2ca963cfe6938e5004d51c21c28c3bc24a0fafecd0054342d012db3ae2e4ab1",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "cn"
+  ],
+  "status": "maintained"
+}

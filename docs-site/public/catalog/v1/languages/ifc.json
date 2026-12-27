@@ -1,0 +1,19 @@
+{
+  "name": "ifc",
+  "aliases": [],
+  "extensions": [
+    "ifc"
+  ],
+  "grammar": "github.com/NepomukWolf/tree-sitter-ifc@168e01eba32896cfbdacea38fdb068343d43073c",
+  "grammars": [
+    "github.com/NepomukWolf/tree-sitter-ifc@168e01eba32896cfbdacea38fdb068343d43073c"
+  ],
+  "queries_hash": "blake3:7e3a7f9bd80814cbdf46ec515d604eab1c33bf1ae45e5563a19cdabda6d88e37",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "IFC STEP exchange files are numbered data records, not source code",
+  "tags_kinds": [],
+  "status": "maintained"
+}

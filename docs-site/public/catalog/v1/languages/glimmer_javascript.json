@@ -1,0 +1,22 @@
+{
+  "name": "glimmer_javascript",
+  "aliases": [],
+  "extensions": [
+    "gjs"
+  ],
+  "grammar": "github.com/ember-tooling/tree-sitter-glimmer-javascript@d9cf7a2f1dad3c6b660148eaf77e955d418fdb8b",
+  "grammars": [
+    "github.com/ember-tooling/tree-sitter-glimmer-javascript@d9cf7a2f1dad3c6b660148eaf77e955d418fdb8b"
+  ],
+  "queries_hash": "blake3:6cc6632a6963f934ae123214d43198d05410d2abcf7ceb2c2712da1adaf8fc5a",
+  "query_kinds": [
+    "highlights.scm",
+    "indents.scm",
+    "injections.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [],
+  "status": "maintained"
+}

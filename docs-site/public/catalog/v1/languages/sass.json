@@ -1,0 +1,22 @@
+{
+  "name": "sass",
+  "aliases": [],
+  "extensions": [
+    "sass"
+  ],
+  "grammar": "github.com/bajrangCoder/tree-sitter-sass@fb280c41b070657e4ff4d4e5e6eea6cb19efd9b8",
+  "grammars": [
+    "github.com/bajrangCoder/tree-sitter-sass@fb280c41b070657e4ff4d4e5e6eea6cb19efd9b8"
+  ],
+  "queries_hash": "blake3:949659f5e4acb96bac97e2efeec81b30faa73df037b8c20273d4217a58557435",
+  "query_kinds": [
+    "highlights.scm",
+    "indents.scm",
+    "injections.scm",
+    "locals.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the pack has not written a tags query yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

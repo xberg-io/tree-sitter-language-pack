@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/nbeibitov/tree-sitter-plplus",
+  "rev": "3fe17d86ac4dacc18b1533cfe86a53555e6bda07",
+  "source_hash": "blake3:00741dd6b1afa43cd2de0af052315084eb5b013e71a34d5c966d9dd38880faaf",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "plplus"
+  ],
+  "status": "maintained"
+}

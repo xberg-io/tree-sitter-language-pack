@@ -1,0 +1,15 @@
+{
+  "name": "mdn",
+  "aliases": [],
+  "extensions": [],
+  "grammar": "github.com/mdn/tree-sitter-mdn@c1b307fcd1ca825698fb71cb40999b32764fefe8",
+  "grammars": [
+    "github.com/mdn/tree-sitter-mdn@c1b307fcd1ca825698fb71cb40999b32764fefe8"
+  ],
+  "queries_hash": "blake3:af1349b9f5f9a1a6a0404dea36dcc9499bcb25c9adc112b7cc9a93cae41f3262",
+  "query_kinds": [],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the pack has not written a tags query yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

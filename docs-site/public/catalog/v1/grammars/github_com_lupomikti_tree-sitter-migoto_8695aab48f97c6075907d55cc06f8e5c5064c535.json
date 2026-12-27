@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/lupomikti/tree-sitter-migoto",
+  "rev": "8695aab48f97c6075907d55cc06f8e5c5064c535",
+  "source_hash": "blake3:b352854faf9dc82d55ba9faacc43d7ecb6933d7e30e31b8d0109993cfa4dd63c",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "migoto"
+  ],
+  "status": "maintained"
+}

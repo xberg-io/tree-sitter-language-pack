@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/mskelton/tree-sitter-mql5",
+  "rev": "3e4c4fdc5d42b1ec650bf5e6b5464017d05bcccf",
+  "source_hash": "blake3:d64a2fed1277a44d178dcb9b7dced3a3a3120963f160fa6637611bff97b1758f",
+  "license": "ISC",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "mql5"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "surrealql",
+  "aliases": [],
+  "extensions": [
+    "surql",
+    "surrealql"
+  ],
+  "grammar": "github.com/surrealdb/surrealql-tree-sitter@329dcec0a057e4bc25d71e2c97e16c391573ecb0",
+  "grammars": [
+    "github.com/surrealdb/surrealql-tree-sitter@329dcec0a057e4bc25d71e2c97e16c391573ecb0"
+  ],
+  "queries_hash": "blake3:04eebf210a17711662ef423daddf8596e5dcf5ebaefe58248775520941be6bc0",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the pack has not written a tags query yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

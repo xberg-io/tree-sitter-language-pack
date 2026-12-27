@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/tong/tree-sitter-hxml",
+  "rev": "b47f9d710552b88b6b96f958ab13e202e8a28225",
+  "source_hash": "blake3:59d8551de29113d71d1bc0df1b6fcc8fbacb62b03b256d8a7e4f1cdb69c4a113",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "hxml"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,14 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/chrislloyd/tree-sitter-hledger",
+  "rev": "c7163ac06001800f9243857c1cf7adcea39cf70b",
+  "directory": "journal",
+  "source_hash": "blake3:041ce94ae07401dfdf69e20389f8b2d83ecb9abdc644e67c6a72d072c55db22e",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "hledger"
+  ],
+  "status": "maintained"
+}

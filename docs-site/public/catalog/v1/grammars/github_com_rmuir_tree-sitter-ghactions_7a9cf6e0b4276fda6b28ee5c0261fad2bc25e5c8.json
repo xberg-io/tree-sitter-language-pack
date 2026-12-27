@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/rmuir/tree-sitter-ghactions",
+  "rev": "7a9cf6e0b4276fda6b28ee5c0261fad2bc25e5c8",
+  "source_hash": "blake3:a9d352269e9b4b6649c9123e06614e05e71df15a4bc1ae0d07b55aa0113a4950",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "ghactions"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/PrairieLearn/tree-sitter-htmlmustache",
+  "rev": "4cc8657a19148e36b6aabc25b677536f605c1b7d",
+  "source_hash": "blake3:bcae3da9834e4ffb88c4276ce8de46bff8b58bb9d92c539e82ef0cc96a8df822",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "htmlmustache"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,18 @@
+{
+  "name": "lilypond_scheme",
+  "aliases": [],
+  "extensions": [],
+  "grammar": "github.com/nwhetsell/tree-sitter-lilypond/lilypond-scheme@df1d45eca6b29158760cce484bed0ab402e50829",
+  "grammars": [
+    "github.com/nwhetsell/tree-sitter-lilypond/lilypond-scheme@df1d45eca6b29158760cce484bed0ab402e50829"
+  ],
+  "queries_hash": "blake3:02b92070f2b9ed65ad71716ddc74ccd964d921f33ca0abe4058eddd437b94a01",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the pack has not written a tags query yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

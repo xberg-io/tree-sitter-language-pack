@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/olehermanse/tree-sitter-cfengine",
+  "rev": "658e816515ea8e91e19f1615e27e0ba72aa64c16",
+  "source_hash": "blake3:35a6aa16f5a86c37a91a0706cd24ecd8048487824bef5c3e75e44326b71cc9ef",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "cfengine"
+  ],
+  "status": "maintained"
+}

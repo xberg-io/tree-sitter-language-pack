@@ -1,0 +1,20 @@
+{
+  "name": "toon",
+  "aliases": [],
+  "extensions": [
+    "toon"
+  ],
+  "grammar": "github.com/3swordman/tree-sitter-toon@9baf2a4d7955b150b80c10f88bcc49c96f265985",
+  "grammars": [
+    "github.com/3swordman/tree-sitter-toon@9baf2a4d7955b150b80c10f88bcc49c96f265985"
+  ],
+  "queries_hash": "blake3:26ccbad897c0b3b5b49e37a7046b66510b40ac1cbb7a4eee1ee31f0dfc2f4ff1",
+  "query_kinds": [
+    "highlights.scm",
+    "indents.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "TOON data serialization; keys and values, no definitions",
+  "tags_kinds": [],
+  "status": "maintained"
+}

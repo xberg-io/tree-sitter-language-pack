@@ -1,0 +1,19 @@
+{
+  "name": "handlebars",
+  "aliases": [],
+  "extensions": [
+    "handlebars"
+  ],
+  "grammar": "github.com/bennypowers/tree-sitter-handlebars@6cf6821144efca0ba9327497f0523f5ebc04abef",
+  "grammars": [
+    "github.com/bennypowers/tree-sitter-handlebars@6cf6821144efca0ba9327497f0523f5ebc04abef"
+  ],
+  "queries_hash": "blake3:18bec767ad7b80730d5d4f7acbeffbd5bc3c120329e5a6fcf7241489d5c42bb3",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "template language layer; declarations live in the host code",
+  "tags_kinds": [],
+  "status": "maintained"
+}

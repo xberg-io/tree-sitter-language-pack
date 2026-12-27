@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/lpnh/tree-sitter-askama",
+  "rev": "25bf80e9a719862bf020177525baee70e682749d",
+  "source_hash": "blake3:0942871837397a5093b20593ff874793a89c2b596bae77a7d6beba1eb4bf51d7",
+  "license": "Unlicense",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "askama"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/42futures/tree-sitter-firm",
+  "rev": "a71bf1fa3d158d1ab2778342dadbf3c091bae572",
+  "source_hash": "blake3:b012ac4dd9224dfaa03031a7952e2b9daeeeced11d88c9e82f08d226aa26550b",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "firm"
+  ],
+  "status": "maintained"
+}

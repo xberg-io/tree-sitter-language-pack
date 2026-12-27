@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/teyfix/tree-sitter-bloblang",
+  "rev": "e9c31637f64d42e1aeedc2b0c0e7b5568c85a627",
+  "source_hash": "blake3:c37aac27cf12e4e4d9f780ce95cfde747cd04ec7ee28f36e450f6cc8b858e578",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "bloblang"
+  ],
+  "status": "maintained"
+}

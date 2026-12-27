@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/masc-ucsc/tree-sitter-pyrope",
+  "rev": "16662196e3d62e9678e11732dec6271e93261ad3",
+  "source_hash": "blake3:e38ae95a7008e4ca4e4d5fe8b65591abf6621248e558a55174016db44a7bf6b3",
+  "license": "BSD-3-Clause",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "pyrope"
+  ],
+  "status": "maintained"
+}

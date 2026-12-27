@@ -1,0 +1,17 @@
+{
+  "name": "talon",
+  "aliases": [],
+  "extensions": [
+    "talon"
+  ],
+  "grammar": "github.com/talonhub/tree-sitter-talon@292515921c4bc50cd3dd2df833d2fd773265994c",
+  "grammars": [
+    "github.com/talonhub/tree-sitter-talon@292515921c4bc50cd3dd2df833d2fd773265994c"
+  ],
+  "queries_hash": "blake3:af1349b9f5f9a1a6a0404dea36dcc9499bcb25c9adc112b7cc9a93cae41f3262",
+  "query_kinds": [],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the pack has not written a tags query yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

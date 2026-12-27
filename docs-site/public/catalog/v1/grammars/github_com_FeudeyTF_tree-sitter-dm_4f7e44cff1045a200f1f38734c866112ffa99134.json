@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/FeudeyTF/tree-sitter-dm",
+  "rev": "4f7e44cff1045a200f1f38734c866112ffa99134",
+  "source_hash": "blake3:00ad1081374b2027d85d60bcdf79819e203d1e2980596211cb7ac9f4bbd16e4b",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "dm"
+  ],
+  "status": "maintained"
+}

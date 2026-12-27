@@ -1,0 +1,21 @@
+{
+  "name": "vcl",
+  "aliases": [],
+  "extensions": [
+    "vcl"
+  ],
+  "grammar": "github.com/ntsk/tree-sitter-vcl@13f1ed8601543762c01925362420537acf78c8f3",
+  "grammars": [
+    "github.com/ntsk/tree-sitter-vcl@13f1ed8601543762c01925362420537acf78c8f3"
+  ],
+  "queries_hash": "blake3:4ce06d0087110038d1d19d92249893d43077e3c31bfc6f05b150b43853a9939d",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "indents.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the pack has not written a tags query yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

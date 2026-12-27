@@ -1,0 +1,21 @@
+{
+  "name": "gritql",
+  "aliases": [],
+  "extensions": [
+    "grit",
+    "gritql"
+  ],
+  "grammar": "github.com/biomejs/tree-sitter-gritql@ecaec54b30685c23e65013b2f116a1fb65284f2e",
+  "grammars": [
+    "github.com/biomejs/tree-sitter-gritql@ecaec54b30685c23e65013b2f116a1fb65284f2e"
+  ],
+  "queries_hash": "blake3:08c5d4686d2f38486ccf39451691aa4b6205782083c0bb3ae2fecc00094a823f",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the pack has not written a tags query yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

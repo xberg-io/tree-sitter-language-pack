@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/Freed-Wu/tree-sitter-tmuxf",
+  "rev": "d2a8c8879c195de6c2b57cf3cbbf05c91745ec06",
+  "source_hash": "blake3:8437cc72c7e9eac52d737a2673019e8154207c3ce867f6eb16771ed665fc78ca",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "tmuxf"
+  ],
+  "status": "maintained"
+}

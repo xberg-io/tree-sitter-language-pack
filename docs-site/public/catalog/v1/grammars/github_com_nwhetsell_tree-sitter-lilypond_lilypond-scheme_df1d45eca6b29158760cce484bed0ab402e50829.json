@@ -1,0 +1,14 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/nwhetsell/tree-sitter-lilypond",
+  "rev": "df1d45eca6b29158760cce484bed0ab402e50829",
+  "directory": "lilypond-scheme",
+  "source_hash": "blake3:7ae8246c0a109078ce7a6ca8e2da48c415abb2459583964db613b62a46c8694b",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "lilypond_scheme"
+  ],
+  "status": "maintained"
+}

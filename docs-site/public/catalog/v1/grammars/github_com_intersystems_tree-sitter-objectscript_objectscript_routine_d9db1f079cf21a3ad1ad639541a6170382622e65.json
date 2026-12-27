@@ -1,0 +1,14 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/intersystems/tree-sitter-objectscript",
+  "rev": "d9db1f079cf21a3ad1ad639541a6170382622e65",
+  "directory": "objectscript_routine",
+  "source_hash": "blake3:475abd0a8cacba2b6fc0ac22cf5beb498ba129eb7e90ada95bcb43de402cc6d0",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "objectscript_routine"
+  ],
+  "status": "maintained"
+}

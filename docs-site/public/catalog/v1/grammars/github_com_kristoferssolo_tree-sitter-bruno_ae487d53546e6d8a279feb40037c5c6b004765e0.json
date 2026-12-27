@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/kristoferssolo/tree-sitter-bruno",
+  "rev": "ae487d53546e6d8a279feb40037c5c6b004765e0",
+  "source_hash": "blake3:1dd24ef4b8a31b9730715788e884c5df9d88aeb9b7f5a6bcf43b4e8278dcd05a",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "bruno"
+  ],
+  "status": "maintained"
+}

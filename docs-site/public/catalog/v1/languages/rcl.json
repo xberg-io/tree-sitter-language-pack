@@ -1,0 +1,19 @@
+{
+  "name": "rcl",
+  "aliases": [],
+  "extensions": [
+    "rcl"
+  ],
+  "grammar": "github.com/rcl-lang/tree-sitter-rcl@325ab83bbc7099e9696e07e65a7efaad4a46ecce",
+  "grammars": [
+    "github.com/rcl-lang/tree-sitter-rcl@325ab83bbc7099e9696e07e65a7efaad4a46ecce"
+  ],
+  "queries_hash": "blake3:4a8a393a33b22ba5c73e71047baf1ed846b9b8fac130f94757f8934ac5295749",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the pack has not written a tags query yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

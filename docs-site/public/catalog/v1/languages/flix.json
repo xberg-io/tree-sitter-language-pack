@@ -1,0 +1,34 @@
+{
+  "name": "flix",
+  "aliases": [],
+  "extensions": [
+    "flix"
+  ],
+  "grammar": "github.com/wstein/tree-sitter-flix@870ac0d09a1bc6e274e05ff22a4aa8259c937ca6",
+  "grammars": [
+    "github.com/wstein/tree-sitter-flix@870ac0d09a1bc6e274e05ff22a4aa8259c937ca6"
+  ],
+  "queries_hash": "blake3:459d739258c862df12c4659f5af5cd644a0d6547d214f81919e1618dd461ad22",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "indents.scm",
+    "injections.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "enum",
+    "enumerator",
+    "field",
+    "function",
+    "implementation",
+    "interface",
+    "method",
+    "module",
+    "type"
+  ],
+  "status": "maintained"
+}

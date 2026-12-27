@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/bajrangCoder/tree-sitter-sass",
+  "rev": "fb280c41b070657e4ff4d4e5e6eea6cb19efd9b8",
+  "source_hash": "blake3:dac0cd186866fb708498edeec465b4567e1432fb6763c5d54e5919d91da882bc",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "sass"
+  ],
+  "status": "maintained"
+}

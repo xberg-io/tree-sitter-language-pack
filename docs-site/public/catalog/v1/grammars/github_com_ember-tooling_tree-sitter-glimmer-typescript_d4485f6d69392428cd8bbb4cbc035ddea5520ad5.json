@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/ember-tooling/tree-sitter-glimmer-typescript",
+  "rev": "d4485f6d69392428cd8bbb4cbc035ddea5520ad5",
+  "source_hash": "blake3:c4999060f638b5f3c982229b32072d59c165103ba6618f9d3094c244c6dc45ee",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "glimmer_typescript"
+  ],
+  "status": "maintained"
+}

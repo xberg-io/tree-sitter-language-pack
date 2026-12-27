@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/buzz-language/tree-sitter-buzz",
+  "rev": "0916bf1dc3c17503ea162873100e051467fcbb3d",
+  "source_hash": "blake3:c587f62e6a5f478cf2d301f9eef0228ec0f9f4172d273ab78abc7b1fea4e322a",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "buzz"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,35 @@
+{
+  "name": "iec61131_3_st",
+  "aliases": [],
+  "extensions": [
+    "iecst"
+  ],
+  "grammar": "github.com/HeytalePazguato/tree-sitter-iec61131-3-st@00e24f50f8ded0d71c146659030fb66d7c4d1529",
+  "grammars": [
+    "github.com/HeytalePazguato/tree-sitter-iec61131-3-st@00e24f50f8ded0d71c146659030fb66d7c4d1529"
+  ],
+  "queries_hash": "blake3:7dffed05dc2117b28e97c47028cc5dec2f60d723b5afa7e24926b6b593634382",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "indents.scm",
+    "injections.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "constant",
+    "field",
+    "function",
+    "interface",
+    "method",
+    "module",
+    "namespace",
+    "property",
+    "type",
+    "variable"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/bbannier/tree-sitter-spicy",
+  "rev": "77c2f0c1bfbf4691fa26556f3bb651d58211fd4f",
+  "source_hash": "blake3:ee2d90beed8ba89b29612b32da8c1a22a8abd95ffe0df1e876b7b67e95e777c4",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "spicy"
+  ],
+  "status": "maintained"
+}

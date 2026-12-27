@@ -1,0 +1,20 @@
+{
+  "name": "blood",
+  "aliases": [],
+  "extensions": [
+    "blood"
+  ],
+  "grammar": "github.com/anomalyco/tree-sitter-blood@53868306130cb4039580b2d12bf9d57684f93ab8",
+  "grammars": [
+    "github.com/anomalyco/tree-sitter-blood@53868306130cb4039580b2d12bf9d57684f93ab8"
+  ],
+  "queries_hash": "blake3:cec279b54bcc9bcd2df69d34004701050be84909ab28770f15dac028accc8511",
+  "query_kinds": [
+    "highlights.scm",
+    "indents.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the pack has not written a tags query yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

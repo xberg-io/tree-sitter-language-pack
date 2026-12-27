@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/biomejs/tree-sitter-gritql",
+  "rev": "ecaec54b30685c23e65013b2f116a1fb65284f2e",
+  "source_hash": "blake3:4cfcd79a369a3031ae30f03dd93e1bcc5e15f19f3ce89f2e49bdbd008f8583dc",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "gritql"
+  ],
+  "status": "maintained"
+}

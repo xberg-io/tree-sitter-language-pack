@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/secure-foundations/tree-sitter-verus",
+  "rev": "0c939ef2ec0a188c3cf24518474fb8082db02ec4",
+  "source_hash": "blake3:4f4ca550ba5e3ca4f27b280b5d926faf01d6a9ca89a4154354a14b1a00db6831",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "verus"
+  ],
+  "status": "maintained"
+}

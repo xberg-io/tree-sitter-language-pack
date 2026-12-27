@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/anomalyco/tree-sitter-blood",
+  "rev": "53868306130cb4039580b2d12bf9d57684f93ab8",
+  "source_hash": "blake3:66279af62abb31ab7c02483d79f259d281c39b1577b5c3f0149a406c4b61b961",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "blood"
+  ],
+  "status": "maintained"
+}

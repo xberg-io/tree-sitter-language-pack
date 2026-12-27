@@ -1,0 +1,19 @@
+{
+  "name": "tolk",
+  "aliases": [],
+  "extensions": [
+    "tolk"
+  ],
+  "grammar": "github.com/ton-blockchain/tree-sitter-tolk@beba5629dc4c9f81ff2dbde107c7b177505399df",
+  "grammars": [
+    "github.com/ton-blockchain/tree-sitter-tolk@beba5629dc4c9f81ff2dbde107c7b177505399df"
+  ],
+  "queries_hash": "blake3:9707325f2ea30817f6619b2ca68629f8b9bcce1479dc28937741aec765d4cb67",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the pack has not written a tags query yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

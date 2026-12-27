@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/bennypowers/tree-sitter-handlebars",
+  "rev": "6cf6821144efca0ba9327497f0523f5ebc04abef",
+  "source_hash": "blake3:2f4a6378f282f1613c73ff7d31c156a4427add66af1e3cc32c05cfffff2b6fac",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "handlebars"
+  ],
+  "status": "maintained"
+}

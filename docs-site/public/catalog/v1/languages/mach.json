@@ -1,0 +1,20 @@
+{
+  "name": "mach",
+  "aliases": [],
+  "extensions": [
+    "mach"
+  ],
+  "grammar": "github.com/briar-systems/mach-tree-sitter@5c3f4fe8693c5b517f67a1d97f276de6405c72ff",
+  "grammars": [
+    "github.com/briar-systems/mach-tree-sitter@5c3f4fe8693c5b517f67a1d97f276de6405c72ff"
+  ],
+  "queries_hash": "blake3:8e776410029aade17aae3b713fec0aa1b5e22d970e1a6f437c2d0d3026495ab0",
+  "query_kinds": [
+    "highlights.scm",
+    "indents.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the pack has not written a tags query yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

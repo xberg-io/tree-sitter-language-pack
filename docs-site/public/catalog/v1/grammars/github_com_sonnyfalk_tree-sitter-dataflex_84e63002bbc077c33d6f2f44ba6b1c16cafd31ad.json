@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/sonnyfalk/tree-sitter-dataflex",
+  "rev": "84e63002bbc077c33d6f2f44ba6b1c16cafd31ad",
+  "source_hash": "blake3:dd0fcf873a0cd95d0d54c117c63f93af3e8d880bf88c3b1c3a5b99a627565290",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "dataflex"
+  ],
+  "status": "maintained"
+}

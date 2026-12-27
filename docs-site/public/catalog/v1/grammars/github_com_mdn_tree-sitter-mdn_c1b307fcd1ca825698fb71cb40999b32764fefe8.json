@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/mdn/tree-sitter-mdn",
+  "rev": "c1b307fcd1ca825698fb71cb40999b32764fefe8",
+  "source_hash": "blake3:090644b1b749dbe87e93435f3a4b2b729f94781da4718a4b78cb9cababfa202f",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "mdn"
+  ],
+  "status": "maintained"
+}

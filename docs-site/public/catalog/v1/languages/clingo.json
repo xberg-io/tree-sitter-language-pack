@@ -1,0 +1,20 @@
+{
+  "name": "clingo",
+  "aliases": [],
+  "extensions": [
+    "lp"
+  ],
+  "grammar": "github.com/potassco/tree-sitter-clingo@ce10d87a1b3fa7a940e789904ac9535329c2c026",
+  "grammars": [
+    "github.com/potassco/tree-sitter-clingo@ce10d87a1b3fa7a940e789904ac9535329c2c026"
+  ],
+  "queries_hash": "blake3:75bb4a51f5c9f756bc391b77c908f0c1c008f8bee81ce5ce36e09994c586d728",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the pack has not written a tags query yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

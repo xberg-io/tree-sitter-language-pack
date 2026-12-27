@@ -1,0 +1,20 @@
+{
+  "name": "q",
+  "aliases": [],
+  "extensions": [
+    "q"
+  ],
+  "grammar": "github.com/Gchouchou/tree-sitter-q@e1b4248bf79b37939088ec9781528c7fa072dee7",
+  "grammars": [
+    "github.com/Gchouchou/tree-sitter-q@e1b4248bf79b37939088ec9781528c7fa072dee7"
+  ],
+  "queries_hash": "blake3:609c6698236e2ff9b639a146c83a9d22e4b7f79efb8434db5f50b9865e1747da",
+  "query_kinds": [
+    "highlights.scm",
+    "locals.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the pack has not written a tags query yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

@@ -1,0 +1,14 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/CatalaLang/tree-sitter-catala",
+  "rev": "fd6cf0a1b4d88db77f12ef7d22a25ccb7dcf4984",
+  "directory": "catala_en",
+  "source_hash": "blake3:867e012da93606fcf91231ea51db4833e91ead2f2026bf801114ee64cd9f7412",
+  "license": "Apache-2.0",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "catala_en"
+  ],
+  "status": "maintained"
+}

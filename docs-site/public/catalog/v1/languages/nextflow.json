@@ -1,0 +1,25 @@
+{
+  "name": "nextflow",
+  "aliases": [],
+  "extensions": [
+    "nf"
+  ],
+  "grammar": "github.com/nextflow-io/tree-sitter-nextflow@b27430d88bf201d559dc1be426988388da8e5a54",
+  "grammars": [
+    "github.com/nextflow-io/tree-sitter-nextflow@b27430d88bf201d559dc1be426988388da8e5a54"
+  ],
+  "queries_hash": "blake3:5ceecbb5c515e3776fdadd4b216671232b7a450295414b9d982ac62a141b9b43",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "function",
+    "method",
+    "variable"
+  ],
+  "status": "maintained"
+}

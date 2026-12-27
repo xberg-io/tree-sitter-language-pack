@@ -1,0 +1,20 @@
+{
+  "name": "fountain",
+  "aliases": [],
+  "extensions": [
+    "fountain",
+    "spmd"
+  ],
+  "grammar": "github.com/griff-rees/tree-sitter-fountain@1fc1af6b6eddfaa6f107cfe383aec50b8e6813b7",
+  "grammars": [
+    "github.com/griff-rees/tree-sitter-fountain@1fc1af6b6eddfaa6f107cfe383aec50b8e6813b7"
+  ],
+  "queries_hash": "blake3:45044d3e327f4049f5707d99cd19a361b5a22169c3bfee7c5d7f5e18f850c9bc",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "screenplay markup; prose with no definitions or references",
+  "tags_kinds": [],
+  "status": "maintained"
+}

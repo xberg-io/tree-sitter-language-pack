@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/teunreyniers/tree-sitter-structured-text",
+  "rev": "cd7ed70495c3529790a065a008d00972525d7849",
+  "source_hash": "blake3:83d9f25779fe3eef89fae751a67d8127e96a5e3571f966999952a087a90ceb7f",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "structured_text"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "kiwi",
+  "aliases": [],
+  "extensions": [
+    "kiwi"
+  ],
+  "grammar": "github.com/palmcivet/kiwi-vscode/tree-sitter-kiwi@120affa954a0c190b801b8eeb7bb746ece1bda18",
+  "grammars": [
+    "github.com/palmcivet/kiwi-vscode/tree-sitter-kiwi@120affa954a0c190b801b8eeb7bb746ece1bda18"
+  ],
+  "queries_hash": "blake3:af1349b9f5f9a1a6a0404dea36dcc9499bcb25c9adc112b7cc9a93cae41f3262",
+  "query_kinds": [],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the pack has not written a tags query yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

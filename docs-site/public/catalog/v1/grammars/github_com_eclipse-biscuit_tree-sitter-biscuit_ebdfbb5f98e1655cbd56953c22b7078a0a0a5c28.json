@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/eclipse-biscuit/tree-sitter-biscuit",
+  "rev": "ebdfbb5f98e1655cbd56953c22b7078a0a0a5c28",
+  "source_hash": "blake3:5ba3867aebf596a134d60aadb9785f985de0d766f88324cf912ccdc78dcbfa4f",
+  "license": "Apache-2.0",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "biscuit"
+  ],
+  "status": "maintained"
+}

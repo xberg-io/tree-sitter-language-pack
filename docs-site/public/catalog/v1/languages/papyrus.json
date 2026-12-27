@@ -1,0 +1,20 @@
+{
+  "name": "papyrus",
+  "aliases": [],
+  "extensions": [
+    "psc"
+  ],
+  "grammar": "github.com/ayooh/tree-sitter-papyrus@c0b273021625c15ba48d0e4c7afac289e69df040",
+  "grammars": [
+    "github.com/ayooh/tree-sitter-papyrus@c0b273021625c15ba48d0e4c7afac289e69df040"
+  ],
+  "queries_hash": "blake3:3e5c39e104d8bfbc6ed486f9b122be1031017d8585446ede1965d11f648d5fe6",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the pack has not written a tags query yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

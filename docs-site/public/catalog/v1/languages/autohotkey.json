@@ -1,0 +1,19 @@
+{
+  "name": "autohotkey",
+  "aliases": [],
+  "extensions": [
+    "ahk"
+  ],
+  "grammar": "github.com/holy-tao/tree-sitter-autohotkey@10be0bfa368a7726149d22f6a67badb3a11a8530",
+  "grammars": [
+    "github.com/holy-tao/tree-sitter-autohotkey@10be0bfa368a7726149d22f6a67badb3a11a8530"
+  ],
+  "queries_hash": "blake3:e9aadc6185186a344ddf1df0129698911fcacaa503611f780dcb0564cecd6602",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the pack has not written a tags query yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

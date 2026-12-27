@@ -1,0 +1,21 @@
+{
+  "name": "biscuit",
+  "aliases": [],
+  "extensions": [
+    "bcdl"
+  ],
+  "grammar": "github.com/eclipse-biscuit/tree-sitter-biscuit@ebdfbb5f98e1655cbd56953c22b7078a0a0a5c28",
+  "grammars": [
+    "github.com/eclipse-biscuit/tree-sitter-biscuit@ebdfbb5f98e1655cbd56953c22b7078a0a0a5c28"
+  ],
+  "queries_hash": "blake3:a8f5833fb352b7e6e3d1b4acff9126484c7fe0c8616ef396158472737944f26f",
+  "query_kinds": [
+    "highlights.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "function"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "unrealscript",
+  "aliases": [],
+  "extensions": [
+    "uc"
+  ],
+  "grammar": "github.com/shrimpza/tree-sitter-unrealscript@549562dca97605c9e1c35b137edb3cad81a9b2a7",
+  "grammars": [
+    "github.com/shrimpza/tree-sitter-unrealscript@549562dca97605c9e1c35b137edb3cad81a9b2a7"
+  ],
+  "queries_hash": "blake3:35af18b8bf81bfefde066c6de45fd5fd3764fc2e2c3eadb7312b18f0c48e7636",
+  "query_kinds": [
+    "highlights.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "method"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "maud",
+  "aliases": [],
+  "extensions": [
+    "maud"
+  ],
+  "grammar": "github.com/jjx-lab/tree-sitter-maud@26bda3741cf764f68d6ecc8dcfd5a5a6f6aaaf5e",
+  "grammars": [
+    "github.com/jjx-lab/tree-sitter-maud@26bda3741cf764f68d6ecc8dcfd5a5a6f6aaaf5e"
+  ],
+  "queries_hash": "blake3:dbe96aacd39a9cb07fe9360e2a44d50484fe3955bcc77a1a045746d84a9e731e",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the pack has not written a tags query yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

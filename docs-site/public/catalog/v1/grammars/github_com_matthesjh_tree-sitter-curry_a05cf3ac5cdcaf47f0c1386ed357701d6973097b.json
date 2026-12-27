@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/matthesjh/tree-sitter-curry",
+  "rev": "a05cf3ac5cdcaf47f0c1386ed357701d6973097b",
+  "source_hash": "blake3:6ef0c7641ae7e2530da57ae9e54055f3e7c1f37f9d5e8eb167f10cf1beac5a96",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "curry"
+  ],
+  "status": "maintained"
+}

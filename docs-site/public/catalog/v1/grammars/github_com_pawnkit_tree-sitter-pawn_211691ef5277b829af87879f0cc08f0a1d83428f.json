@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/pawnkit/tree-sitter-pawn",
+  "rev": "211691ef5277b829af87879f0cc08f0a1d83428f",
+  "source_hash": "blake3:3b953a69716766ff2510c9db2b2e2ee1c489e42809e2cea480dbd3ba4abaff0f",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "pawn"
+  ],
+  "status": "maintained"
+}

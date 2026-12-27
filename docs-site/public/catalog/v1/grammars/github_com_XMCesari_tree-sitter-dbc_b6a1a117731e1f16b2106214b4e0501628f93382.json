@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/XMCesari/tree-sitter-dbc",
+  "rev": "b6a1a117731e1f16b2106214b4e0501628f93382",
+  "source_hash": "blake3:3f698f22ae125e7fb486fc9e5af383760958a4d4282b6f43b63bec3dcc610563",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "dbc"
+  ],
+  "status": "maintained"
+}

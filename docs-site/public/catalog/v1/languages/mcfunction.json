@@ -1,0 +1,19 @@
+{
+  "name": "mcfunction",
+  "aliases": [],
+  "extensions": [
+    "mcfunction"
+  ],
+  "grammar": "github.com/rockide/tree-sitter-mcfunction@a6667734c8022fb93398e429260309fc104d9e9a",
+  "grammars": [
+    "github.com/rockide/tree-sitter-mcfunction@a6667734c8022fb93398e429260309fc104d9e9a"
+  ],
+  "queries_hash": "blake3:5d42e508f16caf347e9ce3ad3756016f22af1d34ad1cad19b970505a1bf9b731",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the pack has not written a tags query yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

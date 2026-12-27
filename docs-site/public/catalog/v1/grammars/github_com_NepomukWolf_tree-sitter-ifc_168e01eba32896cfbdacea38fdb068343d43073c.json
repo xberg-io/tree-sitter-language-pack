@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/NepomukWolf/tree-sitter-ifc",
+  "rev": "168e01eba32896cfbdacea38fdb068343d43073c",
+  "source_hash": "blake3:b5fbcd774599f4a5565e6e4bdf1ce75fda24f04837464c086297a9c8b0a5babc",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "ifc"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "automad",
+  "aliases": [],
+  "extensions": [],
+  "grammar": "github.com/automadcms/tree-sitter-automad@7560ef19d2327abe14018cf55a7d79ad125ea4f4",
+  "grammars": [
+    "github.com/automadcms/tree-sitter-automad@7560ef19d2327abe14018cf55a7d79ad125ea4f4"
+  ],
+  "queries_hash": "blake3:93a00a8a6654e9e632196e363f39a3233e2119817f819d4a7420e52b206150ee",
+  "query_kinds": [
+    "highlights.scm",
+    "indents.scm",
+    "injections.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the pack has not written a tags query yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

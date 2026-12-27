@@ -1,0 +1,14 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/harumiWeb/tree-sitter-vba",
+  "rev": "ec6e767a4ea943ae069dd36ff5ffc40897575096",
+  "directory": "vb6",
+  "source_hash": "blake3:8a717e4f52b98bbf45a254bae0b5dcd0cf0a2976b77633654fe1346052e74c10",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "vb6"
+  ],
+  "status": "maintained"
+}

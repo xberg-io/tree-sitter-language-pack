@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/ton-blockchain/tree-sitter-tolk",
+  "rev": "beba5629dc4c9f81ff2dbde107c7b177505399df",
+  "source_hash": "blake3:6d75df3006ef523f31f022729b1a0f3687bd5fbe841393973be84ad4a4dda383",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "tolk"
+  ],
+  "status": "maintained"
+}

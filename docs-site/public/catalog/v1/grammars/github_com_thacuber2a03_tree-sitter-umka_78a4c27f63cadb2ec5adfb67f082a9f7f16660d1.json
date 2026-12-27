@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/thacuber2a03/tree-sitter-umka",
+  "rev": "78a4c27f63cadb2ec5adfb67f082a9f7f16660d1",
+  "source_hash": "blake3:a456416f25fafd7027223dd46cc8d11315612174213e65042c09652539f5f509",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "umka"
+  ],
+  "status": "maintained"
+}

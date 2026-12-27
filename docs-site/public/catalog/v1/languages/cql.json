@@ -1,0 +1,17 @@
+{
+  "name": "cql",
+  "aliases": [],
+  "extensions": [],
+  "grammar": "github.com/Akzestia/tree-sitter-cql@986a969540d2847f0e0a8707d8ae519c60f0446e",
+  "grammars": [
+    "github.com/Akzestia/tree-sitter-cql@986a969540d2847f0e0a8707d8ae519c60f0446e"
+  ],
+  "queries_hash": "blake3:9178e7df4ecb4250d5888ed1056066d751454a647e51975ccef6e1ba52d05bab",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the pack has not written a tags query yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

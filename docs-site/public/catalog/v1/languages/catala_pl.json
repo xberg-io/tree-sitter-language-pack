@@ -1,0 +1,19 @@
+{
+  "name": "catala_pl",
+  "aliases": [],
+  "extensions": [
+    "catala_pl"
+  ],
+  "grammar": "github.com/CatalaLang/tree-sitter-catala/catala_pl@fd6cf0a1b4d88db77f12ef7d22a25ccb7dcf4984",
+  "grammars": [
+    "github.com/CatalaLang/tree-sitter-catala/catala_pl@fd6cf0a1b4d88db77f12ef7d22a25ccb7dcf4984"
+  ],
+  "queries_hash": "blake3:dc62e68a692d28da5a06594f8f04c3a57eb3bb8136b433e1acdbedc1322a6898",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the pack has not written a tags query yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

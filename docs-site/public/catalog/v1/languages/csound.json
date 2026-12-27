@@ -1,0 +1,26 @@
+{
+  "name": "csound",
+  "aliases": [],
+  "extensions": [
+    "orc",
+    "sco",
+    "udo",
+    "csd"
+  ],
+  "grammar": "github.com/PasqualeMainolfi/tree-sitter-csound@fb2ccc2f056b42108369ea0f87a03ed7180f394b",
+  "grammars": [
+    "github.com/PasqualeMainolfi/tree-sitter-csound@fb2ccc2f056b42108369ea0f87a03ed7180f394b"
+  ],
+  "queries_hash": "blake3:d81053d28072c42c43047e1cc7d3bb6783d794cc61c3e2de72254ea8198d8794",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "indents.scm",
+    "injections.scm",
+    "locals.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the pack has not written a tags query yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

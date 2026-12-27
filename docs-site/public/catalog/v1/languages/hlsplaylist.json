@@ -1,0 +1,20 @@
+{
+  "name": "hlsplaylist",
+  "aliases": [],
+  "extensions": [
+    "hlsplaylist"
+  ],
+  "grammar": "github.com/Freed-Wu/tree-sitter-hlsplaylist@138d60bb9930f25188fbce4ff4d8c962414ff664",
+  "grammars": [
+    "github.com/Freed-Wu/tree-sitter-hlsplaylist@138d60bb9930f25188fbce4ff4d8c962414ff664"
+  ],
+  "queries_hash": "blake3:026d4f1e4351d29540eb8b5bbbda6a4286a488ed575a37561b643ab6869eec1f",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "HLS playlist data; nothing to define or reference",
+  "tags_kinds": [],
+  "status": "maintained"
+}

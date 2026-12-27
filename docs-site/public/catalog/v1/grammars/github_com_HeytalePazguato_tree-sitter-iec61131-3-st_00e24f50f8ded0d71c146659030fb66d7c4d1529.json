@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/HeytalePazguato/tree-sitter-iec61131-3-st",
+  "rev": "00e24f50f8ded0d71c146659030fb66d7c4d1529",
+  "source_hash": "blake3:06e25c8156ba304bbe4125831f507ef71c9bb71235df0ce2e3a79e61a6f538fe",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "iec61131_3_st"
+  ],
+  "status": "maintained"
+}

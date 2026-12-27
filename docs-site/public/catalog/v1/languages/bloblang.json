@@ -1,0 +1,21 @@
+{
+  "name": "bloblang",
+  "aliases": [],
+  "extensions": [
+    "blobl",
+    "bloblang"
+  ],
+  "grammar": "github.com/teyfix/tree-sitter-bloblang@e9c31637f64d42e1aeedc2b0c0e7b5568c85a627",
+  "grammars": [
+    "github.com/teyfix/tree-sitter-bloblang@e9c31637f64d42e1aeedc2b0c0e7b5568c85a627"
+  ],
+  "queries_hash": "blake3:b109587630c851dbea092e11e17fde704e183cce47df9b81a37e790e2f28d732",
+  "query_kinds": [
+    "highlights.scm",
+    "locals.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the pack has not written a tags query yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

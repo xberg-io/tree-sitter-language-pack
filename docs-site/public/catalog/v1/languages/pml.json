@@ -1,0 +1,26 @@
+{
+  "name": "pml",
+  "aliases": [],
+  "extensions": [
+    "pmlfnc",
+    "pmlobj",
+    "pmlfrm",
+    "pmlmac",
+    "pmlcmd"
+  ],
+  "grammar": "github.com/djee79/tree-sitter-pml@1ea5b91368197969a291cfc87c2a83dbf2dc46fe",
+  "grammars": [
+    "github.com/djee79/tree-sitter-pml@1ea5b91368197969a291cfc87c2a83dbf2dc46fe"
+  ],
+  "queries_hash": "blake3:b59e366043933d22b805c472096393b9dc326b1857cdd3fc0c4dff9cee89d48e",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "injections.scm",
+    "locals.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the pack has not written a tags query yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

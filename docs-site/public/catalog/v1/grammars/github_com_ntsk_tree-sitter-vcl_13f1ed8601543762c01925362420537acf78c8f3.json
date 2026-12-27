@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/ntsk/tree-sitter-vcl",
+  "rev": "13f1ed8601543762c01925362420537acf78c8f3",
+  "source_hash": "blake3:fb58027948a711f82b840bb98d74f85dd48e15c645d32ecf3069c4ddd3b10d02",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "vcl"
+  ],
+  "status": "maintained"
+}

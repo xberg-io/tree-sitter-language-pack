@@ -1,0 +1,25 @@
+{
+  "name": "opam",
+  "aliases": [],
+  "extensions": [
+    "opam"
+  ],
+  "grammar": "github.com/tmcgilchrist/tree-sitter-opam@274979e341a7d6495dfeb212b98b35486391fd5a",
+  "grammars": [
+    "github.com/tmcgilchrist/tree-sitter-opam@274979e341a7d6495dfeb212b98b35486391fd5a"
+  ],
+  "queries_hash": "blake3:3865fae1f2d6f97e02c230d56b4ed00bf9d55296ec9afcad891efe353e9562dd",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "package",
+    "section",
+    "variable",
+    "version"
+  ],
+  "status": "maintained"
+}

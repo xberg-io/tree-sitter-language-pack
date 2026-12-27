@@ -1,0 +1,14 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/luizdemilon/tree-sitter-shen",
+  "rev": "6730d68dd22c8727deb7e81320c995d3f83f1a7f",
+  "directory": "grammar",
+  "source_hash": "blake3:ecf896d95eb0e6a45ce8626fa666b6fcd930949a2767d35326e32124784bcd2d",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "shen"
+  ],
+  "status": "maintained"
+}

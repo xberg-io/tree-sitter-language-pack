@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/Freed-Wu/tree-sitter-hlsplaylist",
+  "rev": "138d60bb9930f25188fbce4ff4d8c962414ff664",
+  "source_hash": "blake3:3af5460e4593c7950063a0f68b6f9041d55aaf60d641b9a28bcd98943ba5302b",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "hlsplaylist"
+  ],
+  "status": "maintained"
+}
