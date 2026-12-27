@@ -32,8 +32,9 @@
  * an identifier (e.g. caddy's `enum { EOF }`). <wctype.h> alone supplies wint_t
  * + prototypes. */
 #ifdef __cplusplus
-/* ~keep musl's <wchar.h> declares iswalpha & co. again, and libstdc++ reaches it through <string>, so a
- * C++ scanner (mql5) would include it after the redirects and have the declarations rewritten. */
+/* ~keep musl's <wchar.h> declares iswalpha & co. again, and libstdc++ reaches it through <string>,
+ * so a C++ scanner (mql5) would include it after the redirects and have the declarations rewritten.
+ */
 #include <cwchar>
 #include <cwctype>
 #else
