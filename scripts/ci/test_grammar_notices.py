@@ -255,3 +255,22 @@ def test_override_supplies_the_text_of_a_manifest_only_grant(
     assert result.entry["resolution"] == "override"
     assert [item["path"] for item in result.entry["license_files"]] == ["Cargo.toml", "override.txt"]
     assert MIT_TEXT in result.texts.values()
+
+
+def test_additional_override_keeps_the_upstream_licence_and_adds_the_base_notice(
+    patched_root: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    base_notice = "Copyright (c) 2014 Base Author\n"
+    (patched_root / "base.txt").write_text(base_notice, encoding="utf-8")
+    upstream = [("LICENSE", MIT_TEXT.encode("utf-8"))]
+    monkeypatch.setattr(notices, "_discover_files", lambda *_: (upstream, "github-license", "a/alpha", None))
+    override = {"additional": True, "file": "base.txt", "spdx": "MIT", "source": "s", "ref": "r", "reason": "why"}
+
+    result = notices.resolve_language("alpha", {}, override)
+
+    assert result.entry is not None, result.error
+    assert result.entry["resolution"] == "github-license"
+    assert result.entry["spdx_source"] == "detected"
+    assert [item["path"] for item in result.entry["license_files"]] == ["LICENSE", "base.txt"]
+    assert result.entry["additional_notice"] == {"source": "s", "ref": "r", "reason": "why"}
+    assert sorted(result.texts.values()) == sorted([MIT_TEXT, base_notice])

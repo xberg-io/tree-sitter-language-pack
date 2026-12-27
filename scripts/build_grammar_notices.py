@@ -447,6 +447,11 @@ def resolve_language(name: str, definition: dict[str, Any], override: dict[str, 
     files, source_kind, owner_repo, manifest_spdx = _discover_files(
         definition.get("local"), definition.get("repo"), definition.get("rev"), definition.get("directory")
     )
+    # ~keep An "additional" override keeps a base grammar's notice beside the upstream licence, which stays
+    # ~keep the only evidence for the grant.
+    additional = override if override is not None and override.get("additional") else None
+    if additional is not None:
+        override = None
     # ~keep A manifest grant names a licence but carries none of its text, so an override supplies it
     # ~keep and the manifest stays retained as evidence of the grant.
     if not files or (manifest_spdx is not None and override is not None):
@@ -457,6 +462,13 @@ def resolve_language(name: str, definition: dict[str, Any], override: dict[str, 
             return LanguageResult(name=name, error=f"override file missing: {override['file']}")
         files = [(override["file"], override_path.read_bytes()), *files]
         source_kind = "override"
+
+    extra: list[tuple[str, bytes]] = []
+    if additional is not None:
+        path = _PROJECT_ROOT / additional["file"]
+        if not path.is_file():
+            return LanguageResult(name=name, error=f"override file missing: {additional['file']}")
+        extra = [(additional["file"], path.read_bytes())]
 
     texts, license_files, error = _collect_texts(files)
     if error is not None:
@@ -480,6 +492,13 @@ def resolve_language(name: str, definition: dict[str, Any], override: dict[str, 
         "spdx_source": spdx_source,
         "license_files": license_files,
     }
+    if additional is not None:
+        extra_texts, extra_files, error = _collect_texts(extra)
+        if error is not None:
+            return LanguageResult(name=name, error=error)
+        texts |= extra_texts
+        entry["license_files"] = sorted(license_files + extra_files, key=lambda item: item["path"])
+        entry["additional_notice"] = {key: additional.get(key) for key in ("source", "ref", "reason")}
     if source_kind == "override":
         entry["override"] = {
             "source": override.get("source"),

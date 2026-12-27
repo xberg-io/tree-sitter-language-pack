@@ -1713,7 +1713,7 @@
     "rev": "8e1d24a57066b3cd1bb9685bbc1ca9de5c1b78fb"
   },
   "opengoal": {
-    "extensions": ["gc", "gs"],
+    "extensions": ["gc"],
     "repo": "https://github.com/open-goal/tree-sitter-opengoal",
     "rev": "3333640fe4cedf04e02ddc3dbdcd180d8f9f04f7"
   },
