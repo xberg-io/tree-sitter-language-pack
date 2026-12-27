@@ -42,7 +42,10 @@ fn should_detect_merged_extensions_as_the_surviving_language() {
 #[test]
 fn should_match_ambiguous_extensions_case_insensitively() {
     for extension in ["conf", "CONF", "CoNf"] {
-        assert_eq!(extension_ambiguity(extension), Some(("nginx", &["fluentbit", "hocon"][..])));
+        assert_eq!(
+            extension_ambiguity(extension),
+            Some(("nginx", &["fluentbit", "hocon"][..]))
+        );
     }
 }
 
