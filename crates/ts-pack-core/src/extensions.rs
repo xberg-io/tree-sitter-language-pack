@@ -30,7 +30,7 @@ pub fn detect_language_from_extension(ext: &str) -> Option<&'static str> {
 ///
 /// ```
 /// use tree_sitter_language_pack::extension_ambiguity;
-/// assert_eq!(extension_ambiguity("H"), Some(("c", &["cpp", "objc"][..])));
+/// assert_eq!(extension_ambiguity("H"), Some(("c", &["cpp", "objc", "objcpp"][..])));
 /// assert_eq!(extension_ambiguity("m"), Some(("objc", &["matlab"][..])));
 /// assert_eq!(extension_ambiguity("py"), None);
 /// ```

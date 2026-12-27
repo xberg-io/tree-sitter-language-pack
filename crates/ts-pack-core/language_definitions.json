@@ -181,7 +181,7 @@
     "rev": "e5cb979b691e78dd71488cef250344ef4c98d2b3"
   },
   "biscuit": {
-    "extensions": ["bcdl", "biscuit-datalog"],
+    "extensions": ["bcdl"],
     "repo": "https://github.com/eclipse-biscuit/tree-sitter-biscuit",
     "rev": "ebdfbb5f98e1655cbd56953c22b7078a0a0a5c28"
   },

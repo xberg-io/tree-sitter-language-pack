@@ -25,6 +25,15 @@ fn apply_scanner_symbol_prefix(build: &mut cc::Build, name: &str, scanner_path: 
         .define("deserialize", &*format!("tree_sitter_{name}_ext_deserialize"))
         .define("serialize", &*format!("tree_sitter_{name}_ext_serialize"))
         .define("scan_comment", &*format!("tree_sitter_{name}_ext_scan_comment"));
+    // ~keep glimmer_javascript's scanner includes javascript's header, which defines these non-static.
+    if name == "glimmer_javascript" {
+        for function in ["create", "destroy", "serialize", "deserialize", "scan"] {
+            build.define(
+                &format!("tree_sitter_javascript_external_scanner_{function}"),
+                &*format!("tree_sitter_{name}_ext_javascript_{function}"),
+            );
+        }
+    }
 }
 
 struct ScannerKind {

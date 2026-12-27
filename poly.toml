@@ -169,8 +169,6 @@ php_version = "8.3"
 enabled = true
 
 [engines.typos.extend_words]
-ned = "ned"
-udo = "udo"
 ake = "ake"
 algoritmos = "algoritmos"
 arange = "arange"

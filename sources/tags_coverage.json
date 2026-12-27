@@ -128,7 +128,6 @@
     "mail": "an RFC 5322 message: header fields and body text, where header names select metadata rather than declare symbols",
     "shellcheckrc": "ShellCheck configuration: `key = value` assignments set built-in options, not declarations",
     "askama": "template language layer; declarations live in the host Rust code",
-    "biscuit": "Biscuit datalog policies; facts and rules declare no named definitions that tags would index",
     "dbc": "CAN database files are data records, not source code with definitions and references",
     "fluentbit": "Fluent Bit configuration; sections of settings, no definitions",
     "fountain": "screenplay markup; prose with no definitions or references",
