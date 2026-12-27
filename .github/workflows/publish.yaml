@@ -4564,6 +4564,22 @@ jobs:
 
       - uses: xberg-io/actions/install-alef@v1
 
+      # ~keep `alef generate` formats with poly, mix and dart and only warns when one is missing; unformatted
+      # output then fails the clean-tree check below.
+      - name: Setup poly
+        uses: polylint/polylint@v0
+        with:
+          version: "0.38.0"
+
+      - name: Setup Elixir
+        uses: xberg-io/actions/setup-elixir@v1
+        with:
+          elixir-version: "1.20.4"
+          otp-version: "29"
+
+      - name: Setup Dart
+        uses: dart-lang/setup-dart@v1
+
       # `main` can advance past the tag while a publish runs. If it already carries a newer,
       # unpublished version every URL would 404 and there is nothing here to refresh, so skip
       # rather than report a failure for the normal case. ~keep
@@ -4598,6 +4614,8 @@ jobs:
 
       - name: Refresh and verify the Alef generation record
         if: steps.scope.outputs.applies == 'true'
+        env:
+          POLY_TRUST: "1"
         run: |
           set -euo pipefail
           if git diff --quiet -- test_apps/zig/build.zig.zon alef.toml; then
