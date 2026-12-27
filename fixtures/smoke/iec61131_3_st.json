@@ -1,0 +1,24 @@
+{
+  "id": "smoke_iec61131_3_st",
+  "description": "Smoke test: load iec61131_3_st and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "PROGRAM P\nVAR a, b, c, d : INT; END_VAR\na := b + c * d;\nEND_PROGRAM\n",
+    "config": {
+      "language": "iec61131_3_st"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_iec61131_3_st",
+    "title": "Smoke test: load iec61131_3_st and parse a simple snippet"
+  }
+}

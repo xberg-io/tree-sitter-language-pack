@@ -1,0 +1,24 @@
+{
+  "id": "smoke_kiwi",
+  "description": "Smoke test: load kiwi and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "enum Axis {\n  X = 0;\n    Y = 1;\n}\n\nenum Method {\n  READ = 0;\n  WRITE  = 1 ;\n}\n",
+    "config": {
+      "language": "kiwi"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_kiwi",
+    "title": "Smoke test: load kiwi and parse a simple snippet"
+  }
+}

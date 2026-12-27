@@ -1,0 +1,24 @@
+{
+  "id": "smoke_objectscript_udl",
+  "description": "Smoke test: load objectscript_udl and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "Class Test.ClassTypeView [ ClassType = view ]\n{\n}\n",
+    "config": {
+      "language": "objectscript_udl"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_objectscript_udl",
+    "title": "Smoke test: load objectscript_udl and parse a simple snippet"
+  }
+}

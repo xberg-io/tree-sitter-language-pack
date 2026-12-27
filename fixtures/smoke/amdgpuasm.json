@@ -1,0 +1,24 @@
+{
+  "id": "smoke_amdgpuasm",
+  "description": "Smoke test: load amdgpuasm and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "v_dual_mov_b32 v4, 0 :: v_dual_mov_b32 v1, s3 \n",
+    "config": {
+      "language": "amdgpuasm"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_amdgpuasm",
+    "title": "Smoke test: load amdgpuasm and parse a simple snippet"
+  }
+}

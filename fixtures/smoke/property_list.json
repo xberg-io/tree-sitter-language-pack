@@ -1,0 +1,24 @@
+{
+  "id": "smoke_property_list",
+  "description": "Smoke test: load property_list and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "(1.2, 1.2beta, -1.2.3, 1., 1..2, -42px, -42)\n",
+    "config": {
+      "language": "property_list"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_property_list",
+    "title": "Smoke test: load property_list and parse a simple snippet"
+  }
+}

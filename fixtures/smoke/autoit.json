@@ -1,0 +1,24 @@
+{
+  "id": "smoke_autoit",
+  "description": "Smoke test: load autoit and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "#cs Comments:\n    line one\n    line two\n#ce Comments:\n",
+    "config": {
+      "language": "autoit"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_autoit",
+    "title": "Smoke test: load autoit and parse a simple snippet"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "smoke_blood",
+  "description": "Smoke test: load blood and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "x\n",
+    "config": {
+      "language": "blood"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_blood",
+    "title": "Smoke test: load blood and parse a simple snippet"
+  }
+}

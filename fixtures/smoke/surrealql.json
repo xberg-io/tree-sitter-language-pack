@@ -1,0 +1,24 @@
+{
+  "id": "smoke_surrealql",
+  "description": "Smoke test: load surrealql and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "REBUILD INDEX IF EXISTS idx_email ON TABLE person\n",
+    "config": {
+      "language": "surrealql"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_surrealql",
+    "title": "Smoke test: load surrealql and parse a simple snippet"
+  }
+}

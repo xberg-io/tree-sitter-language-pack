@@ -1,0 +1,24 @@
+{
+  "id": "smoke_yarnspinner",
+  "description": "Smoke test: load yarnspinner and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "Call is a command\n==================\n\ntitle: Test\n",
+    "config": {
+      "language": "yarnspinner"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_yarnspinner",
+    "title": "Smoke test: load yarnspinner and parse a simple snippet"
+  }
+}

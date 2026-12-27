@@ -1,0 +1,24 @@
+{
+  "id": "smoke_clingo",
+  "description": "Smoke test: load clingo and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "#program base.\n#program base().\n#program acid(a, b).\n",
+    "config": {
+      "language": "clingo"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_clingo",
+    "title": "Smoke test: load clingo and parse a simple snippet"
+  }
+}

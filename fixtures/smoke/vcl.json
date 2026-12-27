@@ -1,0 +1,24 @@
+{
+  "id": "smoke_vcl",
+  "description": "Smoke test: load vcl and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "vcl 4.1;\n\nsub vcl_recv {\n  unset req.http.Cookie;\n}\n",
+    "config": {
+      "language": "vcl"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_vcl",
+    "title": "Smoke test: load vcl and parse a simple snippet"
+  }
+}

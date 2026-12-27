@@ -1,0 +1,24 @@
+{
+  "id": "smoke_cdl",
+  "description": "Smoke test: load cdl and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "netcdf basic {\n    variables:\n        float a ;\n}\n",
+    "config": {
+      "language": "cdl"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_cdl",
+    "title": "Smoke test: load cdl and parse a simple snippet"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "smoke_jass",
+  "description": "Smoke test: load jass and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "globals\n    constant integer MAX = 100\nendglobals\n",
+    "config": {
+      "language": "jass"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_jass",
+    "title": "Smoke test: load jass and parse a simple snippet"
+  }
+}

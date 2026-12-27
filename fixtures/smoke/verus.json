@@ -1,0 +1,24 @@
+{
+  "id": "smoke_verus",
+  "description": "Smoke test: load verus and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "const N: i32 = 5;\n\ntrait Foo {\n    const X: u8;\n}\n",
+    "config": {
+      "language": "verus"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_verus",
+    "title": "Smoke test: load verus and parse a simple snippet"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "smoke_angelscript",
+  "description": "Smoke test: load angelscript and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "void f() {\n  foreach (int x : arr) {\n    x;\n  }\n}\n",
+    "config": {
+      "language": "angelscript"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_angelscript",
+    "title": "Smoke test: load angelscript and parse a simple snippet"
+  }
+}

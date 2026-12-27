@@ -1,0 +1,24 @@
+{
+  "id": "smoke_ring",
+  "description": "Smoke test: load ring and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "see new point { x=10 y=20 z=30 }\nclass point x y z\n",
+    "config": {
+      "language": "ring"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_ring",
+    "title": "Smoke test: load ring and parse a simple snippet"
+  }
+}

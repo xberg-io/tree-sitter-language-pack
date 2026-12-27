@@ -1,0 +1,24 @@
+{
+  "id": "smoke_htmlmustache",
+  "description": "Smoke test: load htmlmustache and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "<div class='prefix-{{name}}-suffix'>content</div>\n",
+    "config": {
+      "language": "htmlmustache"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_htmlmustache",
+    "title": "Smoke test: load htmlmustache and parse a simple snippet"
+  }
+}

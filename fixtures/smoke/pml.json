@@ -1,0 +1,24 @@
+{
+  "id": "smoke_pml",
+  "description": "Smoke test: load pml and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "do !i from 1 to 100 by 10\n  !sum = !sum + !i\nenddo\n",
+    "config": {
+      "language": "pml"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_pml",
+    "title": "Smoke test: load pml and parse a simple snippet"
+  }
+}

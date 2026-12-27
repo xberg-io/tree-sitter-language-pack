@@ -1,0 +1,24 @@
+{
+  "id": "smoke_tolk",
+  "description": "Smoke test: load tolk and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "enum Color {\n    Red = 10,\n    Blue = 200 + 100,\n}\n",
+    "config": {
+      "language": "tolk"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_tolk",
+    "title": "Smoke test: load tolk and parse a simple snippet"
+  }
+}

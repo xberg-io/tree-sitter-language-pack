@@ -1,0 +1,24 @@
+{
+  "id": "smoke_lilypond",
+  "description": "Smoke test: load lilypond and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "#(begin\n;\n\n#|\ncomment\n|#\n\n#|\nnested\n#|\ncomment\n|#\n|#\n)\n",
+    "config": {
+      "language": "lilypond"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_lilypond",
+    "title": "Smoke test: load lilypond and parse a simple snippet"
+  }
+}

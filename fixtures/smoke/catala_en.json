@@ -1,0 +1,24 @@
+{
+  "id": "smoke_catala_en",
+  "description": "Smoke test: load catala_en and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "x\n",
+    "config": {
+      "language": "catala_en"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_catala_en",
+    "title": "Smoke test: load catala_en and parse a simple snippet"
+  }
+}

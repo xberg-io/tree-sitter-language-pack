@@ -1,0 +1,24 @@
+{
+  "id": "smoke_biscuit",
+  "description": "Smoke test: load biscuit and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "check if true;\ncheck all true;\nreject if true;\n",
+    "config": {
+      "language": "biscuit"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_biscuit",
+    "title": "Smoke test: load biscuit and parse a simple snippet"
+  }
+}

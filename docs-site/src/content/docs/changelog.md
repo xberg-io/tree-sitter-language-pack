@@ -12,6 +12,27 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- 105 permissively licensed languages from their upstream grammars:
+  `allium`, `amdgpuasm`, `angelscript`, `askama`, `asn1`, `autohotkey`, `autoit`, `automad`, `bend2`, `biscuit`,
+  `bloblang`, `blood`, `blueprint`, `bruno`, `buzz`, `catala_en`, `catala_fr`, `catala_pl`, `cdl`, `cfengine`,
+  `clingo`, `cn`, `cql`, `csound`, `curry`, `dafny`, `dataflex`, `dataform`, `dbc`, `dm`, `dune`, `firm`, `flix`,
+  `fluentbit`, `fountain`, `freemarker`, `gams`, `ghactions`, `glimmer_javascript`, `glimmer_typescript`, `gritql`,
+  `handlebars`, `hledger`, `hlsplaylist`, `holyc`, `htmlmustache`, `hxml`, `iec61131_3_st`, `ifc`, `ink`,
+  `isabelle`, `jasmin`, `jass`, `kiwi`, `likec4`, `lilypond`, `lilypond_scheme`, `mach`, `maud`, `mcfunction`,
+  `mdn`, `mel`, `migoto`, `mql5`, `ned`, `nextflow`, `objcpp`, `objectscript_routine`, `objectscript_udl`, `opam`,
+  `opengoal`, `papyrus`, `pawn`, `plplus`, `plsql`, `pml`, `property_list`, `pyrope`, `q`, `rcl`, `red`, `ring`,
+  `roto`, `sass`, `shen`, `spicy`, `stencil`, `structured_text`, `structurizr`, `surrealql`, `talon`, `tmuxf`,
+  `tolk`, `toon`, `umka`, `unrealscript`, `vb6`, `vba`, `vcl`, `verse`, `verus`, `wren`, `xonsh`, `yarnspinner`,
+  `zathurarc`.
+
+### Changed
+
+- Extensions that a new language shares with an existing one stay with the existing language and are now
+  reported as ambiguous: `.as`, `.asm`, `.bas`, `.cdl`, `.cls`, `.conf`, `.cql`, `.ftl`, `.gd`, `.gp`, `.h`,
+  `.hbs`, `.inc`, `.ini`, `.journal`, `.ledger`, `.mm`, `.pml` and `.st`.
+
 ## [2.3.0] - 2026-12-26
 
 2.3.0 is a minor release although it breaks compatibility, which the pack's rule would make a major one. The

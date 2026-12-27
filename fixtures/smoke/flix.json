@@ -1,0 +1,24 @@
+{
+  "id": "smoke_flix",
+  "description": "Smoke test: load flix and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "def f(): Unit = forM (x <- xs; y = 1) yield x + y\n",
+    "config": {
+      "language": "flix"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_flix",
+    "title": "Smoke test: load flix and parse a simple snippet"
+  }
+}

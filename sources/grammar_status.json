@@ -20,10 +20,19 @@
   "al": {
     "status": "maintained"
   },
+  "allium": {
+    "status": "maintained"
+  },
   "alloy": {
     "status": "maintained"
   },
   "amber": {
+    "status": "maintained"
+  },
+  "amdgpuasm": {
+    "status": "maintained"
+  },
+  "angelscript": {
     "status": "maintained"
   },
   "angular": {
@@ -44,10 +53,25 @@
   "asciidoc_inline": {
     "status": "maintained"
   },
+  "askama": {
+    "status": "maintained"
+  },
   "asm": {
     "status": "maintained"
   },
+  "asn1": {
+    "status": "maintained"
+  },
   "astro": {
+    "status": "maintained"
+  },
+  "autohotkey": {
+    "status": "maintained"
+  },
+  "autoit": {
+    "status": "maintained"
+  },
+  "automad": {
     "status": "maintained"
   },
   "avro": {
@@ -80,10 +104,16 @@
   "beancount": {
     "status": "maintained"
   },
+  "bend2": {
+    "status": "maintained"
+  },
   "bibtex": {
     "status": "maintained"
   },
   "bicep": {
+    "status": "maintained"
+  },
+  "biscuit": {
     "status": "maintained"
   },
   "bitbake": {
@@ -92,13 +122,28 @@
   "blade": {
     "status": "maintained"
   },
+  "bloblang": {
+    "status": "maintained"
+  },
+  "blood": {
+    "status": "maintained"
+  },
+  "blueprint": {
+    "status": "maintained"
+  },
   "bpftrace": {
     "status": "maintained"
   },
   "brightscript": {
     "status": "maintained"
   },
+  "bruno": {
+    "status": "maintained"
+  },
   "bsl": {
+    "status": "maintained"
+  },
+  "buzz": {
     "status": "maintained"
   },
   "c": {
@@ -119,6 +164,18 @@
   "carp": {
     "status": "maintained"
   },
+  "catala_en": {
+    "status": "maintained"
+  },
+  "catala_fr": {
+    "status": "maintained"
+  },
+  "catala_pl": {
+    "status": "maintained"
+  },
+  "cdl": {
+    "status": "maintained"
+  },
   "cds": {
     "status": "maintained"
   },
@@ -129,6 +186,9 @@
     "status": "maintained"
   },
   "cel": {
+    "status": "maintained"
+  },
+  "cfengine": {
     "status": "maintained"
   },
   "cfml": {
@@ -149,10 +209,16 @@
   "clarity": {
     "status": "maintained"
   },
+  "clingo": {
+    "status": "maintained"
+  },
   "clojure": {
     "status": "maintained"
   },
   "cmake": {
+    "status": "maintained"
+  },
+  "cn": {
     "status": "maintained"
   },
   "cobol": {
@@ -185,10 +251,16 @@
   "cpp": {
     "status": "maintained"
   },
+  "cql": {
+    "status": "maintained"
+  },
   "crystal": {
     "status": "maintained"
   },
   "csharp": {
+    "status": "maintained"
+  },
+  "csound": {
     "status": "maintained"
   },
   "css": {
@@ -204,6 +276,9 @@
     "status": "maintained"
   },
   "cue": {
+    "status": "maintained"
+  },
+  "curry": {
     "status": "maintained"
   },
   "cylc": {
@@ -224,7 +299,19 @@
   "d2": {
     "status": "maintained"
   },
+  "dafny": {
+    "status": "maintained"
+  },
   "dart": {
+    "status": "maintained"
+  },
+  "dataflex": {
+    "status": "maintained"
+  },
+  "dataform": {
+    "status": "maintained"
+  },
+  "dbc": {
     "status": "maintained"
   },
   "dbml": {
@@ -251,6 +338,9 @@
   "djot": {
     "status": "maintained"
   },
+  "dm": {
+    "status": "maintained"
+  },
   "dockerfile": {
     "status": "maintained"
   },
@@ -264,6 +354,9 @@
     "status": "maintained"
   },
   "dtd": {
+    "status": "maintained"
+  },
+  "dune": {
     "status": "maintained"
   },
   "dunstrc": {
@@ -344,6 +437,9 @@
   "fidl": {
     "status": "maintained"
   },
+  "firm": {
+    "status": "maintained"
+  },
   "firrtl": {
     "status": "maintained"
   },
@@ -353,7 +449,13 @@
   "flatbuffers": {
     "status": "maintained"
   },
+  "flix": {
+    "status": "maintained"
+  },
   "fluent": {
+    "status": "maintained"
+  },
+  "fluentbit": {
     "status": "maintained"
   },
   "foam": {
@@ -365,7 +467,13 @@
   "fortran": {
     "status": "maintained"
   },
+  "fountain": {
+    "status": "maintained"
+  },
   "freebasic": {
+    "status": "maintained"
+  },
+  "freemarker": {
     "status": "maintained"
   },
   "fsharp": {
@@ -378,6 +486,9 @@
     "status": "maintained"
   },
   "fusion": {
+    "status": "maintained"
+  },
+  "gams": {
     "status": "maintained"
   },
   "gap": {
@@ -396,6 +507,9 @@
     "status": "maintained"
   },
   "gemini": {
+    "status": "maintained"
+  },
+  "ghactions": {
     "status": "maintained"
   },
   "gherkin": {
@@ -423,6 +537,12 @@
     "status": "maintained"
   },
   "glimmer": {
+    "status": "maintained"
+  },
+  "glimmer_javascript": {
+    "status": "maintained"
+  },
+  "glimmer_typescript": {
     "status": "maintained"
   },
   "glsl": {
@@ -470,6 +590,9 @@
   "gren": {
     "status": "maintained"
   },
+  "gritql": {
+    "status": "maintained"
+  },
   "groovy": {
     "status": "maintained"
   },
@@ -480,6 +603,9 @@
     "status": "maintained"
   },
   "haml": {
+    "status": "maintained"
+  },
+  "handlebars": {
     "status": "maintained"
   },
   "hare": {
@@ -509,10 +635,19 @@
   "hjson": {
     "status": "maintained"
   },
+  "hledger": {
+    "status": "maintained"
+  },
   "hlsl": {
     "status": "maintained"
   },
+  "hlsplaylist": {
+    "status": "maintained"
+  },
   "hocon": {
+    "status": "maintained"
+  },
+  "holyc": {
     "status": "maintained"
   },
   "hoon": {
@@ -527,10 +662,16 @@
   "htmldjango": {
     "status": "maintained"
   },
+  "htmlmustache": {
+    "status": "maintained"
+  },
   "http": {
     "status": "maintained"
   },
   "hurl": {
+    "status": "maintained"
+  },
+  "hxml": {
     "status": "maintained"
   },
   "hygen_template": {
@@ -545,10 +686,22 @@
   "idris": {
     "status": "maintained"
   },
+  "iec61131_3_st": {
+    "status": "maintained"
+  },
   "iex": {
     "status": "maintained"
   },
+  "ifc": {
+    "status": "maintained"
+  },
   "ini": {
+    "status": "maintained"
+  },
+  "ink": {
+    "status": "maintained"
+  },
+  "isabelle": {
     "status": "maintained"
   },
   "ispc": {
@@ -561,6 +714,12 @@
     "status": "maintained"
   },
   "janet": {
+    "status": "maintained"
+  },
+  "jasmin": {
+    "status": "maintained"
+  },
+  "jass": {
     "status": "maintained"
   },
   "java": {
@@ -623,6 +782,9 @@
   "kitty": {
     "status": "maintained"
   },
+  "kiwi": {
+    "status": "maintained"
+  },
   "klog": {
     "status": "maintained"
   },
@@ -659,6 +821,15 @@
   "less": {
     "status": "maintained"
   },
+  "likec4": {
+    "status": "maintained"
+  },
+  "lilypond": {
+    "status": "maintained"
+  },
+  "lilypond_scheme": {
+    "status": "maintained"
+  },
   "linkerscript": {
     "status": "maintained"
   },
@@ -692,6 +863,9 @@
   "m68k": {
     "status": "maintained"
   },
+  "mach": {
+    "status": "maintained"
+  },
   "magik": {
     "status": "maintained"
   },
@@ -716,7 +890,19 @@
   "matlab": {
     "status": "maintained"
   },
+  "maud": {
+    "status": "maintained"
+  },
+  "mcfunction": {
+    "status": "maintained"
+  },
+  "mdn": {
+    "status": "maintained"
+  },
   "mdx": {
+    "status": "maintained"
+  },
+  "mel": {
     "status": "maintained"
   },
   "menhir": {
@@ -729,6 +915,9 @@
     "status": "maintained"
   },
   "metamath": {
+    "status": "maintained"
+  },
+  "migoto": {
     "status": "maintained"
   },
   "mlir": {
@@ -752,13 +941,22 @@
   "move_aptos": {
     "status": "maintained"
   },
+  "mql5": {
+    "status": "maintained"
+  },
   "nasm": {
     "status": "maintained"
   },
   "nearley": {
     "status": "maintained"
   },
+  "ned": {
+    "status": "maintained"
+  },
   "netlinx": {
+    "status": "maintained"
+  },
+  "nextflow": {
     "status": "maintained"
   },
   "nginx": {
@@ -794,6 +992,15 @@
   "objc": {
     "status": "maintained"
   },
+  "objcpp": {
+    "status": "maintained"
+  },
+  "objectscript_routine": {
+    "status": "maintained"
+  },
+  "objectscript_udl": {
+    "status": "maintained"
+  },
   "ocaml": {
     "status": "maintained"
   },
@@ -812,7 +1019,13 @@
   "onescript": {
     "status": "maintained"
   },
+  "opam": {
+    "status": "maintained"
+  },
   "opencl": {
+    "status": "maintained"
+  },
+  "opengoal": {
     "status": "maintained"
   },
   "openscad": {
@@ -824,10 +1037,16 @@
   "pact": {
     "status": "maintained"
   },
+  "papyrus": {
+    "status": "maintained"
+  },
   "pascal": {
     "status": "maintained"
   },
   "passwd": {
+    "status": "maintained"
+  },
+  "pawn": {
     "status": "maintained"
   },
   "pem": {
@@ -866,6 +1085,15 @@
   "plantuml": {
     "status": "maintained"
   },
+  "plplus": {
+    "status": "maintained"
+  },
+  "plsql": {
+    "status": "maintained"
+  },
+  "pml": {
+    "status": "maintained"
+  },
   "po": {
     "status": "maintained"
   },
@@ -902,6 +1130,9 @@
   "properties": {
     "status": "maintained"
   },
+  "property_list": {
+    "status": "maintained"
+  },
   "proto": {
     "status": "maintained"
   },
@@ -929,7 +1160,13 @@
   "pymanifest": {
     "status": "maintained"
   },
+  "pyrope": {
+    "status": "maintained"
+  },
   "python": {
+    "status": "maintained"
+  },
+  "q": {
     "status": "maintained"
   },
   "qf": {
@@ -971,6 +1208,9 @@
   "rbs": {
     "status": "maintained"
   },
+  "rcl": {
+    "status": "maintained"
+  },
   "re2c": {
     "status": "maintained"
   },
@@ -978,6 +1218,9 @@
     "status": "maintained"
   },
   "reason": {
+    "status": "maintained"
+  },
+  "red": {
     "status": "maintained"
   },
   "regex": {
@@ -995,6 +1238,9 @@
   "rifleconf": {
     "status": "maintained"
   },
+  "ring": {
+    "status": "maintained"
+  },
   "robot": {
     "status": "maintained"
   },
@@ -1005,6 +1251,9 @@
     "status": "maintained"
   },
   "ron": {
+    "status": "maintained"
+  },
+  "roto": {
     "status": "maintained"
   },
   "rpmspec": {
@@ -1040,6 +1289,9 @@
   "sas": {
     "status": "maintained"
   },
+  "sass": {
+    "status": "maintained"
+  },
   "scala": {
     "status": "maintained"
   },
@@ -1065,6 +1317,9 @@
     "status": "maintained"
   },
   "shellcheckrc": {
+    "status": "maintained"
+  },
+  "shen": {
     "status": "maintained"
   },
   "slang": {
@@ -1118,6 +1373,9 @@
   "spicedb": {
     "status": "maintained"
   },
+  "spicy": {
+    "status": "maintained"
+  },
   "sql": {
     "status": "maintained"
   },
@@ -1136,6 +1394,9 @@
   "starlark": {
     "status": "maintained"
   },
+  "stencil": {
+    "status": "maintained"
+  },
   "strace": {
     "status": "maintained"
   },
@@ -1145,6 +1406,12 @@
   "strictdoc": {
     "status": "maintained"
   },
+  "structured_text": {
+    "status": "maintained"
+  },
+  "structurizr": {
+    "status": "maintained"
+  },
   "styled": {
     "status": "maintained"
   },
@@ -1152,6 +1419,9 @@
     "status": "maintained"
   },
   "superhtml": {
+    "status": "maintained"
+  },
+  "surrealql": {
     "status": "maintained"
   },
   "svelte": {
@@ -1187,6 +1457,9 @@
   "tact": {
     "status": "maintained"
   },
+  "talon": {
+    "status": "maintained"
+  },
   "task": {
     "status": "maintained"
   },
@@ -1220,10 +1493,19 @@
   "tmux": {
     "status": "maintained"
   },
+  "tmuxf": {
+    "status": "maintained"
+  },
   "todotxt": {
     "status": "maintained"
   },
+  "tolk": {
+    "status": "maintained"
+  },
   "toml": {
+    "status": "maintained"
+  },
+  "toon": {
     "status": "maintained"
   },
   "tql": {
@@ -1259,10 +1541,16 @@
   "udev": {
     "status": "maintained"
   },
+  "umka": {
+    "status": "maintained"
+  },
   "ungrammar": {
     "status": "maintained"
   },
   "unison": {
+    "status": "maintained"
+  },
+  "unrealscript": {
     "status": "maintained"
   },
   "uxntal": {
@@ -1280,10 +1568,25 @@
   "vb": {
     "status": "maintained"
   },
+  "vb6": {
+    "status": "maintained"
+  },
+  "vba": {
+    "status": "maintained"
+  },
+  "vcl": {
+    "status": "maintained"
+  },
   "vento": {
     "status": "maintained"
   },
   "verilog": {
+    "status": "maintained"
+  },
+  "verse": {
+    "status": "maintained"
+  },
+  "verus": {
     "status": "maintained"
   },
   "vhdl": {
@@ -1334,6 +1637,9 @@
   "wolfram": {
     "status": "maintained"
   },
+  "wren": {
+    "status": "maintained"
+  },
   "x12": {
     "status": "maintained"
   },
@@ -1344,6 +1650,9 @@
     "status": "maintained"
   },
   "xml": {
+    "status": "maintained"
+  },
+  "xonsh": {
     "status": "maintained"
   },
   "xquery": {
@@ -1364,10 +1673,16 @@
   "yara": {
     "status": "maintained"
   },
+  "yarnspinner": {
+    "status": "maintained"
+  },
   "yuck": {
     "status": "maintained"
   },
   "yul": {
+    "status": "maintained"
+  },
+  "zathurarc": {
     "status": "maintained"
   },
   "zig": {

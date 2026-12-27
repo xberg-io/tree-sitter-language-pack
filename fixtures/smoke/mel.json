@@ -1,0 +1,24 @@
+{
+  "id": "smoke_mel",
+  "description": "Smoke test: load mel and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "select pCube1.vtx[0] pCube1.vtx[1] pCube1.e[2:4];\n",
+    "config": {
+      "language": "mel"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_mel",
+    "title": "Smoke test: load mel and parse a simple snippet"
+  }
+}

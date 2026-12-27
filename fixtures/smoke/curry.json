@@ -1,0 +1,24 @@
+{
+  "id": "smoke_curry",
+  "description": "Smoke test: load curry and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "{-# LANGUAGE RankNTypes #-}\n\nmodule Prelude where\n",
+    "config": {
+      "language": "curry"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_curry",
+    "title": "Smoke test: load curry and parse a simple snippet"
+  }
+}

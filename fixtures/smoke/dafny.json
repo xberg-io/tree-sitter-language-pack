@@ -1,0 +1,24 @@
+{
+  "id": "smoke_dafny",
+  "description": "Smoke test: load dafny and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "x\n",
+    "config": {
+      "language": "dafny"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_dafny",
+    "title": "Smoke test: load dafny and parse a simple snippet"
+  }
+}

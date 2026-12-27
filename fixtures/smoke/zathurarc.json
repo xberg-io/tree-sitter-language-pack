@@ -1,0 +1,24 @@
+{
+  "id": "smoke_zathurarc",
+  "description": "Smoke test: load zathurarc and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "map [normal] <Esc> zoom in#with argument\n",
+    "config": {
+      "language": "zathurarc"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_zathurarc",
+    "title": "Smoke test: load zathurarc and parse a simple snippet"
+  }
+}

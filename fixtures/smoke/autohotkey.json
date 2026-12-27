@@ -1,0 +1,24 @@
+{
+  "id": "smoke_autohotkey",
+  "description": "Smoke test: load autohotkey and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "class Example {\n    a := {b: {}}\n    a.b.c := 3\n}\n",
+    "config": {
+      "language": "autohotkey"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_autohotkey",
+    "title": "Smoke test: load autohotkey and parse a simple snippet"
+  }
+}

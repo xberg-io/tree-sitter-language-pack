@@ -1,0 +1,24 @@
+{
+  "id": "smoke_structured_text",
+  "description": "Smoke test: load structured_text and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "(*\n    A single line comment\n    Another line\n*);\n",
+    "config": {
+      "language": "structured_text"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_structured_text",
+    "title": "Smoke test: load structured_text and parse a simple snippet"
+  }
+}
