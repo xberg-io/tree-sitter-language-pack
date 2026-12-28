@@ -4,7 +4,7 @@
 version = 1
 ai_rulez_version = '5.20.0'
 scope = 'all'
-tree = 'sha256:cc9a08583bfc5f2efa034431929e39704cff1cc317c775221dd0b25597dc65e9'
+tree = 'sha256:c0ee3f350d582551f693b62ec34e3e1240024914e0a269961c27ffff8cdfbeb6'
 
 [[include]]
 name = 'xberg-bindings'
@@ -243,169 +243,169 @@ digest = 'sha256:2700d984ba10baa2e16ed19b48cc8fd5f7351776f2ce03f6712394d3912f91c
 name = 'plugin.hermes.package.src.tree_sitter_language_pack_hermes_plugin.skills.tree-sitter-language-pack'
 source = 'plugin/.hermes/package/src/tree_sitter_language_pack_hermes_plugin/skills/tree-sitter-language-pack'
 commit = ''
-digest = 'sha256:4b04528e94c4df5912277bc2c5aa3ad58b3ccbb6e8b4e56c505dca7c87ab91a7'
+digest = 'sha256:083a14a004ca87aa3cd89c0bc48bb6e4f88ea5dc054d914bdf3edffbb5036a05'
 
 [[served]]
 name = 'plugin.hermes.package.src.tree_sitter_language_pack_hermes_plugin.skills.tree-sitter-language-pack-chunking-for-llms'
 source = 'plugin/.hermes/package/src/tree_sitter_language_pack_hermes_plugin/skills/tree-sitter-language-pack-chunking-for-llms'
 commit = ''
-digest = 'sha256:61a796f6fdcc0745f2c35e9bce2c5be65a0ddf82c8df2c9de61f324ae33fcf0b'
+digest = 'sha256:90f688df20adf3c6a218fbee1f662a38d7886ac17ae0783787b0c82dff4d42a0'
 
 [[served]]
 name = 'plugin.hermes.package.src.tree_sitter_language_pack_hermes_plugin.skills.tree-sitter-language-pack-detecting-languages'
 source = 'plugin/.hermes/package/src/tree_sitter_language_pack_hermes_plugin/skills/tree-sitter-language-pack-detecting-languages'
 commit = ''
-digest = 'sha256:0f99e8c22e340af556c61a29bd761437fd2280e702b15e0b3b8b8f67b56ec0f5'
+digest = 'sha256:fe3966d9012bef0f4269192bb4890f99656a45f8b181b3b17aaef41b85c87425'
 
 [[served]]
 name = 'plugin.hermes.package.src.tree_sitter_language_pack_hermes_plugin.skills.tree-sitter-language-pack-extracting-code-structure'
 source = 'plugin/.hermes/package/src/tree_sitter_language_pack_hermes_plugin/skills/tree-sitter-language-pack-extracting-code-structure'
 commit = ''
-digest = 'sha256:c4ed7390fbcd8ab93ace99a962f768558adc0fceb81eba8637c8ffe4a15e85fd'
+digest = 'sha256:cd80ba0ed17020c564d8551dab4e2efb1121d3e6c5fb2a7cda8fa060b762fd34'
 
 [[served]]
 name = 'plugin.hermes.package.src.tree_sitter_language_pack_hermes_plugin.skills.tree-sitter-language-pack-managing-parsers'
 source = 'plugin/.hermes/package/src/tree_sitter_language_pack_hermes_plugin/skills/tree-sitter-language-pack-managing-parsers'
 commit = ''
-digest = 'sha256:faffad4e2ce114d0fca583faa4ab792a4717789ec6245c2f92a8cdbd85a2d384'
+digest = 'sha256:07b92d59995da8ab9fde4e9aeb43f75a5d0530057b7d1e46b4b29252500b652b'
 
 [[served]]
 name = 'plugin.hermes.package.src.tree_sitter_language_pack_hermes_plugin.skills.tree-sitter-language-pack-parsing-source'
 source = 'plugin/.hermes/package/src/tree_sitter_language_pack_hermes_plugin/skills/tree-sitter-language-pack-parsing-source'
 commit = ''
-digest = 'sha256:8e9f98bb760d1bd11b086529f14020db4eba84aafe3af6d68d2a4b78231bae45'
+digest = 'sha256:fb5baf27327ed67f8328e74354586d2cb1df2012c8478b129954eb76de356632'
 
 [[served]]
 name = 'plugin.hermes.package.src.tree_sitter_language_pack_hermes_plugin.skills.tree-sitter-language-pack-using-the-mcp-server'
 source = 'plugin/.hermes/package/src/tree_sitter_language_pack_hermes_plugin/skills/tree-sitter-language-pack-using-the-mcp-server'
 commit = ''
-digest = 'sha256:e4c72b91a0cf81ab22b5c5d6cac3ca42075860cd680e81218e33c06b3ceb89c8'
+digest = 'sha256:b16ca581bdacf2a8fc82755dd38e596f2cad6b37dab7a62d98c6920e42a38eca'
 
 [[served]]
 name = 'plugin.hermes.plugins.tree-sitter-language-pack.skills.tree-sitter-language-pack'
 source = 'plugin/.hermes/plugins/tree-sitter-language-pack/skills/tree-sitter-language-pack'
 commit = ''
-digest = 'sha256:c1c6477714c3996a9434cc997d8f02acc2d3888c71752c515fe3b8773976e3a9'
+digest = 'sha256:44e770c8bdc1ec347b624e470c05689aabc9e14ff8222d8e874578a8344ac2e5'
 
 [[served]]
 name = 'plugin.hermes.plugins.tree-sitter-language-pack.skills.tree-sitter-language-pack-chunking-for-llms'
 source = 'plugin/.hermes/plugins/tree-sitter-language-pack/skills/tree-sitter-language-pack-chunking-for-llms'
 commit = ''
-digest = 'sha256:1a017ef9f5d700feb420fd1bbeef39ad166c2408ffd509513fa8dcf1bf1c62ae'
+digest = 'sha256:7ccee904d1261ad391951db2131c5879f1daaee57cd54c6abc0a4ff3d30c4ed1'
 
 [[served]]
 name = 'plugin.hermes.plugins.tree-sitter-language-pack.skills.tree-sitter-language-pack-detecting-languages'
 source = 'plugin/.hermes/plugins/tree-sitter-language-pack/skills/tree-sitter-language-pack-detecting-languages'
 commit = ''
-digest = 'sha256:40948976e03329df2d4620090e0866fc03ed91c090ef5e38d57836c217edbc4a'
+digest = 'sha256:62ccd89547bab8bb81da8317ef5d2defd0944a8300ec5062e19b9d6bd8b82be2'
 
 [[served]]
 name = 'plugin.hermes.plugins.tree-sitter-language-pack.skills.tree-sitter-language-pack-extracting-code-structure'
 source = 'plugin/.hermes/plugins/tree-sitter-language-pack/skills/tree-sitter-language-pack-extracting-code-structure'
 commit = ''
-digest = 'sha256:8067ddfca1b11979c4ae407f72756e5c64d1c4513463811dc3f44031ba4a2934'
+digest = 'sha256:5e137a4f1dcca6cf61ffc71b2739630045a0256769f760a3e8435060cb8a2343'
 
 [[served]]
 name = 'plugin.hermes.plugins.tree-sitter-language-pack.skills.tree-sitter-language-pack-managing-parsers'
 source = 'plugin/.hermes/plugins/tree-sitter-language-pack/skills/tree-sitter-language-pack-managing-parsers'
 commit = ''
-digest = 'sha256:55ad49b5f9e5589e1fbdf51cc4ded2d3c30b010201309c07241eb70188425f0d'
+digest = 'sha256:0760204799105ed16eca6af07fa4a0e2b539c75b3c739b173ea842b5db3f86c7'
 
 [[served]]
 name = 'plugin.hermes.plugins.tree-sitter-language-pack.skills.tree-sitter-language-pack-parsing-source'
 source = 'plugin/.hermes/plugins/tree-sitter-language-pack/skills/tree-sitter-language-pack-parsing-source'
 commit = ''
-digest = 'sha256:c041e58e5eb99023b1f9aeb9bcb4f907c4e651c6bce3a1485455b440552f98be'
+digest = 'sha256:ac6eaae809eed16e9c05bea7af6adede625156f26cd777bdd97d3e198599e66d'
 
 [[served]]
 name = 'plugin.hermes.plugins.tree-sitter-language-pack.skills.tree-sitter-language-pack-using-the-mcp-server'
 source = 'plugin/.hermes/plugins/tree-sitter-language-pack/skills/tree-sitter-language-pack-using-the-mcp-server'
 commit = ''
-digest = 'sha256:6ceb7301291f61f8037a3b6c56d7ee990f5984a6513b57518eae839df08fdaa1'
+digest = 'sha256:cbe2755142c1982d569560978d269ec1ba6634283ba8c9a563cc2e4070ca99d4'
 
 [[served]]
 name = 'plugin.opencode.skills.tree-sitter-language-pack'
 source = 'plugin/.opencode/skills/tree-sitter-language-pack'
 commit = ''
-digest = 'sha256:c7b2ce3927219da8cd387f535af71bb4321dfcaf2a7e000d727e0868c8bc27c4'
+digest = 'sha256:617c4d42ae21b44bcb312e1dc28de30a9d234c1d10012b402ee3c5b7cdf254fe'
 
 [[served]]
 name = 'plugin.opencode.skills.tree-sitter-language-pack-chunking-for-llms'
 source = 'plugin/.opencode/skills/tree-sitter-language-pack-chunking-for-llms'
 commit = ''
-digest = 'sha256:c7c4a5d8f473049b01a18c2918b41cc8172b29760e79484eff53f841ec58f97c'
+digest = 'sha256:9aee08cf9b04ca2a985c0fd8af74a935494cfbc8aa3a430a3f629911951d7d34'
 
 [[served]]
 name = 'plugin.opencode.skills.tree-sitter-language-pack-detecting-languages'
 source = 'plugin/.opencode/skills/tree-sitter-language-pack-detecting-languages'
 commit = ''
-digest = 'sha256:14cf776d0e7a136151510748a64713eb2a47c1636e20309155d35dc55dbf83ec'
+digest = 'sha256:fbdab6ceeb77aaef38a395878aca4a72f72d0cfe9e3336775ecc098d78c247e5'
 
 [[served]]
 name = 'plugin.opencode.skills.tree-sitter-language-pack-extracting-code-structure'
 source = 'plugin/.opencode/skills/tree-sitter-language-pack-extracting-code-structure'
 commit = ''
-digest = 'sha256:cf1ec6b9a38d8b976b50763c19da39e87d132f29c458e0a9ec553415559a4ff3'
+digest = 'sha256:18173999f619f204a84a4a1e6379ea6bd2290764f18e449633b82f787bb2eed3'
 
 [[served]]
 name = 'plugin.opencode.skills.tree-sitter-language-pack-managing-parsers'
 source = 'plugin/.opencode/skills/tree-sitter-language-pack-managing-parsers'
 commit = ''
-digest = 'sha256:343f7362dcd3e57ce595f2293e530e48e26377db41b7ccb7c949f3155b82f50b'
+digest = 'sha256:22b1bca6d6a00b2c1d7293a98b0af7aead01336b8919a23b067e6474c41e84c4'
 
 [[served]]
 name = 'plugin.opencode.skills.tree-sitter-language-pack-parsing-source'
 source = 'plugin/.opencode/skills/tree-sitter-language-pack-parsing-source'
 commit = ''
-digest = 'sha256:c605882390ee3e5a5f964fc85fc0682d08348e90cf768be285dc79d4367208b6'
+digest = 'sha256:0087a16a59aac3d76c88f7a4d7aedfdf7fa0dc5fc4fa3bf0e75a99e2a7d8d319'
 
 [[served]]
 name = 'plugin.opencode.skills.tree-sitter-language-pack-using-the-mcp-server'
 source = 'plugin/.opencode/skills/tree-sitter-language-pack-using-the-mcp-server'
 commit = ''
-digest = 'sha256:e62f7f333ced0ec4d886ee6bce6da7d7522066b12bcb7e4037159eac2f2611fc'
+digest = 'sha256:b163066629a92451ffccbfef98d3aaef5df011c9234e8744d13c75e4ed32cb31'
 
 [[served]]
 name = 'plugin.skills.tree-sitter-language-pack'
 source = 'plugin/skills/tree-sitter-language-pack'
 commit = ''
-digest = 'sha256:d0d6ef0c8276b40b2ba254a533277081d044d6c1848e697acf9f8b74965a68de'
+digest = 'sha256:d5864b0ca05fd4d6e15fbe9611f3e6f06bd17c05370299a3e290b27f18383ff8'
 
 [[served]]
 name = 'plugin.skills.tree-sitter-language-pack-chunking-for-llms'
 source = 'plugin/skills/tree-sitter-language-pack-chunking-for-llms'
 commit = ''
-digest = 'sha256:fed8f94a7acaff60545e8e7c814a284d04010a9c4e926f675d12e3e2d34d9fe3'
+digest = 'sha256:d960921eea9bfa5d976bf80283f15034880677a608a8b19f2858eb3e5583b298'
 
 [[served]]
 name = 'plugin.skills.tree-sitter-language-pack-detecting-languages'
 source = 'plugin/skills/tree-sitter-language-pack-detecting-languages'
 commit = ''
-digest = 'sha256:1ef7bc413ba95a4e9810e1983b89fd219ceb59937a9ff446f8caa7e489eea9f4'
+digest = 'sha256:ad0c01b1f348685a5b88ab8a69d9427029678a372cf3b9fe3b10a92ff004fc50'
 
 [[served]]
 name = 'plugin.skills.tree-sitter-language-pack-extracting-code-structure'
 source = 'plugin/skills/tree-sitter-language-pack-extracting-code-structure'
 commit = ''
-digest = 'sha256:170f7e246b536697bc94adf3ac3c51ae9a3956a353005d269b92decd7968ab59'
+digest = 'sha256:5f4542bea5178ddb0ec45bf4f19364236e834cdbd2bf623dee0209de69678f15'
 
 [[served]]
 name = 'plugin.skills.tree-sitter-language-pack-managing-parsers'
 source = 'plugin/skills/tree-sitter-language-pack-managing-parsers'
 commit = ''
-digest = 'sha256:7a1075b84192c4165a641b65c035e46804b112dfa35b867e1aa55a84db4b1ed5'
+digest = 'sha256:e1136b22a1a5012ccb9092a0fdad7a891b8d5896fbc0fabae71c3db85c2b87bd'
 
 [[served]]
 name = 'plugin.skills.tree-sitter-language-pack-parsing-source'
 source = 'plugin/skills/tree-sitter-language-pack-parsing-source'
 commit = ''
-digest = 'sha256:1ece8c7e1224e9a5d6b97fd12efc4667877168753e4cdf8d64815f46b1b659a6'
+digest = 'sha256:dd7be6896d975cda1804ba825f27c785558ed0f66977262a35beae3d2655d48d'
 
 [[served]]
 name = 'plugin.skills.tree-sitter-language-pack-using-the-mcp-server'
 source = 'plugin/skills/tree-sitter-language-pack-using-the-mcp-server'
 commit = ''
-digest = 'sha256:3622c5ac3d3d3a4b57b542141aa9a4f1c4d863eb709bd727ece5e479c8b60252'
+digest = 'sha256:ff5e0c202d209a5e2d91fac8eea977c9bec0f63aaabb4578e8ea76c5f245c6f0'
 
 [[served]]
 name = 'poly-lint-format'
@@ -459,43 +459,43 @@ digest = 'sha256:6b41c52c1e88c3251b6c85f5196b0cd536a41f63ad5ba0862485d569259457e
 name = 'tree-sitter-language-pack'
 source = 'skills/tree-sitter-language-pack'
 commit = ''
-digest = 'sha256:e3fac51d46a3c3fbd6f24353af8af83c66bbf78b01e8544b637175b914f3fc9b'
+digest = 'sha256:c746a3f1939190c790ec01394e4b6388b46171d0155ec44e5276788dfc6ce6c6'
 
 [[served]]
 name = 'tree-sitter-language-pack-chunking-for-llms'
 source = 'skills/tree-sitter-language-pack-chunking-for-llms'
 commit = ''
-digest = 'sha256:ddf072578553d699750d4deb6d6c899124b7383c057f00ca7e1b8c1be3accf9a'
+digest = 'sha256:6ae93a7c8180cad835e2abcfe1908debb412df960752da6b6d7859436213ede9'
 
 [[served]]
 name = 'tree-sitter-language-pack-detecting-languages'
 source = 'skills/tree-sitter-language-pack-detecting-languages'
 commit = ''
-digest = 'sha256:f3dcb54ccda7816db14f087d92cd483ad158510b83eeee13a6662f6fb3f40c80'
+digest = 'sha256:9a89f690e9a0d718a025a8ba0aa78b1e4c58f80ba5b097ed532ff8554c113065'
 
 [[served]]
 name = 'tree-sitter-language-pack-extracting-code-structure'
 source = 'skills/tree-sitter-language-pack-extracting-code-structure'
 commit = ''
-digest = 'sha256:02f2ac9e35b5c39bfa2d62bdcfdc1299cb8597c3aaba7b52903d67800fa56d09'
+digest = 'sha256:1c7d981234363de8b23f6950637cc8b50044ec9934a75ab60b826be8cacc59f7'
 
 [[served]]
 name = 'tree-sitter-language-pack-managing-parsers'
 source = 'skills/tree-sitter-language-pack-managing-parsers'
 commit = ''
-digest = 'sha256:f2567ccdd211e241f472f43449f9073672e149ae59af0eb000488d1687013dff'
+digest = 'sha256:ff44cde030a0b0c26804131c11743e4f8becbcde119a5d70d402dc2c583268c6'
 
 [[served]]
 name = 'tree-sitter-language-pack-parsing-source'
 source = 'skills/tree-sitter-language-pack-parsing-source'
 commit = ''
-digest = 'sha256:2ac66808ccfbef51dc08a43faeb4046686d573c313646007ddf0bfa1fd1c9a83'
+digest = 'sha256:3abd257c37b327d08673c2b6c827d7c4b226cb39c8a9a514e2f0d0d9633ac6ec'
 
 [[served]]
 name = 'tree-sitter-language-pack-using-the-mcp-server'
 source = 'skills/tree-sitter-language-pack-using-the-mcp-server'
 commit = ''
-digest = 'sha256:b80578f70483802a710cbe38ba3b9b83491d8a5e149ffd4b422afc7286eeb2d1'
+digest = 'sha256:d0c3808a7cbeb578580905bd9ed867f37f09123db325ac7b5349206a52107775'
 
 [[served]]
 name = 'verification-harness'
