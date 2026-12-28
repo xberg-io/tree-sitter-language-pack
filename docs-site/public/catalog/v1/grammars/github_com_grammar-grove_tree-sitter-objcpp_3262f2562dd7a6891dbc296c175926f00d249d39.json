@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-objcpp",
+  "rev": "3262f2562dd7a6891dbc296c175926f00d249d39",
+  "source_hash": "blake3:9880617bf69cf7b9e35400ef3bf24a10ce47c8d571970ad8dbde564ee1ae3fba",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "objcpp"
+  ],
+  "status": "maintained"
+}

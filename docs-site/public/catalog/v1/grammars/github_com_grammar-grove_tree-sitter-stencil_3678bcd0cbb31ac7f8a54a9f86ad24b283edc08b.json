@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-stencil",
+  "rev": "3678bcd0cbb31ac7f8a54a9f86ad24b283edc08b",
+  "source_hash": "blake3:529d3308e6e4edec0402e47812060a8d359140adfc65088ecb0f00852730a6ef",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "stencil"
+  ],
+  "status": "maintained"
+}

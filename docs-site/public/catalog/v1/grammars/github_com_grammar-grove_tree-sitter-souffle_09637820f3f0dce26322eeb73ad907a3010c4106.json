@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-souffle",
+  "rev": "09637820f3f0dce26322eeb73ad907a3010c4106",
+  "source_hash": "blake3:648aa9b5e446569014347844b5729a6a652b961f4830cfd61e07ce511648d66c",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "souffle"
+  ],
+  "status": "maintained"
+}

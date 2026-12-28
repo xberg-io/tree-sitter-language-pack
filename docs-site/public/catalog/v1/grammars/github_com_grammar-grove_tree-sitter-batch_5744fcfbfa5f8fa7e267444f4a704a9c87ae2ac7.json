@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-batch",
+  "rev": "5744fcfbfa5f8fa7e267444f4a704a9c87ae2ac7",
+  "source_hash": "blake3:9be60b486770f2604e78614c62d39879ef2a0de56f4cc8d6995aa20d199b34e9",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "batch"
+  ],
+  "status": "maintained"
+}

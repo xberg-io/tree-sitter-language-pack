@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-cel",
+  "rev": "f5c9f9e75fa0271d1e2cdd3fbb59d5b76760819d",
+  "source_hash": "blake3:f2cfc88fdd91bfb1177f2970b887fec900962b0d07fe87525de48803cc2776c5",
+  "license": "Apache-2.0 AND MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "cel"
+  ],
+  "status": "maintained"
+}

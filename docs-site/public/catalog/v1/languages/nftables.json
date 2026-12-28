@@ -1,0 +1,19 @@
+{
+  "name": "nftables",
+  "aliases": [],
+  "extensions": [
+    "nftables"
+  ],
+  "grammar": "github.com/grammar-grove/tree-sitter-nftables@1a1032ea92bf070fd08a20aeabe0a3b9cff88f3f",
+  "grammars": [
+    "github.com/grammar-grove/tree-sitter-nftables@1a1032ea92bf070fd08a20aeabe0a3b9cff88f3f"
+  ],
+  "queries_hash": "blake3:9fe40d0e5eac782ccddfb53cf8031ce4380d186b3be7bbb5cf1a1c128d0a6450",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the pack has not written a tags query yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

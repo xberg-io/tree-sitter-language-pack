@@ -2,9 +2,9 @@
   "name": "passwd",
   "aliases": [],
   "extensions": [],
-  "grammar": "github.com/ath3/tree-sitter-passwd@20239395eacdc2e0923a7e5683ad3605aee7b716",
+  "grammar": "github.com/grammar-grove/tree-sitter-passwd@923718e28f3a4a9cad7bdcf6c68b70e35b01e725",
   "grammars": [
-    "github.com/ath3/tree-sitter-passwd@20239395eacdc2e0923a7e5683ad3605aee7b716"
+    "github.com/grammar-grove/tree-sitter-passwd@923718e28f3a4a9cad7bdcf6c68b70e35b01e725"
   ],
   "queries_hash": "blake3:af1349b9f5f9a1a6a0404dea36dcc9499bcb25c9adc112b7cc9a93cae41f3262",
   "query_kinds": [],

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-solidity",
+  "rev": "4b7897fdd330aa0ed26f9fa2ee38d0eca0fd4e7d",
+  "source_hash": "blake3:69b588c00bb0772847d8fdc398a17c7f822a3759943de35e2b69781de3af835e",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "solidity"
+  ],
+  "status": "maintained"
+}

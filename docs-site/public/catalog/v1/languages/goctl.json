@@ -2,9 +2,9 @@
   "name": "goctl",
   "aliases": [],
   "extensions": [],
-  "grammar": "github.com/chaozwn/tree-sitter-goctl@49c43532689fe1f53e8b9e009d0521cab02c432b",
+  "grammar": "github.com/grammar-grove/tree-sitter-goctl@6d1f594319f0ceb65f5ee4295ca09e5a5584df97",
   "grammars": [
-    "github.com/chaozwn/tree-sitter-goctl@49c43532689fe1f53e8b9e009d0521cab02c432b"
+    "github.com/grammar-grove/tree-sitter-goctl@6d1f594319f0ceb65f5ee4295ca09e5a5584df97"
   ],
   "queries_hash": "blake3:d4dce6aa05d4dfcdb185ae7b498f50c85e6c18e4ec03224aa7d88a0bae9af32e",
   "query_kinds": [

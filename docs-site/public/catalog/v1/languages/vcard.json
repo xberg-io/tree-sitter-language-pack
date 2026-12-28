@@ -1,0 +1,17 @@
+{
+  "name": "vcard",
+  "aliases": [],
+  "extensions": [
+    "vcard"
+  ],
+  "grammar": "github.com/grammar-grove/tree-sitter-vcard@d4c993607be43b12a79d1151c0122d6d884c051c",
+  "grammars": [
+    "github.com/grammar-grove/tree-sitter-vcard@d4c993607be43b12a79d1151c0122d6d884c051c"
+  ],
+  "queries_hash": "blake3:af1349b9f5f9a1a6a0404dea36dcc9499bcb25c9adc112b7cc9a93cae41f3262",
+  "query_kinds": [],
+  "tags_status": "not-applicable",
+  "tags_reason": "vCard is a contact data format; it declares nothing",
+  "tags_kinds": [],
+  "status": "maintained"
+}

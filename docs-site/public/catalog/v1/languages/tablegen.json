@@ -4,9 +4,9 @@
   "extensions": [
     "td"
   ],
-  "grammar": "github.com/Flakebi/tree-sitter-tablegen@3e9c4822ab5cdcccf4f8aa9dcd42117f736d51d9",
+  "grammar": "github.com/grammar-grove/tree-sitter-tablegen@f3a193edf4855d95466912b6071d11cec16cbf00",
   "grammars": [
-    "github.com/Flakebi/tree-sitter-tablegen@3e9c4822ab5cdcccf4f8aa9dcd42117f736d51d9"
+    "github.com/grammar-grove/tree-sitter-tablegen@f3a193edf4855d95466912b6071d11cec16cbf00"
   ],
   "queries_hash": "blake3:7d76b4821cf90c4abfe6f1bee8a566f344cab23f47b3faef4797f5f8ca248539",
   "query_kinds": [

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-cyberchef",
+  "rev": "495d41afc4d9a7f571c50111f37b1788c84273f4",
+  "source_hash": "blake3:ddd6f3679556a10258d2ec85649379d39d8bbee38d4feb86ff7bbbfa2c329ab3",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "cyberchef"
+  ],
+  "status": "maintained"
+}

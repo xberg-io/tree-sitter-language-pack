@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-gpr",
+  "rev": "234dc59f1d43abfff3a3171a1d4a309a89c38b41",
+  "source_hash": "blake3:ac5eb71887bda2ad4c04bba00f369f69b055fd617d4d478b93e664a100b1820c",
+  "license": "Apache-2.0 AND MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "gpr"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-freebasic",
+  "rev": "d5d720e03f6f3b47fc08fb323ea4b4cd24d8a524",
+  "source_hash": "blake3:a2d09b41220166779dd382afa42fa5cc46e841edc363c75c64eb43ca13871e14",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "freebasic"
+  ],
+  "status": "maintained"
+}

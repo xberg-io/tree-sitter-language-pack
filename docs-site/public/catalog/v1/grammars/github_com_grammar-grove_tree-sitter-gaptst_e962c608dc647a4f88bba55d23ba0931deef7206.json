@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-gaptst",
+  "rev": "e962c608dc647a4f88bba55d23ba0931deef7206",
+  "source_hash": "blake3:60521b6873a8a824a62a851c2347489af96e8ac575915303b41d4ae1e78cd044",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "gaptst"
+  ],
+  "status": "maintained"
+}

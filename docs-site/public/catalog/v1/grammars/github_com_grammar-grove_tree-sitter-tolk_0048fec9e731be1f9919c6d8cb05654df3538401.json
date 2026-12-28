@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-tolk",
+  "rev": "0048fec9e731be1f9919c6d8cb05654df3538401",
+  "source_hash": "blake3:132632c259675127b359a43a9c21aac7234b253d57c6182940ad6e25ff340cb9",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "tolk"
+  ],
+  "status": "maintained"
+}

@@ -4,9 +4,9 @@
   "extensions": [
     "cel"
   ],
-  "grammar": "github.com/bufbuild/tree-sitter-cel@fd2e8efaa07e71e46dcc1d5c4c85556a742d8c36",
+  "grammar": "github.com/grammar-grove/tree-sitter-cel@f5c9f9e75fa0271d1e2cdd3fbb59d5b76760819d",
   "grammars": [
-    "github.com/bufbuild/tree-sitter-cel@fd2e8efaa07e71e46dcc1d5c4c85556a742d8c36"
+    "github.com/grammar-grove/tree-sitter-cel@f5c9f9e75fa0271d1e2cdd3fbb59d5b76760819d"
   ],
   "queries_hash": "blake3:7b16c3e7b68d283763040343102f7d0ada2bce384604901e132926c0d7ea5b18",
   "query_kinds": [

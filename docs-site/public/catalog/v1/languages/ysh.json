@@ -1,0 +1,19 @@
+{
+  "name": "ysh",
+  "aliases": [],
+  "extensions": [
+    "ysh"
+  ],
+  "grammar": "github.com/grammar-grove/tree-sitter-ysh@f4a0a825254cc48aeb7db443ffe3491b0fa15541",
+  "grammars": [
+    "github.com/grammar-grove/tree-sitter-ysh@f4a0a825254cc48aeb7db443ffe3491b0fa15541"
+  ],
+  "queries_hash": "blake3:2261b6928644d6e6fa405eaf58d2768d3271028b55475b9851114644720d213e",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the pack has not written a tags query yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

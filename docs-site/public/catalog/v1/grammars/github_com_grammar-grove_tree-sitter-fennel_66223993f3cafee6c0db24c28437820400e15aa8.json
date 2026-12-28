@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-fennel",
+  "rev": "66223993f3cafee6c0db24c28437820400e15aa8",
+  "source_hash": "blake3:2c4026e2b5ebc5fe1c29841c58e8ba210e526fb40bb4feec72b18fe6c7faf698",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "fennel"
+  ],
+  "status": "maintained"
+}

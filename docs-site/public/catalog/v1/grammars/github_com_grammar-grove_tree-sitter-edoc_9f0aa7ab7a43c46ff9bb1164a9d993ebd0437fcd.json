@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-edoc",
+  "rev": "9f0aa7ab7a43c46ff9bb1164a9d993ebd0437fcd",
+  "source_hash": "blake3:e9ef6f9412d4e5f3b79879503a36f458fb6410cfa507f1d92832514aa570f930",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "edoc"
+  ],
+  "status": "maintained"
+}

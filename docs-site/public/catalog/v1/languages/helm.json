@@ -4,16 +4,18 @@
   "extensions": [
     "helm"
   ],
-  "grammar": "github.com/ngalaiko/tree-sitter-go-template/dialects/helm@06b2fd2ac32a7be71cdcf925eeeb868a68e2acde",
+  "grammar": "github.com/grammar-grove/tree-sitter-gotmpl/helm@4cc1a731cedf445d33247ea351e3a1e10d9e9a43",
   "grammars": [
-    "github.com/ngalaiko/tree-sitter-go-template/dialects/helm@06b2fd2ac32a7be71cdcf925eeeb868a68e2acde"
+    "github.com/grammar-grove/tree-sitter-gotmpl/helm@4cc1a731cedf445d33247ea351e3a1e10d9e9a43"
   ],
-  "queries_hash": "blake3:e047c9a4e9f9308e75130a8e165ddc2632c6dda28648b83429fc63834fa3572c",
+  "queries_hash": "blake3:e70d10cba83a76df0843ee1dfee18eb1864a4eeb93f12b3653eb401434da75d4",
   "query_kinds": [
-    "highlights.scm"
+    "highlights.scm",
+    "tags.scm"
   ],
-  "tags_status": "grammar-blocked",
-  "tags_reason": "the upstream helm dialect hides the text of define, block and template names in an anonymous token, so a tag name would carry its quotes",
-  "tags_kinds": [],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "function"
+  ],
   "status": "maintained"
 }

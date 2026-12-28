@@ -1,0 +1,27 @@
+{
+  "name": "metal",
+  "aliases": [
+    "msl"
+  ],
+  "extensions": [
+    "metal"
+  ],
+  "grammar": "github.com/Jack-Adam-Mwanzo/tree-sitter-metal@53f57c1dce930e14d67b3dd3bea23827ea341a2e",
+  "grammars": [
+    "github.com/Jack-Adam-Mwanzo/tree-sitter-metal@53f57c1dce930e14d67b3dd3bea23827ea341a2e"
+  ],
+  "queries_hash": "blake3:a264a1062cb9bb18789a1c7b87795962af680816fdc4d912d631783bf998025e",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "function",
+    "method",
+    "type"
+  ],
+  "status": "maintained"
+}

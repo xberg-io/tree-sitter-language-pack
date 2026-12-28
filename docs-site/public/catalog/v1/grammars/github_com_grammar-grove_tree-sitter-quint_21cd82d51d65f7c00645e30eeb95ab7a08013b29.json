@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-quint",
+  "rev": "21cd82d51d65f7c00645e30eeb95ab7a08013b29",
+  "source_hash": "blake3:95f0ccb5e23307e30b9e8829873057570448ee907db155925521ec4147b4eefb",
+  "license": "Apache-2.0 AND MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "quint"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-regex",
+  "rev": "7ed72bd0aeeb0a5624b515af8864fa4bc2b351b7",
+  "source_hash": "blake3:2571db3957bc38f2d8e3da93309908ec03cc0288e8eb55d0ef1a73c77e886cc0",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "regex"
+  ],
+  "status": "maintained"
+}

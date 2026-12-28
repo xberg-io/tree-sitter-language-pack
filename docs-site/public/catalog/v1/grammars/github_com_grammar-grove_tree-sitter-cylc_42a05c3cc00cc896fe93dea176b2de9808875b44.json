@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-cylc",
+  "rev": "42a05c3cc00cc896fe93dea176b2de9808875b44",
+  "source_hash": "blake3:f1431a63e5498834204ec848dc48fdec8f9701dc1840b6c00993cab5ac39b093",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "cylc"
+  ],
+  "status": "maintained"
+}

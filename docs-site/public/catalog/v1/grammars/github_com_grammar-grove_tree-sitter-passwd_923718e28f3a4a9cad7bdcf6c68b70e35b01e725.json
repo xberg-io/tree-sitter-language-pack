@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-passwd",
+  "rev": "923718e28f3a4a9cad7bdcf6c68b70e35b01e725",
+  "source_hash": "blake3:ca3ea4cccd845276d518fdf43fbe3f0c6eb3c982d188d1ee470d1974bef3431d",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "passwd"
+  ],
+  "status": "maintained"
+}

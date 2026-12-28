@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-gherkin",
+  "rev": "268c315a1fdf8258b05b5b669343ab100a309a34",
+  "source_hash": "blake3:0c95d883057e458a681a4edd3d4a6da7e651dacb2ae8f4ca1b8a4ba71b58b7bb",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "gherkin"
+  ],
+  "status": "maintained"
+}

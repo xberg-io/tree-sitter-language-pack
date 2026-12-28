@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-vcard",
+  "rev": "d4c993607be43b12a79d1151c0122d6d884c051c",
+  "source_hash": "blake3:9ccc20f4e9ed0c3639e3ef4e9d467fe89a7971690ce2180538e0496c617904f4",
+  "license": "Apache-2.0 AND MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "vcard"
+  ],
+  "status": "maintained"
+}

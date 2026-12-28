@@ -4,9 +4,9 @@
   "extensions": [
     "m"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-objc@c89a953fe5652cce4a78e8a742ce3d5112708478",
+  "grammar": "github.com/grammar-grove/tree-sitter-objc@8029801ffabe1f5152b8cf11a6e97c0fe4e54c5d",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-objc@c89a953fe5652cce4a78e8a742ce3d5112708478"
+    "github.com/grammar-grove/tree-sitter-objc@8029801ffabe1f5152b8cf11a6e97c0fe4e54c5d"
   ],
   "queries_hash": "blake3:f101278b7c3a702a5d6a0cade317c803a2363425f60779c24bc9a3238368dd41",
   "query_kinds": [

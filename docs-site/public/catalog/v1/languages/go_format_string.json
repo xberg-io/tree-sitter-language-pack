@@ -2,12 +2,14 @@
   "name": "go_format_string",
   "aliases": [],
   "extensions": [],
-  "grammar": "codeberg.org/kpbaks/tree-sitter-go-format-string@06587ea641155db638f46a32c959d68796cd36bb",
+  "grammar": "github.com/grammar-grove/tree-sitter-go-format-string@df22ce172c4896b1e84e7a8d90771e4d16d8058d",
   "grammars": [
-    "codeberg.org/kpbaks/tree-sitter-go-format-string@06587ea641155db638f46a32c959d68796cd36bb"
+    "github.com/grammar-grove/tree-sitter-go-format-string@df22ce172c4896b1e84e7a8d90771e4d16d8058d"
   ],
-  "queries_hash": "blake3:af1349b9f5f9a1a6a0404dea36dcc9499bcb25c9adc112b7cc9a93cae41f3262",
-  "query_kinds": [],
+  "queries_hash": "blake3:a8c06681c5073cdf2b302ad6b15cc1d9e61e8716809b8356abfc03ad5be299d0",
+  "query_kinds": [
+    "highlights.scm"
+  ],
   "tags_status": "not-applicable",
   "tags_reason": "Go fmt/log format-string syntax injected inside a string literal; it declares nothing",
   "tags_kinds": [],

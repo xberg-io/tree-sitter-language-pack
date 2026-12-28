@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-wast",
+  "rev": "19305caa9870692a202afe9cfc3f87c383071ca1",
+  "source_hash": "blake3:2f72e79cfd6f1729a6e1f8743eb9962be3681d2a22466813622fa163e85f6c8e",
+  "license": "Apache-2.0 WITH LLVM-exception AND MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "wast"
+  ],
+  "status": "maintained"
+}

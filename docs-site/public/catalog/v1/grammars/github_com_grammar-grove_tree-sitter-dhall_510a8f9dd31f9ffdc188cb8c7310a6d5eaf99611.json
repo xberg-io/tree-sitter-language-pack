@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-dhall",
+  "rev": "510a8f9dd31f9ffdc188cb8c7310a6d5eaf99611",
+  "source_hash": "blake3:c53212b73b77aa1c21f8f661dc84a1578da265e67c59b4253f716a3339a1bbbe",
+  "license": "BSD-3-Clause AND MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "dhall"
+  ],
+  "status": "maintained"
+}

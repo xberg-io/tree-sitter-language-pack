@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-ballerina",
+  "rev": "4f1ddfa2e52bfabbb70deee40410d7c833d69c47",
+  "source_hash": "blake3:900f89571d65e52113a12eeaa7b0a2d95c247c00b713f2c60c3a20f3e066eecf",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "ballerina"
+  ],
+  "status": "maintained"
+}

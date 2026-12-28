@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-udev",
+  "rev": "fd07ea16f9a337c99ba27485c36bb46f202d0b10",
+  "source_hash": "blake3:e5452b2e8fb6dfe72cd7ced1e785682315dfe9e7f5ac91719855406b0dca13b3",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "udev"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-quarto",
+  "rev": "924960f474a3c68a169db65033388bb87db171f6",
+  "source_hash": "blake3:33b239e846a5d1d602ddd37bdb9a90c5e8bbf438a770ed597e15bff024b1ef14",
+  "license": "Apache-2.0 AND MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "quarto"
+  ],
+  "status": "maintained"
+}

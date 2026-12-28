@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-promql",
+  "rev": "f40f4105dcf5524f9ec957ab6c5f7de8dddc239a",
+  "source_hash": "blake3:cedb9fb707d83c0bfc66cfd998aab2623cda2d7edb872527fc1ed5fa6ab8447d",
+  "license": "Apache-2.0 AND MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "promql"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-promela",
+  "rev": "abba6ef7004a09a328c3cbf203a686ed0fd1e3ac",
+  "source_hash": "blake3:400156d60a19ec0607988a8cda0f8dd60703bc72b8b247b8c13b3d8be802a6ab",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "promela"
+  ],
+  "status": "maintained"
+}

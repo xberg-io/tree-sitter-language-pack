@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-lalrpop",
+  "rev": "75197df96448d7fcc0e469bc66c0d12fcc1a0106",
+  "source_hash": "blake3:b7b67ddc415f2ae84b544bb5be162cbb29c98597b5d72f06d014b29f716e8118",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "lalrpop"
+  ],
+  "status": "maintained"
+}

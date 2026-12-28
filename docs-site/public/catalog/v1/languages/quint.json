@@ -4,11 +4,11 @@
   "extensions": [
     "qnt"
   ],
-  "grammar": "github.com/gruhn/tree-sitter-quint@228f411597d2001c8f1fefb25f692007e4b5ea77",
+  "grammar": "github.com/grammar-grove/tree-sitter-quint@21cd82d51d65f7c00645e30eeb95ab7a08013b29",
   "grammars": [
-    "github.com/gruhn/tree-sitter-quint@228f411597d2001c8f1fefb25f692007e4b5ea77"
+    "github.com/grammar-grove/tree-sitter-quint@21cd82d51d65f7c00645e30eeb95ab7a08013b29"
   ],
-  "queries_hash": "blake3:27d057d165ca188ebdbdc0a7eb6843104f53d73bb5bb7046a573d51423bcc765",
+  "queries_hash": "blake3:49ec1fe487c03c9f3a6aa014f0d59c9c25870d0c3e63f561be5933d1fbc6e9da",
   "query_kinds": [
     "highlights.scm",
     "tags.scm"

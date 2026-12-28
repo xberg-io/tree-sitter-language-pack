@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-werk",
+  "rev": "2b2ed2f46e1eea4235395e28df029ec7fd01944f",
+  "source_hash": "blake3:2e13a5a67713197d29a8c9233591384cde6cf308c453efb373b7f7e52984b23c",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "werk"
+  ],
+  "status": "maintained"
+}

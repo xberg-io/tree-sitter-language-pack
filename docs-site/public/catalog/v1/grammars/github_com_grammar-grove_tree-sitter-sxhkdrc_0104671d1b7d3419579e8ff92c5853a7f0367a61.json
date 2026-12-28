@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-sxhkdrc",
+  "rev": "0104671d1b7d3419579e8ff92c5853a7f0367a61",
+  "source_hash": "blake3:7a0239e0f2f3a18e65f749c7879fcac992ad13011f13afb4301d6f5789c226f5",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "sxhkdrc"
+  ],
+  "status": "maintained"
+}

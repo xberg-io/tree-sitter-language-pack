@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-jasmin",
+  "rev": "68741d627d4254a5ac02773b951942f40a7ff879",
+  "source_hash": "blake3:6632d12c4f18cd706b5eecfc11d7640f43ea02e70939b739702a5f66dc4d8d95",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "jasmin"
+  ],
+  "status": "maintained"
+}

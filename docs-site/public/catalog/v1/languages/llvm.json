@@ -4,9 +4,9 @@
   "extensions": [
     "ll"
   ],
-  "grammar": "github.com/benwilliamgraham/tree-sitter-llvm@2914786ae6774d4c4e25a230f4afe16aa68fe1c1",
+  "grammar": "github.com/grammar-grove/tree-sitter-llvm@2667106f19d23f4eb00c342ce7949bfcd9002007",
   "grammars": [
-    "github.com/benwilliamgraham/tree-sitter-llvm@2914786ae6774d4c4e25a230f4afe16aa68fe1c1"
+    "github.com/grammar-grove/tree-sitter-llvm@2667106f19d23f4eb00c342ce7949bfcd9002007"
   ],
   "queries_hash": "blake3:cb9e9ecfe2d3a08b2a52837db3f934c39e6c16be4905914d176d5cf0933b7cd3",
   "query_kinds": [

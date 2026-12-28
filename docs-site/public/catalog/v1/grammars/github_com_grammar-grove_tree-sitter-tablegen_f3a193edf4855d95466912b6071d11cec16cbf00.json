@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-tablegen",
+  "rev": "f3a193edf4855d95466912b6071d11cec16cbf00",
+  "source_hash": "blake3:3e71d9600c8b13773ae393d3b06b776d0041d067a501ee3a37a80e624d2c24a2",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "tablegen"
+  ],
+  "status": "maintained"
+}

@@ -4,9 +4,9 @@
   "extensions": [
     "vto"
   ],
-  "grammar": "github.com/ventojs/tree-sitter-vento@4569bc1fb81f050ca4ef3ceefdd31cfeb35c4f0a",
+  "grammar": "github.com/grammar-grove/tree-sitter-vento@4b08e28258c26553902bbe086130c11e3089d9ae",
   "grammars": [
-    "github.com/ventojs/tree-sitter-vento@4569bc1fb81f050ca4ef3ceefdd31cfeb35c4f0a"
+    "github.com/grammar-grove/tree-sitter-vento@4b08e28258c26553902bbe086130c11e3089d9ae"
   ],
   "queries_hash": "blake3:4d7a384a302b14dad1f0658d1af9f2ecba28cc17bbebb456484a0dd5f2fcbe1d",
   "query_kinds": [

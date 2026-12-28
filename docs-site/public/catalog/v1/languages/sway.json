@@ -4,11 +4,11 @@
   "extensions": [
     "sw"
   ],
-  "grammar": "github.com/FuelLabs/tree-sitter-sway@9b7845ce06ecb38b040c3940970b4fd0adc331d1",
+  "grammar": "github.com/grammar-grove/tree-sitter-sway@a2e32501e8429a740cf5704940c730370f32e706",
   "grammars": [
-    "github.com/FuelLabs/tree-sitter-sway@9b7845ce06ecb38b040c3940970b4fd0adc331d1"
+    "github.com/grammar-grove/tree-sitter-sway@a2e32501e8429a740cf5704940c730370f32e706"
   ],
-  "queries_hash": "blake3:e757f196e9692359983e0a676a82e94e34f58138681f02f2568c6817a80fa485",
+  "queries_hash": "blake3:622f51a8bf976bd274c8371f101cb7e52ebea28e7c92b35326348312be2010d4",
   "query_kinds": [
     "highlights.scm",
     "indents.scm",

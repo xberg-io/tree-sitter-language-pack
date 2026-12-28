@@ -4,9 +4,9 @@
   "extensions": [
     "yang"
   ],
-  "grammar": "github.com/Hubro/tree-sitter-yang@2c0e6be8dd4dcb961c345fa35c309ad4f5bd3502",
+  "grammar": "github.com/grammar-grove/tree-sitter-yang@e3c4c5a37819951d38253651947f846a5fd2c326",
   "grammars": [
-    "github.com/Hubro/tree-sitter-yang@2c0e6be8dd4dcb961c345fa35c309ad4f5bd3502"
+    "github.com/grammar-grove/tree-sitter-yang@e3c4c5a37819951d38253651947f846a5fd2c326"
   ],
   "queries_hash": "blake3:68d6092066ed5dd7793e67b5380282ab6e4e83cd426d310947bad8bb9cf8ba5d",
   "query_kinds": [

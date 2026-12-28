@@ -2,9 +2,9 @@
   "name": "fluentbit",
   "aliases": [],
   "extensions": [],
-  "grammar": "github.com/sh-cho/tree-sitter-fluentbit@b81574f8d61c34a69d4d4a894e1f70314f381876",
+  "grammar": "github.com/grammar-grove/tree-sitter-fluentbit@6094255613410d2cb883a8c016438fef83d10032",
   "grammars": [
-    "github.com/sh-cho/tree-sitter-fluentbit@b81574f8d61c34a69d4d4a894e1f70314f381876"
+    "github.com/grammar-grove/tree-sitter-fluentbit@6094255613410d2cb883a8c016438fef83d10032"
   ],
   "queries_hash": "blake3:b449c0b77587ff76b8f0d97f1df4b4af24aba746472e65312ef2c4d8949f059a",
   "query_kinds": [

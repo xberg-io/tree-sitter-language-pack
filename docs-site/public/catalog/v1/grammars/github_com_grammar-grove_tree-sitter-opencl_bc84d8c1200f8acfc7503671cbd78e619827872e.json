@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-opencl",
+  "rev": "bc84d8c1200f8acfc7503671cbd78e619827872e",
+  "source_hash": "blake3:9eec7a4e521f88d339a71e943c4e4492081bb907477efe7b7b8bc19ee1286a68",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "opencl"
+  ],
+  "status": "maintained"
+}

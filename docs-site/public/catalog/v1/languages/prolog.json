@@ -4,9 +4,9 @@
   "extensions": [
     "pro"
   ],
-  "grammar": "github.com/Rukiza/tree-sitter-prolog@c246cf2bf36590a3cb4de380205376d3c46208e8",
+  "grammar": "github.com/grammar-grove/tree-sitter-prolog@caf30a1d422dc32a298a137242769252517e7d7a",
   "grammars": [
-    "github.com/Rukiza/tree-sitter-prolog@c246cf2bf36590a3cb4de380205376d3c46208e8"
+    "github.com/grammar-grove/tree-sitter-prolog@caf30a1d422dc32a298a137242769252517e7d7a"
   ],
   "queries_hash": "blake3:fdf8b2b458fff54cec1fed02e55fe0ce050524ce81cfa365a8b2579858d39f21",
   "query_kinds": [

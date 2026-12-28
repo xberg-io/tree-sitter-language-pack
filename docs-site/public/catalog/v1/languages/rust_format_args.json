@@ -2,9 +2,9 @@
   "name": "rust_format_args",
   "aliases": [],
   "extensions": [],
-  "grammar": "github.com/grammar-grove/tree-sitter-rust-format-args@19c2dc7ca849b1782047ef1665733cbc6124ae1c",
+  "grammar": "github.com/grammar-grove/tree-sitter-rust-format-args@8838959d8d1d6f5d35735b531056850d79e4d731",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-rust-format-args@19c2dc7ca849b1782047ef1665733cbc6124ae1c"
+    "github.com/grammar-grove/tree-sitter-rust-format-args@8838959d8d1d6f5d35735b531056850d79e4d731"
   ],
   "queries_hash": "blake3:af1349b9f5f9a1a6a0404dea36dcc9499bcb25c9adc112b7cc9a93cae41f3262",
   "query_kinds": [],

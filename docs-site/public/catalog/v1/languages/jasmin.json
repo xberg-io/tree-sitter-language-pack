@@ -6,11 +6,11 @@
     "japp",
     "jinc"
   ],
-  "grammar": "github.com/jasmin-lang/tree-sitter-jasmin@4e678d93d80f4e698a540981008bb44c105ffeff",
+  "grammar": "github.com/grammar-grove/tree-sitter-jasmin@68741d627d4254a5ac02773b951942f40a7ff879",
   "grammars": [
-    "github.com/jasmin-lang/tree-sitter-jasmin@4e678d93d80f4e698a540981008bb44c105ffeff"
+    "github.com/grammar-grove/tree-sitter-jasmin@68741d627d4254a5ac02773b951942f40a7ff879"
   ],
-  "queries_hash": "blake3:bbe003d597a3cd4f0ccacd3789836f69dfcc8489ec55207b5c282626b382b587",
+  "queries_hash": "blake3:ed754e135187a1cd332fdadff25b9791250172bf25d1ebe90bfdc73d6572a78f",
   "query_kinds": [
     "folds.scm",
     "highlights.scm",

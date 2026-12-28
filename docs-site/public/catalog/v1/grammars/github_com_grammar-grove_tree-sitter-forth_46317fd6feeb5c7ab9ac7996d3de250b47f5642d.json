@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-forth",
+  "rev": "46317fd6feeb5c7ab9ac7996d3de250b47f5642d",
+  "source_hash": "blake3:1916612128012ee4fca1d0032b69375ec68557aa4d4e4d7751d1b1d1c4aa8f36",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "forth"
+  ],
+  "status": "maintained"
+}

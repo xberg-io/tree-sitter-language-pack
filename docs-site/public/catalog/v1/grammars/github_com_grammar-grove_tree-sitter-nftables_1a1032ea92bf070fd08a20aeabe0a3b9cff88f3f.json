@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-nftables",
+  "rev": "1a1032ea92bf070fd08a20aeabe0a3b9cff88f3f",
+  "source_hash": "blake3:a907a075bff7a4d98b8a4453ff6e9babadcf6d72d8beea5f0dde118cc98c7709",
+  "license": "BSD-2-Clause AND MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "nftables"
+  ],
+  "status": "maintained"
+}

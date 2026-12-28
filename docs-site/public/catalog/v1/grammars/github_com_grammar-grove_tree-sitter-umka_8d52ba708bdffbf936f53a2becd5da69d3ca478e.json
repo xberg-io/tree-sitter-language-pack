@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-umka",
+  "rev": "8d52ba708bdffbf936f53a2becd5da69d3ca478e",
+  "source_hash": "blake3:32c35350983a8ad9ecc4072aca17dc71d2734f8697688c84030ff76a5e60c521",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "umka"
+  ],
+  "status": "maintained"
+}

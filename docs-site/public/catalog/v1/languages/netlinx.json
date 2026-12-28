@@ -5,11 +5,11 @@
     "axs",
     "axi"
   ],
-  "grammar": "github.com/Norgate-AV/tree-sitter-netlinx@1c166a97a3481f385136394b950d9556d28af7b8",
+  "grammar": "github.com/grammar-grove/tree-sitter-netlinx@f0a7d3d7810f00882e4e54b057d40cce3c0c940d",
   "grammars": [
-    "github.com/Norgate-AV/tree-sitter-netlinx@1c166a97a3481f385136394b950d9556d28af7b8"
+    "github.com/grammar-grove/tree-sitter-netlinx@f0a7d3d7810f00882e4e54b057d40cce3c0c940d"
   ],
-  "queries_hash": "blake3:b9c512aa69423e821200a6f184fcd1d90233fa6e67cb362d19a481375fd3ef4d",
+  "queries_hash": "blake3:85fbccf63230d678729fa5a241910b67b479d0546b5f764708ae90bd1150d97d",
   "query_kinds": [
     "folds.scm",
     "highlights.scm",

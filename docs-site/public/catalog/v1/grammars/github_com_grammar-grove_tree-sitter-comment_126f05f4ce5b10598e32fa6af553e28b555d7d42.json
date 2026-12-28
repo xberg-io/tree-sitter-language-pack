@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-comment",
+  "rev": "126f05f4ce5b10598e32fa6af553e28b555d7d42",
+  "source_hash": "blake3:a0783d89198a8aab8a3c5b7062c4c00249882158229b94e4c191fa70be851c8d",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "comment"
+  ],
+  "status": "maintained"
+}

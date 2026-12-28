@@ -5,11 +5,11 @@
     "textproto",
     "pbtxt"
   ],
-  "grammar": "github.com/PorterAtGoogle/tree-sitter-textproto@568471b80fd8793d37ed01865d8c2208a9fefd1b",
+  "grammar": "github.com/grammar-grove/tree-sitter-textproto@ce45cf5ce8ccd77c514f01c962e23719b06b2929",
   "grammars": [
-    "github.com/PorterAtGoogle/tree-sitter-textproto@568471b80fd8793d37ed01865d8c2208a9fefd1b"
+    "github.com/grammar-grove/tree-sitter-textproto@ce45cf5ce8ccd77c514f01c962e23719b06b2929"
   ],
-  "queries_hash": "blake3:f4c6891cf00b34a6e770ce205fd04af15137fd8d79b9459e1fdb86957a839691",
+  "queries_hash": "blake3:a576481f89163824d38c6dc71c3d13ebf5929936a81a04a237b09ea51af03988",
   "query_kinds": [
     "folds.scm",
     "highlights.scm",

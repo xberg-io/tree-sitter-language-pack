@@ -4,9 +4,9 @@
   "extensions": [
     "stencil"
   ],
-  "grammar": "github.com/ivantokar/tree-sitter-stencil@38cc8ef28824f3368680836edabafb997aef60c1",
+  "grammar": "github.com/grammar-grove/tree-sitter-stencil@3678bcd0cbb31ac7f8a54a9f86ad24b283edc08b",
   "grammars": [
-    "github.com/ivantokar/tree-sitter-stencil@38cc8ef28824f3368680836edabafb997aef60c1"
+    "github.com/grammar-grove/tree-sitter-stencil@3678bcd0cbb31ac7f8a54a9f86ad24b283edc08b"
   ],
   "queries_hash": "blake3:fd111f807d79ac4d60cbf821697e2763952d784055d40475a46a780c532f9658",
   "query_kinds": [

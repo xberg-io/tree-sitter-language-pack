@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-kusto",
+  "rev": "30ade5378fe1d0722849bb287d7d9b510a8951a8",
+  "source_hash": "blake3:91d137672acc38b88aaa0748607dc85819fc07c302d8bc33512898898d4494d9",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "kusto"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-todotxt",
+  "rev": "b09c411d9d176b91242ac782bd4cbf0a0f6a0a1c",
+  "source_hash": "blake3:bab7dd561f08cbf9b797a432a31f7727017da485c3a7f09d6c01a5728d56752c",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "todotxt"
+  ],
+  "status": "maintained"
+}

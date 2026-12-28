@@ -4,11 +4,11 @@
   "extensions": [
     "um"
   ],
-  "grammar": "github.com/thacuber2a03/tree-sitter-umka@78a4c27f63cadb2ec5adfb67f082a9f7f16660d1",
+  "grammar": "github.com/grammar-grove/tree-sitter-umka@8d52ba708bdffbf936f53a2becd5da69d3ca478e",
   "grammars": [
-    "github.com/thacuber2a03/tree-sitter-umka@78a4c27f63cadb2ec5adfb67f082a9f7f16660d1"
+    "github.com/grammar-grove/tree-sitter-umka@8d52ba708bdffbf936f53a2becd5da69d3ca478e"
   ],
-  "queries_hash": "blake3:76372d7b7f2a2f8e409060960f88882016a9e9a4a07e4a51df4c63b8db425ba9",
+  "queries_hash": "blake3:fc20c2f06a648a6deb40c419ea35c7e70f36618c610c6c9a2a2d26f64c957060",
   "query_kinds": [
     "highlights.scm",
     "locals.scm"

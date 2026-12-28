@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-gap",
+  "rev": "5ac579bd33645accf6ad42af18a18399332589f6",
+  "source_hash": "blake3:85d50b4d72a19f97163f2bf231f26b83f65b06616bfd0b1f30af36d6dcaa4ff4",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "gap"
+  ],
+  "status": "maintained"
+}

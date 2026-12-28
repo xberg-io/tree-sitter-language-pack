@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-wren",
+  "rev": "ccc2f3997254657c8fdf14bd7ff47aa4cbf6a00f",
+  "source_hash": "blake3:ff1bab31553ecf43f6d439ef5485285402c3e0deb3a466c406ac562395cd7425",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "wren"
+  ],
+  "status": "maintained"
+}

@@ -2,9 +2,9 @@
   "name": "move_aptos",
   "aliases": [],
   "extensions": [],
-  "grammar": "github.com/grammar-grove/tree-sitter-move-aptos@841441a9f6144fa8ff71d9269e88c49972e820a2",
+  "grammar": "github.com/grammar-grove/tree-sitter-move-aptos@ebe171c42e93ab615d6fa3404b0cb495a9fef6eb",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-move-aptos@841441a9f6144fa8ff71d9269e88c49972e820a2"
+    "github.com/grammar-grove/tree-sitter-move-aptos@ebe171c42e93ab615d6fa3404b0cb495a9fef6eb"
   ],
   "queries_hash": "blake3:f8ac836b856fe0f2d64552840a76232769fd9d83234d901b7c25ef89d04389ca",
   "query_kinds": [

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-turtle",
+  "rev": "3232b4b0caf80bbdc25dbed4cbb06077e832ad2a",
+  "source_hash": "blake3:e3967af85686d07e7f6146ed843355eb61c3e2cf0d64069d66d603f8f84ee8c7",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "turtle"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-ysh",
+  "rev": "f4a0a825254cc48aeb7db443ffe3491b0fa15541",
+  "source_hash": "blake3:b1538385fac0f5986a6f457589aaf73ee9d888277c30b7ebe99490a2f8742db9",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "ysh"
+  ],
+  "status": "maintained"
+}

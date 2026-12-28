@@ -1,0 +1,22 @@
+{
+  "name": "epics_msi_substitution",
+  "aliases": [],
+  "extensions": [
+    "sub",
+    "subs",
+    "substitutions"
+  ],
+  "grammar": "github.com/grammar-grove/tree-sitter-epics-msi-substitution@56426a4866eb42967d37d51ac302ed1a8a1c8ca8",
+  "grammars": [
+    "github.com/grammar-grove/tree-sitter-epics-msi-substitution@56426a4866eb42967d37d51ac302ed1a8a1c8ca8"
+  ],
+  "queries_hash": "blake3:87bdb98f172a0ef5acc88ce42d64d1c48c132bb23eb53796635bbe60ba175e07",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the pack has not written a tags query yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

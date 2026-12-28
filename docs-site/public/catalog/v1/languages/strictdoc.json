@@ -4,9 +4,9 @@
   "extensions": [
     "sdoc"
   ],
-  "grammar": "github.com/manueldiagostino/tree-sitter-strictdoc@bba07bd4d41835e3e5f456a9603ce601b1be1937",
+  "grammar": "github.com/grammar-grove/tree-sitter-strictdoc@755f865616134ebbcff7cc64b30828374de74b2d",
   "grammars": [
-    "github.com/manueldiagostino/tree-sitter-strictdoc@bba07bd4d41835e3e5f456a9603ce601b1be1937"
+    "github.com/grammar-grove/tree-sitter-strictdoc@755f865616134ebbcff7cc64b30828374de74b2d"
   ],
   "queries_hash": "blake3:a37951c12408dbbbd76482a5726a475fa69b8581fe0d88e321dd827a5b0ae4b0",
   "query_kinds": [

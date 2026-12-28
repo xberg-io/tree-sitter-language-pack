@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-ninja",
+  "rev": "817cd4af2cf47d8260c9050467d115be5324586d",
+  "source_hash": "blake3:790033a8864285bf0ce761cc40c68ac1f04f8e9de55e1bac2a9cc4f17f43bbe3",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "ninja"
+  ],
+  "status": "maintained"
+}

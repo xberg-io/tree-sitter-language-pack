@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-epics-cmd",
+  "rev": "605da46ff8280f3382105c5389bf480bd787c873",
+  "source_hash": "blake3:026b308c32a4db97e617c5c82eb8fd1dce78b45df8f50a6ee9ea06878193aeaa",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "epics_cmd"
+  ],
+  "status": "maintained"
+}

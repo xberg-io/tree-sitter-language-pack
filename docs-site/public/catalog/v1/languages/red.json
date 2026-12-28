@@ -4,9 +4,9 @@
   "extensions": [
     "red"
   ],
-  "grammar": "github.com/red/tree-sitter-red@0625c39db2780453856fc513b1ef0c6009fd6f6c",
+  "grammar": "github.com/grammar-grove/tree-sitter-red@27420af1dce8d47daa427507d3f6ae7e7bcc6816",
   "grammars": [
-    "github.com/red/tree-sitter-red@0625c39db2780453856fc513b1ef0c6009fd6f6c"
+    "github.com/grammar-grove/tree-sitter-red@27420af1dce8d47daa427507d3f6ae7e7bcc6816"
   ],
   "queries_hash": "blake3:dc5ce4c4c31751d502fa03fde79629f7aff62fbf24aef4947e91c7b6881840f2",
   "query_kinds": [

@@ -2,9 +2,9 @@
   "name": "opencl",
   "aliases": [],
   "extensions": [],
-  "grammar": "github.com/lefp/tree-sitter-opencl@8e1d24a57066b3cd1bb9685bbc1ca9de5c1b78fb",
+  "grammar": "github.com/grammar-grove/tree-sitter-opencl@bc84d8c1200f8acfc7503671cbd78e619827872e",
   "grammars": [
-    "github.com/lefp/tree-sitter-opencl@8e1d24a57066b3cd1bb9685bbc1ca9de5c1b78fb"
+    "github.com/grammar-grove/tree-sitter-opencl@bc84d8c1200f8acfc7503671cbd78e619827872e"
   ],
   "queries_hash": "blake3:7e778c633842c9123226b24827c03391718c0b605bef51d97a0380fe11c10464",
   "query_kinds": [

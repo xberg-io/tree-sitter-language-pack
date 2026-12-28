@@ -5,9 +5,9 @@
     "yaml",
     "yml"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-yaml@ae0c226c150f68d7c12e7e02cbbe9b5ebaf3a5a7",
+  "grammar": "github.com/grammar-grove/tree-sitter-yaml@d9f2b68309fd18e104fb4f4c67c100203b38e2fc",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-yaml@ae0c226c150f68d7c12e7e02cbbe9b5ebaf3a5a7"
+    "github.com/grammar-grove/tree-sitter-yaml@d9f2b68309fd18e104fb4f4c67c100203b38e2fc"
   ],
   "queries_hash": "blake3:8b816b435e3133d6340c70390362c3f714945b2ad2fd062ad16b7bd1d001d279",
   "query_kinds": [

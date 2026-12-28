@@ -1,0 +1,17 @@
+{
+  "name": "sqlite",
+  "aliases": [],
+  "extensions": [],
+  "grammar": "github.com/grammar-grove/tree-sitter-sqlite@92456a2afffc720d718ca7852544266792217d4b",
+  "grammars": [
+    "github.com/grammar-grove/tree-sitter-sqlite@92456a2afffc720d718ca7852544266792217d4b"
+  ],
+  "queries_hash": "blake3:20355013cd23360b39f30b8de75b4276bfba2e0e7d015fd421765fb535d8907a",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the pack has not written a tags query yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

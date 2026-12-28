@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-phpdoc",
+  "rev": "c451c86148018d27e9c3065acd34681a05c73a78",
+  "source_hash": "blake3:65263aaaf57ccd0989ccbe95c1474c8e2d5a950d5eacbc359d28330dc76715a9",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "phpdoc"
+  ],
+  "status": "maintained"
+}

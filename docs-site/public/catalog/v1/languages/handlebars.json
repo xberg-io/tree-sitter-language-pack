@@ -4,9 +4,9 @@
   "extensions": [
     "handlebars"
   ],
-  "grammar": "github.com/bennypowers/tree-sitter-handlebars@6cf6821144efca0ba9327497f0523f5ebc04abef",
+  "grammar": "github.com/grammar-grove/tree-sitter-handlebars@649e416a27ea4f3017569bd292c216d9126c9107",
   "grammars": [
-    "github.com/bennypowers/tree-sitter-handlebars@6cf6821144efca0ba9327497f0523f5ebc04abef"
+    "github.com/grammar-grove/tree-sitter-handlebars@649e416a27ea4f3017569bd292c216d9126c9107"
   ],
   "queries_hash": "blake3:18bec767ad7b80730d5d4f7acbeffbd5bc3c120329e5a6fcf7241489d5c42bb3",
   "query_kinds": [

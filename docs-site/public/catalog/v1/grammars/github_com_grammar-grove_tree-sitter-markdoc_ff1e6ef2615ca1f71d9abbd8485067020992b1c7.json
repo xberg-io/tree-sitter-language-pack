@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-markdoc",
+  "rev": "ff1e6ef2615ca1f71d9abbd8485067020992b1c7",
+  "source_hash": "blake3:012b89c2e902fe1f1f2e822d10903e0b158ff6c09ef276c3a676100d90cc8b42",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "markdoc"
+  ],
+  "status": "maintained"
+}

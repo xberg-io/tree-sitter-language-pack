@@ -4,9 +4,9 @@
   "extensions": [
     "thy"
   ],
-  "grammar": "github.com/kong-LrYz/tree-sitter-isabelle@569a2b2923d6106c9848035be61a2a153920ef79",
+  "grammar": "github.com/grammar-grove/tree-sitter-isabelle@202e4be4249ea0d8a277412e1c34696ba00e6d16",
   "grammars": [
-    "github.com/kong-LrYz/tree-sitter-isabelle@569a2b2923d6106c9848035be61a2a153920ef79"
+    "github.com/grammar-grove/tree-sitter-isabelle@202e4be4249ea0d8a277412e1c34696ba00e6d16"
   ],
   "queries_hash": "blake3:af1349b9f5f9a1a6a0404dea36dcc9499bcb25c9adc112b7cc9a93cae41f3262",
   "query_kinds": [],

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-xtc",
+  "rev": "da4a47fd9797a7a096ee04ada41542941be585f6",
+  "source_hash": "blake3:08ae9d70dda7d2f400d81172305b204bc58272dc6fee1b1d724469f9dad88845",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "xtc"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-prolog",
+  "rev": "caf30a1d422dc32a298a137242769252517e7d7a",
+  "source_hash": "blake3:258a018d7967e47d3e2f0b77271ede2937a4293285340609bf3e45aa3f63ce8a",
+  "license": "ISC AND MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "prolog"
+  ],
+  "status": "maintained"
+}

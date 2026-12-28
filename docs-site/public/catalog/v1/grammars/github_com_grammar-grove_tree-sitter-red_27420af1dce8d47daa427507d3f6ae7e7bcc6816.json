@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-red",
+  "rev": "27420af1dce8d47daa427507d3f6ae7e7bcc6816",
+  "source_hash": "blake3:efc41f19cf6e9f3c1a3225068c1ccac53906f212316236d1899396a77601a70d",
+  "license": "Apache-2.0 AND MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "red"
+  ],
+  "status": "maintained"
+}

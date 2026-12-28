@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-rifleconf",
+  "rev": "790656206e45b1cb65545a3aa4b15e6556d8f048",
+  "source_hash": "blake3:692b4e865443873468afedda85a5f8887d4346a60aa274ca3ae3222e134dbf73",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "rifleconf"
+  ],
+  "status": "maintained"
+}

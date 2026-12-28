@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-strace",
+  "rev": "c8f7aebf0fe7e72e16b03d406a902ad5023d1fd3",
+  "source_hash": "blake3:7a53b78f8c96e5af66ae58b812c6fcc8a65f2e1533aa74e0a64add336d467acb",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "strace"
+  ],
+  "status": "maintained"
+}

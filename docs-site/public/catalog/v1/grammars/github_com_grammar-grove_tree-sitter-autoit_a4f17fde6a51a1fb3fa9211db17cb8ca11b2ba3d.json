@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-autoit",
+  "rev": "a4f17fde6a51a1fb3fa9211db17cb8ca11b2ba3d",
+  "source_hash": "blake3:f654f7eb91f7ac04224ffa8a3eb6a4cb318b157a81923a972a62f9ff76d5f29a",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "autoit"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-klog",
+  "rev": "effc5624b8335792f76d7683d33726749d7a4097",
+  "source_hash": "blake3:2132bebdcbe9480adb8ecbb79db24aadce834f8daa6b6bea3655c0390cb42445",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "klog"
+  ],
+  "status": "maintained"
+}

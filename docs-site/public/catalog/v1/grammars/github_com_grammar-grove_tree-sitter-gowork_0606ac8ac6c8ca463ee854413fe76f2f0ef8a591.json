@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-gowork",
+  "rev": "0606ac8ac6c8ca463ee854413fe76f2f0ef8a591",
+  "source_hash": "blake3:f3adb4c1a001e1562a7104f47ca316c880646c4c606a29370f5847fd6cac49ef",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "gowork"
+  ],
+  "status": "maintained"
+}

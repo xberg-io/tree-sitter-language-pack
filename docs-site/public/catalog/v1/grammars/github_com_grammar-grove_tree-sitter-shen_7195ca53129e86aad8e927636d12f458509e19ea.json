@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-shen",
+  "rev": "7195ca53129e86aad8e927636d12f458509e19ea",
+  "source_hash": "blake3:832d7bcdc4d596519752e246852140efa4a86b6eb67aa0ea81432177bd749871",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "shen"
+  ],
+  "status": "maintained"
+}

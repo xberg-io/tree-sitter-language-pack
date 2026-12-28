@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-dql",
+  "rev": "0de40e5d2f6875de236acc8b240f1d2c89a0f49c",
+  "source_hash": "blake3:f7f70a068ed11aa593db044ffaaccf39c8822e8b2eb183482799f04653046eda",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "dql"
+  ],
+  "status": "maintained"
+}

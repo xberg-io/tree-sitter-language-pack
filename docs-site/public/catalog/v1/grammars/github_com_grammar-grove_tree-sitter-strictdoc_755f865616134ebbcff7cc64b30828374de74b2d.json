@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-strictdoc",
+  "rev": "755f865616134ebbcff7cc64b30828374de74b2d",
+  "source_hash": "blake3:2eddaf6f5e83c12a9471f7bd068c614b5437a8f8db59415eafa45f76ce139ea1",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "strictdoc"
+  ],
+  "status": "maintained"
+}

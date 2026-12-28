@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-prisma",
+  "rev": "8b5dff133af8988e88d9c2014451a5b201b20fa2",
+  "source_hash": "blake3:bc6051b7faa8e6036e22da9d2dfcaa89191be0f0ebc9cdb70b986a24b9cf4c9c",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "prisma"
+  ],
+  "status": "maintained"
+}

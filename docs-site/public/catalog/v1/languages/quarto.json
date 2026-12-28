@@ -1,0 +1,19 @@
+{
+  "name": "quarto",
+  "aliases": [],
+  "extensions": [
+    "qmd"
+  ],
+  "grammar": "github.com/grammar-grove/tree-sitter-quarto@924960f474a3c68a169db65033388bb87db171f6",
+  "grammars": [
+    "github.com/grammar-grove/tree-sitter-quarto@924960f474a3c68a169db65033388bb87db171f6"
+  ],
+  "queries_hash": "blake3:8db5afcf2947a647445e7a5076a89826365af0fcbf232a939e7b987e4a6034c2",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the pack has not written a tags query yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

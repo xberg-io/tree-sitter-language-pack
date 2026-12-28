@@ -5,9 +5,9 @@
     "adoc",
     "asciidoc"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-asciidoc/tree-sitter-asciidoc@8558964db4dc77047b48f8d6edf27fdec76ae040",
+  "grammar": "github.com/grammar-grove/tree-sitter-asciidoc/tree-sitter-asciidoc@a3b476f658202e0b49843e45112351362d27238a",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-asciidoc/tree-sitter-asciidoc@8558964db4dc77047b48f8d6edf27fdec76ae040"
+    "github.com/grammar-grove/tree-sitter-asciidoc/tree-sitter-asciidoc@a3b476f658202e0b49843e45112351362d27238a"
   ],
   "queries_hash": "blake3:ccfb7b86fd5fea6dde2fb70197e4be5317ee3f8a2ca5974691e7ac7957c7b1b6",
   "query_kinds": [

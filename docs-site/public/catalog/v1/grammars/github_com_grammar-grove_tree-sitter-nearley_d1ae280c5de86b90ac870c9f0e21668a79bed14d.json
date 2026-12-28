@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-nearley",
+  "rev": "d1ae280c5de86b90ac870c9f0e21668a79bed14d",
+  "source_hash": "blake3:6659f1344bc01af4047f13ecbafe47304a07bacf0cbbf2324e4c959376804417",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "nearley"
+  ],
+  "status": "maintained"
+}

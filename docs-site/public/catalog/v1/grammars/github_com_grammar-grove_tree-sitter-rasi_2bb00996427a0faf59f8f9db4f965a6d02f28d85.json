@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-rasi",
+  "rev": "2bb00996427a0faf59f8f9db4f965a6d02f28d85",
+  "source_hash": "blake3:708eaa713874a64c46f372a34403a21674687b0ef536ec22db2ecb717d557388",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "rasi"
+  ],
+  "status": "maintained"
+}

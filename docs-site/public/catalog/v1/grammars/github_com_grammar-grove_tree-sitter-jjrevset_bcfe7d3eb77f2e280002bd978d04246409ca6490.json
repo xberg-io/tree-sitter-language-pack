@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-jjrevset",
+  "rev": "bcfe7d3eb77f2e280002bd978d04246409ca6490",
+  "source_hash": "blake3:b2520b912847f8ce7866023881fa32b6946742e214d51ab7beecc6607f0398f1",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "jjrevset"
+  ],
+  "status": "maintained"
+}

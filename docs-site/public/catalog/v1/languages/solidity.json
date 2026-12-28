@@ -4,11 +4,11 @@
   "extensions": [
     "sol"
   ],
-  "grammar": "github.com/JoranHonig/tree-sitter-solidity@048fe686cb1fde267243739b8bdbec8fc3a55272",
+  "grammar": "github.com/grammar-grove/tree-sitter-solidity@4b7897fdd330aa0ed26f9fa2ee38d0eca0fd4e7d",
   "grammars": [
-    "github.com/JoranHonig/tree-sitter-solidity@048fe686cb1fde267243739b8bdbec8fc3a55272"
+    "github.com/grammar-grove/tree-sitter-solidity@4b7897fdd330aa0ed26f9fa2ee38d0eca0fd4e7d"
   ],
-  "queries_hash": "blake3:484d35956f15412a73c125fdbbd3805d3cd0fb79edb1daa4ea4f03f30f546b0f",
+  "queries_hash": "blake3:be2c3e5a8c3940122b77fea397438c7ec662e9fc7201b2f7195069dc6501da3e",
   "query_kinds": [
     "highlights.scm",
     "locals.scm",

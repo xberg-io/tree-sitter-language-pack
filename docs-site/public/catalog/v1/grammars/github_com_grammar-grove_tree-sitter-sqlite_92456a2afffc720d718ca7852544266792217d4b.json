@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-sqlite",
+  "rev": "92456a2afffc720d718ca7852544266792217d4b",
+  "source_hash": "blake3:4aa504f32e26a28ac4ddc422335470844678a0ae603dd8925e70163ec41df4c5",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "sqlite"
+  ],
+  "status": "maintained"
+}

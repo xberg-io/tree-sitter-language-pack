@@ -4,9 +4,9 @@
   "extensions": [
     "todotxt"
   ],
-  "grammar": "github.com/arnarg/tree-sitter-todotxt@3937c5cd105ec4127448651a21aef45f52d19609",
+  "grammar": "github.com/grammar-grove/tree-sitter-todotxt@b09c411d9d176b91242ac782bd4cbf0a0f6a0a1c",
   "grammars": [
-    "github.com/arnarg/tree-sitter-todotxt@3937c5cd105ec4127448651a21aef45f52d19609"
+    "github.com/grammar-grove/tree-sitter-todotxt@b09c411d9d176b91242ac782bd4cbf0a0f6a0a1c"
   ],
   "queries_hash": "blake3:103a4f22c9d815fcbaab270a8d729c74ad6df9e41eb4da8795d49f66db4e4ae6",
   "query_kinds": [

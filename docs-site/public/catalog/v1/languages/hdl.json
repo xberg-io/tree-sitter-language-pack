@@ -4,9 +4,9 @@
   "extensions": [
     "hdl"
   ],
-  "grammar": "github.com/quantonganh/tree-sitter-hdl@2199fdf1d302100a53002ea2cf540999119836a0",
+  "grammar": "github.com/grammar-grove/tree-sitter-hdl@0903e2d93b39b70f43a497229034d253ba5d9402",
   "grammars": [
-    "github.com/quantonganh/tree-sitter-hdl@2199fdf1d302100a53002ea2cf540999119836a0"
+    "github.com/grammar-grove/tree-sitter-hdl@0903e2d93b39b70f43a497229034d253ba5d9402"
   ],
   "queries_hash": "blake3:976f4d6b0d345e348b5096c0423fc8bec38ca3319db96f722a5750577db041d3",
   "query_kinds": [

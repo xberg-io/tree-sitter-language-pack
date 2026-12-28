@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-cql",
+  "rev": "fbcb90f5a097bff23f6eecaa98e768aa73be6217",
+  "source_hash": "blake3:7a2bfd1a3e8f4c0745bc0eb87de30c3952eeb6b33d72f83a32f9aaf8558ae116",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "cql"
+  ],
+  "status": "maintained"
+}

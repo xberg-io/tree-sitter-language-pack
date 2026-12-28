@@ -4,11 +4,11 @@
   "extensions": [
     "heex"
   ],
-  "grammar": "github.com/phoenixframework/tree-sitter-heex@5842537f734d7c12685bf27d6005313e3e5a47a0",
+  "grammar": "github.com/grammar-grove/tree-sitter-heex@2444f9da63253bc73267efc76496b68496833cdb",
   "grammars": [
-    "github.com/phoenixframework/tree-sitter-heex@5842537f734d7c12685bf27d6005313e3e5a47a0"
+    "github.com/grammar-grove/tree-sitter-heex@2444f9da63253bc73267efc76496b68496833cdb"
   ],
-  "queries_hash": "blake3:f3bd1a734856603967cbc6e38c811f2dec67fdab58be1169b91edab94ff862d5",
+  "queries_hash": "blake3:1cebb563cf99e20b29c243938a02353221bdecd1daa101fae7f2e40eb18655fd",
   "query_kinds": [
     "highlights.scm",
     "injections.scm"

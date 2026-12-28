@@ -4,9 +4,9 @@
   "extensions": [
     "shen"
   ],
-  "grammar": "github.com/luizdemilon/tree-sitter-shen/grammar@6730d68dd22c8727deb7e81320c995d3f83f1a7f",
+  "grammar": "github.com/grammar-grove/tree-sitter-shen@7195ca53129e86aad8e927636d12f458509e19ea",
   "grammars": [
-    "github.com/luizdemilon/tree-sitter-shen/grammar@6730d68dd22c8727deb7e81320c995d3f83f1a7f"
+    "github.com/grammar-grove/tree-sitter-shen@7195ca53129e86aad8e927636d12f458509e19ea"
   ],
   "queries_hash": "blake3:65cd7599644cbf69ae3855899e3748e4124b716ff95543f19eb88814387b9845",
   "query_kinds": [

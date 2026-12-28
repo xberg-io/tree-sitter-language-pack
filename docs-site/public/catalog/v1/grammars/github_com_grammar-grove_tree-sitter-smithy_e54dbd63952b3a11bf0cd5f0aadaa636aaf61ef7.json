@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-smithy",
+  "rev": "e54dbd63952b3a11bf0cd5f0aadaa636aaf61ef7",
+  "source_hash": "blake3:42cb7b60886a9fe0012ec81bd06f95b032fd5f6b65f135adcd05a4bdae8206cf",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "smithy"
+  ],
+  "status": "maintained"
+}

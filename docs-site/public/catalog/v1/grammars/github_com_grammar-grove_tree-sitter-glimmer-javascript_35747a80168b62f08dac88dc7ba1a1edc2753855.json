@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-glimmer-javascript",
+  "rev": "35747a80168b62f08dac88dc7ba1a1edc2753855",
+  "source_hash": "blake3:96b4bebc64a9ef512be225349c94fdf93807f8686d723857b61d5786b674a0f4",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "glimmer_javascript"
+  ],
+  "status": "maintained"
+}

@@ -5,11 +5,11 @@
     "cylc",
     "rc"
   ],
-  "grammar": "github.com/elliotfontaine/tree-sitter-cylc@6d1d81137112299324b526477ce1db989ab58fb8",
+  "grammar": "github.com/grammar-grove/tree-sitter-cylc@42a05c3cc00cc896fe93dea176b2de9808875b44",
   "grammars": [
-    "github.com/elliotfontaine/tree-sitter-cylc@6d1d81137112299324b526477ce1db989ab58fb8"
+    "github.com/grammar-grove/tree-sitter-cylc@42a05c3cc00cc896fe93dea176b2de9808875b44"
   ],
-  "queries_hash": "blake3:05f472d9422f572eacc3fd5fceaac2f440dd98b7ab1f7e94bcbc7579c3222d7d",
+  "queries_hash": "blake3:dce6e9e8c5ce3b92a9d6cedb686f9003c1d17cb193778cd101006257dbe771c1",
   "query_kinds": [
     "highlights.scm",
     "injections.scm",
