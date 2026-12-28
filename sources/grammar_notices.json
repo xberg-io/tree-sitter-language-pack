@@ -1,5 +1,5 @@
 {
-  "definitions_sha256": "33c525dd56af667a908ad1aba4b3ce0791754148af547731a5efdac8d1f638bf",
+  "definitions_sha256": "1dee91555e572f8812abe9045972782d85c6dea4e901bfc8a6ceacb67b15f001",
   "languages": {
     "abl": {
       "branch": null,
@@ -6221,7 +6221,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-pic",
       "resolution": "github-license",
-      "rev": "9be647b0a273ae17fe010d30be5c8cffa5dd43aa",
+      "rev": "da0c008d34dfabda38027786f9107f0e2d43ab4e",
       "spdx": "BSD-2-Clause AND MIT",
       "spdx_source": "inline"
     },

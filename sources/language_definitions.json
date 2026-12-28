@@ -1884,7 +1884,7 @@
   "pic": {
     "extensions": ["pic"],
     "repo": "https://github.com/grammar-grove/tree-sitter-pic",
-    "rev": "9be647b0a273ae17fe010d30be5c8cffa5dd43aa",
+    "rev": "da0c008d34dfabda38027786f9107f0e2d43ab4e",
     "license": "BSD-2-Clause AND MIT"
   },
   "pkl": {
