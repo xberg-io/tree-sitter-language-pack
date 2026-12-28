@@ -1,5 +1,5 @@
 {
-  "definitions_sha256": "33c525dd56af667a908ad1aba4b3ce0791754148af547731a5efdac8d1f638bf",
+  "definitions_sha256": "9ea89da34b9c6dd245b1dc7981d74f3649408c92f73450ca1aff139f9dc69513",
   "languages": {
     "abl": {
       "branch": null,
@@ -6204,26 +6204,6 @@
       "rev": "c451c86148018d27e9c3065acd34681a05c73a78",
       "spdx": "MIT",
       "spdx_source": "detected"
-    },
-    "pic": {
-      "branch": null,
-      "directory": null,
-      "license_files": [
-        {
-          "path": "LICENSE",
-          "sha256": "ae4001a5928b784bbe930ea35c63f4bec250cbe8ed09e2f5dee5f7b0680175e3"
-        },
-        {
-          "path": "LICENSE-BSD-2-Clause",
-          "sha256": "d065ade2c8453d4a9e602d39c70f65cdbe17ee698cc7a77631111383b81250cf"
-        }
-      ],
-      "local": null,
-      "repo": "https://github.com/grammar-grove/tree-sitter-pic",
-      "resolution": "github-license",
-      "rev": "9be647b0a273ae17fe010d30be5c8cffa5dd43aa",
-      "spdx": "BSD-2-Clause AND MIT",
-      "spdx_source": "inline"
     },
     "picat": {
       "branch": null,

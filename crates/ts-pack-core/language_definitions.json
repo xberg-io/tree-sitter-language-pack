@@ -1881,12 +1881,6 @@
     "repo": "https://github.com/grammar-grove/tree-sitter-phpdoc",
     "rev": "c451c86148018d27e9c3065acd34681a05c73a78"
   },
-  "pic": {
-    "extensions": ["pic"],
-    "repo": "https://github.com/grammar-grove/tree-sitter-pic",
-    "rev": "9be647b0a273ae17fe010d30be5c8cffa5dd43aa",
-    "license": "BSD-2-Clause AND MIT"
-  },
   "pkl": {
     "extensions": ["pkl"],
     "repo": "https://github.com/apple/tree-sitter-pkl",

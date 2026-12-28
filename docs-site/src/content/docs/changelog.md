@@ -52,7 +52,7 @@ generated with Alef 1.3.1.
 - `metal` (Metal Shading Language, alias `msl`) from `Jack-Adam-Mwanzo/tree-sitter-metal` and `rocq` (alias `coq`)
   from `aruzdh/tree-sitter-rocq`.
 - `acadia`, `dql`, `epics_cmd`, `epics_db`, `epics_msi_substitution`, `eventrule`, `jsonc`, `mediawiki`,
-  `nftables`, `pandoc_markdown`, `pandoc_markdown_inline`, `pic`, `quarto`, `selinux`, `sqlite`, `terra`, `vcard`
+  `nftables`, `pandoc_markdown`, `pandoc_markdown_inline`, `quarto`, `selinux`, `sqlite`, `terra`, `vcard`
   and `ysh` from Grammar Grove.
 
 ### Changed
@@ -66,7 +66,7 @@ generated with Alef 1.3.1.
   texts.
 - New extensions: `.dbd`, `.vdb` (`epics_db`), `.sub`, `.subs`, `.substitutions`
   (`epics_msi_substitution`), `.metal`, `.qmd` (`quarto`), `.rmd` (`pandoc_markdown`), `.dql`, `.eventrule`,
-  `.jsonc`, `.mediawiki`, `.nftables`, `.pic`, `.selinux`, `.vcard` and `.ysh`. `.cmd`, `.md`, `.qmd` and
+  `.jsonc`, `.mediawiki`, `.nftables`, `.selinux`, `.vcard` and `.ysh`. `.cmd`, `.md`, `.qmd` and
   `.v` are reported as ambiguous.
 - Extensions that a new language shares with an existing one stay with the existing language and are now
   reported as ambiguous: `.as`, `.asm`, `.bas`, `.cdl`, `.cls`, `.conf`, `.cql`, `.ftl`, `.gd`, `.gp`, `.h`,
