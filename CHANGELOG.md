@@ -60,6 +60,7 @@ generated with Alef 1.3.1.
   ([#285](https://github.com/xberg-io/tree-sitter-language-pack/issues/285)). This breaks queries written
   for `sysml`: node names changed (for example `part_definition` is now `definition`), and its tags cover
   definitions, packages, namespaces, types and specializations, no longer usages or imports.
+  `action def`, `calc def` and `interface def` are tagged as classes.
 - `dot`, `menhir`, `quint`, `rtf`, `sxhkdrc`, `task` and `yang` ship the parser their source commits, at tree-sitter
   ABI 15, instead of being regenerated at build time.
 - Some moved grammars are under a compound licence, for example `Apache-2.0 AND MIT`; the grammar notices carry the
