@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-sysml",
+  "rev": "d27b04429ceeeb3bf8e9e05ab23c0a3634e47c98",
+  "source_hash": "blake3:c7a63a80986e16d0b08dd45f5c7b99ed4f7a1518293918849655b820a21a271f",
+  "license": "MIT OR Apache-2.0",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "sysml"
+  ],
+  "status": "maintained"
+}

@@ -504,7 +504,7 @@ tree-sitter-language-pack supports **587** languages.
 | Sway | `.sw` | [grammar-grove/tree-sitter-sway](https://github.com/grammar-grove/tree-sitter-sway) | 15 |
 | Swift | `.swift` | [alex-pinkus/tree-sitter-swift](https://github.com/alex-pinkus/tree-sitter-swift) | 15 |
 | Sxhkdrc | `.sxhkdrc` | [grammar-grove/tree-sitter-sxhkdrc](https://github.com/grammar-grove/tree-sitter-sxhkdrc) | 15 |
-| Sysml | `.sysml` | [nomograph/tree-sitter-sysml](https://gitlab.com/nomograph/tree-sitter-sysml) | 15 |
+| Sysml | `.sysml` | [grammar-grove/tree-sitter-sysml](https://github.com/grammar-grove/tree-sitter-sysml) | 15 |
 | Systemrdl | `.rdl` | [grammar-grove/tree-sitter-systemrdl](https://github.com/grammar-grove/tree-sitter-systemrdl) | 15 |
 | Systemtap | `.stp`, `.stpm` | [grammar-grove/tree-sitter-systemtap](https://github.com/grammar-grove/tree-sitter-systemtap) | 15 |
 | Syzlang | `.syzlang` | [grammar-grove/tree-sitter-syzlang](https://github.com/grammar-grove/tree-sitter-syzlang) | 15 |

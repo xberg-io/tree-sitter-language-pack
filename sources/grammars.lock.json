@@ -3568,6 +3568,15 @@
       "abi": 15,
       "patches": []
     },
+    "github.com/grammar-grove/tree-sitter-sysml@d27b04429ceeeb3bf8e9e05ab23c0a3634e47c98": {
+      "kind": "git",
+      "repo": "https://github.com/grammar-grove/tree-sitter-sysml",
+      "rev": "d27b04429ceeeb3bf8e9e05ab23c0a3634e47c98",
+      "source_hash": "blake3:c7a63a80986e16d0b08dd45f5c7b99ed4f7a1518293918849655b820a21a271f",
+      "license": "MIT OR Apache-2.0",
+      "abi": 15,
+      "patches": []
+    },
     "github.com/grammar-grove/tree-sitter-systemrdl@bbe001e43892c041040a0ce5fd0e4ceaf0eee479": {
       "kind": "git",
       "repo": "https://github.com/grammar-grove/tree-sitter-systemrdl",
@@ -5322,15 +5331,6 @@
       "repo": "https://gitlab.com/jirgn/tree-sitter-fusion",
       "rev": "19db2f47ba4c3a0f6238d4ae0e2abfca16e61dd6",
       "source_hash": "blake3:db66b3e2101077aea347833885441748a40a6325043d9522ddc82878429db035",
-      "license": "MIT",
-      "abi": 15,
-      "patches": []
-    },
-    "gitlab.com/nomograph/tree-sitter-sysml@caf0427e01162bc4fde0662c0abd3ba0e5aedcfb": {
-      "kind": "git",
-      "repo": "https://gitlab.com/nomograph/tree-sitter-sysml",
-      "rev": "caf0427e01162bc4fde0662c0abd3ba0e5aedcfb",
-      "source_hash": "blake3:7e63c57e214009da835e78a456afdb4831b60db1a934b5954a6324d811f854ad",
       "license": "MIT",
       "abi": 15,
       "patches": []
@@ -7326,8 +7326,8 @@
       "queries_hash": "blake3:af1349b9f5f9a1a6a0404dea36dcc9499bcb25c9adc112b7cc9a93cae41f3262"
     },
     "sysml": {
-      "grammar": "gitlab.com/nomograph/tree-sitter-sysml@caf0427e01162bc4fde0662c0abd3ba0e5aedcfb",
-      "queries_hash": "blake3:88a9087bbdc68a7db4a2444878bce9ddeff527ea268fe3f4d80f24391ddfa2e8"
+      "grammar": "github.com/grammar-grove/tree-sitter-sysml@d27b04429ceeeb3bf8e9e05ab23c0a3634e47c98",
+      "queries_hash": "blake3:cf9367476e8a8655a95c6f340575fce219deb8bb5394d841f3699d616f16ed5d"
     },
     "systemrdl": {
       "grammar": "github.com/grammar-grove/tree-sitter-systemrdl@bbe001e43892c041040a0ce5fd0e4ceaf0eee479",

@@ -501,7 +501,7 @@
 | Sway | [grammar-grove/tree-sitter-sway](https://github.com/grammar-grove/tree-sitter-sway) | 15 | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ |
 | Swift | [alex-pinkus/tree-sitter-swift](https://github.com/alex-pinkus/tree-sitter-swift) | 15 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Sxhkdrc | [grammar-grove/tree-sitter-sxhkdrc](https://github.com/grammar-grove/tree-sitter-sxhkdrc) | 15 | ❌ | ❌ | ❌ | ❌ | ❌ | n/a |
-| Sysml | [nomograph/tree-sitter-sysml](https://gitlab.com/nomograph/tree-sitter-sysml) | 15 | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |
+| Sysml | [grammar-grove/tree-sitter-sysml](https://github.com/grammar-grove/tree-sitter-sysml) | 15 | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |
 | Systemrdl | [grammar-grove/tree-sitter-systemrdl](https://github.com/grammar-grove/tree-sitter-systemrdl) | 15 | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ |
 | Systemtap | [grammar-grove/tree-sitter-systemtap](https://github.com/grammar-grove/tree-sitter-systemtap) | 15 | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ |
 | Syzlang | [grammar-grove/tree-sitter-syzlang](https://github.com/grammar-grove/tree-sitter-syzlang) | 15 | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |

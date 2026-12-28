@@ -530,7 +530,7 @@ Of 587 languages: tags: **351**, not applicable: **143**, grammar blocked: **0**
 | Sway (`sway`) | Tags | class, constant, enum, field, function, interface, method |
 | Swift (`swift`) | Tags | class, constant, constructor, enum, field, function, interface, method, type, variable |
 | Sxhkdrc (`sxhkdrc`) | Not applicable | hotkey to command bindings; no named definitions |
-| Sysml (`sysml`) | Tags | class, enum, field, function, interface, method, module |
+| Sysml (`sysml`) | Tags | class, enum, module |
 | Systemrdl (`systemrdl`) | Tags | class, constant, enum, field |
 | Systemtap (`systemtap`) | Tags | function, macro, variable |
 | Syzlang (`syzlang`) | No query yet | tags apply; the grammar repository ships no tags query and the pack has not written one yet |

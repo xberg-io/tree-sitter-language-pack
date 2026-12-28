@@ -404,6 +404,7 @@
     "github.com/grammar-grove/tree-sitter-svelte@fecd796ab8bfde7e329c1d287516d24c060d951b": "grammars/github_com_grammar-grove_tree-sitter-svelte_fecd796ab8bfde7e329c1d287516d24c060d951b.json",
     "github.com/grammar-grove/tree-sitter-sway@a2e32501e8429a740cf5704940c730370f32e706": "grammars/github_com_grammar-grove_tree-sitter-sway_a2e32501e8429a740cf5704940c730370f32e706.json",
     "github.com/grammar-grove/tree-sitter-sxhkdrc@0104671d1b7d3419579e8ff92c5853a7f0367a61": "grammars/github_com_grammar-grove_tree-sitter-sxhkdrc_0104671d1b7d3419579e8ff92c5853a7f0367a61.json",
+    "github.com/grammar-grove/tree-sitter-sysml@d27b04429ceeeb3bf8e9e05ab23c0a3634e47c98": "grammars/github_com_grammar-grove_tree-sitter-sysml_d27b04429ceeeb3bf8e9e05ab23c0a3634e47c98.json",
     "github.com/grammar-grove/tree-sitter-systemrdl@bbe001e43892c041040a0ce5fd0e4ceaf0eee479": "grammars/github_com_grammar-grove_tree-sitter-systemrdl_bbe001e43892c041040a0ce5fd0e4ceaf0eee479.json",
     "github.com/grammar-grove/tree-sitter-systemtap@c28f7431af723cd5eda5d4233b4fc04616c6b93e": "grammars/github_com_grammar-grove_tree-sitter-systemtap_c28f7431af723cd5eda5d4233b4fc04616c6b93e.json",
     "github.com/grammar-grove/tree-sitter-syzlang@89dcdb62b98a8faed4dfc0c852ad84dcdac6041e": "grammars/github_com_grammar-grove_tree-sitter-syzlang_89dcdb62b98a8faed4dfc0c852ad84dcdac6041e.json",
@@ -596,8 +597,7 @@
     "github.com/yuna0x0/tree-sitter-yarn-spinner@b0748ca9e00a7a5c2c665fa25d1780c9fdcaff2f": "grammars/github_com_yuna0x0_tree-sitter-yarn-spinner_b0748ca9e00a7a5c2c665fa25d1780c9fdcaff2f.json",
     "github.com/zealot128/tree-sitter-pug@27d9808b06cd63b3ec0f04aa4ea2e1932bd334aa": "grammars/github_com_zealot128_tree-sitter-pug_27d9808b06cd63b3ec0f04aa4ea2e1932bd334aa.json",
     "gitlab.com/cryptomilk/tree-sitter-rpmspec/rpmspec@9fa05be50b782a9777e74d1902ea4fae871443be": "grammars/gitlab_com_cryptomilk_tree-sitter-rpmspec_rpmspec_9fa05be50b782a9777e74d1902ea4fae871443be.json",
-    "gitlab.com/jirgn/tree-sitter-fusion@19db2f47ba4c3a0f6238d4ae0e2abfca16e61dd6": "grammars/gitlab_com_jirgn_tree-sitter-fusion_19db2f47ba4c3a0f6238d4ae0e2abfca16e61dd6.json",
-    "gitlab.com/nomograph/tree-sitter-sysml@caf0427e01162bc4fde0662c0abd3ba0e5aedcfb": "grammars/gitlab_com_nomograph_tree-sitter-sysml_caf0427e01162bc4fde0662c0abd3ba0e5aedcfb.json"
+    "gitlab.com/jirgn/tree-sitter-fusion@19db2f47ba4c3a0f6238d4ae0e2abfca16e61dd6": "grammars/gitlab_com_jirgn_tree-sitter-fusion_19db2f47ba4c3a0f6238d4ae0e2abfca16e61dd6.json"
   },
   "languages": {
     "abl": "languages/abl.json",

@@ -4,11 +4,11 @@
   "extensions": [
     "sysml"
   ],
-  "grammar": "gitlab.com/nomograph/tree-sitter-sysml@caf0427e01162bc4fde0662c0abd3ba0e5aedcfb",
+  "grammar": "github.com/grammar-grove/tree-sitter-sysml@d27b04429ceeeb3bf8e9e05ab23c0a3634e47c98",
   "grammars": [
-    "gitlab.com/nomograph/tree-sitter-sysml@caf0427e01162bc4fde0662c0abd3ba0e5aedcfb"
+    "github.com/grammar-grove/tree-sitter-sysml@d27b04429ceeeb3bf8e9e05ab23c0a3634e47c98"
   ],
-  "queries_hash": "blake3:88a9087bbdc68a7db4a2444878bce9ddeff527ea268fe3f4d80f24391ddfa2e8",
+  "queries_hash": "blake3:cf9367476e8a8655a95c6f340575fce219deb8bb5394d841f3699d616f16ed5d",
   "query_kinds": [
     "folds.scm",
     "highlights.scm",
@@ -20,10 +20,6 @@
   "tags_kinds": [
     "class",
     "enum",
-    "field",
-    "function",
-    "interface",
-    "method",
     "module"
   ],
   "status": "maintained"
