@@ -1,5 +1,5 @@
 ---
-description: Parse and extract code intelligence from 567 programming languages using tree-sitter grammars. Use when writing code that parses source, extracts structure/imports/exports/symbols/docstrings/comments, detects a language, runs syntax diagnostics, or produces syntax-aware chunks for LLMs — in Rust, Python, Node.js/TypeScript, or the ts-pack CLI. Covers installation, the CLI surface, the SDK surface, and parser-cache management.
+description: Parse and extract code intelligence from 577 programming languages using tree-sitter grammars. Use when writing code that parses source, extracts structure/imports/exports/symbols/docstrings/comments, detects a language, runs syntax diagnostics, or produces syntax-aware chunks for LLMs — in Rust, Python, Node.js/TypeScript, or the ts-pack CLI. Covers installation, the CLI surface, the SDK surface, and parser-cache management.
 license: MIT
 metadata:
     author: xberg-io
@@ -10,8 +10,8 @@ name: tree-sitter-language-pack
 
 <!--
 AI-RULEZ :: GENERATED FILE — DO NOT EDIT
-Content-Hash: blake3:389a4f24ebd6617864d8f12df1568b3be907a1aff4573c3267a54917c15abc63
-Source-Hash: blake3:d8580f8b99bfe1ae5eabbcbd3b1ff0642693292d975debacfc8b558dafce4fc6
+Content-Hash: blake3:6fdb2dfc76adb5ff38c4e64280bbb25d86b4f56b80e19be344d17c264e0b3f25
+Source-Hash: blake3:4121bc854aaccfd81f90212a5ab0dbaf77ce7cb796f6b68e5a22ea2418007ded
 Schema-Version: v1
 -->
 
@@ -21,12 +21,12 @@ tree-sitter-language-pack is a polyglot code parsing and analysis library
 with a high-performance Rust core and polyglot bindings for 15 languages —
 Python, Node.js/TypeScript, Ruby, Go, Java, C#, PHP, Elixir, Dart,
 Kotlin (Android), Swift, Zig, and WebAssembly, plus a C ABI and JNI. It
-compiles 567 tree-sitter grammars into efficient parsers and exposes code
+compiles 577 tree-sitter grammars into efficient parsers and exposes code
 intelligence on top of them.
 
 ## Capabilities
 
-- **Parse 567 languages** into concrete syntax trees (s-expression or JSON).
+- **Parse 577 languages** into concrete syntax trees (s-expression or JSON).
 - **Extract structure** — functions, classes, methods, modules with line
   and byte spans, child nesting, and visibility.
 - **Extract imports and exports** — statements, sources, exported kinds.

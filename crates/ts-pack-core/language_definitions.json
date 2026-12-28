@@ -695,10 +695,7 @@
     "rev": "605da46ff8280f3382105c5389bf480bd787c873"
   },
   "epics_db": {
-    "extensions": ["db", "dbd", "vdb"],
-    "ambiguous": {
-      "db": ["acadia"]
-    },
+    "extensions": ["dbd", "vdb"],
     "repo": "https://github.com/grammar-grove/tree-sitter-epics-db",
     "rev": "2b8dee46b5136f46913d24c720c1edfd4e8135a6"
   },
@@ -2472,10 +2469,7 @@
     "rev": "72c5edefc3cb0a1be52a5722dc1daf5e1dab0629"
   },
   "terra": {
-    "extensions": ["t"],
-    "ambiguous": {
-      "t": ["perl"]
-    },
+    "extensions": [],
     "repo": "https://github.com/grammar-grove/tree-sitter-terra",
     "rev": "02304a1765fcc6f15ab22f90bd194b19dda0a1cf"
   },
