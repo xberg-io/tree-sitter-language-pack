@@ -391,12 +391,14 @@ Contributions are welcome! See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines
 
 Join our [Discord community](https://discord.gg/xt9WY3GnKR) for questions and discussion.
 
-### Grammar forks
+### Grammar Grove
 
-The build fetches every grammar at a pinned upstream commit. A grammar whose upstream is
-unmaintained, or that needs a fix its upstream has not taken, is fetched from its fork in
-[Grammar Grove](https://github.com/grammar-grove); report and fix grammar defects there.
-This repository holds no grammar sources or source patches.
+[Grammar Grove](https://github.com/grammar-grove) is the official grammars organization of this project.
+The build fetches every grammar at a pinned commit. A stale or deprecated grammar is not taken from its
+old upstream: it is forked into Grammar Grove, requested with an issue in
+[grammar-grove/polyrepo](https://github.com/grammar-grove/polyrepo/issues), and the pack takes it from
+there. Report and fix defects in Grove grammars there too. This repository holds no grammar sources or
+source patches.
 
 ## Sponsors
 

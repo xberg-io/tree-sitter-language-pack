@@ -1,0 +1,24 @@
+{
+  "id": "smoke_epics_cmd",
+  "description": "Smoke test: load epics_cmd and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "# comment\ndbpf hello world < path\n",
+    "config": {
+      "language": "epics_cmd"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_epics_cmd",
+    "title": "Smoke test: load epics_cmd and parse a simple snippet"
+  }
+}

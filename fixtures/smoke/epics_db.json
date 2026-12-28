@@ -1,0 +1,24 @@
+{
+  "id": "smoke_epics_db",
+  "description": "Smoke test: load epics_db and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "include \"filename\"\n",
+    "config": {
+      "language": "epics_db"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_epics_db",
+    "title": "Smoke test: load epics_db and parse a simple snippet"
+  }
+}

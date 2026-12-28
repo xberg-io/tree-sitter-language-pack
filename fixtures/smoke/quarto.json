@@ -1,0 +1,24 @@
+{
+  "id": "smoke_quarto",
+  "description": "Smoke test: load quarto and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "> Hello\n",
+    "config": {
+      "language": "quarto"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_quarto",
+    "title": "Smoke test: load quarto and parse a simple snippet"
+  }
+}

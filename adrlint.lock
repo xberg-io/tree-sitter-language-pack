@@ -90,3 +90,8 @@ blake3 = "7beb798d41570f72a54c8fe881d69ecc2fbdf2911eb26d23d6c81fca0edbcc2b"
 number = 20
 status = "accepted"
 blake3 = "6010a8d2371da89558065db55e5c735375c5df07ea14055bf81aa8cfe30c1f8c"
+
+[adrs."adrs/0021-treat-grammar-grove-as-the-official-grammars-organization.md"]
+number = 21
+status = "accepted"
+blake3 = "2884fb6cbf26b976e94c0ff531f94e3f1995e1754993562e7df9513546bba0ec"

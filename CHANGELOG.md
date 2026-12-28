@@ -44,9 +44,24 @@ generated with Alef 1.3.1.
   `zathurarc`.
 - `helm`, for Helm chart templates, from the Helm dialect of `ngalaiko/tree-sitter-go-template`. It is detected
   from `.helm` files and `_helpers.tpl`; other `.tpl` and `.yaml` files are not claimed. It has no tags query.
+  It is now built from the `helm` dialect of `grammar-grove/tree-sitter-gotmpl`.
+- `metal` (Metal Shading Language, alias `msl`) from `Jack-Adam-Mwanzo/tree-sitter-metal` and `rocq` (alias `coq`)
+  from `aruzdh/tree-sitter-rocq`.
+- `acadia`, `epics_cmd`, `epics_db`, `epics_msi_substitution`, `pandoc_markdown`, `pandoc_markdown_inline`,
+  `quarto` and `terra` from Grammar Grove.
 
 ### Changed
 
+- [Grammar Grove](https://github.com/grammar-grove) is the official grammars organization of the project. 115
+  languages now build from Grammar Grove instead of their upstream repositories, and 56 Grove pins move forward.
+  Syntax trees of a moved or repinned grammar can differ from 2.3.0, so check queries written against them.
+- `dot`, `menhir`, `quint`, `rtf`, `sxhkdrc`, `task` and `yang` ship the parser their source commits, at tree-sitter
+  ABI 15, instead of being regenerated at build time.
+- Some moved grammars are under a compound licence, for example `Apache-2.0 AND MIT`; the grammar notices carry the
+  texts.
+- New extensions: `.db`, `.dbd`, `.vdb` (`epics_db`), `.sub`, `.subs`, `.substitutions`
+  (`epics_msi_substitution`), `.metal`, `.qmd` (`quarto`), `.rmd` (`pandoc_markdown`) and `.t` (`terra`). `.cmd`,
+  `.db`, `.md`, `.qmd`, `.t` and `.v` are reported as ambiguous.
 - Extensions that a new language shares with an existing one stay with the existing language and are now
   reported as ambiguous: `.as`, `.asm`, `.bas`, `.cdl`, `.cls`, `.conf`, `.cql`, `.ftl`, `.gd`, `.gp`, `.h`,
   `.hbs`, `.inc`, `.ini`, `.journal`, `.ledger`, `.mm`, `.pml` and `.st`.

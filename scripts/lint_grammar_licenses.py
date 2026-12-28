@@ -34,6 +34,7 @@ _cache_path = _project_root / "sources" / "license_cache.json"
 PERMISSIVE_LICENSES: set[str] = {
     "0BSD",
     "Apache-2.0",
+    "Apache-2.0 WITH LLVM-exception",
     "Artistic-1.0-Perl",
     "BlueOak-1.0.0",
     "BSD-2-Clause",

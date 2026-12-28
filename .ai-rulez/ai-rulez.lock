@@ -4,7 +4,7 @@
 version = 1
 ai_rulez_version = '5.20.0'
 scope = 'all'
-tree = 'sha256:7e9e38bba63a7bc66ecf90fe0001030b54d6f073a92e86f5463bb59ef2b04113'
+tree = 'sha256:dc9051a7f3680ea2e55cbf9f7c926946e7d0baf740ab5bf200548cfb51b6864d'
 
 [[include]]
 name = 'xberg-bindings'
@@ -532,7 +532,7 @@ kind = 'rule'
 id = 'language-management'
 domain = 'language-management'
 path = 'domains/language-management/rules/language-management.md'
-digest = 'sha256:32c267685fa0112436dde5ab7b578b21d6cc01d67945bbd0c273756674831e1d'
+digest = 'sha256:f5af6cb67d966b8220676db50ea91c842dc37751554731062ecd857455fbb61c'
 
 [[item]]
 kind = 'rule'

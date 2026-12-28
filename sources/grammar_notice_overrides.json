@@ -14,41 +14,11 @@
     "source": "https://github.com/tree-sitter/tree-sitter-haskell",
     "spdx": "MIT"
   },
-  "eds": {
-    "file": "sources/license_texts/eds.txt",
-    "reason": "The source declares the licence in a manifest and ships no licence file; this is the standard text of the declared licence.",
-    "ref": "26d529e6cfecde391a03c21d1474eb51e0285805",
-    "source": "https://github.com/uyha/tree-sitter-eds",
-    "spdx": "MIT"
-  },
   "elsa": {
     "file": "sources/license_texts/elsa.txt",
     "reason": "The source declares the licence in a manifest and ships no licence file; this is the standard text of the declared licence.",
     "ref": "0a66b2b3f3c1915e67ad2ef9f7dbd2a84820d9d7",
     "source": "https://github.com/glapa-grossklag/tree-sitter-elsa",
-    "spdx": "MIT"
-  },
-  "facility": {
-    "file": "sources/license_texts/facility.txt",
-    "reason": "The source declares the licence in a manifest and ships no licence file; this is the standard text of the declared licence.",
-    "ref": "e4bfd3e960de9f4b4648acb1c92e9b95b47d8cfb",
-    "source": "https://github.com/FacilityApi/tree-sitter-facility",
-    "spdx": "MIT"
-  },
-  "helm": {
-    "additional": true,
-    "file": "sources/license_texts/helm.txt",
-    "reason": "The grammar's number and identifier rules come from tree-sitter-go; its licence file does not carry that copyright notice.",
-    "ref": "2346a3ab1bb3857b48b29d779a1ef9799a248cd7",
-    "source": "https://github.com/tree-sitter/tree-sitter-go",
-    "spdx": "MIT"
-  },
-  "objcpp": {
-    "additional": true,
-    "file": "sources/license_texts/objcpp.txt",
-    "reason": "The grammar extends tree-sitter-c and tree-sitter-cpp; its licence file names no copyright holder.",
-    "ref": "d15369af3cb6031badc69eb02c809f5894bd6234, 70095df84e82f9d022ed884aaf6d002dca0cc11d",
-    "source": "https://github.com/tree-sitter/tree-sitter-c, https://github.com/tree-sitter/tree-sitter-cpp",
     "spdx": "MIT"
   },
   "pgn": {
@@ -57,6 +27,13 @@
     "ref": "85fb5a2f09dbd70b0028c04c4177d2e20979211e",
     "source": "https://github.com/rolandwalker/tree-sitter-pgn",
     "spdx": "BSD-2-Clause"
+  },
+  "rocq": {
+    "file": "sources/license_texts/rocq.txt",
+    "reason": "The source declares the licence in a manifest and ships no licence file; this is the standard text of the declared licence.",
+    "ref": "cd77242808b07ca09eb035573a4670e832cf1b97",
+    "source": "https://github.com/aruzdh/tree-sitter-rocq",
+    "spdx": "MIT"
   },
   "xonsh": {
     "additional": true,

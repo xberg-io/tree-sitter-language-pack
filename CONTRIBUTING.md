@@ -51,6 +51,14 @@ For language-specific commands, use the namespace pattern: `mise run rust:test`,
 
 Grammars are vendored from upstream repositories and compiled as native code that runs over untrusted source files. Add a grammar through the clone/vendor scripts rather than by copying sources in by hand, and record its licence — memory-safety faults here are reachable from any file a user parses.
 
+## Grammar Grove
+
+[Grammar Grove](https://github.com/grammar-grove) is the official grammars organization of this project.
+Before adding or updating a grammar, check whether Grammar Grove has it, and if so pin the Grove repository.
+A stale or deprecated grammar starts from Grammar Grove: when its upstream is unmaintained or deprecated,
+open an issue in [grammar-grove/polyrepo](https://github.com/grammar-grove/polyrepo/issues) asking for a
+fork, and add or move the entry once the fork is published. Do not pin the stale upstream.
+
 ## Commit guidelines
 
 Prefix your commit messages with a type:
