@@ -6,7 +6,7 @@ name: tree-sitter-language-pack-managing-parsers
 <!--
 AI-RULEZ :: GENERATED FILE — DO NOT EDIT
 Content-Hash: blake3:06c6bc140acdad06637c5b24582498216bcef4d990b0e0fc3dee63246458f83a
-Source-Hash: blake3:4121bc854aaccfd81f90212a5ab0dbaf77ce7cb796f6b68e5a22ea2418007ded
+Source-Hash: blake3:850a99c1adcf793682246c6479e725d97a32da0ecd482fc31b8204037fd5b936
 Schema-Version: v1
 -->
 

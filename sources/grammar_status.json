@@ -356,6 +356,9 @@
   "doxygen": {
     "status": "maintained"
   },
+  "dql": {
+    "status": "maintained"
+  },
   "dtd": {
     "status": "maintained"
   },
@@ -429,6 +432,9 @@
     "status": "maintained"
   },
   "esdl": {
+    "status": "maintained"
+  },
+  "eventrule": {
     "status": "maintained"
   },
   "facility": {
@@ -773,6 +779,9 @@
   "json5": {
     "status": "maintained"
   },
+  "jsonc": {
+    "status": "maintained"
+  },
   "jsonnet": {
     "status": "maintained"
   },
@@ -917,6 +926,9 @@
   "mdx": {
     "status": "maintained"
   },
+  "mediawiki": {
+    "status": "maintained"
+  },
   "mel": {
     "status": "maintained"
   },
@@ -975,6 +987,9 @@
     "status": "maintained"
   },
   "nextflow": {
+    "status": "maintained"
+  },
+  "nftables": {
     "status": "maintained"
   },
   "nginx": {
@@ -1098,6 +1113,9 @@
     "status": "maintained"
   },
   "phpdoc": {
+    "status": "maintained"
+  },
+  "pic": {
     "status": "maintained"
   },
   "picat": {
@@ -1340,6 +1358,9 @@
   "seed7": {
     "status": "maintained"
   },
+  "selinux": {
+    "status": "maintained"
+  },
   "sflog": {
     "status": "maintained"
   },
@@ -1410,6 +1431,9 @@
     "status": "maintained"
   },
   "sql_bigquery": {
+    "status": "maintained"
+  },
+  "sqlite": {
     "status": "maintained"
   },
   "squirrel": {
@@ -1607,6 +1631,9 @@
   "vba": {
     "status": "maintained"
   },
+  "vcard": {
+    "status": "maintained"
+  },
   "vcl": {
     "status": "maintained"
   },
@@ -1707,6 +1734,9 @@
     "status": "maintained"
   },
   "yarnspinner": {
+    "status": "maintained"
+  },
+  "ysh": {
     "status": "maintained"
   },
   "yuck": {
