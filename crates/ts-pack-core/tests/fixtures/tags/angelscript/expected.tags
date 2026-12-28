@@ -1,0 +1,16 @@
+definition.module	Game
+definition.type	real
+definition.type	Callback
+definition.enum	Color
+definition.interface	IShape
+definition.method	area
+definition.class	Movable
+definition.function	move
+definition.class	Square
+definition.field	side
+definition.function	area
+definition.function	twice
+definition.function	run
+reference.call	twice
+reference.call	twice
+reference.call	area

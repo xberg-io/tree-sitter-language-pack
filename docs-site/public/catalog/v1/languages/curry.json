@@ -1,0 +1,19 @@
+{
+  "name": "curry",
+  "aliases": [],
+  "extensions": [
+    "curry"
+  ],
+  "grammar": "github.com/matthesjh/tree-sitter-curry@a05cf3ac5cdcaf47f0c1386ed357701d6973097b",
+  "grammars": [
+    "github.com/matthesjh/tree-sitter-curry@a05cf3ac5cdcaf47f0c1386ed357701d6973097b"
+  ],
+  "queries_hash": "blake3:b9f1941c8d01fad7208ebf8ae23a27356e7ee1821c3817de33c1a031442c0a90",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the pack has not written a tags query yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

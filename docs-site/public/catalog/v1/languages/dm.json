@@ -1,0 +1,26 @@
+{
+  "name": "dm",
+  "aliases": [],
+  "extensions": [
+    "dm",
+    "dme",
+    "dmm"
+  ],
+  "grammar": "github.com/FeudeyTF/tree-sitter-dm@4f7e44cff1045a200f1f38734c866112ffa99134",
+  "grammars": [
+    "github.com/FeudeyTF/tree-sitter-dm@4f7e44cff1045a200f1f38734c866112ffa99134"
+  ],
+  "queries_hash": "blake3:1db60fac2d67aca1b8115904f363d3749572f212348f67943e7923535164882a",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "function",
+    "type"
+  ],
+  "status": "maintained"
+}

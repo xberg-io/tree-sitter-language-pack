@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/ocaml-dune/tree-sitter-dune",
+  "rev": "85420ce227000091fe759add76f73d088f6b79c4",
+  "source_hash": "blake3:fa47b39d3fd759a2dea2f271b2b61f5ee61a889524bb704192472344f5abeaf1",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "dune"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/Freed-Wu/tree-sitter-zathurarc",
+  "rev": "5ba144ba47c12ad5efe32142b5fc1b871fafb116",
+  "source_hash": "blake3:978d2d6cea25ce3df1a00553d2d534c6b15ad7bbc487cf86a82219d322d528ac",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "zathurarc"
+  ],
+  "status": "maintained"
+}

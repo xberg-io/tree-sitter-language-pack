@@ -1,0 +1,11 @@
+definition.type	turf
+definition.type	item
+reference.type	obj
+reference.type	item
+definition.function	attack
+reference.call	heal
+reference.call	update
+reference.type	obj
+reference.type	item
+definition.function	Login
+reference.call	heal

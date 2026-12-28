@@ -1,0 +1,24 @@
+{
+  "id": "smoke_migoto",
+  "description": "Smoke test: load migoto and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "namespace =\n",
+    "config": {
+      "language": "migoto"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_migoto",
+    "title": "Smoke test: load migoto and parse a simple snippet"
+  }
+}

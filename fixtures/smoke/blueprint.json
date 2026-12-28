@@ -1,0 +1,24 @@
+{
+  "id": "smoke_blueprint",
+  "description": "Smoke test: load blueprint and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "MenuButton {\n  menu-model: menu primary_menu {};\n}\n",
+    "config": {
+      "language": "blueprint"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_blueprint",
+    "title": "Smoke test: load blueprint and parse a simple snippet"
+  }
+}

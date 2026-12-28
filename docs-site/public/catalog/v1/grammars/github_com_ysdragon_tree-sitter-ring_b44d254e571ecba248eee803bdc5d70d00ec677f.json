@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/ysdragon/tree-sitter-ring",
+  "rev": "b44d254e571ecba248eee803bdc5d70d00ec677f",
+  "source_hash": "blake3:3769ea537f46eb19f0bae68d29ef7b98e27d4eccd11dd2c70701e4daaa235b10",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "ring"
+  ],
+  "status": "maintained"
+}

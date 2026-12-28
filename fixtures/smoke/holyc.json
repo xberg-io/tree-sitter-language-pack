@@ -1,0 +1,24 @@
+{
+  "id": "smoke_holyc",
+  "description": "Smoke test: load holyc and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "U0 test(I16 a, U8 b, F64 c) {\n  Print(\"hello\");\n}\n",
+    "config": {
+      "language": "holyc"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_holyc",
+    "title": "Smoke test: load holyc and parse a simple snippet"
+  }
+}

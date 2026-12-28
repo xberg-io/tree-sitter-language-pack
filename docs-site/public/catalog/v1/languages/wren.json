@@ -1,0 +1,23 @@
+{
+  "name": "wren",
+  "aliases": [],
+  "extensions": [
+    "wren"
+  ],
+  "grammar": "github.com/jossephus/tree-sitter-wren@d408dd2fe143212608979ec9b0f5fbd2bc8dd2b3",
+  "grammars": [
+    "github.com/jossephus/tree-sitter-wren@d408dd2fe143212608979ec9b0f5fbd2bc8dd2b3"
+  ],
+  "queries_hash": "blake3:9ee32f9a8c5084d991361c820eea6e0bffaa306b689375a0772235dfeadcc829",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "indents.scm",
+    "injections.scm",
+    "locals.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the pack has not written a tags query yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

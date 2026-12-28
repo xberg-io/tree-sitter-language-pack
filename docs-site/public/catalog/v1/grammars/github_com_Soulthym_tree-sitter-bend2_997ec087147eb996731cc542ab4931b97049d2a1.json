@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/Soulthym/tree-sitter-bend2",
+  "rev": "997ec087147eb996731cc542ab4931b97049d2a1",
+  "source_hash": "blake3:1deda14beb88f252e95973c551fb93adfa7bc13ce012ccbb2fd7ea794f5548a1",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "bend2"
+  ],
+  "status": "maintained"
+}

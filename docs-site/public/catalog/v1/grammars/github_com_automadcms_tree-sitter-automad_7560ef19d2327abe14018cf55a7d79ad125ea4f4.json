@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/automadcms/tree-sitter-automad",
+  "rev": "7560ef19d2327abe14018cf55a7d79ad125ea4f4",
+  "source_hash": "blake3:097f245386a32261cffbc04dd058e3e5619894078029f795bc1f0b1bea833447",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "automad"
+  ],
+  "status": "maintained"
+}

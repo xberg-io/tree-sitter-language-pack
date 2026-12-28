@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/omnetpp/tree-sitter-ned",
+  "rev": "6c0664c9f3db1fe96d2c2837b451e3aaa90b23b1",
+  "source_hash": "blake3:41835da6a167b6fc8be9b50c1e5488c563de1425685f6104cc28bbd30de5f987",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "ned"
+  ],
+  "status": "maintained"
+}

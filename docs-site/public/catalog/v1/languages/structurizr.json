@@ -1,0 +1,21 @@
+{
+  "name": "structurizr",
+  "aliases": [],
+  "extensions": [
+    "dsl"
+  ],
+  "grammar": "github.com/sinon/tree-sitter-structurizr/crates/strz-grammar@301152e1207534e792c0cd0aaea3436e2e26984c",
+  "grammars": [
+    "github.com/sinon/tree-sitter-structurizr/crates/strz-grammar@301152e1207534e792c0cd0aaea3436e2e26984c"
+  ],
+  "queries_hash": "blake3:f0768252f20dde16a46ff16ebf6180d273b88893fdd084088563f002e8d05298",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "indents.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the pack has not written a tags query yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

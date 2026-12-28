@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/rockide/tree-sitter-mcfunction",
+  "rev": "a6667734c8022fb93398e429260309fc104d9e9a",
+  "source_hash": "blake3:4b7476d982a9f8c0453aa1ef94c15b162adaddaa6b70b0e033f911305d7e4d68",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "mcfunction"
+  ],
+  "status": "maintained"
+}

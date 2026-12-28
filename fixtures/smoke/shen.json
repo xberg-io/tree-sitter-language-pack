@@ -1,0 +1,24 @@
+{
+  "id": "smoke_shen",
+  "description": "Smoke test: load shen and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "[1 2 3]\n[]\n[H | T]\n(/. X (* 2 X))\n(@p 1 (@p 2 3))\n",
+    "config": {
+      "language": "shen"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_shen",
+    "title": "Smoke test: load shen and parse a simple snippet"
+  }
+}

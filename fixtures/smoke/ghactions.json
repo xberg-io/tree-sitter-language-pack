@@ -1,0 +1,24 @@
+{
+  "id": "smoke_ghactions",
+  "description": "Smoke test: load ghactions and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "Mona the Octocat\n",
+    "config": {
+      "language": "ghactions"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_ghactions",
+    "title": "Smoke test: load ghactions and parse a simple snippet"
+  }
+}

@@ -1,0 +1,16 @@
+definition.macro	square
+definition.module	geometry
+definition.class	Point
+definition.class	Shape
+definition.class	Bits
+definition.class	Coordinate
+definition.interface	Area
+reference.implementation	Area
+definition.method	area
+reference.call	square
+reference.implementation	Point
+definition.method	doubled
+reference.call	area
+definition.function	larger
+definition.function	main
+reference.call	larger

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/surrealdb/surrealql-tree-sitter",
+  "rev": "329dcec0a057e4bc25d71e2c97e16c391573ecb0",
+  "source_hash": "blake3:1d4365ecd9df269067942a0d15743dd0bcf1b9a30ed603807908850ec1799f33",
+  "license": "Apache-2.0",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "surrealql"
+  ],
+  "status": "maintained"
+}

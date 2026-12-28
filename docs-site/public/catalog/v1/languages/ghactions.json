@@ -1,0 +1,18 @@
+{
+  "name": "ghactions",
+  "aliases": [],
+  "extensions": [],
+  "grammar": "github.com/rmuir/tree-sitter-ghactions@7a9cf6e0b4276fda6b28ee5c0261fad2bc25e5c8",
+  "grammars": [
+    "github.com/rmuir/tree-sitter-ghactions@7a9cf6e0b4276fda6b28ee5c0261fad2bc25e5c8"
+  ],
+  "queries_hash": "blake3:4e6274525c83b904661be666729e4da168102a9696605c76975773b465f18530",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "GitHub Actions expressions; single expressions declare nothing",
+  "tags_kinds": [],
+  "status": "maintained"
+}

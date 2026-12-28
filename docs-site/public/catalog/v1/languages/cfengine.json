@@ -1,0 +1,17 @@
+{
+  "name": "cfengine",
+  "aliases": [],
+  "extensions": [
+    "cf"
+  ],
+  "grammar": "github.com/olehermanse/tree-sitter-cfengine@658e816515ea8e91e19f1615e27e0ba72aa64c16",
+  "grammars": [
+    "github.com/olehermanse/tree-sitter-cfengine@658e816515ea8e91e19f1615e27e0ba72aa64c16"
+  ],
+  "queries_hash": "blake3:af1349b9f5f9a1a6a0404dea36dcc9499bcb25c9adc112b7cc9a93cae41f3262",
+  "query_kinds": [],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the pack has not written a tags query yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

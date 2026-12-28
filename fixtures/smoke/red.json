@@ -1,0 +1,24 @@
+{
+  "id": "smoke_red",
+  "description": "Smoke test: load red and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "2001:db8::ffff:192.168.0.1/32\n",
+    "config": {
+      "language": "red"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_red",
+    "title": "Smoke test: load red and parse a simple snippet"
+  }
+}

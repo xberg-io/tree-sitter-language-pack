@@ -3,13 +3,13 @@ use tree_sitter_language_pack::{detect_language_from_extension, extension_ambigu
 #[test]
 fn should_return_assigned_language_and_all_alternatives_for_ambiguous_extensions() {
     let cases: &[(&str, &str, &[&str])] = &[
-        ("h", "c", &["cpp", "objc"]),
-        ("gd", "gdscript", &["gap"]),
+        ("h", "c", &["cpp", "objc", "objcpp"]),
+        ("gd", "gdscript", &["gap", "opengoal"]),
         ("mod", "gomod", &["fortran"]),
-        ("conf", "nginx", &["hocon"]),
+        ("conf", "nginx", &["fluentbit", "hocon"]),
         ("m", "objc", &["matlab"]),
         ("pl", "perl", &["prolog"]),
-        ("asm", "nasm", &["asm"]),
+        ("asm", "nasm", &["amdgpuasm", "asm"]),
         ("v", "v", &["verilog"]),
     ];
 
@@ -42,7 +42,10 @@ fn should_detect_merged_extensions_as_the_surviving_language() {
 #[test]
 fn should_match_ambiguous_extensions_case_insensitively() {
     for extension in ["conf", "CONF", "CoNf"] {
-        assert_eq!(extension_ambiguity(extension), Some(("nginx", &["hocon"][..])));
+        assert_eq!(
+            extension_ambiguity(extension),
+            Some(("nginx", &["fluentbit", "hocon"][..]))
+        );
     }
 }
 
@@ -63,7 +66,7 @@ fn should_serialize_assigned_language_and_alternatives_with_historical_field_nam
 
     assert_eq!(
         extension_ambiguity_json("H"),
-        Some(serde_json::json!({"assigned": "c", "alternatives": ["cpp", "objc"]}).to_string())
+        Some(serde_json::json!({"assigned": "c", "alternatives": ["cpp", "objc", "objcpp"]}).to_string())
     );
     for extension in ["py", "xyz", "", ".h", "н"] {
         assert_eq!(extension_ambiguity_json(extension), None, "input {extension:?}");

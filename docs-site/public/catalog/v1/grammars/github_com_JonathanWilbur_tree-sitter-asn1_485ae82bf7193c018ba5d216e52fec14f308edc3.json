@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/JonathanWilbur/tree-sitter-asn1",
+  "rev": "485ae82bf7193c018ba5d216e52fec14f308edc3",
+  "source_hash": "blake3:55ea6f8a13a5056700a4f41f8d8c262ca90bf54be167ac37870bf667eff17c0b",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "asn1"
+  ],
+  "status": "maintained"
+}

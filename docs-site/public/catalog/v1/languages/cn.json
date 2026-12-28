@@ -1,0 +1,17 @@
+{
+  "name": "cn",
+  "aliases": [],
+  "extensions": [],
+  "grammar": "github.com/rems-project/tree-sitter-cn@1a002801194095f6f5c4c5f250823ff50f32b075",
+  "grammars": [
+    "github.com/rems-project/tree-sitter-cn@1a002801194095f6f5c4c5f250823ff50f32b075"
+  ],
+  "queries_hash": "blake3:e394bc6df894adf8e05e92de12c8b6b7fe641c64663df4b7d1ba275616b20bdb",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the pack has not written a tags query yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

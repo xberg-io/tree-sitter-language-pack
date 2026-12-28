@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/Gchouchou/tree-sitter-q",
+  "rev": "e1b4248bf79b37939088ec9781528c7fa072dee7",
+  "source_hash": "blake3:ae3051031ef9046431ed25c6aaed109c419fb49ce1f94a776ec473ebb4ca5f06",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "q"
+  ],
+  "status": "maintained"
+}

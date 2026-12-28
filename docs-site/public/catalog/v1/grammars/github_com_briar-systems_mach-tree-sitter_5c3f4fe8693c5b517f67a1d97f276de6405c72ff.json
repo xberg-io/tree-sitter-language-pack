@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/briar-systems/mach-tree-sitter",
+  "rev": "5c3f4fe8693c5b517f67a1d97f276de6405c72ff",
+  "source_hash": "blake3:5c63eb0ca6b061e93da99df5e5d38256bb9e818a10652e003a5a069028e52e21",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "mach"
+  ],
+  "status": "maintained"
+}

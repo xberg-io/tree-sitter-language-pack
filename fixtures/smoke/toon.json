@@ -1,0 +1,24 @@
+{
+  "id": "smoke_toon",
+  "description": "Smoke test: load toon and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "items[2]{\"order:id\",\"full name\"}:\n  1,Ada\n  2,Bob\n",
+    "config": {
+      "language": "toon"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_toon",
+    "title": "Smoke test: load toon and parse a simple snippet"
+  }
+}

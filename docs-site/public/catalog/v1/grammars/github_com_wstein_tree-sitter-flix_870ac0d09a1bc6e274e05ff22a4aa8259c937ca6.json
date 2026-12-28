@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/wstein/tree-sitter-flix",
+  "rev": "870ac0d09a1bc6e274e05ff22a4aa8259c937ca6",
+  "source_hash": "blake3:b42a9a4716a9efb6fda3f07a5b2b21df72771b251b1e9b2f84aec8a378f41648",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "flix"
+  ],
+  "status": "maintained"
+}

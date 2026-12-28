@@ -1,0 +1,39 @@
+{
+  "name": "plsql",
+  "aliases": [],
+  "extensions": [
+    "pks",
+    "pkb",
+    "prc",
+    "fct",
+    "fnc",
+    "tps",
+    "tpb",
+    "trg",
+    "vw",
+    "plsql",
+    "plb"
+  ],
+  "grammar": "github.com/njank/tree-sitter-plsql@c22a1beb528690ead578d0e80c32486d084371f0",
+  "grammars": [
+    "github.com/njank/tree-sitter-plsql@c22a1beb528690ead578d0e80c32486d084371f0"
+  ],
+  "queries_hash": "blake3:9fd00a41d59d7dc76271e3e9c9deb7a5a89767864734cb10c5baf290e72560aa",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "injections.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "function",
+    "interface",
+    "method",
+    "module",
+    "type"
+  ],
+  "status": "maintained"
+}

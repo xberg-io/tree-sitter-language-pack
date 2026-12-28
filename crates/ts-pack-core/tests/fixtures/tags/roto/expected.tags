@@ -1,0 +1,5 @@
+definition.class	Range
+definition.enum	Decision
+definition.function	contains
+definition.function	main
+definition.function	contains_the_bounds

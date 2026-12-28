@@ -1,0 +1,24 @@
+{
+  "id": "smoke_hxml",
+  "description": "Smoke test: load hxml and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "--server-listen stdio\n--server-listen localhost:8080\n",
+    "config": {
+      "language": "hxml"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_hxml",
+    "title": "Smoke test: load hxml and parse a simple snippet"
+  }
+}

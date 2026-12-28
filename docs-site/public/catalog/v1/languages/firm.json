@@ -1,0 +1,20 @@
+{
+  "name": "firm",
+  "aliases": [],
+  "extensions": [
+    "firm"
+  ],
+  "grammar": "github.com/42futures/tree-sitter-firm@a71bf1fa3d158d1ab2778342dadbf3c091bae572",
+  "grammars": [
+    "github.com/42futures/tree-sitter-firm@a71bf1fa3d158d1ab2778342dadbf3c091bae572"
+  ],
+  "queries_hash": "blake3:871b6a0b38dc7e526444e56b9d09928bfacf096fc483929928d86f9f78269cf7",
+  "query_kinds": [
+    "highlights.scm",
+    "indents.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the pack has not written a tags query yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/jatkinson1000/tree-sitter-cdl",
+  "rev": "8847828a7ffda449342a58d49cf8cff9b58dae39",
+  "source_hash": "blake3:12a3bb968a2f5c98e366cbdb93136ca62e4e705fdb812f96b2ca11c82d8b42bd",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "cdl"
+  ],
+  "status": "maintained"
+}

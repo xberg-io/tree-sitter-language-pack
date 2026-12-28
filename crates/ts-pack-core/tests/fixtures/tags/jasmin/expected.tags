@@ -1,0 +1,5 @@
+definition.module	Utils
+definition.function	add_one
+definition.function	main
+reference.call	add_one
+reference.call	#MOV

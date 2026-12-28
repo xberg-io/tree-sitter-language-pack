@@ -1,0 +1,16 @@
+// sample program
+param int SIZE = 8;
+
+namespace Utils {
+  inline fn add_one(reg u64 x) -> reg u64 {
+    x += 1;
+    return x;
+  }
+}
+
+export fn main(reg u64 a) -> reg u64 {
+  reg u64 r;
+  r = add_one(a);
+  r = #MOV(r);
+  return r;
+}

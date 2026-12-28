@@ -110,6 +110,32 @@
       ],
       "status": "maintained"
     },
+    "github.com/3swordman/tree-sitter-toon@9baf2a4d7955b150b80c10f88bcc49c96f265985": {
+      "kind": "git",
+      "repo": "https://github.com/3swordman/tree-sitter-toon",
+      "rev": "9baf2a4d7955b150b80c10f88bcc49c96f265985",
+      "source_hash": "blake3:4e86aadad18d95dbe69ac4179e34a82dd976811c2f1292f6c52c15108e2c9f73",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "toon"
+      ],
+      "status": "maintained"
+    },
+    "github.com/42futures/tree-sitter-firm@a71bf1fa3d158d1ab2778342dadbf3c091bae572": {
+      "kind": "git",
+      "repo": "https://github.com/42futures/tree-sitter-firm",
+      "rev": "a71bf1fa3d158d1ab2778342dadbf3c091bae572",
+      "source_hash": "blake3:b012ac4dd9224dfaa03031a7952e2b9daeeeced11d88c9e82f08d226aa26550b",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "firm"
+      ],
+      "status": "maintained"
+    },
     "github.com/6cdh/tree-sitter-racket@530640107e733f2fcac6ba63c505331d886b45d4": {
       "kind": "git",
       "repo": "https://github.com/6cdh/tree-sitter-racket",
@@ -133,6 +159,19 @@
       "patches": [],
       "languages": [
         "scheme"
+      ],
+      "status": "maintained"
+    },
+    "github.com/Akzestia/tree-sitter-cql@986a969540d2847f0e0a8707d8ae519c60f0446e": {
+      "kind": "git",
+      "repo": "https://github.com/Akzestia/tree-sitter-cql",
+      "rev": "986a969540d2847f0e0a8707d8ae519c60f0446e",
+      "source_hash": "blake3:671a2bf990ff5ddd48c6347b36a033808112714cf750979e411e1d5e2ef0ac53",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "cql"
       ],
       "status": "maintained"
     },
@@ -188,6 +227,48 @@
       ],
       "status": "maintained"
     },
+    "github.com/CatalaLang/tree-sitter-catala/catala_en@fd6cf0a1b4d88db77f12ef7d22a25ccb7dcf4984": {
+      "kind": "git",
+      "repo": "https://github.com/CatalaLang/tree-sitter-catala",
+      "rev": "fd6cf0a1b4d88db77f12ef7d22a25ccb7dcf4984",
+      "directory": "catala_en",
+      "source_hash": "blake3:867e012da93606fcf91231ea51db4833e91ead2f2026bf801114ee64cd9f7412",
+      "license": "Apache-2.0",
+      "abi": 14,
+      "patches": [],
+      "languages": [
+        "catala_en"
+      ],
+      "status": "maintained"
+    },
+    "github.com/CatalaLang/tree-sitter-catala/catala_fr@fd6cf0a1b4d88db77f12ef7d22a25ccb7dcf4984": {
+      "kind": "git",
+      "repo": "https://github.com/CatalaLang/tree-sitter-catala",
+      "rev": "fd6cf0a1b4d88db77f12ef7d22a25ccb7dcf4984",
+      "directory": "catala_fr",
+      "source_hash": "blake3:28b224fbe72105deb5f7f23c9896160ba6122231801b0ae859a0db986a3a5f7d",
+      "license": "Apache-2.0",
+      "abi": 14,
+      "patches": [],
+      "languages": [
+        "catala_fr"
+      ],
+      "status": "maintained"
+    },
+    "github.com/CatalaLang/tree-sitter-catala/catala_pl@fd6cf0a1b4d88db77f12ef7d22a25ccb7dcf4984": {
+      "kind": "git",
+      "repo": "https://github.com/CatalaLang/tree-sitter-catala",
+      "rev": "fd6cf0a1b4d88db77f12ef7d22a25ccb7dcf4984",
+      "directory": "catala_pl",
+      "source_hash": "blake3:3df195759398dc4a59ac2f25063b182a684a54c8ce538132f1f2c477c1d5e07b",
+      "license": "Apache-2.0",
+      "abi": 14,
+      "patches": [],
+      "languages": [
+        "catala_pl"
+      ],
+      "status": "maintained"
+    },
     "github.com/ChocolateNao/tree-sitter-gcode@da768871465f38eab6264495ca22779e99986ac7": {
       "kind": "git",
       "repo": "https://github.com/ChocolateNao/tree-sitter-gcode",
@@ -198,6 +279,19 @@
       "patches": [],
       "languages": [
         "gcode"
+      ],
+      "status": "maintained"
+    },
+    "github.com/ColinKennedy/tree-sitter-mel@351fe81ab5f9bd2fe104646c86c9ed4da54866a0": {
+      "kind": "git",
+      "repo": "https://github.com/ColinKennedy/tree-sitter-mel",
+      "rev": "351fe81ab5f9bd2fe104646c86c9ed4da54866a0",
+      "source_hash": "blake3:1a1e5931b79d2077bff36dec6bd325158b8820de23553ce544b3eb39cc5f14d6",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "mel"
       ],
       "status": "maintained"
     },
@@ -253,6 +347,32 @@
       ],
       "status": "maintained"
     },
+    "github.com/FeudeyTF/tree-sitter-dm@4f7e44cff1045a200f1f38734c866112ffa99134": {
+      "kind": "git",
+      "repo": "https://github.com/FeudeyTF/tree-sitter-dm",
+      "rev": "4f7e44cff1045a200f1f38734c866112ffa99134",
+      "source_hash": "blake3:00ad1081374b2027d85d60bcdf79819e203d1e2980596211cb7ac9f4bbd16e4b",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "dm"
+      ],
+      "status": "maintained"
+    },
+    "github.com/Flakebi/tree-sitter-amdgpu-asm@533f4c8da31eb9d3a58f99e48e01188221badbb2": {
+      "kind": "git",
+      "repo": "https://github.com/Flakebi/tree-sitter-amdgpu-asm",
+      "rev": "533f4c8da31eb9d3a58f99e48e01188221badbb2",
+      "source_hash": "blake3:885cdb7ee6b008934eccbd28bc4c86ec0ea1d4d62e554e7b836536fc388c47cb",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "amdgpuasm"
+      ],
+      "status": "maintained"
+    },
     "github.com/Flakebi/tree-sitter-llvm-mir@d166ff8c5950f80b0a476956e7a0ad2f27c12505": {
       "kind": "git",
       "repo": "https://github.com/Flakebi/tree-sitter-llvm-mir",
@@ -292,6 +412,71 @@
       ],
       "status": "maintained"
     },
+    "github.com/FoamScience/tree-sitter-xonsh@956a48a6c2a5644ccdb274d918355718b1ea41b5": {
+      "kind": "git",
+      "repo": "https://github.com/FoamScience/tree-sitter-xonsh",
+      "rev": "956a48a6c2a5644ccdb274d918355718b1ea41b5",
+      "source_hash": "blake3:999942a31f44f1360ec95517958926d6ef5a6b69aac88197f5758a3a7ce2b4b7",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "xonsh"
+      ],
+      "status": "maintained"
+    },
+    "github.com/Formkunft/tree-sitter-property-list@85c9c2b7b20aea2933d5330fa4c0ddfaf0a412eb": {
+      "kind": "git",
+      "repo": "https://github.com/Formkunft/tree-sitter-property-list",
+      "rev": "85c9c2b7b20aea2933d5330fa4c0ddfaf0a412eb",
+      "source_hash": "blake3:51c6ecbb80e346fe302700c9f785fc0f3ce1d905fee65123830df766209aa2f5",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "property_list"
+      ],
+      "status": "maintained"
+    },
+    "github.com/Freed-Wu/tree-sitter-hlsplaylist@138d60bb9930f25188fbce4ff4d8c962414ff664": {
+      "kind": "git",
+      "repo": "https://github.com/Freed-Wu/tree-sitter-hlsplaylist",
+      "rev": "138d60bb9930f25188fbce4ff4d8c962414ff664",
+      "source_hash": "blake3:3af5460e4593c7950063a0f68b6f9041d55aaf60d641b9a28bcd98943ba5302b",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "hlsplaylist"
+      ],
+      "status": "maintained"
+    },
+    "github.com/Freed-Wu/tree-sitter-tmuxf@d2a8c8879c195de6c2b57cf3cbbf05c91745ec06": {
+      "kind": "git",
+      "repo": "https://github.com/Freed-Wu/tree-sitter-tmuxf",
+      "rev": "d2a8c8879c195de6c2b57cf3cbbf05c91745ec06",
+      "source_hash": "blake3:8437cc72c7e9eac52d737a2673019e8154207c3ce867f6eb16771ed665fc78ca",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "tmuxf"
+      ],
+      "status": "maintained"
+    },
+    "github.com/Freed-Wu/tree-sitter-zathurarc@5ba144ba47c12ad5efe32142b5fc1b871fafb116": {
+      "kind": "git",
+      "repo": "https://github.com/Freed-Wu/tree-sitter-zathurarc",
+      "rev": "5ba144ba47c12ad5efe32142b5fc1b871fafb116",
+      "source_hash": "blake3:978d2d6cea25ce3df1a00553d2d534c6b15ad7bbc487cf86a82219d322d528ac",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "zathurarc"
+      ],
+      "status": "maintained"
+    },
     "github.com/FuelLabs/tree-sitter-sway@9b7845ce06ecb38b040c3940970b4fd0adc331d1": {
       "kind": "git",
       "repo": "https://github.com/FuelLabs/tree-sitter-sway",
@@ -315,6 +500,19 @@
       "patches": [],
       "languages": [
         "rasi"
+      ],
+      "status": "maintained"
+    },
+    "github.com/Gchouchou/tree-sitter-q@e1b4248bf79b37939088ec9781528c7fa072dee7": {
+      "kind": "git",
+      "repo": "https://github.com/Gchouchou/tree-sitter-q",
+      "rev": "e1b4248bf79b37939088ec9781528c7fa072dee7",
+      "source_hash": "blake3:ae3051031ef9046431ed25c6aaed109c419fb49ce1f94a776ec473ebb4ca5f06",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "q"
       ],
       "status": "maintained"
     },
@@ -357,6 +555,19 @@
       ],
       "status": "maintained"
     },
+    "github.com/HeytalePazguato/tree-sitter-iec61131-3-st@00e24f50f8ded0d71c146659030fb66d7c4d1529": {
+      "kind": "git",
+      "repo": "https://github.com/HeytalePazguato/tree-sitter-iec61131-3-st",
+      "rev": "00e24f50f8ded0d71c146659030fb66d7c4d1529",
+      "source_hash": "blake3:06e25c8156ba304bbe4125831f507ef71c9bb71235df0ce2e3a79e61a6f538fe",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "iec61131_3_st"
+      ],
+      "status": "maintained"
+    },
     "github.com/Hubro/tree-sitter-robot@85c0bf63b7146292404974e6b01d3f5cb2c80708": {
       "kind": "git",
       "repo": "https://github.com/Hubro/tree-sitter-robot",
@@ -393,6 +604,19 @@
       "patches": [],
       "languages": [
         "pascal"
+      ],
+      "status": "maintained"
+    },
+    "github.com/JonathanWilbur/tree-sitter-asn1@485ae82bf7193c018ba5d216e52fec14f308edc3": {
+      "kind": "git",
+      "repo": "https://github.com/JonathanWilbur/tree-sitter-asn1",
+      "rev": "485ae82bf7193c018ba5d216e52fec14f308edc3",
+      "source_hash": "blake3:55ea6f8a13a5056700a4f41f8d8c262ca90bf54be167ac37870bf667eff17c0b",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "asn1"
       ],
       "status": "maintained"
     },
@@ -474,6 +698,32 @@
       ],
       "status": "maintained"
     },
+    "github.com/NLnetLabs/tree-sitter-roto@4dcf1aacfe8b5105aa2227ee6f990200e6afcee1": {
+      "kind": "git",
+      "repo": "https://github.com/NLnetLabs/tree-sitter-roto",
+      "rev": "4dcf1aacfe8b5105aa2227ee6f990200e6afcee1",
+      "source_hash": "blake3:f54ac0506dbbe3ff34e460c982047856d2fbb5dcb8198398cf2907a61876cef7",
+      "license": "BSD-3-Clause",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "roto"
+      ],
+      "status": "maintained"
+    },
+    "github.com/NepomukWolf/tree-sitter-ifc@168e01eba32896cfbdacea38fdb068343d43073c": {
+      "kind": "git",
+      "repo": "https://github.com/NepomukWolf/tree-sitter-ifc",
+      "rev": "168e01eba32896cfbdacea38fdb068343d43073c",
+      "source_hash": "blake3:b5fbcd774599f4a5565e6e4bdf1ce75fda24f04837464c086297a9c8b0a5babc",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "ifc"
+      ],
+      "status": "maintained"
+    },
     "github.com/Norgate-AV/tree-sitter-netlinx@1c166a97a3481f385136394b950d9556d28af7b8": {
       "kind": "git",
       "repo": "https://github.com/Norgate-AV/tree-sitter-netlinx",
@@ -500,6 +750,19 @@
       ],
       "status": "maintained"
     },
+    "github.com/PasqualeMainolfi/tree-sitter-csound@fb2ccc2f056b42108369ea0f87a03ed7180f394b": {
+      "kind": "git",
+      "repo": "https://github.com/PasqualeMainolfi/tree-sitter-csound",
+      "rev": "fb2ccc2f056b42108369ea0f87a03ed7180f394b",
+      "source_hash": "blake3:9da0dd78efeb187c643ecaabd61c612f49d48ae281d3a84aa335a4d55787b46a",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "csound"
+      ],
+      "status": "maintained"
+    },
     "github.com/PorterAtGoogle/tree-sitter-textproto@568471b80fd8793d37ed01865d8c2208a9fefd1b": {
       "kind": "git",
       "repo": "https://github.com/PorterAtGoogle/tree-sitter-textproto",
@@ -510,6 +773,19 @@
       "patches": [],
       "languages": [
         "textproto"
+      ],
+      "status": "maintained"
+    },
+    "github.com/PrairieLearn/tree-sitter-htmlmustache@4cc8657a19148e36b6aabc25b677536f605c1b7d": {
+      "kind": "git",
+      "repo": "https://github.com/PrairieLearn/tree-sitter-htmlmustache",
+      "rev": "4cc8657a19148e36b6aabc25b677536f605c1b7d",
+      "source_hash": "blake3:bcae3da9834e4ffb88c4276ce8de46bff8b58bb9d92c539e82ef0cc96a8df822",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "htmlmustache"
       ],
       "status": "maintained"
     },
@@ -578,6 +854,19 @@
       ],
       "status": "maintained"
     },
+    "github.com/Relrin/tree-sitter-angelscript@4595504ef9ae3fc7d597a14fd09d9aebc5eaf8e6": {
+      "kind": "git",
+      "repo": "https://github.com/Relrin/tree-sitter-angelscript",
+      "rev": "4595504ef9ae3fc7d597a14fd09d9aebc5eaf8e6",
+      "source_hash": "blake3:4c8571e029e881048b0dfb4f991e3114b18b4866d609f80080e6af2021dd01af",
+      "license": "BSD-3-Clause",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "angelscript"
+      ],
+      "status": "maintained"
+    },
     "github.com/Rukiza/tree-sitter-prolog@c246cf2bf36590a3cb4de380205376d3c46208e8": {
       "kind": "git",
       "repo": "https://github.com/Rukiza/tree-sitter-prolog",
@@ -627,6 +916,19 @@
       "patches": [],
       "languages": [
         "gherkin"
+      ],
+      "status": "maintained"
+    },
+    "github.com/Soulthym/tree-sitter-bend2@997ec087147eb996731cc542ab4931b97049d2a1": {
+      "kind": "git",
+      "repo": "https://github.com/Soulthym/tree-sitter-bend2",
+      "rev": "997ec087147eb996731cc542ab4931b97049d2a1",
+      "source_hash": "blake3:1deda14beb88f252e95973c551fb93adfa7bc13ce012ccbb2fd7ea794f5548a1",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "bend2"
       ],
       "status": "maintained"
     },
@@ -697,6 +999,19 @@
       ],
       "status": "maintained"
     },
+    "github.com/Unoqwy/tree-sitter-verse@d112fbec2676c3be5b8e22f8f92b1c4b4c66223c": {
+      "kind": "git",
+      "repo": "https://github.com/Unoqwy/tree-sitter-verse",
+      "rev": "d112fbec2676c3be5b8e22f8f92b1c4b4c66223c",
+      "source_hash": "blake3:88f83aa848ead2fd8cbce56e4fdf015bd79147a97c54e4e0f7b81ab66f3fe3f2",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "verse"
+      ],
+      "status": "maintained"
+    },
     "github.com/ValdezFOmar/tree-sitter-desktop@808dcf17dff1f3525ebee141f457b1620747df9a": {
       "kind": "git",
       "repo": "https://github.com/ValdezFOmar/tree-sitter-desktop",
@@ -733,6 +1048,32 @@
       "patches": [],
       "languages": [
         "xresources"
+      ],
+      "status": "maintained"
+    },
+    "github.com/VladimirMakaev/tree-sitter-objcpp@eeef22e310ea16e2156a398190e7a326341950f8": {
+      "kind": "git",
+      "repo": "https://github.com/VladimirMakaev/tree-sitter-objcpp",
+      "rev": "eeef22e310ea16e2156a398190e7a326341950f8",
+      "source_hash": "blake3:d7d459a18bb901fe4e602902131ce5b2d2bcca3b47f9e1d5e5e869ff5007d4bc",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "objcpp"
+      ],
+      "status": "maintained"
+    },
+    "github.com/WarRaft/tree-sitter-jass@34fcf4491d7aff7ee2a371e35ec692d9b1341b6b": {
+      "kind": "git",
+      "repo": "https://github.com/WarRaft/tree-sitter-jass",
+      "rev": "34fcf4491d7aff7ee2a371e35ec692d9b1341b6b",
+      "source_hash": "blake3:a5735bb4fa906ae22e799854e90083e2147a2c1c3e6674483ed6967a42c6d6ed",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "jass"
       ],
       "status": "maintained"
     },
@@ -786,6 +1127,19 @@
       "patches": [],
       "languages": [
         "kusto"
+      ],
+      "status": "maintained"
+    },
+    "github.com/XMCesari/tree-sitter-dbc@b6a1a117731e1f16b2106214b4e0501628f93382": {
+      "kind": "git",
+      "repo": "https://github.com/XMCesari/tree-sitter-dbc",
+      "rev": "b6a1a117731e1f16b2106214b4e0501628f93382",
+      "source_hash": "blake3:3f698f22ae125e7fb486fc9e5af383760958a4d4282b6f43b63bec3dcc610563",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "dbc"
       ],
       "status": "maintained"
     },
@@ -989,6 +1343,19 @@
       ],
       "status": "maintained"
     },
+    "github.com/anomalyco/tree-sitter-blood@53868306130cb4039580b2d12bf9d57684f93ab8": {
+      "kind": "git",
+      "repo": "https://github.com/anomalyco/tree-sitter-blood",
+      "rev": "53868306130cb4039580b2d12bf9d57684f93ab8",
+      "source_hash": "blake3:66279af62abb31ab7c02483d79f259d281c39b1577b5c3f0149a406c4b61b961",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "blood"
+      ],
+      "status": "maintained"
+    },
     "github.com/antosha417/tree-sitter-hocon@c390f10519ae69fdb03b3e5764f5592fb6924bcc": {
       "kind": "git",
       "repo": "https://github.com/antosha417/tree-sitter-hocon",
@@ -1080,6 +1447,32 @@
       ],
       "status": "maintained"
     },
+    "github.com/automadcms/tree-sitter-automad@7560ef19d2327abe14018cf55a7d79ad125ea4f4": {
+      "kind": "git",
+      "repo": "https://github.com/automadcms/tree-sitter-automad",
+      "rev": "7560ef19d2327abe14018cf55a7d79ad125ea4f4",
+      "source_hash": "blake3:097f245386a32261cffbc04dd058e3e5619894078029f795bc1f0b1bea833447",
+      "license": "MIT",
+      "abi": 14,
+      "patches": [],
+      "languages": [
+        "automad"
+      ],
+      "status": "maintained"
+    },
+    "github.com/ayooh/tree-sitter-papyrus@c0b273021625c15ba48d0e4c7afac289e69df040": {
+      "kind": "git",
+      "repo": "https://github.com/ayooh/tree-sitter-papyrus",
+      "rev": "c0b273021625c15ba48d0e4c7afac289e69df040",
+      "source_hash": "blake3:83d135ac6b28dcb521b1964844e03a2b3e3465143c3cb4f6175800ec27124259",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "papyrus"
+      ],
+      "status": "maintained"
+    },
     "github.com/bachorp/tree-sitter-varlink@95f420e12b703fdc66cd0c2c46c801fe189a178b": {
       "kind": "git",
       "repo": "https://github.com/bachorp/tree-sitter-varlink",
@@ -1090,6 +1483,32 @@
       "patches": [],
       "languages": [
         "varlink"
+      ],
+      "status": "maintained"
+    },
+    "github.com/bajrangCoder/tree-sitter-sass@fb280c41b070657e4ff4d4e5e6eea6cb19efd9b8": {
+      "kind": "git",
+      "repo": "https://github.com/bajrangCoder/tree-sitter-sass",
+      "rev": "fb280c41b070657e4ff4d4e5e6eea6cb19efd9b8",
+      "source_hash": "blake3:dac0cd186866fb708498edeec465b4567e1432fb6763c5d54e5919d91da882bc",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "sass"
+      ],
+      "status": "maintained"
+    },
+    "github.com/bbannier/tree-sitter-spicy@77c2f0c1bfbf4691fa26556f3bb651d58211fd4f": {
+      "kind": "git",
+      "repo": "https://github.com/bbannier/tree-sitter-spicy",
+      "rev": "77c2f0c1bfbf4691fa26556f3bb651d58211fd4f",
+      "source_hash": "blake3:ee2d90beed8ba89b29612b32da8c1a22a8abd95ffe0df1e876b7b67e95e777c4",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "spicy"
       ],
       "status": "maintained"
     },
@@ -1120,6 +1539,19 @@
       ],
       "status": "maintained"
     },
+    "github.com/bennypowers/tree-sitter-handlebars@6cf6821144efca0ba9327497f0523f5ebc04abef": {
+      "kind": "git",
+      "repo": "https://github.com/bennypowers/tree-sitter-handlebars",
+      "rev": "6cf6821144efca0ba9327497f0523f5ebc04abef",
+      "source_hash": "blake3:2f4a6378f282f1613c73ff7d31c156a4427add66af1e3cc32c05cfffff2b6fac",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "handlebars"
+      ],
+      "status": "maintained"
+    },
     "github.com/benwilliamgraham/tree-sitter-llvm@2914786ae6774d4c4e25a230f4afe16aa68fe1c1": {
       "kind": "git",
       "repo": "https://github.com/benwilliamgraham/tree-sitter-llvm",
@@ -1143,6 +1575,32 @@
       "patches": [],
       "languages": [
         "ghostty"
+      ],
+      "status": "maintained"
+    },
+    "github.com/biomejs/tree-sitter-gritql@ecaec54b30685c23e65013b2f116a1fb65284f2e": {
+      "kind": "git",
+      "repo": "https://github.com/biomejs/tree-sitter-gritql",
+      "rev": "ecaec54b30685c23e65013b2f116a1fb65284f2e",
+      "source_hash": "blake3:4cfcd79a369a3031ae30f03dd93e1bcc5e15f19f3ce89f2e49bdbd008f8583dc",
+      "license": "MIT",
+      "abi": 14,
+      "patches": [],
+      "languages": [
+        "gritql"
+      ],
+      "status": "maintained"
+    },
+    "github.com/briar-systems/mach-tree-sitter@5c3f4fe8693c5b517f67a1d97f276de6405c72ff": {
+      "kind": "git",
+      "repo": "https://github.com/briar-systems/mach-tree-sitter",
+      "rev": "5c3f4fe8693c5b517f67a1d97f276de6405c72ff",
+      "source_hash": "blake3:5c63eb0ca6b061e93da99df5e5d38256bb9e818a10652e003a5a069028e52e21",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "mach"
       ],
       "status": "maintained"
     },
@@ -1208,6 +1666,19 @@
       "patches": [],
       "languages": [
         "cel"
+      ],
+      "status": "maintained"
+    },
+    "github.com/buzz-language/tree-sitter-buzz@0916bf1dc3c17503ea162873100e051467fcbb3d": {
+      "kind": "git",
+      "repo": "https://github.com/buzz-language/tree-sitter-buzz",
+      "rev": "0916bf1dc3c17503ea162873100e051467fcbb3d",
+      "source_hash": "blake3:c587f62e6a5f478cf2d301f9eef0228ec0f9f4172d273ab78abc7b1fea4e322a",
+      "license": "MIT",
+      "abi": 14,
+      "patches": [],
+      "languages": [
+        "buzz"
       ],
       "status": "maintained"
     },
@@ -1290,6 +1761,20 @@
       ],
       "status": "maintained"
     },
+    "github.com/chrislloyd/tree-sitter-hledger/journal@c7163ac06001800f9243857c1cf7adcea39cf70b": {
+      "kind": "git",
+      "repo": "https://github.com/chrislloyd/tree-sitter-hledger",
+      "rev": "c7163ac06001800f9243857c1cf7adcea39cf70b",
+      "directory": "journal",
+      "source_hash": "blake3:041ce94ae07401dfdf69e20389f8b2d83ecb9abdc644e67c6a72d072c55db22e",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "hledger"
+      ],
+      "status": "maintained"
+    },
     "github.com/claytonrcarter/tree-sitter-phpdoc@12d50307e6c02e5f4f876fa6cf2edea1f7808c0d": {
       "kind": "git",
       "repo": "https://github.com/claytonrcarter/tree-sitter-phpdoc",
@@ -1355,6 +1840,19 @@
       ],
       "status": "maintained"
     },
+    "github.com/djee79/tree-sitter-pml@1ea5b91368197969a291cfc87c2a83dbf2dc46fe": {
+      "kind": "git",
+      "repo": "https://github.com/djee79/tree-sitter-pml",
+      "rev": "1ea5b91368197969a291cfc87c2a83dbf2dc46fe",
+      "source_hash": "blake3:391ba82a762fd7ba1ce4657df86be81d03c7b50f905108ed37bbc9021ed15d6b",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "pml"
+      ],
+      "status": "maintained"
+    },
     "github.com/dlr-ft/tree-sitter-picat@ecb6b07d280f2cef8214bc4b999ad83ac1d9205c": {
       "kind": "git",
       "repo": "https://github.com/dlr-ft/tree-sitter-picat",
@@ -1391,6 +1889,19 @@
       "patches": [],
       "languages": [
         "dbml"
+      ],
+      "status": "maintained"
+    },
+    "github.com/eclipse-biscuit/tree-sitter-biscuit@ebdfbb5f98e1655cbd56953c22b7078a0a0a5c28": {
+      "kind": "git",
+      "repo": "https://github.com/eclipse-biscuit/tree-sitter-biscuit",
+      "rev": "ebdfbb5f98e1655cbd56953c22b7078a0a0a5c28",
+      "source_hash": "blake3:5ba3867aebf596a134d60aadb9785f985de0d766f88324cf912ccdc78dcbfa4f",
+      "license": "Apache-2.0",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "biscuit"
       ],
       "status": "maintained"
     },
@@ -1456,6 +1967,32 @@
       "patches": [],
       "languages": [
         "elvish"
+      ],
+      "status": "maintained"
+    },
+    "github.com/ember-tooling/tree-sitter-glimmer-javascript@d9cf7a2f1dad3c6b660148eaf77e955d418fdb8b": {
+      "kind": "git",
+      "repo": "https://github.com/ember-tooling/tree-sitter-glimmer-javascript",
+      "rev": "d9cf7a2f1dad3c6b660148eaf77e955d418fdb8b",
+      "source_hash": "blake3:516508a9faadcafdee050dd6f8af1fc85776c73d91a30e33532a371c6ebc55b5",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "glimmer_javascript"
+      ],
+      "status": "maintained"
+    },
+    "github.com/ember-tooling/tree-sitter-glimmer-typescript@d4485f6d69392428cd8bbb4cbc035ddea5520ad5": {
+      "kind": "git",
+      "repo": "https://github.com/ember-tooling/tree-sitter-glimmer-typescript",
+      "rev": "d4485f6d69392428cd8bbb4cbc035ddea5520ad5",
+      "source_hash": "blake3:c4999060f638b5f3c982229b32072d59c165103ba6618f9d3094c244c6dc45ee",
+      "license": "MIT",
+      "abi": 14,
+      "patches": [],
+      "languages": [
+        "glimmer_typescript"
       ],
       "status": "maintained"
     },
@@ -2009,10 +2546,10 @@
       ],
       "status": "maintained"
     },
-    "github.com/grammar-grove/tree-sitter-cpon@7b86ccc1b5573420f358b7cdb3aae7e3f464d5d6": {
+    "github.com/grammar-grove/tree-sitter-cpon@9ddfb2ea9dacea74b3b5238bf41c77b7b927a547": {
       "kind": "git",
       "repo": "https://github.com/grammar-grove/tree-sitter-cpon",
-      "rev": "7b86ccc1b5573420f358b7cdb3aae7e3f464d5d6",
+      "rev": "9ddfb2ea9dacea74b3b5238bf41c77b7b927a547",
       "source_hash": "blake3:5503760d23c7f27242a30c3fa7e9977cba36776c0064ec67cc7175647b5e63f4",
       "license": "MIT",
       "abi": 15,
@@ -4244,6 +4781,19 @@
       ],
       "status": "maintained"
     },
+    "github.com/griff-rees/tree-sitter-fountain@1fc1af6b6eddfaa6f107cfe383aec50b8e6813b7": {
+      "kind": "git",
+      "repo": "https://github.com/griff-rees/tree-sitter-fountain",
+      "rev": "1fc1af6b6eddfaa6f107cfe383aec50b8e6813b7",
+      "source_hash": "blake3:51b08e3202ba8726cd298e78cb0445b8ab00d07c85e4142599d8767bf1fc6ed5",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "fountain"
+      ],
+      "status": "maintained"
+    },
     "github.com/gruhn/tree-sitter-quint@228f411597d2001c8f1fefb25f692007e4b5ea77": {
       "kind": "git",
       "repo": "https://github.com/gruhn/tree-sitter-quint",
@@ -4283,6 +4833,47 @@
       ],
       "status": "maintained"
     },
+    "github.com/harumiWeb/tree-sitter-vba/vb6@ec6e767a4ea943ae069dd36ff5ffc40897575096": {
+      "kind": "git",
+      "repo": "https://github.com/harumiWeb/tree-sitter-vba",
+      "rev": "ec6e767a4ea943ae069dd36ff5ffc40897575096",
+      "directory": "vb6",
+      "source_hash": "blake3:8a717e4f52b98bbf45a254bae0b5dcd0cf0a2976b77633654fe1346052e74c10",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "vb6"
+      ],
+      "status": "maintained"
+    },
+    "github.com/harumiWeb/tree-sitter-vba/vba@ec6e767a4ea943ae069dd36ff5ffc40897575096": {
+      "kind": "git",
+      "repo": "https://github.com/harumiWeb/tree-sitter-vba",
+      "rev": "ec6e767a4ea943ae069dd36ff5ffc40897575096",
+      "directory": "vba",
+      "source_hash": "blake3:dceda92a8da3bb46d4b6878a8081bb9ef4aedce8ccf595eada793ab7ecdc326b",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "vba"
+      ],
+      "status": "maintained"
+    },
+    "github.com/hath995/tree-sitter-dafny@8085572ab23ba703a1f5c1cf753136a3508c68a6": {
+      "kind": "git",
+      "repo": "https://github.com/hath995/tree-sitter-dafny",
+      "rev": "8085572ab23ba703a1f5c1cf753136a3508c68a6",
+      "source_hash": "blake3:15dd5954e21466cbcdb09c734f46bc81e56fd917ab814de70f53056ea55e55d3",
+      "license": "MIT",
+      "abi": 14,
+      "patches": [],
+      "languages": [
+        "dafny"
+      ],
+      "status": "maintained"
+    },
     "github.com/heshanpadmasiri/tree-sitter-ballerina@771a918fd214cd8759a715f4b2db032414022fc5": {
       "kind": "git",
       "repo": "https://github.com/heshanpadmasiri/tree-sitter-ballerina",
@@ -4293,6 +4884,19 @@
       "patches": [],
       "languages": [
         "ballerina"
+      ],
+      "status": "maintained"
+    },
+    "github.com/holy-tao/tree-sitter-autohotkey@10be0bfa368a7726149d22f6a67badb3a11a8530": {
+      "kind": "git",
+      "repo": "https://github.com/holy-tao/tree-sitter-autohotkey",
+      "rev": "10be0bfa368a7726149d22f6a67badb3a11a8530",
+      "source_hash": "blake3:cc1d104f53c5efbe34733f4640b26c72baa6f46b389dca4a00630b3b7cb7b859",
+      "license": "Unlicense",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "autohotkey"
       ],
       "status": "maintained"
     },
@@ -4319,6 +4923,34 @@
       "patches": [],
       "languages": [
         "smithy"
+      ],
+      "status": "maintained"
+    },
+    "github.com/intersystems/tree-sitter-objectscript/objectscript_routine@d9db1f079cf21a3ad1ad639541a6170382622e65": {
+      "kind": "git",
+      "repo": "https://github.com/intersystems/tree-sitter-objectscript",
+      "rev": "d9db1f079cf21a3ad1ad639541a6170382622e65",
+      "directory": "objectscript_routine",
+      "source_hash": "blake3:475abd0a8cacba2b6fc0ac22cf5beb498ba129eb7e90ada95bcb43de402cc6d0",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "objectscript_routine"
+      ],
+      "status": "maintained"
+    },
+    "github.com/intersystems/tree-sitter-objectscript/udl@d9db1f079cf21a3ad1ad639541a6170382622e65": {
+      "kind": "git",
+      "repo": "https://github.com/intersystems/tree-sitter-objectscript",
+      "rev": "d9db1f079cf21a3ad1ad639541a6170382622e65",
+      "directory": "udl",
+      "source_hash": "blake3:72a3553466b2a3dc9732b6b18bd5cd3f175f81a49fb0c9cbf163b47f031ab716",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "objectscript_udl"
       ],
       "status": "maintained"
     },
@@ -4350,6 +4982,19 @@
       ],
       "status": "maintained"
     },
+    "github.com/ivantokar/tree-sitter-stencil@38cc8ef28824f3368680836edabafb997aef60c1": {
+      "kind": "git",
+      "repo": "https://github.com/ivantokar/tree-sitter-stencil",
+      "rev": "38cc8ef28824f3368680836edabafb997aef60c1",
+      "source_hash": "blake3:98624341c7fd84bec5c32a9012055d8c14b132fcb56b89e393433dead9fa02eb",
+      "license": "MIT",
+      "abi": 14,
+      "patches": [],
+      "languages": [
+        "stencil"
+      ],
+      "status": "maintained"
+    },
     "github.com/ix-infrastructure/tree-sitter-sas@657dde82c9a81d3f4fdd792be3b5042d600e0322": {
       "kind": "git",
       "repo": "https://github.com/ix-infrastructure/tree-sitter-sas",
@@ -4360,6 +5005,45 @@
       "patches": [],
       "languages": [
         "sas"
+      ],
+      "status": "maintained"
+    },
+    "github.com/jasmin-lang/tree-sitter-jasmin@4e678d93d80f4e698a540981008bb44c105ffeff": {
+      "kind": "git",
+      "repo": "https://github.com/jasmin-lang/tree-sitter-jasmin",
+      "rev": "4e678d93d80f4e698a540981008bb44c105ffeff",
+      "source_hash": "blake3:17b6edf7e53d88837a186abad7a806db7b703daa43dc859fdc2413bf27c562c8",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "jasmin"
+      ],
+      "status": "maintained"
+    },
+    "github.com/jatkinson1000/tree-sitter-cdl@8847828a7ffda449342a58d49cf8cff9b58dae39": {
+      "kind": "git",
+      "repo": "https://github.com/jatkinson1000/tree-sitter-cdl",
+      "rev": "8847828a7ffda449342a58d49cf8cff9b58dae39",
+      "source_hash": "blake3:12a3bb968a2f5c98e366cbdb93136ca62e4e705fdb812f96b2ca11c82d8b42bd",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "cdl"
+      ],
+      "status": "maintained"
+    },
+    "github.com/jjx-lab/tree-sitter-maud@26bda3741cf764f68d6ecc8dcfd5a5a6f6aaaf5e": {
+      "kind": "git",
+      "repo": "https://github.com/jjx-lab/tree-sitter-maud",
+      "rev": "26bda3741cf764f68d6ecc8dcfd5a5a6f6aaaf5e",
+      "source_hash": "blake3:cca6e7d80b3cb50fa489645baa442871a97af664ce5aa2bbffe3cf344ca61c3f",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "maud"
       ],
       "status": "maintained"
     },
@@ -4402,6 +5086,19 @@
       ],
       "status": "maintained"
     },
+    "github.com/jossephus/tree-sitter-wren@d408dd2fe143212608979ec9b0f5fbd2bc8dd2b3": {
+      "kind": "git",
+      "repo": "https://github.com/jossephus/tree-sitter-wren",
+      "rev": "d408dd2fe143212608979ec9b0f5fbd2bc8dd2b3",
+      "source_hash": "blake3:987bc46c237f287157a11d88e443ebacdddb88c74cbca681feb084726a3b2e68",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "wren"
+      ],
+      "status": "maintained"
+    },
     "github.com/jpt13653903/tree-sitter-vhdl@2c1f70a3d2fdfb5828fb87d11df58822a1d642bd": {
       "kind": "git",
       "repo": "https://github.com/jpt13653903/tree-sitter-vhdl",
@@ -4425,6 +5122,19 @@
       "patches": [],
       "languages": [
         "ini"
+      ],
+      "status": "maintained"
+    },
+    "github.com/juxt/tree-sitter-allium@1ff997766e298071620634bb447dbce882a673a4": {
+      "kind": "git",
+      "repo": "https://github.com/juxt/tree-sitter-allium",
+      "rev": "1ff997766e298071620634bb447dbce882a673a4",
+      "source_hash": "blake3:3aca35f715b97203ea7bd40d83d341b3bb77595ec17c74a55c9a544700a1768d",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "allium"
       ],
       "status": "maintained"
     },
@@ -4503,6 +5213,32 @@
       "patches": [],
       "languages": [
         "slim"
+      ],
+      "status": "maintained"
+    },
+    "github.com/kong-LrYz/tree-sitter-isabelle@569a2b2923d6106c9848035be61a2a153920ef79": {
+      "kind": "git",
+      "repo": "https://github.com/kong-LrYz/tree-sitter-isabelle",
+      "rev": "569a2b2923d6106c9848035be61a2a153920ef79",
+      "source_hash": "blake3:931a8a9e1fb32cb6fd230d9b45577e25aaf3efa432cceaeb2feee0d0219d8453",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "isabelle"
+      ],
+      "status": "maintained"
+    },
+    "github.com/kristoferssolo/tree-sitter-bruno@ae487d53546e6d8a279feb40037c5c6b004765e0": {
+      "kind": "git",
+      "repo": "https://github.com/kristoferssolo/tree-sitter-bruno",
+      "rev": "ae487d53546e6d8a279feb40037c5c6b004765e0",
+      "source_hash": "blake3:1dd24ef4b8a31b9730715788e884c5df9d88aeb9b7f5a6bcf43b4e8278dcd05a",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "bruno"
       ],
       "status": "maintained"
     },
@@ -4626,6 +5362,19 @@
       ],
       "status": "maintained"
     },
+    "github.com/little-bonsai/tree-sitter-ink@32f770f36abc80f5429257075e89030cba3dc469": {
+      "kind": "git",
+      "repo": "https://github.com/little-bonsai/tree-sitter-ink",
+      "rev": "32f770f36abc80f5429257075e89030cba3dc469",
+      "source_hash": "blake3:016c5eb272a54f53504c8dc5a2309aa2c4edb6546268879354da2e93cef5e19e",
+      "license": "Apache-2.0",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "ink"
+      ],
+      "status": "maintained"
+    },
     "github.com/little-bonsai/tree-sitter-werk@92b0f7fe98465c4c435794a58e961306193d1c1e": {
       "kind": "git",
       "repo": "https://github.com/little-bonsai/tree-sitter-werk",
@@ -4636,6 +5385,59 @@
       "patches": [],
       "languages": [
         "werk"
+      ],
+      "status": "maintained"
+    },
+    "github.com/lolow/tree-sitter-gams@58c288ce912062caa2cb0a24906d3d13482934ec": {
+      "kind": "git",
+      "repo": "https://github.com/lolow/tree-sitter-gams",
+      "rev": "58c288ce912062caa2cb0a24906d3d13482934ec",
+      "source_hash": "blake3:4e429915fb12d072d1149e3918d48e8c05841d6ab6861b9daaf60a278ddb009d",
+      "license": "Apache-2.0",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "gams"
+      ],
+      "status": "maintained"
+    },
+    "github.com/lpnh/tree-sitter-askama@25bf80e9a719862bf020177525baee70e682749d": {
+      "kind": "git",
+      "repo": "https://github.com/lpnh/tree-sitter-askama",
+      "rev": "25bf80e9a719862bf020177525baee70e682749d",
+      "source_hash": "blake3:0942871837397a5093b20593ff874793a89c2b596bae77a7d6beba1eb4bf51d7",
+      "license": "Unlicense",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "askama"
+      ],
+      "status": "maintained"
+    },
+    "github.com/luizdemilon/tree-sitter-shen/grammar@6730d68dd22c8727deb7e81320c995d3f83f1a7f": {
+      "kind": "git",
+      "repo": "https://github.com/luizdemilon/tree-sitter-shen",
+      "rev": "6730d68dd22c8727deb7e81320c995d3f83f1a7f",
+      "directory": "grammar",
+      "source_hash": "blake3:ecf896d95eb0e6a45ce8626fa666b6fcd930949a2767d35326e32124784bcd2d",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "shen"
+      ],
+      "status": "maintained"
+    },
+    "github.com/lupomikti/tree-sitter-migoto@8695aab48f97c6075907d55cc06f8e5c5064c535": {
+      "kind": "git",
+      "repo": "https://github.com/lupomikti/tree-sitter-migoto",
+      "rev": "8695aab48f97c6075907d55cc06f8e5c5064c535",
+      "source_hash": "blake3:b352854faf9dc82d55ba9faacc43d7ecb6933d7e30e31b8d0109993cfa4dd63c",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "migoto"
       ],
       "status": "maintained"
     },
@@ -4665,6 +5467,32 @@
       ],
       "status": "maintained"
     },
+    "github.com/martynovs/tree-sitter-likec4@a679f35058772a53e41cff900576b006a4560c1b": {
+      "kind": "git",
+      "repo": "https://github.com/martynovs/tree-sitter-likec4",
+      "rev": "a679f35058772a53e41cff900576b006a4560c1b",
+      "source_hash": "blake3:05c715cd045114ed9ca168cf6aef5eaee9d82ab01954d16586dd062d1018d4b8",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "likec4"
+      ],
+      "status": "maintained"
+    },
+    "github.com/masc-ucsc/tree-sitter-pyrope@16662196e3d62e9678e11732dec6271e93261ad3": {
+      "kind": "git",
+      "repo": "https://github.com/masc-ucsc/tree-sitter-pyrope",
+      "rev": "16662196e3d62e9678e11732dec6271e93261ad3",
+      "source_hash": "blake3:e38ae95a7008e4ca4e4d5fe8b65591abf6621248e558a55174016db44a7bf6b3",
+      "license": "BSD-3-Clause",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "pyrope"
+      ],
+      "status": "maintained"
+    },
     "github.com/matoous/tree-sitter-fga@b17d4593107baea124197bc8a034579c90e9ff12": {
       "kind": "git",
       "repo": "https://github.com/matoous/tree-sitter-fga",
@@ -4675,6 +5503,32 @@
       "patches": [],
       "languages": [
         "fga"
+      ],
+      "status": "maintained"
+    },
+    "github.com/matthesjh/tree-sitter-curry@a05cf3ac5cdcaf47f0c1386ed357701d6973097b": {
+      "kind": "git",
+      "repo": "https://github.com/matthesjh/tree-sitter-curry",
+      "rev": "a05cf3ac5cdcaf47f0c1386ed357701d6973097b",
+      "source_hash": "blake3:6ef0c7641ae7e2530da57ae9e54055f3e7c1f37f9d5e8eb167f10cf1beac5a96",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "curry"
+      ],
+      "status": "maintained"
+    },
+    "github.com/mdn/tree-sitter-mdn@c1b307fcd1ca825698fb71cb40999b32764fefe8": {
+      "kind": "git",
+      "repo": "https://github.com/mdn/tree-sitter-mdn",
+      "rev": "c1b307fcd1ca825698fb71cb40999b32764fefe8",
+      "source_hash": "blake3:090644b1b749dbe87e93435f3a4b2b729f94781da4718a4b78cb9cababfa202f",
+      "license": "MIT",
+      "abi": 14,
+      "patches": [],
+      "languages": [
+        "mdn"
       ],
       "status": "maintained"
     },
@@ -4758,6 +5612,19 @@
       ],
       "status": "maintained"
     },
+    "github.com/mskelton/tree-sitter-mql5@3e4c4fdc5d42b1ec650bf5e6b5464017d05bcccf": {
+      "kind": "git",
+      "repo": "https://github.com/mskelton/tree-sitter-mql5",
+      "rev": "3e4c4fdc5d42b1ec650bf5e6b5464017d05bcccf",
+      "source_hash": "blake3:d64a2fed1277a44d178dcb9b7dced3a3a3120963f160fa6637611bff97b1758f",
+      "license": "ISC",
+      "abi": 14,
+      "patches": [],
+      "languages": [
+        "mql5"
+      ],
+      "status": "maintained"
+    },
     "github.com/mskelton/tree-sitter-styled@319cdcaa0346ba6db668a222d938e5c3569e2a51": {
       "kind": "git",
       "repo": "https://github.com/mskelton/tree-sitter-styled",
@@ -4771,6 +5638,19 @@
       ],
       "status": "maintained"
     },
+    "github.com/nbeibitov/tree-sitter-plplus@3fe17d86ac4dacc18b1533cfe86a53555e6bda07": {
+      "kind": "git",
+      "repo": "https://github.com/nbeibitov/tree-sitter-plplus",
+      "rev": "3fe17d86ac4dacc18b1533cfe86a53555e6bda07",
+      "source_hash": "blake3:00741dd6b1afa43cd2de0af052315084eb5b013e71a34d5c966d9dd38880faaf",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "plplus"
+      ],
+      "status": "maintained"
+    },
     "github.com/neovim/tree-sitter-vimdoc@b2d85c1f9d6a756d1d594c49f20cf1a6ee0da03a": {
       "kind": "git",
       "repo": "https://github.com/neovim/tree-sitter-vimdoc",
@@ -4781,6 +5661,33 @@
       "patches": [],
       "languages": [
         "vimdoc"
+      ],
+      "status": "maintained"
+    },
+    "github.com/nextflow-io/tree-sitter-nextflow@b27430d88bf201d559dc1be426988388da8e5a54": {
+      "kind": "git",
+      "repo": "https://github.com/nextflow-io/tree-sitter-nextflow",
+      "rev": "b27430d88bf201d559dc1be426988388da8e5a54",
+      "source_hash": "blake3:4b7ecf053587abbec3d9bedeb06fcf382a7cf90f53f2f807d373f14623b8b6a5",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "nextflow"
+      ],
+      "status": "maintained"
+    },
+    "github.com/ngalaiko/tree-sitter-go-template/dialects/helm@06b2fd2ac32a7be71cdcf925eeeb868a68e2acde": {
+      "kind": "git",
+      "repo": "https://github.com/ngalaiko/tree-sitter-go-template",
+      "rev": "06b2fd2ac32a7be71cdcf925eeeb868a68e2acde",
+      "directory": "dialects/helm",
+      "source_hash": "blake3:dbc6004d17270b76e611d4c4887ca8b7f54ee516097cf855a40795388ccff32f",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "helm"
       ],
       "status": "maintained"
     },
@@ -4810,6 +5717,19 @@
       ],
       "status": "maintained"
     },
+    "github.com/njank/tree-sitter-plsql@c22a1beb528690ead578d0e80c32486d084371f0": {
+      "kind": "git",
+      "repo": "https://github.com/njank/tree-sitter-plsql",
+      "rev": "c22a1beb528690ead578d0e80c32486d084371f0",
+      "source_hash": "blake3:550b32af645cbd431d6f59c5e62597553dccd223c54f5135714c9a414738d5a1",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "plsql"
+      ],
+      "status": "maintained"
+    },
     "github.com/nolanlwin/tree-sitter-cobol@6f1a60ad52b52ccb5e794985454c6743531f17d7": {
       "kind": "git",
       "repo": "https://github.com/nolanlwin/tree-sitter-cobol",
@@ -4833,6 +5753,19 @@
       "patches": [],
       "languages": [
         "ohm"
+      ],
+      "status": "maintained"
+    },
+    "github.com/ntsk/tree-sitter-vcl@13f1ed8601543762c01925362420537acf78c8f3": {
+      "kind": "git",
+      "repo": "https://github.com/ntsk/tree-sitter-vcl",
+      "rev": "13f1ed8601543762c01925362420537acf78c8f3",
+      "source_hash": "blake3:fb58027948a711f82b840bb98d74f85dd48e15c645d32ecf3069c4ddd3b10d02",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "vcl"
       ],
       "status": "maintained"
     },
@@ -4875,6 +5808,60 @@
       ],
       "status": "maintained"
     },
+    "github.com/nwhetsell/tree-sitter-lilypond/lilypond-scheme@df1d45eca6b29158760cce484bed0ab402e50829": {
+      "kind": "git",
+      "repo": "https://github.com/nwhetsell/tree-sitter-lilypond",
+      "rev": "df1d45eca6b29158760cce484bed0ab402e50829",
+      "directory": "lilypond-scheme",
+      "source_hash": "blake3:7ae8246c0a109078ce7a6ca8e2da48c415abb2459583964db613b62a46c8694b",
+      "license": "MIT",
+      "abi": 14,
+      "patches": [],
+      "languages": [
+        "lilypond_scheme"
+      ],
+      "status": "maintained"
+    },
+    "github.com/nwhetsell/tree-sitter-lilypond/lilypond@df1d45eca6b29158760cce484bed0ab402e50829": {
+      "kind": "git",
+      "repo": "https://github.com/nwhetsell/tree-sitter-lilypond",
+      "rev": "df1d45eca6b29158760cce484bed0ab402e50829",
+      "directory": "lilypond",
+      "source_hash": "blake3:39c5effceb4e0b17f964bbcafe0f95bc7dd342b6512a330fa3b4c1ee222aa4e0",
+      "license": "MIT",
+      "abi": 14,
+      "patches": [],
+      "languages": [
+        "lilypond"
+      ],
+      "status": "maintained"
+    },
+    "github.com/ocaml-dune/tree-sitter-dune@85420ce227000091fe759add76f73d088f6b79c4": {
+      "kind": "git",
+      "repo": "https://github.com/ocaml-dune/tree-sitter-dune",
+      "rev": "85420ce227000091fe759add76f73d088f6b79c4",
+      "source_hash": "blake3:fa47b39d3fd759a2dea2f271b2b61f5ee61a889524bb704192472344f5abeaf1",
+      "license": "MIT",
+      "abi": 14,
+      "patches": [],
+      "languages": [
+        "dune"
+      ],
+      "status": "maintained"
+    },
+    "github.com/olehermanse/tree-sitter-cfengine@658e816515ea8e91e19f1615e27e0ba72aa64c16": {
+      "kind": "git",
+      "repo": "https://github.com/olehermanse/tree-sitter-cfengine",
+      "rev": "658e816515ea8e91e19f1615e27e0ba72aa64c16",
+      "source_hash": "blake3:35a6aa16f5a86c37a91a0706cd24ecd8048487824bef5c3e75e44326b71cc9ef",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "cfengine"
+      ],
+      "status": "maintained"
+    },
     "github.com/omertuc/tree-sitter-go-work@949a8a470559543857a62102c84700d291fc984c": {
       "kind": "git",
       "repo": "https://github.com/omertuc/tree-sitter-go-work",
@@ -4885,6 +5872,19 @@
       "patches": [],
       "languages": [
         "gowork"
+      ],
+      "status": "maintained"
+    },
+    "github.com/omnetpp/tree-sitter-ned@6c0664c9f3db1fe96d2c2837b451e3aaa90b23b1": {
+      "kind": "git",
+      "repo": "https://github.com/omnetpp/tree-sitter-ned",
+      "rev": "6c0664c9f3db1fe96d2c2837b451e3aaa90b23b1",
+      "source_hash": "blake3:41835da6a167b6fc8be9b50c1e5488c563de1425685f6104cc28bbd30de5f987",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "ned"
       ],
       "status": "maintained"
     },
@@ -4911,6 +5911,46 @@
       "patches": [],
       "languages": [
         "robots_txt"
+      ],
+      "status": "maintained"
+    },
+    "github.com/open-goal/tree-sitter-opengoal@3333640fe4cedf04e02ddc3dbdcd180d8f9f04f7": {
+      "kind": "git",
+      "repo": "https://github.com/open-goal/tree-sitter-opengoal",
+      "rev": "3333640fe4cedf04e02ddc3dbdcd180d8f9f04f7",
+      "source_hash": "blake3:6d14d83fe9c0a83732cc53bf94023a8a0facaa282c0c706e5e683c845ad151ff",
+      "license": "MIT",
+      "abi": 14,
+      "patches": [],
+      "languages": [
+        "opengoal"
+      ],
+      "status": "maintained"
+    },
+    "github.com/palmcivet/kiwi-vscode/tree-sitter-kiwi@120affa954a0c190b801b8eeb7bb746ece1bda18": {
+      "kind": "git",
+      "repo": "https://github.com/palmcivet/kiwi-vscode",
+      "rev": "120affa954a0c190b801b8eeb7bb746ece1bda18",
+      "directory": "tree-sitter-kiwi",
+      "source_hash": "blake3:c656b0eaaca0db4e873fb6eeac20ef35e336fb1c6550c8722c4441641b830977",
+      "license": "MIT",
+      "abi": 14,
+      "patches": [],
+      "languages": [
+        "kiwi"
+      ],
+      "status": "maintained"
+    },
+    "github.com/pawnkit/tree-sitter-pawn@211691ef5277b829af87879f0cc08f0a1d83428f": {
+      "kind": "git",
+      "repo": "https://github.com/pawnkit/tree-sitter-pawn",
+      "rev": "211691ef5277b829af87879f0cc08f0a1d83428f",
+      "source_hash": "blake3:3b953a69716766ff2510c9db2b2e2ee1c489e42809e2cea480dbd3ba4abaff0f",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "pawn"
       ],
       "status": "maintained"
     },
@@ -4950,6 +5990,19 @@
       "patches": [],
       "languages": [
         "dotenv"
+      ],
+      "status": "maintained"
+    },
+    "github.com/potassco/tree-sitter-clingo@ce10d87a1b3fa7a940e789904ac9535329c2c026": {
+      "kind": "git",
+      "repo": "https://github.com/potassco/tree-sitter-clingo",
+      "rev": "ce10d87a1b3fa7a940e789904ac9535329c2c026",
+      "source_hash": "blake3:f6ba2062320116057a7891974a8b7ffbda16ead89c62511a239a00618c596659",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "clingo"
       ],
       "status": "maintained"
     },
@@ -5031,6 +6084,58 @@
       ],
       "status": "maintained"
     },
+    "github.com/rcl-lang/tree-sitter-rcl@325ab83bbc7099e9696e07e65a7efaad4a46ecce": {
+      "kind": "git",
+      "repo": "https://github.com/rcl-lang/tree-sitter-rcl",
+      "rev": "325ab83bbc7099e9696e07e65a7efaad4a46ecce",
+      "source_hash": "blake3:ce02035710f66503289e6b6fda8279b5698033fee00bf01e78df635f5ceafd58",
+      "license": "Apache-2.0",
+      "abi": 14,
+      "patches": [],
+      "languages": [
+        "rcl"
+      ],
+      "status": "maintained"
+    },
+    "github.com/red/tree-sitter-red@0625c39db2780453856fc513b1ef0c6009fd6f6c": {
+      "kind": "git",
+      "repo": "https://github.com/red/tree-sitter-red",
+      "rev": "0625c39db2780453856fc513b1ef0c6009fd6f6c",
+      "source_hash": "blake3:50645709f6949afe6dde50fc2de0837a2d18e37ab352bcb1f408414bde46953a",
+      "license": "Apache-2.0",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "red"
+      ],
+      "status": "maintained"
+    },
+    "github.com/rems-project/tree-sitter-cn@1a002801194095f6f5c4c5f250823ff50f32b075": {
+      "kind": "git",
+      "repo": "https://github.com/rems-project/tree-sitter-cn",
+      "rev": "1a002801194095f6f5c4c5f250823ff50f32b075",
+      "source_hash": "blake3:d2ca963cfe6938e5004d51c21c28c3bc24a0fafecd0054342d012db3ae2e4ab1",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "cn"
+      ],
+      "status": "maintained"
+    },
+    "github.com/renzepost/tree-sitter-dataform@23f0bc2947768104f3825eaffe86b296c619fc48": {
+      "kind": "git",
+      "repo": "https://github.com/renzepost/tree-sitter-dataform",
+      "rev": "23f0bc2947768104f3825eaffe86b296c619fc48",
+      "source_hash": "blake3:d31522f5332a5f5197ff9954848831ba267615b9be80a5c138538e7e6b086956",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "dataform"
+      ],
+      "status": "maintained"
+    },
     "github.com/rescript-lang/tree-sitter-rescript@d23cd687d509a5f8adeda8207bae71f704da7c5b": {
       "kind": "git",
       "repo": "https://github.com/rescript-lang/tree-sitter-rescript",
@@ -5057,6 +6162,19 @@
       ],
       "status": "maintained"
     },
+    "github.com/rmuir/tree-sitter-ghactions@7a9cf6e0b4276fda6b28ee5c0261fad2bc25e5c8": {
+      "kind": "git",
+      "repo": "https://github.com/rmuir/tree-sitter-ghactions",
+      "rev": "7a9cf6e0b4276fda6b28ee5c0261fad2bc25e5c8",
+      "source_hash": "blake3:a9d352269e9b4b6649c9123e06614e05e71df15a4bc1ae0d07b55aa0113a4950",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "ghactions"
+      ],
+      "status": "maintained"
+    },
     "github.com/rmuir/tree-sitter-javadoc@13287f1ea408d1f3a7f88b7fcc72c2b4e64e3e0f": {
       "kind": "git",
       "repo": "https://github.com/rmuir/tree-sitter-javadoc",
@@ -5067,6 +6185,19 @@
       "patches": [],
       "languages": [
         "javadoc"
+      ],
+      "status": "maintained"
+    },
+    "github.com/rockide/tree-sitter-mcfunction@a6667734c8022fb93398e429260309fc104d9e9a": {
+      "kind": "git",
+      "repo": "https://github.com/rockide/tree-sitter-mcfunction",
+      "rev": "a6667734c8022fb93398e429260309fc104d9e9a",
+      "source_hash": "blake3:4b7476d982a9f8c0453aa1ef94c15b162adaddaa6b70b0e033f911305d7e4d68",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "mcfunction"
       ],
       "status": "maintained"
     },
@@ -5135,6 +6266,19 @@
       ],
       "status": "maintained"
     },
+    "github.com/secure-foundations/tree-sitter-verus@0c939ef2ec0a188c3cf24518474fb8082db02ec4": {
+      "kind": "git",
+      "repo": "https://github.com/secure-foundations/tree-sitter-verus",
+      "rev": "0c939ef2ec0a188c3cf24518474fb8082db02ec4",
+      "source_hash": "blake3:4f4ca550ba5e3ca4f27b280b5d926faf01d6a9ca89a4154354a14b1a00db6831",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "verus"
+      ],
+      "status": "maintained"
+    },
     "github.com/sgruszka/tree-sitter-bpftrace@e745eba28a0fea926693051b26e7b4214b4693e5": {
       "kind": "git",
       "repo": "https://github.com/sgruszka/tree-sitter-bpftrace",
@@ -5145,6 +6289,32 @@
       "patches": [],
       "languages": [
         "bpftrace"
+      ],
+      "status": "maintained"
+    },
+    "github.com/sh-cho/tree-sitter-fluentbit@b81574f8d61c34a69d4d4a894e1f70314f381876": {
+      "kind": "git",
+      "repo": "https://github.com/sh-cho/tree-sitter-fluentbit",
+      "rev": "b81574f8d61c34a69d4d4a894e1f70314f381876",
+      "source_hash": "blake3:e45bfcb6dc974df1d4e38a5eec29bdaeeb374fd7db0c426f09b5cd93d92accfe",
+      "license": "MIT",
+      "abi": 14,
+      "patches": [],
+      "languages": [
+        "fluentbit"
+      ],
+      "status": "maintained"
+    },
+    "github.com/shrimpza/tree-sitter-unrealscript@549562dca97605c9e1c35b137edb3cad81a9b2a7": {
+      "kind": "git",
+      "repo": "https://github.com/shrimpza/tree-sitter-unrealscript",
+      "rev": "549562dca97605c9e1c35b137edb3cad81a9b2a7",
+      "source_hash": "blake3:1ac2d91a6bf833ec6ba92f9514ebb17745723fa39968091a8d70b046f4f26c4f",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "unrealscript"
       ],
       "status": "maintained"
     },
@@ -5174,6 +6344,20 @@
       ],
       "status": "maintained"
     },
+    "github.com/sinon/tree-sitter-structurizr/crates/strz-grammar@301152e1207534e792c0cd0aaea3436e2e26984c": {
+      "kind": "git",
+      "repo": "https://github.com/sinon/tree-sitter-structurizr",
+      "rev": "301152e1207534e792c0cd0aaea3436e2e26984c",
+      "directory": "crates/strz-grammar",
+      "source_hash": "blake3:aee3a5288415eabcae01c240b7b2c14bfeabf23b684f9950e1367836a7457763",
+      "license": "MIT OR Apache-2.0",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "structurizr"
+      ],
+      "status": "maintained"
+    },
     "github.com/slint-ui/tree-sitter-slint@0571ad2fddb0079bb5d0dc849a49ca872e21c954": {
       "kind": "git",
       "repo": "https://github.com/slint-ui/tree-sitter-slint",
@@ -5184,6 +6368,32 @@
       "patches": [],
       "languages": [
         "slint"
+      ],
+      "status": "maintained"
+    },
+    "github.com/smrtrfszm/tree-sitter-blueprint@1c25cd894743c29c9f020bcc09a379b94ee8e209": {
+      "kind": "git",
+      "repo": "https://github.com/smrtrfszm/tree-sitter-blueprint",
+      "rev": "1c25cd894743c29c9f020bcc09a379b94ee8e209",
+      "source_hash": "blake3:2375625df7b4e2c1793bf38a790f8f2698458224bc55845f2ba4357033ec9ac7",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "blueprint"
+      ],
+      "status": "maintained"
+    },
+    "github.com/sonnyfalk/tree-sitter-dataflex@84e63002bbc077c33d6f2f44ba6b1c16cafd31ad": {
+      "kind": "git",
+      "repo": "https://github.com/sonnyfalk/tree-sitter-dataflex",
+      "rev": "84e63002bbc077c33d6f2f44ba6b1c16cafd31ad",
+      "source_hash": "blake3:dd0fcf873a0cd95d0d54c117c63f93af3e8d880bf88c3b1c3a5b99a627565290",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "dataflex"
       ],
       "status": "maintained"
     },
@@ -5239,6 +6449,32 @@
       ],
       "status": "maintained"
     },
+    "github.com/sumit-m/tree-sitter-autoit@80244665fab268bf3adc32201f018bf4d201d02a": {
+      "kind": "git",
+      "repo": "https://github.com/sumit-m/tree-sitter-autoit",
+      "rev": "80244665fab268bf3adc32201f018bf4d201d02a",
+      "source_hash": "blake3:0578b6a1e5c77be15f39cb7fff78341c3b8b5a6f2b8a18b88bccf33ce385e460",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "autoit"
+      ],
+      "status": "maintained"
+    },
+    "github.com/surrealdb/surrealql-tree-sitter@329dcec0a057e4bc25d71e2c97e16c391573ecb0": {
+      "kind": "git",
+      "repo": "https://github.com/surrealdb/surrealql-tree-sitter",
+      "rev": "329dcec0a057e4bc25d71e2c97e16c391573ecb0",
+      "source_hash": "blake3:1d4365ecd9df269067942a0d15743dd0bcf1b9a30ed603807908850ec1799f33",
+      "license": "Apache-2.0",
+      "abi": 14,
+      "patches": [],
+      "languages": [
+        "surrealql"
+      ],
+      "status": "maintained"
+    },
     "github.com/tact-lang/tree-sitter-tact@1c689f0a8bbe5910db628a62bfc26d37f54bf9be": {
       "kind": "git",
       "repo": "https://github.com/tact-lang/tree-sitter-tact",
@@ -5265,6 +6501,19 @@
       ],
       "status": "maintained"
     },
+    "github.com/talonhub/tree-sitter-talon@292515921c4bc50cd3dd2df833d2fd773265994c": {
+      "kind": "git",
+      "repo": "https://github.com/talonhub/tree-sitter-talon",
+      "rev": "292515921c4bc50cd3dd2df833d2fd773265994c",
+      "source_hash": "blake3:7d8f9207c36a97964e50f6cb84423a180f2bb170f351c41afc858cb899d7484c",
+      "license": "MIT",
+      "abi": 14,
+      "patches": [],
+      "languages": [
+        "talon"
+      ],
+      "status": "maintained"
+    },
     "github.com/tenzir/tree-sitter-tql@ee34f433e42dfe9222b26c9b75172fee18f8dfac": {
       "kind": "git",
       "repo": "https://github.com/tenzir/tree-sitter-tql",
@@ -5275,6 +6524,45 @@
       "patches": [],
       "languages": [
         "tql"
+      ],
+      "status": "maintained"
+    },
+    "github.com/teunreyniers/tree-sitter-structured-text@cd7ed70495c3529790a065a008d00972525d7849": {
+      "kind": "git",
+      "repo": "https://github.com/teunreyniers/tree-sitter-structured-text",
+      "rev": "cd7ed70495c3529790a065a008d00972525d7849",
+      "source_hash": "blake3:83d9f25779fe3eef89fae751a67d8127e96a5e3571f966999952a087a90ceb7f",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "structured_text"
+      ],
+      "status": "maintained"
+    },
+    "github.com/teyfix/tree-sitter-bloblang@e9c31637f64d42e1aeedc2b0c0e7b5568c85a627": {
+      "kind": "git",
+      "repo": "https://github.com/teyfix/tree-sitter-bloblang",
+      "rev": "e9c31637f64d42e1aeedc2b0c0e7b5568c85a627",
+      "source_hash": "blake3:c37aac27cf12e4e4d9f780ce95cfde747cd04ec7ee28f36e450f6cc8b858e578",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "bloblang"
+      ],
+      "status": "maintained"
+    },
+    "github.com/thacuber2a03/tree-sitter-umka@78a4c27f63cadb2ec5adfb67f082a9f7f16660d1": {
+      "kind": "git",
+      "repo": "https://github.com/thacuber2a03/tree-sitter-umka",
+      "rev": "78a4c27f63cadb2ec5adfb67f082a9f7f16660d1",
+      "source_hash": "blake3:a456416f25fafd7027223dd46cc8d11315612174213e65042c09652539f5f509",
+      "license": "MIT",
+      "abi": 14,
+      "patches": [],
+      "languages": [
+        "umka"
       ],
       "status": "maintained"
     },
@@ -5317,6 +6605,19 @@
       ],
       "status": "maintained"
     },
+    "github.com/tmcgilchrist/tree-sitter-opam@274979e341a7d6495dfeb212b98b35486391fd5a": {
+      "kind": "git",
+      "repo": "https://github.com/tmcgilchrist/tree-sitter-opam",
+      "rev": "274979e341a7d6495dfeb212b98b35486391fd5a",
+      "source_hash": "blake3:386aa136e594f166486eba4c6cc3effa8d44ca4a87cca09c62aeb979a4b0c984",
+      "license": "MIT",
+      "abi": 14,
+      "patches": [],
+      "languages": [
+        "opam"
+      ],
+      "status": "maintained"
+    },
     "github.com/tom95/tree-sitter-smalltalk@f5d63d37ebb135fd0eb0441a51d5ccdf933c6537": {
       "kind": "git",
       "repo": "https://github.com/tom95/tree-sitter-smalltalk",
@@ -5327,6 +6628,32 @@
       "patches": [],
       "languages": [
         "smalltalk"
+      ],
+      "status": "maintained"
+    },
+    "github.com/ton-blockchain/tree-sitter-tolk@beba5629dc4c9f81ff2dbde107c7b177505399df": {
+      "kind": "git",
+      "repo": "https://github.com/ton-blockchain/tree-sitter-tolk",
+      "rev": "beba5629dc4c9f81ff2dbde107c7b177505399df",
+      "source_hash": "blake3:6d75df3006ef523f31f022729b1a0f3687bd5fbe841393973be84ad4a4dda383",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "tolk"
+      ],
+      "status": "maintained"
+    },
+    "github.com/tong/tree-sitter-hxml@b47f9d710552b88b6b96f958ab13e202e8a28225": {
+      "kind": "git",
+      "repo": "https://github.com/tong/tree-sitter-hxml",
+      "rev": "b47f9d710552b88b6b96f958ab13e202e8a28225",
+      "source_hash": "blake3:59d8551de29113d71d1bc0df1b6fcc8fbacb62b03b256d8a7e4f1cdb69c4a113",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "hxml"
       ],
       "status": "maintained"
     },
@@ -5750,6 +7077,19 @@
       ],
       "status": "maintained"
     },
+    "github.com/trislu/tree-sitter-freemarker@388c9bb250c200df1db2087fa122e213585d9f0b": {
+      "kind": "git",
+      "repo": "https://github.com/trislu/tree-sitter-freemarker",
+      "rev": "388c9bb250c200df1db2087fa122e213585d9f0b",
+      "source_hash": "blake3:2edc3701012cb8e2371bcd4620cc42c77aabcb49b77c559d593ce1bb00397ad1",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "freemarker"
+      ],
+      "status": "maintained"
+    },
     "github.com/tymbalodeon/tree-sitter-chuck@68fb7bdba480915d87177feaa5593a666c0bb602": {
       "kind": "git",
       "repo": "https://github.com/tymbalodeon/tree-sitter-chuck",
@@ -5773,6 +7113,19 @@
       "patches": [],
       "languages": [
         "tera"
+      ],
+      "status": "maintained"
+    },
+    "github.com/undivisible/tree-sitter-holyc@3614057ccc39131e48322f2390e6460915646168": {
+      "kind": "git",
+      "repo": "https://github.com/undivisible/tree-sitter-holyc",
+      "rev": "3614057ccc39131e48322f2390e6460915646168",
+      "source_hash": "blake3:0c63980979d2ae5ba8e6f4cfd0f25c1f375662dec1b60bcebbc775c2724e5c8a",
+      "license": "ISC",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "holyc"
       ],
       "status": "maintained"
     },
@@ -5932,6 +7285,19 @@
       ],
       "status": "maintained"
     },
+    "github.com/wstein/tree-sitter-flix@870ac0d09a1bc6e274e05ff22a4aa8259c937ca6": {
+      "kind": "git",
+      "repo": "https://github.com/wstein/tree-sitter-flix",
+      "rev": "870ac0d09a1bc6e274e05ff22a4aa8259c937ca6",
+      "source_hash": "blake3:b42a9a4716a9efb6fda3f07a5b2b21df72771b251b1e9b2f84aec8a378f41648",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "flix"
+      ],
+      "status": "maintained"
+    },
     "github.com/xasc/tree-sitter-t32@d36444f35ca71cc2dbd4c7db6ef872281fafedd1": {
       "kind": "git",
       "repo": "https://github.com/xasc/tree-sitter-t32",
@@ -5958,6 +7324,19 @@
       ],
       "status": "maintained"
     },
+    "github.com/ysdragon/tree-sitter-ring@b44d254e571ecba248eee803bdc5d70d00ec677f": {
+      "kind": "git",
+      "repo": "https://github.com/ysdragon/tree-sitter-ring",
+      "rev": "b44d254e571ecba248eee803bdc5d70d00ec677f",
+      "source_hash": "blake3:3769ea537f46eb19f0bae68d29ef7b98e27d4eccd11dd2c70701e4daaa235b10",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "ring"
+      ],
+      "status": "maintained"
+    },
     "github.com/yuja/tree-sitter-qmljs@de96ed62abded51fcdfcbeaaa120e0dd0d20c697": {
       "kind": "git",
       "repo": "https://github.com/yuja/tree-sitter-qmljs",
@@ -5968,6 +7347,19 @@
       "patches": [],
       "languages": [
         "qmljs"
+      ],
+      "status": "maintained"
+    },
+    "github.com/yuna0x0/tree-sitter-yarn-spinner@b0748ca9e00a7a5c2c665fa25d1780c9fdcaff2f": {
+      "kind": "git",
+      "repo": "https://github.com/yuna0x0/tree-sitter-yarn-spinner",
+      "rev": "b0748ca9e00a7a5c2c665fa25d1780c9fdcaff2f",
+      "source_hash": "blake3:a7e5c6c0f3df0a2ba06290370948bf9a21ba5f9e72ee8f6322ffafc1c13392df",
+      "license": "MIT",
+      "abi": 15,
+      "patches": [],
+      "languages": [
+        "yarnspinner"
       ],
       "status": "maintained"
     },
@@ -6235,6 +7627,27 @@
       ],
       "status": "maintained"
     },
+    "allium": {
+      "name": "allium",
+      "aliases": [],
+      "extensions": [
+        "allium"
+      ],
+      "grammar": "github.com/juxt/tree-sitter-allium@1ff997766e298071620634bb447dbce882a673a4",
+      "grammars": [
+        "github.com/juxt/tree-sitter-allium@1ff997766e298071620634bb447dbce882a673a4"
+      ],
+      "queries_hash": "blake3:05709f26eed4c4d46dff371d076d8c4ed3f6230ea8874b2d8144c144c14d98e1",
+      "query_kinds": [
+        "folds.scm",
+        "highlights.scm",
+        "indents.scm"
+      ],
+      "tags_status": "not-provided",
+      "tags_reason": "tags apply; the pack has not written a tags query yet",
+      "tags_kinds": [],
+      "status": "maintained"
+    },
     "alloy": {
       "name": "alloy",
       "aliases": [],
@@ -6274,6 +7687,52 @@
         "constant",
         "function",
         "variable"
+      ],
+      "status": "maintained"
+    },
+    "amdgpuasm": {
+      "name": "amdgpuasm",
+      "aliases": [],
+      "extensions": [],
+      "grammar": "github.com/Flakebi/tree-sitter-amdgpu-asm@533f4c8da31eb9d3a58f99e48e01188221badbb2",
+      "grammars": [
+        "github.com/Flakebi/tree-sitter-amdgpu-asm@533f4c8da31eb9d3a58f99e48e01188221badbb2"
+      ],
+      "queries_hash": "blake3:09e18c6e2c45a07df8d1d89248e18153ebb8af613cdc406569b275fe2eaa5034",
+      "query_kinds": [
+        "highlights.scm"
+      ],
+      "tags_status": "not-provided",
+      "tags_reason": "tags apply; the pack has not written a tags query yet",
+      "tags_kinds": [],
+      "status": "maintained"
+    },
+    "angelscript": {
+      "name": "angelscript",
+      "aliases": [],
+      "extensions": [
+        "angelscript"
+      ],
+      "grammar": "github.com/Relrin/tree-sitter-angelscript@4595504ef9ae3fc7d597a14fd09d9aebc5eaf8e6",
+      "grammars": [
+        "github.com/Relrin/tree-sitter-angelscript@4595504ef9ae3fc7d597a14fd09d9aebc5eaf8e6"
+      ],
+      "queries_hash": "blake3:4746ecaee3dc2bbbd10698f41c94f035d21babc20cc6b6f1bf4faa572a60854f",
+      "query_kinds": [
+        "highlights.scm",
+        "locals.scm",
+        "tags.scm"
+      ],
+      "tags_status": "tags",
+      "tags_kinds": [
+        "class",
+        "enum",
+        "field",
+        "function",
+        "interface",
+        "method",
+        "module",
+        "type"
       ],
       "status": "maintained"
     },
@@ -6425,6 +7884,26 @@
       "tags_kinds": [],
       "status": "maintained"
     },
+    "askama": {
+      "name": "askama",
+      "aliases": [],
+      "extensions": [
+        "askama"
+      ],
+      "grammar": "github.com/lpnh/tree-sitter-askama@25bf80e9a719862bf020177525baee70e682749d",
+      "grammars": [
+        "github.com/lpnh/tree-sitter-askama@25bf80e9a719862bf020177525baee70e682749d"
+      ],
+      "queries_hash": "blake3:0eb72e027535eab9180eabb01b3c43acb36c1c995c215a70475d668bc495f4f8",
+      "query_kinds": [
+        "highlights.scm",
+        "injections.scm"
+      ],
+      "tags_status": "not-applicable",
+      "tags_reason": "template language layer; declarations live in the host Rust code",
+      "tags_kinds": [],
+      "status": "maintained"
+    },
     "asm": {
       "name": "asm",
       "aliases": [],
@@ -6448,6 +7927,28 @@
       ],
       "status": "maintained"
     },
+    "asn1": {
+      "name": "asn1",
+      "aliases": [],
+      "extensions": [
+        "asn1",
+        "asn"
+      ],
+      "grammar": "github.com/JonathanWilbur/tree-sitter-asn1@485ae82bf7193c018ba5d216e52fec14f308edc3",
+      "grammars": [
+        "github.com/JonathanWilbur/tree-sitter-asn1@485ae82bf7193c018ba5d216e52fec14f308edc3"
+      ],
+      "queries_hash": "blake3:fe191705b6739582e410748d88dd5eaaef967fb9ea43c50035aa014be9dd84f7",
+      "query_kinds": [
+        "folds.scm",
+        "highlights.scm",
+        "indents.scm"
+      ],
+      "tags_status": "not-provided",
+      "tags_reason": "tags apply; the pack has not written a tags query yet",
+      "tags_kinds": [],
+      "status": "maintained"
+    },
     "astro": {
       "name": "astro",
       "aliases": [],
@@ -6465,6 +7966,61 @@
       ],
       "tags_status": "not-applicable",
       "tags_reason": "HTML layer of an Astro component; its declarations live in the frontmatter and script blocks, which are injected TypeScript",
+      "tags_kinds": [],
+      "status": "maintained"
+    },
+    "autohotkey": {
+      "name": "autohotkey",
+      "aliases": [],
+      "extensions": [
+        "ahk"
+      ],
+      "grammar": "github.com/holy-tao/tree-sitter-autohotkey@10be0bfa368a7726149d22f6a67badb3a11a8530",
+      "grammars": [
+        "github.com/holy-tao/tree-sitter-autohotkey@10be0bfa368a7726149d22f6a67badb3a11a8530"
+      ],
+      "queries_hash": "blake3:e9aadc6185186a344ddf1df0129698911fcacaa503611f780dcb0564cecd6602",
+      "query_kinds": [
+        "highlights.scm"
+      ],
+      "tags_status": "not-provided",
+      "tags_reason": "tags apply; the pack has not written a tags query yet",
+      "tags_kinds": [],
+      "status": "maintained"
+    },
+    "autoit": {
+      "name": "autoit",
+      "aliases": [],
+      "extensions": [
+        "au3"
+      ],
+      "grammar": "github.com/sumit-m/tree-sitter-autoit@80244665fab268bf3adc32201f018bf4d201d02a",
+      "grammars": [
+        "github.com/sumit-m/tree-sitter-autoit@80244665fab268bf3adc32201f018bf4d201d02a"
+      ],
+      "queries_hash": "blake3:af1349b9f5f9a1a6a0404dea36dcc9499bcb25c9adc112b7cc9a93cae41f3262",
+      "query_kinds": [],
+      "tags_status": "not-provided",
+      "tags_reason": "tags apply; the pack has not written a tags query yet",
+      "tags_kinds": [],
+      "status": "maintained"
+    },
+    "automad": {
+      "name": "automad",
+      "aliases": [],
+      "extensions": [],
+      "grammar": "github.com/automadcms/tree-sitter-automad@7560ef19d2327abe14018cf55a7d79ad125ea4f4",
+      "grammars": [
+        "github.com/automadcms/tree-sitter-automad@7560ef19d2327abe14018cf55a7d79ad125ea4f4"
+      ],
+      "queries_hash": "blake3:93a00a8a6654e9e632196e363f39a3233e2119817f819d4a7420e52b206150ee",
+      "query_kinds": [
+        "highlights.scm",
+        "indents.scm",
+        "injections.scm"
+      ],
+      "tags_status": "not-provided",
+      "tags_reason": "tags apply; the pack has not written a tags query yet",
       "tags_kinds": [],
       "status": "maintained"
     },
@@ -6709,6 +8265,32 @@
       ],
       "status": "maintained"
     },
+    "bend2": {
+      "name": "bend2",
+      "aliases": [],
+      "extensions": [
+        "bend"
+      ],
+      "grammar": "github.com/Soulthym/tree-sitter-bend2@997ec087147eb996731cc542ab4931b97049d2a1",
+      "grammars": [
+        "github.com/Soulthym/tree-sitter-bend2@997ec087147eb996731cc542ab4931b97049d2a1"
+      ],
+      "queries_hash": "blake3:f54e77fea21cabe59f4283de5697c9c6f5724931d9951d26b58e7e5c5ef50e74",
+      "query_kinds": [
+        "folds.scm",
+        "highlights.scm",
+        "indents.scm",
+        "locals.scm",
+        "tags.scm"
+      ],
+      "tags_status": "tags",
+      "tags_kinds": [
+        "class",
+        "function",
+        "type"
+      ],
+      "status": "maintained"
+    },
     "bibtex": {
       "name": "bibtex",
       "aliases": [],
@@ -6762,6 +8344,27 @@
       ],
       "status": "maintained"
     },
+    "biscuit": {
+      "name": "biscuit",
+      "aliases": [],
+      "extensions": [
+        "bcdl"
+      ],
+      "grammar": "github.com/eclipse-biscuit/tree-sitter-biscuit@ebdfbb5f98e1655cbd56953c22b7078a0a0a5c28",
+      "grammars": [
+        "github.com/eclipse-biscuit/tree-sitter-biscuit@ebdfbb5f98e1655cbd56953c22b7078a0a0a5c28"
+      ],
+      "queries_hash": "blake3:9440a954137ce36f9113891a6adde2b60f223f1e8365d77536dedbb9c695574d",
+      "query_kinds": [
+        "highlights.scm",
+        "tags.scm"
+      ],
+      "tags_status": "tags",
+      "tags_kinds": [
+        "function"
+      ],
+      "status": "maintained"
+    },
     "bitbake": {
       "name": "bitbake",
       "aliases": [],
@@ -6812,6 +8415,68 @@
       ],
       "status": "maintained"
     },
+    "bloblang": {
+      "name": "bloblang",
+      "aliases": [],
+      "extensions": [
+        "blobl",
+        "bloblang"
+      ],
+      "grammar": "github.com/teyfix/tree-sitter-bloblang@e9c31637f64d42e1aeedc2b0c0e7b5568c85a627",
+      "grammars": [
+        "github.com/teyfix/tree-sitter-bloblang@e9c31637f64d42e1aeedc2b0c0e7b5568c85a627"
+      ],
+      "queries_hash": "blake3:b109587630c851dbea092e11e17fde704e183cce47df9b81a37e790e2f28d732",
+      "query_kinds": [
+        "highlights.scm",
+        "locals.scm"
+      ],
+      "tags_status": "not-provided",
+      "tags_reason": "tags apply; the pack has not written a tags query yet",
+      "tags_kinds": [],
+      "status": "maintained"
+    },
+    "blood": {
+      "name": "blood",
+      "aliases": [],
+      "extensions": [
+        "blood"
+      ],
+      "grammar": "github.com/anomalyco/tree-sitter-blood@53868306130cb4039580b2d12bf9d57684f93ab8",
+      "grammars": [
+        "github.com/anomalyco/tree-sitter-blood@53868306130cb4039580b2d12bf9d57684f93ab8"
+      ],
+      "queries_hash": "blake3:cec279b54bcc9bcd2df69d34004701050be84909ab28770f15dac028accc8511",
+      "query_kinds": [
+        "highlights.scm",
+        "indents.scm"
+      ],
+      "tags_status": "not-provided",
+      "tags_reason": "tags apply; the pack has not written a tags query yet",
+      "tags_kinds": [],
+      "status": "maintained"
+    },
+    "blueprint": {
+      "name": "blueprint",
+      "aliases": [],
+      "extensions": [
+        "blp"
+      ],
+      "grammar": "github.com/smrtrfszm/tree-sitter-blueprint@1c25cd894743c29c9f020bcc09a379b94ee8e209",
+      "grammars": [
+        "github.com/smrtrfszm/tree-sitter-blueprint@1c25cd894743c29c9f020bcc09a379b94ee8e209"
+      ],
+      "queries_hash": "blake3:87943d3543f58b7c7feb73766ebf93bdda876f389d2a986b93b9f0e2461acc40",
+      "query_kinds": [
+        "highlights.scm",
+        "indents.scm",
+        "injections.scm"
+      ],
+      "tags_status": "not-provided",
+      "tags_reason": "tags apply; the pack has not written a tags query yet",
+      "tags_kinds": [],
+      "status": "maintained"
+    },
     "bpftrace": {
       "name": "bpftrace",
       "aliases": [],
@@ -6860,6 +8525,30 @@
       ],
       "status": "maintained"
     },
+    "bruno": {
+      "name": "bruno",
+      "aliases": [],
+      "extensions": [
+        "bru"
+      ],
+      "grammar": "github.com/kristoferssolo/tree-sitter-bruno@ae487d53546e6d8a279feb40037c5c6b004765e0",
+      "grammars": [
+        "github.com/kristoferssolo/tree-sitter-bruno@ae487d53546e6d8a279feb40037c5c6b004765e0"
+      ],
+      "queries_hash": "blake3:cd67a4eded7f08ccb633ebaa7106c1d8b2783ef491b2be8ae10a44fbd42103c9",
+      "query_kinds": [
+        "folds.scm",
+        "highlights.scm",
+        "indents.scm",
+        "injections.scm",
+        "tags.scm"
+      ],
+      "tags_status": "tags",
+      "tags_kinds": [
+        "module"
+      ],
+      "status": "maintained"
+    },
     "bsl": {
       "name": "bsl",
       "aliases": [],
@@ -6881,6 +8570,25 @@
         "function",
         "variable"
       ],
+      "status": "maintained"
+    },
+    "buzz": {
+      "name": "buzz",
+      "aliases": [],
+      "extensions": [
+        "buzz"
+      ],
+      "grammar": "github.com/buzz-language/tree-sitter-buzz@0916bf1dc3c17503ea162873100e051467fcbb3d",
+      "grammars": [
+        "github.com/buzz-language/tree-sitter-buzz@0916bf1dc3c17503ea162873100e051467fcbb3d"
+      ],
+      "queries_hash": "blake3:810cbcb7db4b04cad145de41f5a642ad39209292699365b41406f414f5b49e3a",
+      "query_kinds": [
+        "highlights.scm"
+      ],
+      "tags_status": "not-provided",
+      "tags_reason": "tags apply; the pack has not written a tags query yet",
+      "tags_kinds": [],
       "status": "maintained"
     },
     "c": {
@@ -7047,6 +8755,80 @@
       "tags_kinds": [],
       "status": "maintained"
     },
+    "catala_en": {
+      "name": "catala_en",
+      "aliases": [],
+      "extensions": [
+        "catala_en"
+      ],
+      "grammar": "github.com/CatalaLang/tree-sitter-catala/catala_en@fd6cf0a1b4d88db77f12ef7d22a25ccb7dcf4984",
+      "grammars": [
+        "github.com/CatalaLang/tree-sitter-catala/catala_en@fd6cf0a1b4d88db77f12ef7d22a25ccb7dcf4984"
+      ],
+      "queries_hash": "blake3:dc62e68a692d28da5a06594f8f04c3a57eb3bb8136b433e1acdbedc1322a6898",
+      "query_kinds": [
+        "highlights.scm"
+      ],
+      "tags_status": "not-provided",
+      "tags_reason": "tags apply; the pack has not written a tags query yet",
+      "tags_kinds": [],
+      "status": "maintained"
+    },
+    "catala_fr": {
+      "name": "catala_fr",
+      "aliases": [],
+      "extensions": [
+        "catala_fr"
+      ],
+      "grammar": "github.com/CatalaLang/tree-sitter-catala/catala_fr@fd6cf0a1b4d88db77f12ef7d22a25ccb7dcf4984",
+      "grammars": [
+        "github.com/CatalaLang/tree-sitter-catala/catala_fr@fd6cf0a1b4d88db77f12ef7d22a25ccb7dcf4984"
+      ],
+      "queries_hash": "blake3:dc62e68a692d28da5a06594f8f04c3a57eb3bb8136b433e1acdbedc1322a6898",
+      "query_kinds": [
+        "highlights.scm"
+      ],
+      "tags_status": "not-provided",
+      "tags_reason": "tags apply; the pack has not written a tags query yet",
+      "tags_kinds": [],
+      "status": "maintained"
+    },
+    "catala_pl": {
+      "name": "catala_pl",
+      "aliases": [],
+      "extensions": [
+        "catala_pl"
+      ],
+      "grammar": "github.com/CatalaLang/tree-sitter-catala/catala_pl@fd6cf0a1b4d88db77f12ef7d22a25ccb7dcf4984",
+      "grammars": [
+        "github.com/CatalaLang/tree-sitter-catala/catala_pl@fd6cf0a1b4d88db77f12ef7d22a25ccb7dcf4984"
+      ],
+      "queries_hash": "blake3:dc62e68a692d28da5a06594f8f04c3a57eb3bb8136b433e1acdbedc1322a6898",
+      "query_kinds": [
+        "highlights.scm"
+      ],
+      "tags_status": "not-provided",
+      "tags_reason": "tags apply; the pack has not written a tags query yet",
+      "tags_kinds": [],
+      "status": "maintained"
+    },
+    "cdl": {
+      "name": "cdl",
+      "aliases": [],
+      "extensions": [],
+      "grammar": "github.com/jatkinson1000/tree-sitter-cdl@8847828a7ffda449342a58d49cf8cff9b58dae39",
+      "grammars": [
+        "github.com/jatkinson1000/tree-sitter-cdl@8847828a7ffda449342a58d49cf8cff9b58dae39"
+      ],
+      "queries_hash": "blake3:c5513e1f531dafb6e0ef9179c9e65d3f8f089dd6fd1e7d23890054c8767e74dc",
+      "query_kinds": [
+        "highlights.scm"
+      ],
+      "tags_status": "not-provided",
+      "tags_reason": "tags apply; the pack has not written a tags query yet",
+      "tags_kinds": [],
+      "status": "maintained"
+    },
     "cds": {
       "name": "cds",
       "aliases": [],
@@ -7141,6 +8923,23 @@
       ],
       "tags_status": "not-applicable",
       "tags_reason": "a single Common Expression Language expression evaluated by a host; no declarations",
+      "tags_kinds": [],
+      "status": "maintained"
+    },
+    "cfengine": {
+      "name": "cfengine",
+      "aliases": [],
+      "extensions": [
+        "cf"
+      ],
+      "grammar": "github.com/olehermanse/tree-sitter-cfengine@658e816515ea8e91e19f1615e27e0ba72aa64c16",
+      "grammars": [
+        "github.com/olehermanse/tree-sitter-cfengine@658e816515ea8e91e19f1615e27e0ba72aa64c16"
+      ],
+      "queries_hash": "blake3:af1349b9f5f9a1a6a0404dea36dcc9499bcb25c9adc112b7cc9a93cae41f3262",
+      "query_kinds": [],
+      "tags_status": "not-provided",
+      "tags_reason": "tags apply; the pack has not written a tags query yet",
       "tags_kinds": [],
       "status": "maintained"
     },
@@ -7286,6 +9085,26 @@
       ],
       "status": "maintained"
     },
+    "clingo": {
+      "name": "clingo",
+      "aliases": [],
+      "extensions": [
+        "lp"
+      ],
+      "grammar": "github.com/potassco/tree-sitter-clingo@ce10d87a1b3fa7a940e789904ac9535329c2c026",
+      "grammars": [
+        "github.com/potassco/tree-sitter-clingo@ce10d87a1b3fa7a940e789904ac9535329c2c026"
+      ],
+      "queries_hash": "blake3:75bb4a51f5c9f756bc391b77c908f0c1c008f8bee81ce5ce36e09994c586d728",
+      "query_kinds": [
+        "highlights.scm",
+        "injections.scm"
+      ],
+      "tags_status": "not-provided",
+      "tags_reason": "tags apply; the pack has not written a tags query yet",
+      "tags_kinds": [],
+      "status": "maintained"
+    },
     "clojure": {
       "name": "clojure",
       "aliases": [],
@@ -7340,6 +9159,23 @@
         "module",
         "variable"
       ],
+      "status": "maintained"
+    },
+    "cn": {
+      "name": "cn",
+      "aliases": [],
+      "extensions": [],
+      "grammar": "github.com/rems-project/tree-sitter-cn@1a002801194095f6f5c4c5f250823ff50f32b075",
+      "grammars": [
+        "github.com/rems-project/tree-sitter-cn@1a002801194095f6f5c4c5f250823ff50f32b075"
+      ],
+      "queries_hash": "blake3:e394bc6df894adf8e05e92de12c8b6b7fe641c64663df4b7d1ba275616b20bdb",
+      "query_kinds": [
+        "highlights.scm"
+      ],
+      "tags_status": "not-provided",
+      "tags_reason": "tags apply; the pack has not written a tags query yet",
+      "tags_kinds": [],
       "status": "maintained"
     },
     "cobol": {
@@ -7530,9 +9366,9 @@
       "extensions": [
         "cpon"
       ],
-      "grammar": "github.com/grammar-grove/tree-sitter-cpon@7b86ccc1b5573420f358b7cdb3aae7e3f464d5d6",
+      "grammar": "github.com/grammar-grove/tree-sitter-cpon@9ddfb2ea9dacea74b3b5238bf41c77b7b927a547",
       "grammars": [
-        "github.com/grammar-grove/tree-sitter-cpon@7b86ccc1b5573420f358b7cdb3aae7e3f464d5d6"
+        "github.com/grammar-grove/tree-sitter-cpon@9ddfb2ea9dacea74b3b5238bf41c77b7b927a547"
       ],
       "queries_hash": "blake3:44277f3bbd41d83678ab657765dae5835c5315d82813fd6e5db43d9bfb20a5ce",
       "query_kinds": [
@@ -7581,6 +9417,23 @@
         "type",
         "variable"
       ],
+      "status": "maintained"
+    },
+    "cql": {
+      "name": "cql",
+      "aliases": [],
+      "extensions": [],
+      "grammar": "github.com/Akzestia/tree-sitter-cql@986a969540d2847f0e0a8707d8ae519c60f0446e",
+      "grammars": [
+        "github.com/Akzestia/tree-sitter-cql@986a969540d2847f0e0a8707d8ae519c60f0446e"
+      ],
+      "queries_hash": "blake3:9178e7df4ecb4250d5888ed1056066d751454a647e51975ccef6e1ba52d05bab",
+      "query_kinds": [
+        "highlights.scm"
+      ],
+      "tags_status": "not-provided",
+      "tags_reason": "tags apply; the pack has not written a tags query yet",
+      "tags_kinds": [],
       "status": "maintained"
     },
     "crystal": {
@@ -7640,6 +9493,32 @@
         "module",
         "type"
       ],
+      "status": "maintained"
+    },
+    "csound": {
+      "name": "csound",
+      "aliases": [],
+      "extensions": [
+        "orc",
+        "sco",
+        "udo",
+        "csd"
+      ],
+      "grammar": "github.com/PasqualeMainolfi/tree-sitter-csound@fb2ccc2f056b42108369ea0f87a03ed7180f394b",
+      "grammars": [
+        "github.com/PasqualeMainolfi/tree-sitter-csound@fb2ccc2f056b42108369ea0f87a03ed7180f394b"
+      ],
+      "queries_hash": "blake3:d81053d28072c42c43047e1cc7d3bb6783d794cc61c3e2de72254ea8198d8794",
+      "query_kinds": [
+        "folds.scm",
+        "highlights.scm",
+        "indents.scm",
+        "injections.scm",
+        "locals.scm"
+      ],
+      "tags_status": "not-provided",
+      "tags_reason": "tags apply; the pack has not written a tags query yet",
+      "tags_kinds": [],
       "status": "maintained"
     },
     "css": {
@@ -7758,6 +9637,25 @@
         "type",
         "variable"
       ],
+      "status": "maintained"
+    },
+    "curry": {
+      "name": "curry",
+      "aliases": [],
+      "extensions": [
+        "curry"
+      ],
+      "grammar": "github.com/matthesjh/tree-sitter-curry@a05cf3ac5cdcaf47f0c1386ed357701d6973097b",
+      "grammars": [
+        "github.com/matthesjh/tree-sitter-curry@a05cf3ac5cdcaf47f0c1386ed357701d6973097b"
+      ],
+      "queries_hash": "blake3:b9f1941c8d01fad7208ebf8ae23a27356e7ee1821c3817de33c1a031442c0a90",
+      "query_kinds": [
+        "highlights.scm"
+      ],
+      "tags_status": "not-provided",
+      "tags_reason": "tags apply; the pack has not written a tags query yet",
+      "tags_kinds": [],
       "status": "maintained"
     },
     "cyberchef": {
@@ -7911,6 +9809,34 @@
       "tags_kinds": [],
       "status": "maintained"
     },
+    "dafny": {
+      "name": "dafny",
+      "aliases": [],
+      "extensions": [
+        "dfy"
+      ],
+      "grammar": "github.com/hath995/tree-sitter-dafny@8085572ab23ba703a1f5c1cf753136a3508c68a6",
+      "grammars": [
+        "github.com/hath995/tree-sitter-dafny@8085572ab23ba703a1f5c1cf753136a3508c68a6"
+      ],
+      "queries_hash": "blake3:141e61785043514b56b78006dc4ec47d27e4590ec8c1122a417264d328e3e116",
+      "query_kinds": [
+        "highlights.scm",
+        "indents.scm",
+        "locals.scm",
+        "tags.scm"
+      ],
+      "tags_status": "tags",
+      "tags_kinds": [
+        "class",
+        "field",
+        "function",
+        "interface",
+        "method",
+        "module"
+      ],
+      "status": "maintained"
+    },
     "dart": {
       "name": "dart",
       "aliases": [],
@@ -7939,6 +9865,66 @@
         "type",
         "variable"
       ],
+      "status": "maintained"
+    },
+    "dataflex": {
+      "name": "dataflex",
+      "aliases": [],
+      "extensions": [
+        "pkg"
+      ],
+      "grammar": "github.com/sonnyfalk/tree-sitter-dataflex@84e63002bbc077c33d6f2f44ba6b1c16cafd31ad",
+      "grammars": [
+        "github.com/sonnyfalk/tree-sitter-dataflex@84e63002bbc077c33d6f2f44ba6b1c16cafd31ad"
+      ],
+      "queries_hash": "blake3:86462c9b0a2b9b519c387e315807508091ab580ed4e16fe0306fa1e810ef60c6",
+      "query_kinds": [
+        "highlights.scm",
+        "tags.scm"
+      ],
+      "tags_status": "tags",
+      "tags_kinds": [
+        "class",
+        "method"
+      ],
+      "status": "maintained"
+    },
+    "dataform": {
+      "name": "dataform",
+      "aliases": [],
+      "extensions": [
+        "sqlx"
+      ],
+      "grammar": "github.com/renzepost/tree-sitter-dataform@23f0bc2947768104f3825eaffe86b296c619fc48",
+      "grammars": [
+        "github.com/renzepost/tree-sitter-dataform@23f0bc2947768104f3825eaffe86b296c619fc48"
+      ],
+      "queries_hash": "blake3:999abf04fcaba31b9f707e60088253d6c4fb36144ed0f80447933ff674c8ae3e",
+      "query_kinds": [
+        "highlights.scm",
+        "indents.scm",
+        "injections.scm"
+      ],
+      "tags_status": "not-provided",
+      "tags_reason": "tags apply; the pack has not written a tags query yet",
+      "tags_kinds": [],
+      "status": "maintained"
+    },
+    "dbc": {
+      "name": "dbc",
+      "aliases": [],
+      "extensions": [
+        "dbc"
+      ],
+      "grammar": "github.com/XMCesari/tree-sitter-dbc@b6a1a117731e1f16b2106214b4e0501628f93382",
+      "grammars": [
+        "github.com/XMCesari/tree-sitter-dbc@b6a1a117731e1f16b2106214b4e0501628f93382"
+      ],
+      "queries_hash": "blake3:af1349b9f5f9a1a6a0404dea36dcc9499bcb25c9adc112b7cc9a93cae41f3262",
+      "query_kinds": [],
+      "tags_status": "not-applicable",
+      "tags_reason": "CAN database files are data records, not source code with definitions and references",
+      "tags_kinds": [],
       "status": "maintained"
     },
     "dbml": {
@@ -8122,6 +10108,32 @@
       ],
       "status": "maintained"
     },
+    "dm": {
+      "name": "dm",
+      "aliases": [],
+      "extensions": [
+        "dm",
+        "dme",
+        "dmm"
+      ],
+      "grammar": "github.com/FeudeyTF/tree-sitter-dm@4f7e44cff1045a200f1f38734c866112ffa99134",
+      "grammars": [
+        "github.com/FeudeyTF/tree-sitter-dm@4f7e44cff1045a200f1f38734c866112ffa99134"
+      ],
+      "queries_hash": "blake3:1db60fac2d67aca1b8115904f363d3749572f212348f67943e7923535164882a",
+      "query_kinds": [
+        "highlights.scm",
+        "injections.scm",
+        "locals.scm",
+        "tags.scm"
+      ],
+      "tags_status": "tags",
+      "tags_kinds": [
+        "function",
+        "type"
+      ],
+      "status": "maintained"
+    },
     "dockerfile": {
       "name": "dockerfile",
       "aliases": [],
@@ -8224,6 +10236,29 @@
         "field",
         "macro",
         "type"
+      ],
+      "status": "maintained"
+    },
+    "dune": {
+      "name": "dune",
+      "aliases": [],
+      "extensions": [
+        "dune"
+      ],
+      "grammar": "github.com/ocaml-dune/tree-sitter-dune@85420ce227000091fe759add76f73d088f6b79c4",
+      "grammars": [
+        "github.com/ocaml-dune/tree-sitter-dune@85420ce227000091fe759add76f73d088f6b79c4"
+      ],
+      "queries_hash": "blake3:60c49d124dbed1286a231436db7cd2c48fb11439559a139bee0b220bcb33d04a",
+      "query_kinds": [
+        "highlights.scm",
+        "injections.scm",
+        "tags.scm"
+      ],
+      "tags_status": "tags",
+      "tags_kinds": [
+        "function",
+        "module"
       ],
       "status": "maintained"
     },
@@ -8824,6 +10859,26 @@
       ],
       "status": "maintained"
     },
+    "firm": {
+      "name": "firm",
+      "aliases": [],
+      "extensions": [
+        "firm"
+      ],
+      "grammar": "github.com/42futures/tree-sitter-firm@a71bf1fa3d158d1ab2778342dadbf3c091bae572",
+      "grammars": [
+        "github.com/42futures/tree-sitter-firm@a71bf1fa3d158d1ab2778342dadbf3c091bae572"
+      ],
+      "queries_hash": "blake3:871b6a0b38dc7e526444e56b9d09928bfacf096fc483929928d86f9f78269cf7",
+      "query_kinds": [
+        "highlights.scm",
+        "indents.scm"
+      ],
+      "tags_status": "not-provided",
+      "tags_reason": "tags apply; the pack has not written a tags query yet",
+      "tags_kinds": [],
+      "status": "maintained"
+    },
     "firrtl": {
       "name": "firrtl",
       "aliases": [],
@@ -8897,6 +10952,39 @@
       ],
       "status": "maintained"
     },
+    "flix": {
+      "name": "flix",
+      "aliases": [],
+      "extensions": [
+        "flix"
+      ],
+      "grammar": "github.com/wstein/tree-sitter-flix@870ac0d09a1bc6e274e05ff22a4aa8259c937ca6",
+      "grammars": [
+        "github.com/wstein/tree-sitter-flix@870ac0d09a1bc6e274e05ff22a4aa8259c937ca6"
+      ],
+      "queries_hash": "blake3:f114cc37f0272c98bff91e3194e9b266c396966810933b4e5406ce7360da57e1",
+      "query_kinds": [
+        "folds.scm",
+        "highlights.scm",
+        "indents.scm",
+        "injections.scm",
+        "locals.scm",
+        "tags.scm"
+      ],
+      "tags_status": "tags",
+      "tags_kinds": [
+        "class",
+        "constant",
+        "enum",
+        "field",
+        "function",
+        "interface",
+        "method",
+        "module",
+        "type"
+      ],
+      "status": "maintained"
+    },
     "fluent": {
       "name": "fluent",
       "aliases": [],
@@ -8919,6 +11007,23 @@
         "field",
         "variable"
       ],
+      "status": "maintained"
+    },
+    "fluentbit": {
+      "name": "fluentbit",
+      "aliases": [],
+      "extensions": [],
+      "grammar": "github.com/sh-cho/tree-sitter-fluentbit@b81574f8d61c34a69d4d4a894e1f70314f381876",
+      "grammars": [
+        "github.com/sh-cho/tree-sitter-fluentbit@b81574f8d61c34a69d4d4a894e1f70314f381876"
+      ],
+      "queries_hash": "blake3:b449c0b77587ff76b8f0d97f1df4b4af24aba746472e65312ef2c4d8949f059a",
+      "query_kinds": [
+        "highlights.scm"
+      ],
+      "tags_status": "not-applicable",
+      "tags_reason": "Fluent Bit configuration; sections of settings, no definitions",
+      "tags_kinds": [],
       "status": "maintained"
     },
     "foam": {
@@ -9001,6 +11106,26 @@
       ],
       "status": "maintained"
     },
+    "fountain": {
+      "name": "fountain",
+      "aliases": [],
+      "extensions": [
+        "fountain",
+        "spmd"
+      ],
+      "grammar": "github.com/griff-rees/tree-sitter-fountain@1fc1af6b6eddfaa6f107cfe383aec50b8e6813b7",
+      "grammars": [
+        "github.com/griff-rees/tree-sitter-fountain@1fc1af6b6eddfaa6f107cfe383aec50b8e6813b7"
+      ],
+      "queries_hash": "blake3:45044d3e327f4049f5707d99cd19a361b5a22169c3bfee7c5d7f5e18f850c9bc",
+      "query_kinds": [
+        "highlights.scm"
+      ],
+      "tags_status": "not-applicable",
+      "tags_reason": "screenplay markup; prose with no definitions or references",
+      "tags_kinds": [],
+      "status": "maintained"
+    },
     "freebasic": {
       "name": "freebasic",
       "aliases": [],
@@ -9023,6 +11148,23 @@
         "function",
         "variable"
       ],
+      "status": "maintained"
+    },
+    "freemarker": {
+      "name": "freemarker",
+      "aliases": [],
+      "extensions": [],
+      "grammar": "github.com/trislu/tree-sitter-freemarker@388c9bb250c200df1db2087fa122e213585d9f0b",
+      "grammars": [
+        "github.com/trislu/tree-sitter-freemarker@388c9bb250c200df1db2087fa122e213585d9f0b"
+      ],
+      "queries_hash": "blake3:ca7d4b9193f58524489d8a0c07f78388af2fd197f944ff89f822de608abb58cb",
+      "query_kinds": [
+        "highlights.scm"
+      ],
+      "tags_status": "not-provided",
+      "tags_reason": "tags apply; the pack has not written a tags query yet",
+      "tags_kinds": [],
       "status": "maintained"
     },
     "fsharp": {
@@ -9134,6 +11276,23 @@
       "tags_kinds": [
         "class"
       ],
+      "status": "maintained"
+    },
+    "gams": {
+      "name": "gams",
+      "aliases": [],
+      "extensions": [
+        "gms"
+      ],
+      "grammar": "github.com/lolow/tree-sitter-gams@58c288ce912062caa2cb0a24906d3d13482934ec",
+      "grammars": [
+        "github.com/lolow/tree-sitter-gams@58c288ce912062caa2cb0a24906d3d13482934ec"
+      ],
+      "queries_hash": "blake3:af1349b9f5f9a1a6a0404dea36dcc9499bcb25c9adc112b7cc9a93cae41f3262",
+      "query_kinds": [],
+      "tags_status": "not-provided",
+      "tags_reason": "tags apply; the pack has not written a tags query yet",
+      "tags_kinds": [],
       "status": "maintained"
     },
     "gap": {
@@ -9276,6 +11435,24 @@
       ],
       "tags_status": "not-applicable",
       "tags_reason": "gemtext is prose with link lines and headings; its links and headings are text structure, not named declarations",
+      "tags_kinds": [],
+      "status": "maintained"
+    },
+    "ghactions": {
+      "name": "ghactions",
+      "aliases": [],
+      "extensions": [],
+      "grammar": "github.com/rmuir/tree-sitter-ghactions@7a9cf6e0b4276fda6b28ee5c0261fad2bc25e5c8",
+      "grammars": [
+        "github.com/rmuir/tree-sitter-ghactions@7a9cf6e0b4276fda6b28ee5c0261fad2bc25e5c8"
+      ],
+      "queries_hash": "blake3:4e6274525c83b904661be666729e4da168102a9696605c76975773b465f18530",
+      "query_kinds": [
+        "highlights.scm",
+        "injections.scm"
+      ],
+      "tags_status": "not-applicable",
+      "tags_reason": "GitHub Actions expressions; single expressions declare nothing",
       "tags_kinds": [],
       "status": "maintained"
     },
@@ -9464,6 +11641,61 @@
       "tags_status": "not-applicable",
       "tags_reason": "Handlebars/Glimmer templates; components and helpers are declared in the backing JavaScript or TypeScript",
       "tags_kinds": [],
+      "status": "maintained"
+    },
+    "glimmer_javascript": {
+      "name": "glimmer_javascript",
+      "aliases": [],
+      "extensions": [
+        "gjs"
+      ],
+      "grammar": "github.com/ember-tooling/tree-sitter-glimmer-javascript@d9cf7a2f1dad3c6b660148eaf77e955d418fdb8b",
+      "grammars": [
+        "github.com/ember-tooling/tree-sitter-glimmer-javascript@d9cf7a2f1dad3c6b660148eaf77e955d418fdb8b"
+      ],
+      "queries_hash": "blake3:56952b097f8cb34bb7b73a224239fab5a206cbe20f29e02e7c22fea4ae60073e",
+      "query_kinds": [
+        "highlights.scm",
+        "indents.scm",
+        "injections.scm",
+        "locals.scm",
+        "tags.scm"
+      ],
+      "tags_status": "tags",
+      "tags_kinds": [
+        "class",
+        "constant",
+        "function",
+        "method"
+      ],
+      "status": "maintained"
+    },
+    "glimmer_typescript": {
+      "name": "glimmer_typescript",
+      "aliases": [],
+      "extensions": [
+        "gts"
+      ],
+      "grammar": "github.com/ember-tooling/tree-sitter-glimmer-typescript@d4485f6d69392428cd8bbb4cbc035ddea5520ad5",
+      "grammars": [
+        "github.com/ember-tooling/tree-sitter-glimmer-typescript@d4485f6d69392428cd8bbb4cbc035ddea5520ad5"
+      ],
+      "queries_hash": "blake3:cc96699fcc4bffdef4ed03c4e2dd83315745da249ce691dcbcb2958c6faec3d1",
+      "query_kinds": [
+        "highlights.scm",
+        "indents.scm",
+        "injections.scm",
+        "locals.scm",
+        "tags.scm"
+      ],
+      "tags_status": "tags",
+      "tags_kinds": [
+        "class",
+        "function",
+        "interface",
+        "method",
+        "module"
+      ],
       "status": "maintained"
     },
     "glsl": {
@@ -9800,6 +12032,27 @@
       ],
       "status": "maintained"
     },
+    "gritql": {
+      "name": "gritql",
+      "aliases": [],
+      "extensions": [
+        "grit",
+        "gritql"
+      ],
+      "grammar": "github.com/biomejs/tree-sitter-gritql@ecaec54b30685c23e65013b2f116a1fb65284f2e",
+      "grammars": [
+        "github.com/biomejs/tree-sitter-gritql@ecaec54b30685c23e65013b2f116a1fb65284f2e"
+      ],
+      "queries_hash": "blake3:08c5d4686d2f38486ccf39451691aa4b6205782083c0bb3ae2fecc00094a823f",
+      "query_kinds": [
+        "highlights.scm",
+        "injections.scm"
+      ],
+      "tags_status": "not-provided",
+      "tags_reason": "tags apply; the pack has not written a tags query yet",
+      "tags_kinds": [],
+      "status": "maintained"
+    },
     "groovy": {
       "name": "groovy",
       "aliases": [
@@ -9894,6 +12147,25 @@
       ],
       "tags_status": "not-applicable",
       "tags_reason": "HAML markup layer; all definitions live in the injected Ruby",
+      "tags_kinds": [],
+      "status": "maintained"
+    },
+    "handlebars": {
+      "name": "handlebars",
+      "aliases": [],
+      "extensions": [
+        "handlebars"
+      ],
+      "grammar": "github.com/bennypowers/tree-sitter-handlebars@6cf6821144efca0ba9327497f0523f5ebc04abef",
+      "grammars": [
+        "github.com/bennypowers/tree-sitter-handlebars@6cf6821144efca0ba9327497f0523f5ebc04abef"
+      ],
+      "queries_hash": "blake3:18bec767ad7b80730d5d4f7acbeffbd5bc3c120329e5a6fcf7241489d5c42bb3",
+      "query_kinds": [
+        "highlights.scm"
+      ],
+      "tags_status": "not-applicable",
+      "tags_reason": "template language layer; declarations live in the host code",
       "tags_kinds": [],
       "status": "maintained"
     },
@@ -10094,6 +12366,25 @@
       "tags_kinds": [],
       "status": "maintained"
     },
+    "helm": {
+      "name": "helm",
+      "aliases": [],
+      "extensions": [
+        "helm"
+      ],
+      "grammar": "github.com/ngalaiko/tree-sitter-go-template/dialects/helm@06b2fd2ac32a7be71cdcf925eeeb868a68e2acde",
+      "grammars": [
+        "github.com/ngalaiko/tree-sitter-go-template/dialects/helm@06b2fd2ac32a7be71cdcf925eeeb868a68e2acde"
+      ],
+      "queries_hash": "blake3:e047c9a4e9f9308e75130a8e165ddc2632c6dda28648b83429fc63834fa3572c",
+      "query_kinds": [
+        "highlights.scm"
+      ],
+      "tags_status": "grammar-blocked",
+      "tags_reason": "the upstream helm dialect hides the text of define, block and template names in an anonymous token, so a tag name would carry its quotes",
+      "tags_kinds": [],
+      "status": "maintained"
+    },
     "hjson": {
       "name": "hjson",
       "aliases": [],
@@ -10110,6 +12401,25 @@
       ],
       "tags_status": "not-applicable",
       "tags_reason": "human JSON data serialization; keys are data, not declarations",
+      "tags_kinds": [],
+      "status": "maintained"
+    },
+    "hledger": {
+      "name": "hledger",
+      "aliases": [],
+      "extensions": [
+        "hledger"
+      ],
+      "grammar": "github.com/chrislloyd/tree-sitter-hledger/journal@c7163ac06001800f9243857c1cf7adcea39cf70b",
+      "grammars": [
+        "github.com/chrislloyd/tree-sitter-hledger/journal@c7163ac06001800f9243857c1cf7adcea39cf70b"
+      ],
+      "queries_hash": "blake3:35e5345a372f91d4cb3f8b55c00799e2f105adb2315bc93efc782a47d69614a5",
+      "query_kinds": [
+        "highlights.scm"
+      ],
+      "tags_status": "not-provided",
+      "tags_reason": "tags apply; the pack has not written a tags query yet",
       "tags_kinds": [],
       "status": "maintained"
     },
@@ -10141,6 +12451,26 @@
       ],
       "status": "maintained"
     },
+    "hlsplaylist": {
+      "name": "hlsplaylist",
+      "aliases": [],
+      "extensions": [
+        "hlsplaylist"
+      ],
+      "grammar": "github.com/Freed-Wu/tree-sitter-hlsplaylist@138d60bb9930f25188fbce4ff4d8c962414ff664",
+      "grammars": [
+        "github.com/Freed-Wu/tree-sitter-hlsplaylist@138d60bb9930f25188fbce4ff4d8c962414ff664"
+      ],
+      "queries_hash": "blake3:026d4f1e4351d29540eb8b5bbbda6a4286a488ed575a37561b643ab6869eec1f",
+      "query_kinds": [
+        "highlights.scm",
+        "injections.scm"
+      ],
+      "tags_status": "not-applicable",
+      "tags_reason": "HLS playlist data; nothing to define or reference",
+      "tags_kinds": [],
+      "status": "maintained"
+    },
     "hocon": {
       "name": "hocon",
       "aliases": [],
@@ -10157,6 +12487,25 @@
       ],
       "tags_status": "not-applicable",
       "tags_reason": "JSON-superset configuration data; nested keyed objects are values, as in JSON",
+      "tags_kinds": [],
+      "status": "maintained"
+    },
+    "holyc": {
+      "name": "holyc",
+      "aliases": [],
+      "extensions": [
+        "hc"
+      ],
+      "grammar": "github.com/undivisible/tree-sitter-holyc@3614057ccc39131e48322f2390e6460915646168",
+      "grammars": [
+        "github.com/undivisible/tree-sitter-holyc@3614057ccc39131e48322f2390e6460915646168"
+      ],
+      "queries_hash": "blake3:3f0c1060b2c474de63c19712d4dfd749d14e7e1d88ffb93c558189fe144f2e7c",
+      "query_kinds": [
+        "highlights.scm"
+      ],
+      "tags_status": "not-provided",
+      "tags_reason": "tags apply; the pack has not written a tags query yet",
       "tags_kinds": [],
       "status": "maintained"
     },
@@ -10238,6 +12587,26 @@
       ],
       "status": "maintained"
     },
+    "htmlmustache": {
+      "name": "htmlmustache",
+      "aliases": [],
+      "extensions": [
+        "mustache"
+      ],
+      "grammar": "github.com/PrairieLearn/tree-sitter-htmlmustache@4cc8657a19148e36b6aabc25b677536f605c1b7d",
+      "grammars": [
+        "github.com/PrairieLearn/tree-sitter-htmlmustache@4cc8657a19148e36b6aabc25b677536f605c1b7d"
+      ],
+      "queries_hash": "blake3:1f0a386a896f136bf51cd1f63aa4d0b265fdce64c350b3b571aa9963f1c79050",
+      "query_kinds": [
+        "highlights.scm",
+        "injections.scm"
+      ],
+      "tags_status": "not-applicable",
+      "tags_reason": "HTML with Mustache tags; a markup layer that declares nothing",
+      "tags_kinds": [],
+      "status": "maintained"
+    },
     "http": {
       "name": "http",
       "aliases": [],
@@ -10281,6 +12650,29 @@
       "tags_status": "not-applicable",
       "tags_reason": "sequence of HTTP request/response entries; captures are runtime extractions from responses, not declarations",
       "tags_kinds": [],
+      "status": "maintained"
+    },
+    "hxml": {
+      "name": "hxml",
+      "aliases": [],
+      "extensions": [
+        "hxml"
+      ],
+      "grammar": "github.com/tong/tree-sitter-hxml@b47f9d710552b88b6b96f958ab13e202e8a28225",
+      "grammars": [
+        "github.com/tong/tree-sitter-hxml@b47f9d710552b88b6b96f958ab13e202e8a28225"
+      ],
+      "queries_hash": "blake3:efc5b60e9ebf90b460f18f78514fc1b8b79530ee54463490bc23953a7d9b78ea",
+      "query_kinds": [
+        "folds.scm",
+        "highlights.scm",
+        "injections.scm",
+        "tags.scm"
+      ],
+      "tags_status": "tags",
+      "tags_kinds": [
+        "constant"
+      ],
       "status": "maintained"
     },
     "hygen_template": {
@@ -10385,6 +12777,39 @@
       ],
       "status": "maintained"
     },
+    "iec61131_3_st": {
+      "name": "iec61131_3_st",
+      "aliases": [],
+      "extensions": [
+        "iecst"
+      ],
+      "grammar": "github.com/HeytalePazguato/tree-sitter-iec61131-3-st@00e24f50f8ded0d71c146659030fb66d7c4d1529",
+      "grammars": [
+        "github.com/HeytalePazguato/tree-sitter-iec61131-3-st@00e24f50f8ded0d71c146659030fb66d7c4d1529"
+      ],
+      "queries_hash": "blake3:eae154f5acfb8afa02539ff0a27b9ef9fee39ef3e064589253166189ef4e41f7",
+      "query_kinds": [
+        "folds.scm",
+        "highlights.scm",
+        "indents.scm",
+        "injections.scm",
+        "locals.scm",
+        "tags.scm"
+      ],
+      "tags_status": "tags",
+      "tags_kinds": [
+        "class",
+        "constant",
+        "field",
+        "function",
+        "interface",
+        "method",
+        "module",
+        "type",
+        "variable"
+      ],
+      "status": "maintained"
+    },
     "iex": {
       "name": "iex",
       "aliases": [],
@@ -10402,6 +12827,25 @@
       ],
       "tags_status": "not-applicable",
       "tags_reason": "an IEx session transcript; the Elixir code is injected and tagged as Elixir",
+      "tags_kinds": [],
+      "status": "maintained"
+    },
+    "ifc": {
+      "name": "ifc",
+      "aliases": [],
+      "extensions": [
+        "ifc"
+      ],
+      "grammar": "github.com/NepomukWolf/tree-sitter-ifc@168e01eba32896cfbdacea38fdb068343d43073c",
+      "grammars": [
+        "github.com/NepomukWolf/tree-sitter-ifc@168e01eba32896cfbdacea38fdb068343d43073c"
+      ],
+      "queries_hash": "blake3:7e3a7f9bd80814cbdf46ec515d604eab1c33bf1ae45e5563a19cdabda6d88e37",
+      "query_kinds": [
+        "highlights.scm"
+      ],
+      "tags_status": "not-applicable",
+      "tags_reason": "IFC STEP exchange files are numbered data records, not source code",
       "tags_kinds": [],
       "status": "maintained"
     },
@@ -10426,6 +12870,42 @@
       "tags_kinds": [
         "module"
       ],
+      "status": "maintained"
+    },
+    "ink": {
+      "name": "ink",
+      "aliases": [],
+      "extensions": [
+        "ink"
+      ],
+      "grammar": "github.com/little-bonsai/tree-sitter-ink@32f770f36abc80f5429257075e89030cba3dc469",
+      "grammars": [
+        "github.com/little-bonsai/tree-sitter-ink@32f770f36abc80f5429257075e89030cba3dc469"
+      ],
+      "queries_hash": "blake3:3027d237279ed70132d7cf566ab3d187b16c18745d4acfaa218fc4aea1b9f0da",
+      "query_kinds": [
+        "highlights.scm"
+      ],
+      "tags_status": "not-provided",
+      "tags_reason": "tags apply; the pack has not written a tags query yet",
+      "tags_kinds": [],
+      "status": "maintained"
+    },
+    "isabelle": {
+      "name": "isabelle",
+      "aliases": [],
+      "extensions": [
+        "thy"
+      ],
+      "grammar": "github.com/kong-LrYz/tree-sitter-isabelle@569a2b2923d6106c9848035be61a2a153920ef79",
+      "grammars": [
+        "github.com/kong-LrYz/tree-sitter-isabelle@569a2b2923d6106c9848035be61a2a153920ef79"
+      ],
+      "queries_hash": "blake3:af1349b9f5f9a1a6a0404dea36dcc9499bcb25c9adc112b7cc9a93cae41f3262",
+      "query_kinds": [],
+      "tags_status": "not-provided",
+      "tags_reason": "tags apply; the pack has not written a tags query yet",
+      "tags_kinds": [],
       "status": "maintained"
     },
     "ispc": {
@@ -10524,6 +13004,50 @@
         "macro",
         "variable"
       ],
+      "status": "maintained"
+    },
+    "jasmin": {
+      "name": "jasmin",
+      "aliases": [],
+      "extensions": [
+        "jazz",
+        "japp",
+        "jinc"
+      ],
+      "grammar": "github.com/jasmin-lang/tree-sitter-jasmin@4e678d93d80f4e698a540981008bb44c105ffeff",
+      "grammars": [
+        "github.com/jasmin-lang/tree-sitter-jasmin@4e678d93d80f4e698a540981008bb44c105ffeff"
+      ],
+      "queries_hash": "blake3:bbe003d597a3cd4f0ccacd3789836f69dfcc8489ec55207b5c282626b382b587",
+      "query_kinds": [
+        "folds.scm",
+        "highlights.scm",
+        "locals.scm",
+        "tags.scm"
+      ],
+      "tags_status": "tags",
+      "tags_kinds": [
+        "function",
+        "module"
+      ],
+      "status": "maintained"
+    },
+    "jass": {
+      "name": "jass",
+      "aliases": [],
+      "extensions": [
+        "j",
+        "jass"
+      ],
+      "grammar": "github.com/WarRaft/tree-sitter-jass@34fcf4491d7aff7ee2a371e35ec692d9b1341b6b",
+      "grammars": [
+        "github.com/WarRaft/tree-sitter-jass@34fcf4491d7aff7ee2a371e35ec692d9b1341b6b"
+      ],
+      "queries_hash": "blake3:af1349b9f5f9a1a6a0404dea36dcc9499bcb25c9adc112b7cc9a93cae41f3262",
+      "query_kinds": [],
+      "tags_status": "not-provided",
+      "tags_reason": "tags apply; the pack has not written a tags query yet",
+      "tags_kinds": [],
       "status": "maintained"
     },
     "java": {
@@ -10974,6 +13498,23 @@
       "tags_kinds": [],
       "status": "maintained"
     },
+    "kiwi": {
+      "name": "kiwi",
+      "aliases": [],
+      "extensions": [
+        "kiwi"
+      ],
+      "grammar": "github.com/palmcivet/kiwi-vscode/tree-sitter-kiwi@120affa954a0c190b801b8eeb7bb746ece1bda18",
+      "grammars": [
+        "github.com/palmcivet/kiwi-vscode/tree-sitter-kiwi@120affa954a0c190b801b8eeb7bb746ece1bda18"
+      ],
+      "queries_hash": "blake3:af1349b9f5f9a1a6a0404dea36dcc9499bcb25c9adc112b7cc9a93cae41f3262",
+      "query_kinds": [],
+      "tags_status": "not-provided",
+      "tags_reason": "tags apply; the pack has not written a tags query yet",
+      "tags_kinds": [],
+      "status": "maintained"
+    },
     "klog": {
       "name": "klog",
       "aliases": [],
@@ -11267,6 +13808,63 @@
       ],
       "status": "maintained"
     },
+    "likec4": {
+      "name": "likec4",
+      "aliases": [],
+      "extensions": [
+        "c4",
+        "likec4"
+      ],
+      "grammar": "github.com/martynovs/tree-sitter-likec4@a679f35058772a53e41cff900576b006a4560c1b",
+      "grammars": [
+        "github.com/martynovs/tree-sitter-likec4@a679f35058772a53e41cff900576b006a4560c1b"
+      ],
+      "queries_hash": "blake3:af1349b9f5f9a1a6a0404dea36dcc9499bcb25c9adc112b7cc9a93cae41f3262",
+      "query_kinds": [],
+      "tags_status": "not-provided",
+      "tags_reason": "tags apply; the pack has not written a tags query yet",
+      "tags_kinds": [],
+      "status": "maintained"
+    },
+    "lilypond": {
+      "name": "lilypond",
+      "aliases": [],
+      "extensions": [
+        "ly",
+        "ily"
+      ],
+      "grammar": "github.com/nwhetsell/tree-sitter-lilypond/lilypond@df1d45eca6b29158760cce484bed0ab402e50829",
+      "grammars": [
+        "github.com/nwhetsell/tree-sitter-lilypond/lilypond@df1d45eca6b29158760cce484bed0ab402e50829"
+      ],
+      "queries_hash": "blake3:02b92070f2b9ed65ad71716ddc74ccd964d921f33ca0abe4058eddd437b94a01",
+      "query_kinds": [
+        "highlights.scm",
+        "injections.scm"
+      ],
+      "tags_status": "not-provided",
+      "tags_reason": "tags apply; the pack has not written a tags query yet",
+      "tags_kinds": [],
+      "status": "maintained"
+    },
+    "lilypond_scheme": {
+      "name": "lilypond_scheme",
+      "aliases": [],
+      "extensions": [],
+      "grammar": "github.com/nwhetsell/tree-sitter-lilypond/lilypond-scheme@df1d45eca6b29158760cce484bed0ab402e50829",
+      "grammars": [
+        "github.com/nwhetsell/tree-sitter-lilypond/lilypond-scheme@df1d45eca6b29158760cce484bed0ab402e50829"
+      ],
+      "queries_hash": "blake3:02b92070f2b9ed65ad71716ddc74ccd964d921f33ca0abe4058eddd437b94a01",
+      "query_kinds": [
+        "highlights.scm",
+        "injections.scm"
+      ],
+      "tags_status": "not-provided",
+      "tags_reason": "tags apply; the pack has not written a tags query yet",
+      "tags_kinds": [],
+      "status": "maintained"
+    },
     "linkerscript": {
       "name": "linkerscript",
       "aliases": [
@@ -11512,6 +14110,26 @@
       ],
       "status": "maintained"
     },
+    "mach": {
+      "name": "mach",
+      "aliases": [],
+      "extensions": [
+        "mach"
+      ],
+      "grammar": "github.com/briar-systems/mach-tree-sitter@5c3f4fe8693c5b517f67a1d97f276de6405c72ff",
+      "grammars": [
+        "github.com/briar-systems/mach-tree-sitter@5c3f4fe8693c5b517f67a1d97f276de6405c72ff"
+      ],
+      "queries_hash": "blake3:8e776410029aade17aae3b713fec0aa1b5e22d970e1a6f437c2d0d3026495ab0",
+      "query_kinds": [
+        "highlights.scm",
+        "indents.scm"
+      ],
+      "tags_status": "not-provided",
+      "tags_reason": "tags apply; the pack has not written a tags query yet",
+      "tags_kinds": [],
+      "status": "maintained"
+    },
     "magik": {
       "name": "magik",
       "aliases": [],
@@ -11693,6 +14311,59 @@
       ],
       "status": "maintained"
     },
+    "maud": {
+      "name": "maud",
+      "aliases": [],
+      "extensions": [
+        "maud"
+      ],
+      "grammar": "github.com/jjx-lab/tree-sitter-maud@26bda3741cf764f68d6ecc8dcfd5a5a6f6aaaf5e",
+      "grammars": [
+        "github.com/jjx-lab/tree-sitter-maud@26bda3741cf764f68d6ecc8dcfd5a5a6f6aaaf5e"
+      ],
+      "queries_hash": "blake3:dbe96aacd39a9cb07fe9360e2a44d50484fe3955bcc77a1a045746d84a9e731e",
+      "query_kinds": [
+        "highlights.scm"
+      ],
+      "tags_status": "not-provided",
+      "tags_reason": "tags apply; the pack has not written a tags query yet",
+      "tags_kinds": [],
+      "status": "maintained"
+    },
+    "mcfunction": {
+      "name": "mcfunction",
+      "aliases": [],
+      "extensions": [
+        "mcfunction"
+      ],
+      "grammar": "github.com/rockide/tree-sitter-mcfunction@a6667734c8022fb93398e429260309fc104d9e9a",
+      "grammars": [
+        "github.com/rockide/tree-sitter-mcfunction@a6667734c8022fb93398e429260309fc104d9e9a"
+      ],
+      "queries_hash": "blake3:5d42e508f16caf347e9ce3ad3756016f22af1d34ad1cad19b970505a1bf9b731",
+      "query_kinds": [
+        "highlights.scm"
+      ],
+      "tags_status": "not-provided",
+      "tags_reason": "tags apply; the pack has not written a tags query yet",
+      "tags_kinds": [],
+      "status": "maintained"
+    },
+    "mdn": {
+      "name": "mdn",
+      "aliases": [],
+      "extensions": [],
+      "grammar": "github.com/mdn/tree-sitter-mdn@c1b307fcd1ca825698fb71cb40999b32764fefe8",
+      "grammars": [
+        "github.com/mdn/tree-sitter-mdn@c1b307fcd1ca825698fb71cb40999b32764fefe8"
+      ],
+      "queries_hash": "blake3:af1349b9f5f9a1a6a0404dea36dcc9499bcb25c9adc112b7cc9a93cae41f3262",
+      "query_kinds": [],
+      "tags_status": "not-provided",
+      "tags_reason": "tags apply; the pack has not written a tags query yet",
+      "tags_kinds": [],
+      "status": "maintained"
+    },
     "mdx": {
       "name": "mdx",
       "aliases": [],
@@ -11717,6 +14388,26 @@
         "function",
         "method"
       ],
+      "status": "maintained"
+    },
+    "mel": {
+      "name": "mel",
+      "aliases": [],
+      "extensions": [
+        "mel",
+        "ma"
+      ],
+      "grammar": "github.com/ColinKennedy/tree-sitter-mel@351fe81ab5f9bd2fe104646c86c9ed4da54866a0",
+      "grammars": [
+        "github.com/ColinKennedy/tree-sitter-mel@351fe81ab5f9bd2fe104646c86c9ed4da54866a0"
+      ],
+      "queries_hash": "blake3:f0aaed90ad39ef978fc8db1ecb723a9dc8ecdae21ba52cb7125d697f74c53195",
+      "query_kinds": [
+        "highlights.scm"
+      ],
+      "tags_status": "not-provided",
+      "tags_reason": "tags apply; the pack has not written a tags query yet",
+      "tags_kinds": [],
       "status": "maintained"
     },
     "menhir": {
@@ -11803,6 +14494,33 @@
       "tags_kinds": [
         "function",
         "variable"
+      ],
+      "status": "maintained"
+    },
+    "migoto": {
+      "name": "migoto",
+      "aliases": [],
+      "extensions": [
+        "migoto"
+      ],
+      "grammar": "github.com/lupomikti/tree-sitter-migoto@8695aab48f97c6075907d55cc06f8e5c5064c535",
+      "grammars": [
+        "github.com/lupomikti/tree-sitter-migoto@8695aab48f97c6075907d55cc06f8e5c5064c535"
+      ],
+      "queries_hash": "blake3:2c5ae607179cba8d7295204912064ebf8cf40fca91834062a145ce22ea95df68",
+      "query_kinds": [
+        "folds.scm",
+        "highlights.scm",
+        "indents.scm",
+        "injections.scm",
+        "locals.scm",
+        "tags.scm"
+      ],
+      "tags_status": "tags",
+      "tags_kinds": [
+        "class",
+        "function",
+        "section"
       ],
       "status": "maintained"
     },
@@ -11982,6 +14700,27 @@
       ],
       "status": "maintained"
     },
+    "mql5": {
+      "name": "mql5",
+      "aliases": [],
+      "extensions": [
+        "mq4",
+        "mq5",
+        "mqh"
+      ],
+      "grammar": "github.com/mskelton/tree-sitter-mql5@3e4c4fdc5d42b1ec650bf5e6b5464017d05bcccf",
+      "grammars": [
+        "github.com/mskelton/tree-sitter-mql5@3e4c4fdc5d42b1ec650bf5e6b5464017d05bcccf"
+      ],
+      "queries_hash": "blake3:fef8d8affa7996d0dc02a8e660905c843b80a198baf386da7839f6a286372fe2",
+      "query_kinds": [
+        "highlights.scm"
+      ],
+      "tags_status": "not-provided",
+      "tags_reason": "tags apply; the pack has not written a tags query yet",
+      "tags_kinds": [],
+      "status": "maintained"
+    },
     "nasm": {
       "name": "nasm",
       "aliases": [
@@ -12031,6 +14770,33 @@
       ],
       "status": "maintained"
     },
+    "ned": {
+      "name": "ned",
+      "aliases": [],
+      "extensions": [
+        "ned"
+      ],
+      "grammar": "github.com/omnetpp/tree-sitter-ned@6c0664c9f3db1fe96d2c2837b451e3aaa90b23b1",
+      "grammars": [
+        "github.com/omnetpp/tree-sitter-ned@6c0664c9f3db1fe96d2c2837b451e3aaa90b23b1"
+      ],
+      "queries_hash": "blake3:4300fb18021afbffc12aa50f13c029a35cf201d3a018fa992cd60ba124a1791e",
+      "query_kinds": [
+        "folds.scm",
+        "highlights.scm",
+        "indents.scm",
+        "injections.scm",
+        "locals.scm",
+        "tags.scm"
+      ],
+      "tags_status": "tags",
+      "tags_kinds": [
+        "class",
+        "field",
+        "interface"
+      ],
+      "status": "maintained"
+    },
     "netlinx": {
       "name": "netlinx",
       "aliases": [],
@@ -12055,6 +14821,31 @@
         "constant",
         "function",
         "module",
+        "variable"
+      ],
+      "status": "maintained"
+    },
+    "nextflow": {
+      "name": "nextflow",
+      "aliases": [],
+      "extensions": [
+        "nf"
+      ],
+      "grammar": "github.com/nextflow-io/tree-sitter-nextflow@b27430d88bf201d559dc1be426988388da8e5a54",
+      "grammars": [
+        "github.com/nextflow-io/tree-sitter-nextflow@b27430d88bf201d559dc1be426988388da8e5a54"
+      ],
+      "queries_hash": "blake3:e46be36e8738708215a98f395af9732144034da6bbe54705c1c687be76b3bf64",
+      "query_kinds": [
+        "highlights.scm",
+        "injections.scm",
+        "tags.scm"
+      ],
+      "tags_status": "tags",
+      "tags_kinds": [
+        "class",
+        "function",
+        "method",
         "variable"
       ],
       "status": "maintained"
@@ -12325,6 +15116,72 @@
       ],
       "status": "maintained"
     },
+    "objcpp": {
+      "name": "objcpp",
+      "aliases": [],
+      "extensions": [],
+      "grammar": "github.com/VladimirMakaev/tree-sitter-objcpp@eeef22e310ea16e2156a398190e7a326341950f8",
+      "grammars": [
+        "github.com/VladimirMakaev/tree-sitter-objcpp@eeef22e310ea16e2156a398190e7a326341950f8"
+      ],
+      "queries_hash": "blake3:6153dd7b6c02f74d761db092d46d0bda146b553efc97708d0017d9460fb27b79",
+      "query_kinds": [
+        "highlights.scm",
+        "tags.scm"
+      ],
+      "tags_status": "tags",
+      "tags_kinds": [
+        "class",
+        "field",
+        "function",
+        "interface",
+        "method",
+        "type"
+      ],
+      "status": "maintained"
+    },
+    "objectscript_routine": {
+      "name": "objectscript_routine",
+      "aliases": [],
+      "extensions": [
+        "mac",
+        "rtn",
+        "int"
+      ],
+      "grammar": "github.com/intersystems/tree-sitter-objectscript/objectscript_routine@d9db1f079cf21a3ad1ad639541a6170382622e65",
+      "grammars": [
+        "github.com/intersystems/tree-sitter-objectscript/objectscript_routine@d9db1f079cf21a3ad1ad639541a6170382622e65"
+      ],
+      "queries_hash": "blake3:adbfd9a619ecf9356ced2d744a0e1dcfc02ed7c0f35a0b7ce5cce4259d2883c6",
+      "query_kinds": [
+        "highlights.scm",
+        "indents.scm",
+        "injections.scm"
+      ],
+      "tags_status": "not-provided",
+      "tags_reason": "tags apply; the pack has not written a tags query yet",
+      "tags_kinds": [],
+      "status": "maintained"
+    },
+    "objectscript_udl": {
+      "name": "objectscript_udl",
+      "aliases": [],
+      "extensions": [],
+      "grammar": "github.com/intersystems/tree-sitter-objectscript/udl@d9db1f079cf21a3ad1ad639541a6170382622e65",
+      "grammars": [
+        "github.com/intersystems/tree-sitter-objectscript/udl@d9db1f079cf21a3ad1ad639541a6170382622e65"
+      ],
+      "queries_hash": "blake3:0830b80b06b1d0bd7c82dd8710d045dd7a291f9ac38d440462820db0fe955af9",
+      "query_kinds": [
+        "highlights.scm",
+        "indents.scm",
+        "injections.scm"
+      ],
+      "tags_status": "not-provided",
+      "tags_reason": "tags apply; the pack has not written a tags query yet",
+      "tags_kinds": [],
+      "status": "maintained"
+    },
     "ocaml": {
       "name": "ocaml",
       "aliases": [],
@@ -12485,6 +15342,29 @@
       "tags_kinds": [],
       "status": "maintained"
     },
+    "opam": {
+      "name": "opam",
+      "aliases": [],
+      "extensions": [
+        "opam"
+      ],
+      "grammar": "github.com/tmcgilchrist/tree-sitter-opam@274979e341a7d6495dfeb212b98b35486391fd5a",
+      "grammars": [
+        "github.com/tmcgilchrist/tree-sitter-opam@274979e341a7d6495dfeb212b98b35486391fd5a"
+      ],
+      "queries_hash": "blake3:80719b0adf383dbd6986e4a0d88585d08acfbb298636d92d9db8e5449e92e770",
+      "query_kinds": [
+        "highlights.scm",
+        "injections.scm",
+        "tags.scm"
+      ],
+      "tags_status": "tags",
+      "tags_kinds": [
+        "section",
+        "variable"
+      ],
+      "status": "maintained"
+    },
     "opencl": {
       "name": "opencl",
       "aliases": [],
@@ -12508,6 +15388,23 @@
         "type",
         "variable"
       ],
+      "status": "maintained"
+    },
+    "opengoal": {
+      "name": "opengoal",
+      "aliases": [],
+      "extensions": [
+        "gc"
+      ],
+      "grammar": "github.com/open-goal/tree-sitter-opengoal@3333640fe4cedf04e02ddc3dbdcd180d8f9f04f7",
+      "grammars": [
+        "github.com/open-goal/tree-sitter-opengoal@3333640fe4cedf04e02ddc3dbdcd180d8f9f04f7"
+      ],
+      "queries_hash": "blake3:af1349b9f5f9a1a6a0404dea36dcc9499bcb25c9adc112b7cc9a93cae41f3262",
+      "query_kinds": [],
+      "tags_status": "not-provided",
+      "tags_reason": "tags apply; the pack has not written a tags query yet",
+      "tags_kinds": [],
       "status": "maintained"
     },
     "openscad": {
@@ -12586,6 +15483,26 @@
       ],
       "status": "maintained"
     },
+    "papyrus": {
+      "name": "papyrus",
+      "aliases": [],
+      "extensions": [
+        "psc"
+      ],
+      "grammar": "github.com/ayooh/tree-sitter-papyrus@c0b273021625c15ba48d0e4c7afac289e69df040",
+      "grammars": [
+        "github.com/ayooh/tree-sitter-papyrus@c0b273021625c15ba48d0e4c7afac289e69df040"
+      ],
+      "queries_hash": "blake3:3e5c39e104d8bfbc6ed486f9b122be1031017d8585446ede1965d11f648d5fe6",
+      "query_kinds": [
+        "highlights.scm",
+        "injections.scm"
+      ],
+      "tags_status": "not-provided",
+      "tags_reason": "tags apply; the pack has not written a tags query yet",
+      "tags_kinds": [],
+      "status": "maintained"
+    },
     "pascal": {
       "name": "pascal",
       "aliases": [],
@@ -12629,6 +15546,33 @@
       "tags_status": "not-applicable",
       "tags_reason": "account database file: each colon-separated entry holds user, uid, gid, gecos, home and shell values; the account name is data, not a declaration",
       "tags_kinds": [],
+      "status": "maintained"
+    },
+    "pawn": {
+      "name": "pawn",
+      "aliases": [],
+      "extensions": [
+        "pwn"
+      ],
+      "grammar": "github.com/pawnkit/tree-sitter-pawn@211691ef5277b829af87879f0cc08f0a1d83428f",
+      "grammars": [
+        "github.com/pawnkit/tree-sitter-pawn@211691ef5277b829af87879f0cc08f0a1d83428f"
+      ],
+      "queries_hash": "blake3:c3b143f6ebed02b1d4dfd0e507e525e2b4a970946b01d8fe0ab87866fb08b776",
+      "query_kinds": [
+        "highlights.scm",
+        "locals.scm",
+        "tags.scm"
+      ],
+      "tags_status": "tags",
+      "tags_kinds": [
+        "constant",
+        "function",
+        "label",
+        "macro",
+        "type",
+        "variable"
+      ],
       "status": "maintained"
     },
     "pem": {
@@ -12916,6 +15860,90 @@
       "tags_kinds": [],
       "status": "maintained"
     },
+    "plplus": {
+      "name": "plplus",
+      "aliases": [],
+      "extensions": [
+        "plp"
+      ],
+      "grammar": "github.com/nbeibitov/tree-sitter-plplus@3fe17d86ac4dacc18b1533cfe86a53555e6bda07",
+      "grammars": [
+        "github.com/nbeibitov/tree-sitter-plplus@3fe17d86ac4dacc18b1533cfe86a53555e6bda07"
+      ],
+      "queries_hash": "blake3:baccf65c1baadbf5646466e3b816c78be96e1fb1613d2fc075c6e4e1aff94da5",
+      "query_kinds": [
+        "highlights.scm"
+      ],
+      "tags_status": "not-provided",
+      "tags_reason": "tags apply; the pack has not written a tags query yet",
+      "tags_kinds": [],
+      "status": "maintained"
+    },
+    "plsql": {
+      "name": "plsql",
+      "aliases": [],
+      "extensions": [
+        "pks",
+        "pkb",
+        "prc",
+        "fct",
+        "fnc",
+        "tps",
+        "tpb",
+        "trg",
+        "vw",
+        "plsql",
+        "plb"
+      ],
+      "grammar": "github.com/njank/tree-sitter-plsql@c22a1beb528690ead578d0e80c32486d084371f0",
+      "grammars": [
+        "github.com/njank/tree-sitter-plsql@c22a1beb528690ead578d0e80c32486d084371f0"
+      ],
+      "queries_hash": "blake3:9fd00a41d59d7dc76271e3e9c9deb7a5a89767864734cb10c5baf290e72560aa",
+      "query_kinds": [
+        "folds.scm",
+        "highlights.scm",
+        "injections.scm",
+        "locals.scm",
+        "tags.scm"
+      ],
+      "tags_status": "tags",
+      "tags_kinds": [
+        "class",
+        "function",
+        "interface",
+        "method",
+        "module",
+        "type"
+      ],
+      "status": "maintained"
+    },
+    "pml": {
+      "name": "pml",
+      "aliases": [],
+      "extensions": [
+        "pmlfnc",
+        "pmlobj",
+        "pmlfrm",
+        "pmlmac",
+        "pmlcmd"
+      ],
+      "grammar": "github.com/djee79/tree-sitter-pml@1ea5b91368197969a291cfc87c2a83dbf2dc46fe",
+      "grammars": [
+        "github.com/djee79/tree-sitter-pml@1ea5b91368197969a291cfc87c2a83dbf2dc46fe"
+      ],
+      "queries_hash": "blake3:b59e366043933d22b805c472096393b9dc326b1857cdd3fc0c4dff9cee89d48e",
+      "query_kinds": [
+        "folds.scm",
+        "highlights.scm",
+        "injections.scm",
+        "locals.scm"
+      ],
+      "tags_status": "not-provided",
+      "tags_reason": "tags apply; the pack has not written a tags query yet",
+      "tags_kinds": [],
+      "status": "maintained"
+    },
     "po": {
       "name": "po",
       "aliases": [],
@@ -13193,6 +16221,27 @@
       ],
       "status": "maintained"
     },
+    "property_list": {
+      "name": "property_list",
+      "aliases": [],
+      "extensions": [
+        "plist",
+        "glyph",
+        "glyphs"
+      ],
+      "grammar": "github.com/Formkunft/tree-sitter-property-list@85c9c2b7b20aea2933d5330fa4c0ddfaf0a412eb",
+      "grammars": [
+        "github.com/Formkunft/tree-sitter-property-list@85c9c2b7b20aea2933d5330fa4c0ddfaf0a412eb"
+      ],
+      "queries_hash": "blake3:27569711de3332a631855bef42796065181d77d29a6d78e2afdc537fd762cda0",
+      "query_kinds": [
+        "highlights.scm"
+      ],
+      "tags_status": "not-applicable",
+      "tags_reason": "property list data; keys and values, no definitions",
+      "tags_kinds": [],
+      "status": "maintained"
+    },
     "proto": {
       "name": "proto",
       "aliases": [],
@@ -13410,6 +16459,27 @@
       "tags_kinds": [],
       "status": "maintained"
     },
+    "pyrope": {
+      "name": "pyrope",
+      "aliases": [],
+      "extensions": [
+        "prp"
+      ],
+      "grammar": "github.com/masc-ucsc/tree-sitter-pyrope@16662196e3d62e9678e11732dec6271e93261ad3",
+      "grammars": [
+        "github.com/masc-ucsc/tree-sitter-pyrope@16662196e3d62e9678e11732dec6271e93261ad3"
+      ],
+      "queries_hash": "blake3:86f28422989f2cb97711d1c1e0f1607aca59f1c22f092a6a14b26610b15d5d75",
+      "query_kinds": [
+        "folds.scm",
+        "highlights.scm",
+        "indents.scm"
+      ],
+      "tags_status": "not-provided",
+      "tags_reason": "tags apply; the pack has not written a tags query yet",
+      "tags_kinds": [],
+      "status": "maintained"
+    },
     "python": {
       "name": "python",
       "aliases": [],
@@ -13437,6 +16507,26 @@
         "type",
         "variable"
       ],
+      "status": "maintained"
+    },
+    "q": {
+      "name": "q",
+      "aliases": [],
+      "extensions": [
+        "q"
+      ],
+      "grammar": "github.com/Gchouchou/tree-sitter-q@e1b4248bf79b37939088ec9781528c7fa072dee7",
+      "grammars": [
+        "github.com/Gchouchou/tree-sitter-q@e1b4248bf79b37939088ec9781528c7fa072dee7"
+      ],
+      "queries_hash": "blake3:609c6698236e2ff9b639a146c83a9d22e4b7f79efb8434db5f50b9865e1747da",
+      "query_kinds": [
+        "highlights.scm",
+        "locals.scm"
+      ],
+      "tags_status": "not-provided",
+      "tags_reason": "tags apply; the pack has not written a tags query yet",
+      "tags_kinds": [],
       "status": "maintained"
     },
     "qf": {
@@ -13750,6 +16840,25 @@
       ],
       "status": "maintained"
     },
+    "rcl": {
+      "name": "rcl",
+      "aliases": [],
+      "extensions": [
+        "rcl"
+      ],
+      "grammar": "github.com/rcl-lang/tree-sitter-rcl@325ab83bbc7099e9696e07e65a7efaad4a46ecce",
+      "grammars": [
+        "github.com/rcl-lang/tree-sitter-rcl@325ab83bbc7099e9696e07e65a7efaad4a46ecce"
+      ],
+      "queries_hash": "blake3:4a8a393a33b22ba5c73e71047baf1ed846b9b8fac130f94757f8934ac5295749",
+      "query_kinds": [
+        "highlights.scm"
+      ],
+      "tags_status": "not-provided",
+      "tags_reason": "tags apply; the pack has not written a tags query yet",
+      "tags_kinds": [],
+      "status": "maintained"
+    },
     "re2c": {
       "name": "re2c",
       "aliases": [],
@@ -13824,6 +16933,29 @@
         "type",
         "variable"
       ],
+      "status": "maintained"
+    },
+    "red": {
+      "name": "red",
+      "aliases": [],
+      "extensions": [
+        "red"
+      ],
+      "grammar": "github.com/red/tree-sitter-red@0625c39db2780453856fc513b1ef0c6009fd6f6c",
+      "grammars": [
+        "github.com/red/tree-sitter-red@0625c39db2780453856fc513b1ef0c6009fd6f6c"
+      ],
+      "queries_hash": "blake3:dc5ce4c4c31751d502fa03fde79629f7aff62fbf24aef4947e91c7b6881840f2",
+      "query_kinds": [
+        "folds.scm",
+        "highlights.scm",
+        "indents.scm",
+        "injections.scm",
+        "locals.scm"
+      ],
+      "tags_status": "not-provided",
+      "tags_reason": "tags apply; the pack has not written a tags query yet",
+      "tags_kinds": [],
       "status": "maintained"
     },
     "regex": {
@@ -13928,6 +17060,30 @@
       "tags_kinds": [],
       "status": "maintained"
     },
+    "ring": {
+      "name": "ring",
+      "aliases": [],
+      "extensions": [
+        "ring",
+        "rh",
+        "rform"
+      ],
+      "grammar": "github.com/ysdragon/tree-sitter-ring@b44d254e571ecba248eee803bdc5d70d00ec677f",
+      "grammars": [
+        "github.com/ysdragon/tree-sitter-ring@b44d254e571ecba248eee803bdc5d70d00ec677f"
+      ],
+      "queries_hash": "blake3:b3203d9810dec583d711a628493f13d3e89e98859f3bd26d3539ea9fb77ea70d",
+      "query_kinds": [
+        "folds.scm",
+        "highlights.scm",
+        "indents.scm",
+        "locals.scm"
+      ],
+      "tags_status": "not-provided",
+      "tags_reason": "tags apply; the pack has not written a tags query yet",
+      "tags_kinds": [],
+      "status": "maintained"
+    },
     "robot": {
       "name": "robot",
       "aliases": [],
@@ -14018,6 +17174,30 @@
       "tags_status": "not-applicable",
       "tags_reason": "Rusty Object Notation data serialization; struct names are type tags on values, not declarations",
       "tags_kinds": [],
+      "status": "maintained"
+    },
+    "roto": {
+      "name": "roto",
+      "aliases": [],
+      "extensions": [
+        "roto"
+      ],
+      "grammar": "github.com/NLnetLabs/tree-sitter-roto@4dcf1aacfe8b5105aa2227ee6f990200e6afcee1",
+      "grammars": [
+        "github.com/NLnetLabs/tree-sitter-roto@4dcf1aacfe8b5105aa2227ee6f990200e6afcee1"
+      ],
+      "queries_hash": "blake3:5f09f6a83aff1829bedcb953cd916b0187e40f2b2223179f79c64ec7037c1b51",
+      "query_kinds": [
+        "highlights.scm",
+        "locals.scm",
+        "tags.scm"
+      ],
+      "tags_status": "tags",
+      "tags_kinds": [
+        "class",
+        "enum",
+        "function"
+      ],
       "status": "maintained"
     },
     "rpmspec": {
@@ -14268,6 +17448,28 @@
       ],
       "status": "maintained"
     },
+    "sass": {
+      "name": "sass",
+      "aliases": [],
+      "extensions": [
+        "sass"
+      ],
+      "grammar": "github.com/bajrangCoder/tree-sitter-sass@fb280c41b070657e4ff4d4e5e6eea6cb19efd9b8",
+      "grammars": [
+        "github.com/bajrangCoder/tree-sitter-sass@fb280c41b070657e4ff4d4e5e6eea6cb19efd9b8"
+      ],
+      "queries_hash": "blake3:949659f5e4acb96bac97e2efeec81b30faa73df037b8c20273d4217a58557435",
+      "query_kinds": [
+        "highlights.scm",
+        "indents.scm",
+        "injections.scm",
+        "locals.scm"
+      ],
+      "tags_status": "not-provided",
+      "tags_reason": "tags apply; the pack has not written a tags query yet",
+      "tags_kinds": [],
+      "status": "maintained"
+    },
     "scala": {
       "name": "scala",
       "aliases": [],
@@ -14462,6 +17664,28 @@
       ],
       "tags_status": "not-applicable",
       "tags_reason": "ShellCheck configuration: `key = value` assignments set built-in options, not declarations",
+      "tags_kinds": [],
+      "status": "maintained"
+    },
+    "shen": {
+      "name": "shen",
+      "aliases": [],
+      "extensions": [
+        "shen"
+      ],
+      "grammar": "github.com/luizdemilon/tree-sitter-shen/grammar@6730d68dd22c8727deb7e81320c995d3f83f1a7f",
+      "grammars": [
+        "github.com/luizdemilon/tree-sitter-shen/grammar@6730d68dd22c8727deb7e81320c995d3f83f1a7f"
+      ],
+      "queries_hash": "blake3:65cd7599644cbf69ae3855899e3748e4124b716ff95543f19eb88814387b9845",
+      "query_kinds": [
+        "folds.scm",
+        "highlights.scm",
+        "indents.scm",
+        "injections.scm"
+      ],
+      "tags_status": "not-provided",
+      "tags_reason": "tags apply; the pack has not written a tags query yet",
       "tags_kinds": [],
       "status": "maintained"
     },
@@ -14885,6 +18109,26 @@
       ],
       "status": "maintained"
     },
+    "spicy": {
+      "name": "spicy",
+      "aliases": [],
+      "extensions": [
+        "spicy"
+      ],
+      "grammar": "github.com/bbannier/tree-sitter-spicy@77c2f0c1bfbf4691fa26556f3bb651d58211fd4f",
+      "grammars": [
+        "github.com/bbannier/tree-sitter-spicy@77c2f0c1bfbf4691fa26556f3bb651d58211fd4f"
+      ],
+      "queries_hash": "blake3:862364a0d0cea9c5dc22f24f1cfb6795351a93c126edd45f76e3649e10ba01ff",
+      "query_kinds": [
+        "highlights.scm",
+        "injections.scm"
+      ],
+      "tags_status": "not-provided",
+      "tags_reason": "tags apply; the pack has not written a tags query yet",
+      "tags_kinds": [],
+      "status": "maintained"
+    },
     "sql": {
       "name": "sql",
       "aliases": [],
@@ -15043,6 +18287,27 @@
       ],
       "status": "maintained"
     },
+    "stencil": {
+      "name": "stencil",
+      "aliases": [],
+      "extensions": [
+        "stencil"
+      ],
+      "grammar": "github.com/ivantokar/tree-sitter-stencil@38cc8ef28824f3368680836edabafb997aef60c1",
+      "grammars": [
+        "github.com/ivantokar/tree-sitter-stencil@38cc8ef28824f3368680836edabafb997aef60c1"
+      ],
+      "queries_hash": "blake3:fd111f807d79ac4d60cbf821697e2763952d784055d40475a46a780c532f9658",
+      "query_kinds": [
+        "highlights.scm",
+        "indents.scm",
+        "locals.scm"
+      ],
+      "tags_status": "not-provided",
+      "tags_reason": "tags apply; the pack has not written a tags query yet",
+      "tags_kinds": [],
+      "status": "maintained"
+    },
     "strace": {
       "name": "strace",
       "aliases": [],
@@ -15105,6 +18370,48 @@
       ],
       "status": "maintained"
     },
+    "structured_text": {
+      "name": "structured_text",
+      "aliases": [],
+      "extensions": [
+        "scl",
+        "iec"
+      ],
+      "grammar": "github.com/teunreyniers/tree-sitter-structured-text@cd7ed70495c3529790a065a008d00972525d7849",
+      "grammars": [
+        "github.com/teunreyniers/tree-sitter-structured-text@cd7ed70495c3529790a065a008d00972525d7849"
+      ],
+      "queries_hash": "blake3:5537196936630aa1b2f1c5274cf43936f58ea43f3c5d77652d7af5201c395161",
+      "query_kinds": [
+        "highlights.scm",
+        "indents.scm"
+      ],
+      "tags_status": "not-provided",
+      "tags_reason": "tags apply; the pack has not written a tags query yet",
+      "tags_kinds": [],
+      "status": "maintained"
+    },
+    "structurizr": {
+      "name": "structurizr",
+      "aliases": [],
+      "extensions": [
+        "dsl"
+      ],
+      "grammar": "github.com/sinon/tree-sitter-structurizr/crates/strz-grammar@301152e1207534e792c0cd0aaea3436e2e26984c",
+      "grammars": [
+        "github.com/sinon/tree-sitter-structurizr/crates/strz-grammar@301152e1207534e792c0cd0aaea3436e2e26984c"
+      ],
+      "queries_hash": "blake3:f0768252f20dde16a46ff16ebf6180d273b88893fdd084088563f002e8d05298",
+      "query_kinds": [
+        "folds.scm",
+        "highlights.scm",
+        "indents.scm"
+      ],
+      "tags_status": "not-provided",
+      "tags_reason": "tags apply; the pack has not written a tags query yet",
+      "tags_kinds": [],
+      "status": "maintained"
+    },
     "styled": {
       "name": "styled",
       "aliases": [],
@@ -15156,6 +18463,26 @@
       ],
       "tags_status": "not-applicable",
       "tags_reason": "HTML document markup (SuperHTML dialect); ids are anchors and headings are inline-content elements, as in html",
+      "tags_kinds": [],
+      "status": "maintained"
+    },
+    "surrealql": {
+      "name": "surrealql",
+      "aliases": [],
+      "extensions": [
+        "surql",
+        "surrealql"
+      ],
+      "grammar": "github.com/surrealdb/surrealql-tree-sitter@329dcec0a057e4bc25d71e2c97e16c391573ecb0",
+      "grammars": [
+        "github.com/surrealdb/surrealql-tree-sitter@329dcec0a057e4bc25d71e2c97e16c391573ecb0"
+      ],
+      "queries_hash": "blake3:04eebf210a17711662ef423daddf8596e5dcf5ebaefe58248775520941be6bc0",
+      "query_kinds": [
+        "highlights.scm"
+      ],
+      "tags_status": "not-provided",
+      "tags_reason": "tags apply; the pack has not written a tags query yet",
       "tags_kinds": [],
       "status": "maintained"
     },
@@ -15444,6 +18771,23 @@
       ],
       "status": "maintained"
     },
+    "talon": {
+      "name": "talon",
+      "aliases": [],
+      "extensions": [
+        "talon"
+      ],
+      "grammar": "github.com/talonhub/tree-sitter-talon@292515921c4bc50cd3dd2df833d2fd773265994c",
+      "grammars": [
+        "github.com/talonhub/tree-sitter-talon@292515921c4bc50cd3dd2df833d2fd773265994c"
+      ],
+      "queries_hash": "blake3:af1349b9f5f9a1a6a0404dea36dcc9499bcb25c9adc112b7cc9a93cae41f3262",
+      "query_kinds": [],
+      "tags_status": "not-provided",
+      "tags_reason": "tags apply; the pack has not written a tags query yet",
+      "tags_kinds": [],
+      "status": "maintained"
+    },
     "task": {
       "name": "task",
       "aliases": [],
@@ -15715,6 +19059,26 @@
       "tags_kinds": [],
       "status": "maintained"
     },
+    "tmuxf": {
+      "name": "tmuxf",
+      "aliases": [],
+      "extensions": [
+        "tmuxf"
+      ],
+      "grammar": "github.com/Freed-Wu/tree-sitter-tmuxf@d2a8c8879c195de6c2b57cf3cbbf05c91745ec06",
+      "grammars": [
+        "github.com/Freed-Wu/tree-sitter-tmuxf@d2a8c8879c195de6c2b57cf3cbbf05c91745ec06"
+      ],
+      "queries_hash": "blake3:ebe7c08b45a38b9cab80dd3916aa43e7f413b1decd1c5a2adc4419fbaece5114",
+      "query_kinds": [
+        "highlights.scm",
+        "injections.scm"
+      ],
+      "tags_status": "not-applicable",
+      "tags_reason": "tmux format strings; expressions declare nothing",
+      "tags_kinds": [],
+      "status": "maintained"
+    },
     "todotxt": {
       "name": "todotxt",
       "aliases": [],
@@ -15731,6 +19095,25 @@
       ],
       "tags_status": "not-applicable",
       "tags_reason": "todo.txt task lines with +project and @context mentions; no declarations",
+      "tags_kinds": [],
+      "status": "maintained"
+    },
+    "tolk": {
+      "name": "tolk",
+      "aliases": [],
+      "extensions": [
+        "tolk"
+      ],
+      "grammar": "github.com/ton-blockchain/tree-sitter-tolk@beba5629dc4c9f81ff2dbde107c7b177505399df",
+      "grammars": [
+        "github.com/ton-blockchain/tree-sitter-tolk@beba5629dc4c9f81ff2dbde107c7b177505399df"
+      ],
+      "queries_hash": "blake3:9707325f2ea30817f6619b2ca68629f8b9bcce1479dc28937741aec765d4cb67",
+      "query_kinds": [
+        "highlights.scm"
+      ],
+      "tags_status": "not-provided",
+      "tags_reason": "tags apply; the pack has not written a tags query yet",
       "tags_kinds": [],
       "status": "maintained"
     },
@@ -15753,6 +19136,26 @@
       "tags_kinds": [
         "module"
       ],
+      "status": "maintained"
+    },
+    "toon": {
+      "name": "toon",
+      "aliases": [],
+      "extensions": [
+        "toon"
+      ],
+      "grammar": "github.com/3swordman/tree-sitter-toon@9baf2a4d7955b150b80c10f88bcc49c96f265985",
+      "grammars": [
+        "github.com/3swordman/tree-sitter-toon@9baf2a4d7955b150b80c10f88bcc49c96f265985"
+      ],
+      "queries_hash": "blake3:26ccbad897c0b3b5b49e37a7046b66510b40ac1cbb7a4eee1ee31f0dfc2f4ff1",
+      "query_kinds": [
+        "highlights.scm",
+        "indents.scm"
+      ],
+      "tags_status": "not-applicable",
+      "tags_reason": "TOON data serialization; keys and values, no definitions",
+      "tags_kinds": [],
       "status": "maintained"
     },
     "tql": {
@@ -16028,6 +19431,26 @@
       ],
       "status": "maintained"
     },
+    "umka": {
+      "name": "umka",
+      "aliases": [],
+      "extensions": [
+        "um"
+      ],
+      "grammar": "github.com/thacuber2a03/tree-sitter-umka@78a4c27f63cadb2ec5adfb67f082a9f7f16660d1",
+      "grammars": [
+        "github.com/thacuber2a03/tree-sitter-umka@78a4c27f63cadb2ec5adfb67f082a9f7f16660d1"
+      ],
+      "queries_hash": "blake3:76372d7b7f2a2f8e409060960f88882016a9e9a4a07e4a51df4c63b8db425ba9",
+      "query_kinds": [
+        "highlights.scm",
+        "locals.scm"
+      ],
+      "tags_status": "not-provided",
+      "tags_reason": "tags apply; the pack has not written a tags query yet",
+      "tags_kinds": [],
+      "status": "maintained"
+    },
     "ungrammar": {
       "name": "ungrammar",
       "aliases": [],
@@ -16073,6 +19496,29 @@
         "interface",
         "method",
         "type"
+      ],
+      "status": "maintained"
+    },
+    "unrealscript": {
+      "name": "unrealscript",
+      "aliases": [],
+      "extensions": [
+        "uc"
+      ],
+      "grammar": "github.com/shrimpza/tree-sitter-unrealscript@549562dca97605c9e1c35b137edb3cad81a9b2a7",
+      "grammars": [
+        "github.com/shrimpza/tree-sitter-unrealscript@549562dca97605c9e1c35b137edb3cad81a9b2a7"
+      ],
+      "queries_hash": "blake3:35af18b8bf81bfefde066c6de45fd5fd3764fc2e2c3eadb7312b18f0c48e7636",
+      "query_kinds": [
+        "highlights.scm",
+        "locals.scm",
+        "tags.scm"
+      ],
+      "tags_status": "tags",
+      "tags_kinds": [
+        "class",
+        "method"
       ],
       "status": "maintained"
     },
@@ -16213,6 +19659,83 @@
       ],
       "status": "maintained"
     },
+    "vb6": {
+      "name": "vb6",
+      "aliases": [],
+      "extensions": [
+        "ctl"
+      ],
+      "grammar": "github.com/harumiWeb/tree-sitter-vba/vb6@ec6e767a4ea943ae069dd36ff5ffc40897575096",
+      "grammars": [
+        "github.com/harumiWeb/tree-sitter-vba/vb6@ec6e767a4ea943ae069dd36ff5ffc40897575096"
+      ],
+      "queries_hash": "blake3:64bc41f32873727d31868e22e76118d35d244f0a6d934e6ac9bef4d66096f16e",
+      "query_kinds": [
+        "folds.scm",
+        "highlights.scm",
+        "tags.scm"
+      ],
+      "tags_status": "tags",
+      "tags_kinds": [
+        "constant",
+        "enum",
+        "function",
+        "label",
+        "method",
+        "type",
+        "variable"
+      ],
+      "status": "maintained"
+    },
+    "vba": {
+      "name": "vba",
+      "aliases": [],
+      "extensions": [
+        "frm"
+      ],
+      "grammar": "github.com/harumiWeb/tree-sitter-vba/vba@ec6e767a4ea943ae069dd36ff5ffc40897575096",
+      "grammars": [
+        "github.com/harumiWeb/tree-sitter-vba/vba@ec6e767a4ea943ae069dd36ff5ffc40897575096"
+      ],
+      "queries_hash": "blake3:17952a97ac20d1dd3af536799166b7c0bb6d8ad2e0b83239dd89459908762662",
+      "query_kinds": [
+        "folds.scm",
+        "highlights.scm",
+        "tags.scm"
+      ],
+      "tags_status": "tags",
+      "tags_kinds": [
+        "constant",
+        "enum",
+        "function",
+        "label",
+        "method",
+        "type",
+        "variable"
+      ],
+      "status": "maintained"
+    },
+    "vcl": {
+      "name": "vcl",
+      "aliases": [],
+      "extensions": [
+        "vcl"
+      ],
+      "grammar": "github.com/ntsk/tree-sitter-vcl@13f1ed8601543762c01925362420537acf78c8f3",
+      "grammars": [
+        "github.com/ntsk/tree-sitter-vcl@13f1ed8601543762c01925362420537acf78c8f3"
+      ],
+      "queries_hash": "blake3:4ce06d0087110038d1d19d92249893d43077e3c31bfc6f05b150b43853a9939d",
+      "query_kinds": [
+        "folds.scm",
+        "highlights.scm",
+        "indents.scm"
+      ],
+      "tags_status": "not-provided",
+      "tags_reason": "tags apply; the pack has not written a tags query yet",
+      "tags_kinds": [],
+      "status": "maintained"
+    },
     "vento": {
       "name": "vento",
       "aliases": [],
@@ -16265,6 +19788,51 @@
         "method",
         "module",
         "type"
+      ],
+      "status": "maintained"
+    },
+    "verse": {
+      "name": "verse",
+      "aliases": [],
+      "extensions": [
+        "verse",
+        "versetest"
+      ],
+      "grammar": "github.com/Unoqwy/tree-sitter-verse@d112fbec2676c3be5b8e22f8f92b1c4b4c66223c",
+      "grammars": [
+        "github.com/Unoqwy/tree-sitter-verse@d112fbec2676c3be5b8e22f8f92b1c4b4c66223c"
+      ],
+      "queries_hash": "blake3:47b37369d435fbdcd6d7e429f5f68d05b7f58f7f20e6ad28b39d3ebce63315bc",
+      "query_kinds": [
+        "highlights.scm"
+      ],
+      "tags_status": "not-provided",
+      "tags_reason": "tags apply; the pack has not written a tags query yet",
+      "tags_kinds": [],
+      "status": "maintained"
+    },
+    "verus": {
+      "name": "verus",
+      "aliases": [],
+      "extensions": [],
+      "grammar": "github.com/secure-foundations/tree-sitter-verus@0c939ef2ec0a188c3cf24518474fb8082db02ec4",
+      "grammars": [
+        "github.com/secure-foundations/tree-sitter-verus@0c939ef2ec0a188c3cf24518474fb8082db02ec4"
+      ],
+      "queries_hash": "blake3:c002d860bf67a3b8cd510d14265622a62ab4da25d29f0ab6359f3ed3b3ad084b",
+      "query_kinds": [
+        "highlights.scm",
+        "injections.scm",
+        "tags.scm"
+      ],
+      "tags_status": "tags",
+      "tags_kinds": [
+        "class",
+        "function",
+        "interface",
+        "macro",
+        "method",
+        "module"
       ],
       "status": "maintained"
     },
@@ -16662,6 +20230,29 @@
       ],
       "status": "maintained"
     },
+    "wren": {
+      "name": "wren",
+      "aliases": [],
+      "extensions": [
+        "wren"
+      ],
+      "grammar": "github.com/jossephus/tree-sitter-wren@d408dd2fe143212608979ec9b0f5fbd2bc8dd2b3",
+      "grammars": [
+        "github.com/jossephus/tree-sitter-wren@d408dd2fe143212608979ec9b0f5fbd2bc8dd2b3"
+      ],
+      "queries_hash": "blake3:9ee32f9a8c5084d991361c820eea6e0bffaa306b689375a0772235dfeadcc829",
+      "query_kinds": [
+        "folds.scm",
+        "highlights.scm",
+        "indents.scm",
+        "injections.scm",
+        "locals.scm"
+      ],
+      "tags_status": "not-provided",
+      "tags_reason": "tags apply; the pack has not written a tags query yet",
+      "tags_kinds": [],
+      "status": "maintained"
+    },
     "x12": {
       "name": "x12",
       "aliases": [],
@@ -16733,6 +20324,30 @@
       ],
       "tags_status": "not-applicable",
       "tags_reason": "markup and data serialization; element names are vocabulary, not declarations (DTDs, which declare elements, are tagged by dtd)",
+      "tags_kinds": [],
+      "status": "maintained"
+    },
+    "xonsh": {
+      "name": "xonsh",
+      "aliases": [],
+      "extensions": [
+        "xsh",
+        "xonsh",
+        "xonshrc"
+      ],
+      "grammar": "github.com/FoamScience/tree-sitter-xonsh@956a48a6c2a5644ccdb274d918355718b1ea41b5",
+      "grammars": [
+        "github.com/FoamScience/tree-sitter-xonsh@956a48a6c2a5644ccdb274d918355718b1ea41b5"
+      ],
+      "queries_hash": "blake3:3962c0d4492c6e41f1115bf74f205d2b3d66e7088bef0c24a34c1eaab0485c4b",
+      "query_kinds": [
+        "folds.scm",
+        "highlights.scm",
+        "injections.scm",
+        "locals.scm"
+      ],
+      "tags_status": "not-provided",
+      "tags_reason": "tags apply; the pack has not written a tags query yet",
       "tags_kinds": [],
       "status": "maintained"
     },
@@ -16882,6 +20497,27 @@
       ],
       "status": "maintained"
     },
+    "yarnspinner": {
+      "name": "yarnspinner",
+      "aliases": [],
+      "extensions": [
+        "yarn"
+      ],
+      "grammar": "github.com/yuna0x0/tree-sitter-yarn-spinner@b0748ca9e00a7a5c2c665fa25d1780c9fdcaff2f",
+      "grammars": [
+        "github.com/yuna0x0/tree-sitter-yarn-spinner@b0748ca9e00a7a5c2c665fa25d1780c9fdcaff2f"
+      ],
+      "queries_hash": "blake3:50a68545b47d4bca9e6d0d5903914a2d1dfd5aabd1f3ca27ccd890b49592bd9b",
+      "query_kinds": [
+        "highlights.scm",
+        "tags.scm"
+      ],
+      "tags_status": "tags",
+      "tags_kinds": [
+        "function"
+      ],
+      "status": "maintained"
+    },
     "yuck": {
       "name": "yuck",
       "aliases": [],
@@ -16927,6 +20563,26 @@
       "tags_kinds": [
         "function"
       ],
+      "status": "maintained"
+    },
+    "zathurarc": {
+      "name": "zathurarc",
+      "aliases": [],
+      "extensions": [
+        "zathurarc"
+      ],
+      "grammar": "github.com/Freed-Wu/tree-sitter-zathurarc@5ba144ba47c12ad5efe32142b5fc1b871fafb116",
+      "grammars": [
+        "github.com/Freed-Wu/tree-sitter-zathurarc@5ba144ba47c12ad5efe32142b5fc1b871fafb116"
+      ],
+      "queries_hash": "blake3:abd804a6f33bab5423e4f104bebc0b26559d08bf6d6fa50e06027f7342bfb4f0",
+      "query_kinds": [
+        "highlights.scm",
+        "injections.scm"
+      ],
+      "tags_status": "not-applicable",
+      "tags_reason": "zathura configuration; settings and key mappings, no definitions",
+      "tags_kinds": [],
       "status": "maintained"
     },
     "zig": {

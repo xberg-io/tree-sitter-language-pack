@@ -1,0 +1,24 @@
+{
+  "id": "smoke_helm",
+  "description": "Smoke test: load helm and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "{{- define \"chart.name\" -}}\n{{ .Chart.Name }}\n{{- end }}\n",
+    "config": {
+      "language": "helm"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_helm",
+    "title": "Smoke test: load helm and parse a simple snippet"
+  }
+}

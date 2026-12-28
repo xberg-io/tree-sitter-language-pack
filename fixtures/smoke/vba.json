@@ -1,0 +1,24 @@
+{
+  "id": "smoke_vba",
+  "description": "Smoke test: load vba and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "Sub Test()\n    Err.Raise 5, \"src\", \"desc\"\nEnd Sub\n",
+    "config": {
+      "language": "vba"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_vba",
+    "title": "Smoke test: load vba and parse a simple snippet"
+  }
+}

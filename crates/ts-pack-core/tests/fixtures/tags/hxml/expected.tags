@@ -1,0 +1,7 @@
+reference.class	com.example.Main
+definition.constant	debug_mode
+definition.constant	dce
+reference.constant	old_flag
+reference.module	heaps
+definition.constant	config
+reference.module	common.hxml

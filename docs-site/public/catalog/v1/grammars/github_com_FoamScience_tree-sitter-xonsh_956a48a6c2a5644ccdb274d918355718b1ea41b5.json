@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/FoamScience/tree-sitter-xonsh",
+  "rev": "956a48a6c2a5644ccdb274d918355718b1ea41b5",
+  "source_hash": "blake3:999942a31f44f1360ec95517958926d6ef5a6b69aac88197f5758a3a7ce2b4b7",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "xonsh"
+  ],
+  "status": "maintained"
+}

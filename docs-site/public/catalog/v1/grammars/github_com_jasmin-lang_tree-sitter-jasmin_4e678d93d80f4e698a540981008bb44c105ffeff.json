@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/jasmin-lang/tree-sitter-jasmin",
+  "rev": "4e678d93d80f4e698a540981008bb44c105ffeff",
+  "source_hash": "blake3:17b6edf7e53d88837a186abad7a806db7b703daa43dc859fdc2413bf27c562c8",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "jasmin"
+  ],
+  "status": "maintained"
+}

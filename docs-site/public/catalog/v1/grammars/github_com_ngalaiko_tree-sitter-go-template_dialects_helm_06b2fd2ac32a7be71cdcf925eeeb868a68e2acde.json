@@ -1,0 +1,14 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/ngalaiko/tree-sitter-go-template",
+  "rev": "06b2fd2ac32a7be71cdcf925eeeb868a68e2acde",
+  "directory": "dialects/helm",
+  "source_hash": "blake3:dbc6004d17270b76e611d4c4887ca8b7f54ee516097cf855a40795388ccff32f",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "helm"
+  ],
+  "status": "maintained"
+}

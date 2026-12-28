@@ -1,0 +1,24 @@
+{
+  "id": "smoke_pawn",
+  "description": "Smoke test: load pawn and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "stock F()\n{\n    for (new i=0; i < 10; i++) { }\n}\n",
+    "config": {
+      "language": "pawn"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_pawn",
+    "title": "Smoke test: load pawn and parse a simple snippet"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "migoto",
+  "aliases": [],
+  "extensions": [
+    "migoto"
+  ],
+  "grammar": "github.com/lupomikti/tree-sitter-migoto@8695aab48f97c6075907d55cc06f8e5c5064c535",
+  "grammars": [
+    "github.com/lupomikti/tree-sitter-migoto@8695aab48f97c6075907d55cc06f8e5c5064c535"
+  ],
+  "queries_hash": "blake3:2c5ae607179cba8d7295204912064ebf8cf40fca91834062a145ce22ea95df68",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "indents.scm",
+    "injections.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "function",
+    "section"
+  ],
+  "status": "maintained"
+}

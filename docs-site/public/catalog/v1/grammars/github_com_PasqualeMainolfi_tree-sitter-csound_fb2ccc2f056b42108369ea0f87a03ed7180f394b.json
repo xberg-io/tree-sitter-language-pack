@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/PasqualeMainolfi/tree-sitter-csound",
+  "rev": "fb2ccc2f056b42108369ea0f87a03ed7180f394b",
+  "source_hash": "blake3:9da0dd78efeb187c643ecaabd61c612f49d48ae281d3a84aa335a4d55787b46a",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "csound"
+  ],
+  "status": "maintained"
+}

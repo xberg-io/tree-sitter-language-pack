@@ -1,0 +1,25 @@
+{
+  "name": "verus",
+  "aliases": [],
+  "extensions": [],
+  "grammar": "github.com/secure-foundations/tree-sitter-verus@0c939ef2ec0a188c3cf24518474fb8082db02ec4",
+  "grammars": [
+    "github.com/secure-foundations/tree-sitter-verus@0c939ef2ec0a188c3cf24518474fb8082db02ec4"
+  ],
+  "queries_hash": "blake3:c002d860bf67a3b8cd510d14265622a62ab4da25d29f0ab6359f3ed3b3ad084b",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "function",
+    "interface",
+    "macro",
+    "method",
+    "module"
+  ],
+  "status": "maintained"
+}

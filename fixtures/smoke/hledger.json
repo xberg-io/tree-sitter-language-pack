@@ -1,0 +1,24 @@
+{
+  "id": "smoke_hledger",
+  "description": "Smoke test: load hledger and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "~ every 31st day from 2024-07 to 2024-09\n  (a)  1\n",
+    "config": {
+      "language": "hledger"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_hledger",
+    "title": "Smoke test: load hledger and parse a simple snippet"
+  }
+}

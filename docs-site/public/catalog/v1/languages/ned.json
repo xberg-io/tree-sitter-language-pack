@@ -1,0 +1,27 @@
+{
+  "name": "ned",
+  "aliases": [],
+  "extensions": [
+    "ned"
+  ],
+  "grammar": "github.com/omnetpp/tree-sitter-ned@6c0664c9f3db1fe96d2c2837b451e3aaa90b23b1",
+  "grammars": [
+    "github.com/omnetpp/tree-sitter-ned@6c0664c9f3db1fe96d2c2837b451e3aaa90b23b1"
+  ],
+  "queries_hash": "blake3:4300fb18021afbffc12aa50f13c029a35cf201d3a018fa992cd60ba124a1791e",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "indents.scm",
+    "injections.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "field",
+    "interface"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/little-bonsai/tree-sitter-ink",
+  "rev": "32f770f36abc80f5429257075e89030cba3dc469",
+  "source_hash": "blake3:016c5eb272a54f53504c8dc5a2309aa2c4edb6546268879354da2e93cef5e19e",
+  "license": "Apache-2.0",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "ink"
+  ],
+  "status": "maintained"
+}

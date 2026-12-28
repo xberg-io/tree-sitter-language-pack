@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/sh-cho/tree-sitter-fluentbit",
+  "rev": "b81574f8d61c34a69d4d4a894e1f70314f381876",
+  "source_hash": "blake3:e45bfcb6dc974df1d4e38a5eec29bdaeeb374fd7db0c426f09b5cd93d92accfe",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "fluentbit"
+  ],
+  "status": "maintained"
+}

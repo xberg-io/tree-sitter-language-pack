@@ -1,0 +1,24 @@
+{
+  "id": "smoke_papyrus",
+  "description": "Smoke test: load papyrus and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "ScriptName Example\nImport Game\nImport Debug\n",
+    "config": {
+      "language": "papyrus"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_papyrus",
+    "title": "Smoke test: load papyrus and parse a simple snippet"
+  }
+}

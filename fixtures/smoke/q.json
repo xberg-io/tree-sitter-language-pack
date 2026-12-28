@@ -1,0 +1,24 @@
+{
+  "id": "smoke_q",
+  "description": "Smoke test: load q and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "1+ / comment1\n /a line here with comment\n 2\n",
+    "config": {
+      "language": "q"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_q",
+    "title": "Smoke test: load q and parse a simple snippet"
+  }
+}

@@ -1,0 +1,16 @@
+reference.module	./modules/fastqc
+definition.variable	input
+definition.variable	outdir
+definition.class	Sample
+definition.class	Strand
+definition.function	helper
+definition.method	ALIGN
+reference.call	val
+definition.function	SUMMARIZE
+definition.function	PIPELINE
+reference.call	fromPath
+reference.call	println
+reference.call	info
+reference.call	ALIGN
+reference.call	helper
+reference.call	FASTQC

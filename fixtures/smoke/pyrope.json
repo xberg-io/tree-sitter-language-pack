@@ -1,0 +1,24 @@
+{
+  "id": "smoke_pyrope",
+  "description": "Smoke test: load pyrope and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "wrap const y:U8 = 300\nsat mut z:U4 = 20\nwrap w = 3\n",
+    "config": {
+      "language": "pyrope"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_pyrope",
+    "title": "Smoke test: load pyrope and parse a simple snippet"
+  }
+}

@@ -1,0 +1,8 @@
+definition.type	Option
+definition.class	None
+definition.class	Some
+definition.function	same_nat
+definition.function	identity
+definition.function	apply_identity
+reference.type	Option
+reference.call	identity

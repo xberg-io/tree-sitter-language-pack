@@ -1,0 +1,19 @@
+{
+  "name": "objectscript_udl",
+  "aliases": [],
+  "extensions": [],
+  "grammar": "github.com/intersystems/tree-sitter-objectscript/udl@d9db1f079cf21a3ad1ad639541a6170382622e65",
+  "grammars": [
+    "github.com/intersystems/tree-sitter-objectscript/udl@d9db1f079cf21a3ad1ad639541a6170382622e65"
+  ],
+  "queries_hash": "blake3:0830b80b06b1d0bd7c82dd8710d045dd7a291f9ac38d440462820db0fe955af9",
+  "query_kinds": [
+    "highlights.scm",
+    "indents.scm",
+    "injections.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the pack has not written a tags query yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

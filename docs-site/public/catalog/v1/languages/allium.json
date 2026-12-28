@@ -1,0 +1,21 @@
+{
+  "name": "allium",
+  "aliases": [],
+  "extensions": [
+    "allium"
+  ],
+  "grammar": "github.com/juxt/tree-sitter-allium@1ff997766e298071620634bb447dbce882a673a4",
+  "grammars": [
+    "github.com/juxt/tree-sitter-allium@1ff997766e298071620634bb447dbce882a673a4"
+  ],
+  "queries_hash": "blake3:05709f26eed4c4d46dff371d076d8c4ed3f6230ea8874b2d8144c144c14d98e1",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "indents.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the pack has not written a tags query yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "blueprint",
+  "aliases": [],
+  "extensions": [
+    "blp"
+  ],
+  "grammar": "github.com/smrtrfszm/tree-sitter-blueprint@1c25cd894743c29c9f020bcc09a379b94ee8e209",
+  "grammars": [
+    "github.com/smrtrfszm/tree-sitter-blueprint@1c25cd894743c29c9f020bcc09a379b94ee8e209"
+  ],
+  "queries_hash": "blake3:87943d3543f58b7c7feb73766ebf93bdda876f389d2a986b93b9f0e2461acc40",
+  "query_kinds": [
+    "highlights.scm",
+    "indents.scm",
+    "injections.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the pack has not written a tags query yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

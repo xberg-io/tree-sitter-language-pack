@@ -1,0 +1,24 @@
+{
+  "id": "smoke_ned",
+  "description": "Smoke test: load ned and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "simple S {\n  parameters:\n    double v = a + b * c;\n}\n",
+    "config": {
+      "language": "ned"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_ned",
+    "title": "Smoke test: load ned and parse a simple snippet"
+  }
+}

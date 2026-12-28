@@ -1,0 +1,14 @@
+(library
+ (name my_library)
+ (public_name mylib)
+ (libraries base stdio))
+
+(rule
+ (targets generated.ml)
+ (action (run gen)))
+
+(package
+ (name my_project)
+ (depends
+  ocaml
+  (dune (>= 3.0))))

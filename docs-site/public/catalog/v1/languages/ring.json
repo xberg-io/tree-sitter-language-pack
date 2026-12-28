@@ -1,0 +1,24 @@
+{
+  "name": "ring",
+  "aliases": [],
+  "extensions": [
+    "ring",
+    "rh",
+    "rform"
+  ],
+  "grammar": "github.com/ysdragon/tree-sitter-ring@b44d254e571ecba248eee803bdc5d70d00ec677f",
+  "grammars": [
+    "github.com/ysdragon/tree-sitter-ring@b44d254e571ecba248eee803bdc5d70d00ec677f"
+  ],
+  "queries_hash": "blake3:b3203d9810dec583d711a628493f13d3e89e98859f3bd26d3539ea9fb77ea70d",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "indents.scm",
+    "locals.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the pack has not written a tags query yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

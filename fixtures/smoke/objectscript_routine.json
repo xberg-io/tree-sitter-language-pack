@@ -1,0 +1,24 @@
+{
+  "id": "smoke_objectscript_routine",
+  "description": "Smoke test: load objectscript_routine and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "#if 0\n adsfkjads F\n this can have anything\n#endif\n",
+    "config": {
+      "language": "objectscript_routine"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_objectscript_routine",
+    "title": "Smoke test: load objectscript_routine and parse a simple snippet"
+  }
+}

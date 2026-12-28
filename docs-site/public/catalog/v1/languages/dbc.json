@@ -1,0 +1,17 @@
+{
+  "name": "dbc",
+  "aliases": [],
+  "extensions": [
+    "dbc"
+  ],
+  "grammar": "github.com/XMCesari/tree-sitter-dbc@b6a1a117731e1f16b2106214b4e0501628f93382",
+  "grammars": [
+    "github.com/XMCesari/tree-sitter-dbc@b6a1a117731e1f16b2106214b4e0501628f93382"
+  ],
+  "queries_hash": "blake3:af1349b9f5f9a1a6a0404dea36dcc9499bcb25c9adc112b7cc9a93cae41f3262",
+  "query_kinds": [],
+  "tags_status": "not-applicable",
+  "tags_reason": "CAN database files are data records, not source code with definitions and references",
+  "tags_kinds": [],
+  "status": "maintained"
+}

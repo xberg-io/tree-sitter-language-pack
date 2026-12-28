@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/yuna0x0/tree-sitter-yarn-spinner",
+  "rev": "b0748ca9e00a7a5c2c665fa25d1780c9fdcaff2f",
+  "source_hash": "blake3:a7e5c6c0f3df0a2ba06290370948bf9a21ba5f9e72ee8f6322ffafc1c13392df",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "yarnspinner"
+  ],
+  "status": "maintained"
+}

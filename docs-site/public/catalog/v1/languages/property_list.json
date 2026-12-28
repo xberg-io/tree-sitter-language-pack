@@ -1,0 +1,21 @@
+{
+  "name": "property_list",
+  "aliases": [],
+  "extensions": [
+    "plist",
+    "glyph",
+    "glyphs"
+  ],
+  "grammar": "github.com/Formkunft/tree-sitter-property-list@85c9c2b7b20aea2933d5330fa4c0ddfaf0a412eb",
+  "grammars": [
+    "github.com/Formkunft/tree-sitter-property-list@85c9c2b7b20aea2933d5330fa4c0ddfaf0a412eb"
+  ],
+  "queries_hash": "blake3:27569711de3332a631855bef42796065181d77d29a6d78e2afdc537fd762cda0",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "property list data; keys and values, no definitions",
+  "tags_kinds": [],
+  "status": "maintained"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "hxml",
+  "aliases": [],
+  "extensions": [
+    "hxml"
+  ],
+  "grammar": "github.com/tong/tree-sitter-hxml@b47f9d710552b88b6b96f958ab13e202e8a28225",
+  "grammars": [
+    "github.com/tong/tree-sitter-hxml@b47f9d710552b88b6b96f958ab13e202e8a28225"
+  ],
+  "queries_hash": "blake3:efc5b60e9ebf90b460f18f78514fc1b8b79530ee54463490bc23953a7d9b78ea",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "injections.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "constant"
+  ],
+  "status": "maintained"
+}

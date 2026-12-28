@@ -1,0 +1,20 @@
+{
+  "name": "spicy",
+  "aliases": [],
+  "extensions": [
+    "spicy"
+  ],
+  "grammar": "github.com/bbannier/tree-sitter-spicy@77c2f0c1bfbf4691fa26556f3bb651d58211fd4f",
+  "grammars": [
+    "github.com/bbannier/tree-sitter-spicy@77c2f0c1bfbf4691fa26556f3bb651d58211fd4f"
+  ],
+  "queries_hash": "blake3:862364a0d0cea9c5dc22f24f1cfb6795351a93c126edd45f76e3649e10ba01ff",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the pack has not written a tags query yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

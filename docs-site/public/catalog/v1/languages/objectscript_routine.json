@@ -1,0 +1,23 @@
+{
+  "name": "objectscript_routine",
+  "aliases": [],
+  "extensions": [
+    "mac",
+    "rtn",
+    "int"
+  ],
+  "grammar": "github.com/intersystems/tree-sitter-objectscript/objectscript_routine@d9db1f079cf21a3ad1ad639541a6170382622e65",
+  "grammars": [
+    "github.com/intersystems/tree-sitter-objectscript/objectscript_routine@d9db1f079cf21a3ad1ad639541a6170382622e65"
+  ],
+  "queries_hash": "blake3:adbfd9a619ecf9356ced2d744a0e1dcfc02ed7c0f35a0b7ce5cce4259d2883c6",
+  "query_kinds": [
+    "highlights.scm",
+    "indents.scm",
+    "injections.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the pack has not written a tags query yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

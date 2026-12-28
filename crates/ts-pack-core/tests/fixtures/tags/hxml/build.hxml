@@ -1,0 +1,10 @@
+# build configuration
+--class-path src
+--main com.example.Main
+-D debug_mode
+-D dce=full
+--undefine old_flag
+-L heaps:1.10.0
+--resource assets/config.json@config
+--js bin/app.js
+common.hxml

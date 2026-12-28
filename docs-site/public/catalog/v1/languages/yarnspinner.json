@@ -1,0 +1,21 @@
+{
+  "name": "yarnspinner",
+  "aliases": [],
+  "extensions": [
+    "yarn"
+  ],
+  "grammar": "github.com/yuna0x0/tree-sitter-yarn-spinner@b0748ca9e00a7a5c2c665fa25d1780c9fdcaff2f",
+  "grammars": [
+    "github.com/yuna0x0/tree-sitter-yarn-spinner@b0748ca9e00a7a5c2c665fa25d1780c9fdcaff2f"
+  ],
+  "queries_hash": "blake3:50a68545b47d4bca9e6d0d5903914a2d1dfd5aabd1f3ca27ccd890b49592bd9b",
+  "query_kinds": [
+    "highlights.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "function"
+  ],
+  "status": "maintained"
+}

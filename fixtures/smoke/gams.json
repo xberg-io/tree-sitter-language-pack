@@ -1,0 +1,24 @@
+{
+  "id": "smoke_gams",
+  "description": "Smoke test: load gams and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "x\n",
+    "config": {
+      "language": "gams"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_gams",
+    "title": "Smoke test: load gams and parse a simple snippet"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "ink",
+  "aliases": [],
+  "extensions": [
+    "ink"
+  ],
+  "grammar": "github.com/little-bonsai/tree-sitter-ink@32f770f36abc80f5429257075e89030cba3dc469",
+  "grammars": [
+    "github.com/little-bonsai/tree-sitter-ink@32f770f36abc80f5429257075e89030cba3dc469"
+  ],
+  "queries_hash": "blake3:3027d237279ed70132d7cf566ab3d187b16c18745d4acfaa218fc4aea1b9f0da",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the pack has not written a tags query yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

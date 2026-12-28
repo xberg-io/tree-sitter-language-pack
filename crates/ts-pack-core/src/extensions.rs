@@ -30,7 +30,7 @@ pub fn detect_language_from_extension(ext: &str) -> Option<&'static str> {
 ///
 /// ```
 /// use tree_sitter_language_pack::extension_ambiguity;
-/// assert_eq!(extension_ambiguity("H"), Some(("c", &["cpp", "objc"][..])));
+/// assert_eq!(extension_ambiguity("H"), Some(("c", &["cpp", "objc", "objcpp"][..])));
 /// assert_eq!(extension_ambiguity("m"), Some(("objc", &["matlab"][..])));
 /// assert_eq!(extension_ambiguity("py"), None);
 /// ```
@@ -85,7 +85,7 @@ pub fn extension_ambiguity_json(ext: &str) -> Option<String> {
 pub fn detect_language_from_path(path: &str) -> Option<&'static str> {
     let file_name = std::path::Path::new(path).file_name()?.to_str()?;
     // ~keep Check compound extensions first so `foo.app.src` maps to Erlang rather than `src`.
-    if let Some(lang) = detect_compound_extension(file_name) {
+    if let Some(lang) = detect_file_name(file_name).or_else(|| detect_compound_extension(file_name)) {
         return Some(lang);
     }
     let ext = std::path::Path::new(path).extension()?.to_str()?;
@@ -104,6 +104,20 @@ const COMPOUND_EXTENSIONS: &[(&str, &str)] = &[
     ("kitty.conf", "kitty"),
     (".env", "dotenv"),
 ];
+
+/// Whole file names that map to a language, matched case-insensitively.
+const FILE_NAMES: &[(&str, &str)] = &[
+    // ~keep Helm's conventional partials file; other `.tpl` and `.yaml` files are not claimed.
+    ("_helpers.tpl", "helm"),
+];
+
+/// Match a whole file name against the [`FILE_NAMES`] table.
+fn detect_file_name(file_name: &str) -> Option<&'static str> {
+    FILE_NAMES
+        .iter()
+        .find(|(name, _)| file_name.eq_ignore_ascii_case(name))
+        .map(|(_, lang)| *lang)
+}
 
 /// Match a file name against the [`COMPOUND_EXTENSIONS`] suffix table.
 fn detect_compound_extension(file_name: &str) -> Option<&'static str> {
@@ -281,6 +295,10 @@ mod tests {
 
     #[test]
     fn test_compound_extensions_for_multi_dot_and_dotfiles() {
+        assert_eq!(detect_language_from_path("chart/templates/_helpers.tpl"), Some("helm"));
+        assert_eq!(detect_language_from_path("chart/templates/other.tpl"), None);
+        assert_eq!(detect_language_from_path("chart/templates/auth_helpers.tpl"), None);
+        assert_eq!(detect_language_from_path("chart/values.yaml"), Some("yaml"));
         // rshtml uses `.rs.html`, which must win over the plain `.html` mapping.
         assert_eq!(detect_language_from_path("templates/page.rs.html"), Some("rshtml"));
         assert_eq!(detect_language_from_path("page.html"), Some("html"));

@@ -1,0 +1,21 @@
+{
+  "name": "mql5",
+  "aliases": [],
+  "extensions": [
+    "mq4",
+    "mq5",
+    "mqh"
+  ],
+  "grammar": "github.com/mskelton/tree-sitter-mql5@3e4c4fdc5d42b1ec650bf5e6b5464017d05bcccf",
+  "grammars": [
+    "github.com/mskelton/tree-sitter-mql5@3e4c4fdc5d42b1ec650bf5e6b5464017d05bcccf"
+  ],
+  "queries_hash": "blake3:fef8d8affa7996d0dc02a8e660905c843b80a198baf386da7839f6a286372fe2",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the pack has not written a tags query yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

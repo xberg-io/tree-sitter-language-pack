@@ -1,0 +1,14 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/palmcivet/kiwi-vscode",
+  "rev": "120affa954a0c190b801b8eeb7bb746ece1bda18",
+  "directory": "tree-sitter-kiwi",
+  "source_hash": "blake3:c656b0eaaca0db4e873fb6eeac20ef35e336fb1c6550c8722c4441641b830977",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "kiwi"
+  ],
+  "status": "maintained"
+}

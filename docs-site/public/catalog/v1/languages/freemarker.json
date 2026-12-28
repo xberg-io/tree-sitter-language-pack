@@ -1,0 +1,17 @@
+{
+  "name": "freemarker",
+  "aliases": [],
+  "extensions": [],
+  "grammar": "github.com/trislu/tree-sitter-freemarker@388c9bb250c200df1db2087fa122e213585d9f0b",
+  "grammars": [
+    "github.com/trislu/tree-sitter-freemarker@388c9bb250c200df1db2087fa122e213585d9f0b"
+  ],
+  "queries_hash": "blake3:ca7d4b9193f58524489d8a0c07f78388af2fd197f944ff89f822de608abb58cb",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the pack has not written a tags query yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

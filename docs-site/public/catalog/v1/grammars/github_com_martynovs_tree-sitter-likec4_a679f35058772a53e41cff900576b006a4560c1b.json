@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/martynovs/tree-sitter-likec4",
+  "rev": "a679f35058772a53e41cff900576b006a4560c1b",
+  "source_hash": "blake3:05c715cd045114ed9ca168cf6aef5eaee9d82ab01954d16586dd062d1018d4b8",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "likec4"
+  ],
+  "status": "maintained"
+}

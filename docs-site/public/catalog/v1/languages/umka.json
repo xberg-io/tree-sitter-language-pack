@@ -1,0 +1,20 @@
+{
+  "name": "umka",
+  "aliases": [],
+  "extensions": [
+    "um"
+  ],
+  "grammar": "github.com/thacuber2a03/tree-sitter-umka@78a4c27f63cadb2ec5adfb67f082a9f7f16660d1",
+  "grammars": [
+    "github.com/thacuber2a03/tree-sitter-umka@78a4c27f63cadb2ec5adfb67f082a9f7f16660d1"
+  ],
+  "queries_hash": "blake3:76372d7b7f2a2f8e409060960f88882016a9e9a4a07e4a51df4c63b8db425ba9",
+  "query_kinds": [
+    "highlights.scm",
+    "locals.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the pack has not written a tags query yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

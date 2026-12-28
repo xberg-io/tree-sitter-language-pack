@@ -1,0 +1,21 @@
+{
+  "name": "pyrope",
+  "aliases": [],
+  "extensions": [
+    "prp"
+  ],
+  "grammar": "github.com/masc-ucsc/tree-sitter-pyrope@16662196e3d62e9678e11732dec6271e93261ad3",
+  "grammars": [
+    "github.com/masc-ucsc/tree-sitter-pyrope@16662196e3d62e9678e11732dec6271e93261ad3"
+  ],
+  "queries_hash": "blake3:86f28422989f2cb97711d1c1e0f1607aca59f1c22f092a6a14b26610b15d5d75",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "indents.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the pack has not written a tags query yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

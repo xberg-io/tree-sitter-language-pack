@@ -1,0 +1,17 @@
+{
+  "name": "cdl",
+  "aliases": [],
+  "extensions": [],
+  "grammar": "github.com/jatkinson1000/tree-sitter-cdl@8847828a7ffda449342a58d49cf8cff9b58dae39",
+  "grammars": [
+    "github.com/jatkinson1000/tree-sitter-cdl@8847828a7ffda449342a58d49cf8cff9b58dae39"
+  ],
+  "queries_hash": "blake3:c5513e1f531dafb6e0ef9179c9e65d3f8f089dd6fd1e7d23890054c8767e74dc",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the pack has not written a tags query yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

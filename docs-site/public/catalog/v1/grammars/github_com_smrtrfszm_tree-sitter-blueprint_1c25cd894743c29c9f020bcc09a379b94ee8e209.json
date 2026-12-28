@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/smrtrfszm/tree-sitter-blueprint",
+  "rev": "1c25cd894743c29c9f020bcc09a379b94ee8e209",
+  "source_hash": "blake3:2375625df7b4e2c1793bf38a790f8f2698458224bc55845f2ba4357033ec9ac7",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "blueprint"
+  ],
+  "status": "maintained"
+}

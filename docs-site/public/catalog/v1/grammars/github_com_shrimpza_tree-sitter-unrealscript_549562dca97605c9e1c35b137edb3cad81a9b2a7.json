@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/shrimpza/tree-sitter-unrealscript",
+  "rev": "549562dca97605c9e1c35b137edb3cad81a9b2a7",
+  "source_hash": "blake3:1ac2d91a6bf833ec6ba92f9514ebb17745723fa39968091a8d70b046f4f26c4f",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "unrealscript"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "tmuxf",
+  "aliases": [],
+  "extensions": [
+    "tmuxf"
+  ],
+  "grammar": "github.com/Freed-Wu/tree-sitter-tmuxf@d2a8c8879c195de6c2b57cf3cbbf05c91745ec06",
+  "grammars": [
+    "github.com/Freed-Wu/tree-sitter-tmuxf@d2a8c8879c195de6c2b57cf3cbbf05c91745ec06"
+  ],
+  "queries_hash": "blake3:ebe7c08b45a38b9cab80dd3916aa43e7f413b1decd1c5a2adc4419fbaece5114",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "tmux format strings; expressions declare nothing",
+  "tags_kinds": [],
+  "status": "maintained"
+}

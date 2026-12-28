@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/trislu/tree-sitter-freemarker",
+  "rev": "388c9bb250c200df1db2087fa122e213585d9f0b",
+  "source_hash": "blake3:2edc3701012cb8e2371bcd4620cc42c77aabcb49b77c559d593ce1bb00397ad1",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "freemarker"
+  ],
+  "status": "maintained"
+}

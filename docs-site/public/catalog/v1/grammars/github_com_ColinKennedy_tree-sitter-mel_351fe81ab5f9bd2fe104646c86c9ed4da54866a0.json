@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/ColinKennedy/tree-sitter-mel",
+  "rev": "351fe81ab5f9bd2fe104646c86c9ed4da54866a0",
+  "source_hash": "blake3:1a1e5931b79d2077bff36dec6bd325158b8820de23553ce544b3eb39cc5f14d6",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "mel"
+  ],
+  "status": "maintained"
+}

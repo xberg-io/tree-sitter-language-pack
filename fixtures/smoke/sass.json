@@ -1,0 +1,24 @@
+{
+  "id": "smoke_sass",
+  "description": "Smoke test: load sass and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": ".box\n  --my-color: blue\n  color: var(--my-color)\n",
+    "config": {
+      "language": "sass"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_sass",
+    "title": "Smoke test: load sass and parse a simple snippet"
+  }
+}

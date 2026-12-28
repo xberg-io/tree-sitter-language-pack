@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/rcl-lang/tree-sitter-rcl",
+  "rev": "325ab83bbc7099e9696e07e65a7efaad4a46ecce",
+  "source_hash": "blake3:ce02035710f66503289e6b6fda8279b5698033fee00bf01e78df635f5ceafd58",
+  "license": "Apache-2.0",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "rcl"
+  ],
+  "status": "maintained"
+}

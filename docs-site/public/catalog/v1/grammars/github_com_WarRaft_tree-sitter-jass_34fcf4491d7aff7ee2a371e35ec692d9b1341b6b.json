@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/WarRaft/tree-sitter-jass",
+  "rev": "34fcf4491d7aff7ee2a371e35ec692d9b1341b6b",
+  "source_hash": "blake3:a5735bb4fa906ae22e799854e90083e2147a2c1c3e6674483ed6967a42c6d6ed",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "jass"
+  ],
+  "status": "maintained"
+}

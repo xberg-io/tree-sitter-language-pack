@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/hath995/tree-sitter-dafny",
+  "rev": "8085572ab23ba703a1f5c1cf753136a3508c68a6",
+  "source_hash": "blake3:15dd5954e21466cbcdb09c734f46bc81e56fd917ab814de70f53056ea55e55d3",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "dafny"
+  ],
+  "status": "maintained"
+}

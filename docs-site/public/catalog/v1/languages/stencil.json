@@ -1,0 +1,21 @@
+{
+  "name": "stencil",
+  "aliases": [],
+  "extensions": [
+    "stencil"
+  ],
+  "grammar": "github.com/ivantokar/tree-sitter-stencil@38cc8ef28824f3368680836edabafb997aef60c1",
+  "grammars": [
+    "github.com/ivantokar/tree-sitter-stencil@38cc8ef28824f3368680836edabafb997aef60c1"
+  ],
+  "queries_hash": "blake3:fd111f807d79ac4d60cbf821697e2763952d784055d40475a46a780c532f9658",
+  "query_kinds": [
+    "highlights.scm",
+    "indents.scm",
+    "locals.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the pack has not written a tags query yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

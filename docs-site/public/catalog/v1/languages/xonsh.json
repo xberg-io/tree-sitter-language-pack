@@ -1,0 +1,24 @@
+{
+  "name": "xonsh",
+  "aliases": [],
+  "extensions": [
+    "xsh",
+    "xonsh",
+    "xonshrc"
+  ],
+  "grammar": "github.com/FoamScience/tree-sitter-xonsh@956a48a6c2a5644ccdb274d918355718b1ea41b5",
+  "grammars": [
+    "github.com/FoamScience/tree-sitter-xonsh@956a48a6c2a5644ccdb274d918355718b1ea41b5"
+  ],
+  "queries_hash": "blake3:3962c0d4492c6e41f1115bf74f205d2b3d66e7088bef0c24a34c1eaab0485c4b",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "injections.scm",
+    "locals.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the pack has not written a tags query yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

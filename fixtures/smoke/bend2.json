@@ -1,0 +1,24 @@
+{
+  "id": "smoke_bend2",
+  "description": "Smoke test: load bend2 and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "law f: @x:A -> B -> C\nlaw g: @x:(A -> B) -> C\n",
+    "config": {
+      "language": "bend2"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_bend2",
+    "title": "Smoke test: load bend2 and parse a simple snippet"
+  }
+}

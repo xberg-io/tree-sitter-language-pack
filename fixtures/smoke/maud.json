@@ -1,0 +1,24 @@
+{
+  "id": "smoke_maud",
+  "description": "Smoke test: load maud and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "{\n  ul {\n    @while true {\n      li {}\n    }\n  }\n}\n",
+    "config": {
+      "language": "maud"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_maud",
+    "title": "Smoke test: load maud and parse a simple snippet"
+  }
+}

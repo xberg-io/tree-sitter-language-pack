@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/ayooh/tree-sitter-papyrus",
+  "rev": "c0b273021625c15ba48d0e4c7afac289e69df040",
+  "source_hash": "blake3:83d135ac6b28dcb521b1964844e03a2b3e3465143c3cb4f6175800ec27124259",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "papyrus"
+  ],
+  "status": "maintained"
+}

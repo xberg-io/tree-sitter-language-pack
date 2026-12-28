@@ -1,0 +1,19 @@
+{
+  "name": "holyc",
+  "aliases": [],
+  "extensions": [
+    "hc"
+  ],
+  "grammar": "github.com/undivisible/tree-sitter-holyc@3614057ccc39131e48322f2390e6460915646168",
+  "grammars": [
+    "github.com/undivisible/tree-sitter-holyc@3614057ccc39131e48322f2390e6460915646168"
+  ],
+  "queries_hash": "blake3:3f0c1060b2c474de63c19712d4dfd749d14e7e1d88ffb93c558189fe144f2e7c",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the pack has not written a tags query yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

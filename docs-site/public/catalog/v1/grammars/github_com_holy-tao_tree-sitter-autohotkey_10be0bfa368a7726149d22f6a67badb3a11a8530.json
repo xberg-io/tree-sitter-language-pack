@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/holy-tao/tree-sitter-autohotkey",
+  "rev": "10be0bfa368a7726149d22f6a67badb3a11a8530",
+  "source_hash": "blake3:cc1d104f53c5efbe34733f4640b26c72baa6f46b389dca4a00630b3b7cb7b859",
+  "license": "Unlicense",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "autohotkey"
+  ],
+  "status": "maintained"
+}

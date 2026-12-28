@@ -1,0 +1,22 @@
+{
+  "name": "asn1",
+  "aliases": [],
+  "extensions": [
+    "asn1",
+    "asn"
+  ],
+  "grammar": "github.com/JonathanWilbur/tree-sitter-asn1@485ae82bf7193c018ba5d216e52fec14f308edc3",
+  "grammars": [
+    "github.com/JonathanWilbur/tree-sitter-asn1@485ae82bf7193c018ba5d216e52fec14f308edc3"
+  ],
+  "queries_hash": "blake3:fe191705b6739582e410748d88dd5eaaef967fb9ea43c50035aa014be9dd84f7",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "indents.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the pack has not written a tags query yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

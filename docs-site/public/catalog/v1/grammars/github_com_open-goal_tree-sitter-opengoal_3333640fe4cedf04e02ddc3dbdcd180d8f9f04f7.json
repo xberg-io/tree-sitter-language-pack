@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/open-goal/tree-sitter-opengoal",
+  "rev": "3333640fe4cedf04e02ddc3dbdcd180d8f9f04f7",
+  "source_hash": "blake3:6d14d83fe9c0a83732cc53bf94023a8a0facaa282c0c706e5e683c845ad151ff",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "opengoal"
+  ],
+  "status": "maintained"
+}

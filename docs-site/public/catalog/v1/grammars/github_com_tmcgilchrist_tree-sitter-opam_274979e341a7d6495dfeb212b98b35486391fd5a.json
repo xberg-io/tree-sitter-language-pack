@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/tmcgilchrist/tree-sitter-opam",
+  "rev": "274979e341a7d6495dfeb212b98b35486391fd5a",
+  "source_hash": "blake3:386aa136e594f166486eba4c6cc3effa8d44ca4a87cca09c62aeb979a4b0c984",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "opam"
+  ],
+  "status": "maintained"
+}

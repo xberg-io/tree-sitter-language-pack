@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/talonhub/tree-sitter-talon",
+  "rev": "292515921c4bc50cd3dd2df833d2fd773265994c",
+  "source_hash": "blake3:7d8f9207c36a97964e50f6cb84423a180f2bb170f351c41afc858cb899d7484c",
+  "license": "MIT",
+  "abi": 14,
+  "patches": [],
+  "languages": [
+    "talon"
+  ],
+  "status": "maintained"
+}

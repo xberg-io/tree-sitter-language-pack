@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/Relrin/tree-sitter-angelscript",
+  "rev": "4595504ef9ae3fc7d597a14fd09d9aebc5eaf8e6",
+  "source_hash": "blake3:4c8571e029e881048b0dfb4f991e3114b18b4866d609f80080e6af2021dd01af",
+  "license": "BSD-3-Clause",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "angelscript"
+  ],
+  "status": "maintained"
+}

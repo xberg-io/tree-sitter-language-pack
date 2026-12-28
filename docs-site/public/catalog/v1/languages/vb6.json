@@ -1,0 +1,28 @@
+{
+  "name": "vb6",
+  "aliases": [],
+  "extensions": [
+    "ctl"
+  ],
+  "grammar": "github.com/harumiWeb/tree-sitter-vba/vb6@ec6e767a4ea943ae069dd36ff5ffc40897575096",
+  "grammars": [
+    "github.com/harumiWeb/tree-sitter-vba/vb6@ec6e767a4ea943ae069dd36ff5ffc40897575096"
+  ],
+  "queries_hash": "blake3:64bc41f32873727d31868e22e76118d35d244f0a6d934e6ac9bef4d66096f16e",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "constant",
+    "enum",
+    "function",
+    "label",
+    "method",
+    "type",
+    "variable"
+  ],
+  "status": "maintained"
+}

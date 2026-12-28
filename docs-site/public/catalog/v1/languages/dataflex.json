@@ -1,0 +1,22 @@
+{
+  "name": "dataflex",
+  "aliases": [],
+  "extensions": [
+    "pkg"
+  ],
+  "grammar": "github.com/sonnyfalk/tree-sitter-dataflex@84e63002bbc077c33d6f2f44ba6b1c16cafd31ad",
+  "grammars": [
+    "github.com/sonnyfalk/tree-sitter-dataflex@84e63002bbc077c33d6f2f44ba6b1c16cafd31ad"
+  ],
+  "queries_hash": "blake3:86462c9b0a2b9b519c387e315807508091ab580ed4e16fe0306fa1e810ef60c6",
+  "query_kinds": [
+    "highlights.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "method"
+  ],
+  "status": "maintained"
+}

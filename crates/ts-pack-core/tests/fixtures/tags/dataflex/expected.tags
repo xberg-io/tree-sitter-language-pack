@@ -1,0 +1,3 @@
+reference.module	Windows.pkg
+definition.class	cCounter
+definition.method	Increment

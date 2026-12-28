@@ -1,0 +1,26 @@
+{
+  "name": "jasmin",
+  "aliases": [],
+  "extensions": [
+    "jazz",
+    "japp",
+    "jinc"
+  ],
+  "grammar": "github.com/jasmin-lang/tree-sitter-jasmin@4e678d93d80f4e698a540981008bb44c105ffeff",
+  "grammars": [
+    "github.com/jasmin-lang/tree-sitter-jasmin@4e678d93d80f4e698a540981008bb44c105ffeff"
+  ],
+  "queries_hash": "blake3:bbe003d597a3cd4f0ccacd3789836f69dfcc8489ec55207b5c282626b382b587",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "function",
+    "module"
+  ],
+  "status": "maintained"
+}

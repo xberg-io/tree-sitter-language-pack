@@ -1,0 +1,24 @@
+{
+  "id": "smoke_csound",
+  "description": "Smoke test: load csound and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "instr 1\n  aOut = oscili(kAmp, \nendin\ninstr 2\nendin\n",
+    "config": {
+      "language": "csound"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_csound",
+    "title": "Smoke test: load csound and parse a simple snippet"
+  }
+}

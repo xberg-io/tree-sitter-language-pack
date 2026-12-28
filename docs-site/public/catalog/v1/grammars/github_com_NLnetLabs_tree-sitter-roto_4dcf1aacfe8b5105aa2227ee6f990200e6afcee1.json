@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/NLnetLabs/tree-sitter-roto",
+  "rev": "4dcf1aacfe8b5105aa2227ee6f990200e6afcee1",
+  "source_hash": "blake3:f54ac0506dbbe3ff34e460c982047856d2fbb5dcb8198398cf2907a61876cef7",
+  "license": "BSD-3-Clause",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "roto"
+  ],
+  "status": "maintained"
+}

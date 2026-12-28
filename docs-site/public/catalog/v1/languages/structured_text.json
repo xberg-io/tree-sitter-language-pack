@@ -1,0 +1,21 @@
+{
+  "name": "structured_text",
+  "aliases": [],
+  "extensions": [
+    "scl",
+    "iec"
+  ],
+  "grammar": "github.com/teunreyniers/tree-sitter-structured-text@cd7ed70495c3529790a065a008d00972525d7849",
+  "grammars": [
+    "github.com/teunreyniers/tree-sitter-structured-text@cd7ed70495c3529790a065a008d00972525d7849"
+  ],
+  "queries_hash": "blake3:5537196936630aa1b2f1c5274cf43936f58ea43f3c5d77652d7af5201c395161",
+  "query_kinds": [
+    "highlights.scm",
+    "indents.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the pack has not written a tags query yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

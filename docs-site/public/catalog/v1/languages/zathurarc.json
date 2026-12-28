@@ -1,0 +1,20 @@
+{
+  "name": "zathurarc",
+  "aliases": [],
+  "extensions": [
+    "zathurarc"
+  ],
+  "grammar": "github.com/Freed-Wu/tree-sitter-zathurarc@5ba144ba47c12ad5efe32142b5fc1b871fafb116",
+  "grammars": [
+    "github.com/Freed-Wu/tree-sitter-zathurarc@5ba144ba47c12ad5efe32142b5fc1b871fafb116"
+  ],
+  "queries_hash": "blake3:abd804a6f33bab5423e4f104bebc0b26559d08bf6d6fa50e06027f7342bfb4f0",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "zathura configuration; settings and key mappings, no definitions",
+  "tags_kinds": [],
+  "status": "maintained"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "smoke_mql5",
+  "description": "Smoke test: load mql5 and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "int main() {\n  pairs.push_back({true, false});\n}\n",
+    "config": {
+      "language": "mql5"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_mql5",
+    "title": "Smoke test: load mql5 and parse a simple snippet"
+  }
+}

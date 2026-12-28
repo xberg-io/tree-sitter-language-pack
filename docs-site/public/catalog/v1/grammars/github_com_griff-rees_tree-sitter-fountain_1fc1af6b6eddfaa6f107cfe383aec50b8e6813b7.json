@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/griff-rees/tree-sitter-fountain",
+  "rev": "1fc1af6b6eddfaa6f107cfe383aec50b8e6813b7",
+  "source_hash": "blake3:51b08e3202ba8726cd298e78cb0445b8ab00d07c85e4142599d8767bf1fc6ed5",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "fountain"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/njank/tree-sitter-plsql",
+  "rev": "c22a1beb528690ead578d0e80c32486d084371f0",
+  "source_hash": "blake3:550b32af645cbd431d6f59c5e62597553dccd223c54f5135714c9a414738d5a1",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "plsql"
+  ],
+  "status": "maintained"
+}

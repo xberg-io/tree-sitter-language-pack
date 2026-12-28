@@ -1,0 +1,10 @@
+title: Start
+---
+Guide: Welcome, traveller.
+<<jump Shop>>
+===
+title: Shop
+---
+<<set $price = random(10)>>
+That costs {$price} coins.
+===

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/undivisible/tree-sitter-holyc",
+  "rev": "3614057ccc39131e48322f2390e6460915646168",
+  "source_hash": "blake3:0c63980979d2ae5ba8e6f4cfd0f25c1f375662dec1b60bcebbc775c2724e5c8a",
+  "license": "ISC",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "holyc"
+  ],
+  "status": "maintained"
+}

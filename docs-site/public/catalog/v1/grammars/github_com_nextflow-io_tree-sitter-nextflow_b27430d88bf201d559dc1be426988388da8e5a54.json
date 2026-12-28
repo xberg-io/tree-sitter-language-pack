@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/nextflow-io/tree-sitter-nextflow",
+  "rev": "b27430d88bf201d559dc1be426988388da8e5a54",
+  "source_hash": "blake3:4b7ecf053587abbec3d9bedeb06fcf382a7cf90f53f2f807d373f14623b8b6a5",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "nextflow"
+  ],
+  "status": "maintained"
+}

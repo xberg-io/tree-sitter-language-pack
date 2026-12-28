@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/3swordman/tree-sitter-toon",
+  "rev": "9baf2a4d7955b150b80c10f88bcc49c96f265985",
+  "source_hash": "blake3:4e86aadad18d95dbe69ac4179e34a82dd976811c2f1292f6c52c15108e2c9f73",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "toon"
+  ],
+  "status": "maintained"
+}

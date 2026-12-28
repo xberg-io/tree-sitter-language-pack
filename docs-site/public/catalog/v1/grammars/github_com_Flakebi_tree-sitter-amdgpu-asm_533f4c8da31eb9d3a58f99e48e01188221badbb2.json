@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/Flakebi/tree-sitter-amdgpu-asm",
+  "rev": "533f4c8da31eb9d3a58f99e48e01188221badbb2",
+  "source_hash": "blake3:885cdb7ee6b008934eccbd28bc4c86ec0ea1d4d62e554e7b836536fc388c47cb",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "amdgpuasm"
+  ],
+  "status": "maintained"
+}

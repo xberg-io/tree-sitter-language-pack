@@ -1,0 +1,19 @@
+{
+  "name": "plplus",
+  "aliases": [],
+  "extensions": [
+    "plp"
+  ],
+  "grammar": "github.com/nbeibitov/tree-sitter-plplus@3fe17d86ac4dacc18b1533cfe86a53555e6bda07",
+  "grammars": [
+    "github.com/nbeibitov/tree-sitter-plplus@3fe17d86ac4dacc18b1533cfe86a53555e6bda07"
+  ],
+  "queries_hash": "blake3:baccf65c1baadbf5646466e3b816c78be96e1fb1613d2fc075c6e4e1aff94da5",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the pack has not written a tags query yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

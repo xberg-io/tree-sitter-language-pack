@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/Formkunft/tree-sitter-property-list",
+  "rev": "85c9c2b7b20aea2933d5330fa4c0ddfaf0a412eb",
+  "source_hash": "blake3:51c6ecbb80e346fe302700c9f785fc0f3ce1d905fee65123830df766209aa2f5",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "property_list"
+  ],
+  "status": "maintained"
+}

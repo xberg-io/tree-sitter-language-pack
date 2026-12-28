@@ -1,0 +1,29 @@
+{
+  "name": "angelscript",
+  "aliases": [],
+  "extensions": [
+    "angelscript"
+  ],
+  "grammar": "github.com/Relrin/tree-sitter-angelscript@4595504ef9ae3fc7d597a14fd09d9aebc5eaf8e6",
+  "grammars": [
+    "github.com/Relrin/tree-sitter-angelscript@4595504ef9ae3fc7d597a14fd09d9aebc5eaf8e6"
+  ],
+  "queries_hash": "blake3:4746ecaee3dc2bbbd10698f41c94f035d21babc20cc6b6f1bf4faa572a60854f",
+  "query_kinds": [
+    "highlights.scm",
+    "locals.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "class",
+    "enum",
+    "field",
+    "function",
+    "interface",
+    "method",
+    "module",
+    "type"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,8 @@
+definition.variable	opam-version
+definition.variable	synopsis
+definition.variable	depends
+definition.variable	build
+definition.section	url
+definition.variable	src
+definition.section	extra-source
+definition.variable	src

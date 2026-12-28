@@ -1,0 +1,21 @@
+{
+  "name": "dataform",
+  "aliases": [],
+  "extensions": [
+    "sqlx"
+  ],
+  "grammar": "github.com/renzepost/tree-sitter-dataform@23f0bc2947768104f3825eaffe86b296c619fc48",
+  "grammars": [
+    "github.com/renzepost/tree-sitter-dataform@23f0bc2947768104f3825eaffe86b296c619fc48"
+  ],
+  "queries_hash": "blake3:999abf04fcaba31b9f707e60088253d6c4fb36144ed0f80447933ff674c8ae3e",
+  "query_kinds": [
+    "highlights.scm",
+    "indents.scm",
+    "injections.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the pack has not written a tags query yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

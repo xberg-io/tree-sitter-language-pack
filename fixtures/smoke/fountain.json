@@ -1,0 +1,24 @@
+{
+  "id": "smoke_fountain",
+  "description": "Smoke test: load fountain and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "Steel jams on the gas.\nCUT TO:\n\nEXT. STREET - DAY\n",
+    "config": {
+      "language": "fountain"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_fountain",
+    "title": "Smoke test: load fountain and parse a simple snippet"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "smoke_spicy",
+  "description": "Smoke test: load spicy and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "local a = |xs| + 1;\nlocal b = |vector(|xs|)| + 1;\n",
+    "config": {
+      "language": "spicy"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_spicy",
+    "title": "Smoke test: load spicy and parse a simple snippet"
+  }
+}

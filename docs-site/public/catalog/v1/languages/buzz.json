@@ -1,0 +1,19 @@
+{
+  "name": "buzz",
+  "aliases": [],
+  "extensions": [
+    "buzz"
+  ],
+  "grammar": "github.com/buzz-language/tree-sitter-buzz@0916bf1dc3c17503ea162873100e051467fcbb3d",
+  "grammars": [
+    "github.com/buzz-language/tree-sitter-buzz@0916bf1dc3c17503ea162873100e051467fcbb3d"
+  ],
+  "queries_hash": "blake3:810cbcb7db4b04cad145de41f5a642ad39209292699365b41406f414f5b49e3a",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the pack has not written a tags query yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

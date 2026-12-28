@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/djee79/tree-sitter-pml",
+  "rev": "1ea5b91368197969a291cfc87c2a83dbf2dc46fe",
+  "source_hash": "blake3:391ba82a762fd7ba1ce4657df86be81d03c7b50f905108ed37bbc9021ed15d6b",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "pml"
+  ],
+  "status": "maintained"
+}

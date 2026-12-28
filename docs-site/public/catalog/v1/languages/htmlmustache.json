@@ -1,0 +1,20 @@
+{
+  "name": "htmlmustache",
+  "aliases": [],
+  "extensions": [
+    "mustache"
+  ],
+  "grammar": "github.com/PrairieLearn/tree-sitter-htmlmustache@4cc8657a19148e36b6aabc25b677536f605c1b7d",
+  "grammars": [
+    "github.com/PrairieLearn/tree-sitter-htmlmustache@4cc8657a19148e36b6aabc25b677536f605c1b7d"
+  ],
+  "queries_hash": "blake3:1f0a386a896f136bf51cd1f63aa4d0b265fdce64c350b3b571aa9963f1c79050",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "HTML with Mustache tags; a markup layer that declares nothing",
+  "tags_kinds": [],
+  "status": "maintained"
+}

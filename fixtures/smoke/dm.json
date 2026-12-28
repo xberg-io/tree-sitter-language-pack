@@ -1,0 +1,24 @@
+{
+  "id": "smoke_dm",
+  "description": "Smoke test: load dm and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "#include \"code/game/word.dm\"\n",
+    "config": {
+      "language": "dm"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_dm",
+    "title": "Smoke test: load dm and parse a simple snippet"
+  }
+}

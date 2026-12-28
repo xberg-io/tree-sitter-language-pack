@@ -1,0 +1,19 @@
+{
+  "name": "hledger",
+  "aliases": [],
+  "extensions": [
+    "hledger"
+  ],
+  "grammar": "github.com/chrislloyd/tree-sitter-hledger/journal@c7163ac06001800f9243857c1cf7adcea39cf70b",
+  "grammars": [
+    "github.com/chrislloyd/tree-sitter-hledger/journal@c7163ac06001800f9243857c1cf7adcea39cf70b"
+  ],
+  "queries_hash": "blake3:35e5345a372f91d4cb3f8b55c00799e2f105adb2315bc93efc782a47d69614a5",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the pack has not written a tags query yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

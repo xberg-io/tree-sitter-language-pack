@@ -1,0 +1,4 @@
+definition.function	Start
+reference.call	Shop
+definition.function	Shop
+reference.call	random

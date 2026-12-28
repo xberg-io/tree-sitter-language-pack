@@ -1,0 +1,24 @@
+{
+  "id": "smoke_verse",
+  "description": "Smoke test: load verse and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "C := class:\n    F():int = { block { X := 1; X } }\n",
+    "config": {
+      "language": "verse"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_verse",
+    "title": "Smoke test: load verse and parse a simple snippet"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "bruno",
+  "aliases": [],
+  "extensions": [
+    "bru"
+  ],
+  "grammar": "github.com/kristoferssolo/tree-sitter-bruno@ae487d53546e6d8a279feb40037c5c6b004765e0",
+  "grammars": [
+    "github.com/kristoferssolo/tree-sitter-bruno@ae487d53546e6d8a279feb40037c5c6b004765e0"
+  ],
+  "queries_hash": "blake3:cd67a4eded7f08ccb633ebaa7106c1d8b2783ef491b2be8ae10a44fbd42103c9",
+  "query_kinds": [
+    "folds.scm",
+    "highlights.scm",
+    "indents.scm",
+    "injections.scm",
+    "tags.scm"
+  ],
+  "tags_status": "tags",
+  "tags_kinds": [
+    "module"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,6 @@
+definition.class	Counter
+definition.method	Add
+definition.method	Setup
+reference.call	Add
+reference.class	Widget
+reference.class	HudIcon

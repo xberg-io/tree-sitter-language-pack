@@ -1,0 +1,20 @@
+{
+  "name": "mel",
+  "aliases": [],
+  "extensions": [
+    "mel",
+    "ma"
+  ],
+  "grammar": "github.com/ColinKennedy/tree-sitter-mel@351fe81ab5f9bd2fe104646c86c9ed4da54866a0",
+  "grammars": [
+    "github.com/ColinKennedy/tree-sitter-mel@351fe81ab5f9bd2fe104646c86c9ed4da54866a0"
+  ],
+  "queries_hash": "blake3:f0aaed90ad39ef978fc8db1ecb723a9dc8ecdae21ba52cb7125d697f74c53195",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the pack has not written a tags query yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

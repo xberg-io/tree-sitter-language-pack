@@ -1,0 +1,3 @@
+user("alice");
+resource("file1");
+can_read($user, $file) <- user($user), resource($file);
