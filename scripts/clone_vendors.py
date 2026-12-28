@@ -861,6 +861,19 @@ def _check_relative_includes(language_name: str, target_dir: Path) -> None:
         raise RuntimeError(f"{language_name} vendors sources with unresolved includes: {'; '.join(missing)}")
 
 
+def _check_symlinks(language_name: str, tree: Path) -> None:
+    """Raise when a cloned grammar holds a symlink that leaves its own tree."""
+    # ~keep Vendoring copies and rewrites through links, so an outbound one would read or write build-host files.
+    root = tree.resolve()
+    outbound = sorted(
+        path.relative_to(tree).as_posix()
+        for path in tree.rglob("*")
+        if path.is_symlink() and not path.resolve().is_relative_to(root)
+    )
+    if tree.is_symlink() or outbound:
+        raise RuntimeError(f"{language_name} has symlinks leaving its grammar tree: {', '.join(outbound)}")
+
+
 def _merge_common(language_name: str, source: Path, target: Path) -> None:
     """Copy the repository's ``common`` into the vendored one, which may already hold shared sources."""
     if target.exists():
@@ -898,6 +911,7 @@ async def move_src_folder(language_name: str, directory: str | None, language_de
         None
     """
     print(f"Moving {language_name} parser files")
+    await run_sync(_check_symlinks, language_name, vendor_directory / language_name)
     source_dir = (
         (vendor_directory / language_name / directory / "src").resolve()
         if directory
@@ -1003,6 +1017,8 @@ async def process_repo(
             language_name=language_name,
             rev=language_definition.get("rev"),
         )
+    # ~keep Before generation too, which writes into the tree.
+    await run_sync(_check_symlinks, language_name, vendor_directory / language_name)
     directory = language_definition.get("directory")
     abi_version = language_definition.get("abi_version", DEFAULT_ABI_VERSION)
     force = language_definition.get("force_generate", False)

@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import asyncio
+import os
 import sys
 from pathlib import Path
 
@@ -156,8 +157,6 @@ def test_move_src_folder_refuses_to_merge_common_through_a_symlink(
 ) -> None:
     monkeypatch.setattr(vendor, "vendor_directory", tmp_path / "vendor")
     monkeypatch.setattr(vendor, "parsers_directory", tmp_path / "parsers")
-    outside = tmp_path / "outside"
-    outside.write_text("untouched\n")
     repo = tmp_path / "vendor" / "evil"
     (repo / "dialect" / "src").mkdir(parents=True)
     (repo / "src").mkdir()
@@ -165,10 +164,32 @@ def test_move_src_folder_refuses_to_merge_common_through_a_symlink(
     (repo / "LICENSE").write_text("MIT\n")
     (repo / "dialect" / "src" / "scanner.c").write_text('#include "../../src/scanner.c"\n')
     (repo / "src" / "scanner.c").write_text("int x;\n")
-    (repo / "src" / "payload").symlink_to(outside)
+    (repo / "notes").write_text("untouched\n")
+    (repo / "src" / "payload").symlink_to(repo / "notes")
     (repo / "common" / "payload").write_text("overwritten\n")
 
     with pytest.raises(RuntimeError, match="evil has symlinks"):
         asyncio.run(vendor.move_src_folder("evil", "dialect", language_definition={"repo": "https://github.com/x/y"}))
 
-    assert outside.read_text() == "untouched\n"
+    assert (repo / "notes").read_text() == "untouched\n"
+
+
+@pytest.mark.parametrize("link", ["src/scanner.c", "common", "queries/highlights.scm", "LICENSE-EXTRA"])
+def test_move_src_folder_refuses_a_symlink_that_leaves_the_grammar_tree(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch, link: str
+) -> None:
+    monkeypatch.setattr(vendor, "vendor_directory", tmp_path / "vendor")
+    monkeypatch.setattr(vendor, "parsers_directory", tmp_path / "parsers")
+    secret = tmp_path / "secret"
+    secret.mkdir()
+    repo = tmp_path / "vendor" / "evil"
+    (repo / "src").mkdir(parents=True)
+    (repo / "queries").mkdir()
+    (repo / "LICENSE").write_text("MIT\n")
+    (repo / "src" / "parser.c").write_text("int x;\n")
+    (repo / link).symlink_to(os.path.relpath(secret, (repo / link).parent))
+
+    with pytest.raises(RuntimeError, match=f"evil has symlinks leaving its grammar tree: {link}"):
+        asyncio.run(vendor.move_src_folder("evil", None, language_definition={"repo": "https://github.com/x/y"}))
+
+    assert not (tmp_path / "parsers").exists()
