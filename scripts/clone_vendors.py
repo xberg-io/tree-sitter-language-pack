@@ -127,6 +127,9 @@ BUILD_OUTPUT_SUFFIXES = (".o", ".obj", ".a", ".lib", ".so", ".dylib", ".dll")
 
 COMMON_RE_PATTERN = re.compile(r"\.\.[/\\](?:\.\.[/\\])*common[/\\]")
 
+RELATIVE_INCLUDE = re.compile(r'^[ \t]*#[ \t]*include[ \t]+"(\.\.?/[^"]+)"', re.MULTILINE)
+C_SOURCE_SUFFIXES = (".c", ".cc", ".cpp", ".h", ".hpp")
+
 SHARED_SOURCE_INCLUDE = re.compile(r'(#include\s+")\.\./\.\./src/')
 """An include that reaches from a dialect's ``src`` into the ``src`` at the repository root."""
 
@@ -840,14 +843,27 @@ def _remove_build_outputs(target_dir: Path) -> list[str]:
     return [path.relative_to(target_dir).as_posix() for path in removed]
 
 
+def _check_relative_includes(language_name: str, target_dir: Path) -> None:
+    """Raise when a vendored source includes a file the vendored grammar does not hold."""
+    # ~keep The compiler looks beside the including file, then in the `src` and `common` include directories.
+    search = (target_dir / "src", target_dir / "common")
+    missing = [
+        f"{path.relative_to(target_dir).as_posix()} includes {include}"
+        for path in sorted(target_dir.rglob("*"))
+        if path.is_file() and path.suffix in C_SOURCE_SUFFIXES
+        for include in RELATIVE_INCLUDE.findall(path.read_text(errors="replace"))
+        if not any((directory / include).is_file() for directory in (path.parent, *search))
+    ]
+    if missing:
+        raise RuntimeError(f"{language_name} vendors sources with unresolved includes: {'; '.join(missing)}")
+
+
 def _move_shared_sources(language_name: str, target_source_dir: Path) -> None:
     """Vendor the repository's root ``src`` as ``common`` when a dialect's sources include from it."""
     sources = list((target_source_dir / "src").glob("**/*.c"))
     if not any(SHARED_SOURCE_INCLUDE.search(file.read_text()) for file in sources):
         return
     target_common = target_source_dir / "common"
-    if target_common.exists():
-        rmtree(target_common)
     move(vendor_directory / language_name / "src", target_common)
     for file in sources:
         relative = os.path.relpath(target_common, file.parent).replace("\\", "/")
@@ -879,6 +895,11 @@ async def move_src_folder(language_name: str, directory: str | None, language_de
     await run_sync(move, source_dir, target_source_dir)
     print(f"Moved {language_name} parser files successfully")
 
+    # ~keep Drop an earlier run's copy before the shared sources and the repository's `common` are merged into it.
+    target_common = target_source_dir / "common"
+    if target_common.exists():
+        await run_sync(rmtree, target_common)
+
     if directory:
         await run_sync(_move_shared_sources, language_name, target_source_dir)
 
@@ -886,10 +907,7 @@ async def move_src_folder(language_name: str, directory: str | None, language_de
 
     if await AsyncPath(common_source_dir).exists():
         print(f"Moving {language_name} common files")
-        target_common = target_source_dir / "common"
-        if target_common.exists():
-            await run_sync(rmtree, target_common)
-        await run_sync(move, common_source_dir, target_source_dir)
+        await run_sync(partial(copytree, common_source_dir, target_common, dirs_exist_ok=True))
         print(f"Moved {language_name} common files successfully")
 
         for file in target_source_dir.glob("**/*.c"):
@@ -912,6 +930,8 @@ async def move_src_folder(language_name: str, directory: str | None, language_de
     removed = await run_sync(_remove_build_outputs, target_source_dir)
     if removed:
         print(f"Removed {language_name} upstream build outputs: {', '.join(removed)}")
+
+    await run_sync(_check_relative_includes, language_name, target_source_dir)
 
     kept = await run_sync(retain_licenses, language_name, dict(language_definition), vendor_repo, target_source_dir)
     print(f"Retained {language_name} licence files: {', '.join(kept)}")
