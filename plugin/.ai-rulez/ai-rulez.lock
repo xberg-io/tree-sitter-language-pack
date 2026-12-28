@@ -5,13 +5,13 @@ version = 1
 ai_rulez_version = '5.20.0'
 scope = 'all'
 outputs_pinned = true
-tree = 'sha256:2703d935fb338f193b89afdb3cd60eb3a9f662baa41dea7a23e17ef8c6331472'
+tree = 'sha256:2eb9f9bc4f315d6095e5b78164c66f0cfa7d727d149410e27e01740058c131a2'
 
 [[item]]
 kind = 'skill'
 id = 'tree-sitter-language-pack'
 path = 'skills/tree-sitter-language-pack'
-digest = 'sha256:27531e8d0bcd67b7d82441a5bc63968d07adbe74dfca72107fbc377d7a4f9439'
+digest = 'sha256:736deca9bc4be8047a554896f2485e8f4428d1279e477b998bc6fea5a240be9f'
 
 [[item]]
 kind = 'skill'
@@ -23,13 +23,13 @@ digest = 'sha256:7e05bd46112694de61eba4d85404e371eb7af8ea0c79d105e5151e7d8debd0e
 kind = 'skill'
 id = 'tree-sitter-language-pack-detecting-languages'
 path = 'skills/tree-sitter-language-pack-detecting-languages'
-digest = 'sha256:7d75078e8fdc46d1e8e358e479bbc7f9968001af67f418172baacd795ad2b81d'
+digest = 'sha256:bf49879f26372ebf916476ddf316b6e20131297efe575294cf672e17a569261b'
 
 [[item]]
 kind = 'skill'
 id = 'tree-sitter-language-pack-extracting-code-structure'
 path = 'skills/tree-sitter-language-pack-extracting-code-structure'
-digest = 'sha256:31311c13555a6c339279d45a929e5ab033df13226a21baa9724835fba3fe7ccb'
+digest = 'sha256:0ed0248853ac9c71eacde30a8988d9163d7ef838cdd59f1aa9945a8dddef1078'
 
 [[item]]
 kind = 'skill'
@@ -41,7 +41,7 @@ digest = 'sha256:76182dbc9d785ace37ab3d73d5c7466a1ac3d043ea9af982cb932d5cea9d04f
 kind = 'skill'
 id = 'tree-sitter-language-pack-parsing-source'
 path = 'skills/tree-sitter-language-pack-parsing-source'
-digest = 'sha256:0e813fce347a030b941ee81ede90eece3fec2cbd7cb569b95fefdcfb2588dffc'
+digest = 'sha256:8b8f40a9b811b39008bf12575c4d5194e9ab4b53935357920f6cc41ac622aad1'
 
 [[item]]
 kind = 'skill'
