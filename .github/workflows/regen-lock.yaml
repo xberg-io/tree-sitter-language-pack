@@ -80,7 +80,7 @@ jobs:
       - name: Install poly
         uses: polylint/polylint@v0
         with:
-          version: "0.38.0"
+          version: "0.40.1"
 
       # ~keep BEAM and Dart stay on their setup actions (org toolchain policy). `alef e2e generate`
       # formats with both, and only warns when one is missing.

@@ -243,7 +243,7 @@ jobs:
       # whose every e2e suite failed. ~keep
       # ~keep Must equal the poly pin in mise.toml: alef formats through poly, and releases differ in
       # which generated files they rewrite, so a mismatch reads as snippet and e2e drift.
-      poly-version: "v0.38.0"
+      poly-version: "v0.40.1"
       check-fixture-snippets: true
       check-adrs: true
       # No alef-version override here: install-alef@v1 defaults to "latest", which its
@@ -367,7 +367,7 @@ jobs:
       - name: Install poly
         uses: polylint/polylint@v0
         with:
-          version: "0.38.0"
+          version: "0.40.1"
 
       - name: Verify binding API parity
         run: alef verify
@@ -1466,7 +1466,7 @@ jobs:
       - name: Install poly
         uses: polylint/polylint@v0
         with:
-          version: "0.38.0"
+          version: "0.40.1"
 
       - name: Wire e2e manifest
         shell: bash
@@ -1978,7 +1978,7 @@ jobs:
       - name: Install poly
         uses: polylint/polylint@v0
         with:
-          version: "0.38.0"
+          version: "0.40.1"
 
       - name: Wire e2e manifest
         shell: bash
@@ -2088,7 +2088,7 @@ jobs:
       - name: Install poly
         uses: polylint/polylint@v0
         with:
-          version: "0.38.0"
+          version: "0.40.1"
 
       - name: Wire e2e manifest
         shell: bash

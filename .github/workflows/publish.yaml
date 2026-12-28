@@ -3313,7 +3313,7 @@ jobs:
       - name: Install poly
         uses: polylint/polylint@v0
         with:
-          version: "0.38.0"
+          version: "0.40.1"
 
       - name: Wire e2e manifest
         uses: ./.github/actions/wire-e2e-manifest
@@ -4569,7 +4569,7 @@ jobs:
       - name: Setup poly
         uses: polylint/polylint@v0
         with:
-          version: "0.38.0"
+          version: "0.40.1"
 
       - name: Setup Elixir
         uses: xberg-io/actions/setup-elixir@v1
