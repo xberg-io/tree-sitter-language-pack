@@ -1,0 +1,8 @@
+definition.function	func_one
+reference.call	func_one
+definition.function	func_two
+definition.function	func_in_table
+definition.function	func_dot
+definition.method	func_colon
+reference.call	func_colon
+definition.function	func_assigned

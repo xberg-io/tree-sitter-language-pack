@@ -5,6 +5,9 @@
   "abnf": {
     "status": "maintained"
   },
+  "acadia": {
+    "status": "maintained"
+  },
   "actionscript": {
     "status": "maintained"
   },
@@ -281,6 +284,9 @@
   "curry": {
     "status": "maintained"
   },
+  "cyberchef": {
+    "status": "maintained"
+  },
   "cylc": {
     "status": "maintained"
   },
@@ -288,9 +294,6 @@
     "status": "maintained"
   },
   "cython": {
-    "status": "maintained"
-  },
-  "cyberchef": {
     "status": "maintained"
   },
   "d": {
@@ -408,6 +411,15 @@
     "status": "maintained"
   },
   "eno": {
+    "status": "maintained"
+  },
+  "epics_cmd": {
+    "status": "maintained"
+  },
+  "epics_db": {
+    "status": "maintained"
+  },
+  "epics_msi_substitution": {
     "status": "maintained"
   },
   "epics_msi_template": {
@@ -629,10 +641,10 @@
   "hdl": {
     "status": "maintained"
   },
-  "helm": {
+  "heex": {
     "status": "maintained"
   },
-  "heex": {
+  "helm": {
     "status": "maintained"
   },
   "hjson": {
@@ -917,6 +929,9 @@
   "meson": {
     "status": "maintained"
   },
+  "metal": {
+    "status": "maintained"
+  },
   "metamath": {
     "status": "maintained"
   },
@@ -1038,6 +1053,12 @@
     "status": "maintained"
   },
   "pact": {
+    "status": "maintained"
+  },
+  "pandoc_markdown": {
+    "status": "maintained"
+  },
+  "pandoc_markdown_inline": {
     "status": "maintained"
   },
   "papyrus": {
@@ -1190,6 +1211,9 @@
   "quakec": {
     "status": "maintained"
   },
+  "quarto": {
+    "status": "maintained"
+  },
   "query": {
     "status": "maintained"
   },
@@ -1251,6 +1275,9 @@
     "status": "maintained"
   },
   "roc": {
+    "status": "maintained"
+  },
+  "rocq": {
     "status": "maintained"
   },
   "ron": {
@@ -1476,6 +1503,9 @@
     "status": "maintained"
   },
   "tera": {
+    "status": "maintained"
+  },
+  "terra": {
     "status": "maintained"
   },
   "terraform": {
