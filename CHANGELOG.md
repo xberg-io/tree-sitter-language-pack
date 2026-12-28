@@ -53,8 +53,13 @@ generated with Alef 1.3.1.
 ### Changed
 
 - [Grammar Grove](https://github.com/grammar-grove) is the official grammars organization of the project. Since 2.3.0,
-  100 of its languages move from their upstream repositories to Grammar Grove, and 57 Grove pins move forward.
+  101 of its languages move from their upstream repositories to Grammar Grove, and 57 Grove pins move forward.
   Syntax trees of a moved or repinned grammar can differ from 2.3.0, so check queries written against them.
+- `sysml` comes from `grammar-grove/tree-sitter-sysml`, under `MIT OR Apache-2.0`, instead of
+  `nomograph/tree-sitter-sysml`, whose grammar states it is based on the EPL-2.0 SysML v2 Xtext grammar
+  ([#285](https://github.com/xberg-io/tree-sitter-language-pack/issues/285)). This breaks queries written
+  for `sysml`: node names changed (for example `part_definition` is now `definition`), and its tags cover
+  definitions, packages, namespaces, types and specializations, no longer usages or imports.
 - `dot`, `menhir`, `quint`, `rtf`, `sxhkdrc`, `task` and `yang` ship the parser their source commits, at tree-sitter
   ABI 15, instead of being regenerated at build time.
 - Some moved grammars are under a compound licence, for example `Apache-2.0 AND MIT`; the grammar notices carry the

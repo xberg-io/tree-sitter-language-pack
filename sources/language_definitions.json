@@ -3179,9 +3179,9 @@
   },
   "sysml": {
     "extensions": ["sysml"],
-    "license": "MIT",
-    "repo": "https://gitlab.com/nomograph/tree-sitter-sysml",
-    "rev": "caf0427e01162bc4fde0662c0abd3ba0e5aedcfb"
+    "license": "MIT OR Apache-2.0",
+    "repo": "https://github.com/grammar-grove/tree-sitter-sysml",
+    "rev": "d27b04429ceeeb3bf8e9e05ab23c0a3634e47c98"
   },
   "systemtap": {
     "extensions": ["stp", "stpm"],
