@@ -852,10 +852,26 @@ def _check_relative_includes(language_name: str, target_dir: Path) -> None:
         for path in sorted(target_dir.rglob("*"))
         if path.is_file() and path.suffix in C_SOURCE_SUFFIXES
         for include in RELATIVE_INCLUDE.findall(path.read_text(errors="replace"))
-        if not any((directory / include).is_file() for directory in (path.parent, *search))
+        if not any(
+            (directory / include).is_file() and (directory / include).resolve().is_relative_to(target_dir.resolve())
+            for directory in (path.parent, *search)
+        )
     ]
     if missing:
         raise RuntimeError(f"{language_name} vendors sources with unresolved includes: {'; '.join(missing)}")
+
+
+def _merge_common(language_name: str, source: Path, target: Path) -> None:
+    """Copy the repository's ``common`` into the vendored one, which may already hold shared sources."""
+    if target.exists():
+        # ~keep Copying onto an existing tree follows its symlinks, so upstream links could redirect the write.
+        if any(path.is_symlink() for root in (source, target) for path in (root, *root.rglob("*"))):
+            raise RuntimeError(f"{language_name} has symlinks in the sources to merge into common/")
+        for path in source.rglob("*"):
+            existing = target / path.relative_to(source)
+            if path.is_file() and existing.is_file() and existing.read_bytes() != path.read_bytes():
+                raise RuntimeError(f"{language_name} has two different files for common/{path.relative_to(source)}")
+    copytree(source, target, dirs_exist_ok=True)
 
 
 def _move_shared_sources(language_name: str, target_source_dir: Path) -> None:
@@ -907,7 +923,7 @@ async def move_src_folder(language_name: str, directory: str | None, language_de
 
     if await AsyncPath(common_source_dir).exists():
         print(f"Moving {language_name} common files")
-        await run_sync(partial(copytree, common_source_dir, target_common, dirs_exist_ok=True))
+        await run_sync(_merge_common, language_name, common_source_dir, target_common)
         print(f"Moved {language_name} common files successfully")
 
         for file in target_source_dir.glob("**/*.c"):

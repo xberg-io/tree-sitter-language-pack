@@ -123,17 +123,17 @@ def test_move_src_folder_keeps_shared_sources_beside_the_repository_common(
     (repo / "dialect" / "src").mkdir(parents=True)
     (repo / "src" / "markdown").mkdir(parents=True)
     (repo / "common").mkdir()
-    (repo / "LICENSE").write_text("MIT\\n")
-    (repo / "dialect" / "src" / "scanner.c").write_text('#include "../../src/markdown/scanner.c"\\n')
-    (repo / "src" / "markdown" / "scanner.c").write_text("int x;\\n")
-    (repo / "common" / "common.js").write_text("\\n")
+    (repo / "LICENSE").write_text("MIT\n")
+    (repo / "dialect" / "src" / "scanner.c").write_text('#include "../../src/markdown/scanner.c"\n')
+    (repo / "src" / "markdown" / "scanner.c").write_text("int x;\n")
+    (repo / "common" / "common.js").write_text("\n")
 
     asyncio.run(
         vendor.move_src_folder("pandoc_markdown", "dialect", language_definition={"repo": "https://github.com/x/y"})
     )
 
     common = tmp_path / "parsers" / "pandoc_markdown" / "common"
-    assert (common / "markdown" / "scanner.c").read_text() == "int x;\\n"
+    assert (common / "markdown" / "scanner.c").read_text() == "int x;\n"
     assert (common / "common.js").is_file()
 
 
@@ -144,8 +144,31 @@ def test_move_src_folder_rejects_an_include_of_a_file_it_did_not_vendor(
     monkeypatch.setattr(vendor, "parsers_directory", tmp_path / "parsers")
     repo = tmp_path / "vendor" / "broken"
     (repo / "src").mkdir(parents=True)
-    (repo / "LICENSE").write_text("MIT\\n")
-    (repo / "src" / "scanner.c").write_text('#include "../missing/scanner.c"\\n')
+    (repo / "LICENSE").write_text("MIT\n")
+    (repo / "src" / "scanner.c").write_text('#include "../missing/scanner.c"\n')
 
     with pytest.raises(RuntimeError, match="broken vendors sources with unresolved includes"):
         asyncio.run(vendor.move_src_folder("broken", None, language_definition={"repo": "https://github.com/x/y"}))
+
+
+def test_move_src_folder_refuses_to_merge_common_through_a_symlink(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    monkeypatch.setattr(vendor, "vendor_directory", tmp_path / "vendor")
+    monkeypatch.setattr(vendor, "parsers_directory", tmp_path / "parsers")
+    outside = tmp_path / "outside"
+    outside.write_text("untouched\n")
+    repo = tmp_path / "vendor" / "evil"
+    (repo / "dialect" / "src").mkdir(parents=True)
+    (repo / "src").mkdir()
+    (repo / "common").mkdir()
+    (repo / "LICENSE").write_text("MIT\n")
+    (repo / "dialect" / "src" / "scanner.c").write_text('#include "../../src/scanner.c"\n')
+    (repo / "src" / "scanner.c").write_text("int x;\n")
+    (repo / "src" / "payload").symlink_to(outside)
+    (repo / "common" / "payload").write_text("overwritten\n")
+
+    with pytest.raises(RuntimeError, match="evil has symlinks"):
+        asyncio.run(vendor.move_src_folder("evil", "dialect", language_definition={"repo": "https://github.com/x/y"}))
+
+    assert outside.read_text() == "untouched\n"
