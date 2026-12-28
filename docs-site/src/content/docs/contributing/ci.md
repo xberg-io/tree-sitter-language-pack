@@ -7,24 +7,24 @@ The project has 16 GitHub Actions workflows in `.github/workflows/`.
 
 ## Overview
 
-| Workflow                | Purpose                                 | Trigger                 |
-| ----------------------- | --------------------------------------- | ----------------------- |
-| `ci.yaml`               | Main CI — builds and tests all bindings | push/PR to `main`       |
-| `ci-rust.yaml`          | Rust core tests and clippy              | push/PR to `main`       |
-| `ci-cli.yaml`           | CLI-specific tests                      | push/PR to `main`       |
-| `ci-docker.yaml`        | Docker image build and tests            | push/PR to `main`       |
-| `ci-e2e.yaml`           | Generated cross-language e2e suites     | push/PR to `main`       |
-| `ci-dart.yaml`          | Dart / Flutter binding tests            | push/PR to `main`       |
-| `ci-swift.yaml`         | Swift binding tests                     | push/PR to `main`       |
-| `ci-zig.yaml`           | Zig binding tests                       | push/PR to `main`       |
-| `ci-mobile.yaml`        | Kotlin Android binding tests            | push/PR to `main`       |
-| `ci-plugin.yaml`        | Coding-agent plugin tests               | push/PR to `main`       |
-| `docs.yaml`             | Build and deploy documentation          | push/PR to `main`, manual |
-| `publish.yaml`          | Publish packages to all registries      | manual, release         |
-| `publish-docker.yaml`   | Build and push Docker image             | manual, release         |
-| `publish-pubdev.yaml`   | Publish the Dart package to pub.dev     | manual, release         |
-| `validate-issues.yml`   | Validate issue format                   | issue opened/edited     |
-| `validate-pr.yml`       | Validate PR format                      | PR opened/edited/synced |
+| Workflow              | Purpose                                 | Trigger                   |
+| --------------------- | --------------------------------------- | ------------------------- |
+| `ci.yaml`             | Main CI — builds and tests all bindings | push/PR to `main`         |
+| `ci-rust.yaml`        | Rust core tests and clippy              | push/PR to `main`         |
+| `ci-cli.yaml`         | CLI-specific tests                      | push/PR to `main`         |
+| `ci-docker.yaml`      | Docker image build and tests            | push/PR to `main`         |
+| `ci-e2e.yaml`         | Generated cross-language e2e suites     | push/PR to `main`         |
+| `ci-dart.yaml`        | Dart / Flutter binding tests            | push/PR to `main`         |
+| `ci-swift.yaml`       | Swift binding tests                     | push/PR to `main`         |
+| `ci-zig.yaml`         | Zig binding tests                       | push/PR to `main`         |
+| `ci-mobile.yaml`      | Kotlin Android binding tests            | push/PR to `main`         |
+| `ci-plugin.yaml`      | Coding-agent plugin tests               | push/PR to `main`         |
+| `docs.yaml`           | Build and deploy documentation          | push/PR to `main`, manual |
+| `publish.yaml`        | Publish packages to all registries      | manual, release           |
+| `publish-docker.yaml` | Build and push Docker image             | manual, release           |
+| `publish-pubdev.yaml` | Publish the Dart package to pub.dev     | manual, release           |
+| `validate-issues.yml` | Validate issue format                   | issue opened/edited       |
+| `validate-pr.yml`     | Validate PR format                      | PR opened/edited/synced   |
 
 ---
 

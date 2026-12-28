@@ -45,10 +45,10 @@ ts-pack info typescript         # is it known? is it downloaded? cache path?
 The core exposes three detection functions, including content-based
 detection that the CLI does not surface:
 
-| Function | Detects from |
-| -------- | ------------ |
-| `detect_language_from_path(path)` | Full path (uses the extension). |
-| `detect_language_from_extension(ext)` | A bare extension like `"rs"`. |
+| Function                                | Detects from                      |
+| --------------------------------------- | --------------------------------- |
+| `detect_language_from_path(path)`       | Full path (uses the extension).   |
+| `detect_language_from_extension(ext)`   | A bare extension like `"rs"`.     |
 | `detect_language_from_content(content)` | Raw source text — no path needed. |
 
 Each returns the language name or null/None when no grammar matches.

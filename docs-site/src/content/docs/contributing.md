@@ -96,19 +96,19 @@ Always pin to an **exact commit** (`rev`), not a branch tip. This ensures reprod
 
 Available fields:
 
-| Field        | Required | Description                                                            |
-| ------------ | -------- | ---------------------------------------------------------------------- |
-| `repo`       | Yes      | Grammar repository URL                                                 |
-| `rev`        | Yes      | Exact commit SHA to pin                                                |
-| `branch`     | No       | Branch name (used by `scripts/pin_vendors.py` to find latest)          |
-| `directory`  | No       | Subdirectory within the repo containing the grammar                    |
-| `extensions` | No       | File extensions that map to this language (e.g. `["rs"]`)              |
-| `ambiguous`  | No       | Extensions shared with other languages (e.g. `{"h": ["cpp", "objc"]}`) |
-| `c_symbol`   | No       | Override for the C symbol name when it differs from the language name  |
-| `generate`   | No       | Regenerate before compiling, except oversized committed parsers |
-| `force_generate` | No | With `generate`, require regeneration even for oversized parsers; a timeout fails instead of using committed output |
-| `query_dependencies` | No | Install the npm packages of a grammar that is not generated, for queries it takes from a base grammar |
-| `abi_version` | No | Generation ABI target (default `15`); the runtime supports ABI 13–15 |
+| Field                | Required | Description                                                                                                         |
+| -------------------- | -------- | ------------------------------------------------------------------------------------------------------------------- |
+| `repo`               | Yes      | Grammar repository URL                                                                                              |
+| `rev`                | Yes      | Exact commit SHA to pin                                                                                             |
+| `branch`             | No       | Branch name (used by `scripts/pin_vendors.py` to find latest)                                                       |
+| `directory`          | No       | Subdirectory within the repo containing the grammar                                                                 |
+| `extensions`         | No       | File extensions that map to this language (e.g. `["rs"]`)                                                           |
+| `ambiguous`          | No       | Extensions shared with other languages (e.g. `{"h": ["cpp", "objc"]}`)                                              |
+| `c_symbol`           | No       | Override for the C symbol name when it differs from the language name                                               |
+| `generate`           | No       | Regenerate before compiling, except oversized committed parsers                                                     |
+| `force_generate`     | No       | With `generate`, require regeneration even for oversized parsers; a timeout fails instead of using committed output |
+| `query_dependencies` | No       | Install the npm packages of a grammar that is not generated, for queries it takes from a base grammar               |
+| `abi_version`        | No       | Generation ABI target (default `15`); the runtime supports ABI 13–15                                                |
 
 ### 3. Build and test
 
@@ -234,13 +234,13 @@ review every line.
 
 Besides matching `expected.tags`, the test checks each language and reports every violation:
 
-| Check | Fails when |
-|---|---|
-| `roles` | a tag or a query capture uses a role outside the list above |
-| `names` | a name has surrounding whitespace, a newline or tab, or surrounding quotes or brackets |
-| `definitions` | the fixture yields no `definition.*` tag |
-| `dead_patterns` | a pattern with a role capture yields no tag on the fixture |
-| `duplicates` | two definitions with the same role and name start at the same position, have definition nodes under the same parent, or have overlapping definition nodes |
+| Check           | Fails when                                                                                                                                                |
+| --------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `roles`         | a tag or a query capture uses a role outside the list above                                                                                               |
+| `names`         | a name has surrounding whitespace, a newline or tab, or surrounding quotes or brackets                                                                    |
+| `definitions`   | the fixture yields no `definition.*` tag                                                                                                                  |
+| `dead_patterns` | a pattern with a role capture yields no tag on the fixture                                                                                                |
+| `duplicates`    | two definitions with the same role and name start at the same position, have definition nodes under the same parent, or have overlapping definition nodes |
 
 A dead pattern means the fixture misses a form or the pattern can never match: extend the
 fixture, or delete the pattern with a comment saying why. When a pattern is right but the fixture

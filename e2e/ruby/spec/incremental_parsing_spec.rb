@@ -1,12 +1,12 @@
 # frozen_string_literal: true
 
-require "tree_sitter_language_pack"
+require 'tree_sitter_language_pack'
 
 RSpec.describe TreeSitterLanguagePack::Parser do
-  it "reuses the same edited tree across parses" do
-    parser = TreeSitterLanguagePack.pack_with_config({}).parser("python")
+  it 'reuses the same edited tree across parses' do
+    parser = TreeSitterLanguagePack.pack_with_config({}).parser('python')
     original = parser.parse("x = 'é'\n")
-    point = -> (column) { TreeSitterLanguagePack::Point.new(row: 0, column:) }
+    point = ->(column) { TreeSitterLanguagePack::Point.new(row: 0, column:) }
     edited = original.edited(
       TreeSitterLanguagePack::InputEdit.new(
         start_byte: 5,

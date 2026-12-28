@@ -5,8 +5,8 @@ name: tree-sitter-language-pack-detecting-languages
 
 <!--
 AI-RULEZ :: GENERATED FILE — DO NOT EDIT
-Content-Hash: blake3:b83e640ebd455be9cff53975cb3c2cfe979d343695b308d7bc488c041ca660cf
-Source-Hash: blake3:76b82a9d3a5069db7e57e559da674b5fc484c42ae5ba220394b5d3ec7b5cce8f
+Content-Hash: blake3:bf07755b94bbaa922c54b194d09ff3c0ec522f410c321b9637387e79dd93440e
+Source-Hash: blake3:d8580f8b99bfe1ae5eabbcbd3b1ff0642693292d975debacfc8b558dafce4fc6
 Schema-Version: v1
 -->
 
@@ -46,10 +46,10 @@ ts-pack info typescript         # is it known? is it downloaded? cache path?
 The core exposes three detection functions, including content-based
 detection that the CLI does not surface:
 
-| Function | Detects from |
-| -------- | ------------ |
-| `detect_language_from_path(path)` | Full path (uses the extension). |
-| `detect_language_from_extension(ext)` | A bare extension like `"rs"`. |
+| Function                                | Detects from                      |
+| --------------------------------------- | --------------------------------- |
+| `detect_language_from_path(path)`       | Full path (uses the extension).   |
+| `detect_language_from_extension(ext)`   | A bare extension like `"rs"`.     |
 | `detect_language_from_content(content)` | Raw source text — no path needed. |
 
 Each returns the language name or null/None when no grammar matches.

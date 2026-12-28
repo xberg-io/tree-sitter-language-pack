@@ -156,7 +156,7 @@ Future<GrammarSource> languageSource({required String name}) =>
 Future<List<GrammarSource>> languageSources() =>
     RustLib.instance.api.crateLanguageSources();
 
-/// Return all language names available in the remote manifest (426).
+/// Return all language names available in the remote manifest.
 ///
 /// Delegates to a default `Pack`; use `Pack.manifest_languages` to respect a
 /// custom cache directory.

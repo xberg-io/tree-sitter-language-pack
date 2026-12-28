@@ -5,8 +5,8 @@ name: tree-sitter-language-pack-parsing-source
 
 <!--
 AI-RULEZ :: GENERATED FILE — DO NOT EDIT
-Content-Hash: blake3:cf152c16788b40115c5b3dd00b018d0f66c845035471ad531280b46f29e0aa29
-Source-Hash: blake3:76b82a9d3a5069db7e57e559da674b5fc484c42ae5ba220394b5d3ec7b5cce8f
+Content-Hash: blake3:b39ef8853b3827059c22104f74e4c6db5c22d619f984a0ffcce8ba8bf1739c7d
+Source-Hash: blake3:d8580f8b99bfe1ae5eabbcbd3b1ff0642693292d975debacfc8b558dafce4fc6
 Schema-Version: v1
 -->
 
@@ -29,10 +29,10 @@ ts-pack parse src/main.rs --format json
 
 ## Flag surface
 
-| Flag | Short | Default | Purpose |
-| ---- | ----- | ------- | ------- |
-| `--language <name>` | `-l` | auto | Override the language (skip extension detection). |
-| `--format <fmt>` | `-f` | `sexp` | `sexp` or `json`. |
+| Flag                | Short | Default | Purpose                                           |
+| ------------------- | ----- | ------- | ------------------------------------------------- |
+| `--language <name>` | `-l`  | auto    | Override the language (skip extension detection). |
+| `--format <fmt>`    | `-f`  | `sexp`  | `sexp` or `json`.                                 |
 
 The parser library for the language downloads on first use and is cached.
 

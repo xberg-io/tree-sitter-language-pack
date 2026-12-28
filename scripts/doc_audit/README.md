@@ -22,14 +22,14 @@ diff <(cut -f1-4 scripts/doc_audit/baseline-members.txt) <(cut -f1-4 /tmp/after-
 
 ## Baseline, 2026-08-16 (pre-fix, committed tree)
 
-| lang | verbatim | modulo | name-absent |
-|---|---|---|---|
-| c | 1/77 | 1/77 | 45 |
-| java | 0/77 | 65/77 | 10 |
-| dart | 0/77 | 49/77 | 11 |
-| elixir | 26/77 | 61/77 | 9 |
-| csharp | 58/77 | 58/77 | 4 |
-| go | 19/77 | 43/77 | 0 |
+| lang   | verbatim | modulo | name-absent |
+| ------ | -------- | ------ | ----------- |
+| c      | 1/77     | 1/77   | 45          |
+| java   | 0/77     | 65/77  | 10          |
+| dart   | 0/77     | 49/77  | 11          |
+| elixir | 26/77    | 61/77  | 9           |
+| csharp | 58/77    | 58/77  | 4           |
+| go     | 19/77    | 43/77  | 0           |
 
 C's single match is `ts_pack_download_group` (`api-c.md:700` -> `ts_pack.h:2994`). It is the
 degenerate shape — one `const char *`, scalar return, no handles, structs or out-params — which

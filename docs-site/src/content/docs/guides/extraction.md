@@ -11,14 +11,14 @@ Use [`pack.process()`](/guides/intelligence/) for supported code intelligence fi
 
 Bundled query helper functions return query source strings only; they do not execute queries:
 
-| Helper | What it returns |
-| ------ | --------------- |
+| Helper                           | What it returns                       |
+| -------------------------------- | ------------------------------------- |
 | `get_highlights_query(language)` | `highlights.scm` source, when bundled |
 | `get_injections_query(language)` | `injections.scm` source, when bundled |
-| `get_locals_query(language)` | `locals.scm` source, when bundled |
-| `get_tags_query(language)` | `tags.scm` source, when bundled |
-| `get_indents_query(language)` | `indents.scm` source, when bundled |
-| `get_folds_query(language)` | `folds.scm` source, when bundled |
+| `get_locals_query(language)`     | `locals.scm` source, when bundled     |
+| `get_tags_query(language)`       | `tags.scm` source, when bundled       |
+| `get_indents_query(language)`    | `indents.scm` source, when bundled    |
+| `get_folds_query(language)`      | `folds.scm` source, when bundled      |
 
 In Rust, `get_query(language, QueryKind::Tags)` (and the other `QueryKind`s) returns the query
 compiled and cached. `pack.process()` does not run the tags query: its `symbols` and `structure`

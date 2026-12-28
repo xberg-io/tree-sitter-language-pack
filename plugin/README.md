@@ -70,15 +70,15 @@ Rust, Ruby, Go, Java, C#, PHP, Elixir, Dart, Kotlin (Android), Swift, Zig, and W
 
 ## Skills shipped
 
-| Skill | Trigger |
-|-------|---------|
-| **tree-sitter-language-pack** | Parse and extract code intelligence from 567 languages. Use when writing code that parses source, extracts structure/imports/exports/symbols/docstrings/comments, detects a language, runs diagnostics, or chunks code for LLMs — in Rust, Python, Node.js/TypeScript, or the ts-pack CLI. |
-| **tree-sitter-language-pack-parsing-source** | Use when the user wants a tree-sitter syntax tree for a source file — an s-expression dump or JSON tree. |
-| **tree-sitter-language-pack-extracting-code-structure** | Use when the user wants structured code metadata — functions, classes, imports, exports, symbols, docstrings, comments, or syntax diagnostics. |
-| **tree-sitter-language-pack-chunking-for-llms** | Use when splitting source code into chunks for an LLM context window without breaking syntax mid-construct. |
-| **tree-sitter-language-pack-detecting-languages** | Use when the user wants to know which programming language a file or snippet is — by path, extension, or content. |
-| **tree-sitter-language-pack-managing-parsers** | Use when managing the parser cache — prefetch for offline/CI, list downloaded languages, inspect a language, find the cache dir, or clean it. |
-| **tree-sitter-language-pack-using-the-mcp-server** | Use when parsing, processing, or detecting languages through the MCP server's `parse`/`process`/`detect_language` tools instead of the CLI. Covers the tool surface and the auto-installing launcher. |
+| Skill                                                   | Trigger                                                                                                                                                                                                                                                                                    |
+| ------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| **tree-sitter-language-pack**                           | Parse and extract code intelligence from 567 languages. Use when writing code that parses source, extracts structure/imports/exports/symbols/docstrings/comments, detects a language, runs diagnostics, or chunks code for LLMs — in Rust, Python, Node.js/TypeScript, or the ts-pack CLI. |
+| **tree-sitter-language-pack-parsing-source**            | Use when the user wants a tree-sitter syntax tree for a source file — an s-expression dump or JSON tree.                                                                                                                                                                                   |
+| **tree-sitter-language-pack-extracting-code-structure** | Use when the user wants structured code metadata — functions, classes, imports, exports, symbols, docstrings, comments, or syntax diagnostics.                                                                                                                                             |
+| **tree-sitter-language-pack-chunking-for-llms**         | Use when splitting source code into chunks for an LLM context window without breaking syntax mid-construct.                                                                                                                                                                                |
+| **tree-sitter-language-pack-detecting-languages**       | Use when the user wants to know which programming language a file or snippet is — by path, extension, or content.                                                                                                                                                                          |
+| **tree-sitter-language-pack-managing-parsers**          | Use when managing the parser cache — prefetch for offline/CI, list downloaded languages, inspect a language, find the cache dir, or clean it.                                                                                                                                              |
+| **tree-sitter-language-pack-using-the-mcp-server**      | Use when parsing, processing, or detecting languages through the MCP server's `parse`/`process`/`detect_language` tools instead of the CLI. Covers the tool surface and the auto-installing launcher.                                                                                      |
 
 ## MCP server
 
@@ -118,18 +118,18 @@ expose it. See the **tree-sitter-language-pack-using-the-mcp-server** skill for 
 
 `ts-pack` subcommands:
 
-| Command | Purpose |
-|---------|---------|
-| `parse <file>` | Parse into a syntax tree (`--format sexp\|json`). |
-| `process <file>` | Code-intelligence pipeline → JSON (feature flags below). |
-| `list` | List languages (`--downloaded`, `--manifest`, `--filter`). |
-| `info <language>` | Show whether a language is known and cached. |
-| `download [langs...]` | Download parsers (`--all`, `--groups`, `--fresh`). |
-| `clean` | Remove all cached parsers (`--force`). |
-| `cache-dir` | Print the cache directory. |
-| `init` | Write a `language-pack.toml` config. |
-| `completions <shell>` | Generate shell completions. |
-| `mcp` | Start the MCP server (`--transport stdio`). |
+| Command               | Purpose                                                    |
+| --------------------- | ---------------------------------------------------------- |
+| `parse <file>`        | Parse into a syntax tree (`--format sexp\|json`).          |
+| `process <file>`      | Code-intelligence pipeline → JSON (feature flags below).   |
+| `list`                | List languages (`--downloaded`, `--manifest`, `--filter`). |
+| `info <language>`     | Show whether a language is known and cached.               |
+| `download [langs...]` | Download parsers (`--all`, `--groups`, `--fresh`).         |
+| `clean`               | Remove all cached parsers (`--force`).                     |
+| `cache-dir`           | Print the cache directory.                                 |
+| `init`                | Write a `language-pack.toml` config.                       |
+| `completions <shell>` | Generate shell completions.                                |
+| `mcp`                 | Start the MCP server (`--transport stdio`).                |
 
 `process --features` takes a comma-separated list: `structure`, `imports`,
 `exports`, `comments`, `symbols`, `docstrings`, `diagnostics`, `data_extraction`.

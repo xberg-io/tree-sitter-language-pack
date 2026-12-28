@@ -12,6 +12,27 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.4.0] - 2026-12-28
+
+2.4.0 is a minor release although it breaks compatibility in some bindings and in the C header, which are now
+generated with Alef 1.3.1.
+
+### Breaking changes in the bindings
+
+- C: `TS_PACKAlefHandle` is now `TsPackHandle`, `TS_PACKAlefFfiErrorCode` is now `TsPackErrorCode`, and its
+  `TsPackAlef*` members are `TsPackErrorCode*`. The handle and the symbols are unchanged.
+- C and the bindings built on it: a bad argument now has error code 6 (`InvalidArgument`, was 1), JSON that does
+  not parse has 7 (`InvalidJson`, was 2), and a result that cannot be serialized has 1 (was 2). C# and Java throw
+  `NativeArgumentException` and `NativeJsonException` for 6 and 7.
+- C#: the exception class of a failed call is chosen by its error code instead of by its message.
+- Go: the messages of the sentinel errors no longer contain the fragments left by removed placeholders, for example
+  `parse cancelled: exceeded the configured budget ms`.
+- Elixir: the typespecs of fallible functions return `{:error, String.t() | Exception.t()}`.
+- Node: a count no JavaScript number holds exactly throws instead of being returned rounded.
+- WebAssembly: functions and methods no longer consume a class argument; call `free()` to release it. A `u64` setter
+  throws a `RangeError` for a `BigInt` outside its range.
+- PHP, Dart and Java: a number the Rust type cannot hold, such as a negative limit, is rejected instead of wrapped.
+
 ### Added
 
 - 105 permissively licensed languages from their upstream grammars:
@@ -26,6 +47,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   `roto`, `sass`, `shen`, `spicy`, `stencil`, `structured_text`, `structurizr`, `surrealql`, `talon`, `tmuxf`,
   `tolk`, `toon`, `umka`, `unrealscript`, `vb6`, `vba`, `vcl`, `verse`, `verus`, `wren`, `xonsh`, `yarnspinner`,
   `zathurarc`.
+- `helm`, for Helm chart templates, from the Helm dialect of `ngalaiko/tree-sitter-go-template`. It is detected
+  from `.helm` files and `_helpers.tpl`; other `.tpl` and `.yaml` files are not claimed. It has no tags query.
 
 ### Changed
 
@@ -957,7 +980,7 @@ the package never reached the registry. The wasm package is gated separately and
 - **`task version:sync` was never run for 1.16.0**, leaving the dart, elixir, kotlin_android and
   swift_e2e test-app manifests plus the plugin's own version source pinned at 1.15.12.
 - **The plugin publish jobs no longer report success having published nothing.** Both jobs probe
-  the registry for the *release* version while uploading an artifact carrying the plugin's own
+  the registry for the _release_ version while uploading an artifact carrying the plugin's own
   version, and neither depended on version validation. In v1.16.0 the npm job took a 403 for
   republishing 1.15.12 and still concluded success, and the PyPI job skipped an existing 1.15.12.
   Both now assert the bundle matches the release before uploading.
@@ -1122,7 +1145,7 @@ supersedes it; no artifact for 1.15.9 exists on crates.io, PyPI or npm.
   check is safe to run at any point in the release cycle. Exposed as
   `task test-apps:check-zig-hashes` / `:fix-zig-hashes` and wired into the `ci-zig` job — the only
   job with a Zig toolchain. Because the digest only exists once the release has published its Zig
-  assets, `--fix` runs *after* a publish, never during release prep.
+  assets, `--fix` runs _after_ a publish, never during release prep.
 
 - **The publish workflow now refreshes the Zig package hashes itself.** A new
   `refresh-zig-package-hashes` job runs after `publish-zig` — the earliest point at which the
@@ -1159,7 +1182,7 @@ supersedes it; no artifact for 1.15.9 exists on crates.io, PyPI or npm.
 - **Five registry-mode test apps were validating an already-published release, not the one being
   built.** `test_apps/{elixir,swift_e2e,php}` were pinned at 1.15.1 and
   `test_apps/{dart,kotlin_android}` at 1.15.2, against a 1.15.7 tree. Each gate passed — it
-  proved the *old* release still installs, which is not what a registry-mode gate is for.
+  proved the _old_ release still installs, which is not what a registry-mode gate is for.
   All five are now repinned to the release being built.
 
   The cause is not the matched-nothing regex fixed for Dart below. Every one of these five sync
@@ -1193,7 +1216,7 @@ supersedes it; no artifact for 1.15.9 exists on crates.io, PyPI or npm.
 
 - **A failed publish can no longer announce itself as a successful release.**
   `announce-discord` gated on `!contains(needs.*.result, 'failure')`, which is satisfied when
-  every dependency is *skipped* -- the exact shape of the v1.15.5 run, where all 13 publish jobs
+  every dependency is _skipped_ -- the exact shape of the v1.15.5 run, where all 13 publish jobs
   skipped and the release reached zero registries. It now additionally requires
   `release-finalize` (the job that asserts every enabled target actually published) to have
   succeeded.
@@ -1337,9 +1360,9 @@ supersedes it; no artifact for 1.15.9 exists on crates.io, PyPI or npm.
   `get_parser_unknown` all `catch (TreeSitterLanguagePackException ...)`, which does not exist in
   `packages/java` and is not referenced anywhere else in this repo. Alef derives that name twice
   and disagrees with itself: the binding emitter uses
-  `backends::java::naming::exception_class_name`, which suffixes the *raw FFI* class and yields
+  `backends::java::naming::exception_class_name`, which suffixes the _raw FFI_ class and yields
   `TreeSitterLanguagePackRsException`, while `e2e/codegen/java/snippet.rs` re-derives it as
-  `format!("{simple_class_name}Exception")` from the *facade* class, whose `Rs` suffix has been
+  `format!("{simple_class_name}Exception")` from the _facade_ class, whose `Rs` suffix has been
   stripped. No build step can close this, and hand-editing the snippets is pointless because the
   same job regenerates them and gates on the diff. Until alef is fixed the Java session keeps 8
   `Unavailable` results and the validate job stays red.
@@ -1347,7 +1370,7 @@ supersedes it; no artifact for 1.15.9 exists on crates.io, PyPI or npm.
 - **`CI Sanitize` no longer instruments third-party C it cannot link.** The job injected the
   sanitizer flags through `CFLAGS_x86_64_unknown_linux_gnu`, on the stated assumption that a
   target-scoped variable leaves host build scripts alone. It does not: cc-rs keys that variable
-  on the triple alone, and on a Linux x86_64 runner the host triple *is*
+  on the triple alone, and on a Linux x86_64 runner the host triple _is_
   `x86_64-unknown-linux-gnu`, so the flags also instrumented the C in `zstd-sys` and `ring` --
   both build-dependencies of `ts-pack-core`, whose objects are linked into its build-script
   binary. Cargo withholds RUSTFLAGS from host units when `--target` is passed, so that link
@@ -1407,7 +1430,7 @@ supersedes it; no artifact for 1.15.9 exists on crates.io, PyPI or npm.
   buffer that was shorter or differently framed than the one `serialize` wrote was read past its
   end — the count itself came from the buffer and was used directly as a copy length. Given a
   1-byte buffer the scanner restored a full 40-byte state, i.e. it read 39 bytes it was never
-  given. `deserialize` now takes the length, bounds the count *before* it is multiplied (which
+  given. `deserialize` now takes the length, bounds the count _before_ it is multiplied (which
   also stops `count * 4` and `sizeof(uint32_t) * cap` from wrapping into an undersized allocation),
   and fails closed to the base state rather than applying a half-restored one.
 
@@ -1441,8 +1464,8 @@ supersedes it; no artifact for 1.15.9 exists on crates.io, PyPI or npm.
   `vec_u32_pop` line as context so the two patches apply and reverse-apply in either order.
 
 - **`process` fixtures name the field they actually assert on.** Twenty-one assertions said
-  `contains` on the bare `structure` or `imports` collection and meant "some item has this *kind*"
-  (or, for imports, "this *source*"). Up to alef 0.60.0 that generated a debug-string substring
+  `contains` on the bare `structure` or `imports` collection and meant "some item has this _kind_"
+  (or, for imports, "this _source_"). Up to alef 0.60.0 that generated a debug-string substring
   match over the whole collection, which happened to be true. Alef then narrowed a collection
   `contains` to compare only each item's `name`, and since `StructureItem.name` is the identifier
   (`main`) rather than the kind (`Function`), every one of those assertions began failing — 19 of
@@ -1508,10 +1531,10 @@ Neither v1.15.3 nor v1.15.4 published artifacts to any registry — use this ver
 
 - **The generated Node e2e suite is valid TypeScript again.** A fixture whose call returns void and
   whose only assertion is `not_error` renders `await expect(...).resolves.not.toThrow()`, but the
-  `it(...)` callback it lives in was only marked `async` when the *call* was async. For a
+  `it(...)` callback it lives in was only marked `async` when the _call_ was async. For a
   synchronous call — `cleanCache`, `configure`, `init`, `prefetch` — that produced `await` inside a
   plain arrow function, a hard syntax error. Because `alef all` formats every language in a single
-  phase, the formatter rejecting one file aborted formatting for *all* of them, so the whole tree
+  phase, the formatter rejecting one file aborted formatting for _all_ of them, so the whole tree
   was left unformatted and unstamped. Fixed in alef 0.62.8.
 
 - **The Zig e2e suite no longer panics on a serde-omitted field.** `data_extraction_json_empty_object`
@@ -1673,7 +1696,7 @@ fixes and will follow; they skip the crates once regenerated.
   appends `tree-sitter-language-pack/v{version}/libs` to it, exactly as it does to the platform
   default, so `cache_dir = "/tmp/parsers"` resolves to
   `/tmp/parsers/tree-sitter-language-pack/v{version}/libs/`. Earlier releases used the configured
-  path verbatim, which put the manifest, bundles and lock file in that directory's *parent* and let
+  path verbatim, which put the manifest, bundles and lock file in that directory's _parent_ and let
   a cache built by one crate version be reused by another. If you set `cache_dir`, your parsers
   will be re-downloaded once into the new location.
 - **Query results change for roughly fifteen languages**, because they were being served another
@@ -1691,7 +1714,8 @@ fixes and will follow; they skip the crates once regenerated.
   which reach it through tree-sitter-templ's own npm dependency on tree-sitter-go. They compile,
   because templ embeds Go, so no gate catches them. A fix is written but is being held until its
   effect on every grammar with npm dependencies has been measured.
-- All 46 out-of-date grammars refreshed to upstream HEAD. Two carry parse-tree *shape* changes for
+
+- All 46 out-of-date grammars refreshed to upstream HEAD. Two carry parse-tree _shape_ changes for
   previously-valid source rather than merely new syntax: `al` (3.2.1 → 4.0.1: dangling-else binding,
   operator precedence, statement-terminator restructuring) and `scala` (operator precedence and
   associativity per SLS 6.12.3). Node types are unchanged in both, so queries still compile.
@@ -2057,8 +2081,8 @@ Stable release promoting 1.11.0-rc.2 (fully published). Version synced across al
 ### Fixed
 
 - **wasm32 builds no longer OOM on pathologically large grammars.** Compiling the bundled grammars
-  to `wasm32` previously included every `parser.c`, but a few are huge *generated* sources (e.g.
-  `abl` at ~130 MB) that need 18-25 GB＋ of clang RAM at *any* optimization level — a single one
+  to `wasm32` previously included every `parser.c`, but a few are huge _generated_ sources (e.g.
+  `abl` at ~130 MB) that need 18-25 GB＋ of clang RAM at _any_ optimization level — a single one
   OOMs standard ≤16 GB CI runners (serialization via `CARGO_BUILD_JOBS=1` cannot help when one file
   alone exceeds the budget). `build.rs` now skips any grammar whose `parser.c` exceeds a size limit
   on wasm32 (default 40 MB, configurable via `TSLP_WASM_MAX_PARSER_BYTES`; `0` disables the gate),
@@ -2201,7 +2225,7 @@ Stable release promoting 1.11.0-rc.2 (fully published). Version synced across al
 ### Fixed
 
 - **Elixir Hex install OTP 27.2 TLS `key_usage_mismatch` against `builds.hex.pm`.** Switched test-elixir jobs in `ci.yaml` and `ci-e2e.yaml` to `xberg-io/actions/setup-elixir@v1` wrapper which routes through `cdn.hex.pm` to bypass OTP 27.2 TLS cert-chain rejection against `builds.hex.pm`.
-- **`ci.yaml` test-* jobs 404 race on `parsers.json`.** Mirrored `ci-e2e.yaml`'s `build-e2e-bundles` job into `ci.yaml` and added `TREE_SITTER_LANGUAGE_PACK_MANIFEST_URL` manifest wiring to all test-* jobs (test-python, test-node, test-wasm, test-go, test-java, test-csharp, test-ruby, test-php, test-elixir, test-c-ffi). Pre-publish, the workspace version has no GitHub Release yet, so the runtime's network fetch of `parsers.json` would 404; bundling parsers locally and exporting the manifest URL avoids the race.
+- _*`ci.yaml` test-* jobs 404 race on `parsers.json`._* Mirrored `ci-e2e.yaml`'s `build-e2e-bundles` job into `ci.yaml` and added `TREE_SITTER_LANGUAGE_PACK_MANIFEST_URL` manifest wiring to all test-* jobs (test-python, test-node, test-wasm, test-go, test-java, test-csharp, test-ruby, test-php, test-elixir, test-c-ffi). Pre-publish, the workspace version has no GitHub Release yet, so the runtime's network fetch of `parsers.json` would 404; bundling parsers locally and exporting the manifest URL avoids the race.
 
 ## [1.9.0-rc.54] - 2026-06-17
 
@@ -2405,7 +2429,7 @@ Stable release promoting 1.11.0-rc.2 (fully published). Version synced across al
 
 - **`release-finalize` job guards `Finalize release` on `prepare` success.** The job ran with `if: always()` and unconditionally invoked `finalize-release@v1`, which errors with `INPUT_TAG is required` whenever `prepare`'s `tag` output is empty (cancelled or failed `prepare`). Result: a cancelled rc.31 surfaced as a confusing `Finalize release: failure` on top of the actual upstream cancellation. Now `if: needs.prepare.result == 'success'`. rc.31 publish run 27214336783.
 - **PHP `test_apps/install.sh` verifies extension load via `extension_loaded()` rather than parsing `php -m` output.** When the PIE-installed extension was already loaded through the global `php.ini`, an explicit `php -d extension=...` invocation caused PHP to emit `Module already loaded` to stderr; the harness's combined-output capture treated the warning as fatal and the install step exited non-zero before the actual smoke test ran. Switched to `php -r 'exit(extension_loaded("...") ? 0 : 1);'` so the check is decoupled from PHP's logging and tolerant of double-loading.
-- **`ts-pack-core-ffi` regen emits zero rustdoc warnings.** Previously the regen produced 26 broken-intra-doc-link warnings on every build because emitted `///` comments contained bare and backtick-wrapped intra-doc-link forms (`[download()]`, `` [`Error::LanguageNotFound`] ``, etc.) referencing core-crate items not in scope from the FFI wrapper. Pulled in via the alef 0.24.2 bump.
+- **`ts-pack-core-ffi` regen emits zero rustdoc warnings.** Previously the regen produced 26 broken-intra-doc-link warnings on every build because emitted `///` comments contained bare and backtick-wrapped intra-doc-link forms (`[download()]`, ``[`Error::LanguageNotFound`]``, etc.) referencing core-crate items not in scope from the FFI wrapper. Pulled in via the alef 0.24.2 bump.
 - **`ts-pack-core-node` regen emits zero rustdoc warnings.** The previous regen left `Vec<u8>` and `Array<number>` bare in `JsBytes` doc comments, which rustdoc parsed as unclosed HTML tags. Pulled in via the alef 0.24.2 bump.
 - **`test_apps/zig/build.zig.zon` URLs now match publish-zig asset naming.** Previous releases emitted URLs with Go-style platform labels (`linux-aarch64`, `macos-arm64`, …) while published assets used Rust target triples (`aarch64-unknown-linux-gnu`, `aarch64-apple-darwin`, …), so `zig fetch` 404'd. The alef 0.24.2 bump switches both sides to Rust triples; tslp's `alef.toml` `[crates.e2e.registry.packages.zig.platform_hashes]` keys updated to match. Reverts the simple-arch direction taken in rc.31.
 

@@ -307,17 +307,15 @@ typedef uint64_t TS_PACKTree;
 typedef uint64_t TS_PACKTreeCursor;
 
 
-enum TS_PACKAlefFfiErrorCode
-#if __STDC_VERSION__ >= 202311L
-  : int32_t
-#endif // __STDC_VERSION__ >= 202311L
- {
-  TsPackAlefNone = 0,
-  TsPackAlefConversion = 1,
-  TsPackAlefUnknown = 2,
-  TsPackAlefPanic = 3,
-  TsPackAlefInvalidHandle = 4,
-  TsPackAlefCancelled = 5,
+enum TsPackErrorCode {
+  TsPackErrorCodeNone = 0,
+  TsPackErrorCodeConversion = 1,
+  TsPackErrorCodeUnknown = 2,
+  TsPackErrorCodePanic = 3,
+  TsPackErrorCodeInvalidHandle = 4,
+  TsPackErrorCodeCancelled = 5,
+  TsPackErrorCodeInvalidArgument = 6,
+  TsPackErrorCodeInvalidJson = 7,
   TreeSitterLanguagePackErrorLanguageNotFound = 100,
   TreeSitterLanguagePackErrorDynamicLoad = 101,
   TreeSitterLanguagePackErrorNullLanguagePointer = 102,
@@ -336,13 +334,9 @@ enum TS_PACKAlefFfiErrorCode
   TreeSitterLanguagePackErrorUntrustedBundle = 115,
   TreeSitterLanguagePackErrorUntrustedLibrary = 116,
 };
-#if __STDC_VERSION__ >= 202311L
-typedef enum TS_PACKAlefFfiErrorCode TS_PACKAlefFfiErrorCode;
-#else
-typedef int32_t TS_PACKAlefFfiErrorCode;
-#endif // __STDC_VERSION__ >= 202311L
+typedef int32_t TsPackErrorCode;
 
-typedef uint64_t TS_PACKAlefHandle;
+typedef uint64_t TsPackHandle;
 
 /**
  * Return the last error code (0 means no error).
@@ -391,7 +385,7 @@ const char *ts_pack_version(void);
  * JSON string must be valid UTF-8 and null-terminated.
  * Returned handle must be freed with `ts_pack_byte_range_free`.
  */
-TS_PACKAlefHandle ts_pack_byte_range_from_json(const char *json);
+TsPackHandle ts_pack_byte_range_from_json(const char *json);
 
 /**
  * Serialize a `ByteRange` to a JSON string. Returns null on failure.
@@ -399,28 +393,28 @@ TS_PACKAlefHandle ts_pack_byte_range_from_json(const char *json);
  * `handle` must be a valid, non-zero handle returned by a `ts_pack` function.
  * The returned string must be freed with `ts_pack_free_string`.
  */
-char *ts_pack_byte_range_to_json(TS_PACKAlefHandle handle);
+char *ts_pack_byte_range_to_json(TsPackHandle handle);
 
 /**
  * Free a `ByteRange` handle.
  * # Safety
  * Handle must have been returned by this library, or be zero.
  */
-void ts_pack_byte_range_free(TS_PACKAlefHandle handle);
+void ts_pack_byte_range_free(TsPackHandle handle);
 
 /**
  * Get the `start` field from a `ByteRange`.
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-uintptr_t ts_pack_byte_range_start(TS_PACKAlefHandle handle);
+uintptr_t ts_pack_byte_range_start(TsPackHandle handle);
 
 /**
  * Get the `end` field from a `ByteRange`.
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-uintptr_t ts_pack_byte_range_end(TS_PACKAlefHandle handle);
+uintptr_t ts_pack_byte_range_end(TsPackHandle handle);
 
 /**
  * Create a `ChunkContext` from a JSON string. Returns null on failure.
@@ -428,7 +422,7 @@ uintptr_t ts_pack_byte_range_end(TS_PACKAlefHandle handle);
  * JSON string must be valid UTF-8 and null-terminated.
  * Returned handle must be freed with `ts_pack_chunk_context_free`.
  */
-TS_PACKAlefHandle ts_pack_chunk_context_from_json(const char *json);
+TsPackHandle ts_pack_chunk_context_from_json(const char *json);
 
 /**
  * Serialize a `ChunkContext` to a JSON string. Returns null on failure.
@@ -436,14 +430,14 @@ TS_PACKAlefHandle ts_pack_chunk_context_from_json(const char *json);
  * `handle` must be a valid, non-zero handle returned by a `ts_pack` function.
  * The returned string must be freed with `ts_pack_free_string`.
  */
-char *ts_pack_chunk_context_to_json(TS_PACKAlefHandle handle);
+char *ts_pack_chunk_context_to_json(TsPackHandle handle);
 
 /**
  * Free a `ChunkContext` handle.
  * # Safety
  * Handle must have been returned by this library, or be zero.
  */
-void ts_pack_chunk_context_free(TS_PACKAlefHandle handle);
+void ts_pack_chunk_context_free(TsPackHandle handle);
 
 /**
  * Get the `language` field from a `ChunkContext`.
@@ -452,21 +446,21 @@ void ts_pack_chunk_context_free(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-char *ts_pack_chunk_context_language(TS_PACKAlefHandle handle);
+char *ts_pack_chunk_context_language(TsPackHandle handle);
 
 /**
  * Get the `chunk_index` field from a `ChunkContext`.
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-uintptr_t ts_pack_chunk_context_chunk_index(TS_PACKAlefHandle handle);
+uintptr_t ts_pack_chunk_context_chunk_index(TsPackHandle handle);
 
 /**
  * Get the `total_chunks` field from a `ChunkContext`.
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-uintptr_t ts_pack_chunk_context_total_chunks(TS_PACKAlefHandle handle);
+uintptr_t ts_pack_chunk_context_total_chunks(TsPackHandle handle);
 
 /**
  * Get the `node_types` field from a `ChunkContext`.
@@ -475,7 +469,7 @@ uintptr_t ts_pack_chunk_context_total_chunks(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-char *ts_pack_chunk_context_node_types(TS_PACKAlefHandle handle);
+char *ts_pack_chunk_context_node_types(TsPackHandle handle);
 
 /**
  * Get the `context_path` field from a `ChunkContext`.
@@ -484,7 +478,7 @@ char *ts_pack_chunk_context_node_types(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-char *ts_pack_chunk_context_context_path(TS_PACKAlefHandle handle);
+char *ts_pack_chunk_context_context_path(TsPackHandle handle);
 
 /**
  * Get the `symbols_defined` field from a `ChunkContext`.
@@ -493,7 +487,7 @@ char *ts_pack_chunk_context_context_path(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-char *ts_pack_chunk_context_symbols_defined(TS_PACKAlefHandle handle);
+char *ts_pack_chunk_context_symbols_defined(TsPackHandle handle);
 
 /**
  * Get the `comments` field from a `ChunkContext`.
@@ -502,14 +496,14 @@ char *ts_pack_chunk_context_symbols_defined(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-char *ts_pack_chunk_context_comments(TS_PACKAlefHandle handle);
+char *ts_pack_chunk_context_comments(TsPackHandle handle);
 
 /**
  * Number of elements in the `comments` list. Returns 0 for `None` or an invalid handle.
  * # Safety
  * `handle` must be a valid handle returned by this library.
  */
-uintptr_t ts_pack_chunk_context_comments_len(TS_PACKAlefHandle handle);
+uintptr_t ts_pack_chunk_context_comments_len(TsPackHandle handle);
 
 /**
  * Get one element of the `comments` list as an owned `CommentInfo` handle.
@@ -519,8 +513,8 @@ uintptr_t ts_pack_chunk_context_comments_len(TS_PACKAlefHandle handle);
  * # Safety
  * `handle` must be a valid handle returned by this library.
  */
-TS_PACKAlefHandle ts_pack_chunk_context_comments_get(TS_PACKAlefHandle handle,
-                                                     uintptr_t index);
+TsPackHandle ts_pack_chunk_context_comments_get(TsPackHandle handle,
+                                                uintptr_t index);
 
 /**
  * Get the `docstrings` field from a `ChunkContext`.
@@ -529,14 +523,14 @@ TS_PACKAlefHandle ts_pack_chunk_context_comments_get(TS_PACKAlefHandle handle,
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-char *ts_pack_chunk_context_docstrings(TS_PACKAlefHandle handle);
+char *ts_pack_chunk_context_docstrings(TsPackHandle handle);
 
 /**
  * Number of elements in the `docstrings` list. Returns 0 for `None` or an invalid handle.
  * # Safety
  * `handle` must be a valid handle returned by this library.
  */
-uintptr_t ts_pack_chunk_context_docstrings_len(TS_PACKAlefHandle handle);
+uintptr_t ts_pack_chunk_context_docstrings_len(TsPackHandle handle);
 
 /**
  * Get one element of the `docstrings` list as an owned `DocstringInfo` handle.
@@ -546,15 +540,15 @@ uintptr_t ts_pack_chunk_context_docstrings_len(TS_PACKAlefHandle handle);
  * # Safety
  * `handle` must be a valid handle returned by this library.
  */
-TS_PACKAlefHandle ts_pack_chunk_context_docstrings_get(TS_PACKAlefHandle handle,
-                                                       uintptr_t index);
+TsPackHandle ts_pack_chunk_context_docstrings_get(TsPackHandle handle,
+                                                  uintptr_t index);
 
 /**
  * Get the `has_error_nodes` field from a `ChunkContext`.
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-int32_t ts_pack_chunk_context_has_error_nodes(TS_PACKAlefHandle handle);
+int32_t ts_pack_chunk_context_has_error_nodes(TsPackHandle handle);
 
 /**
  * Create a `CodeChunk` from a JSON string. Returns null on failure.
@@ -562,7 +556,7 @@ int32_t ts_pack_chunk_context_has_error_nodes(TS_PACKAlefHandle handle);
  * JSON string must be valid UTF-8 and null-terminated.
  * Returned handle must be freed with `ts_pack_code_chunk_free`.
  */
-TS_PACKAlefHandle ts_pack_code_chunk_from_json(const char *json);
+TsPackHandle ts_pack_code_chunk_from_json(const char *json);
 
 /**
  * Serialize a `CodeChunk` to a JSON string. Returns null on failure.
@@ -570,14 +564,14 @@ TS_PACKAlefHandle ts_pack_code_chunk_from_json(const char *json);
  * `handle` must be a valid, non-zero handle returned by a `ts_pack` function.
  * The returned string must be freed with `ts_pack_free_string`.
  */
-char *ts_pack_code_chunk_to_json(TS_PACKAlefHandle handle);
+char *ts_pack_code_chunk_to_json(TsPackHandle handle);
 
 /**
  * Free a `CodeChunk` handle.
  * # Safety
  * Handle must have been returned by this library, or be zero.
  */
-void ts_pack_code_chunk_free(TS_PACKAlefHandle handle);
+void ts_pack_code_chunk_free(TsPackHandle handle);
 
 /**
  * Get the `content` field from a `CodeChunk`.
@@ -586,35 +580,35 @@ void ts_pack_code_chunk_free(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-char *ts_pack_code_chunk_content(TS_PACKAlefHandle handle);
+char *ts_pack_code_chunk_content(TsPackHandle handle);
 
 /**
  * Get the `start_byte` field from a `CodeChunk`.
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-uintptr_t ts_pack_code_chunk_start_byte(TS_PACKAlefHandle handle);
+uintptr_t ts_pack_code_chunk_start_byte(TsPackHandle handle);
 
 /**
  * Get the `end_byte` field from a `CodeChunk`.
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-uintptr_t ts_pack_code_chunk_end_byte(TS_PACKAlefHandle handle);
+uintptr_t ts_pack_code_chunk_end_byte(TsPackHandle handle);
 
 /**
  * Get the `start_line` field from a `CodeChunk`.
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-uintptr_t ts_pack_code_chunk_start_line(TS_PACKAlefHandle handle);
+uintptr_t ts_pack_code_chunk_start_line(TsPackHandle handle);
 
 /**
  * Get the `end_line` field from a `CodeChunk`.
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-uintptr_t ts_pack_code_chunk_end_line(TS_PACKAlefHandle handle);
+uintptr_t ts_pack_code_chunk_end_line(TsPackHandle handle);
 
 /**
  * Get the `metadata` field from a `CodeChunk`.
@@ -623,7 +617,7 @@ uintptr_t ts_pack_code_chunk_end_line(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-TS_PACKAlefHandle ts_pack_code_chunk_metadata(TS_PACKAlefHandle handle);
+TsPackHandle ts_pack_code_chunk_metadata(TsPackHandle handle);
 
 /**
  * Create a `CommentInfo` from a JSON string. Returns null on failure.
@@ -631,7 +625,7 @@ TS_PACKAlefHandle ts_pack_code_chunk_metadata(TS_PACKAlefHandle handle);
  * JSON string must be valid UTF-8 and null-terminated.
  * Returned handle must be freed with `ts_pack_comment_info_free`.
  */
-TS_PACKAlefHandle ts_pack_comment_info_from_json(const char *json);
+TsPackHandle ts_pack_comment_info_from_json(const char *json);
 
 /**
  * Serialize a `CommentInfo` to a JSON string. Returns null on failure.
@@ -639,14 +633,14 @@ TS_PACKAlefHandle ts_pack_comment_info_from_json(const char *json);
  * `handle` must be a valid, non-zero handle returned by a `ts_pack` function.
  * The returned string must be freed with `ts_pack_free_string`.
  */
-char *ts_pack_comment_info_to_json(TS_PACKAlefHandle handle);
+char *ts_pack_comment_info_to_json(TsPackHandle handle);
 
 /**
  * Free a `CommentInfo` handle.
  * # Safety
  * Handle must have been returned by this library, or be zero.
  */
-void ts_pack_comment_info_free(TS_PACKAlefHandle handle);
+void ts_pack_comment_info_free(TsPackHandle handle);
 
 /**
  * Get the `text` field from a `CommentInfo`.
@@ -655,7 +649,7 @@ void ts_pack_comment_info_free(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-char *ts_pack_comment_info_text(TS_PACKAlefHandle handle);
+char *ts_pack_comment_info_text(TsPackHandle handle);
 
 /**
  * Get the `kind` field from a `CommentInfo`.
@@ -664,7 +658,7 @@ char *ts_pack_comment_info_text(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-TS_PACKAlefHandle ts_pack_comment_info_kind(TS_PACKAlefHandle handle);
+TsPackHandle ts_pack_comment_info_kind(TsPackHandle handle);
 
 /**
  * Get the `span` field from a `CommentInfo`.
@@ -673,7 +667,7 @@ TS_PACKAlefHandle ts_pack_comment_info_kind(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-TS_PACKAlefHandle ts_pack_comment_info_span(TS_PACKAlefHandle handle);
+TsPackHandle ts_pack_comment_info_span(TsPackHandle handle);
 
 /**
  * Get the `associated_node` field from a `CommentInfo`.
@@ -682,7 +676,7 @@ TS_PACKAlefHandle ts_pack_comment_info_span(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-char *ts_pack_comment_info_associated_node(TS_PACKAlefHandle handle);
+char *ts_pack_comment_info_associated_node(TsPackHandle handle);
 
 /**
  * Create a `DataAttribute` from a JSON string. Returns null on failure.
@@ -690,7 +684,7 @@ char *ts_pack_comment_info_associated_node(TS_PACKAlefHandle handle);
  * JSON string must be valid UTF-8 and null-terminated.
  * Returned handle must be freed with `ts_pack_data_attribute_free`.
  */
-TS_PACKAlefHandle ts_pack_data_attribute_from_json(const char *json);
+TsPackHandle ts_pack_data_attribute_from_json(const char *json);
 
 /**
  * Serialize a `DataAttribute` to a JSON string. Returns null on failure.
@@ -698,14 +692,14 @@ TS_PACKAlefHandle ts_pack_data_attribute_from_json(const char *json);
  * `handle` must be a valid, non-zero handle returned by a `ts_pack` function.
  * The returned string must be freed with `ts_pack_free_string`.
  */
-char *ts_pack_data_attribute_to_json(TS_PACKAlefHandle handle);
+char *ts_pack_data_attribute_to_json(TsPackHandle handle);
 
 /**
  * Free a `DataAttribute` handle.
  * # Safety
  * Handle must have been returned by this library, or be zero.
  */
-void ts_pack_data_attribute_free(TS_PACKAlefHandle handle);
+void ts_pack_data_attribute_free(TsPackHandle handle);
 
 /**
  * Get the `name` field from a `DataAttribute`.
@@ -714,7 +708,7 @@ void ts_pack_data_attribute_free(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-char *ts_pack_data_attribute_name(TS_PACKAlefHandle handle);
+char *ts_pack_data_attribute_name(TsPackHandle handle);
 
 /**
  * Get the `value` field from a `DataAttribute`.
@@ -723,7 +717,7 @@ char *ts_pack_data_attribute_name(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-char *ts_pack_data_attribute_value(TS_PACKAlefHandle handle);
+char *ts_pack_data_attribute_value(TsPackHandle handle);
 
 /**
  * Get the `span` field from a `DataAttribute`.
@@ -732,7 +726,7 @@ char *ts_pack_data_attribute_value(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-TS_PACKAlefHandle ts_pack_data_attribute_span(TS_PACKAlefHandle handle);
+TsPackHandle ts_pack_data_attribute_span(TsPackHandle handle);
 
 /**
  * Create a `DataNode` from a JSON string. Returns null on failure.
@@ -740,7 +734,7 @@ TS_PACKAlefHandle ts_pack_data_attribute_span(TS_PACKAlefHandle handle);
  * JSON string must be valid UTF-8 and null-terminated.
  * Returned handle must be freed with `ts_pack_data_node_free`.
  */
-TS_PACKAlefHandle ts_pack_data_node_from_json(const char *json);
+TsPackHandle ts_pack_data_node_from_json(const char *json);
 
 /**
  * Serialize a `DataNode` to a JSON string. Returns null on failure.
@@ -748,14 +742,14 @@ TS_PACKAlefHandle ts_pack_data_node_from_json(const char *json);
  * `handle` must be a valid, non-zero handle returned by a `ts_pack` function.
  * The returned string must be freed with `ts_pack_free_string`.
  */
-char *ts_pack_data_node_to_json(TS_PACKAlefHandle handle);
+char *ts_pack_data_node_to_json(TsPackHandle handle);
 
 /**
  * Free a `DataNode` handle.
  * # Safety
  * Handle must have been returned by this library, or be zero.
  */
-void ts_pack_data_node_free(TS_PACKAlefHandle handle);
+void ts_pack_data_node_free(TsPackHandle handle);
 
 /**
  * Get the `kind` field from a `DataNode`.
@@ -764,7 +758,7 @@ void ts_pack_data_node_free(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-TS_PACKAlefHandle ts_pack_data_node_kind(TS_PACKAlefHandle handle);
+TsPackHandle ts_pack_data_node_kind(TsPackHandle handle);
 
 /**
  * Get the `key` field from a `DataNode`.
@@ -773,7 +767,7 @@ TS_PACKAlefHandle ts_pack_data_node_kind(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-char *ts_pack_data_node_key(TS_PACKAlefHandle handle);
+char *ts_pack_data_node_key(TsPackHandle handle);
 
 /**
  * Get the `value` field from a `DataNode`.
@@ -782,7 +776,7 @@ char *ts_pack_data_node_key(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-char *ts_pack_data_node_value(TS_PACKAlefHandle handle);
+char *ts_pack_data_node_value(TsPackHandle handle);
 
 /**
  * Get the `attributes` field from a `DataNode`.
@@ -791,14 +785,14 @@ char *ts_pack_data_node_value(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-char *ts_pack_data_node_attributes(TS_PACKAlefHandle handle);
+char *ts_pack_data_node_attributes(TsPackHandle handle);
 
 /**
  * Number of elements in the `attributes` list. Returns 0 for `None` or an invalid handle.
  * # Safety
  * `handle` must be a valid handle returned by this library.
  */
-uintptr_t ts_pack_data_node_attributes_len(TS_PACKAlefHandle handle);
+uintptr_t ts_pack_data_node_attributes_len(TsPackHandle handle);
 
 /**
  * Get one element of the `attributes` list as an owned `DataAttribute` handle.
@@ -808,8 +802,8 @@ uintptr_t ts_pack_data_node_attributes_len(TS_PACKAlefHandle handle);
  * # Safety
  * `handle` must be a valid handle returned by this library.
  */
-TS_PACKAlefHandle ts_pack_data_node_attributes_get(TS_PACKAlefHandle handle,
-                                                   uintptr_t index);
+TsPackHandle ts_pack_data_node_attributes_get(TsPackHandle handle,
+                                              uintptr_t index);
 
 /**
  * Get the `children` field from a `DataNode`.
@@ -818,14 +812,14 @@ TS_PACKAlefHandle ts_pack_data_node_attributes_get(TS_PACKAlefHandle handle,
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-char *ts_pack_data_node_children(TS_PACKAlefHandle handle);
+char *ts_pack_data_node_children(TsPackHandle handle);
 
 /**
  * Number of elements in the `children` list. Returns 0 for `None` or an invalid handle.
  * # Safety
  * `handle` must be a valid handle returned by this library.
  */
-uintptr_t ts_pack_data_node_children_len(TS_PACKAlefHandle handle);
+uintptr_t ts_pack_data_node_children_len(TsPackHandle handle);
 
 /**
  * Get one element of the `children` list as an owned `DataNode` handle.
@@ -835,8 +829,8 @@ uintptr_t ts_pack_data_node_children_len(TS_PACKAlefHandle handle);
  * # Safety
  * `handle` must be a valid handle returned by this library.
  */
-TS_PACKAlefHandle ts_pack_data_node_children_get(TS_PACKAlefHandle handle,
-                                                 uintptr_t index);
+TsPackHandle ts_pack_data_node_children_get(TsPackHandle handle,
+                                            uintptr_t index);
 
 /**
  * Get the `span` field from a `DataNode`.
@@ -845,7 +839,7 @@ TS_PACKAlefHandle ts_pack_data_node_children_get(TS_PACKAlefHandle handle,
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-TS_PACKAlefHandle ts_pack_data_node_span(TS_PACKAlefHandle handle);
+TsPackHandle ts_pack_data_node_span(TsPackHandle handle);
 
 /**
  * Create a `Diagnostic` from a JSON string. Returns null on failure.
@@ -853,7 +847,7 @@ TS_PACKAlefHandle ts_pack_data_node_span(TS_PACKAlefHandle handle);
  * JSON string must be valid UTF-8 and null-terminated.
  * Returned handle must be freed with `ts_pack_diagnostic_free`.
  */
-TS_PACKAlefHandle ts_pack_diagnostic_from_json(const char *json);
+TsPackHandle ts_pack_diagnostic_from_json(const char *json);
 
 /**
  * Serialize a `Diagnostic` to a JSON string. Returns null on failure.
@@ -861,14 +855,14 @@ TS_PACKAlefHandle ts_pack_diagnostic_from_json(const char *json);
  * `handle` must be a valid, non-zero handle returned by a `ts_pack` function.
  * The returned string must be freed with `ts_pack_free_string`.
  */
-char *ts_pack_diagnostic_to_json(TS_PACKAlefHandle handle);
+char *ts_pack_diagnostic_to_json(TsPackHandle handle);
 
 /**
  * Free a `Diagnostic` handle.
  * # Safety
  * Handle must have been returned by this library, or be zero.
  */
-void ts_pack_diagnostic_free(TS_PACKAlefHandle handle);
+void ts_pack_diagnostic_free(TsPackHandle handle);
 
 /**
  * Get the `message` field from a `Diagnostic`.
@@ -877,7 +871,7 @@ void ts_pack_diagnostic_free(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-char *ts_pack_diagnostic_message(TS_PACKAlefHandle handle);
+char *ts_pack_diagnostic_message(TsPackHandle handle);
 
 /**
  * Get the `severity` field from a `Diagnostic`.
@@ -886,7 +880,7 @@ char *ts_pack_diagnostic_message(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-TS_PACKAlefHandle ts_pack_diagnostic_severity(TS_PACKAlefHandle handle);
+TsPackHandle ts_pack_diagnostic_severity(TsPackHandle handle);
 
 /**
  * Get the `span` field from a `Diagnostic`.
@@ -895,7 +889,7 @@ TS_PACKAlefHandle ts_pack_diagnostic_severity(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-TS_PACKAlefHandle ts_pack_diagnostic_span(TS_PACKAlefHandle handle);
+TsPackHandle ts_pack_diagnostic_span(TsPackHandle handle);
 
 /**
  * Create a `DocSection` from a JSON string. Returns null on failure.
@@ -903,7 +897,7 @@ TS_PACKAlefHandle ts_pack_diagnostic_span(TS_PACKAlefHandle handle);
  * JSON string must be valid UTF-8 and null-terminated.
  * Returned handle must be freed with `ts_pack_doc_section_free`.
  */
-TS_PACKAlefHandle ts_pack_doc_section_from_json(const char *json);
+TsPackHandle ts_pack_doc_section_from_json(const char *json);
 
 /**
  * Serialize a `DocSection` to a JSON string. Returns null on failure.
@@ -911,14 +905,14 @@ TS_PACKAlefHandle ts_pack_doc_section_from_json(const char *json);
  * `handle` must be a valid, non-zero handle returned by a `ts_pack` function.
  * The returned string must be freed with `ts_pack_free_string`.
  */
-char *ts_pack_doc_section_to_json(TS_PACKAlefHandle handle);
+char *ts_pack_doc_section_to_json(TsPackHandle handle);
 
 /**
  * Free a `DocSection` handle.
  * # Safety
  * Handle must have been returned by this library, or be zero.
  */
-void ts_pack_doc_section_free(TS_PACKAlefHandle handle);
+void ts_pack_doc_section_free(TsPackHandle handle);
 
 /**
  * Get the `kind` field from a `DocSection`.
@@ -927,7 +921,7 @@ void ts_pack_doc_section_free(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-char *ts_pack_doc_section_kind(TS_PACKAlefHandle handle);
+char *ts_pack_doc_section_kind(TsPackHandle handle);
 
 /**
  * Get the `name` field from a `DocSection`.
@@ -936,7 +930,7 @@ char *ts_pack_doc_section_kind(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-char *ts_pack_doc_section_name(TS_PACKAlefHandle handle);
+char *ts_pack_doc_section_name(TsPackHandle handle);
 
 /**
  * Get the `description` field from a `DocSection`.
@@ -945,7 +939,7 @@ char *ts_pack_doc_section_name(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-char *ts_pack_doc_section_description(TS_PACKAlefHandle handle);
+char *ts_pack_doc_section_description(TsPackHandle handle);
 
 /**
  * Create a `DocstringInfo` from a JSON string. Returns null on failure.
@@ -953,7 +947,7 @@ char *ts_pack_doc_section_description(TS_PACKAlefHandle handle);
  * JSON string must be valid UTF-8 and null-terminated.
  * Returned handle must be freed with `ts_pack_docstring_info_free`.
  */
-TS_PACKAlefHandle ts_pack_docstring_info_from_json(const char *json);
+TsPackHandle ts_pack_docstring_info_from_json(const char *json);
 
 /**
  * Serialize a `DocstringInfo` to a JSON string. Returns null on failure.
@@ -961,14 +955,14 @@ TS_PACKAlefHandle ts_pack_docstring_info_from_json(const char *json);
  * `handle` must be a valid, non-zero handle returned by a `ts_pack` function.
  * The returned string must be freed with `ts_pack_free_string`.
  */
-char *ts_pack_docstring_info_to_json(TS_PACKAlefHandle handle);
+char *ts_pack_docstring_info_to_json(TsPackHandle handle);
 
 /**
  * Free a `DocstringInfo` handle.
  * # Safety
  * Handle must have been returned by this library, or be zero.
  */
-void ts_pack_docstring_info_free(TS_PACKAlefHandle handle);
+void ts_pack_docstring_info_free(TsPackHandle handle);
 
 /**
  * Get the `text` field from a `DocstringInfo`.
@@ -977,7 +971,7 @@ void ts_pack_docstring_info_free(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-char *ts_pack_docstring_info_text(TS_PACKAlefHandle handle);
+char *ts_pack_docstring_info_text(TsPackHandle handle);
 
 /**
  * Get the `format` field from a `DocstringInfo`.
@@ -986,7 +980,7 @@ char *ts_pack_docstring_info_text(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-TS_PACKAlefHandle ts_pack_docstring_info_format(TS_PACKAlefHandle handle);
+TsPackHandle ts_pack_docstring_info_format(TsPackHandle handle);
 
 /**
  * Get the `span` field from a `DocstringInfo`.
@@ -995,7 +989,7 @@ TS_PACKAlefHandle ts_pack_docstring_info_format(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-TS_PACKAlefHandle ts_pack_docstring_info_span(TS_PACKAlefHandle handle);
+TsPackHandle ts_pack_docstring_info_span(TsPackHandle handle);
 
 /**
  * Get the `associated_item` field from a `DocstringInfo`.
@@ -1004,7 +998,7 @@ TS_PACKAlefHandle ts_pack_docstring_info_span(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-char *ts_pack_docstring_info_associated_item(TS_PACKAlefHandle handle);
+char *ts_pack_docstring_info_associated_item(TsPackHandle handle);
 
 /**
  * Get the `parsed_sections` field from a `DocstringInfo`.
@@ -1013,14 +1007,14 @@ char *ts_pack_docstring_info_associated_item(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-char *ts_pack_docstring_info_parsed_sections(TS_PACKAlefHandle handle);
+char *ts_pack_docstring_info_parsed_sections(TsPackHandle handle);
 
 /**
  * Number of elements in the `parsed_sections` list. Returns 0 for `None` or an invalid handle.
  * # Safety
  * `handle` must be a valid handle returned by this library.
  */
-uintptr_t ts_pack_docstring_info_parsed_sections_len(TS_PACKAlefHandle handle);
+uintptr_t ts_pack_docstring_info_parsed_sections_len(TsPackHandle handle);
 
 /**
  * Get one element of the `parsed_sections` list as an owned `DocSection` handle.
@@ -1030,8 +1024,8 @@ uintptr_t ts_pack_docstring_info_parsed_sections_len(TS_PACKAlefHandle handle);
  * # Safety
  * `handle` must be a valid handle returned by this library.
  */
-TS_PACKAlefHandle ts_pack_docstring_info_parsed_sections_get(TS_PACKAlefHandle handle,
-                                                             uintptr_t index);
+TsPackHandle ts_pack_docstring_info_parsed_sections_get(TsPackHandle handle,
+                                                        uintptr_t index);
 
 #if defined(TS_PACK_FEATURE_DOWNLOAD)
 /**
@@ -1039,11 +1033,11 @@ TS_PACKAlefHandle ts_pack_docstring_info_parsed_sections_get(TS_PACKAlefHandle h
  * # Safety
  * Handle must have been returned by this library, or be zero.
  */
-void ts_pack_download_manager_free(TS_PACKAlefHandle handle);
+void ts_pack_download_manager_free(TsPackHandle handle);
 #endif
 
 #if defined(TS_PACK_FEATURE_DOWNLOAD)
-TS_PACKAlefHandle ts_pack_download_manager_new(const char *version);
+TsPackHandle ts_pack_download_manager_new(const char *version);
 #endif
 
 #if defined(TS_PACK_FEATURE_DOWNLOAD)
@@ -1066,7 +1060,7 @@ TS_PACKAlefHandle ts_pack_download_manager_new(const char *version);
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-char *ts_pack_download_manager_installed_languages(TS_PACKAlefHandle this_);
+char *ts_pack_download_manager_installed_languages(TsPackHandle this_);
 #endif
 
 #if defined(TS_PACK_FEATURE_DOWNLOAD)
@@ -1082,7 +1076,7 @@ char *ts_pack_download_manager_installed_languages(TS_PACKAlefHandle this_);
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-uintptr_t ts_pack_download_manager_download_all_best_effort(TS_PACKAlefHandle this_);
+uintptr_t ts_pack_download_manager_download_all_best_effort(TsPackHandle this_);
 #endif
 
 #if defined(TS_PACK_FEATURE_DOWNLOAD)
@@ -1098,7 +1092,7 @@ uintptr_t ts_pack_download_manager_download_all_best_effort(TS_PACKAlefHandle th
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-int32_t ts_pack_download_manager_clean_cache(TS_PACKAlefHandle this_);
+int32_t ts_pack_download_manager_clean_cache(TsPackHandle this_);
 #endif
 
 /**
@@ -1107,7 +1101,7 @@ int32_t ts_pack_download_manager_clean_cache(TS_PACKAlefHandle this_);
  * JSON string must be valid UTF-8 and null-terminated.
  * Returned handle must be freed with `ts_pack_export_info_free`.
  */
-TS_PACKAlefHandle ts_pack_export_info_from_json(const char *json);
+TsPackHandle ts_pack_export_info_from_json(const char *json);
 
 /**
  * Serialize a `ExportInfo` to a JSON string. Returns null on failure.
@@ -1115,14 +1109,14 @@ TS_PACKAlefHandle ts_pack_export_info_from_json(const char *json);
  * `handle` must be a valid, non-zero handle returned by a `ts_pack` function.
  * The returned string must be freed with `ts_pack_free_string`.
  */
-char *ts_pack_export_info_to_json(TS_PACKAlefHandle handle);
+char *ts_pack_export_info_to_json(TsPackHandle handle);
 
 /**
  * Free a `ExportInfo` handle.
  * # Safety
  * Handle must have been returned by this library, or be zero.
  */
-void ts_pack_export_info_free(TS_PACKAlefHandle handle);
+void ts_pack_export_info_free(TsPackHandle handle);
 
 /**
  * Get the `name` field from a `ExportInfo`.
@@ -1131,7 +1125,7 @@ void ts_pack_export_info_free(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-char *ts_pack_export_info_name(TS_PACKAlefHandle handle);
+char *ts_pack_export_info_name(TsPackHandle handle);
 
 /**
  * Get the `kind` field from a `ExportInfo`.
@@ -1140,7 +1134,7 @@ char *ts_pack_export_info_name(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-TS_PACKAlefHandle ts_pack_export_info_kind(TS_PACKAlefHandle handle);
+TsPackHandle ts_pack_export_info_kind(TsPackHandle handle);
 
 /**
  * Get the `span` field from a `ExportInfo`.
@@ -1149,7 +1143,7 @@ TS_PACKAlefHandle ts_pack_export_info_kind(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-TS_PACKAlefHandle ts_pack_export_info_span(TS_PACKAlefHandle handle);
+TsPackHandle ts_pack_export_info_span(TsPackHandle handle);
 
 /**
  * Create a `FileMetrics` from a JSON string. Returns null on failure.
@@ -1157,7 +1151,7 @@ TS_PACKAlefHandle ts_pack_export_info_span(TS_PACKAlefHandle handle);
  * JSON string must be valid UTF-8 and null-terminated.
  * Returned handle must be freed with `ts_pack_file_metrics_free`.
  */
-TS_PACKAlefHandle ts_pack_file_metrics_from_json(const char *json);
+TsPackHandle ts_pack_file_metrics_from_json(const char *json);
 
 /**
  * Serialize a `FileMetrics` to a JSON string. Returns null on failure.
@@ -1165,70 +1159,70 @@ TS_PACKAlefHandle ts_pack_file_metrics_from_json(const char *json);
  * `handle` must be a valid, non-zero handle returned by a `ts_pack` function.
  * The returned string must be freed with `ts_pack_free_string`.
  */
-char *ts_pack_file_metrics_to_json(TS_PACKAlefHandle handle);
+char *ts_pack_file_metrics_to_json(TsPackHandle handle);
 
 /**
  * Free a `FileMetrics` handle.
  * # Safety
  * Handle must have been returned by this library, or be zero.
  */
-void ts_pack_file_metrics_free(TS_PACKAlefHandle handle);
+void ts_pack_file_metrics_free(TsPackHandle handle);
 
 /**
  * Get the `total_lines` field from a `FileMetrics`.
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-uintptr_t ts_pack_file_metrics_total_lines(TS_PACKAlefHandle handle);
+uintptr_t ts_pack_file_metrics_total_lines(TsPackHandle handle);
 
 /**
  * Get the `code_lines` field from a `FileMetrics`.
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-uintptr_t ts_pack_file_metrics_code_lines(TS_PACKAlefHandle handle);
+uintptr_t ts_pack_file_metrics_code_lines(TsPackHandle handle);
 
 /**
  * Get the `comment_lines` field from a `FileMetrics`.
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-uintptr_t ts_pack_file_metrics_comment_lines(TS_PACKAlefHandle handle);
+uintptr_t ts_pack_file_metrics_comment_lines(TsPackHandle handle);
 
 /**
  * Get the `blank_lines` field from a `FileMetrics`.
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-uintptr_t ts_pack_file_metrics_blank_lines(TS_PACKAlefHandle handle);
+uintptr_t ts_pack_file_metrics_blank_lines(TsPackHandle handle);
 
 /**
  * Get the `total_bytes` field from a `FileMetrics`.
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-uintptr_t ts_pack_file_metrics_total_bytes(TS_PACKAlefHandle handle);
+uintptr_t ts_pack_file_metrics_total_bytes(TsPackHandle handle);
 
 /**
  * Get the `node_count` field from a `FileMetrics`.
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-uintptr_t ts_pack_file_metrics_node_count(TS_PACKAlefHandle handle);
+uintptr_t ts_pack_file_metrics_node_count(TsPackHandle handle);
 
 /**
  * Get the `error_count` field from a `FileMetrics`.
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-uintptr_t ts_pack_file_metrics_error_count(TS_PACKAlefHandle handle);
+uintptr_t ts_pack_file_metrics_error_count(TsPackHandle handle);
 
 /**
  * Get the `max_depth` field from a `FileMetrics`.
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-uintptr_t ts_pack_file_metrics_max_depth(TS_PACKAlefHandle handle);
+uintptr_t ts_pack_file_metrics_max_depth(TsPackHandle handle);
 
 /**
  * Create a `GrammarSource` from a JSON string. Returns null on failure.
@@ -1236,7 +1230,7 @@ uintptr_t ts_pack_file_metrics_max_depth(TS_PACKAlefHandle handle);
  * JSON string must be valid UTF-8 and null-terminated.
  * Returned handle must be freed with `ts_pack_grammar_source_free`.
  */
-TS_PACKAlefHandle ts_pack_grammar_source_from_json(const char *json);
+TsPackHandle ts_pack_grammar_source_from_json(const char *json);
 
 /**
  * Serialize a `GrammarSource` to a JSON string. Returns null on failure.
@@ -1244,14 +1238,14 @@ TS_PACKAlefHandle ts_pack_grammar_source_from_json(const char *json);
  * `handle` must be a valid, non-zero handle returned by a `ts_pack` function.
  * The returned string must be freed with `ts_pack_free_string`.
  */
-char *ts_pack_grammar_source_to_json(TS_PACKAlefHandle handle);
+char *ts_pack_grammar_source_to_json(TsPackHandle handle);
 
 /**
  * Free a `GrammarSource` handle.
  * # Safety
  * Handle must have been returned by this library, or be zero.
  */
-void ts_pack_grammar_source_free(TS_PACKAlefHandle handle);
+void ts_pack_grammar_source_free(TsPackHandle handle);
 
 /**
  * Get the `language` field from a `GrammarSource`.
@@ -1260,7 +1254,7 @@ void ts_pack_grammar_source_free(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-char *ts_pack_grammar_source_language(TS_PACKAlefHandle handle);
+char *ts_pack_grammar_source_language(TsPackHandle handle);
 
 /**
  * Get the `grammar_id` field from a `GrammarSource`.
@@ -1269,7 +1263,7 @@ char *ts_pack_grammar_source_language(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-char *ts_pack_grammar_source_grammar_id(TS_PACKAlefHandle handle);
+char *ts_pack_grammar_source_grammar_id(TsPackHandle handle);
 
 /**
  * Get the `source_hash` field from a `GrammarSource`.
@@ -1278,7 +1272,7 @@ char *ts_pack_grammar_source_grammar_id(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-char *ts_pack_grammar_source_source_hash(TS_PACKAlefHandle handle);
+char *ts_pack_grammar_source_source_hash(TsPackHandle handle);
 
 /**
  * Get the `queries_hash` field from a `GrammarSource`.
@@ -1287,7 +1281,7 @@ char *ts_pack_grammar_source_source_hash(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-char *ts_pack_grammar_source_queries_hash(TS_PACKAlefHandle handle);
+char *ts_pack_grammar_source_queries_hash(TsPackHandle handle);
 
 /**
  * Get the `repo` field from a `GrammarSource`.
@@ -1296,7 +1290,7 @@ char *ts_pack_grammar_source_queries_hash(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-char *ts_pack_grammar_source_repo(TS_PACKAlefHandle handle);
+char *ts_pack_grammar_source_repo(TsPackHandle handle);
 
 /**
  * Get the `rev` field from a `GrammarSource`.
@@ -1305,7 +1299,7 @@ char *ts_pack_grammar_source_repo(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-char *ts_pack_grammar_source_rev(TS_PACKAlefHandle handle);
+char *ts_pack_grammar_source_rev(TsPackHandle handle);
 
 /**
  * Get the `directory` field from a `GrammarSource`.
@@ -1314,7 +1308,7 @@ char *ts_pack_grammar_source_rev(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-char *ts_pack_grammar_source_directory(TS_PACKAlefHandle handle);
+char *ts_pack_grammar_source_directory(TsPackHandle handle);
 
 /**
  * Get the `license` field from a `GrammarSource`.
@@ -1323,14 +1317,14 @@ char *ts_pack_grammar_source_directory(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-char *ts_pack_grammar_source_license(TS_PACKAlefHandle handle);
+char *ts_pack_grammar_source_license(TsPackHandle handle);
 
 /**
  * Get the `abi_version` field from a `GrammarSource`.
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-uint32_t ts_pack_grammar_source_abi_version(TS_PACKAlefHandle handle);
+uint32_t ts_pack_grammar_source_abi_version(TsPackHandle handle);
 
 /**
  * Report whether the `abi_version` field on a `GrammarSource` is `Some`.
@@ -1343,7 +1337,7 @@ uint32_t ts_pack_grammar_source_abi_version(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-int32_t ts_pack_grammar_source_has_abi_version(TS_PACKAlefHandle handle);
+int32_t ts_pack_grammar_source_has_abi_version(TsPackHandle handle);
 
 /**
  * Create a `ImportInfo` from a JSON string. Returns null on failure.
@@ -1351,7 +1345,7 @@ int32_t ts_pack_grammar_source_has_abi_version(TS_PACKAlefHandle handle);
  * JSON string must be valid UTF-8 and null-terminated.
  * Returned handle must be freed with `ts_pack_import_info_free`.
  */
-TS_PACKAlefHandle ts_pack_import_info_from_json(const char *json);
+TsPackHandle ts_pack_import_info_from_json(const char *json);
 
 /**
  * Serialize a `ImportInfo` to a JSON string. Returns null on failure.
@@ -1359,14 +1353,14 @@ TS_PACKAlefHandle ts_pack_import_info_from_json(const char *json);
  * `handle` must be a valid, non-zero handle returned by a `ts_pack` function.
  * The returned string must be freed with `ts_pack_free_string`.
  */
-char *ts_pack_import_info_to_json(TS_PACKAlefHandle handle);
+char *ts_pack_import_info_to_json(TsPackHandle handle);
 
 /**
  * Free a `ImportInfo` handle.
  * # Safety
  * Handle must have been returned by this library, or be zero.
  */
-void ts_pack_import_info_free(TS_PACKAlefHandle handle);
+void ts_pack_import_info_free(TsPackHandle handle);
 
 /**
  * Get the `source` field from a `ImportInfo`.
@@ -1375,7 +1369,7 @@ void ts_pack_import_info_free(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-char *ts_pack_import_info_source(TS_PACKAlefHandle handle);
+char *ts_pack_import_info_source(TsPackHandle handle);
 
 /**
  * Get the `items` field from a `ImportInfo`.
@@ -1384,7 +1378,7 @@ char *ts_pack_import_info_source(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-char *ts_pack_import_info_items(TS_PACKAlefHandle handle);
+char *ts_pack_import_info_items(TsPackHandle handle);
 
 /**
  * Get the `alias` field from a `ImportInfo`.
@@ -1393,14 +1387,14 @@ char *ts_pack_import_info_items(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-char *ts_pack_import_info_alias(TS_PACKAlefHandle handle);
+char *ts_pack_import_info_alias(TsPackHandle handle);
 
 /**
  * Get the `is_wildcard` field from a `ImportInfo`.
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-int32_t ts_pack_import_info_is_wildcard(TS_PACKAlefHandle handle);
+int32_t ts_pack_import_info_is_wildcard(TsPackHandle handle);
 
 /**
  * Get the `span` field from a `ImportInfo`.
@@ -1409,7 +1403,7 @@ int32_t ts_pack_import_info_is_wildcard(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-TS_PACKAlefHandle ts_pack_import_info_span(TS_PACKAlefHandle handle);
+TsPackHandle ts_pack_import_info_span(TsPackHandle handle);
 
 /**
  * Create a `InputEdit` from a JSON string. Returns null on failure.
@@ -1417,7 +1411,7 @@ TS_PACKAlefHandle ts_pack_import_info_span(TS_PACKAlefHandle handle);
  * JSON string must be valid UTF-8 and null-terminated.
  * Returned handle must be freed with `ts_pack_input_edit_free`.
  */
-TS_PACKAlefHandle ts_pack_input_edit_from_json(const char *json);
+TsPackHandle ts_pack_input_edit_from_json(const char *json);
 
 /**
  * Serialize a `InputEdit` to a JSON string. Returns null on failure.
@@ -1425,35 +1419,35 @@ TS_PACKAlefHandle ts_pack_input_edit_from_json(const char *json);
  * `handle` must be a valid, non-zero handle returned by a `ts_pack` function.
  * The returned string must be freed with `ts_pack_free_string`.
  */
-char *ts_pack_input_edit_to_json(TS_PACKAlefHandle handle);
+char *ts_pack_input_edit_to_json(TsPackHandle handle);
 
 /**
  * Free a `InputEdit` handle.
  * # Safety
  * Handle must have been returned by this library, or be zero.
  */
-void ts_pack_input_edit_free(TS_PACKAlefHandle handle);
+void ts_pack_input_edit_free(TsPackHandle handle);
 
 /**
  * Get the `start_byte` field from a `InputEdit`.
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-uintptr_t ts_pack_input_edit_start_byte(TS_PACKAlefHandle handle);
+uintptr_t ts_pack_input_edit_start_byte(TsPackHandle handle);
 
 /**
  * Get the `old_end_byte` field from a `InputEdit`.
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-uintptr_t ts_pack_input_edit_old_end_byte(TS_PACKAlefHandle handle);
+uintptr_t ts_pack_input_edit_old_end_byte(TsPackHandle handle);
 
 /**
  * Get the `new_end_byte` field from a `InputEdit`.
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-uintptr_t ts_pack_input_edit_new_end_byte(TS_PACKAlefHandle handle);
+uintptr_t ts_pack_input_edit_new_end_byte(TsPackHandle handle);
 
 /**
  * Get the `start_position` field from a `InputEdit`.
@@ -1462,7 +1456,7 @@ uintptr_t ts_pack_input_edit_new_end_byte(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-TS_PACKAlefHandle ts_pack_input_edit_start_position(TS_PACKAlefHandle handle);
+TsPackHandle ts_pack_input_edit_start_position(TsPackHandle handle);
 
 /**
  * Get the `old_end_position` field from a `InputEdit`.
@@ -1471,7 +1465,7 @@ TS_PACKAlefHandle ts_pack_input_edit_start_position(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-TS_PACKAlefHandle ts_pack_input_edit_old_end_position(TS_PACKAlefHandle handle);
+TsPackHandle ts_pack_input_edit_old_end_position(TsPackHandle handle);
 
 /**
  * Get the `new_end_position` field from a `InputEdit`.
@@ -1480,28 +1474,28 @@ TS_PACKAlefHandle ts_pack_input_edit_old_end_position(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-TS_PACKAlefHandle ts_pack_input_edit_new_end_position(TS_PACKAlefHandle handle);
+TsPackHandle ts_pack_input_edit_new_end_position(TsPackHandle handle);
 
 /**
  * Free a `Language` handle.
  * # Safety
  * Handle must have been returned by this library, or be zero.
  */
-void ts_pack_language_free(TS_PACKAlefHandle handle);
+void ts_pack_language_free(TsPackHandle handle);
 
 /**
  * Free a `Node` handle.
  * # Safety
  * Handle must have been returned by this library, or be zero.
  */
-void ts_pack_node_free(TS_PACKAlefHandle handle);
+void ts_pack_node_free(TsPackHandle handle);
 
 /**
  * Return the node's kind name (e.g. `"function_definition"`).
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-char *ts_pack_node_kind(TS_PACKAlefHandle this_);
+char *ts_pack_node_kind(TsPackHandle this_);
 
 /**
  * Return the node's numeric kind ID.
@@ -1512,21 +1506,21 @@ char *ts_pack_node_kind(TS_PACKAlefHandle this_);
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-uint16_t ts_pack_node_kind_id(TS_PACKAlefHandle this_);
+uint16_t ts_pack_node_kind_id(TsPackHandle this_);
 
 /**
  * Return the inclusive start byte offset of this node.
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-uintptr_t ts_pack_node_start_byte(TS_PACKAlefHandle this_);
+uintptr_t ts_pack_node_start_byte(TsPackHandle this_);
 
 /**
  * Return the exclusive end byte offset of this node.
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-uintptr_t ts_pack_node_end_byte(TS_PACKAlefHandle this_);
+uintptr_t ts_pack_node_end_byte(TsPackHandle this_);
 
 /**
  * Return the node's byte range as a `ByteRange`.
@@ -1536,124 +1530,124 @@ uintptr_t ts_pack_node_end_byte(TS_PACKAlefHandle this_);
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-TS_PACKAlefHandle ts_pack_node_byte_range(TS_PACKAlefHandle this_);
+TsPackHandle ts_pack_node_byte_range(TsPackHandle this_);
 
 /**
  * Return the start `Point` (row, column).
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-TS_PACKAlefHandle ts_pack_node_start_position(TS_PACKAlefHandle this_);
+TsPackHandle ts_pack_node_start_position(TsPackHandle this_);
 
 /**
  * Return the end `Point` (row, column).
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-TS_PACKAlefHandle ts_pack_node_end_position(TS_PACKAlefHandle this_);
+TsPackHandle ts_pack_node_end_position(TsPackHandle this_);
 
 /**
  * True when this node is named (not punctuation/whitespace).
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-int32_t ts_pack_node_is_named(TS_PACKAlefHandle this_);
+int32_t ts_pack_node_is_named(TsPackHandle this_);
 
 /**
  * True when this is an error node.
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-int32_t ts_pack_node_is_error(TS_PACKAlefHandle this_);
+int32_t ts_pack_node_is_error(TsPackHandle this_);
 
 /**
  * True when this is a missing-token node.
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-int32_t ts_pack_node_is_missing(TS_PACKAlefHandle this_);
+int32_t ts_pack_node_is_missing(TsPackHandle this_);
 
 /**
  * True when this is an "extra" node (e.g. a comment).
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-int32_t ts_pack_node_is_extra(TS_PACKAlefHandle this_);
+int32_t ts_pack_node_is_extra(TsPackHandle this_);
 
 /**
  * True when this node or any descendant is an error.
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-int32_t ts_pack_node_has_error(TS_PACKAlefHandle this_);
+int32_t ts_pack_node_has_error(TsPackHandle this_);
 
 /**
  * Return this node's parent, if any.
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-TS_PACKAlefHandle ts_pack_node_parent(TS_PACKAlefHandle this_);
+TsPackHandle ts_pack_node_parent(TsPackHandle this_);
 
 /**
  * Return the i-th child of this node, if any.
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-TS_PACKAlefHandle ts_pack_node_child(TS_PACKAlefHandle this_,
-                                     uint32_t index);
+TsPackHandle ts_pack_node_child(TsPackHandle this_,
+                                uint32_t index);
 
 /**
  * Total number of children (including unnamed).
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-uintptr_t ts_pack_node_child_count(TS_PACKAlefHandle this_);
+uintptr_t ts_pack_node_child_count(TsPackHandle this_);
 
 /**
  * Return the i-th named child of this node, if any.
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-TS_PACKAlefHandle ts_pack_node_named_child(TS_PACKAlefHandle this_,
-                                           uint32_t index);
+TsPackHandle ts_pack_node_named_child(TsPackHandle this_,
+                                      uint32_t index);
 
 /**
  * Number of named children of this node.
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-uintptr_t ts_pack_node_named_child_count(TS_PACKAlefHandle this_);
+uintptr_t ts_pack_node_named_child_count(TsPackHandle this_);
 
 /**
  * Look up a child by its grammar-defined field name.
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-TS_PACKAlefHandle ts_pack_node_child_by_field_name(TS_PACKAlefHandle this_,
-                                                   const char *name);
+TsPackHandle ts_pack_node_child_by_field_name(TsPackHandle this_,
+                                              const char *name);
 
 /**
  * Return the S-expression form of this node's subtree.
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-char *ts_pack_node_to_sexp(TS_PACKAlefHandle this_);
+char *ts_pack_node_to_sexp(TsPackHandle this_);
 
 /**
  * Return a `TreeCursor` positioned at this node.
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-TS_PACKAlefHandle ts_pack_node_walk(TS_PACKAlefHandle this_);
+TsPackHandle ts_pack_node_walk(TsPackHandle this_);
 
 /**
  * Free a `Pack` handle.
  * # Safety
  * Handle must have been returned by this library, or be zero.
  */
-void ts_pack_pack_free(TS_PACKAlefHandle handle);
+void ts_pack_pack_free(TsPackHandle handle);
 
-TS_PACKAlefHandle ts_pack_pack_new(void);
+TsPackHandle ts_pack_pack_new(void);
 
 /**
  * Discover `language-pack.toml` and build a pack from it.
@@ -1667,14 +1661,14 @@ TS_PACKAlefHandle ts_pack_pack_new(void);
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-TS_PACKAlefHandle ts_pack_pack_discover(void);
+TsPackHandle ts_pack_pack_discover(void);
 
 /**
  * A copy of the configuration this pack was built with.
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-TS_PACKAlefHandle ts_pack_pack_configuration(TS_PACKAlefHandle this_);
+TsPackHandle ts_pack_pack_configuration(TsPackHandle this_);
 
 /**
  * Get a tree-sitter `Language` by name using this pack.
@@ -1687,8 +1681,8 @@ TS_PACKAlefHandle ts_pack_pack_configuration(TS_PACKAlefHandle this_);
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-TS_PACKAlefHandle ts_pack_pack_language(TS_PACKAlefHandle this_,
-                                        const char *name);
+TsPackHandle ts_pack_pack_language(TsPackHandle this_,
+                                   const char *name);
 
 /**
  * Get a tree-sitter `Language` bounded by a wall-clock deadline.
@@ -1702,9 +1696,9 @@ TS_PACKAlefHandle ts_pack_pack_language(TS_PACKAlefHandle this_,
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-TS_PACKAlefHandle ts_pack_pack_language_with_deadline(TS_PACKAlefHandle this_,
-                                                      const char *name,
-                                                      double deadline_secs);
+TsPackHandle ts_pack_pack_language_with_deadline(TsPackHandle this_,
+                                                 const char *name,
+                                                 double deadline_secs);
 
 /**
  * Get a tree-sitter `Language` without any network access.
@@ -1717,8 +1711,8 @@ TS_PACKAlefHandle ts_pack_pack_language_with_deadline(TS_PACKAlefHandle this_,
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-TS_PACKAlefHandle ts_pack_pack_language_cache_only(TS_PACKAlefHandle this_,
-                                                   const char *name);
+TsPackHandle ts_pack_pack_language_cache_only(TsPackHandle this_,
+                                              const char *name);
 
 /**
  * Get a `Parser` pre-configured for the given language.
@@ -1727,8 +1721,8 @@ TS_PACKAlefHandle ts_pack_pack_language_cache_only(TS_PACKAlefHandle this_,
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-TS_PACKAlefHandle ts_pack_pack_parser(TS_PACKAlefHandle this_,
-                                      const char *name);
+TsPackHandle ts_pack_pack_parser(TsPackHandle this_,
+                                 const char *name);
 
 /**
  * Process source code and extract file intelligence using this pack.
@@ -1739,16 +1733,16 @@ TS_PACKAlefHandle ts_pack_pack_parser(TS_PACKAlefHandle this_,
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-TS_PACKAlefHandle ts_pack_pack_process(TS_PACKAlefHandle this_,
-                                       const char *source,
-                                       TS_PACKAlefHandle config);
+TsPackHandle ts_pack_pack_process(TsPackHandle this_,
+                                  const char *source,
+                                  TsPackHandle config);
 
 /**
  * List all available language names (sorted, deduplicated, includes aliases).
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-char *ts_pack_pack_available_languages(TS_PACKAlefHandle this_);
+char *ts_pack_pack_available_languages(TsPackHandle this_);
 
 /**
  * Return languages already downloaded and cached locally for this pack.
@@ -1758,14 +1752,14 @@ char *ts_pack_pack_available_languages(TS_PACKAlefHandle this_);
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-char *ts_pack_pack_downloaded_languages(TS_PACKAlefHandle this_);
+char *ts_pack_pack_downloaded_languages(TsPackHandle this_);
 
 /**
  * Check whether this language can be parsed right now, without downloading.
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-int32_t ts_pack_pack_has_parser(TS_PACKAlefHandle this_,
+int32_t ts_pack_pack_has_parser(TsPackHandle this_,
                                 const char *name);
 
 /**
@@ -1773,7 +1767,7 @@ int32_t ts_pack_pack_has_parser(TS_PACKAlefHandle this_,
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-int32_t ts_pack_pack_has_language(TS_PACKAlefHandle this_,
+int32_t ts_pack_pack_has_language(TsPackHandle this_,
                                   const char *name);
 
 /**
@@ -1781,7 +1775,7 @@ int32_t ts_pack_pack_has_language(TS_PACKAlefHandle this_,
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-uintptr_t ts_pack_pack_language_count(TS_PACKAlefHandle this_);
+uintptr_t ts_pack_pack_language_count(TsPackHandle this_);
 
 /**
  * Return the effective cache directory for this pack.
@@ -1790,7 +1784,7 @@ uintptr_t ts_pack_pack_language_count(TS_PACKAlefHandle this_);
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-char *ts_pack_pack_cache_dir(TS_PACKAlefHandle this_);
+char *ts_pack_pack_cache_dir(TsPackHandle this_);
 
 #if defined(TS_PACK_FEATURE_DOWNLOAD)
 /**
@@ -1802,7 +1796,7 @@ char *ts_pack_pack_cache_dir(TS_PACKAlefHandle this_);
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-uintptr_t ts_pack_pack_download(TS_PACKAlefHandle this_,
+uintptr_t ts_pack_pack_download(TsPackHandle this_,
                                 const char *names);
 #endif
 
@@ -1815,7 +1809,7 @@ uintptr_t ts_pack_pack_download(TS_PACKAlefHandle this_,
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-int32_t ts_pack_pack_prefetch(TS_PACKAlefHandle this_,
+int32_t ts_pack_pack_prefetch(TsPackHandle this_,
                               const char *languages);
 #endif
 
@@ -1828,7 +1822,7 @@ int32_t ts_pack_pack_prefetch(TS_PACKAlefHandle this_,
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-uintptr_t ts_pack_pack_download_all(TS_PACKAlefHandle this_);
+uintptr_t ts_pack_pack_download_all(TsPackHandle this_);
 #endif
 
 #if defined(TS_PACK_FEATURE_DOWNLOAD)
@@ -1841,7 +1835,7 @@ uintptr_t ts_pack_pack_download_all(TS_PACKAlefHandle this_);
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-uintptr_t ts_pack_pack_download_group(TS_PACKAlefHandle this_,
+uintptr_t ts_pack_pack_download_group(TsPackHandle this_,
                                       const char *name);
 #endif
 
@@ -1852,7 +1846,7 @@ uintptr_t ts_pack_pack_download_group(TS_PACKAlefHandle this_,
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-char *ts_pack_pack_manifest_languages(TS_PACKAlefHandle this_);
+char *ts_pack_pack_manifest_languages(TsPackHandle this_);
 #endif
 
 #if defined(TS_PACK_FEATURE_DOWNLOAD)
@@ -1862,7 +1856,7 @@ char *ts_pack_pack_manifest_languages(TS_PACKAlefHandle this_);
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-char *ts_pack_pack_manifest_groups(TS_PACKAlefHandle this_);
+char *ts_pack_pack_manifest_groups(TsPackHandle this_);
 #endif
 
 #if defined(TS_PACK_FEATURE_DOWNLOAD)
@@ -1872,7 +1866,7 @@ char *ts_pack_pack_manifest_groups(TS_PACKAlefHandle this_);
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-int32_t ts_pack_pack_clean_cache(TS_PACKAlefHandle this_);
+int32_t ts_pack_pack_clean_cache(TsPackHandle this_);
 #endif
 
 /**
@@ -1881,21 +1875,21 @@ int32_t ts_pack_pack_clean_cache(TS_PACKAlefHandle this_);
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-TS_PACKAlefHandle ts_pack_pack_language_source(TS_PACKAlefHandle this_,
-                                               const char *name);
+TsPackHandle ts_pack_pack_language_source(TsPackHandle this_,
+                                          const char *name);
 
 /**
  * Return the embedded grammar identity for every known language, sorted by name.
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-char *ts_pack_pack_language_sources(TS_PACKAlefHandle this_);
+char *ts_pack_pack_language_sources(TsPackHandle this_);
 
 /**
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-TS_PACKAlefHandle ts_pack_pack_default(void);
+TsPackHandle ts_pack_pack_default(void);
 
 /**
  * Create a `PackConfig` from a JSON string. Returns null on failure.
@@ -1903,7 +1897,7 @@ TS_PACKAlefHandle ts_pack_pack_default(void);
  * JSON string must be valid UTF-8 and null-terminated.
  * Returned handle must be freed with `ts_pack_pack_config_free`.
  */
-TS_PACKAlefHandle ts_pack_pack_config_from_json(const char *json);
+TsPackHandle ts_pack_pack_config_from_json(const char *json);
 
 /**
  * Serialize a `PackConfig` to a JSON string. Returns null on failure.
@@ -1911,14 +1905,14 @@ TS_PACKAlefHandle ts_pack_pack_config_from_json(const char *json);
  * `handle` must be a valid, non-zero handle returned by a `ts_pack` function.
  * The returned string must be freed with `ts_pack_free_string`.
  */
-char *ts_pack_pack_config_to_json(TS_PACKAlefHandle handle);
+char *ts_pack_pack_config_to_json(TsPackHandle handle);
 
 /**
  * Free a `PackConfig` handle.
  * # Safety
  * Handle must have been returned by this library, or be zero.
  */
-void ts_pack_pack_config_free(TS_PACKAlefHandle handle);
+void ts_pack_pack_config_free(TsPackHandle handle);
 
 /**
  * Get the `cache_dir` field from a `PackConfig`.
@@ -1927,7 +1921,7 @@ void ts_pack_pack_config_free(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-char *ts_pack_pack_config_cache_dir(TS_PACKAlefHandle handle);
+char *ts_pack_pack_config_cache_dir(TsPackHandle handle);
 
 /**
  * Get the `languages` field from a `PackConfig`.
@@ -1936,7 +1930,7 @@ char *ts_pack_pack_config_cache_dir(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-char *ts_pack_pack_config_languages(TS_PACKAlefHandle handle);
+char *ts_pack_pack_config_languages(TsPackHandle handle);
 
 /**
  * Get the `groups` field from a `PackConfig`.
@@ -1945,16 +1939,16 @@ char *ts_pack_pack_config_languages(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-char *ts_pack_pack_config_groups(TS_PACKAlefHandle handle);
+char *ts_pack_pack_config_groups(TsPackHandle handle);
 
 /**
  * Free a `Parser` handle.
  * # Safety
  * Handle must have been returned by this library, or be zero.
  */
-void ts_pack_parser_free(TS_PACKAlefHandle handle);
+void ts_pack_parser_free(TsPackHandle handle);
 
-TS_PACKAlefHandle ts_pack_parser_new(void);
+TsPackHandle ts_pack_parser_new(void);
 
 /**
  * Refuse to parse sources longer than `max_bytes`.
@@ -1967,7 +1961,7 @@ TS_PACKAlefHandle ts_pack_parser_new(void);
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-void ts_pack_parser_set_max_source_bytes(TS_PACKAlefHandle this_,
+void ts_pack_parser_set_max_source_bytes(TsPackHandle this_,
                                          uintptr_t max_bytes);
 
 /**
@@ -1981,7 +1975,7 @@ void ts_pack_parser_set_max_source_bytes(TS_PACKAlefHandle this_,
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-void ts_pack_parser_set_parse_timeout_ms(TS_PACKAlefHandle this_,
+void ts_pack_parser_set_parse_timeout_ms(TsPackHandle this_,
                                          uint64_t timeout_ms);
 
 /**
@@ -1996,7 +1990,7 @@ void ts_pack_parser_set_parse_timeout_ms(TS_PACKAlefHandle this_,
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-int32_t ts_pack_parser_set_language(TS_PACKAlefHandle this_,
+int32_t ts_pack_parser_set_language(TsPackHandle this_,
                                     const char *name);
 
 /**
@@ -2018,8 +2012,8 @@ int32_t ts_pack_parser_set_language(TS_PACKAlefHandle this_,
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-TS_PACKAlefHandle ts_pack_parser_parse(TS_PACKAlefHandle this_,
-                                       const char *source);
+TsPackHandle ts_pack_parser_parse(TsPackHandle this_,
+                                  const char *source);
 
 /**
  * Parse a raw byte slice.
@@ -2029,9 +2023,9 @@ TS_PACKAlefHandle ts_pack_parser_parse(TS_PACKAlefHandle this_,
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-TS_PACKAlefHandle ts_pack_parser_parse_bytes(TS_PACKAlefHandle this_,
-                                             const uint8_t *source,
-                                             uintptr_t source_len);
+TsPackHandle ts_pack_parser_parse_bytes(TsPackHandle this_,
+                                        const uint8_t *source,
+                                        uintptr_t source_len);
 
 /**
  * Parse new UTF-8 source using a previous tree edited to match the new source.
@@ -2041,9 +2035,9 @@ TS_PACKAlefHandle ts_pack_parser_parse_bytes(TS_PACKAlefHandle this_,
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-TS_PACKAlefHandle ts_pack_parser_parse_incremental(TS_PACKAlefHandle this_,
-                                                   const char *source,
-                                                   TS_PACKAlefHandle old_tree);
+TsPackHandle ts_pack_parser_parse_incremental(TsPackHandle this_,
+                                              const char *source,
+                                              TsPackHandle old_tree);
 
 /**
  * Reset internal state. The next call to `parse` (Self::parse) will
@@ -2051,13 +2045,13 @@ TS_PACKAlefHandle ts_pack_parser_parse_incremental(TS_PACKAlefHandle this_,
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-void ts_pack_parser_reset(TS_PACKAlefHandle this_);
+void ts_pack_parser_reset(TsPackHandle this_);
 
 /**
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-TS_PACKAlefHandle ts_pack_parser_default(void);
+TsPackHandle ts_pack_parser_default(void);
 
 /**
  * Create a `Point` from a JSON string. Returns null on failure.
@@ -2065,7 +2059,7 @@ TS_PACKAlefHandle ts_pack_parser_default(void);
  * JSON string must be valid UTF-8 and null-terminated.
  * Returned handle must be freed with `ts_pack_point_free`.
  */
-TS_PACKAlefHandle ts_pack_point_from_json(const char *json);
+TsPackHandle ts_pack_point_from_json(const char *json);
 
 /**
  * Serialize a `Point` to a JSON string. Returns null on failure.
@@ -2073,28 +2067,28 @@ TS_PACKAlefHandle ts_pack_point_from_json(const char *json);
  * `handle` must be a valid, non-zero handle returned by a `ts_pack` function.
  * The returned string must be freed with `ts_pack_free_string`.
  */
-char *ts_pack_point_to_json(TS_PACKAlefHandle handle);
+char *ts_pack_point_to_json(TsPackHandle handle);
 
 /**
  * Free a `Point` handle.
  * # Safety
  * Handle must have been returned by this library, or be zero.
  */
-void ts_pack_point_free(TS_PACKAlefHandle handle);
+void ts_pack_point_free(TsPackHandle handle);
 
 /**
  * Get the `row` field from a `Point`.
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-uintptr_t ts_pack_point_row(TS_PACKAlefHandle handle);
+uintptr_t ts_pack_point_row(TsPackHandle handle);
 
 /**
  * Get the `column` field from a `Point`.
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-uintptr_t ts_pack_point_column(TS_PACKAlefHandle handle);
+uintptr_t ts_pack_point_column(TsPackHandle handle);
 
 /**
  * Create a `ProcessConfig` from a JSON string. Returns null on failure.
@@ -2102,7 +2096,7 @@ uintptr_t ts_pack_point_column(TS_PACKAlefHandle handle);
  * JSON string must be valid UTF-8 and null-terminated.
  * Returned handle must be freed with `ts_pack_process_config_free`.
  */
-TS_PACKAlefHandle ts_pack_process_config_from_json(const char *json);
+TsPackHandle ts_pack_process_config_from_json(const char *json);
 
 /**
  * Serialize a `ProcessConfig` to a JSON string. Returns null on failure.
@@ -2110,14 +2104,14 @@ TS_PACKAlefHandle ts_pack_process_config_from_json(const char *json);
  * `handle` must be a valid, non-zero handle returned by a `ts_pack` function.
  * The returned string must be freed with `ts_pack_free_string`.
  */
-char *ts_pack_process_config_to_json(TS_PACKAlefHandle handle);
+char *ts_pack_process_config_to_json(TsPackHandle handle);
 
 /**
  * Free a `ProcessConfig` handle.
  * # Safety
  * Handle must have been returned by this library, or be zero.
  */
-void ts_pack_process_config_free(TS_PACKAlefHandle handle);
+void ts_pack_process_config_free(TsPackHandle handle);
 
 /**
  * Get the `language` field from a `ProcessConfig`.
@@ -2126,7 +2120,7 @@ void ts_pack_process_config_free(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-char *ts_pack_process_config_language(TS_PACKAlefHandle handle);
+char *ts_pack_process_config_language(TsPackHandle handle);
 
 /**
  * Get the `features` field from a `ProcessConfig`.
@@ -2135,14 +2129,14 @@ char *ts_pack_process_config_language(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-char *ts_pack_process_config_features(TS_PACKAlefHandle handle);
+char *ts_pack_process_config_features(TsPackHandle handle);
 
 /**
  * Get the `chunk_max_size` field from a `ProcessConfig`.
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-uintptr_t ts_pack_process_config_chunk_max_size(TS_PACKAlefHandle handle);
+uintptr_t ts_pack_process_config_chunk_max_size(TsPackHandle handle);
 
 /**
  * Report whether the `chunk_max_size` field on a `ProcessConfig` is `Some`.
@@ -2155,14 +2149,14 @@ uintptr_t ts_pack_process_config_chunk_max_size(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-int32_t ts_pack_process_config_has_chunk_max_size(TS_PACKAlefHandle handle);
+int32_t ts_pack_process_config_has_chunk_max_size(TsPackHandle handle);
 
 /**
  * Get the `max_source_bytes` field from a `ProcessConfig`.
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-uintptr_t ts_pack_process_config_max_source_bytes(TS_PACKAlefHandle handle);
+uintptr_t ts_pack_process_config_max_source_bytes(TsPackHandle handle);
 
 /**
  * Report whether the `max_source_bytes` field on a `ProcessConfig` is `Some`.
@@ -2175,14 +2169,14 @@ uintptr_t ts_pack_process_config_max_source_bytes(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-int32_t ts_pack_process_config_has_max_source_bytes(TS_PACKAlefHandle handle);
+int32_t ts_pack_process_config_has_max_source_bytes(TsPackHandle handle);
 
 /**
  * Get the `parse_timeout_ms` field from a `ProcessConfig`.
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-uint64_t ts_pack_process_config_parse_timeout_ms(TS_PACKAlefHandle handle);
+uint64_t ts_pack_process_config_parse_timeout_ms(TsPackHandle handle);
 
 /**
  * Report whether the `parse_timeout_ms` field on a `ProcessConfig` is `Some`.
@@ -2195,21 +2189,21 @@ uint64_t ts_pack_process_config_parse_timeout_ms(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-int32_t ts_pack_process_config_has_parse_timeout_ms(TS_PACKAlefHandle handle);
+int32_t ts_pack_process_config_has_parse_timeout_ms(TsPackHandle handle);
 
 /**
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-TS_PACKAlefHandle ts_pack_process_config_default(void);
+TsPackHandle ts_pack_process_config_default(void);
 
 /**
  * Enable chunking with the given maximum chunk size in bytes.
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-TS_PACKAlefHandle ts_pack_process_config_with_chunking(TS_PACKAlefHandle this_,
-                                                       uintptr_t max_size);
+TsPackHandle ts_pack_process_config_with_chunking(TsPackHandle this_,
+                                                  uintptr_t max_size);
 
 /**
  * Enable every analysis feature, including data extraction.
@@ -2219,22 +2213,22 @@ TS_PACKAlefHandle ts_pack_process_config_with_chunking(TS_PACKAlefHandle this_,
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-TS_PACKAlefHandle ts_pack_process_config_all(TS_PACKAlefHandle this_);
+TsPackHandle ts_pack_process_config_all(TsPackHandle this_);
 
 /**
  * Disable all analysis features (only metrics computed).
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-TS_PACKAlefHandle ts_pack_process_config_minimal(TS_PACKAlefHandle this_);
+TsPackHandle ts_pack_process_config_minimal(TsPackHandle this_);
 
 /**
  * Enable or disable hierarchical data extraction for data-format files.
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-TS_PACKAlefHandle ts_pack_process_config_with_data_extraction(TS_PACKAlefHandle this_,
-                                                              int32_t enabled);
+TsPackHandle ts_pack_process_config_with_data_extraction(TsPackHandle this_,
+                                                         int32_t enabled);
 
 /**
  * Reject source longer than `max_bytes` instead of parsing it.
@@ -2244,8 +2238,8 @@ TS_PACKAlefHandle ts_pack_process_config_with_data_extraction(TS_PACKAlefHandle 
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-TS_PACKAlefHandle ts_pack_process_config_with_max_source_bytes(TS_PACKAlefHandle this_,
-                                                               uintptr_t max_bytes);
+TsPackHandle ts_pack_process_config_with_max_source_bytes(TsPackHandle this_,
+                                                          uintptr_t max_bytes);
 
 /**
  * Cancel the parse if it exceeds `timeout_ms` milliseconds of wall clock.
@@ -2255,8 +2249,8 @@ TS_PACKAlefHandle ts_pack_process_config_with_max_source_bytes(TS_PACKAlefHandle
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-TS_PACKAlefHandle ts_pack_process_config_with_parse_timeout_ms(TS_PACKAlefHandle this_,
-                                                               uint64_t timeout_ms);
+TsPackHandle ts_pack_process_config_with_parse_timeout_ms(TsPackHandle this_,
+                                                          uint64_t timeout_ms);
 
 /**
  * Check that the configured limits are usable before they drive a parse.
@@ -2270,7 +2264,7 @@ TS_PACKAlefHandle ts_pack_process_config_with_parse_timeout_ms(TS_PACKAlefHandle
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-int32_t ts_pack_process_config_validate(TS_PACKAlefHandle this_);
+int32_t ts_pack_process_config_validate(TsPackHandle this_);
 
 /**
  * Create a `ProcessResult` from a JSON string. Returns null on failure.
@@ -2278,7 +2272,7 @@ int32_t ts_pack_process_config_validate(TS_PACKAlefHandle this_);
  * JSON string must be valid UTF-8 and null-terminated.
  * Returned handle must be freed with `ts_pack_process_result_free`.
  */
-TS_PACKAlefHandle ts_pack_process_result_from_json(const char *json);
+TsPackHandle ts_pack_process_result_from_json(const char *json);
 
 /**
  * Serialize a `ProcessResult` to a JSON string. Returns null on failure.
@@ -2286,14 +2280,14 @@ TS_PACKAlefHandle ts_pack_process_result_from_json(const char *json);
  * `handle` must be a valid, non-zero handle returned by a `ts_pack` function.
  * The returned string must be freed with `ts_pack_free_string`.
  */
-char *ts_pack_process_result_to_json(TS_PACKAlefHandle handle);
+char *ts_pack_process_result_to_json(TsPackHandle handle);
 
 /**
  * Free a `ProcessResult` handle.
  * # Safety
  * Handle must have been returned by this library, or be zero.
  */
-void ts_pack_process_result_free(TS_PACKAlefHandle handle);
+void ts_pack_process_result_free(TsPackHandle handle);
 
 /**
  * Get the `language` field from a `ProcessResult`.
@@ -2302,7 +2296,7 @@ void ts_pack_process_result_free(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-char *ts_pack_process_result_language(TS_PACKAlefHandle handle);
+char *ts_pack_process_result_language(TsPackHandle handle);
 
 /**
  * Get the `metrics` field from a `ProcessResult`.
@@ -2311,7 +2305,7 @@ char *ts_pack_process_result_language(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-TS_PACKAlefHandle ts_pack_process_result_metrics(TS_PACKAlefHandle handle);
+TsPackHandle ts_pack_process_result_metrics(TsPackHandle handle);
 
 /**
  * Get the `structure` field from a `ProcessResult`.
@@ -2320,14 +2314,14 @@ TS_PACKAlefHandle ts_pack_process_result_metrics(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-char *ts_pack_process_result_structure(TS_PACKAlefHandle handle);
+char *ts_pack_process_result_structure(TsPackHandle handle);
 
 /**
  * Number of elements in the `structure` list. Returns 0 for `None` or an invalid handle.
  * # Safety
  * `handle` must be a valid handle returned by this library.
  */
-uintptr_t ts_pack_process_result_structure_len(TS_PACKAlefHandle handle);
+uintptr_t ts_pack_process_result_structure_len(TsPackHandle handle);
 
 /**
  * Get one element of the `structure` list as an owned `StructureItem` handle.
@@ -2337,8 +2331,8 @@ uintptr_t ts_pack_process_result_structure_len(TS_PACKAlefHandle handle);
  * # Safety
  * `handle` must be a valid handle returned by this library.
  */
-TS_PACKAlefHandle ts_pack_process_result_structure_get(TS_PACKAlefHandle handle,
-                                                       uintptr_t index);
+TsPackHandle ts_pack_process_result_structure_get(TsPackHandle handle,
+                                                  uintptr_t index);
 
 /**
  * Get the `imports` field from a `ProcessResult`.
@@ -2347,14 +2341,14 @@ TS_PACKAlefHandle ts_pack_process_result_structure_get(TS_PACKAlefHandle handle,
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-char *ts_pack_process_result_imports(TS_PACKAlefHandle handle);
+char *ts_pack_process_result_imports(TsPackHandle handle);
 
 /**
  * Number of elements in the `imports` list. Returns 0 for `None` or an invalid handle.
  * # Safety
  * `handle` must be a valid handle returned by this library.
  */
-uintptr_t ts_pack_process_result_imports_len(TS_PACKAlefHandle handle);
+uintptr_t ts_pack_process_result_imports_len(TsPackHandle handle);
 
 /**
  * Get one element of the `imports` list as an owned `ImportInfo` handle.
@@ -2364,8 +2358,8 @@ uintptr_t ts_pack_process_result_imports_len(TS_PACKAlefHandle handle);
  * # Safety
  * `handle` must be a valid handle returned by this library.
  */
-TS_PACKAlefHandle ts_pack_process_result_imports_get(TS_PACKAlefHandle handle,
-                                                     uintptr_t index);
+TsPackHandle ts_pack_process_result_imports_get(TsPackHandle handle,
+                                                uintptr_t index);
 
 /**
  * Get the `exports` field from a `ProcessResult`.
@@ -2374,14 +2368,14 @@ TS_PACKAlefHandle ts_pack_process_result_imports_get(TS_PACKAlefHandle handle,
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-char *ts_pack_process_result_exports(TS_PACKAlefHandle handle);
+char *ts_pack_process_result_exports(TsPackHandle handle);
 
 /**
  * Number of elements in the `exports` list. Returns 0 for `None` or an invalid handle.
  * # Safety
  * `handle` must be a valid handle returned by this library.
  */
-uintptr_t ts_pack_process_result_exports_len(TS_PACKAlefHandle handle);
+uintptr_t ts_pack_process_result_exports_len(TsPackHandle handle);
 
 /**
  * Get one element of the `exports` list as an owned `ExportInfo` handle.
@@ -2391,8 +2385,8 @@ uintptr_t ts_pack_process_result_exports_len(TS_PACKAlefHandle handle);
  * # Safety
  * `handle` must be a valid handle returned by this library.
  */
-TS_PACKAlefHandle ts_pack_process_result_exports_get(TS_PACKAlefHandle handle,
-                                                     uintptr_t index);
+TsPackHandle ts_pack_process_result_exports_get(TsPackHandle handle,
+                                                uintptr_t index);
 
 /**
  * Get the `comments` field from a `ProcessResult`.
@@ -2401,14 +2395,14 @@ TS_PACKAlefHandle ts_pack_process_result_exports_get(TS_PACKAlefHandle handle,
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-char *ts_pack_process_result_comments(TS_PACKAlefHandle handle);
+char *ts_pack_process_result_comments(TsPackHandle handle);
 
 /**
  * Number of elements in the `comments` list. Returns 0 for `None` or an invalid handle.
  * # Safety
  * `handle` must be a valid handle returned by this library.
  */
-uintptr_t ts_pack_process_result_comments_len(TS_PACKAlefHandle handle);
+uintptr_t ts_pack_process_result_comments_len(TsPackHandle handle);
 
 /**
  * Get one element of the `comments` list as an owned `CommentInfo` handle.
@@ -2418,8 +2412,8 @@ uintptr_t ts_pack_process_result_comments_len(TS_PACKAlefHandle handle);
  * # Safety
  * `handle` must be a valid handle returned by this library.
  */
-TS_PACKAlefHandle ts_pack_process_result_comments_get(TS_PACKAlefHandle handle,
-                                                      uintptr_t index);
+TsPackHandle ts_pack_process_result_comments_get(TsPackHandle handle,
+                                                 uintptr_t index);
 
 /**
  * Get the `docstrings` field from a `ProcessResult`.
@@ -2428,14 +2422,14 @@ TS_PACKAlefHandle ts_pack_process_result_comments_get(TS_PACKAlefHandle handle,
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-char *ts_pack_process_result_docstrings(TS_PACKAlefHandle handle);
+char *ts_pack_process_result_docstrings(TsPackHandle handle);
 
 /**
  * Number of elements in the `docstrings` list. Returns 0 for `None` or an invalid handle.
  * # Safety
  * `handle` must be a valid handle returned by this library.
  */
-uintptr_t ts_pack_process_result_docstrings_len(TS_PACKAlefHandle handle);
+uintptr_t ts_pack_process_result_docstrings_len(TsPackHandle handle);
 
 /**
  * Get one element of the `docstrings` list as an owned `DocstringInfo` handle.
@@ -2445,8 +2439,8 @@ uintptr_t ts_pack_process_result_docstrings_len(TS_PACKAlefHandle handle);
  * # Safety
  * `handle` must be a valid handle returned by this library.
  */
-TS_PACKAlefHandle ts_pack_process_result_docstrings_get(TS_PACKAlefHandle handle,
-                                                        uintptr_t index);
+TsPackHandle ts_pack_process_result_docstrings_get(TsPackHandle handle,
+                                                   uintptr_t index);
 
 /**
  * Get the `symbols` field from a `ProcessResult`.
@@ -2455,14 +2449,14 @@ TS_PACKAlefHandle ts_pack_process_result_docstrings_get(TS_PACKAlefHandle handle
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-char *ts_pack_process_result_symbols(TS_PACKAlefHandle handle);
+char *ts_pack_process_result_symbols(TsPackHandle handle);
 
 /**
  * Number of elements in the `symbols` list. Returns 0 for `None` or an invalid handle.
  * # Safety
  * `handle` must be a valid handle returned by this library.
  */
-uintptr_t ts_pack_process_result_symbols_len(TS_PACKAlefHandle handle);
+uintptr_t ts_pack_process_result_symbols_len(TsPackHandle handle);
 
 /**
  * Get one element of the `symbols` list as an owned `SymbolInfo` handle.
@@ -2472,8 +2466,8 @@ uintptr_t ts_pack_process_result_symbols_len(TS_PACKAlefHandle handle);
  * # Safety
  * `handle` must be a valid handle returned by this library.
  */
-TS_PACKAlefHandle ts_pack_process_result_symbols_get(TS_PACKAlefHandle handle,
-                                                     uintptr_t index);
+TsPackHandle ts_pack_process_result_symbols_get(TsPackHandle handle,
+                                                uintptr_t index);
 
 /**
  * Get the `diagnostics` field from a `ProcessResult`.
@@ -2482,14 +2476,14 @@ TS_PACKAlefHandle ts_pack_process_result_symbols_get(TS_PACKAlefHandle handle,
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-char *ts_pack_process_result_diagnostics(TS_PACKAlefHandle handle);
+char *ts_pack_process_result_diagnostics(TsPackHandle handle);
 
 /**
  * Number of elements in the `diagnostics` list. Returns 0 for `None` or an invalid handle.
  * # Safety
  * `handle` must be a valid handle returned by this library.
  */
-uintptr_t ts_pack_process_result_diagnostics_len(TS_PACKAlefHandle handle);
+uintptr_t ts_pack_process_result_diagnostics_len(TsPackHandle handle);
 
 /**
  * Get one element of the `diagnostics` list as an owned `Diagnostic` handle.
@@ -2499,8 +2493,8 @@ uintptr_t ts_pack_process_result_diagnostics_len(TS_PACKAlefHandle handle);
  * # Safety
  * `handle` must be a valid handle returned by this library.
  */
-TS_PACKAlefHandle ts_pack_process_result_diagnostics_get(TS_PACKAlefHandle handle,
-                                                         uintptr_t index);
+TsPackHandle ts_pack_process_result_diagnostics_get(TsPackHandle handle,
+                                                    uintptr_t index);
 
 /**
  * Get the `chunks` field from a `ProcessResult`.
@@ -2509,14 +2503,14 @@ TS_PACKAlefHandle ts_pack_process_result_diagnostics_get(TS_PACKAlefHandle handl
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-char *ts_pack_process_result_chunks(TS_PACKAlefHandle handle);
+char *ts_pack_process_result_chunks(TsPackHandle handle);
 
 /**
  * Number of elements in the `chunks` list. Returns 0 for `None` or an invalid handle.
  * # Safety
  * `handle` must be a valid handle returned by this library.
  */
-uintptr_t ts_pack_process_result_chunks_len(TS_PACKAlefHandle handle);
+uintptr_t ts_pack_process_result_chunks_len(TsPackHandle handle);
 
 /**
  * Get one element of the `chunks` list as an owned `CodeChunk` handle.
@@ -2526,8 +2520,8 @@ uintptr_t ts_pack_process_result_chunks_len(TS_PACKAlefHandle handle);
  * # Safety
  * `handle` must be a valid handle returned by this library.
  */
-TS_PACKAlefHandle ts_pack_process_result_chunks_get(TS_PACKAlefHandle handle,
-                                                    uintptr_t index);
+TsPackHandle ts_pack_process_result_chunks_get(TsPackHandle handle,
+                                               uintptr_t index);
 
 /**
  * Get the `data` field from a `ProcessResult`.
@@ -2536,7 +2530,7 @@ TS_PACKAlefHandle ts_pack_process_result_chunks_get(TS_PACKAlefHandle handle,
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-TS_PACKAlefHandle ts_pack_process_result_data(TS_PACKAlefHandle handle);
+TsPackHandle ts_pack_process_result_data(TsPackHandle handle);
 
 /**
  * Create a `Span` from a JSON string. Returns null on failure.
@@ -2544,7 +2538,7 @@ TS_PACKAlefHandle ts_pack_process_result_data(TS_PACKAlefHandle handle);
  * JSON string must be valid UTF-8 and null-terminated.
  * Returned handle must be freed with `ts_pack_span_free`.
  */
-TS_PACKAlefHandle ts_pack_span_from_json(const char *json);
+TsPackHandle ts_pack_span_from_json(const char *json);
 
 /**
  * Serialize a `Span` to a JSON string. Returns null on failure.
@@ -2552,56 +2546,56 @@ TS_PACKAlefHandle ts_pack_span_from_json(const char *json);
  * `handle` must be a valid, non-zero handle returned by a `ts_pack` function.
  * The returned string must be freed with `ts_pack_free_string`.
  */
-char *ts_pack_span_to_json(TS_PACKAlefHandle handle);
+char *ts_pack_span_to_json(TsPackHandle handle);
 
 /**
  * Free a `Span` handle.
  * # Safety
  * Handle must have been returned by this library, or be zero.
  */
-void ts_pack_span_free(TS_PACKAlefHandle handle);
+void ts_pack_span_free(TsPackHandle handle);
 
 /**
  * Get the `start_byte` field from a `Span`.
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-uintptr_t ts_pack_span_start_byte(TS_PACKAlefHandle handle);
+uintptr_t ts_pack_span_start_byte(TsPackHandle handle);
 
 /**
  * Get the `end_byte` field from a `Span`.
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-uintptr_t ts_pack_span_end_byte(TS_PACKAlefHandle handle);
+uintptr_t ts_pack_span_end_byte(TsPackHandle handle);
 
 /**
  * Get the `start_line` field from a `Span`.
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-uintptr_t ts_pack_span_start_line(TS_PACKAlefHandle handle);
+uintptr_t ts_pack_span_start_line(TsPackHandle handle);
 
 /**
  * Get the `start_column` field from a `Span`.
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-uintptr_t ts_pack_span_start_column(TS_PACKAlefHandle handle);
+uintptr_t ts_pack_span_start_column(TsPackHandle handle);
 
 /**
  * Get the `end_line` field from a `Span`.
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-uintptr_t ts_pack_span_end_line(TS_PACKAlefHandle handle);
+uintptr_t ts_pack_span_end_line(TsPackHandle handle);
 
 /**
  * Get the `end_column` field from a `Span`.
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-uintptr_t ts_pack_span_end_column(TS_PACKAlefHandle handle);
+uintptr_t ts_pack_span_end_column(TsPackHandle handle);
 
 /**
  * Create a `StructureItem` from a JSON string. Returns null on failure.
@@ -2609,7 +2603,7 @@ uintptr_t ts_pack_span_end_column(TS_PACKAlefHandle handle);
  * JSON string must be valid UTF-8 and null-terminated.
  * Returned handle must be freed with `ts_pack_structure_item_free`.
  */
-TS_PACKAlefHandle ts_pack_structure_item_from_json(const char *json);
+TsPackHandle ts_pack_structure_item_from_json(const char *json);
 
 /**
  * Serialize a `StructureItem` to a JSON string. Returns null on failure.
@@ -2617,14 +2611,14 @@ TS_PACKAlefHandle ts_pack_structure_item_from_json(const char *json);
  * `handle` must be a valid, non-zero handle returned by a `ts_pack` function.
  * The returned string must be freed with `ts_pack_free_string`.
  */
-char *ts_pack_structure_item_to_json(TS_PACKAlefHandle handle);
+char *ts_pack_structure_item_to_json(TsPackHandle handle);
 
 /**
  * Free a `StructureItem` handle.
  * # Safety
  * Handle must have been returned by this library, or be zero.
  */
-void ts_pack_structure_item_free(TS_PACKAlefHandle handle);
+void ts_pack_structure_item_free(TsPackHandle handle);
 
 /**
  * Get the `kind` field from a `StructureItem`.
@@ -2633,7 +2627,7 @@ void ts_pack_structure_item_free(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-TS_PACKAlefHandle ts_pack_structure_item_kind(TS_PACKAlefHandle handle);
+TsPackHandle ts_pack_structure_item_kind(TsPackHandle handle);
 
 /**
  * Get the `name` field from a `StructureItem`.
@@ -2642,7 +2636,7 @@ TS_PACKAlefHandle ts_pack_structure_item_kind(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-char *ts_pack_structure_item_name(TS_PACKAlefHandle handle);
+char *ts_pack_structure_item_name(TsPackHandle handle);
 
 /**
  * Get the `visibility` field from a `StructureItem`.
@@ -2651,7 +2645,7 @@ char *ts_pack_structure_item_name(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-char *ts_pack_structure_item_visibility(TS_PACKAlefHandle handle);
+char *ts_pack_structure_item_visibility(TsPackHandle handle);
 
 /**
  * Get the `span` field from a `StructureItem`.
@@ -2660,7 +2654,7 @@ char *ts_pack_structure_item_visibility(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-TS_PACKAlefHandle ts_pack_structure_item_span(TS_PACKAlefHandle handle);
+TsPackHandle ts_pack_structure_item_span(TsPackHandle handle);
 
 /**
  * Get the `children` field from a `StructureItem`.
@@ -2669,14 +2663,14 @@ TS_PACKAlefHandle ts_pack_structure_item_span(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-char *ts_pack_structure_item_children(TS_PACKAlefHandle handle);
+char *ts_pack_structure_item_children(TsPackHandle handle);
 
 /**
  * Number of elements in the `children` list. Returns 0 for `None` or an invalid handle.
  * # Safety
  * `handle` must be a valid handle returned by this library.
  */
-uintptr_t ts_pack_structure_item_children_len(TS_PACKAlefHandle handle);
+uintptr_t ts_pack_structure_item_children_len(TsPackHandle handle);
 
 /**
  * Get one element of the `children` list as an owned `StructureItem` handle.
@@ -2686,8 +2680,8 @@ uintptr_t ts_pack_structure_item_children_len(TS_PACKAlefHandle handle);
  * # Safety
  * `handle` must be a valid handle returned by this library.
  */
-TS_PACKAlefHandle ts_pack_structure_item_children_get(TS_PACKAlefHandle handle,
-                                                      uintptr_t index);
+TsPackHandle ts_pack_structure_item_children_get(TsPackHandle handle,
+                                                 uintptr_t index);
 
 /**
  * Get the `decorators` field from a `StructureItem`.
@@ -2696,7 +2690,7 @@ TS_PACKAlefHandle ts_pack_structure_item_children_get(TS_PACKAlefHandle handle,
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-char *ts_pack_structure_item_decorators(TS_PACKAlefHandle handle);
+char *ts_pack_structure_item_decorators(TsPackHandle handle);
 
 /**
  * Get the `doc_comment` field from a `StructureItem`.
@@ -2705,7 +2699,7 @@ char *ts_pack_structure_item_decorators(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-char *ts_pack_structure_item_doc_comment(TS_PACKAlefHandle handle);
+char *ts_pack_structure_item_doc_comment(TsPackHandle handle);
 
 /**
  * Get the `signature` field from a `StructureItem`.
@@ -2714,7 +2708,7 @@ char *ts_pack_structure_item_doc_comment(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-char *ts_pack_structure_item_signature(TS_PACKAlefHandle handle);
+char *ts_pack_structure_item_signature(TsPackHandle handle);
 
 /**
  * Get the `body_span` field from a `StructureItem`.
@@ -2723,7 +2717,7 @@ char *ts_pack_structure_item_signature(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-TS_PACKAlefHandle ts_pack_structure_item_body_span(TS_PACKAlefHandle handle);
+TsPackHandle ts_pack_structure_item_body_span(TsPackHandle handle);
 
 /**
  * Create a `SymbolInfo` from a JSON string. Returns null on failure.
@@ -2731,7 +2725,7 @@ TS_PACKAlefHandle ts_pack_structure_item_body_span(TS_PACKAlefHandle handle);
  * JSON string must be valid UTF-8 and null-terminated.
  * Returned handle must be freed with `ts_pack_symbol_info_free`.
  */
-TS_PACKAlefHandle ts_pack_symbol_info_from_json(const char *json);
+TsPackHandle ts_pack_symbol_info_from_json(const char *json);
 
 /**
  * Serialize a `SymbolInfo` to a JSON string. Returns null on failure.
@@ -2739,14 +2733,14 @@ TS_PACKAlefHandle ts_pack_symbol_info_from_json(const char *json);
  * `handle` must be a valid, non-zero handle returned by a `ts_pack` function.
  * The returned string must be freed with `ts_pack_free_string`.
  */
-char *ts_pack_symbol_info_to_json(TS_PACKAlefHandle handle);
+char *ts_pack_symbol_info_to_json(TsPackHandle handle);
 
 /**
  * Free a `SymbolInfo` handle.
  * # Safety
  * Handle must have been returned by this library, or be zero.
  */
-void ts_pack_symbol_info_free(TS_PACKAlefHandle handle);
+void ts_pack_symbol_info_free(TsPackHandle handle);
 
 /**
  * Get the `name` field from a `SymbolInfo`.
@@ -2755,7 +2749,7 @@ void ts_pack_symbol_info_free(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-char *ts_pack_symbol_info_name(TS_PACKAlefHandle handle);
+char *ts_pack_symbol_info_name(TsPackHandle handle);
 
 /**
  * Get the `kind` field from a `SymbolInfo`.
@@ -2764,7 +2758,7 @@ char *ts_pack_symbol_info_name(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-TS_PACKAlefHandle ts_pack_symbol_info_kind(TS_PACKAlefHandle handle);
+TsPackHandle ts_pack_symbol_info_kind(TsPackHandle handle);
 
 /**
  * Get the `span` field from a `SymbolInfo`.
@@ -2773,7 +2767,7 @@ TS_PACKAlefHandle ts_pack_symbol_info_kind(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-TS_PACKAlefHandle ts_pack_symbol_info_span(TS_PACKAlefHandle handle);
+TsPackHandle ts_pack_symbol_info_span(TsPackHandle handle);
 
 /**
  * Get the `type_annotation` field from a `SymbolInfo`.
@@ -2782,7 +2776,7 @@ TS_PACKAlefHandle ts_pack_symbol_info_span(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-char *ts_pack_symbol_info_type_annotation(TS_PACKAlefHandle handle);
+char *ts_pack_symbol_info_type_annotation(TsPackHandle handle);
 
 /**
  * Get the `doc` field from a `SymbolInfo`.
@@ -2791,14 +2785,14 @@ char *ts_pack_symbol_info_type_annotation(TS_PACKAlefHandle handle);
  * # Safety
  * Pointer must be a valid handle returned by this library.
  */
-char *ts_pack_symbol_info_doc(TS_PACKAlefHandle handle);
+char *ts_pack_symbol_info_doc(TsPackHandle handle);
 
 /**
  * Free a `Tree` handle.
  * # Safety
  * Handle must have been returned by this library, or be zero.
  */
-void ts_pack_tree_free(TS_PACKAlefHandle handle);
+void ts_pack_tree_free(TsPackHandle handle);
 
 /**
  * Return an edited copy for use with `Parser.parse_incremental`.
@@ -2809,36 +2803,36 @@ void ts_pack_tree_free(TS_PACKAlefHandle handle);
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-TS_PACKAlefHandle ts_pack_tree_edited(TS_PACKAlefHandle this_,
-                                      TS_PACKAlefHandle edit);
+TsPackHandle ts_pack_tree_edited(TsPackHandle this_,
+                                 TsPackHandle edit);
 
 /**
  * Return the root `Node` of this tree.
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-TS_PACKAlefHandle ts_pack_tree_root_node(TS_PACKAlefHandle this_);
+TsPackHandle ts_pack_tree_root_node(TsPackHandle this_);
 
 /**
  * Return a `TreeCursor` positioned at the root.
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-TS_PACKAlefHandle ts_pack_tree_walk(TS_PACKAlefHandle this_);
+TsPackHandle ts_pack_tree_walk(TsPackHandle this_);
 
 /**
  * Free a `TreeCursor` handle.
  * # Safety
  * Handle must have been returned by this library, or be zero.
  */
-void ts_pack_tree_cursor_free(TS_PACKAlefHandle handle);
+void ts_pack_tree_cursor_free(TsPackHandle handle);
 
 /**
  * Return the `Node` at the cursor's current position.
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-TS_PACKAlefHandle ts_pack_tree_cursor_node(TS_PACKAlefHandle this_);
+TsPackHandle ts_pack_tree_cursor_node(TsPackHandle this_);
 
 /**
  * Move the cursor to the first child of the current node.
@@ -2846,7 +2840,7 @@ TS_PACKAlefHandle ts_pack_tree_cursor_node(TS_PACKAlefHandle this_);
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-int32_t ts_pack_tree_cursor_goto_first_child(TS_PACKAlefHandle this_);
+int32_t ts_pack_tree_cursor_goto_first_child(TsPackHandle this_);
 
 /**
  * Move the cursor to the parent of the current node.
@@ -2854,7 +2848,7 @@ int32_t ts_pack_tree_cursor_goto_first_child(TS_PACKAlefHandle this_);
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-int32_t ts_pack_tree_cursor_goto_parent(TS_PACKAlefHandle this_);
+int32_t ts_pack_tree_cursor_goto_parent(TsPackHandle this_);
 
 /**
  * Move the cursor to the next sibling of the current node.
@@ -2862,14 +2856,14 @@ int32_t ts_pack_tree_cursor_goto_parent(TS_PACKAlefHandle this_);
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-int32_t ts_pack_tree_cursor_goto_next_sibling(TS_PACKAlefHandle this_);
+int32_t ts_pack_tree_cursor_goto_next_sibling(TsPackHandle this_);
 
 /**
  * Return the field name for the current node, if any.
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-char *ts_pack_tree_cursor_field_name(TS_PACKAlefHandle this_);
+char *ts_pack_tree_cursor_field_name(TsPackHandle this_);
 
 /**
  * Convert an integer to a `CommentKind` variant. Returns -1 on invalid input.
@@ -2996,7 +2990,7 @@ int32_t ts_pack_symbol_kind_from_str(const char *name);
  * # Safety
  * Handle must have been returned by this library, or be zero.
  */
-void ts_pack_comment_kind_free(TS_PACKAlefHandle handle);
+void ts_pack_comment_kind_free(TsPackHandle handle);
 
 /**
  * Serialize a `CommentKind` to a JSON string. Returns null on failure.
@@ -3004,7 +2998,7 @@ void ts_pack_comment_kind_free(TS_PACKAlefHandle handle);
  * `handle` must be a valid, non-zero handle returned by a `ts_pack` function.
  * The returned string must be freed with `ts_pack_free_string`.
  */
-char *ts_pack_comment_kind_to_json(TS_PACKAlefHandle handle);
+char *ts_pack_comment_kind_to_json(TsPackHandle handle);
 
 /**
  * Render a `CommentKind` as its string representation
@@ -3014,14 +3008,14 @@ char *ts_pack_comment_kind_to_json(TS_PACKAlefHandle handle);
  * `handle` must be a valid, non-zero handle returned by a `ts_pack` function.
  * The returned string must be freed with `ts_pack_free_string`.
  */
-char *ts_pack_comment_kind_to_string(TS_PACKAlefHandle handle);
+char *ts_pack_comment_kind_to_string(TsPackHandle handle);
 
 /**
  * Free a `DataNodeKind` handle.
  * # Safety
  * Handle must have been returned by this library, or be zero.
  */
-void ts_pack_data_node_kind_free(TS_PACKAlefHandle handle);
+void ts_pack_data_node_kind_free(TsPackHandle handle);
 
 /**
  * Serialize a `DataNodeKind` to a JSON string. Returns null on failure.
@@ -3029,7 +3023,7 @@ void ts_pack_data_node_kind_free(TS_PACKAlefHandle handle);
  * `handle` must be a valid, non-zero handle returned by a `ts_pack` function.
  * The returned string must be freed with `ts_pack_free_string`.
  */
-char *ts_pack_data_node_kind_to_json(TS_PACKAlefHandle handle);
+char *ts_pack_data_node_kind_to_json(TsPackHandle handle);
 
 /**
  * Render a `DataNodeKind` as its string representation
@@ -3039,14 +3033,14 @@ char *ts_pack_data_node_kind_to_json(TS_PACKAlefHandle handle);
  * `handle` must be a valid, non-zero handle returned by a `ts_pack` function.
  * The returned string must be freed with `ts_pack_free_string`.
  */
-char *ts_pack_data_node_kind_to_string(TS_PACKAlefHandle handle);
+char *ts_pack_data_node_kind_to_string(TsPackHandle handle);
 
 /**
  * Free a `DiagnosticSeverity` handle.
  * # Safety
  * Handle must have been returned by this library, or be zero.
  */
-void ts_pack_diagnostic_severity_free(TS_PACKAlefHandle handle);
+void ts_pack_diagnostic_severity_free(TsPackHandle handle);
 
 /**
  * Serialize a `DiagnosticSeverity` to a JSON string. Returns null on failure.
@@ -3054,7 +3048,7 @@ void ts_pack_diagnostic_severity_free(TS_PACKAlefHandle handle);
  * `handle` must be a valid, non-zero handle returned by a `ts_pack` function.
  * The returned string must be freed with `ts_pack_free_string`.
  */
-char *ts_pack_diagnostic_severity_to_json(TS_PACKAlefHandle handle);
+char *ts_pack_diagnostic_severity_to_json(TsPackHandle handle);
 
 /**
  * Render a `DiagnosticSeverity` as its string representation
@@ -3064,14 +3058,14 @@ char *ts_pack_diagnostic_severity_to_json(TS_PACKAlefHandle handle);
  * `handle` must be a valid, non-zero handle returned by a `ts_pack` function.
  * The returned string must be freed with `ts_pack_free_string`.
  */
-char *ts_pack_diagnostic_severity_to_string(TS_PACKAlefHandle handle);
+char *ts_pack_diagnostic_severity_to_string(TsPackHandle handle);
 
 /**
  * Free a `DocstringFormat` handle.
  * # Safety
  * Handle must have been returned by this library, or be zero.
  */
-void ts_pack_docstring_format_free(TS_PACKAlefHandle handle);
+void ts_pack_docstring_format_free(TsPackHandle handle);
 
 /**
  * Serialize a `DocstringFormat` to a JSON string. Returns null on failure.
@@ -3079,7 +3073,7 @@ void ts_pack_docstring_format_free(TS_PACKAlefHandle handle);
  * `handle` must be a valid, non-zero handle returned by a `ts_pack` function.
  * The returned string must be freed with `ts_pack_free_string`.
  */
-char *ts_pack_docstring_format_to_json(TS_PACKAlefHandle handle);
+char *ts_pack_docstring_format_to_json(TsPackHandle handle);
 
 /**
  * Render a `DocstringFormat` as its string representation
@@ -3089,14 +3083,14 @@ char *ts_pack_docstring_format_to_json(TS_PACKAlefHandle handle);
  * `handle` must be a valid, non-zero handle returned by a `ts_pack` function.
  * The returned string must be freed with `ts_pack_free_string`.
  */
-char *ts_pack_docstring_format_to_string(TS_PACKAlefHandle handle);
+char *ts_pack_docstring_format_to_string(TsPackHandle handle);
 
 /**
  * Free a `ExportKind` handle.
  * # Safety
  * Handle must have been returned by this library, or be zero.
  */
-void ts_pack_export_kind_free(TS_PACKAlefHandle handle);
+void ts_pack_export_kind_free(TsPackHandle handle);
 
 /**
  * Serialize a `ExportKind` to a JSON string. Returns null on failure.
@@ -3104,7 +3098,7 @@ void ts_pack_export_kind_free(TS_PACKAlefHandle handle);
  * `handle` must be a valid, non-zero handle returned by a `ts_pack` function.
  * The returned string must be freed with `ts_pack_free_string`.
  */
-char *ts_pack_export_kind_to_json(TS_PACKAlefHandle handle);
+char *ts_pack_export_kind_to_json(TsPackHandle handle);
 
 /**
  * Render a `ExportKind` as its string representation
@@ -3114,14 +3108,14 @@ char *ts_pack_export_kind_to_json(TS_PACKAlefHandle handle);
  * `handle` must be a valid, non-zero handle returned by a `ts_pack` function.
  * The returned string must be freed with `ts_pack_free_string`.
  */
-char *ts_pack_export_kind_to_string(TS_PACKAlefHandle handle);
+char *ts_pack_export_kind_to_string(TsPackHandle handle);
 
 /**
  * Free a `StructureKind` handle.
  * # Safety
  * Handle must have been returned by this library, or be zero.
  */
-void ts_pack_structure_kind_free(TS_PACKAlefHandle handle);
+void ts_pack_structure_kind_free(TsPackHandle handle);
 
 /**
  * Serialize a `StructureKind` to a JSON string. Returns null on failure.
@@ -3129,7 +3123,7 @@ void ts_pack_structure_kind_free(TS_PACKAlefHandle handle);
  * `handle` must be a valid, non-zero handle returned by a `ts_pack` function.
  * The returned string must be freed with `ts_pack_free_string`.
  */
-char *ts_pack_structure_kind_to_json(TS_PACKAlefHandle handle);
+char *ts_pack_structure_kind_to_json(TsPackHandle handle);
 
 /**
  * Render a `StructureKind` as its string representation
@@ -3139,14 +3133,14 @@ char *ts_pack_structure_kind_to_json(TS_PACKAlefHandle handle);
  * `handle` must be a valid, non-zero handle returned by a `ts_pack` function.
  * The returned string must be freed with `ts_pack_free_string`.
  */
-char *ts_pack_structure_kind_to_string(TS_PACKAlefHandle handle);
+char *ts_pack_structure_kind_to_string(TsPackHandle handle);
 
 /**
  * Free a `SymbolKind` handle.
  * # Safety
  * Handle must have been returned by this library, or be zero.
  */
-void ts_pack_symbol_kind_free(TS_PACKAlefHandle handle);
+void ts_pack_symbol_kind_free(TsPackHandle handle);
 
 /**
  * Serialize a `SymbolKind` to a JSON string. Returns null on failure.
@@ -3154,7 +3148,7 @@ void ts_pack_symbol_kind_free(TS_PACKAlefHandle handle);
  * `handle` must be a valid, non-zero handle returned by a `ts_pack` function.
  * The returned string must be freed with `ts_pack_free_string`.
  */
-char *ts_pack_symbol_kind_to_json(TS_PACKAlefHandle handle);
+char *ts_pack_symbol_kind_to_json(TsPackHandle handle);
 
 /**
  * Render a `SymbolKind` as its string representation
@@ -3164,7 +3158,7 @@ char *ts_pack_symbol_kind_to_json(TS_PACKAlefHandle handle);
  * `handle` must be a valid, non-zero handle returned by a `ts_pack` function.
  * The returned string must be freed with `ts_pack_free_string`.
  */
-char *ts_pack_symbol_kind_to_string(TS_PACKAlefHandle handle);
+char *ts_pack_symbol_kind_to_string(TsPackHandle handle);
 
 /**
  * Detect language name from a file path or extension.
@@ -3391,11 +3385,14 @@ char *ts_pack_get_injections_query(const char *language);
 uintptr_t ts_pack_get_injections_query_len(const char *_language);
 
 /**
- * Get a tree-sitter `Language` by name using a default `Pack`.
+ * Get a tree-sitter `Language` by name using a shared default `Pack`.
  *
  * A compatibility entry point required by the generated Python `Parser` capsule
  * constructor. Prefer `Pack.language` when you own a configured pack; the
  * WebAssembly target exposes only this free function.
+ *
+ * A loaded grammar is kept for later calls. The shared pack is replaced when the
+ * cache or parser directory named by the environment changes.
  * \note Returns any error `Pack.language` can return.
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
@@ -3474,7 +3471,7 @@ uintptr_t ts_pack_get_tags_query_len(const char *_language);
  * assert!(source.source_hash.starts_with("blake3:"));
  * \endcode
  */
-TS_PACKAlefHandle ts_pack_language_source(const char *name);
+TsPackHandle ts_pack_language_source(const char *name);
 
 /**
  * Return the embedded grammar identity for every known language, sorted by name.
@@ -3524,7 +3521,7 @@ uintptr_t ts_pack_manifest_groups_len(void);
 
 #if (defined(TS_PACK_FEATURE_DOWNLOAD) || !defined(TS_PACK_FEATURE_DOWNLOAD))
 /**
- * Return all language names available in the remote manifest (426).
+ * Return all language names available in the remote manifest.
  *
  * Delegates to a default `Pack`; use `Pack.manifest_languages` to respect a
  * custom cache directory.
@@ -3557,20 +3554,21 @@ uintptr_t ts_pack_manifest_languages_len(void);
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-TS_PACKAlefHandle ts_pack_pack_with_config(TS_PACKAlefHandle config);
+TsPackHandle ts_pack_pack_with_config(TsPackHandle config);
 
 /**
- * Process source code with a default `Pack`.
+ * Process source code with a shared default `Pack`.
  *
  * A compatibility entry point for the generated e2e harness and for callers that
- * do not need an explicit pack. It constructs a default `Pack` per call; prefer
- * `Pack.process` when you own a configured pack. Every other operation now
- * requires a `Pack`. The WebAssembly target exposes only this free function.
+ * do not need an explicit pack. A grammar is loaded once and kept for later
+ * calls, as with `get_language`; prefer `Pack.process` when you own a
+ * configured pack. Every other operation now requires a `Pack`. The WebAssembly
+ * target exposes only this free function.
  * \note Returns any error `Pack.process` can return.
  * \note SAFETY: Caller must ensure all pointer arguments are valid or null. Returned pointers must be
  * freed with the appropriate free function.
  */
-TS_PACKAlefHandle ts_pack_process(const char *source,
-                                  TS_PACKAlefHandle config);
+TsPackHandle ts_pack_process(const char *source,
+                             TsPackHandle config);
 
 #endif  /* TS_PACK_H */

@@ -2,10 +2,10 @@
 
 Exercises the configured Homebrew formulae from tap `xberg-io/homebrew-tap` at the workspace release version.
 
-| Formula     | Purpose                                                    |
-| ----------- | ---------------------------------------------------------- |
-| `ts-pack`   | CLI binary: tree-sitter language pack parser manager       |
-| `libts-pack` | Shared library: C FFI for embedding in other languages    |
+| Formula      | Purpose                                                |
+| ------------ | ------------------------------------------------------ |
+| `ts-pack`    | CLI binary: tree-sitter language pack parser manager   |
+| `libts-pack` | Shared library: C FFI for embedding in other languages |
 
 ## Running
 

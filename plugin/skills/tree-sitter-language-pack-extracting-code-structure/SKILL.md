@@ -5,15 +5,15 @@ name: tree-sitter-language-pack-extracting-code-structure
 
 <!--
 AI-RULEZ :: GENERATED FILE — DO NOT EDIT
-Content-Hash: blake3:37ca428dc02528dd6b80a436ec90fe52943873777bd349dda27ff5f5c01264c6
-Source-Hash: blake3:76b82a9d3a5069db7e57e559da674b5fc484c42ae5ba220394b5d3ec7b5cce8f
+Content-Hash: blake3:43904bfdc4fef8abea9e3594e6619661e26a271039c7b2f362ec88ac701a8900
+Source-Hash: blake3:d8580f8b99bfe1ae5eabbcbd3b1ff0642693292d975debacfc8b558dafce4fc6
 Schema-Version: v1
 -->
 
 # Extracting code structure
 
 `ts-pack process <file>` runs the code-intelligence pipeline over a source
-file and prints JSON. Use it when the user wants *structured metadata* —
+file and prints JSON. Use it when the user wants _structured metadata_ —
 "list the functions", "what does this file import", "find the exported
 symbols", "pull the docstrings" — rather than a raw syntax tree.
 
@@ -39,19 +39,19 @@ chunks).
 
 ## Feature flags
 
-| Flag | Extracts |
-| ---- | -------- |
-| `--features structure` | Functions, classes, methods, modules (spans, nesting, visibility). |
-| `--features imports` | Import statements and their sources. |
-| `--features exports` | Exported symbols and their kinds. |
-| `--features comments` | Inline and block comments. |
-| `--features docstrings` | Docstrings attached to definitions. |
-| `--features symbols` | All identifiers (for search/indexing). |
-| `--features diagnostics` | Syntax errors and error nodes with positions. |
-| `--features data_extraction` | Hierarchical key/value tree for data-format files. |
-| `--all` | Enable every feature above. |
-| `--chunk-size <bytes>` | Syntax-aware chunks — see `tree-sitter-language-pack-chunking-for-llms`. |
-| `--language <name>` (`-l`) | Override language (auto-detected from extension otherwise). |
+| Flag                         | Extracts                                                                 |
+| ---------------------------- | ------------------------------------------------------------------------ |
+| `--features structure`       | Functions, classes, methods, modules (spans, nesting, visibility).       |
+| `--features imports`         | Import statements and their sources.                                     |
+| `--features exports`         | Exported symbols and their kinds.                                        |
+| `--features comments`        | Inline and block comments.                                               |
+| `--features docstrings`      | Docstrings attached to definitions.                                      |
+| `--features symbols`         | All identifiers (for search/indexing).                                   |
+| `--features diagnostics`     | Syntax errors and error nodes with positions.                            |
+| `--features data_extraction` | Hierarchical key/value tree for data-format files.                       |
+| `--all`                      | Enable every feature above.                                              |
+| `--chunk-size <bytes>`       | Syntax-aware chunks — see `tree-sitter-language-pack-chunking-for-llms`. |
+| `--language <name>` (`-l`)   | Override language (auto-detected from extension otherwise).              |
 
 `--features` takes a comma-separated list; the same names work in every
 binding's `ProcessConfig.features`.
@@ -63,7 +63,16 @@ binding's `ProcessConfig.features`.
 ```json
 {
   "language": "python",
-  "metrics": { "total_lines": 0, "code_lines": 0, "comment_lines": 0, "blank_lines": 0, "total_bytes": 0, "node_count": 0, "error_count": 0, "max_depth": 0 },
+  "metrics": {
+    "total_lines": 0,
+    "code_lines": 0,
+    "comment_lines": 0,
+    "blank_lines": 0,
+    "total_bytes": 0,
+    "node_count": 0,
+    "error_count": 0,
+    "max_depth": 0
+  },
   "structure": [],
   "imports": [],
   "exports": [],

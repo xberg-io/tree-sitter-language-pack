@@ -1,5 +1,5 @@
 [workspace]
-alef_version = "1.0.3"
+alef_version = "1.3.1"
 languages = [
   "python",
   "node",
@@ -1581,7 +1581,7 @@ path = "../../crates/ts-pack-core-node"
 [crates.e2e.packages.go]
 module = "github.com/xberg-io/tree-sitter-language-pack/packages/go/v2"
 path = "../../packages/go"
-version = "v2.3.0"
+version = "v2.4.0"
 
 [crates.e2e.packages.elixir]
 name = "tree_sitter_language_pack"
@@ -1617,69 +1617,69 @@ github_repo = "https://github.com/xberg-io/tree-sitter-language-pack"
 
 [crates.e2e.registry.packages.rust]
 name = "tree-sitter-language-pack"
-version = "2.3.0"
+version = "2.4.0"
 
 [crates.e2e.registry.packages.python]
 name = "tree-sitter-language-pack"
-version = "2.3.0"
+version = "2.4.0"
 
 [crates.e2e.registry.packages.node]
 name = "@xberg-io/tree-sitter-language-pack"
-version = "2.3.0"
+version = "2.4.0"
 
 [crates.e2e.registry.packages.go]
 module = "github.com/xberg-io/tree-sitter-language-pack/packages/go/v2"
-version = "v2.3.0"
+version = "v2.4.0"
 
 [crates.e2e.registry.packages.java]
 name = "io.xberg.treesitterlanguagepack:tree-sitter-language-pack"
-version = "2.3.0"
+version = "2.4.0"
 
 [crates.e2e.registry.packages.csharp]
 name = "TreeSitterLanguagePack"
-version = "2.3.0"
+version = "2.4.0"
 
 [crates.e2e.registry.packages.ruby]
 name = "tree_sitter_language_pack"
-version = "2.3.0"
+version = "2.4.0"
 
 [crates.e2e.registry.packages.c]
 name = "tree-sitter-language-pack-ffi"
-version = "2.3.0"
+version = "2.4.0"
 
 [crates.e2e.registry.packages.wasm]
 name = "@xberg-io/tree-sitter-language-pack-wasm"
-version = "2.3.0"
+version = "2.4.0"
 
 [crates.e2e.registry.packages.elixir]
 name = "tree_sitter_language_pack"
-version = "2.3.0"
+version = "2.4.0"
 
 [crates.e2e.registry.packages.php]
 name = "xberg-io/tree-sitter-language-pack"
-version = "2.3.0"
+version = "2.4.0"
 
 [crates.e2e.registry.packages.zig]
 name = "tree_sitter_language_pack"
-version = "2.3.0"
+version = "2.4.0"
 
 [crates.e2e.registry.packages.zig.platform_hashes]
-"aarch64-apple-darwin" = "tree_sitter_language_pack-2.3.0-jCz0Y6O2XgDY1GqykdLaV0ccJWyXmd89Lqs2vhUgbPcL"
-"aarch64-unknown-linux-gnu" = "tree_sitter_language_pack-2.3.0-jCz0Y6OfZQANdFC_CR_sX8CGirTNeKA12U7EqbqRKU6i"
-"x86_64-pc-windows-msvc" = "tree_sitter_language_pack-2.3.0-jCz0Y73ddAAeVFrsWrufW5oG_CtpTgiiOHCAd_i3bcP8"
-"x86_64-unknown-linux-gnu" = "tree_sitter_language_pack-2.3.0-jCz0YwNubgDEI59fYsHOkjAN9pi5_B5cogu-Mxh5_OXc"
+"aarch64-apple-darwin" = "STALE_HASH_REGENERATE"
+"aarch64-unknown-linux-gnu" = "STALE_HASH_REGENERATE"
+"x86_64-pc-windows-msvc" = "STALE_HASH_REGENERATE"
+"x86_64-unknown-linux-gnu" = "STALE_HASH_REGENERATE"
 
 [crates.e2e.registry.packages.swift]
 name = "TreeSitterLanguagePack"
-version = "2.3.0"
+version = "2.4.0"
 
 [crates.e2e.registry.packages.dart]
 name = "tree_sitter_language_pack"
-version = "2.3.0"
+version = "2.4.0"
 
 [crates.e2e.registry.packages.kotlin_android]
 name = "io.xberg.tslp.android:tree-sitter-language-pack-android"
-version = "2.3.0"
+version = "2.4.0"
 
 [crates.e2e.registry.packages.homebrew]
 tap = "xberg-io/homebrew-tap"

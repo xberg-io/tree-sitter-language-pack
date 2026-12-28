@@ -70,10 +70,10 @@ All three are near-zero cost (hash table or memchr scan).
 line 12) that every parse acquires before running (line 24). A handful of third-party external
 scanners keep process-global state, so parser execution is serialized to keep them correct.
 
-The practical effect depends on how much work happens *outside* the lock:
+The practical effect depends on how much work happens _outside_ the lock:
 
 - `process()` with a **minimal** config reaches only **0.69x** at 8 threads — that is, it is
-  *slower* than single-threaded, because nearly all the work is inside the lock and threads
+  _slower_ than single-threaded, because nearly all the work is inside the lock and threads
   pay contention on top of it.
 - `process()` with **all** analysis features enabled reaches **5.11x** at 8 threads, because
   the AST-walking extraction passes run outside the lock and parallelize normally.

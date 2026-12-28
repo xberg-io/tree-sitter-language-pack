@@ -10,8 +10,8 @@ name: tree-sitter-language-pack
 
 <!--
 AI-RULEZ :: GENERATED FILE — DO NOT EDIT
-Content-Hash: blake3:aa2158e92dfce7e27001f9da24dfd57eb0a4389d6adc3b696fb924fffbad7c60
-Source-Hash: blake3:76b82a9d3a5069db7e57e559da674b5fc484c42ae5ba220394b5d3ec7b5cce8f
+Content-Hash: blake3:389a4f24ebd6617864d8f12df1568b3be907a1aff4573c3267a54917c15abc63
+Source-Hash: blake3:d8580f8b99bfe1ae5eabbcbd3b1ff0642693292d975debacfc8b558dafce4fc6
 Schema-Version: v1
 -->
 
@@ -117,19 +117,19 @@ C#, PHP, Elixir, Dart, Kotlin (Android), Swift, Zig, and WebAssembly
 
 `ts-pack` has these subcommands:
 
-| Command | Purpose |
-| ------- | ------- |
-| `parse <file>` | Parse a file into a syntax tree (`--format sexp|json`). |
-| `process <file>` | Run the code-intelligence pipeline, emit JSON. |
-| `detect`* | No standalone command — `parse`/`process` auto-detect from the extension. Use the SDK for content detection. |
-| `list` | List available languages (`--downloaded`, `--manifest`, `--filter`). |
-| `info <language>` | Show whether a language is known and cached. |
-| `download [langs...]` | Download parser libraries (`--all`, `--groups`, `--fresh`). |
-| `clean` | Remove all cached parser libraries (`--force`). |
-| `cache-dir` | Print the effective cache directory. |
-| `init` | Write a `language-pack.toml` config (`--languages`, `--cache-dir`). |
-| `completions <shell>` | Generate shell completions. |
-| `mcp` | Start the MCP server (`--transport stdio`). |
+| Command               | Purpose                                                                                                      |
+| --------------------- | ------------------------------------------------------------------------------------------------------------ |
+| `parse <file>`        | Parse a file into a syntax tree (`--format sexp                                                              | json`). |
+| `process <file>`      | Run the code-intelligence pipeline, emit JSON.                                                               |
+| `detect`*             | No standalone command — `parse`/`process` auto-detect from the extension. Use the SDK for content detection. |
+| `list`                | List available languages (`--downloaded`, `--manifest`, `--filter`).                                         |
+| `info <language>`     | Show whether a language is known and cached.                                                                 |
+| `download [langs...]` | Download parser libraries (`--all`, `--groups`, `--fresh`).                                                  |
+| `clean`               | Remove all cached parser libraries (`--force`).                                                              |
+| `cache-dir`           | Print the effective cache directory.                                                                         |
+| `init`                | Write a `language-pack.toml` config (`--languages`, `--cache-dir`).                                          |
+| `completions <shell>` | Generate shell completions.                                                                                  |
+| `mcp`                 | Start the MCP server (`--transport stdio`).                                                                  |
 
 \* Language detection is implicit in `parse`/`process`. There is no
 `detect` or `validate` subcommand; diagnostics come from

@@ -8,10 +8,10 @@ it ships. It is data, not a service, and nothing in the pack fetches it at runti
 
 ## URLs
 
-* Latest schema-v1 index: `https://docs.tree-sitter-language-pack.xberg.io/catalog/v1/index.json`
-* Full catalog document: `https://docs.tree-sitter-language-pack.xberg.io/catalog/v1/catalog.json`
-* JSON Schema: `https://docs.tree-sitter-language-pack.xberg.io/catalog/v1/schema.json`
-* Per-language and per-grammar documents are linked from the index.
+- Latest schema-v1 index: `https://docs.tree-sitter-language-pack.xberg.io/catalog/v1/index.json`
+- Full catalog document: `https://docs.tree-sitter-language-pack.xberg.io/catalog/v1/catalog.json`
+- JSON Schema: `https://docs.tree-sitter-language-pack.xberg.io/catalog/v1/schema.json`
+- Per-language and per-grammar documents are linked from the index.
 
 Each release also attaches `catalog-v1-<version>.json` and
 `catalog-v1-<version>.schema.json` to the GitHub release for an immutable snapshot.
@@ -24,9 +24,9 @@ query hash and query kinds it bundles, and a reference to the grammar that parse
 
 The split is visible in the real data:
 
-* `apex`, `sflog`, `soql` and `sosl` are four languages from four grammar directories in
+- `apex`, `sflog`, `soql` and `sosl` are four languages from four grammar directories in
   `aheber/tree-sitter-sfapex`.
-* `typescript` and `tsx` are two languages from two directories in
+- `typescript` and `tsx` are two languages from two directories in
   `tree-sitter/tree-sitter-typescript`.
 
 ## Resolving a file extension

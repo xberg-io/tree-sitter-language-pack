@@ -28,10 +28,10 @@ ts-pack parse src/main.rs --format json
 
 ## Flag surface
 
-| Flag | Short | Default | Purpose |
-| ---- | ----- | ------- | ------- |
-| `--language <name>` | `-l` | auto | Override the language (skip extension detection). |
-| `--format <fmt>` | `-f` | `sexp` | `sexp` or `json`. |
+| Flag                | Short | Default | Purpose                                           |
+| ------------------- | ----- | ------- | ------------------------------------------------- |
+| `--language <name>` | `-l`  | auto    | Override the language (skip extension detection). |
+| `--format <fmt>`    | `-f`  | `sexp`  | `sexp` or `json`.                                 |
 
 The parser library for the language downloads on first use and is cached.
 
