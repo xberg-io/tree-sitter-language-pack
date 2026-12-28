@@ -91,6 +91,13 @@ _REPO_LOCAL_GIT_ENV = (
 )
 
 
+def _abort_stalled_transfers() -> None:
+    """Make git give up on a silent HTTP transfer, so the clone retry can run."""
+    # ~keep git has no transfer timeout of its own: one stalled clone held a job until its 30 minute limit.
+    os.environ.setdefault("GIT_HTTP_LOW_SPEED_LIMIT", "1000")
+    os.environ.setdefault("GIT_HTTP_LOW_SPEED_TIME", "120")
+
+
 def _scrub_repo_local_git_env() -> None:
     for name in _REPO_LOCAL_GIT_ENV:
         os.environ.pop(name, None)
@@ -1052,6 +1059,7 @@ async def main() -> None:
     """Main function."""
     sys.stdout.reconfigure(line_buffering=True)
     _scrub_repo_local_git_env()
+    _abort_stalled_transfers()
 
     parsers_directory.mkdir(exist_ok=True, parents=True)
 
