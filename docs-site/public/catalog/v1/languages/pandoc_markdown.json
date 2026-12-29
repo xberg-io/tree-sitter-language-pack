@@ -4,9 +4,9 @@
   "extensions": [
     "rmd"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-pandoc-markdown/tree-sitter-pandoc-markdown@a8d0f610ca664601fb1df07db30fd55530106bc2",
+  "grammar": "github.com/grammar-grove/tree-sitter-pandoc-markdown/tree-sitter-pandoc-markdown@2ededd35b6dd115f8a8a12273f0bc4bcd1502441",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-pandoc-markdown/tree-sitter-pandoc-markdown@a8d0f610ca664601fb1df07db30fd55530106bc2"
+    "github.com/grammar-grove/tree-sitter-pandoc-markdown/tree-sitter-pandoc-markdown@2ededd35b6dd115f8a8a12273f0bc4bcd1502441"
   ],
   "queries_hash": "blake3:8549fba671eb6b11d0e5f6f9f9cd1128670e9bd9f9f3232ee0b89aada49d0185",
   "query_kinds": [
