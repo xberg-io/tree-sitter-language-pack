@@ -1,5 +1,7 @@
 # Brewfile — managed by alef. DO NOT EDIT.
-# alef:hash:1b1aee85fc309138ca61a77b2de539dedbe558f2a8c2451b308c1cca2c41da03
+# alef:hash:67dd04e7e9734248bed263df7217d25979b99246d5dd61eaa4ab2a8bce487c41
+# frozen_string_literal: true
+
 tap 'xberg-io/homebrew-tap'
 brew 'xberg-io/homebrew-tap/ts-pack'
 brew 'xberg-io/homebrew-tap/libts-pack'
