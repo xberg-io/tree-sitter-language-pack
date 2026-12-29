@@ -15,7 +15,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [2.4.0] - 2026-12-28
 
 2.4.0 is a minor release although it breaks compatibility in some bindings and in the C header, which are now
-generated with Alef 1.3.1.
+generated with Alef 1.4.0.
 
 ### Breaking changes in the bindings
 
@@ -32,6 +32,11 @@ generated with Alef 1.3.1.
 - WebAssembly: functions and methods no longer consume a class argument; call `free()` to release it. A `u64` setter
   throws a `RangeError` for a `BigInt` outside its range.
 - PHP, Dart and Java: a number the Rust type cannot hold, such as a negative limit, is rejected instead of wrapped.
+- Python: the methods of `Pack`, `DownloadManager`, `Tree` and `ProcessConfig` raise the typed
+  `tree_sitter_language_pack.Error` subclasses instead of `RuntimeError`, as the free functions already do.
+  `except RuntimeError:` no longer catches them.
+- Python type stubs: the fields of result and configuration classes are read-only properties, and `Node`, `Pack`,
+  `Tree`, `TreeCursor` and `DownloadManager` are typed as not directly constructible. Both already held at run time.
 
 ### Added
 
