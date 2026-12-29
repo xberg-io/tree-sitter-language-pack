@@ -397,6 +397,18 @@ async def _checkout_rev(repo: Repo, rev: str, language_name: str) -> None:
         await run_sync(lambda: repo.git.checkout(rev))
 
 
+def _fetch_rev(repo_url: str, rev: str, clone_target: Path) -> Repo:
+    """Check out one pinned revision without the repository's history.
+
+    Fetching by id also reaches a commit that a force-push left outside every ref.
+    """
+    repo = Repo.init(clone_target)
+    repo.git.remote("add", "origin", repo_url)
+    repo.git.fetch("--depth", "1", "origin", rev)
+    repo.git.checkout(rev)
+    return repo
+
+
 async def _clone_with_lfs_fallback(
     clone_kwargs: dict[str, object],
     rev: str | None,
@@ -440,7 +452,7 @@ async def clone_repository(repo_url: str, branch: str | None, language_name: str
         repo_url: The repository URL.
         branch: The branch to clone.
         language_name: The name of the repository.
-        rev: The revision to clone.  If passed, perform  a non-shallow clone.
+        rev: The revision to check out.  If passed, only that revision is fetched.
 
     Raises:
         InvalidLanguageSourceError: If the URL, branch or revision is not allowlisted.
@@ -474,11 +486,13 @@ async def clone_repository(repo_url: str, branch: str | None, language_name: str
 
     for attempt in range(max_attempts):
         try:
-            repo = await run_sync(partial(Repo.clone_from, **kwargs))  # type: ignore[arg-type]
-            print(f"Cloned {repo_url} successfully")
             if rev:
-                await _checkout_rev(repo, rev, language_name)
+                await run_sync(_fetch_rev, repo_url, rev, clone_target)
+                print(f"Cloned {repo_url} successfully")
                 print(f"Checked out {rev}")
+            else:
+                await run_sync(partial(Repo.clone_from, **kwargs))  # type: ignore[arg-type]
+                print(f"Cloned {repo_url} successfully")
             return
         except Exception as e:  # noqa: PERF203
             error_str = str(e)

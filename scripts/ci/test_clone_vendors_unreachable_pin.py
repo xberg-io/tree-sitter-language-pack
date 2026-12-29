@@ -69,3 +69,26 @@ def test_checkout_of_a_reachable_revision_needs_no_fetch(tmp_path: Path) -> None
     asyncio.run(clone_vendors._checkout_rev(clone, first, "abl"))
 
     assert clone.head.commit.hexsha == first
+
+
+def test_a_pinned_clone_fetches_only_the_pinned_revision(tmp_path: Path) -> None:
+    upstream = tmp_path / "upstream"
+    upstream.mkdir()
+    _git("init", "-q", "-b", "master", cwd=upstream)
+    _commit(upstream, "first.txt")
+    pinned = _commit(upstream, "second.txt")
+
+    clone = clone_vendors._fetch_rev(f"file://{upstream}", pinned, tmp_path / "clone")
+
+    assert clone.head.commit.hexsha == pinned
+    assert (tmp_path / "clone" / "first.txt").is_file()
+    assert _git("rev-list", "--count", "HEAD", cwd=tmp_path / "clone") == "1"
+
+
+def test_a_pinned_clone_reaches_a_revision_no_branch_holds(tmp_path: Path) -> None:
+    upstream, pinned = _force_pushed_upstream(tmp_path)
+
+    clone = clone_vendors._fetch_rev(f"file://{upstream}", pinned, tmp_path / "clone")
+
+    assert clone.head.commit.hexsha == pinned
+    assert (tmp_path / "clone" / "pinned.txt").is_file()
