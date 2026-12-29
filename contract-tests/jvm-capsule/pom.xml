@@ -20,6 +20,13 @@
         survives regeneration. See contract-tests/jvm-capsule/src/test/java/.../CapsuleOwnershipContractTest.java
         for the rationale.</description>
 
+  <licenses>
+    <license>
+      <name>MIT</name>
+      <url>https://opensource.org/license/mit</url>
+    </license>
+  </licenses>
+
   <properties>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <maven.compiler.release>25</maven.compiler.release>
