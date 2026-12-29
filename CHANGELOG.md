@@ -10,7 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [2.4.0] - 2026-12-28
 
 2.4.0 is a minor release although it breaks compatibility in some bindings and in the C header, which are now
-generated with Alef 1.4.0.
+generated with Alef 1.5.0.
 
 ### Breaking changes in the bindings
 

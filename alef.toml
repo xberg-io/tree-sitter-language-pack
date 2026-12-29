@@ -1,5 +1,5 @@
 [workspace]
-alef_version = "1.4.0"
+alef_version = "1.5.0"
 # ~keep alef wraps a unit-returning setter whose parameter conversion can panic in `Ok({ ... })`, which
 # ~keep clippy reports as `unit_arg` in the generated PHP binding.
 extra_clippy_allows = ["unit_arg"]
