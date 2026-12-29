@@ -2,9 +2,9 @@
   "name": "pandoc_markdown_inline",
   "aliases": [],
   "extensions": [],
-  "grammar": "github.com/grammar-grove/tree-sitter-pandoc-markdown/tree-sitter-pandoc-markdown-inline@a8d0f610ca664601fb1df07db30fd55530106bc2",
+  "grammar": "github.com/grammar-grove/tree-sitter-pandoc-markdown/tree-sitter-pandoc-markdown-inline@2ededd35b6dd115f8a8a12273f0bc4bcd1502441",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-pandoc-markdown/tree-sitter-pandoc-markdown-inline@a8d0f610ca664601fb1df07db30fd55530106bc2"
+    "github.com/grammar-grove/tree-sitter-pandoc-markdown/tree-sitter-pandoc-markdown-inline@2ededd35b6dd115f8a8a12273f0bc4bcd1502441"
   ],
   "queries_hash": "blake3:d923428139fdffa244d27fe471cacaa72aff745392032404b450d9f12ac3e94d",
   "query_kinds": [
