@@ -1,0 +1,21 @@
+{
+  "name": "epics_db",
+  "aliases": [],
+  "extensions": [
+    "dbd",
+    "vdb"
+  ],
+  "grammar": "github.com/grammar-grove/tree-sitter-epics-db@2b8dee46b5136f46913d24c720c1edfd4e8135a6",
+  "grammars": [
+    "github.com/grammar-grove/tree-sitter-epics-db@2b8dee46b5136f46913d24c720c1edfd4e8135a6"
+  ],
+  "queries_hash": "blake3:c889cb37a09697dfc37ce15b9582e70a46977be39fad6f039cff28f7ecea5613",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the pack has not written a tags query yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

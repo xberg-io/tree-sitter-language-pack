@@ -4,9 +4,9 @@
   "extensions": [
     "tsx"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-typescript/tsx@e32cd90a4ff1d9d734be0102679480123452e1a5",
+  "grammar": "github.com/grammar-grove/tree-sitter-typescript/tsx@5525e5aa98468421500205a4aa85bb8d4baa5014",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-typescript/tsx@e32cd90a4ff1d9d734be0102679480123452e1a5"
+    "github.com/grammar-grove/tree-sitter-typescript/tsx@5525e5aa98468421500205a4aa85bb8d4baa5014"
   ],
   "queries_hash": "blake3:402f324275063a6a2ab508779104c62c1e1524a72e7107051d2e21f680a41ecd",
   "query_kinds": [

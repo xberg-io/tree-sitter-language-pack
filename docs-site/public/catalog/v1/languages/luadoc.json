@@ -2,9 +2,9 @@
   "name": "luadoc",
   "aliases": [],
   "extensions": [],
-  "grammar": "github.com/grammar-grove/tree-sitter-luadoc@ac407abc8cbafc22e2864ffeb3aa76decc01952c",
+  "grammar": "github.com/grammar-grove/tree-sitter-luadoc@d2aaba43842a622b4d61c5da2e142e59f97dc2b5",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-luadoc@ac407abc8cbafc22e2864ffeb3aa76decc01952c"
+    "github.com/grammar-grove/tree-sitter-luadoc@d2aaba43842a622b4d61c5da2e142e59f97dc2b5"
   ],
   "queries_hash": "blake3:75067cc96853240004cad361852c3a738991a3d3e5729a5fed58d6dbf8f112ef",
   "query_kinds": [

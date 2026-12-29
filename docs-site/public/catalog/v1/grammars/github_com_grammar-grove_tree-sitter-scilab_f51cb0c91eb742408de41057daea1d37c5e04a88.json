@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-scilab",
+  "rev": "f51cb0c91eb742408de41057daea1d37c5e04a88",
+  "source_hash": "blake3:0d3be8940f0e7c2fb479addf28abb8fdcd6f5c38950428a9572e00ea6ff5db22",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "scilab"
+  ],
+  "status": "maintained"
+}

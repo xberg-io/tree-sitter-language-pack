@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-sass",
+  "rev": "b9f3d7d22c9633b955e00ac380303f00cf476869",
+  "source_hash": "blake3:67ecc4f8d9f6cfd0229bea07eeae145ceb3642cec0900d01778b44277261f465",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "sass"
+  ],
+  "status": "maintained"
+}

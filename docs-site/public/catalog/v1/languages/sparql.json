@@ -4,9 +4,9 @@
   "extensions": [
     "sparql"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-sparql@7ee1f26a994d4ff1656f2882a2f9b843b70bcb45",
+  "grammar": "github.com/grammar-grove/tree-sitter-sparql@5f550f28c56f75ed7807ea68cadb7945f0ce690a",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-sparql@7ee1f26a994d4ff1656f2882a2f9b843b70bcb45"
+    "github.com/grammar-grove/tree-sitter-sparql@5f550f28c56f75ed7807ea68cadb7945f0ce690a"
   ],
   "queries_hash": "blake3:af1349b9f5f9a1a6a0404dea36dcc9499bcb25c9adc112b7cc9a93cae41f3262",
   "query_kinds": [],

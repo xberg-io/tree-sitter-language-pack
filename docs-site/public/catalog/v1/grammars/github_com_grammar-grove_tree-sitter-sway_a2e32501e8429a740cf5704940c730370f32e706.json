@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-sway",
+  "rev": "a2e32501e8429a740cf5704940c730370f32e706",
+  "source_hash": "blake3:697745443d9c6b77dbbbe6e7cbd4b2e2a84d4bb285cb9acb0568ed22403f8b30",
+  "license": "Apache-2.0 AND MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "sway"
+  ],
+  "status": "maintained"
+}

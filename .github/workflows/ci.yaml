@@ -325,6 +325,12 @@ jobs:
           }
           cargo run --locked -p ts-pack-xtask -- bundle-hashes
 
+      # ~keep Same version as the poly pin of the lint job: the committed tables are poly-formatted.
+      - name: Install poly
+        uses: polylint/polylint@v0
+        with:
+          version: "0.40.1"
+
       # The queries half of this table is derived from live filesystem state —
       # `parsers/<lang>/queries/<type>.scm` presence and the LANGUAGE_VERSION
       # marker in each `parsers/<lang>/src/parser.c`. `parsers/` is gitignored, so
@@ -350,6 +356,7 @@ jobs:
           uv run --no-sync scripts/generate_grammar_table.py
           uv run --no-sync scripts/generate_grammar_table.py --mode queries --output "$TABLE"
           uv run --no-sync scripts/generate_grammar_table.py --mode tags --output "$TAGS"
+          poly fmt --fix "$LANGS" "$TAGS"
 
           if ! git diff --exit-code -- "$LANGS" "$TABLE" "$TAGS"; then
             echo "::error::Generated grammar tables are stale. Run: mise run docs:generate:languages && mise run docs:generate:grammar-table && mise run docs:generate:tags-coverage"

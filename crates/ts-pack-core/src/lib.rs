@@ -1,6 +1,6 @@
 //! # tree-sitter-language-pack
 //!
-//! Pre-compiled tree-sitter grammars for 567 programming languages with
+//! Pre-compiled tree-sitter grammars for 587 programming languages with
 //! a unified API for parsing, analysis, and intelligent code chunking.
 //!
 //! ## Quick Start

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-hocon",
+  "rev": "d9ce7fe545ce97406541f924fed50328b55c0be8",
+  "source_hash": "blake3:490ece9556c465d8e723d76c86a3ec49b4106375c9354cf9ff908a555b711b47",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "hocon"
+  ],
+  "status": "maintained"
+}

@@ -7,9 +7,9 @@
     "star",
     "bzl"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-starlark@c24398383845c3059db865515463d862108f0fbf",
+  "grammar": "github.com/grammar-grove/tree-sitter-starlark@8908413da9984c8bda1fa93f50b8ca3441eb900f",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-starlark@c24398383845c3059db865515463d862108f0fbf"
+    "github.com/grammar-grove/tree-sitter-starlark@8908413da9984c8bda1fa93f50b8ca3441eb900f"
   ],
   "queries_hash": "blake3:212b71d7b10bbf4e57332c41ebcfe8a9431280f695b14122e266f739302b1d7d",
   "query_kinds": [

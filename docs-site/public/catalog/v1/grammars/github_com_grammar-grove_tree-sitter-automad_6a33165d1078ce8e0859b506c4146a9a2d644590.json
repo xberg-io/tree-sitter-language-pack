@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-automad",
+  "rev": "6a33165d1078ce8e0859b506c4146a9a2d644590",
+  "source_hash": "blake3:e84dbab6cfedf2078a93a273f98d94b85d0aa892af501c34503cfb436e891106",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "automad"
+  ],
+  "status": "maintained"
+}

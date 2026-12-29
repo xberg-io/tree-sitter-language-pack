@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/aruzdh/tree-sitter-rocq",
+  "rev": "cd77242808b07ca09eb035573a4670e832cf1b97",
+  "source_hash": "blake3:687e65098149b84a19584afa5a06c909e1bcb88ce8ab56572b7136cb0dd38317",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "rocq"
+  ],
+  "status": "maintained"
+}

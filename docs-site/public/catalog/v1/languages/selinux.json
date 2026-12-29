@@ -1,0 +1,20 @@
+{
+  "name": "selinux",
+  "aliases": [],
+  "extensions": [
+    "selinux"
+  ],
+  "grammar": "github.com/grammar-grove/tree-sitter-selinux@b286e8c09b627ed831a565684a8675b1ec4797c7",
+  "grammars": [
+    "github.com/grammar-grove/tree-sitter-selinux@b286e8c09b627ed831a565684a8675b1ec4797c7"
+  ],
+  "queries_hash": "blake3:9c2a58185fbed213294fea27bc76277cf3111419dcec70340bff18cf1c92d477",
+  "query_kinds": [
+    "highlights.scm",
+    "locals.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the pack has not written a tags query yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

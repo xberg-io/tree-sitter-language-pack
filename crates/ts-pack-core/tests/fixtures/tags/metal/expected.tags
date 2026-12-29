@@ -1,0 +1,8 @@
+definition.class	Vertex
+definition.class	Value
+definition.type	scalar
+definition.type	Mode
+definition.class	Light
+definition.function	shine
+definition.method	power
+definition.function	add

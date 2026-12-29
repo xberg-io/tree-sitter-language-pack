@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-cobol",
+  "rev": "5badeccf0bcab552d658260640fbaa936bb8ce0c",
+  "source_hash": "blake3:f5c7a95f1081ce333d306e06b8ee628233a6858125acb25df99dd85a4599072e",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "cobol"
+  ],
+  "status": "maintained"
+}

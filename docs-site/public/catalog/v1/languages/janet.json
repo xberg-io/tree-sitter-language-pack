@@ -4,11 +4,11 @@
   "extensions": [
     "janet"
   ],
-  "grammar": "github.com/GrayJack/tree-sitter-janet@64db751b233ba44ce06fa6c729701bdf87779011",
+  "grammar": "github.com/grammar-grove/tree-sitter-janet@b87373bdf7c891c39cb74e11f77954bf9c014c15",
   "grammars": [
-    "github.com/GrayJack/tree-sitter-janet@64db751b233ba44ce06fa6c729701bdf87779011"
+    "github.com/grammar-grove/tree-sitter-janet@b87373bdf7c891c39cb74e11f77954bf9c014c15"
   ],
-  "queries_hash": "blake3:612868a1b862690f6297c2c96e4142abf422ef4cce3193047613c57f249d3e33",
+  "queries_hash": "blake3:10be89f5d2c73fd9a295371bd0ebde4350845cc422241da685f12db7196c46a7",
   "query_kinds": [
     "highlights.scm",
     "locals.scm",

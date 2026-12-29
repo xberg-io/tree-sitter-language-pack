@@ -91,6 +91,13 @@ _REPO_LOCAL_GIT_ENV = (
 )
 
 
+def _abort_stalled_transfers() -> None:
+    """Make git give up on a silent HTTP transfer, so the clone retry can run."""
+    # ~keep git has no transfer timeout of its own: one stalled clone held a job until its 30 minute limit.
+    os.environ.setdefault("GIT_HTTP_LOW_SPEED_LIMIT", "1000")
+    os.environ.setdefault("GIT_HTTP_LOW_SPEED_TIME", "120")
+
+
 def _scrub_repo_local_git_env() -> None:
     for name in _REPO_LOCAL_GIT_ENV:
         os.environ.pop(name, None)
@@ -126,6 +133,9 @@ BUILD_OUTPUT_SUFFIXES = (".o", ".obj", ".a", ".lib", ".so", ".dylib", ".dll")
 """Compiled objects and libraries some upstream grammars commit next to their sources."""
 
 COMMON_RE_PATTERN = re.compile(r"\.\.[/\\](?:\.\.[/\\])*common[/\\]")
+
+RELATIVE_INCLUDE = re.compile(r'^[ \t]*#[ \t]*include[ \t]+"(\.\.?/[^"]+)"', re.MULTILINE)
+C_SOURCE_SUFFIXES = (".c", ".cc", ".cpp", ".h", ".hpp")
 
 SHARED_SOURCE_INCLUDE = re.compile(r'(#include\s+")\.\./\.\./src/')
 """An include that reaches from a dialect's ``src`` into the ``src`` at the repository root."""
@@ -387,6 +397,18 @@ async def _checkout_rev(repo: Repo, rev: str, language_name: str) -> None:
         await run_sync(lambda: repo.git.checkout(rev))
 
 
+def _fetch_rev(repo_url: str, rev: str, clone_target: Path) -> Repo:
+    """Check out one pinned revision without the repository's history.
+
+    Fetching by id also reaches a commit that a force-push left outside every ref.
+    """
+    repo = Repo.init(clone_target)
+    repo.git.remote("add", "origin", repo_url)
+    repo.git.fetch("--depth", "1", "origin", rev)
+    repo.git.checkout(rev)
+    return repo
+
+
 async def _clone_with_lfs_fallback(
     clone_kwargs: dict[str, object],
     rev: str | None,
@@ -430,7 +452,7 @@ async def clone_repository(repo_url: str, branch: str | None, language_name: str
         repo_url: The repository URL.
         branch: The branch to clone.
         language_name: The name of the repository.
-        rev: The revision to clone.  If passed, perform  a non-shallow clone.
+        rev: The revision to check out.  If passed, only that revision is fetched.
 
     Raises:
         InvalidLanguageSourceError: If the URL, branch or revision is not allowlisted.
@@ -464,11 +486,13 @@ async def clone_repository(repo_url: str, branch: str | None, language_name: str
 
     for attempt in range(max_attempts):
         try:
-            repo = await run_sync(partial(Repo.clone_from, **kwargs))  # type: ignore[arg-type]
-            print(f"Cloned {repo_url} successfully")
             if rev:
-                await _checkout_rev(repo, rev, language_name)
+                await run_sync(_fetch_rev, repo_url, rev, clone_target)
+                print(f"Cloned {repo_url} successfully")
                 print(f"Checked out {rev}")
+            else:
+                await run_sync(partial(Repo.clone_from, **kwargs))  # type: ignore[arg-type]
+                print(f"Cloned {repo_url} successfully")
             return
         except Exception as e:  # noqa: PERF203
             error_str = str(e)
@@ -840,14 +864,56 @@ def _remove_build_outputs(target_dir: Path) -> list[str]:
     return [path.relative_to(target_dir).as_posix() for path in removed]
 
 
+def _check_relative_includes(language_name: str, target_dir: Path) -> None:
+    """Raise when a vendored source includes a file the vendored grammar does not hold."""
+    # ~keep The compiler looks beside the including file, then in the `src` and `common` include directories.
+    search = (target_dir / "src", target_dir / "common")
+    missing = [
+        f"{path.relative_to(target_dir).as_posix()} includes {include}"
+        for path in sorted(target_dir.rglob("*"))
+        if path.is_file() and path.suffix in C_SOURCE_SUFFIXES
+        for include in RELATIVE_INCLUDE.findall(path.read_text(errors="replace"))
+        if not any(
+            (directory / include).is_file() and (directory / include).resolve().is_relative_to(target_dir.resolve())
+            for directory in (path.parent, *search)
+        )
+    ]
+    if missing:
+        raise RuntimeError(f"{language_name} vendors sources with unresolved includes: {'; '.join(missing)}")
+
+
+def _check_symlinks(language_name: str, tree: Path) -> None:
+    """Raise when a cloned grammar holds a symlink that leaves its own tree."""
+    # ~keep Vendoring copies and rewrites through links, so an outbound one would read or write build-host files.
+    root = tree.resolve()
+    outbound = sorted(
+        path.relative_to(tree).as_posix()
+        for path in tree.rglob("*")
+        if path.is_symlink() and not path.resolve().is_relative_to(root)
+    )
+    if tree.is_symlink() or outbound:
+        raise RuntimeError(f"{language_name} has symlinks leaving its grammar tree: {', '.join(outbound)}")
+
+
+def _merge_common(language_name: str, source: Path, target: Path) -> None:
+    """Copy the repository's ``common`` into the vendored one, which may already hold shared sources."""
+    if target.exists():
+        # ~keep Copying onto an existing tree follows its symlinks, so upstream links could redirect the write.
+        if any(path.is_symlink() for root in (source, target) for path in (root, *root.rglob("*"))):
+            raise RuntimeError(f"{language_name} has symlinks in the sources to merge into common/")
+        for path in source.rglob("*"):
+            existing = target / path.relative_to(source)
+            if path.is_file() and existing.is_file() and existing.read_bytes() != path.read_bytes():
+                raise RuntimeError(f"{language_name} has two different files for common/{path.relative_to(source)}")
+    copytree(source, target, dirs_exist_ok=True)
+
+
 def _move_shared_sources(language_name: str, target_source_dir: Path) -> None:
     """Vendor the repository's root ``src`` as ``common`` when a dialect's sources include from it."""
     sources = list((target_source_dir / "src").glob("**/*.c"))
     if not any(SHARED_SOURCE_INCLUDE.search(file.read_text()) for file in sources):
         return
     target_common = target_source_dir / "common"
-    if target_common.exists():
-        rmtree(target_common)
     move(vendor_directory / language_name / "src", target_common)
     for file in sources:
         relative = os.path.relpath(target_common, file.parent).replace("\\", "/")
@@ -866,6 +932,7 @@ async def move_src_folder(language_name: str, directory: str | None, language_de
         None
     """
     print(f"Moving {language_name} parser files")
+    await run_sync(_check_symlinks, language_name, vendor_directory / language_name)
     source_dir = (
         (vendor_directory / language_name / directory / "src").resolve()
         if directory
@@ -879,6 +946,11 @@ async def move_src_folder(language_name: str, directory: str | None, language_de
     await run_sync(move, source_dir, target_source_dir)
     print(f"Moved {language_name} parser files successfully")
 
+    # ~keep Drop an earlier run's copy before the shared sources and the repository's `common` are merged into it.
+    target_common = target_source_dir / "common"
+    if target_common.exists():
+        await run_sync(rmtree, target_common)
+
     if directory:
         await run_sync(_move_shared_sources, language_name, target_source_dir)
 
@@ -886,10 +958,7 @@ async def move_src_folder(language_name: str, directory: str | None, language_de
 
     if await AsyncPath(common_source_dir).exists():
         print(f"Moving {language_name} common files")
-        target_common = target_source_dir / "common"
-        if target_common.exists():
-            await run_sync(rmtree, target_common)
-        await run_sync(move, common_source_dir, target_source_dir)
+        await run_sync(_merge_common, language_name, common_source_dir, target_common)
         print(f"Moved {language_name} common files successfully")
 
         for file in target_source_dir.glob("**/*.c"):
@@ -912,6 +981,8 @@ async def move_src_folder(language_name: str, directory: str | None, language_de
     removed = await run_sync(_remove_build_outputs, target_source_dir)
     if removed:
         print(f"Removed {language_name} upstream build outputs: {', '.join(removed)}")
+
+    await run_sync(_check_relative_includes, language_name, target_source_dir)
 
     kept = await run_sync(retain_licenses, language_name, dict(language_definition), vendor_repo, target_source_dir)
     print(f"Retained {language_name} licence files: {', '.join(kept)}")
@@ -967,6 +1038,8 @@ async def process_repo(
             language_name=language_name,
             rev=language_definition.get("rev"),
         )
+    # ~keep Before generation too, which writes into the tree.
+    await run_sync(_check_symlinks, language_name, vendor_directory / language_name)
     directory = language_definition.get("directory")
     abi_version = language_definition.get("abi_version", DEFAULT_ABI_VERSION)
     force = language_definition.get("force_generate", False)
@@ -1000,6 +1073,7 @@ async def main() -> None:
     """Main function."""
     sys.stdout.reconfigure(line_buffering=True)
     _scrub_repo_local_git_env()
+    _abort_stalled_transfers()
 
     parsers_directory.mkdir(exist_ok=True, parents=True)
 

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-menhir",
+  "rev": "0a5ef90b15fdb3c07e012c1be65c5affeabc1e86",
+  "source_hash": "blake3:c99abf22c4e5f80341e7543b08d8163ac0bc06dc38fa3f3c17673eaf84afd117",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "menhir"
+  ],
+  "status": "maintained"
+}

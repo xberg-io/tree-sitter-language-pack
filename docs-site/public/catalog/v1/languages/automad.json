@@ -2,11 +2,11 @@
   "name": "automad",
   "aliases": [],
   "extensions": [],
-  "grammar": "github.com/automadcms/tree-sitter-automad@7560ef19d2327abe14018cf55a7d79ad125ea4f4",
+  "grammar": "github.com/grammar-grove/tree-sitter-automad@6a33165d1078ce8e0859b506c4146a9a2d644590",
   "grammars": [
-    "github.com/automadcms/tree-sitter-automad@7560ef19d2327abe14018cf55a7d79ad125ea4f4"
+    "github.com/grammar-grove/tree-sitter-automad@6a33165d1078ce8e0859b506c4146a9a2d644590"
   ],
-  "queries_hash": "blake3:93a00a8a6654e9e632196e363f39a3233e2119817f819d4a7420e52b206150ee",
+  "queries_hash": "blake3:93fee4488474480e64c3c8ce0447919f14657dc71c227428c49fcd56bda698af",
   "query_kinds": [
     "highlights.scm",
     "indents.scm",

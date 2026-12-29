@@ -4,9 +4,9 @@
   "extensions": [
     "dsl"
   ],
-  "grammar": "github.com/sinon/tree-sitter-structurizr/crates/strz-grammar@301152e1207534e792c0cd0aaea3436e2e26984c",
+  "grammar": "github.com/grammar-grove/tree-sitter-structurizr@e15aa06cda8d29bef70929a66c69c3c90896248d",
   "grammars": [
-    "github.com/sinon/tree-sitter-structurizr/crates/strz-grammar@301152e1207534e792c0cd0aaea3436e2e26984c"
+    "github.com/grammar-grove/tree-sitter-structurizr@e15aa06cda8d29bef70929a66c69c3c90896248d"
   ],
   "queries_hash": "blake3:f0768252f20dde16a46ff16ebf6180d273b88893fdd084088563f002e8d05298",
   "query_kinds": [

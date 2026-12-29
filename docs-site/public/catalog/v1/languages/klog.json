@@ -4,12 +4,14 @@
   "extensions": [
     "klg"
   ],
-  "grammar": "github.com/Ansimorph/tree-sitter-klog@0b215fe75bdeb8368546e3cee36aca8c19212d06",
+  "grammar": "github.com/grammar-grove/tree-sitter-klog@effc5624b8335792f76d7683d33726749d7a4097",
   "grammars": [
-    "github.com/Ansimorph/tree-sitter-klog@0b215fe75bdeb8368546e3cee36aca8c19212d06"
+    "github.com/grammar-grove/tree-sitter-klog@effc5624b8335792f76d7683d33726749d7a4097"
   ],
-  "queries_hash": "blake3:af1349b9f5f9a1a6a0404dea36dcc9499bcb25c9adc112b7cc9a93cae41f3262",
-  "query_kinds": [],
+  "queries_hash": "blake3:be12314f60368717ca7d12853077a3d6823e2941dd8a09cb62bc983ba7a2ff5b",
+  "query_kinds": [
+    "highlights.scm"
+  ],
   "tags_status": "not-applicable",
   "tags_reason": "klog time-tracking records: date headers and entries of durations, time ranges and descriptive tags; runtime record data, not source that declares names",
   "tags_kinds": [],

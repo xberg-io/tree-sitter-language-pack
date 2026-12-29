@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-debian",
+  "rev": "81844201fed45a40f8ea86d111afcbca4f560344",
+  "source_hash": "blake3:0e0ede032279644d6d2c8a1912413da16fa1638c250b93ae7db52dfee5afe3a6",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "debian"
+  ],
+  "status": "maintained"
+}

@@ -111,6 +111,7 @@ jobs:
           uv run --no-sync scripts/generate_grammar_table.py
           uv run --no-sync scripts/generate_grammar_table.py --mode queries --output templates/readme/partials/grammar_table.md
           uv run --no-sync scripts/generate_grammar_table.py --mode tags
+          poly fmt --fix docs-site/src/content/docs/languages.md docs-site/src/content/docs/tags-coverage.md
           alef readme
 
       - name: Collect the regenerated files

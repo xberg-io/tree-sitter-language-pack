@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-bass",
+  "rev": "2098d53b89c7f480041ddf3cf73040158a6676ef",
+  "source_hash": "blake3:f5790243a5a16b87282c83319253ab59ad6b225dcfd094c514d7d3de485293e4",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "bass"
+  ],
+  "status": "maintained"
+}

@@ -4,9 +4,9 @@
   "extensions": [
     "wren"
   ],
-  "grammar": "github.com/jossephus/tree-sitter-wren@d408dd2fe143212608979ec9b0f5fbd2bc8dd2b3",
+  "grammar": "github.com/grammar-grove/tree-sitter-wren@ccc2f3997254657c8fdf14bd7ff47aa4cbf6a00f",
   "grammars": [
-    "github.com/jossephus/tree-sitter-wren@d408dd2fe143212608979ec9b0f5fbd2bc8dd2b3"
+    "github.com/grammar-grove/tree-sitter-wren@ccc2f3997254657c8fdf14bd7ff47aa4cbf6a00f"
   ],
   "queries_hash": "blake3:9ee32f9a8c5084d991361c820eea6e0bffaa306b689375a0772235dfeadcc829",
   "query_kinds": [

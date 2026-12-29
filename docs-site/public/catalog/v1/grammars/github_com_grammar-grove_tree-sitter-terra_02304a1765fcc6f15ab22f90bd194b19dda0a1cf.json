@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-terra",
+  "rev": "02304a1765fcc6f15ab22f90bd194b19dda0a1cf",
+  "source_hash": "blake3:4f964907373e0898625d5b8382d60b00afb2d5cc38412fe2b9b0a43e737260d2",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "terra"
+  ],
+  "status": "maintained"
+}

@@ -4,11 +4,11 @@
   "extensions": [
     "feature"
   ],
-  "grammar": "github.com/SamyAB/tree-sitter-gherkin@43873ee8de16476635b48d52c46f5b6407cb5c09",
+  "grammar": "github.com/grammar-grove/tree-sitter-gherkin@268c315a1fdf8258b05b5b669343ab100a309a34",
   "grammars": [
-    "github.com/SamyAB/tree-sitter-gherkin@43873ee8de16476635b48d52c46f5b6407cb5c09"
+    "github.com/grammar-grove/tree-sitter-gherkin@268c315a1fdf8258b05b5b669343ab100a309a34"
   ],
-  "queries_hash": "blake3:28c58ca04f8d321d1b4e979eb54a8cd5ccc6025d439c9d7f3845d2706fdc28e8",
+  "queries_hash": "blake3:d013265da9218ee2aae47fb2b9025d5452ac734e2ed14386c23fd243ac20d162",
   "query_kinds": [
     "highlights.scm",
     "tags.scm"

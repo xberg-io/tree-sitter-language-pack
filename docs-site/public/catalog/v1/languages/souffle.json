@@ -4,9 +4,9 @@
   "extensions": [
     "dl"
   ],
-  "grammar": "github.com/langston-barrett/tree-sitter-souffle@0ca94fad4422bc9a391f81418b5716e3af00ed2f",
+  "grammar": "github.com/grammar-grove/tree-sitter-souffle@09637820f3f0dce26322eeb73ad907a3010c4106",
   "grammars": [
-    "github.com/langston-barrett/tree-sitter-souffle@0ca94fad4422bc9a391f81418b5716e3af00ed2f"
+    "github.com/grammar-grove/tree-sitter-souffle@09637820f3f0dce26322eeb73ad907a3010c4106"
   ],
   "queries_hash": "blake3:621468d7e8960517738c7699680368fc64a175cd9583b9f731c3ed74837e0133",
   "query_kinds": [

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-amdgpu-asm",
+  "rev": "27ee01e8a6b97ed87d3cd071b7f9340716daca6f",
+  "source_hash": "blake3:d5c4c6c03c6ccb88eb25a0e2c2ac1b9a74438f1991cf0574a4188b59ddef79a9",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "amdgpuasm"
+  ],
+  "status": "maintained"
+}

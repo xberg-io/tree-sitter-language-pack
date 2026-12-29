@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-textproto",
+  "rev": "ce45cf5ce8ccd77c514f01c962e23719b06b2929",
+  "source_hash": "blake3:595eacf822684ae7345d97245829217bd88c6d5309640edc97f84fa3c024289b",
+  "license": "ISC AND MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "textproto"
+  ],
+  "status": "maintained"
+}

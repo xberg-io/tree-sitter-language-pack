@@ -1,0 +1,17 @@
+{
+  "name": "epics_cmd",
+  "aliases": [],
+  "extensions": [],
+  "grammar": "github.com/grammar-grove/tree-sitter-epics-cmd@605da46ff8280f3382105c5389bf480bd787c873",
+  "grammars": [
+    "github.com/grammar-grove/tree-sitter-epics-cmd@605da46ff8280f3382105c5389bf480bd787c873"
+  ],
+  "queries_hash": "blake3:9bbd05d275f16a4891bb0d88f11f9f73e00d8d5e8d812a03acd46f5dab4285bc",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the pack has not written a tags query yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

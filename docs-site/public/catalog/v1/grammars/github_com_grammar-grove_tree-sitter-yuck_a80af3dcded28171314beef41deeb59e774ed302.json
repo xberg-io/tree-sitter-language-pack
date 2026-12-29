@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-yuck",
+  "rev": "a80af3dcded28171314beef41deeb59e774ed302",
+  "source_hash": "blake3:72ba705bf1478a744898e17c85bf517b2b4bc1586a68e0ba35e07cd39bc4c6b6",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "yuck"
+  ],
+  "status": "maintained"
+}

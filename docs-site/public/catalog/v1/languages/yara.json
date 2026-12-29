@@ -5,9 +5,9 @@
     "yar",
     "yara"
   ],
-  "grammar": "github.com/egibs/tree-sitter-yara@eb3ede203275c38000177f72ec0f9965312806ef",
+  "grammar": "github.com/grammar-grove/tree-sitter-yara@6a7e284158ae62155a1d6071a050a19205beb86e",
   "grammars": [
-    "github.com/egibs/tree-sitter-yara@eb3ede203275c38000177f72ec0f9965312806ef"
+    "github.com/grammar-grove/tree-sitter-yara@6a7e284158ae62155a1d6071a050a19205beb86e"
   ],
   "queries_hash": "blake3:89f3ab3af7c130b4a031a3edef904136a35ba0fc7f8404b32e7c7682d296d357",
   "query_kinds": [

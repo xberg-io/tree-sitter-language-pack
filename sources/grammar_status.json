@@ -5,6 +5,9 @@
   "abnf": {
     "status": "maintained"
   },
+  "acadia": {
+    "status": "maintained"
+  },
   "actionscript": {
     "status": "maintained"
   },
@@ -281,6 +284,9 @@
   "curry": {
     "status": "maintained"
   },
+  "cyberchef": {
+    "status": "maintained"
+  },
   "cylc": {
     "status": "maintained"
   },
@@ -288,9 +294,6 @@
     "status": "maintained"
   },
   "cython": {
-    "status": "maintained"
-  },
-  "cyberchef": {
     "status": "maintained"
   },
   "d": {
@@ -353,6 +356,9 @@
   "doxygen": {
     "status": "maintained"
   },
+  "dql": {
+    "status": "maintained"
+  },
   "dtd": {
     "status": "maintained"
   },
@@ -410,6 +416,15 @@
   "eno": {
     "status": "maintained"
   },
+  "epics_cmd": {
+    "status": "maintained"
+  },
+  "epics_db": {
+    "status": "maintained"
+  },
+  "epics_msi_substitution": {
+    "status": "maintained"
+  },
   "epics_msi_template": {
     "status": "maintained"
   },
@@ -417,6 +432,9 @@
     "status": "maintained"
   },
   "esdl": {
+    "status": "maintained"
+  },
+  "eventrule": {
     "status": "maintained"
   },
   "facility": {
@@ -629,10 +647,10 @@
   "hdl": {
     "status": "maintained"
   },
-  "helm": {
+  "heex": {
     "status": "maintained"
   },
-  "heex": {
+  "helm": {
     "status": "maintained"
   },
   "hjson": {
@@ -759,6 +777,9 @@
     "status": "maintained"
   },
   "json5": {
+    "status": "maintained"
+  },
+  "jsonc": {
     "status": "maintained"
   },
   "jsonnet": {
@@ -905,6 +926,9 @@
   "mdx": {
     "status": "maintained"
   },
+  "mediawiki": {
+    "status": "maintained"
+  },
   "mel": {
     "status": "maintained"
   },
@@ -915,6 +939,9 @@
     "status": "maintained"
   },
   "meson": {
+    "status": "maintained"
+  },
+  "metal": {
     "status": "maintained"
   },
   "metamath": {
@@ -960,6 +987,9 @@
     "status": "maintained"
   },
   "nextflow": {
+    "status": "maintained"
+  },
+  "nftables": {
     "status": "maintained"
   },
   "nginx": {
@@ -1040,6 +1070,12 @@
   "pact": {
     "status": "maintained"
   },
+  "pandoc_markdown": {
+    "status": "maintained"
+  },
+  "pandoc_markdown_inline": {
+    "status": "maintained"
+  },
   "papyrus": {
     "status": "maintained"
   },
@@ -1077,6 +1113,9 @@
     "status": "maintained"
   },
   "phpdoc": {
+    "status": "maintained"
+  },
+  "pic": {
     "status": "maintained"
   },
   "picat": {
@@ -1190,6 +1229,9 @@
   "quakec": {
     "status": "maintained"
   },
+  "quarto": {
+    "status": "maintained"
+  },
   "query": {
     "status": "maintained"
   },
@@ -1253,6 +1295,9 @@
   "roc": {
     "status": "maintained"
   },
+  "rocq": {
+    "status": "maintained"
+  },
   "ron": {
     "status": "maintained"
   },
@@ -1311,6 +1356,9 @@
     "status": "maintained"
   },
   "seed7": {
+    "status": "maintained"
+  },
+  "selinux": {
     "status": "maintained"
   },
   "sflog": {
@@ -1383,6 +1431,9 @@
     "status": "maintained"
   },
   "sql_bigquery": {
+    "status": "maintained"
+  },
+  "sqlite": {
     "status": "maintained"
   },
   "squirrel": {
@@ -1476,6 +1527,9 @@
     "status": "maintained"
   },
   "tera": {
+    "status": "maintained"
+  },
+  "terra": {
     "status": "maintained"
   },
   "terraform": {
@@ -1575,6 +1629,9 @@
     "status": "maintained"
   },
   "vba": {
+    "status": "maintained"
+  },
+  "vcard": {
     "status": "maintained"
   },
   "vcl": {
@@ -1677,6 +1734,9 @@
     "status": "maintained"
   },
   "yarnspinner": {
+    "status": "maintained"
+  },
+  "ysh": {
     "status": "maintained"
   },
   "yuck": {

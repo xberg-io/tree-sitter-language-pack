@@ -4,9 +4,9 @@
   "extensions": [
     "vb"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-vb-dotnet@9462ba1e9d6540cac0f3513a976acb76abc1345d",
+  "grammar": "github.com/grammar-grove/tree-sitter-vb-dotnet@8a4137af19582c2a9b3f788c42da0530e08231ad",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-vb-dotnet@9462ba1e9d6540cac0f3513a976acb76abc1345d"
+    "github.com/grammar-grove/tree-sitter-vb-dotnet@8a4137af19582c2a9b3f788c42da0530e08231ad"
   ],
   "queries_hash": "blake3:fbafa687cbb807da32fd85fc93b191c251eba64c8dc12667f96a7712c674470e",
   "query_kinds": [

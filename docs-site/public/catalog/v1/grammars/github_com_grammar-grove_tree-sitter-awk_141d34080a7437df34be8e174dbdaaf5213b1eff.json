@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-awk",
+  "rev": "141d34080a7437df34be8e174dbdaaf5213b1eff",
+  "source_hash": "blake3:2911360b8e9c0caa4afeaa97e1537a7c0ee4b1e8ce9aa343d7bd4966b4cc81d4",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "awk"
+  ],
+  "status": "maintained"
+}

@@ -4,9 +4,9 @@
   "extensions": [
     "uc"
   ],
-  "grammar": "github.com/shrimpza/tree-sitter-unrealscript@549562dca97605c9e1c35b137edb3cad81a9b2a7",
+  "grammar": "github.com/grammar-grove/tree-sitter-unrealscript@1bf6e28be5145698b26611b007606b087fbfae10",
   "grammars": [
-    "github.com/shrimpza/tree-sitter-unrealscript@549562dca97605c9e1c35b137edb3cad81a9b2a7"
+    "github.com/grammar-grove/tree-sitter-unrealscript@1bf6e28be5145698b26611b007606b087fbfae10"
   ],
   "queries_hash": "blake3:35af18b8bf81bfefde066c6de45fd5fd3764fc2e2c3eadb7312b18f0c48e7636",
   "query_kinds": [

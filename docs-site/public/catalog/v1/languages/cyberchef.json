@@ -4,9 +4,9 @@
   "extensions": [
     "chef"
   ],
-  "grammar": "github.com/tree-sitter-grammars/tree-sitter-cyberchef@8bad395b98253324085b4b5227b14d4988f374b7",
+  "grammar": "github.com/grammar-grove/tree-sitter-cyberchef@495d41afc4d9a7f571c50111f37b1788c84273f4",
   "grammars": [
-    "github.com/tree-sitter-grammars/tree-sitter-cyberchef@8bad395b98253324085b4b5227b14d4988f374b7"
+    "github.com/grammar-grove/tree-sitter-cyberchef@495d41afc4d9a7f571c50111f37b1788c84273f4"
   ],
   "queries_hash": "blake3:f2255eb135e55494a1410ccb2d0da727d8552dcfc524d386fb62664a38142486",
   "query_kinds": [

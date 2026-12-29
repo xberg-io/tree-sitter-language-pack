@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-dataform",
+  "rev": "9946ac3fa3f9ca8a53b3ed669ce3ae7853d2ee43",
+  "source_hash": "blake3:308b300eedd332c13fd7190c39a96022997a6980a1739173eb1ee60a328e2913",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "dataform"
+  ],
+  "status": "maintained"
+}

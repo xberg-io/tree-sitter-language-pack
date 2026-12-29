@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-haskell-literate",
+  "rev": "05651bd2df090db053856c57db2f943b01ebd12b",
+  "source_hash": "blake3:66073340c1a710ee4c746a023ada1cb574b82044286a5d2a88b1c6324751f1dd",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "haskell_literate"
+  ],
+  "status": "maintained"
+}

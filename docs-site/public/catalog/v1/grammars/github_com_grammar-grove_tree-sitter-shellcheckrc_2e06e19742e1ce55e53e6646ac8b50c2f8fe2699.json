@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-shellcheckrc",
+  "rev": "2e06e19742e1ce55e53e6646ac8b50c2f8fe2699",
+  "source_hash": "blake3:055100c2af9097b42c39fd3b323c99ea5dcfe536283ed7874c0a5caedb1c3ec6",
+  "license": "MIT AND MIT-0",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "shellcheckrc"
+  ],
+  "status": "maintained"
+}

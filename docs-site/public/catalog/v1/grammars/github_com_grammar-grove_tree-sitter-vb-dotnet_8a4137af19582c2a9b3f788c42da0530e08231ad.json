@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-vb-dotnet",
+  "rev": "8a4137af19582c2a9b3f788c42da0530e08231ad",
+  "source_hash": "blake3:95104c1a1e6d20f7cb22e8e7f0f2d16c94b501f1026f7995840b1fafd7009737",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "vb"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "smoke_pandoc_markdown_inline",
+  "description": "Smoke test: load pandoc_markdown_inline and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "![img1](link1)\n",
+    "config": {
+      "language": "pandoc_markdown_inline"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_pandoc_markdown_inline",
+    "title": "Smoke test: load pandoc_markdown_inline and parse a simple snippet"
+  }
+}

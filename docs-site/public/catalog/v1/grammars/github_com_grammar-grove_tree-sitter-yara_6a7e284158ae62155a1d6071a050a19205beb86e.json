@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-yara",
+  "rev": "6a7e284158ae62155a1d6071a050a19205beb86e",
+  "source_hash": "blake3:bd9509981748b5ff96e6f3e789ce1d825691a77f83be01309f02c5632e8af3ee",
+  "license": "Apache-2.0 AND MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "yara"
+  ],
+  "status": "maintained"
+}

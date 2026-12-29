@@ -4,9 +4,9 @@
   "extensions": [
     "bq"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-sql-bigquery@90beb1efd068f8dd69fd60187aaff997c0caf130",
+  "grammar": "github.com/grammar-grove/tree-sitter-sql-bigquery@d4c87653ff04c70f5e068c2eba97375191c46774",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-sql-bigquery@90beb1efd068f8dd69fd60187aaff997c0caf130"
+    "github.com/grammar-grove/tree-sitter-sql-bigquery@d4c87653ff04c70f5e068c2eba97375191c46774"
   ],
   "queries_hash": "blake3:87099a9f43dcd2fb61d6079571827e60851fd0963d3b77d5728976a2177b50b4",
   "query_kinds": [

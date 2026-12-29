@@ -4,9 +4,9 @@
   "extensions": [
     "gjs"
   ],
-  "grammar": "github.com/ember-tooling/tree-sitter-glimmer-javascript@d9cf7a2f1dad3c6b660148eaf77e955d418fdb8b",
+  "grammar": "github.com/grammar-grove/tree-sitter-glimmer-javascript@35747a80168b62f08dac88dc7ba1a1edc2753855",
   "grammars": [
-    "github.com/ember-tooling/tree-sitter-glimmer-javascript@d9cf7a2f1dad3c6b660148eaf77e955d418fdb8b"
+    "github.com/grammar-grove/tree-sitter-glimmer-javascript@35747a80168b62f08dac88dc7ba1a1edc2753855"
   ],
   "queries_hash": "blake3:56952b097f8cb34bb7b73a224239fab5a206cbe20f29e02e7c22fea4ae60073e",
   "query_kinds": [

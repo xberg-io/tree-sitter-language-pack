@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-elvish",
+  "rev": "460a396c0815fa992ec863bda30a75e6fc9db2d1",
+  "source_hash": "blake3:d3d4cf857668993c84dc6ba785eceaa2fe93e4054ac4171ca88df45374fa0daf",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "elvish"
+  ],
+  "status": "maintained"
+}

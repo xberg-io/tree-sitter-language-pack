@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-heex",
+  "rev": "2444f9da63253bc73267efc76496b68496833cdb",
+  "source_hash": "blake3:6430faf30249857513ae5cc0be60309f64bee2bcda45c7b7a5656ce43ae3f8b0",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "heex"
+  ],
+  "status": "maintained"
+}

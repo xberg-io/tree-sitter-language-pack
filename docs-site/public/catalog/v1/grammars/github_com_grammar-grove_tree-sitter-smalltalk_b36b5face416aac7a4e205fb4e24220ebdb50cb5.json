@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-smalltalk",
+  "rev": "b36b5face416aac7a4e205fb4e24220ebdb50cb5",
+  "source_hash": "blake3:35cc67ddcc56ad0624252b0acf6fdd8178a3595fab6c7e8e6dc86bf6cdd9f482",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "smalltalk"
+  ],
+  "status": "maintained"
+}

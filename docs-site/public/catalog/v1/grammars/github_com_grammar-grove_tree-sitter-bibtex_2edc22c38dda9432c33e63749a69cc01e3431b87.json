@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-bibtex",
+  "rev": "2edc22c38dda9432c33e63749a69cc01e3431b87",
+  "source_hash": "blake3:adc21f9d6237c86e00cf6857dc251a405ab578fc7762328e47fcfd6f47fb501f",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "bibtex"
+  ],
+  "status": "maintained"
+}

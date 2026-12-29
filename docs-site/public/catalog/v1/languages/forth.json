@@ -5,9 +5,9 @@
     "fth",
     "4th"
   ],
-  "grammar": "github.com/AlexanderBrevig/tree-sitter-forth@7190f2173060d19a2174c96bfb5b7c6f9745512b",
+  "grammar": "github.com/grammar-grove/tree-sitter-forth@46317fd6feeb5c7ab9ac7996d3de250b47f5642d",
   "grammars": [
-    "github.com/AlexanderBrevig/tree-sitter-forth@7190f2173060d19a2174c96bfb5b7c6f9745512b"
+    "github.com/grammar-grove/tree-sitter-forth@46317fd6feeb5c7ab9ac7996d3de250b47f5642d"
   ],
   "queries_hash": "blake3:899ea90100995ca4cdc7e66199bba00357e4e44aa2782eb32ecc89f0115ab7b8",
   "query_kinds": [

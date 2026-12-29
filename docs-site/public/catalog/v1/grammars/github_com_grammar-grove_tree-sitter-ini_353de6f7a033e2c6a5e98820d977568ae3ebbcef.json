@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-ini",
+  "rev": "353de6f7a033e2c6a5e98820d977568ae3ebbcef",
+  "source_hash": "blake3:4050b059b54cc6fdfabc3b71b65b1bf130e945c2a4d74ee52c7b3b1d4f9b72b4",
+  "license": "Apache-2.0 AND MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "ini"
+  ],
+  "status": "maintained"
+}

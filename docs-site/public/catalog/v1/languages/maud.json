@@ -4,9 +4,9 @@
   "extensions": [
     "maud"
   ],
-  "grammar": "github.com/jjx-lab/tree-sitter-maud@26bda3741cf764f68d6ecc8dcfd5a5a6f6aaaf5e",
+  "grammar": "github.com/grammar-grove/tree-sitter-maud@1158998bfc16f4d69afbb7abd8976af08fa551b5",
   "grammars": [
-    "github.com/jjx-lab/tree-sitter-maud@26bda3741cf764f68d6ecc8dcfd5a5a6f6aaaf5e"
+    "github.com/grammar-grove/tree-sitter-maud@1158998bfc16f4d69afbb7abd8976af08fa551b5"
   ],
   "queries_hash": "blake3:dbe96aacd39a9cb07fe9360e2a44d50484fe3955bcc77a1a045746d84a9e731e",
   "query_kinds": [

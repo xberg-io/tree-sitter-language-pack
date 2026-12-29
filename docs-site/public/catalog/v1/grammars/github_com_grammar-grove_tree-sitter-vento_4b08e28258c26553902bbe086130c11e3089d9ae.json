@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-vento",
+  "rev": "4b08e28258c26553902bbe086130c11e3089d9ae",
+  "source_hash": "blake3:818ef32b874924ed494ac23403c649fc1af121eb9e966d91ae3f968f1250a987",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "vento"
+  ],
+  "status": "maintained"
+}

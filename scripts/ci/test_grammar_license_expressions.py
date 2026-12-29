@@ -16,6 +16,10 @@ class LicenseExpressionTests(unittest.TestCase):
     def test_choice_needs_one_permissive_alternative(self) -> None:
         assert classify_license("GPL-2.0-only OR MIT") == "permissive"
 
+    def test_llvm_exception_stays_permissive(self) -> None:
+        assert classify_license("Apache-2.0 WITH LLVM-exception AND MIT") == "permissive"
+        assert classify_license("GPL-2.0-only WITH Classpath-exception-2.0") == "unknown"
+
 
 if __name__ == "__main__":
     unittest.main()

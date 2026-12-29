@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-godot-resource",
+  "rev": "16ccad938a6ec8880f579ce5121e22808762a7a7",
+  "source_hash": "blake3:45d01cfa5aca5a030c5d6143f3d55251d8b88abae68e76b7a2688198a685aa58",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "godot_resource"
+  ],
+  "status": "maintained"
+}

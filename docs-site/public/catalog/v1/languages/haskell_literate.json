@@ -4,9 +4,9 @@
   "extensions": [
     "lhs"
   ],
-  "grammar": "github.com/LaurentRDC/tree-sitter-haskell-literate@8ad7bd1b1595f4cc1a4ccc775d4a3c460f43a596",
+  "grammar": "github.com/grammar-grove/tree-sitter-haskell-literate@05651bd2df090db053856c57db2f943b01ebd12b",
   "grammars": [
-    "github.com/LaurentRDC/tree-sitter-haskell-literate@8ad7bd1b1595f4cc1a4ccc775d4a3c460f43a596"
+    "github.com/grammar-grove/tree-sitter-haskell-literate@05651bd2df090db053856c57db2f943b01ebd12b"
   ],
   "queries_hash": "blake3:ce662a36074c580456b48fb7b513dc0be14329d09525b0aa798e57d436270c87",
   "query_kinds": [

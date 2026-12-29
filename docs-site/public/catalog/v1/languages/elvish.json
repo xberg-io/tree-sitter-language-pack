@@ -4,9 +4,9 @@
   "extensions": [
     "elv"
   ],
-  "grammar": "github.com/elves/tree-sitter-elvish@5e7210d945425b77f82cbaebc5af4dd3e1ad40f5",
+  "grammar": "github.com/grammar-grove/tree-sitter-elvish@460a396c0815fa992ec863bda30a75e6fc9db2d1",
   "grammars": [
-    "github.com/elves/tree-sitter-elvish@5e7210d945425b77f82cbaebc5af4dd3e1ad40f5"
+    "github.com/grammar-grove/tree-sitter-elvish@460a396c0815fa992ec863bda30a75e6fc9db2d1"
   ],
   "queries_hash": "blake3:a9cacb0f97f341a276c2161a8fc62359fd76df9b9af8ca34ede957b2bd5d8a70",
   "query_kinds": [

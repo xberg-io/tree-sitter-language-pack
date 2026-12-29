@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-chuck",
+  "rev": "e3e54014b30d7042aed656ed8cd51821bf5f2b5e",
+  "source_hash": "blake3:f578b8fa44d4be10396995f02e8714eea4ba3c421afc2798841d0574b57bb959",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "chuck"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-askama",
+  "rev": "5748c2f543533b006da0c574b68a7d91b13e4b2d",
+  "source_hash": "blake3:249ab6f066ac9caba3126679ee2b96e5afb474132307f74e7ec48ea1df828c06",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "askama"
+  ],
+  "status": "maintained"
+}

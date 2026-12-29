@@ -2,9 +2,9 @@
   "name": "regex",
   "aliases": [],
   "extensions": [],
-  "grammar": "github.com/tree-sitter/tree-sitter-regex@b2ac15e27fce703d2f37a79ccd94a5c0cbe9720b",
+  "grammar": "github.com/grammar-grove/tree-sitter-regex@7ed72bd0aeeb0a5624b515af8864fa4bc2b351b7",
   "grammars": [
-    "github.com/tree-sitter/tree-sitter-regex@b2ac15e27fce703d2f37a79ccd94a5c0cbe9720b"
+    "github.com/grammar-grove/tree-sitter-regex@7ed72bd0aeeb0a5624b515af8864fa4bc2b351b7"
   ],
   "queries_hash": "blake3:d0df17cc73777d6061c1a75ed61f62aaa29c9a4979f8a0531dbf9ad2ebe330d9",
   "query_kinds": [

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-maud",
+  "rev": "1158998bfc16f4d69afbb7abd8976af08fa551b5",
+  "source_hash": "blake3:30267142ed7a56916b695719330469865e4543f12282e91ee971d6ef232aa218",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "maud"
+  ],
+  "status": "maintained"
+}

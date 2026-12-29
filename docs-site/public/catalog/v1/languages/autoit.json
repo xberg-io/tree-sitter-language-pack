@@ -4,9 +4,9 @@
   "extensions": [
     "au3"
   ],
-  "grammar": "github.com/sumit-m/tree-sitter-autoit@80244665fab268bf3adc32201f018bf4d201d02a",
+  "grammar": "github.com/grammar-grove/tree-sitter-autoit@a4f17fde6a51a1fb3fa9211db17cb8ca11b2ba3d",
   "grammars": [
-    "github.com/sumit-m/tree-sitter-autoit@80244665fab268bf3adc32201f018bf4d201d02a"
+    "github.com/grammar-grove/tree-sitter-autoit@a4f17fde6a51a1fb3fa9211db17cb8ca11b2ba3d"
   ],
   "queries_hash": "blake3:af1349b9f5f9a1a6a0404dea36dcc9499bcb25c9adc112b7cc9a93cae41f3262",
   "query_kinds": [],

@@ -4,9 +4,9 @@
   "extensions": [
     "log"
   ],
-  "grammar": "github.com/Tudyx/tree-sitter-log@62cfe307e942af3417171243b599cc7deac5eab9",
+  "grammar": "github.com/grammar-grove/tree-sitter-log@5c155f8d4de523a13bf78603dba87d197cfa45fa",
   "grammars": [
-    "github.com/Tudyx/tree-sitter-log@62cfe307e942af3417171243b599cc7deac5eab9"
+    "github.com/grammar-grove/tree-sitter-log@5c155f8d4de523a13bf78603dba87d197cfa45fa"
   ],
   "queries_hash": "blake3:b9513c28f8528eef0b8bf13f0eb37bc80fd47428f0ad05f1801e40b0c18782b9",
   "query_kinds": [

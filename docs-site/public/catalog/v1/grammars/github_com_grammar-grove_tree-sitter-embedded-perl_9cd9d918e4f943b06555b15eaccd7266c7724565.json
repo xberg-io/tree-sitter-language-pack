@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-embedded-perl",
+  "rev": "9cd9d918e4f943b06555b15eaccd7266c7724565",
+  "source_hash": "blake3:266ab86d1dc7bb50b9f299a5e209b25d6da90d9bf682a67f90c3a7b1b8ec2045",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "embedded_perl"
+  ],
+  "status": "maintained"
+}

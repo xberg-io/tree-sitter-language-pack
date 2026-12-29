@@ -2,9 +2,9 @@
   "name": "asciidoc_inline",
   "aliases": [],
   "extensions": [],
-  "grammar": "github.com/grammar-grove/tree-sitter-asciidoc/tree-sitter-asciidoc_inline@8558964db4dc77047b48f8d6edf27fdec76ae040",
+  "grammar": "github.com/grammar-grove/tree-sitter-asciidoc/tree-sitter-asciidoc_inline@a3b476f658202e0b49843e45112351362d27238a",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-asciidoc/tree-sitter-asciidoc_inline@8558964db4dc77047b48f8d6edf27fdec76ae040"
+    "github.com/grammar-grove/tree-sitter-asciidoc/tree-sitter-asciidoc_inline@a3b476f658202e0b49843e45112351362d27238a"
   ],
   "queries_hash": "blake3:f5dbafeaae61e0b5937b20d2bfd4684531b722ad832700da46a07ffd5fb466c9",
   "query_kinds": [

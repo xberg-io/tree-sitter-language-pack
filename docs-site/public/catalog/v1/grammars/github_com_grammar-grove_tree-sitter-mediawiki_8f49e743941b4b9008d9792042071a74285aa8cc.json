@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-mediawiki",
+  "rev": "8f49e743941b4b9008d9792042071a74285aa8cc",
+  "source_hash": "blake3:a9946d8d0500a6019644cb01df1f2ed714a1e61bbff26788e51c7e4cf75842a2",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "mediawiki"
+  ],
+  "status": "maintained"
+}

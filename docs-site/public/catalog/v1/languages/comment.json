@@ -2,9 +2,9 @@
   "name": "comment",
   "aliases": [],
   "extensions": [],
-  "grammar": "github.com/stsewd/tree-sitter-comment@66272d2b6c73fb61157541b69dd0a7ce7b42a5ad",
+  "grammar": "github.com/grammar-grove/tree-sitter-comment@126f05f4ce5b10598e32fa6af553e28b555d7d42",
   "grammars": [
-    "github.com/stsewd/tree-sitter-comment@66272d2b6c73fb61157541b69dd0a7ce7b42a5ad"
+    "github.com/grammar-grove/tree-sitter-comment@126f05f4ce5b10598e32fa6af553e28b555d7d42"
   ],
   "queries_hash": "blake3:af1349b9f5f9a1a6a0404dea36dcc9499bcb25c9adc112b7cc9a93cae41f3262",
   "query_kinds": [],

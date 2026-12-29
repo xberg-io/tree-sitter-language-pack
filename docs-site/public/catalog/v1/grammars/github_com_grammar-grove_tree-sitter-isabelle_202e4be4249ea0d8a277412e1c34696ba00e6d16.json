@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-isabelle",
+  "rev": "202e4be4249ea0d8a277412e1c34696ba00e6d16",
+  "source_hash": "blake3:9fb8571a01f06aa3176a088ff49357abee1f38493ce7aa6e4dab0297b120f05a",
+  "license": "MIT AND BSD-3-Clause",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "isabelle"
+  ],
+  "status": "maintained"
+}

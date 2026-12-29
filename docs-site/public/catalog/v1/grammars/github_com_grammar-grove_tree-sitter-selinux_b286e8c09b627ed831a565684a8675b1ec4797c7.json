@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-selinux",
+  "rev": "b286e8c09b627ed831a565684a8675b1ec4797c7",
+  "source_hash": "blake3:9e071c8cb9b30abc16bbf9150c8e79815e24678ab60556863c6f3472b36401b0",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "selinux"
+  ],
+  "status": "maintained"
+}

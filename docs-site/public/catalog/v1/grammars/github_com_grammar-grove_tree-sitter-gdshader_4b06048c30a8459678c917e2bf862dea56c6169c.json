@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-gdshader",
+  "rev": "4b06048c30a8459678c917e2bf862dea56c6169c",
+  "source_hash": "blake3:cfd3246d79e25002231769fcc16bd63a7b8487ba996ed82bc6b88de6a8e38de9",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "gdshader"
+  ],
+  "status": "maintained"
+}

@@ -4,9 +4,9 @@
   "extensions": [
     "bib"
   ],
-  "grammar": "github.com/latex-lsp/tree-sitter-bibtex@8d04ed27b3bc7929f14b7df9236797dab9f3fa66",
+  "grammar": "github.com/grammar-grove/tree-sitter-bibtex@2edc22c38dda9432c33e63749a69cc01e3431b87",
   "grammars": [
-    "github.com/latex-lsp/tree-sitter-bibtex@8d04ed27b3bc7929f14b7df9236797dab9f3fa66"
+    "github.com/grammar-grove/tree-sitter-bibtex@2edc22c38dda9432c33e63749a69cc01e3431b87"
   ],
   "queries_hash": "blake3:60d08bd54331a8d18954b7d49275f8a50d86529f633b1d7e07a6f853f7b28055",
   "query_kinds": [

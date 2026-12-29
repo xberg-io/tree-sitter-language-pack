@@ -4,9 +4,9 @@
   "extensions": [
     "fnl"
   ],
-  "grammar": "github.com/TravonteD/tree-sitter-fennel@36eb796a84b4f57bdf159d0a99267260d4960c89",
+  "grammar": "github.com/grammar-grove/tree-sitter-fennel@66223993f3cafee6c0db24c28437820400e15aa8",
   "grammars": [
-    "github.com/TravonteD/tree-sitter-fennel@36eb796a84b4f57bdf159d0a99267260d4960c89"
+    "github.com/grammar-grove/tree-sitter-fennel@66223993f3cafee6c0db24c28437820400e15aa8"
   ],
   "queries_hash": "blake3:65181031fc37b96e1716425eb4be7c2c69fde08067021c25cb24601a9ae241ad",
   "query_kinds": [

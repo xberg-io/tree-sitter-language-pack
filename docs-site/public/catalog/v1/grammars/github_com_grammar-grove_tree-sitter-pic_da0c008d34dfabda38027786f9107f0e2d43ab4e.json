@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-pic",
+  "rev": "da0c008d34dfabda38027786f9107f0e2d43ab4e",
+  "source_hash": "blake3:f68b4ecba8355bb0f69f1535f7c05fc507397f6d604fa6a761eaaadc03379ff5",
+  "license": "BSD-2-Clause AND MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "pic"
+  ],
+  "status": "maintained"
+}

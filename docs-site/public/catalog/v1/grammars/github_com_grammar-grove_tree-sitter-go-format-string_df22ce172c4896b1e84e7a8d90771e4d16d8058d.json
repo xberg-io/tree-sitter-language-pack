@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-go-format-string",
+  "rev": "df22ce172c4896b1e84e7a8d90771e4d16d8058d",
+  "source_hash": "blake3:f4d507253ee52c4be1e93c2152eb7da5e89cf2a6257476716cbe18d42b4637ba",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "go_format_string"
+  ],
+  "status": "maintained"
+}

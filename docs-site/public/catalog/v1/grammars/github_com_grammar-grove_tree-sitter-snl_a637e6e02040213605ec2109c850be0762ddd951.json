@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-snl",
+  "rev": "a637e6e02040213605ec2109c850be0762ddd951",
+  "source_hash": "blake3:41171ea383a94ea00971604257c7efd63e6edc210890835f0aa2ac1476bdeaff",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "snl"
+  ],
+  "status": "maintained"
+}

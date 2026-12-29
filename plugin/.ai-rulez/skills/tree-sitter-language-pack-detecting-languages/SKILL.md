@@ -11,7 +11,7 @@ x-ai-rulez:
 
 # Detecting languages
 
-tree-sitter-language-pack maps a file to one of 567 supported languages.
+tree-sitter-language-pack maps a file to one of 587 supported languages.
 Detection works from a file path, a bare extension, or — via the SDK — the
 file content itself.
 

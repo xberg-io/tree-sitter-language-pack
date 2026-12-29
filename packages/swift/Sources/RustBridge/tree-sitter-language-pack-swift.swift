@@ -2223,6 +2223,10 @@ extension PackConfigRef {
     public func groups() -> RustString {
         RustString(ptr: __swift_bridge__$PackConfig$groups(ptr))
     }
+
+    public func __alef_json_cache_dir() throws -> RustString {
+        try { let val = __swift_bridge__$PackConfig$__alef_json_cache_dir(ptr); if val.is_ok { return RustString(ptr: val.ok_or_err!) } else { throw AlefBridgeError(ptr: val.ok_or_err!) } }()
+    }
 }
 extension PackConfig: Vectorizable {
     public static func vecOfSelfNew() -> UnsafeMutableRawPointer {

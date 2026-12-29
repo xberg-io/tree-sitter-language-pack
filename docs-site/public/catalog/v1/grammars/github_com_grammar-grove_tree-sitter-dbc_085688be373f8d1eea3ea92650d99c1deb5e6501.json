@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-dbc",
+  "rev": "085688be373f8d1eea3ea92650d99c1deb5e6501",
+  "source_hash": "blake3:4e6b64ed3f0178eb49cf49e5cbb96ba58c3f6e8c4d559404e45b71b86f2ea588",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "dbc"
+  ],
+  "status": "maintained"
+}

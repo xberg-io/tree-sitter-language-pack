@@ -8,10 +8,10 @@
   line_number: (number) @name) @definition.label
 
 (goto_statement
-  target: (line_number) @name) @reference.label
+  target: (number) @name) @reference.label
 
 (gosub_statement
-  target: (line_number) @name) @reference.label
+  target: (number) @name) @reference.label
 
 (dim_statement
   (array_declaration

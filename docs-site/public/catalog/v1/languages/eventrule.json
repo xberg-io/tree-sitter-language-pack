@@ -1,0 +1,19 @@
+{
+  "name": "eventrule",
+  "aliases": [],
+  "extensions": [
+    "eventrule"
+  ],
+  "grammar": "github.com/grammar-grove/tree-sitter-eventrule@7c82e58f0fd3313da9f1b928fc6e1f22880142c2",
+  "grammars": [
+    "github.com/grammar-grove/tree-sitter-eventrule@7c82e58f0fd3313da9f1b928fc6e1f22880142c2"
+  ],
+  "queries_hash": "blake3:c40b4ed709e1597b0c74c1e39f6da5fc2e3717f38e7a2b323ee0325aed9af7d0",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-applicable",
+  "tags_reason": "an EventBridge event pattern is a matching document; it declares nothing",
+  "tags_kinds": [],
+  "status": "maintained"
+}

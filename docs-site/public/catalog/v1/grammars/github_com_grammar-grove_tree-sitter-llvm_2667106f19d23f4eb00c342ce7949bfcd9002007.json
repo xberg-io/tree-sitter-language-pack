@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-llvm",
+  "rev": "2667106f19d23f4eb00c342ce7949bfcd9002007",
+  "source_hash": "blake3:0a491df1f9ae33f2158ae4917c499d3f149b315678584d39b811a302f7e2da24",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "llvm"
+  ],
+  "status": "maintained"
+}

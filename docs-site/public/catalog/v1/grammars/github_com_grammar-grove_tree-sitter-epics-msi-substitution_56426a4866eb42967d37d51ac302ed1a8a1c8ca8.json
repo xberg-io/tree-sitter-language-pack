@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-epics-msi-substitution",
+  "rev": "56426a4866eb42967d37d51ac302ed1a8a1c8ca8",
+  "source_hash": "blake3:73c96f3ded9b6be53dc313614905a4dfbfba7a3a8acc47a5e446942a3d26a8b2",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "epics_msi_substitution"
+  ],
+  "status": "maintained"
+}

@@ -2,9 +2,9 @@
   "name": "gowork",
   "aliases": [],
   "extensions": [],
-  "grammar": "github.com/omertuc/tree-sitter-go-work@949a8a470559543857a62102c84700d291fc984c",
+  "grammar": "github.com/grammar-grove/tree-sitter-gowork@0606ac8ac6c8ca463ee854413fe76f2f0ef8a591",
   "grammars": [
-    "github.com/omertuc/tree-sitter-go-work@949a8a470559543857a62102c84700d291fc984c"
+    "github.com/grammar-grove/tree-sitter-gowork@0606ac8ac6c8ca463ee854413fe76f2f0ef8a591"
   ],
   "queries_hash": "blake3:ee4859205c3edea887cdc8f982e54ce3e984b7f88ed187594e789ba4253aefe7",
   "query_kinds": [

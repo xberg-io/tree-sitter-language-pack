@@ -4,9 +4,9 @@
   "extensions": [
     "sqlx"
   ],
-  "grammar": "github.com/renzepost/tree-sitter-dataform@23f0bc2947768104f3825eaffe86b296c619fc48",
+  "grammar": "github.com/grammar-grove/tree-sitter-dataform@9946ac3fa3f9ca8a53b3ed669ce3ae7853d2ee43",
   "grammars": [
-    "github.com/renzepost/tree-sitter-dataform@23f0bc2947768104f3825eaffe86b296c619fc48"
+    "github.com/grammar-grove/tree-sitter-dataform@9946ac3fa3f9ca8a53b3ed669ce3ae7853d2ee43"
   ],
   "queries_hash": "blake3:999abf04fcaba31b9f707e60088253d6c4fb36144ed0f80447933ff674c8ae3e",
   "query_kinds": [

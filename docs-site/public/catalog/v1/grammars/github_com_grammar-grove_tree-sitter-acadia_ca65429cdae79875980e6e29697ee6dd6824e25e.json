@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-acadia",
+  "rev": "ca65429cdae79875980e6e29697ee6dd6824e25e",
+  "source_hash": "blake3:46ef9eac82961aa1cb85429f16eb52f4dbe5dc8180e1e7c44ac0e84459c18547",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "acadia"
+  ],
+  "status": "maintained"
+}

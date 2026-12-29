@@ -2,9 +2,9 @@
   "name": "nim_format_string",
   "aliases": [],
   "extensions": [],
-  "grammar": "github.com/aMOPel/tree-sitter-nim-format-string@d45f75022d147cda056e98bfba68222c9c8eca3a",
+  "grammar": "github.com/grammar-grove/tree-sitter-nim-format-string@ee5e348288d355f6055d6407b38d81cf0dffcc2c",
   "grammars": [
-    "github.com/aMOPel/tree-sitter-nim-format-string@d45f75022d147cda056e98bfba68222c9c8eca3a"
+    "github.com/grammar-grove/tree-sitter-nim-format-string@ee5e348288d355f6055d6407b38d81cf0dffcc2c"
   ],
   "queries_hash": "blake3:af1349b9f5f9a1a6a0404dea36dcc9499bcb25c9adc112b7cc9a93cae41f3262",
   "query_kinds": [],

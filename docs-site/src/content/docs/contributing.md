@@ -67,6 +67,12 @@ The most common contribution is adding a new tree-sitter grammar.
 
 ### 1. Find or create a grammar
 
+[Grammar Grove](https://github.com/grammar-grove) is the official grammars organization of this project.
+If Grammar Grove has the grammar, pin the Grove repository. A stale or deprecated grammar starts from
+Grammar Grove: when its upstream is unmaintained or deprecated, open an issue in
+[grammar-grove/polyrepo](https://github.com/grammar-grove/polyrepo/issues) asking for a fork, and pin the
+fork once it is published, not the stale upstream.
+
 The grammar must:
 
 - **Be permissively licensed** — MIT, Apache-2.0, BSD-2-Clause, BSD-3-Clause,

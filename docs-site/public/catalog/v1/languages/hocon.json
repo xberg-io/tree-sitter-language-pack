@@ -4,11 +4,11 @@
   "extensions": [
     "hocon"
   ],
-  "grammar": "github.com/antosha417/tree-sitter-hocon@c390f10519ae69fdb03b3e5764f5592fb6924bcc",
+  "grammar": "github.com/grammar-grove/tree-sitter-hocon@d9ce7fe545ce97406541f924fed50328b55c0be8",
   "grammars": [
-    "github.com/antosha417/tree-sitter-hocon@c390f10519ae69fdb03b3e5764f5592fb6924bcc"
+    "github.com/grammar-grove/tree-sitter-hocon@d9ce7fe545ce97406541f924fed50328b55c0be8"
   ],
-  "queries_hash": "blake3:1ef2b098670c95d869c30ee2df4897db5bf9f82364b525942793f427033f7d10",
+  "queries_hash": "blake3:795072f34171dcf5606777d9cf0d2d1e910211dd708b568a2e3756d3a591d06e",
   "query_kinds": [
     "highlights.scm"
   ],

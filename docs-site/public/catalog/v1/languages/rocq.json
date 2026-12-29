@@ -1,0 +1,19 @@
+{
+  "name": "rocq",
+  "aliases": [
+    "coq"
+  ],
+  "extensions": [],
+  "grammar": "github.com/aruzdh/tree-sitter-rocq@cd77242808b07ca09eb035573a4670e832cf1b97",
+  "grammars": [
+    "github.com/aruzdh/tree-sitter-rocq@cd77242808b07ca09eb035573a4670e832cf1b97"
+  ],
+  "queries_hash": "blake3:9deb6a25efe8e45bebb8dd380df11050b0807de090fa859923c9225c15224d5c",
+  "query_kinds": [
+    "highlights.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the pack has not written a tags query yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

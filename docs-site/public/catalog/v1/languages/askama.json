@@ -4,9 +4,9 @@
   "extensions": [
     "askama"
   ],
-  "grammar": "github.com/lpnh/tree-sitter-askama@25bf80e9a719862bf020177525baee70e682749d",
+  "grammar": "github.com/grammar-grove/tree-sitter-askama@5748c2f543533b006da0c574b68a7d91b13e4b2d",
   "grammars": [
-    "github.com/lpnh/tree-sitter-askama@25bf80e9a719862bf020177525baee70e682749d"
+    "github.com/grammar-grove/tree-sitter-askama@5748c2f543533b006da0c574b68a7d91b13e4b2d"
   ],
   "queries_hash": "blake3:0eb72e027535eab9180eabb01b3c43acb36c1c995c215a70475d668bc495f4f8",
   "query_kinds": [

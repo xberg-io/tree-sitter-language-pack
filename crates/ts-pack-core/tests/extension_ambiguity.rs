@@ -10,7 +10,7 @@ fn should_return_assigned_language_and_all_alternatives_for_ambiguous_extensions
         ("m", "objc", &["matlab"]),
         ("pl", "perl", &["prolog"]),
         ("asm", "nasm", &["amdgpuasm", "asm"]),
-        ("v", "v", &["verilog"]),
+        ("v", "v", &["verilog", "rocq"]),
     ];
 
     for &(extension, assigned, alternatives) in cases {

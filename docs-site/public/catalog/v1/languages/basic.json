@@ -2,11 +2,11 @@
   "name": "basic",
   "aliases": [],
   "extensions": [],
-  "grammar": "github.com/Ra77a3l3-jar/tree-sitter-basic@a98449c11d6c688b54c1ca132148a62d7e586a2a",
+  "grammar": "github.com/grammar-grove/tree-sitter-basic@ff16e6374912f0a239662f4e84c97ace81a9b888",
   "grammars": [
-    "github.com/Ra77a3l3-jar/tree-sitter-basic@a98449c11d6c688b54c1ca132148a62d7e586a2a"
+    "github.com/grammar-grove/tree-sitter-basic@ff16e6374912f0a239662f4e84c97ace81a9b888"
   ],
-  "queries_hash": "blake3:d399ad95fdc67669e5211fdb1288fae18197c73814763c033817c95b444bed18",
+  "queries_hash": "blake3:15a5a281606459e5b49e012737291b432002386e1075f6a00a680b4d564dc206",
   "query_kinds": [
     "highlights.scm",
     "indents.scm",

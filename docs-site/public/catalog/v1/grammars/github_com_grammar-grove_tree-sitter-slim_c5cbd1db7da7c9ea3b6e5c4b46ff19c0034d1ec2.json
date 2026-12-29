@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-slim",
+  "rev": "c5cbd1db7da7c9ea3b6e5c4b46ff19c0034d1ec2",
+  "source_hash": "blake3:cb90577a16d271259d332f76d53b5eb03d6da8f98fa7dc5dac26f7b48c3e516c",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "slim"
+  ],
+  "status": "maintained"
+}

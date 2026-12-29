@@ -4,11 +4,11 @@
   "extensions": [
     "lalrpop"
   ],
-  "grammar": "github.com/traxys/tree-sitter-lalrpop@27b0f7bb55b4cabd8f01a933d9ee6a49dbfc2192",
+  "grammar": "github.com/grammar-grove/tree-sitter-lalrpop@75197df96448d7fcc0e469bc66c0d12fcc1a0106",
   "grammars": [
-    "github.com/traxys/tree-sitter-lalrpop@27b0f7bb55b4cabd8f01a933d9ee6a49dbfc2192"
+    "github.com/grammar-grove/tree-sitter-lalrpop@75197df96448d7fcc0e469bc66c0d12fcc1a0106"
   ],
-  "queries_hash": "blake3:6ff89330636df7547226efcf46c860d7882a90d40eeb0548cdbd1d34b25eb3c3",
+  "queries_hash": "blake3:b3d49f7263bbc8c9820f62cf8a59576268eb7d39c5ce55bcf25c3ce836663baf",
   "query_kinds": [
     "highlights.scm",
     "injections.scm",

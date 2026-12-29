@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import asyncio
+import os
 import sys
 from pathlib import Path
 
@@ -112,3 +113,83 @@ def test_move_src_folder_vendors_the_root_sources_a_dialect_includes(
     target = tmp_path / "parsers" / "rstml"
     assert (target / "src" / "scanner.c").read_text() == '#include "../common/rust/scanner.c"\n'
     assert (target / "common" / "rust" / "scanner.c").read_text() == "int x;\n"
+
+
+def test_move_src_folder_keeps_shared_sources_beside_the_repository_common(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    monkeypatch.setattr(vendor, "vendor_directory", tmp_path / "vendor")
+    monkeypatch.setattr(vendor, "parsers_directory", tmp_path / "parsers")
+    repo = tmp_path / "vendor" / "pandoc_markdown"
+    (repo / "dialect" / "src").mkdir(parents=True)
+    (repo / "src" / "markdown").mkdir(parents=True)
+    (repo / "common").mkdir()
+    (repo / "LICENSE").write_text("MIT\n")
+    (repo / "dialect" / "src" / "scanner.c").write_text('#include "../../src/markdown/scanner.c"\n')
+    (repo / "src" / "markdown" / "scanner.c").write_text("int x;\n")
+    (repo / "common" / "common.js").write_text("\n")
+
+    asyncio.run(
+        vendor.move_src_folder("pandoc_markdown", "dialect", language_definition={"repo": "https://github.com/x/y"})
+    )
+
+    common = tmp_path / "parsers" / "pandoc_markdown" / "common"
+    assert (common / "markdown" / "scanner.c").read_text() == "int x;\n"
+    assert (common / "common.js").is_file()
+
+
+def test_move_src_folder_rejects_an_include_of_a_file_it_did_not_vendor(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    monkeypatch.setattr(vendor, "vendor_directory", tmp_path / "vendor")
+    monkeypatch.setattr(vendor, "parsers_directory", tmp_path / "parsers")
+    repo = tmp_path / "vendor" / "broken"
+    (repo / "src").mkdir(parents=True)
+    (repo / "LICENSE").write_text("MIT\n")
+    (repo / "src" / "scanner.c").write_text('#include "../missing/scanner.c"\n')
+
+    with pytest.raises(RuntimeError, match="broken vendors sources with unresolved includes"):
+        asyncio.run(vendor.move_src_folder("broken", None, language_definition={"repo": "https://github.com/x/y"}))
+
+
+def test_move_src_folder_refuses_to_merge_common_through_a_symlink(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    monkeypatch.setattr(vendor, "vendor_directory", tmp_path / "vendor")
+    monkeypatch.setattr(vendor, "parsers_directory", tmp_path / "parsers")
+    repo = tmp_path / "vendor" / "evil"
+    (repo / "dialect" / "src").mkdir(parents=True)
+    (repo / "src").mkdir()
+    (repo / "common").mkdir()
+    (repo / "LICENSE").write_text("MIT\n")
+    (repo / "dialect" / "src" / "scanner.c").write_text('#include "../../src/scanner.c"\n')
+    (repo / "src" / "scanner.c").write_text("int x;\n")
+    (repo / "notes").write_text("untouched\n")
+    (repo / "src" / "payload").symlink_to(repo / "notes")
+    (repo / "common" / "payload").write_text("overwritten\n")
+
+    with pytest.raises(RuntimeError, match="evil has symlinks"):
+        asyncio.run(vendor.move_src_folder("evil", "dialect", language_definition={"repo": "https://github.com/x/y"}))
+
+    assert (repo / "notes").read_text() == "untouched\n"
+
+
+@pytest.mark.parametrize("link", ["src/scanner.c", "common", "queries/highlights.scm", "LICENSE-EXTRA"])
+def test_move_src_folder_refuses_a_symlink_that_leaves_the_grammar_tree(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch, link: str
+) -> None:
+    monkeypatch.setattr(vendor, "vendor_directory", tmp_path / "vendor")
+    monkeypatch.setattr(vendor, "parsers_directory", tmp_path / "parsers")
+    secret = tmp_path / "secret"
+    secret.mkdir()
+    repo = tmp_path / "vendor" / "evil"
+    (repo / "src").mkdir(parents=True)
+    (repo / "queries").mkdir()
+    (repo / "LICENSE").write_text("MIT\n")
+    (repo / "src" / "parser.c").write_text("int x;\n")
+    (repo / link).symlink_to(os.path.relpath(secret, (repo / link).parent))
+
+    with pytest.raises(RuntimeError, match=f"evil has symlinks leaving its grammar tree: {link}"):
+        asyncio.run(vendor.move_src_folder("evil", None, language_definition={"repo": "https://github.com/x/y"}))
+
+    assert not (tmp_path / "parsers").exists()

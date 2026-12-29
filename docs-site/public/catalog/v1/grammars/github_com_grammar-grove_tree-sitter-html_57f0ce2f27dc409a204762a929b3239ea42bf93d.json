@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-html",
+  "rev": "57f0ce2f27dc409a204762a929b3239ea42bf93d",
+  "source_hash": "blake3:deea058c97f86e8fd30058d81b9b8c6620b161cbb5026e581a7f70afc454aa06",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "html"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-ink",
+  "rev": "59f6dba5f5cc231aa05f90f85080e3c441395a1f",
+  "source_hash": "blake3:8b66c85a7bd3b05ecc9b757e33fb2d4390147fc178bc8e8d7ccc419ee88c6c15",
+  "license": "Apache-2.0 AND MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "ink"
+  ],
+  "status": "maintained"
+}

@@ -4,9 +4,9 @@
   "extensions": [
     "ink"
   ],
-  "grammar": "github.com/little-bonsai/tree-sitter-ink@32f770f36abc80f5429257075e89030cba3dc469",
+  "grammar": "github.com/grammar-grove/tree-sitter-ink@59f6dba5f5cc231aa05f90f85080e3c441395a1f",
   "grammars": [
-    "github.com/little-bonsai/tree-sitter-ink@32f770f36abc80f5429257075e89030cba3dc469"
+    "github.com/grammar-grove/tree-sitter-ink@59f6dba5f5cc231aa05f90f85080e3c441395a1f"
   ],
   "queries_hash": "blake3:3027d237279ed70132d7cf566ab3d187b16c18745d4acfaa218fc4aea1b9f0da",
   "query_kinds": [

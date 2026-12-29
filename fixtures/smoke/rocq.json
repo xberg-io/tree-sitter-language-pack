@@ -1,0 +1,24 @@
+{
+  "id": "smoke_rocq",
+  "description": "Smoke test: load rocq and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "Definition one : nat := 1.\n",
+    "config": {
+      "language": "rocq"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_rocq",
+    "title": "Smoke test: load rocq and parse a simple snippet"
+  }
+}

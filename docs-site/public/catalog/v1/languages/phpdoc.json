@@ -2,9 +2,9 @@
   "name": "phpdoc",
   "aliases": [],
   "extensions": [],
-  "grammar": "github.com/claytonrcarter/tree-sitter-phpdoc@12d50307e6c02e5f4f876fa6cf2edea1f7808c0d",
+  "grammar": "github.com/grammar-grove/tree-sitter-phpdoc@c451c86148018d27e9c3065acd34681a05c73a78",
   "grammars": [
-    "github.com/claytonrcarter/tree-sitter-phpdoc@12d50307e6c02e5f4f876fa6cf2edea1f7808c0d"
+    "github.com/grammar-grove/tree-sitter-phpdoc@c451c86148018d27e9c3065acd34681a05c73a78"
   ],
   "queries_hash": "blake3:af1349b9f5f9a1a6a0404dea36dcc9499bcb25c9adc112b7cc9a93cae41f3262",
   "query_kinds": [],

@@ -4,9 +4,9 @@
   "extensions": [
     "allium"
   ],
-  "grammar": "github.com/juxt/tree-sitter-allium@1ff997766e298071620634bb447dbce882a673a4",
+  "grammar": "github.com/grammar-grove/tree-sitter-allium@b4c546ff51cb658f2bffaabc1420fb261da25515",
   "grammars": [
-    "github.com/juxt/tree-sitter-allium@1ff997766e298071620634bb447dbce882a673a4"
+    "github.com/grammar-grove/tree-sitter-allium@b4c546ff51cb658f2bffaabc1420fb261da25515"
   ],
   "queries_hash": "blake3:05709f26eed4c4d46dff371d076d8c4ed3f6230ea8874b2d8144c144c14d98e1",
   "query_kinds": [

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-dunstrc",
+  "rev": "a61508b47db87b4938ca94b209d9cfc5d8c6dec5",
+  "source_hash": "blake3:372caa24f3572f7c2d483bdad36e46517644349600a534560e7b41cbe9d36b70",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "dunstrc"
+  ],
+  "status": "maintained"
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-janet",
+  "rev": "b87373bdf7c891c39cb74e11f77954bf9c014c15",
+  "source_hash": "blake3:64bdc9b9fc625290cc5c841857b0ae82eaf981dfd37ed5d78d148bf0539045b2",
+  "license": "BSD-3-Clause AND MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "janet"
+  ],
+  "status": "maintained"
+}

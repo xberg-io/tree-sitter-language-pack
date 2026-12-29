@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-allium",
+  "rev": "b4c546ff51cb658f2bffaabc1420fb261da25515",
+  "source_hash": "blake3:bad2bd971c261fc5fe1fb01c62360f9488622f28dca8154313af09c144e2c616",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "allium"
+  ],
+  "status": "maintained"
+}

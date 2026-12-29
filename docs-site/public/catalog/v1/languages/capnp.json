@@ -4,9 +4,9 @@
   "extensions": [
     "capnp"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-capnp@f19bcc3ec5778d35449ce163c1332e935baba41f",
+  "grammar": "github.com/grammar-grove/tree-sitter-capnp@12f6114d4db1abf44a6447c6f6bfe93e276024ab",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-capnp@f19bcc3ec5778d35449ce163c1332e935baba41f"
+    "github.com/grammar-grove/tree-sitter-capnp@12f6114d4db1abf44a6447c6f6bfe93e276024ab"
   ],
   "queries_hash": "blake3:97c33e19d503f66d398efc9ed2e980ad06c1cd24469badab9ac68e64b950bf4b",
   "query_kinds": [

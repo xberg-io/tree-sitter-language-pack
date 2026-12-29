@@ -5,11 +5,11 @@
     "xpc",
     "xtc"
   ],
-  "grammar": "github.com/Alexis-Lapierre/tree-sitter-xtc@7bc11b736250c45e25cfb0215db2f8393779957e",
+  "grammar": "github.com/grammar-grove/tree-sitter-xtc@da4a47fd9797a7a096ee04ada41542941be585f6",
   "grammars": [
-    "github.com/Alexis-Lapierre/tree-sitter-xtc@7bc11b736250c45e25cfb0215db2f8393779957e"
+    "github.com/grammar-grove/tree-sitter-xtc@da4a47fd9797a7a096ee04ada41542941be585f6"
   ],
-  "queries_hash": "blake3:fca8b62ef372a90541e1a294a1b7e7a65d1a324ab5c7516b564d8c705e65ffe1",
+  "queries_hash": "blake3:94d92e219af0cdc74f49aa1931445ad3918e8c1647da5de599cc77615fa3e1a7",
   "query_kinds": [
     "highlights.scm"
   ],

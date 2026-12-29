@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-ldif",
+  "rev": "81949f6642b4d99f796e040cd24e897462a94be7",
+  "source_hash": "blake3:2c57081a8d92b70468637cd30d56f76772f3b9560c6581f67d56bd95ef35b374",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "ldif"
+  ],
+  "status": "maintained"
+}

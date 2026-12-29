@@ -4,11 +4,11 @@
   "extensions": [
     "ptx"
   ],
-  "grammar": "codeberg.org/jer-gremlin/tree-sitter-ptx@9b6684b808d64d3c96b6b925c9f11dc7fdaaf629",
+  "grammar": "github.com/grammar-grove/tree-sitter-ptx@d3e4d459a59940cc6eda424666c2c1adaf910240",
   "grammars": [
-    "codeberg.org/jer-gremlin/tree-sitter-ptx@9b6684b808d64d3c96b6b925c9f11dc7fdaaf629"
+    "github.com/grammar-grove/tree-sitter-ptx@d3e4d459a59940cc6eda424666c2c1adaf910240"
   ],
-  "queries_hash": "blake3:255279dbd40b3914be88fb8775f73e89f43acc3819992d59ce3d5c051fa7c5b9",
+  "queries_hash": "blake3:b6a4c1197f39f9d4871bdb548e1bd1a9f11b6ec0a8ed59037299618c9d6a2769",
   "query_kinds": [
     "highlights.scm",
     "tags.scm"

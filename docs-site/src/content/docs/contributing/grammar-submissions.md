@@ -11,6 +11,13 @@ every other grammar. Nothing is installed outside the bundle.
 The policy and the trust boundary are recorded in
 [ADR-0013](https://github.com/xberg-io/tree-sitter-language-pack/blob/main/adrs/0013-verify-curated-grammar-submissions-in-a-pull-request-workflow.md).
 
+## Where grammars come from
+
+[Grammar Grove](https://github.com/grammar-grove) is the official grammars organization of this project.
+If Grammar Grove has the grammar, submit the Grove repository. A stale or deprecated grammar starts from
+Grammar Grove: ask for a fork in [grammar-grove/polyrepo](https://github.com/grammar-grove/polyrepo/issues)
+and submit that fork.
+
 ## What a submission contains
 
 Exactly two kinds of file may change:

@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-yang",
+  "rev": "e3c4c5a37819951d38253651947f846a5fd2c326",
+  "source_hash": "blake3:cb501133cab99c968a250859cca8cb9bdc3bb33542a3311ae8b98f3bfca726ba",
+  "license": "Apache-2.0 AND MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "yang"
+  ],
+  "status": "maintained"
+}

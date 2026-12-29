@@ -1,0 +1,24 @@
+{
+  "id": "smoke_pandoc_markdown",
+  "description": "Smoke test: load pandoc_markdown and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "# Title\n\nSome text.\n",
+    "config": {
+      "language": "pandoc_markdown"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_pandoc_markdown",
+    "title": "Smoke test: load pandoc_markdown and parse a simple snippet"
+  }
+}

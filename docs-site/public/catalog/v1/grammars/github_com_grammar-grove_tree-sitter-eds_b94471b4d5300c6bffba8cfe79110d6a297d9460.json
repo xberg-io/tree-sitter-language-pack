@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-eds",
+  "rev": "b94471b4d5300c6bffba8cfe79110d6a297d9460",
+  "source_hash": "blake3:924a90522a147dafe309e40e2e704ab31e6f632ecb86b991b809c192c474a2e6",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "eds"
+  ],
+  "status": "maintained"
+}

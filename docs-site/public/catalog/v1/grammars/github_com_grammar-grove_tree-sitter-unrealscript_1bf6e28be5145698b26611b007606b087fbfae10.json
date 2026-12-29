@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-unrealscript",
+  "rev": "1bf6e28be5145698b26611b007606b087fbfae10",
+  "source_hash": "blake3:130deb86f0ca1449857fa7082fc51d5459ad402ecff107d12972e267e8579d44",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "unrealscript"
+  ],
+  "status": "maintained"
+}

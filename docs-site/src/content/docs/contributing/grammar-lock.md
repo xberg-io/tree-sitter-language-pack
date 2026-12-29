@@ -62,9 +62,10 @@ A grammar shared by several languages must have the same status on each.
 
 ## Grammar fixes
 
-The pack carries no grammar sources or source patches. Fix a grammar in its repository; for a
-grammar whose upstream is unmaintained or does not take the fix, use a fork in
-[Grammar Grove](https://github.com/grammar-grove), then move the pin.
+The pack carries no grammar sources or source patches. Fix a grammar in its repository.
+[Grammar Grove](https://github.com/grammar-grove) is the official grammars organization of this project: a
+grammar whose upstream is stale, deprecated or does not take the fix is forked into it, requested in
+[grammar-grove/polyrepo](https://github.com/grammar-grove/polyrepo/issues), and the pin moves to the fork.
 
 ## Reading the identity from code
 

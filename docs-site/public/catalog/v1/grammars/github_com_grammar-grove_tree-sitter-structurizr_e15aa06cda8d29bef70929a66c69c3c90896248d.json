@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-structurizr",
+  "rev": "e15aa06cda8d29bef70929a66c69c3c90896248d",
+  "source_hash": "blake3:bab90a3b4eaae4b7540a18c717506c0254417835961cd2688bceb6e06457d9b6",
+  "license": "MIT OR Apache-2.0",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "structurizr"
+  ],
+  "status": "maintained"
+}

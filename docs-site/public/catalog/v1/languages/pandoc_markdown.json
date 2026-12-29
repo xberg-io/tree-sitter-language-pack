@@ -1,0 +1,20 @@
+{
+  "name": "pandoc_markdown",
+  "aliases": [],
+  "extensions": [
+    "rmd"
+  ],
+  "grammar": "github.com/grammar-grove/tree-sitter-pandoc-markdown/tree-sitter-pandoc-markdown@a8d0f610ca664601fb1df07db30fd55530106bc2",
+  "grammars": [
+    "github.com/grammar-grove/tree-sitter-pandoc-markdown/tree-sitter-pandoc-markdown@a8d0f610ca664601fb1df07db30fd55530106bc2"
+  ],
+  "queries_hash": "blake3:8549fba671eb6b11d0e5f6f9f9cd1128670e9bd9f9f3232ee0b89aada49d0185",
+  "query_kinds": [
+    "highlights.scm",
+    "injections.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the pack has not written a tags query yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

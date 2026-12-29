@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-handlebars",
+  "rev": "649e416a27ea4f3017569bd292c216d9126c9107",
+  "source_hash": "blake3:09581bf2248717df81c7629f9dd584761787723f67d3b60ad9b6fc05619eb41f",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "handlebars"
+  ],
+  "status": "maintained"
+}

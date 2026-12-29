@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-gams",
+  "rev": "db75baca109cc2c5177cfed157be31cc46493898",
+  "source_hash": "blake3:bd2bcf6f1a12fa3b7df8e74bf908e1d89ba22078f0ff9d3a54e1719b00cff560",
+  "license": "Apache-2.0 AND MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "gams"
+  ],
+  "status": "maintained"
+}

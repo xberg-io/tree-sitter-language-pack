@@ -1,0 +1,24 @@
+{
+  "id": "smoke_ysh",
+  "description": "Smoke test: load ysh and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "var x = 1\necho $x\n",
+    "config": {
+      "language": "ysh"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_ysh",
+    "title": "Smoke test: load ysh and parse a simple snippet"
+  }
+}

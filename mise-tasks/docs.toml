@@ -4,7 +4,7 @@
 description = "Generate supported languages documentation from language_definitions.json"
 sources = ["sources/language_definitions.json"]
 outputs = ["docs-site/src/content/docs/languages.md"]
-run = "uv run --no-sync scripts/generate_grammar_table.py"
+run = ["uv run --no-sync scripts/generate_grammar_table.py", "poly fmt --fix docs-site/src/content/docs/languages.md"]
 
 ["docs:generate:grammar-table"]
 description = "Generate the per-grammar query-bundle README partial"
@@ -26,7 +26,10 @@ sources = [
   "query-overlays/*/tags.scm",
 ]
 outputs = ["docs-site/src/content/docs/tags-coverage.md"]
-run = "uv run --no-sync scripts/generate_grammar_table.py --mode tags"
+run = [
+  "uv run --no-sync scripts/generate_grammar_table.py --mode tags",
+  "poly fmt --fix docs-site/src/content/docs/tags-coverage.md",
+]
 
 ["docs:check:tags-coverage"]
 description = "Fail if the tags coverage docs page is stale"

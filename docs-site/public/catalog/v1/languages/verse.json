@@ -5,9 +5,9 @@
     "verse",
     "versetest"
   ],
-  "grammar": "github.com/Unoqwy/tree-sitter-verse@d112fbec2676c3be5b8e22f8f92b1c4b4c66223c",
+  "grammar": "github.com/grammar-grove/tree-sitter-verse@caa23bfd8fca3a90f9e6db1cd624aefcf4cc2346",
   "grammars": [
-    "github.com/Unoqwy/tree-sitter-verse@d112fbec2676c3be5b8e22f8f92b1c4b4c66223c"
+    "github.com/grammar-grove/tree-sitter-verse@caa23bfd8fca3a90f9e6db1cd624aefcf4cc2346"
   ],
   "queries_hash": "blake3:47b37369d435fbdcd6d7e429f5f68d05b7f58f7f20e6ad28b39d3ebce63315bc",
   "query_kinds": [

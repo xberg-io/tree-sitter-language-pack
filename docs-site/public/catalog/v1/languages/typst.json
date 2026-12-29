@@ -4,9 +4,9 @@
   "extensions": [
     "typst"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-typst@f299f55b90443acdb0361704cb6a89cd7fcfaa01",
+  "grammar": "github.com/grammar-grove/tree-sitter-typst@63f2a92b8627f06da964697329e4998f78573720",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-typst@f299f55b90443acdb0361704cb6a89cd7fcfaa01"
+    "github.com/grammar-grove/tree-sitter-typst@63f2a92b8627f06da964697329e4998f78573720"
   ],
   "queries_hash": "blake3:24d229d19528fd800763ca761c615c467a3b138933c71877511ca622ac868bd2",
   "query_kinds": [

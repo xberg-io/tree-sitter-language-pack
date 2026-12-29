@@ -1,0 +1,20 @@
+{
+  "name": "dql",
+  "aliases": [],
+  "extensions": [
+    "dql"
+  ],
+  "grammar": "github.com/grammar-grove/tree-sitter-dql@0de40e5d2f6875de236acc8b240f1d2c89a0f49c",
+  "grammars": [
+    "github.com/grammar-grove/tree-sitter-dql@0de40e5d2f6875de236acc8b240f1d2c89a0f49c"
+  ],
+  "queries_hash": "blake3:92d5f29c7a513d76ec89c9791928dab4b61b32d83f697cb01c49ccff3e1ec202",
+  "query_kinds": [
+    "highlights.scm",
+    "locals.scm"
+  ],
+  "tags_status": "not-provided",
+  "tags_reason": "tags apply; the pack has not written a tags query yet",
+  "tags_kinds": [],
+  "status": "maintained"
+}

@@ -5,9 +5,9 @@
     "bat",
     "cmd"
   ],
-  "grammar": "github.com/davidevofficial/tree-sitter-batch@737a031b42240bf61bf7ea5e4356d4e0580dd6d9",
+  "grammar": "github.com/grammar-grove/tree-sitter-batch@5744fcfbfa5f8fa7e267444f4a704a9c87ae2ac7",
   "grammars": [
-    "github.com/davidevofficial/tree-sitter-batch@737a031b42240bf61bf7ea5e4356d4e0580dd6d9"
+    "github.com/grammar-grove/tree-sitter-batch@5744fcfbfa5f8fa7e267444f4a704a9c87ae2ac7"
   ],
   "queries_hash": "blake3:7bdeda9895ebe0c60b2a29c15778c401c48428d9de36ac7d10d49dd5b27ee333",
   "query_kinds": [

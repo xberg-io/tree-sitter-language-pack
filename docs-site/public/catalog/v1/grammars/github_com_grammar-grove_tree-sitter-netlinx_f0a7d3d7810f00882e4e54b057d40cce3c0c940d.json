@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-netlinx",
+  "rev": "f0a7d3d7810f00882e4e54b057d40cce3c0c940d",
+  "source_hash": "blake3:f7789906d25034c3327245f3b8569cdd822de8772c2f4e02f6c8074b449b9ef2",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "netlinx"
+  ],
+  "status": "maintained"
+}

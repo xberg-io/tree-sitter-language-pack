@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/Jack-Adam-Mwanzo/tree-sitter-metal",
+  "rev": "53f57c1dce930e14d67b3dd3bea23827ea341a2e",
+  "source_hash": "blake3:15a80691e42f3d592b4b4f470ed2af0a0770f9956bcb4b08dcd1b758eabc6e46",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "metal"
+  ],
+  "status": "maintained"
+}

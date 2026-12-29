@@ -1,0 +1,24 @@
+{
+  "id": "smoke_mediawiki",
+  "description": "Smoke test: load mediawiki and parse a simple snippet",
+  "category": "smoke",
+  "tags": [
+    "smoke"
+  ],
+  "input": {
+    "source_code": "== Title ==\nSome '''bold''' text.\n",
+    "config": {
+      "language": "mediawiki"
+    }
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "docs": {
+    "topic": "smoke",
+    "stem": "smoke_mediawiki",
+    "title": "Smoke test: load mediawiki and parse a simple snippet"
+  }
+}

@@ -2,9 +2,9 @@
   "name": "amdgpuasm",
   "aliases": [],
   "extensions": [],
-  "grammar": "github.com/Flakebi/tree-sitter-amdgpu-asm@533f4c8da31eb9d3a58f99e48e01188221badbb2",
+  "grammar": "github.com/grammar-grove/tree-sitter-amdgpu-asm@27ee01e8a6b97ed87d3cd071b7f9340716daca6f",
   "grammars": [
-    "github.com/Flakebi/tree-sitter-amdgpu-asm@533f4c8da31eb9d3a58f99e48e01188221badbb2"
+    "github.com/grammar-grove/tree-sitter-amdgpu-asm@27ee01e8a6b97ed87d3cd071b7f9340716daca6f"
   ],
   "queries_hash": "blake3:09e18c6e2c45a07df8d1d89248e18153ebb8af613cdc406569b275fe2eaa5034",
   "query_kinds": [

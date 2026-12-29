@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-ptx",
+  "rev": "d3e4d459a59940cc6eda424666c2c1adaf910240",
+  "source_hash": "blake3:d55773deb321a776469629ee720964484edd68935d2b7f79106874dc3ed81359",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "ptx"
+  ],
+  "status": "maintained"
+}

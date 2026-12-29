@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-wat",
+  "rev": "72df01726878240ac090d6df1e7a12fc5527425e",
+  "source_hash": "blake3:65cd33dfd7e7c23c52dd2dc30b5f2dce461e31d48505cd9aa911b06384e83772",
+  "license": "Apache-2.0 WITH LLVM-exception AND MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "wat"
+  ],
+  "status": "maintained"
+}

@@ -10,7 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [2.4.0] - 2026-12-28
 
 2.4.0 is a minor release although it breaks compatibility in some bindings and in the C header, which are now
-generated with Alef 1.3.1.
+generated with Alef 1.5.0.
 
 ### Breaking changes in the bindings
 
@@ -27,10 +27,15 @@ generated with Alef 1.3.1.
 - WebAssembly: functions and methods no longer consume a class argument; call `free()` to release it. A `u64` setter
   throws a `RangeError` for a `BigInt` outside its range.
 - PHP, Dart and Java: a number the Rust type cannot hold, such as a negative limit, is rejected instead of wrapped.
+- Python: the methods of `Pack`, `DownloadManager`, `Tree` and `ProcessConfig` raise the typed
+  `tree_sitter_language_pack.Error` subclasses instead of `RuntimeError`, as the free functions already do.
+  `except RuntimeError:` no longer catches them.
+- Python type stubs: the fields of result and configuration classes are read-only properties, and `Node`, `Pack`,
+  `Tree`, `TreeCursor` and `DownloadManager` are typed as not directly constructible. Both already held at run time.
 
 ### Added
 
-- 105 permissively licensed languages from their upstream grammars:
+- 105 permissively licensed languages:
   `allium`, `amdgpuasm`, `angelscript`, `askama`, `asn1`, `autohotkey`, `autoit`, `automad`, `bend2`, `biscuit`,
   `bloblang`, `blood`, `blueprint`, `bruno`, `buzz`, `catala_en`, `catala_fr`, `catala_pl`, `cdl`, `cfengine`,
   `clingo`, `cn`, `cql`, `csound`, `curry`, `dafny`, `dataflex`, `dataform`, `dbc`, `dm`, `dune`, `firm`, `flix`,
@@ -42,11 +47,33 @@ generated with Alef 1.3.1.
   `roto`, `sass`, `shen`, `spicy`, `stencil`, `structured_text`, `structurizr`, `surrealql`, `talon`, `tmuxf`,
   `tolk`, `toon`, `umka`, `unrealscript`, `vb6`, `vba`, `vcl`, `verse`, `verus`, `wren`, `xonsh`, `yarnspinner`,
   `zathurarc`.
-- `helm`, for Helm chart templates, from the Helm dialect of `ngalaiko/tree-sitter-go-template`. It is detected
-  from `.helm` files and `_helpers.tpl`; other `.tpl` and `.yaml` files are not claimed. It has no tags query.
+- `helm`, for Helm chart templates, from the `helm` dialect of `grammar-grove/tree-sitter-gotmpl`. It is detected
+  from `.helm` files and `_helpers.tpl`; other `.tpl` and `.yaml` files are not claimed.
+- `metal` (Metal Shading Language, alias `msl`) from `Jack-Adam-Mwanzo/tree-sitter-metal` and `rocq` (alias `coq`)
+  from `aruzdh/tree-sitter-rocq`.
+- `acadia`, `dql`, `epics_cmd`, `epics_db`, `epics_msi_substitution`, `eventrule`, `jsonc`, `mediawiki`,
+  `nftables`, `pandoc_markdown`, `pandoc_markdown_inline`, `pic`, `quarto`, `selinux`, `sqlite`, `terra`, `vcard`
+  and `ysh` from Grammar Grove.
 
 ### Changed
 
+- [Grammar Grove](https://github.com/grammar-grove) is the official grammars organization of the project. Since 2.3.0,
+  101 of its languages move from their upstream repositories to Grammar Grove, and 57 Grove pins move forward.
+  Syntax trees of a moved or repinned grammar can differ from 2.3.0, so check queries written against them.
+- `sysml` comes from `grammar-grove/tree-sitter-sysml`, under `MIT OR Apache-2.0`, instead of
+  `nomograph/tree-sitter-sysml`, whose grammar states it is based on the EPL-2.0 SysML v2 Xtext grammar
+  ([#285](https://github.com/xberg-io/tree-sitter-language-pack/issues/285)). This breaks queries written
+  for `sysml`: node names changed (for example `part_definition` is now `definition`), and its tags cover
+  definitions, packages, namespaces, types and specializations, no longer usages or imports.
+  `action def`, `calc def` and `interface def` are tagged as classes.
+- `dot`, `menhir`, `quint`, `rtf`, `sxhkdrc`, `task` and `yang` ship the parser their source commits, at tree-sitter
+  ABI 15, instead of being regenerated at build time.
+- Some moved grammars are under a compound licence, for example `Apache-2.0 AND MIT`; the grammar notices carry the
+  texts.
+- New extensions: `.dbd`, `.vdb` (`epics_db`), `.sub`, `.subs`, `.substitutions`
+  (`epics_msi_substitution`), `.metal`, `.qmd` (`quarto`), `.rmd` (`pandoc_markdown`), `.dql`, `.eventrule`,
+  `.jsonc`, `.mediawiki`, `.nftables`, `.pic`, `.selinux`, `.vcard` and `.ysh`. `.cmd`, `.md`, `.qmd` and
+  `.v` are reported as ambiguous.
 - Extensions that a new language shares with an existing one stay with the existing language and are now
   reported as ambiguous: `.as`, `.asm`, `.bas`, `.cdl`, `.cls`, `.conf`, `.cql`, `.ftl`, `.gd`, `.gp`, `.h`,
   `.hbs`, `.inc`, `.ini`, `.journal`, `.ledger`, `.mm`, `.pml` and `.st`.

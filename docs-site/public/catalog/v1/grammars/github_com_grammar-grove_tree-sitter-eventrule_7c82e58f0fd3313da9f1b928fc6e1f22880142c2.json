@@ -1,0 +1,13 @@
+{
+  "kind": "git",
+  "repo": "https://github.com/grammar-grove/tree-sitter-eventrule",
+  "rev": "7c82e58f0fd3313da9f1b928fc6e1f22880142c2",
+  "source_hash": "blake3:bb8f25fe5bacef6b52923fe5e3377b914e871719cc7eb55a83870793524e7c44",
+  "license": "MIT",
+  "abi": 15,
+  "patches": [],
+  "languages": [
+    "eventrule"
+  ],
+  "status": "maintained"
+}
