@@ -1,5 +1,5 @@
 {
-  "definitions_sha256": "9981d19ed38231ddb2135d42807403084e06810bacb33109396034a5d0eddc86",
+  "definitions_sha256": "02e26b4b9a45e6a76004992aafbdc7a6b1f22a953a980a58e8829037088f6230",
   "languages": {
     "abl": {
       "branch": null,
@@ -5952,7 +5952,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-pandoc-markdown",
       "resolution": "github-license",
-      "rev": "a8d0f610ca664601fb1df07db30fd55530106bc2",
+      "rev": "2ededd35b6dd115f8a8a12273f0bc4bcd1502441",
       "spdx": "Apache-2.0 AND MIT",
       "spdx_source": "inline"
     },
@@ -5972,7 +5972,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-pandoc-markdown",
       "resolution": "github-license",
-      "rev": "a8d0f610ca664601fb1df07db30fd55530106bc2",
+      "rev": "2ededd35b6dd115f8a8a12273f0bc4bcd1502441",
       "spdx": "Apache-2.0 AND MIT",
       "spdx_source": "inline"
     },
@@ -8326,7 +8326,7 @@
       "local": null,
       "repo": "https://github.com/grammar-grove/tree-sitter-sysml",
       "resolution": "github-license",
-      "rev": "d27b04429ceeeb3bf8e9e05ab23c0a3634e47c98",
+      "rev": "278207c2a9d2dcab3be1bbacf575a029a9f040ac",
       "spdx": "MIT OR Apache-2.0",
       "spdx_source": "inline"
     },
