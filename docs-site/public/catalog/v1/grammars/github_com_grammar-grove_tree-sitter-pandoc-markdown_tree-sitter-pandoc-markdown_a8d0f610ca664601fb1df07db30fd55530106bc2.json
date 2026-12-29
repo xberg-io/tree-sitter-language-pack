@@ -3,7 +3,7 @@
   "repo": "https://github.com/grammar-grove/tree-sitter-pandoc-markdown",
   "rev": "a8d0f610ca664601fb1df07db30fd55530106bc2",
   "directory": "tree-sitter-pandoc-markdown",
-  "source_hash": "blake3:d2683c6c6d0e46ba584ee4492fb2d831d6a9874719783879e75ace65ff0a92dd",
+  "source_hash": "blake3:dcf146fd7defee061b4af0ab4215ba9677570b0c59e5bc4ca2cf34ce43c8a616",
   "license": "Apache-2.0 AND MIT",
   "abi": 15,
   "patches": [],
