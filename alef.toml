@@ -1874,7 +1874,7 @@ template = "language_package.md"
 output_path = "packages/swift/README.md"
 package_manager = ["spm"]
 package_name = "TreeSitterLanguagePack"
-install_command = '.package(url: "https://github.com/xberg-io/tree-sitter-language-pack-swift", from: "{{ version }}")'
+install_command = '.package(url: "https://github.com/xberg-io/tree-sitter-language-pack", from: "{{ version }}")'
 description = """
 Swift bindings for **tree-sitter-language-pack** — 587 pre-compiled tree-sitter grammars.
 Via swift-bridge for macOS, iOS, and Linux with native Swift types and async/await.

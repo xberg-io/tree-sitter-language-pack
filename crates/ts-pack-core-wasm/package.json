@@ -12,8 +12,12 @@
   "name": "@xberg-io/tree-sitter-language-pack-wasm",
   "version": "2.4.0",
   "private": false,
-  "description": "Pre-compiled tree-sitter grammars for 587 programming languages",
+  "description": "A curated subset of pre-compiled tree-sitter grammars as a WebAssembly bundle",
   "license": "MIT",
+  "homepage": "https://docs.tree-sitter-language-pack.xberg.io",
+  "bugs": {
+    "url": "https://github.com/xberg-io/tree-sitter-language-pack/issues"
+  },
   "repository": {
     "type": "git",
     "url": "https://github.com/xberg-io/tree-sitter-language-pack",

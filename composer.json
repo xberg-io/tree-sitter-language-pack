@@ -12,6 +12,11 @@
   "name": "xberg-io/tree-sitter-language-pack",
   "description": "Pre-compiled tree-sitter grammars for 587 programming languages",
   "license": "MIT",
+  "homepage": "https://docs.tree-sitter-language-pack.xberg.io",
+  "support": {
+    "issues": "https://github.com/xberg-io/tree-sitter-language-pack/issues",
+    "source": "https://github.com/xberg-io/tree-sitter-language-pack"
+  },
   "type": "php-ext",
   "require": {
     "php": ">=8.2"

@@ -29,7 +29,8 @@ classifiers = [
   "Programming Language :: Python :: 3.13",
 ]
 
-urls.Homepage = "https://github.com/xberg-io/tree-sitter-language-pack"
+urls.Documentation = "https://docs.tree-sitter-language-pack.xberg.io"
+urls.Homepage = "https://docs.tree-sitter-language-pack.xberg.io"
 urls.Issues = "https://github.com/xberg-io/tree-sitter-language-pack/issues"
 urls.Repository = "https://github.com/xberg-io/tree-sitter-language-pack.git"
 scripts.ts-pack = "ts_pack_cli.cli:main"

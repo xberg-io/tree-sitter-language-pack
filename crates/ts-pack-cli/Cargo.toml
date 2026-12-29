@@ -1,6 +1,7 @@
 [package]
 include = [
     "/Cargo.toml",
+    "/LICENSE",
     "/Cargo.lock",
     "/README.md",
     "/LICENSE*",
@@ -13,6 +14,11 @@ edition.workspace = true
 license.workspace = true
 repository.workspace = true
 description = "CLI tool for tree-sitter language pack - manage parser downloads and run code intelligence"
+homepage.workspace = true
+documentation.workspace = true
+readme = "README.md"
+keywords = ["tree-sitter", "parser", "cli", "code-intelligence", "syntax"]
+categories = ["command-line-utilities", "parsing", "development-tools"]
 
 # ~keep cargo-binstall support: release assets are `ts-pack-{target}` with the binary
 # ~keep at the archive root, so pin the download URL and bin-dir explicitly.
