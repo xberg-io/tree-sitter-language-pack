@@ -25,4 +25,4 @@ Our vendored version simplifies the algorithm by:
 - Targeting tree-sitter 0.26 directly without version compatibility shims.
 
 The original `text-splitter` MIT license permits this usage. Full license text
-is available at <https://github.com/benbrandt/text-splitter/blob/main/LICENSE>.
+is available at <https://github.com/benbrandt/text-splitter/blob/v0.29.3/LICENSE.txt>.

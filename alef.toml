@@ -827,6 +827,10 @@ pip_name = "tree-sitter-language-pack"
 pip_dependencies = ["tree-sitter>=0.25"]
 release_gil = true
 
+[crates.python.dependency_versions]
+# ~keep 1.8.2 is the first maturin that accepts the SPDX `license` string with `license-files`.
+"pypi:maturin" = "maturin>=1.8.2,<2.0"
+
 [crates.python.capsule_types]
 Language = "tree_sitter.Language"
 Parser = { python_type = "tree_sitter.Parser", construct_from = "Language" }
