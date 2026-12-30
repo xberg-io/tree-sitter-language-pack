@@ -1,13 +1,31 @@
 {
-  "originHash" : "ae665c0153d1c7b985b4e14d632c48077976d8c6c12c71f05764676108162d9d",
+  "originHash" : "31d2599b9c0fc468a7c4793fe2f8d690cd691697004baca849eeb22452c8b95d",
   "pins" : [
+    {
+      "identity" : "swift-tree-sitter",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/tree-sitter/swift-tree-sitter",
+      "state" : {
+        "revision" : "f97df585296977d8fcaf644cbde567151d1367b8",
+        "version" : "0.10.0"
+      }
+    },
+    {
+      "identity" : "tree-sitter",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/tree-sitter/tree-sitter",
+      "state" : {
+        "revision" : "da6fe9beb4f7f67beb75914ca8e0d48ae48d6406",
+        "version" : "0.25.10"
+      }
+    },
     {
       "identity" : "tree-sitter-language-pack",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/xberg-io/tree-sitter-language-pack.git",
       "state" : {
-        "revision" : "f4b2c3413f4e5b68fff6a2a35f9b44d731875e3d",
-        "version" : "1.9.0-rc.16"
+        "revision" : "80c1ebc7e932f85996c920eabe0df54df92994a1",
+        "version" : "2.4.0"
       }
     }
   ],
