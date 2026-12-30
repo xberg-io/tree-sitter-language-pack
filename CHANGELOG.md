@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Java: the `jtreesitter` dependency is now 0.27.0.
+
 ### Fixed
 
 - The build script's parser-source download uses the system trust store and honours `SSL_CERT_FILE`, so it no
