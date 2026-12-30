@@ -4,9 +4,9 @@
   "extensions": [
     "sysml"
   ],
-  "grammar": "github.com/grammar-grove/tree-sitter-sysml@d27b04429ceeeb3bf8e9e05ab23c0a3634e47c98",
+  "grammar": "github.com/grammar-grove/tree-sitter-sysml@278207c2a9d2dcab3be1bbacf575a029a9f040ac",
   "grammars": [
-    "github.com/grammar-grove/tree-sitter-sysml@d27b04429ceeeb3bf8e9e05ab23c0a3634e47c98"
+    "github.com/grammar-grove/tree-sitter-sysml@278207c2a9d2dcab3be1bbacf575a029a9f040ac"
   ],
   "queries_hash": "blake3:cf9367476e8a8655a95c6f340575fce219deb8bb5394d841f3699d616f16ed5d",
   "query_kinds": [

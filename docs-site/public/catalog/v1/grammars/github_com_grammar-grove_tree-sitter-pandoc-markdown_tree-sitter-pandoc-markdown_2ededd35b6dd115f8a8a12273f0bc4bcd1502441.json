@@ -1,9 +1,9 @@
 {
   "kind": "git",
   "repo": "https://github.com/grammar-grove/tree-sitter-pandoc-markdown",
-  "rev": "a8d0f610ca664601fb1df07db30fd55530106bc2",
+  "rev": "2ededd35b6dd115f8a8a12273f0bc4bcd1502441",
   "directory": "tree-sitter-pandoc-markdown",
-  "source_hash": "blake3:dcf146fd7defee061b4af0ab4215ba9677570b0c59e5bc4ca2cf34ce43c8a616",
+  "source_hash": "blake3:8bcb393c9721b491db41d25f7a9642e580a5b27275a4447e648cd7a0cd51acba",
   "license": "Apache-2.0 AND MIT",
   "abi": 15,
   "patches": [],

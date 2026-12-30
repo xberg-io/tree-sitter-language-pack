@@ -2815,22 +2815,22 @@
       "abi": 15,
       "patches": []
     },
-    "github.com/grammar-grove/tree-sitter-pandoc-markdown/tree-sitter-pandoc-markdown-inline@a8d0f610ca664601fb1df07db30fd55530106bc2": {
+    "github.com/grammar-grove/tree-sitter-pandoc-markdown/tree-sitter-pandoc-markdown-inline@2ededd35b6dd115f8a8a12273f0bc4bcd1502441": {
       "kind": "git",
       "repo": "https://github.com/grammar-grove/tree-sitter-pandoc-markdown",
-      "rev": "a8d0f610ca664601fb1df07db30fd55530106bc2",
+      "rev": "2ededd35b6dd115f8a8a12273f0bc4bcd1502441",
       "directory": "tree-sitter-pandoc-markdown-inline",
-      "source_hash": "blake3:5f500d6a4ba7a96ded9245df5fd539aea3a052cb35b72712702790b65feb3078",
+      "source_hash": "blake3:5189df5abef2f447a8aae38bb655a6c0e51314d54ae46961d30f197119050bd1",
       "license": "Apache-2.0 AND MIT",
       "abi": 15,
       "patches": []
     },
-    "github.com/grammar-grove/tree-sitter-pandoc-markdown/tree-sitter-pandoc-markdown@a8d0f610ca664601fb1df07db30fd55530106bc2": {
+    "github.com/grammar-grove/tree-sitter-pandoc-markdown/tree-sitter-pandoc-markdown@2ededd35b6dd115f8a8a12273f0bc4bcd1502441": {
       "kind": "git",
       "repo": "https://github.com/grammar-grove/tree-sitter-pandoc-markdown",
-      "rev": "a8d0f610ca664601fb1df07db30fd55530106bc2",
+      "rev": "2ededd35b6dd115f8a8a12273f0bc4bcd1502441",
       "directory": "tree-sitter-pandoc-markdown",
-      "source_hash": "blake3:dcf146fd7defee061b4af0ab4215ba9677570b0c59e5bc4ca2cf34ce43c8a616",
+      "source_hash": "blake3:8bcb393c9721b491db41d25f7a9642e580a5b27275a4447e648cd7a0cd51acba",
       "license": "Apache-2.0 AND MIT",
       "abi": 15,
       "patches": []
@@ -3568,11 +3568,11 @@
       "abi": 15,
       "patches": []
     },
-    "github.com/grammar-grove/tree-sitter-sysml@d27b04429ceeeb3bf8e9e05ab23c0a3634e47c98": {
+    "github.com/grammar-grove/tree-sitter-sysml@278207c2a9d2dcab3be1bbacf575a029a9f040ac": {
       "kind": "git",
       "repo": "https://github.com/grammar-grove/tree-sitter-sysml",
-      "rev": "d27b04429ceeeb3bf8e9e05ab23c0a3634e47c98",
-      "source_hash": "blake3:c7a63a80986e16d0b08dd45f5c7b99ed4f7a1518293918849655b820a21a271f",
+      "rev": "278207c2a9d2dcab3be1bbacf575a029a9f040ac",
+      "source_hash": "blake3:1694ae9f6f5eeb30d3f507e3d7a7af0621d746f9f6ca432c54c062235eb7e465",
       "license": "MIT OR Apache-2.0",
       "abi": 15,
       "patches": []
@@ -6766,11 +6766,11 @@
       "queries_hash": "blake3:90e80c43c2d3f6e560ba717eb7c099e03ae668acbc60803f2bc9cbb673f6f23a"
     },
     "pandoc_markdown": {
-      "grammar": "github.com/grammar-grove/tree-sitter-pandoc-markdown/tree-sitter-pandoc-markdown@a8d0f610ca664601fb1df07db30fd55530106bc2",
+      "grammar": "github.com/grammar-grove/tree-sitter-pandoc-markdown/tree-sitter-pandoc-markdown@2ededd35b6dd115f8a8a12273f0bc4bcd1502441",
       "queries_hash": "blake3:8549fba671eb6b11d0e5f6f9f9cd1128670e9bd9f9f3232ee0b89aada49d0185"
     },
     "pandoc_markdown_inline": {
-      "grammar": "github.com/grammar-grove/tree-sitter-pandoc-markdown/tree-sitter-pandoc-markdown-inline@a8d0f610ca664601fb1df07db30fd55530106bc2",
+      "grammar": "github.com/grammar-grove/tree-sitter-pandoc-markdown/tree-sitter-pandoc-markdown-inline@2ededd35b6dd115f8a8a12273f0bc4bcd1502441",
       "queries_hash": "blake3:d923428139fdffa244d27fe471cacaa72aff745392032404b450d9f12ac3e94d"
     },
     "papyrus": {
@@ -7326,7 +7326,7 @@
       "queries_hash": "blake3:af1349b9f5f9a1a6a0404dea36dcc9499bcb25c9adc112b7cc9a93cae41f3262"
     },
     "sysml": {
-      "grammar": "github.com/grammar-grove/tree-sitter-sysml@d27b04429ceeeb3bf8e9e05ab23c0a3634e47c98",
+      "grammar": "github.com/grammar-grove/tree-sitter-sysml@278207c2a9d2dcab3be1bbacf575a029a9f040ac",
       "queries_hash": "blake3:cf9367476e8a8655a95c6f340575fce219deb8bb5394d841f3699d616f16ed5d"
     },
     "systemrdl": {
