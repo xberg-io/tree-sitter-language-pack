@@ -12,8 +12,8 @@ importers:
         specifier: ^26.6.6
         version: 26.6.12
       '@xberg-io/tree-sitter-language-pack-wasm':
-        specifier: 2.3.0
-        version: 2.3.0
+        specifier: 2.4.0
+        version: 2.4.0
       rollup:
         specifier: ^4.66.0
         version: 4.71.1
@@ -309,8 +309,8 @@ packages:
   '@vitest/spy@5.1.2':
     resolution: {integrity: sha512-PQl0/3+p9GaY71+MHywN6oyHfLhVDD5kcbm7oNRldA2F0ExMU3S8RQdnpteJ9gFAdK5P6KCgE6LqCpUgy57KzA==}
 
-  '@xberg-io/tree-sitter-language-pack-wasm@2.3.0':
-    resolution: {integrity: sha512-woMIrXASc4z0REVFAL1tNRW0itJaK5Pc7eU0DBa+NL2sT0cNBfmcniXBTbHq0jWhSj1c+7GIidV4SYK7P1Maiw==}
+  '@xberg-io/tree-sitter-language-pack-wasm@2.4.0':
+    resolution: {integrity: sha512-X4sMMaJlCDVhuAL8Pi739E2cYds4ZeDQz618jPrb35V2y/X37HbY91WRaf4max9FyWt9x8EPzJ4dDEu3OMiZjg==}
 
   assertion-error@2.0.1:
     resolution: {integrity: sha512-Izi8RQcffqCeNVgFigKli1ssklIbpHnCYc6AknXGYoB6grJqyeby7jv12JUQgmTAnIDnbck1uxksT4dzN3PWBA==}
@@ -739,7 +739,7 @@ snapshots:
 
   '@vitest/spy@5.1.2': {}
 
-  '@xberg-io/tree-sitter-language-pack-wasm@2.3.0': {}
+  '@xberg-io/tree-sitter-language-pack-wasm@2.4.0': {}
 
   assertion-error@2.0.1: {}
 

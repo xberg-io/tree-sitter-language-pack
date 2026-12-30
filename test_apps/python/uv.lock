@@ -138,18 +138,18 @@ wheels = [
 
 [[package]]
 name = "tree-sitter-language-pack"
-version = "2.3.0"
+version = "2.4.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "tree-sitter" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/5f/f3/117a040f494db877d74820e6d2c9d89af3784a20fbea92ca194e5363667c/tree_sitter_language_pack-2.3.0.tar.gz", hash = "sha256:dfbe4e190bf9e7c27f8205e0baf7ad34467a4f40a9b4277aeb417611265b2134", size = 63378, upload-time = "2026-12-27T07:00:28.452Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/6f/0f/cb9d49709ac48513d600fb9cf7ac0a3412657cae5be99d49d6580825037e/tree_sitter_language_pack-2.4.0.tar.gz", hash = "sha256:38f2bfc36790a12a2f1ad04e45808333d9e41c23a883f2c7462059baa7be5e84", size = 64786, upload-time = "2026-12-30T21:54:05.078Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/d2/a9/7ab7bec30418006f4ccb8c4463ba5fead26da5c2f686671c9fce13d90fe4/tree_sitter_language_pack-2.3.0-cp311-abi3-macosx_15_0_arm64.whl", hash = "sha256:8efd53cb29afa74729ad65c65811cab4875f30fa3c46604ff91405e40b5050fc", size = 2614590, upload-time = "2026-12-27T07:00:21.518Z" },
-    { url = "https://files.pythonhosted.org/packages/77/21/3c2d04a2954c540def52abdc23961242778123fca107b0abbb7e383ad6d6/tree_sitter_language_pack-2.3.0-cp311-abi3-manylinux_2_34_aarch64.whl", hash = "sha256:477f9223ba33851a0009cc04c17fa0664ab6b3578db36cbbc6fe25cf74768325", size = 2783965, upload-time = "2026-12-27T07:00:23.462Z" },
-    { url = "https://files.pythonhosted.org/packages/33/e4/8df8eaf0efe1bdbdab125c0721f52045a00e2c0eb9f620a05f0714edcb6c/tree_sitter_language_pack-2.3.0-cp311-abi3-manylinux_2_34_x86_64.whl", hash = "sha256:1ca9f30bcd5ec50028b57e5f5c02b750ccd488f136f77cfd0f120542e8d77a6e", size = 2887954, upload-time = "2026-12-27T07:00:24.8Z" },
-    { url = "https://files.pythonhosted.org/packages/c2/c1/a705b18f429de2efecfa333407e4488e3330fcd182711a5c7e60a23561bd/tree_sitter_language_pack-2.3.0-cp311-abi3-win_amd64.whl", hash = "sha256:8afa7d29eee23fdd0a890cf41e17d6415828e3d14df161c46935458ccad4a174", size = 2712068, upload-time = "2026-12-27T07:00:26.195Z" },
-    { url = "https://files.pythonhosted.org/packages/24/c5/06c615510bd8e9adb4555b906a93c8edfa905be79afbffd08dd6d4ad94c7/tree_sitter_language_pack-2.3.0-cp311-abi3-win_arm64.whl", hash = "sha256:0d88f9111eba2b080dba39bd42621aafc7810d4b08b39e50a51b89b5720d61e1", size = 2610971, upload-time = "2026-12-27T07:00:27.412Z" },
+    { url = "https://files.pythonhosted.org/packages/f2/93/77e228acea5094abad6e0bdcdb3bed2554d246b93207a1b49b3f64c44706/tree_sitter_language_pack-2.4.0-cp311-abi3-macosx_15_0_arm64.whl", hash = "sha256:a321e52cd282fe9330d1429c646e0bcf1f93738094932167939baf2104d91a5f", size = 2745503, upload-time = "2026-12-30T21:53:58.345Z" },
+    { url = "https://files.pythonhosted.org/packages/b2/9f/8f7015b4fda8d15e67fb6d994956ee42fd887579c6854104dcd41701224f/tree_sitter_language_pack-2.4.0-cp311-abi3-manylinux_2_34_aarch64.whl", hash = "sha256:a3cd19f21096f7010363863d4fc3ff764324c67400184dca7b0e094033a83430", size = 2917959, upload-time = "2026-12-30T21:53:59.74Z" },
+    { url = "https://files.pythonhosted.org/packages/19/61/602d9beced1b664e1d278ddd38ba2ceacc73357b83b64f5d999425aa7f10/tree_sitter_language_pack-2.4.0-cp311-abi3-manylinux_2_34_x86_64.whl", hash = "sha256:527370daded57613b71fa6e52e342bbe928c7753d3a124205e06ca06244fc559", size = 3005828, upload-time = "2026-12-30T21:54:01.203Z" },
+    { url = "https://files.pythonhosted.org/packages/e6/c0/27b282b911e4d9da7807a2f0a467f81e82a5f6248261fe660f987a54d2c5/tree_sitter_language_pack-2.4.0-cp311-abi3-win_amd64.whl", hash = "sha256:b31efb0d7330174ab85bbde3a0f89474a52b91344e06a5ee178a43a60c143bed", size = 2829727, upload-time = "2026-12-30T21:54:02.756Z" },
+    { url = "https://files.pythonhosted.org/packages/79/54/805ca9995fa745b3450434be919a3302d4ece596576b8c73d3460d61feed/tree_sitter_language_pack-2.4.0-cp311-abi3-win_arm64.whl", hash = "sha256:096b225d5b785b9dd8f4c4c247121b59fd91ebf8fea451075e013a12ce10d8a2", size = 2741774, upload-time = "2026-12-30T21:54:04.063Z" },
 ]
 
 [[package]]
@@ -168,7 +168,7 @@ requires-dist = [
     { name = "pytest", specifier = ">=7.4" },
     { name = "pytest-asyncio", specifier = ">=0.23" },
     { name = "pytest-timeout", specifier = ">=2.1" },
-    { name = "tree-sitter-language-pack", specifier = "==2.3.0" },
+    { name = "tree-sitter-language-pack", specifier = "==2.4.0" },
 ]
 
 [[package]]
