@@ -1521,6 +1521,13 @@ jobs:
           data['publishConfig'] = {'registry': 'https://registry.npmjs.org/', 'access': 'public'}
           data['repository'] = {'type': 'git', 'url': 'https://github.com/xberg-io/tree-sitter-language-pack'}
           data['license'] = 'MIT'
+          # ~keep wasm-pack builds pkg/package.json from Cargo.toml, whose description counts every
+          # grammar; this bundle's own package.json is the source for what npm shows.
+          with open('package.json', 'r') as f:
+              source = json.load(f)
+          data['description'] = source['description']
+          # A tag cut before these fields existed can still be republished.
+          data.update({key: source[key] for key in ('homepage', 'bugs') if key in source})
           # Ensure Node.js is the primary entry point
           data['main'] = 'ts_pack_core_wasm.js'
           data['module'] = 'ts_pack_core_wasm.js'

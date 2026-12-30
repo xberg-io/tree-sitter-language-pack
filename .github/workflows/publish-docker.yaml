@@ -226,7 +226,7 @@ jobs:
           images: ${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}
           labels: |
             org.opencontainers.image.source=${{ github.server_url }}/${{ github.repository }}
-            org.opencontainers.image.description=tree-sitter-language-pack CLI — 248 parsers statically linked
+            org.opencontainers.image.description=tree-sitter-language-pack CLI with its parsers statically linked
             org.opencontainers.image.licenses=MIT
 
       - name: Build and push by digest

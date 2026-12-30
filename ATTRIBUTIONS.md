@@ -22,7 +22,7 @@ Our vendored version simplifies the algorithm by:
   operate on source code where line and byte boundaries are sufficient.
 - Returning `Vec<(usize, usize)>` byte ranges instead of string slices, making
   the output easier to use with downstream systems that work with offsets.
-- Targeting tree-sitter 0.26 directly without version compatibility shims.
+- Targeting tree-sitter 0.27 directly without version compatibility shims.
 
 The original `text-splitter` MIT license permits this usage. Full license text
-is available at <https://github.com/benbrandt/text-splitter/blob/main/LICENSE>.
+is available at <https://github.com/benbrandt/text-splitter/blob/v0.29.3/LICENSE.txt>.

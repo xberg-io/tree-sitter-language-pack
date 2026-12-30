@@ -4,7 +4,7 @@
   "title": "Tree-Sitter Language Pack",
   "description": "Parse source code, extract structure and symbols, and chunk files for LLMs across 587 languages.",
   "version": "2.4.0",
-  "websiteUrl": "https://xberg.io",
+  "websiteUrl": "https://docs.tree-sitter-language-pack.xberg.io",
   "repository": {
     "url": "https://github.com/xberg-io/tree-sitter-language-pack",
     "source": "github",

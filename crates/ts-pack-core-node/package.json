@@ -13,6 +13,10 @@
   "version": "2.4.0",
   "description": "Pre-compiled tree-sitter grammars for 587 programming languages",
   "license": "MIT",
+  "homepage": "https://docs.tree-sitter-language-pack.xberg.io",
+  "bugs": {
+    "url": "https://github.com/xberg-io/tree-sitter-language-pack/issues"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/xberg-io/tree-sitter-language-pack.git"

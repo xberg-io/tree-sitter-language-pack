@@ -1,11 +1,12 @@
 [build-system]
 build-backend = "setuptools.build_meta"
-requires = ["setuptools>=69"]
+requires = ["setuptools>=77"]
 
 [project]
 name = "tree-sitter-language-pack-workspace"
 version = "2.4.0"
 description = "Workspace-only metadata for tooling."
+license = "MIT"
 requires-python = ">=3.11"
 classifiers = [
   "Programming Language :: Python :: 3 :: Only",

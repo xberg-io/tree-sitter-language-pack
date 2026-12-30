@@ -827,6 +827,10 @@ pip_name = "tree-sitter-language-pack"
 pip_dependencies = ["tree-sitter>=0.25"]
 release_gil = true
 
+[crates.python.dependency_versions]
+# ~keep 1.8.2 is the first maturin that accepts the SPDX `license` string with `license-files`.
+"pypi:maturin" = "maturin>=1.8.2,<2.0"
+
 [crates.python.capsule_types]
 Language = "tree_sitter.Language"
 Parser = { python_type = "tree_sitter.Parser", construct_from = "Language" }
@@ -1874,7 +1878,7 @@ template = "language_package.md"
 output_path = "packages/swift/README.md"
 package_manager = ["spm"]
 package_name = "TreeSitterLanguagePack"
-install_command = '.package(url: "https://github.com/xberg-io/tree-sitter-language-pack-swift", from: "{{ version }}")'
+install_command = '.package(url: "https://github.com/xberg-io/tree-sitter-language-pack", from: "{{ version }}")'
 description = """
 Swift bindings for **tree-sitter-language-pack** — 587 pre-compiled tree-sitter grammars.
 Via swift-bridge for macOS, iOS, and Linux with native Swift types and async/await.
