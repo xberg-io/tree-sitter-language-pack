@@ -31,7 +31,7 @@ fn test_get_language_invalid() {
 }
 
 #[test]
-#[ignore = "loads all 461 dynamic libraries — run with --ignored"]
+#[ignore = "loads every dynamic library — run with --ignored"]
 fn test_get_language_and_parse() {
     let pack = Pack::new();
     let langs = pack.available_languages();
