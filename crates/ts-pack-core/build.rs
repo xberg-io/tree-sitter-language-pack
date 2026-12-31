@@ -19,6 +19,8 @@ mod shim;
 mod sources;
 #[path = "build_support/static_link.rs"]
 mod static_link;
+#[path = "build_support/tls.rs"]
+mod tls;
 #[path = "build_support/wasm.rs"]
 mod wasm;
 

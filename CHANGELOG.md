@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- The build script's parser-source download uses the system trust store and honours `SSL_CERT_FILE`, so it no
+  longer fails with `invalid peer certificate: UnknownIssuer` behind a proxy that inspects TLS. When
+  `SSL_CERT_FILE` is set, it replaces the trust store for this download, and the build fails if the file holds no
+  certificate.
+
 ## [2.4.0] - 2026-12-28
 
 2.4.0 is a minor release although it breaks compatibility in some bindings and in the C header, which are now
