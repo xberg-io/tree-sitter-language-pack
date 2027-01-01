@@ -15,38 +15,9 @@ Parse and understand source code in 587 languages, from the language you already
 
 Add one package and you can parse any of 587 languages, walk their syntax trees, pull out functions, classes, imports, and symbols, and split code into chunks an LLM can use. It works the same whether you call it from Python, Node.js, Go, Java, C#, Ruby, PHP, Elixir, and eight more, or from the shell via the CLI and MCP server.
 
-[tree-sitter](https://tree-sitter.github.io/tree-sitter/) gives fast, incremental parsers for individual languages, but wiring up hundreds of grammars — and reaching them from a non-C ecosystem — is the hard part. tree-sitter-language-pack does that work for you: it bundles the most comprehensive set of grammars available behind a single API, ships native bindings for 15 languages, and downloads each parser on first use so the install stays small.
+[tree-sitter](https://tree-sitter.github.io/tree-sitter/) gives fast, incremental parsers for individual languages, but wiring up hundreds of grammars — and reaching them from a non-C ecosystem — is the hard part. tree-sitter-language-pack does that work for you: it bundles the most comprehensive set of grammars available behind a single API, ships native bindings for 15 languages, and downloads parsers on first use so the install stays small.
 
 Reach for it whenever you need to process, inspect, or analyze code — building developer tooling, feeding a RAG pipeline, or giving an agent structural understanding of a codebase.
-
-### Features
-
-| Feature | Description |
-| ------- | ----------- |
-| **587 languages** | Pre-compiled parsers, mostly ABI 15 (needs a tree-sitter 0.25 or later runtime) |
-| **Code intelligence** | Extract functions, classes, imports, docstrings, and symbols from source |
-| **Data extraction** | Hierarchical key-value trees from 17 config/data formats (JSON, YAML, TOML, XML, CSV, …) |
-| **Host-native language API** | `Pack.language()` returns native `Language` objects in Python, Node.js, Go, Java, C#, Kotlin, Swift, Zig, and C |
-| **On-demand downloads** | Parsers are fetched on first use and cached locally for fast, offline reuse |
-| **Prefetch & warming** | `pack.prefetch()` loads (and downloads) every grammar you need up front, so hot loops only parse |
-| **Bundled queries** | `highlights`, `injections`, `locals`, `tags`, `indents`, and `folds` `.scm` queries per language, with a process-wide compiled-query cache (Rust) |
-| **Selective installation** | Download only the languages you need; unused parsers are never downloaded |
-| **Polyglot bindings** | Native bindings across 15 languages, including a C ABI for everything else |
-| **CLI & MCP server** | `ts-pack download` to pre-fetch parsers; MCP integration for AI agents |
-
-### Supported Languages
-
-This pack includes 587 languages. See the [full language list](https://docs.tree-sitter-language-pack.xberg.io/languages/) for every supported grammar with extensions and repository links.
-
-### Grammars & Bundled Queries
-
-Each grammar bundles a subset of the six standard tree-sitter query types. The table below shows which `.scm` queries ship with every grammar.
-
-{% include 'partials/grammar_table.md' %}
-
-<p align="center">
-  <a href="https://github.com/xberg-io/tree-sitter-language-pack/stargazers"><strong>⭐ Star this repo to show your support — it helps others discover tree-sitter-language-pack.</strong></a>
-</p>
 
 ## Quick Start
 
@@ -139,7 +110,7 @@ See [PHP README](packages/php/README.md) for full documentation.
 <details>
 <summary><strong>Elixir</strong></summary>
 
-Add `{:tree_sitter_language_pack, "~> 1.0"}` to your `mix.exs` dependencies. See [Elixir README](packages/elixir/README.md) for full documentation.
+Add `{:tree_sitter_language_pack, "~> 2.0"}` to your `mix.exs` dependencies. See [Elixir README](packages/elixir/README.md) for full documentation.
 
 </details>
 
@@ -369,6 +340,40 @@ Add the package to `opencode.json`:
 ```
 
 </details>
+
+## Features
+
+| Feature | Description |
+| ------- | ----------- |
+| **587 languages** | Pre-compiled parsers, mostly ABI 15 (needs a tree-sitter 0.25 or later runtime) |
+| **Code intelligence** | Extract functions, classes, imports, docstrings, and symbols from source |
+| **Data extraction** | Hierarchical key-value trees from 17 config/data formats (JSON, YAML, TOML, XML, CSV, …) |
+| **Host-native language API** | `Pack.language()` returns native `Language` objects in Python, Node.js, Go, Java, C#, Kotlin, Swift, Zig, and C |
+| **On-demand downloads** | Parsers are fetched on first use and cached locally for fast, offline reuse |
+| **Prefetch & warming** | `pack.prefetch()` loads (and downloads) every grammar you need up front, so hot loops only parse |
+| **Bundled queries** | `highlights`, `injections`, `locals`, `tags`, `indents`, and `folds` `.scm` queries per language, with a process-wide compiled-query cache (Rust) |
+| **Selective installation** | The first use downloads your platform's bundle of all grammars (35-42 MB in 2.4.0); only the languages you request are unpacked |
+| **Polyglot bindings** | Native bindings across 15 languages, including a C ABI for everything else |
+| **CLI & MCP server** | `ts-pack download` to pre-fetch parsers; MCP integration for AI agents |
+
+## Supported Languages
+
+This pack includes 587 languages. See the [full language list](https://docs.tree-sitter-language-pack.xberg.io/languages/) for every supported grammar with extensions and repository links.
+
+### Grammars & Bundled Queries
+
+Each grammar bundles a subset of the six standard tree-sitter query types. The collapsed table shows which `.scm` queries ship with every grammar.
+
+<details>
+<summary><strong>Query bundles per grammar</strong></summary>
+
+{% include 'partials/grammar_table.md' %}
+
+</details>
+
+<p align="center">
+  <a href="https://github.com/xberg-io/tree-sitter-language-pack/stargazers"><strong>⭐ Star this repo to show your support — it helps others discover tree-sitter-language-pack.</strong></a>
+</p>
 
 ## Documentation
 

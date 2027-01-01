@@ -38,6 +38,9 @@ ROOT = Path(__file__).resolve().parent.parent
 
 REGISTRY_PACKAGES_PREFIX = "crates.e2e.registry.packages."
 
+# ~keep The prerelease suffix is spelled out so it cannot swallow the `-<platform>` of a zig asset name.
+VERSION = r"[0-9]+\.[0-9]+\.[0-9]+(?:-(?:alpha|beta|rc)\.[0-9]+)?"
+
 
 @dataclass(frozen=True)
 class Pin:
@@ -86,7 +89,7 @@ PINS: tuple[Pin, ...] = (
     # The `replace` directive beside it makes the version cosmetic for the e2e run, which is why
     # the drift never failed a build and went unnoticed. This checker runs before
     # `alef e2e generate`, so fixing it here is what makes the generated file come out right.
-    Pin("go_e2e", "alef.toml", r'(?ms)^\[crates\.e2e\.packages\.go\][^\[]*?^version = "v([0-9][0-9.]*)"'),
+    Pin("go_e2e", "alef.toml", rf'(?ms)^\[crates\.e2e\.packages\.go\][^\[]*?^version = "v({VERSION})"'),
     Pin("rust", "test_apps/rust/Cargo.toml", r'package = "tree-sitter-language-pack", version = "([^"]*)"'),
     Pin("ruby", "test_apps/ruby/Gemfile", r"""gem ["']tree_sitter_language_pack["'], ["']([^"']*)["']"""),
     Pin("python", "test_apps/python/pyproject.toml", r'tree-sitter-language-pack==([^"]+)"'),
@@ -106,10 +109,10 @@ PINS: tuple[Pin, ...] = (
     # both patterns into no-matches. Quoting is the half most likely to churn again, so accept
     # either character; the assignment name is anchored to the line start to keep it unambiguous.
     # A further template change still lands here as a loud "matched nothing", which is the point.
-    Pin("php", "test_apps/php/install.sh", r"""(?m)^PINNED_VERSION=["']([0-9][0-9.]*)["']"""),
-    Pin("c", "test_apps/c/download_ffi.sh", r"""(?m)^VERSION=["']([0-9][0-9.]*)["']"""),
-    Pin("zig", "test_apps/zig/build.zig.zon", r"/releases/download/v([0-9][0-9.]*)/tree-sitter-language-pack-zig-"),
-    Pin("zig", "test_apps/zig/build.zig.zon", r"tree-sitter-language-pack-zig-v([0-9][0-9.]*)-"),
+    Pin("php", "test_apps/php/install.sh", rf"""(?m)^PINNED_VERSION=["']({VERSION})["']"""),
+    Pin("c", "test_apps/c/download_ffi.sh", rf"""(?m)^VERSION=["']({VERSION})["']"""),
+    Pin("zig", "test_apps/zig/build.zig.zon", rf"/releases/download/v({VERSION})/tree-sitter-language-pack-zig-"),
+    Pin("zig", "test_apps/zig/build.zig.zon", rf"tree-sitter-language-pack-zig-v({VERSION})-"),
 )
 
 
@@ -178,6 +181,15 @@ def check_pin(pin: Pin, release: str, *, fix: bool) -> tuple[list[Finding], bool
     return [], True
 
 
+def registry_spelling(package: str, release: str) -> str:
+    """The form of ``release`` that ``alef sync-versions`` writes for this registry package."""
+    if package == "python":
+        return re.sub(r"-(alpha|beta|rc)\.", lambda m: {"alpha": "a", "beta": "b", "rc": "rc"}[m[1]], release)
+    if package == "ruby":
+        return release.replace("-", ".pre.", 1)
+    return release
+
+
 def registry_pins(release: str, *, fix: bool) -> tuple[list[Finding], bool]:
     """Check the `alef.toml` registry pins that `alef test-apps run` resolves against.
 
@@ -196,7 +208,8 @@ def registry_pins(release: str, *, fix: bool) -> tuple[list[Finding], bool]:
             pinned = spec.get("version")
             if pinned is None:
                 continue
-            expected = f"v{release}" if pinned.startswith("v") else release
+            spelled = registry_spelling(name, release)
+            expected = f"v{spelled}" if pinned.startswith("v") else spelled
             if pinned != expected:
                 stale[name] = expected
 
