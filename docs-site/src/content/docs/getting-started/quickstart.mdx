@@ -100,11 +100,13 @@ Go, Java, C#, Ruby, Elixir, PHP, Dart, Kotlin Android, Swift, Zig, C FFI, and We
 
 ## 2. Download Parsers
 
-Parsers download automatically on first use. For **production, CI, Docker, or offline** environments, pre-download them.
+Parsers download automatically on first use: the first request fetches your platform's bundle of all grammars
+(35-42 MB in 2.4.0) and unpacks only the languages you asked for. For **production, CI, Docker, or offline** environments, pre-download them.
 
 ### Specific languages
 
-Every binding creates a `Pack` and downloads into that pack's cache. A pack starts empty; `download` fetches only the languages you name.
+Every binding creates a `Pack` and downloads into that pack's cache. A pack starts empty; `download` fetches the platform bundle if it is not cached and unpacks only the
+languages you name.
 
 <Tabs syncKey="lang">
 <TabItem label="CLI">

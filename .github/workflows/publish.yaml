@@ -4630,7 +4630,10 @@ jobs:
           fi
           alef generate --skip-compile
           alef verify
-          git diff --exit-code -- . ':!test_apps/zig/build.zig.zon' ':!alef.toml' ':!.alef-generation.toml'
+          # ~keep The release is on crates.io by now, so `alef generate` also completes the relock of the
+          # Rust test app that the version bump had to defer. That lockfile change is expected.
+          git diff --exit-code -- . ':!test_apps/zig/build.zig.zon' ':!alef.toml' ':!.alef-generation.toml' \
+            ':!test_apps/rust/Cargo.lock'
           untracked=$(git ls-files --others --exclude-standard -- . ':!.alef-generation.toml')
           if [[ -n "$untracked" ]]; then
             printf 'Unexpected generated files:\n%s\n' "$untracked" >&2
@@ -4654,7 +4657,7 @@ jobs:
             exit 0
           fi
           git --no-pager diff -- test_apps/zig/build.zig.zon alef.toml
-          git add test_apps/zig/build.zig.zon alef.toml .alef-generation.toml
+          git add test_apps/zig/build.zig.zon alef.toml .alef-generation.toml test_apps/rust/Cargo.lock
           git commit --no-verify -m "chore(zig): refresh test_apps package hashes for v${VERSION}"
           git push origin HEAD:refs/heads/main
           {
