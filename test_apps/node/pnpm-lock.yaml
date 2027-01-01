@@ -9,13 +9,13 @@ importers:
   .:
     devDependencies:
       '@types/node':
-        specifier: ^26.6.6
+        specifier: ^26.6.12
         version: 26.6.12
       '@xberg-io/tree-sitter-language-pack':
         specifier: 2.4.0
         version: 2.4.0
       vitest:
-        specifier: ^5.0.5
+        specifier: ^5.1.2
         version: 5.1.2(@types/node@26.6.12)(vite@8.4.5(@types/node@26.6.12))
 
 packages:

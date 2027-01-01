@@ -10,6 +10,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 
 - Java: the `jtreesitter` dependency is now 0.27.0.
+- The bindings are generated with Alef 1.6.0.
+- **Breaking** (Dart): `usize` values, such as byte offsets, line numbers and counts, are `BigInt` instead of `int`.
+- C: `include/ts_pack.h` declares `extern "C"` for C++ and adds `ts_pack_last_error_type`.
+- Swift: `PackConfig` has an initializer.
+
+### Removed
+
+- The release tooling no longer accepts a `macos-x86_64` parser bundle. Intel macOS is not published.
 
 ### Fixed
 

@@ -7,29 +7,26 @@ PHP_ARG_ENABLE([tree_sitter_language_pack],
     [Enable tree_sitter_language_pack extension support])],
   [yes])
 
-if test "$PHP_TREE_SITTER_LANGUAGE_PACK_ENABLED" = "yes"; then
-  dnl Register the extension directory so phpize creates modules/ and sets up build rules.
-  PHP_NEW_EXTENSION(tree_sitter_language_pack, [], $ext_shared)
-
+if test "$PHP_TREE_SITTER_LANGUAGE_PACK" != "no"; then
   dnl Invoke cargo build to compile the Rust FFI library and copy it to modules/.
   AC_CONFIG_COMMANDS([cargo-build], [
-    if test -f "crates/tree-sitter-language-pack-php/Cargo.toml"; then
-      (cd crates/tree-sitter-language-pack-php && cargo build --release) || exit 1
+    if test -f "crates/ts-pack-core-php/Cargo.toml"; then
+      (cd crates/ts-pack-core-php && CARGO_TARGET_DIR=target cargo build --release) || exit 1
 
       dnl Detect output filename based on platform
-      if test -f "crates/tree-sitter-language-pack-php/target/release/libtree_sitter_language_pack_php.dylib"; then
-        cargo_lib="crates/tree-sitter-language-pack-php/target/release/libtree_sitter_language_pack_php.dylib"
-      elif test -f "crates/tree-sitter-language-pack-php/target/release/libtree_sitter_language_pack_php.so"; then
-        cargo_lib="crates/tree-sitter-language-pack-php/target/release/libtree_sitter_language_pack_php.so"
+      if test -f "crates/ts-pack-core-php/target/release/libts_pack_core_php.dylib"; then
+        cargo_lib="crates/ts-pack-core-php/target/release/libts_pack_core_php.dylib"
+      elif test -f "crates/ts-pack-core-php/target/release/libts_pack_core_php.so"; then
+        cargo_lib="crates/ts-pack-core-php/target/release/libts_pack_core_php.so"
       else
-        echo "ERROR: cargo build succeeded but .so/.dylib not found in crates/tree-sitter-language-pack-php/target/release" >&2
+        echo "ERROR: cargo build succeeded but .so/.dylib not found in crates/ts-pack-core-php/target/release" >&2
         exit 1
       fi
 
       mkdir -p modules
       cp "$cargo_lib" "modules/tree_sitter_language_pack.so" || exit 1
     else
-      echo "ERROR: crates/tree-sitter-language-pack-php/Cargo.toml not found" >&2
+      echo "ERROR: crates/ts-pack-core-php/Cargo.toml not found" >&2
       exit 1
     fi
   ], [])

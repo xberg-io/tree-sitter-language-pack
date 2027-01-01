@@ -514,11 +514,11 @@ class ChunkContext {
       language.hashCode ^
       chunkIndex.hashCode ^
       totalChunks.hashCode ^
-      nodeTypes.hashCode ^
-      contextPath.hashCode ^
-      symbolsDefined.hashCode ^
-      comments.hashCode ^
-      docstrings.hashCode ^
+      _alefValueHash(nodeTypes) ^
+      _alefValueHash(contextPath) ^
+      _alefValueHash(symbolsDefined) ^
+      _alefValueHash(comments) ^
+      _alefValueHash(docstrings) ^
       hasErrorNodes.hashCode;
 
   @override
@@ -529,11 +529,11 @@ class ChunkContext {
           language == other.language &&
           chunkIndex == other.chunkIndex &&
           totalChunks == other.totalChunks &&
-          nodeTypes == other.nodeTypes &&
-          contextPath == other.contextPath &&
-          symbolsDefined == other.symbolsDefined &&
-          comments == other.comments &&
-          docstrings == other.docstrings &&
+          _alefValueEquals(nodeTypes, other.nodeTypes) &&
+          _alefValueEquals(contextPath, other.contextPath) &&
+          _alefValueEquals(symbolsDefined, other.symbolsDefined) &&
+          _alefValueEquals(comments, other.comments) &&
+          _alefValueEquals(docstrings, other.docstrings) &&
           hasErrorNodes == other.hasErrorNodes;
 }
 
@@ -738,8 +738,8 @@ class DataNode {
       kind.hashCode ^
       key.hashCode ^
       value.hashCode ^
-      attributes.hashCode ^
-      children.hashCode ^
+      _alefValueHash(attributes) ^
+      _alefValueHash(children) ^
       span.hashCode;
 
   @override
@@ -750,8 +750,8 @@ class DataNode {
           kind == other.kind &&
           key == other.key &&
           value == other.value &&
-          attributes == other.attributes &&
-          children == other.children &&
+          _alefValueEquals(attributes, other.attributes) &&
+          _alefValueEquals(children, other.children) &&
           span == other.span;
 }
 
@@ -916,7 +916,7 @@ class DocstringInfo {
       format.hashCode ^
       span.hashCode ^
       associatedItem.hashCode ^
-      parsedSections.hashCode;
+      _alefValueHash(parsedSections);
 
   @override
   bool operator ==(Object other) =>
@@ -927,7 +927,7 @@ class DocstringInfo {
           format == other.format &&
           span == other.span &&
           associatedItem == other.associatedItem &&
-          parsedSections == other.parsedSections;
+          _alefValueEquals(parsedSections, other.parsedSections);
 }
 
 @freezed
@@ -1312,7 +1312,7 @@ class ImportInfo {
   @override
   int get hashCode =>
       source.hashCode ^
-      items.hashCode ^
+      _alefValueHash(items) ^
       alias.hashCode ^
       isWildcard.hashCode ^
       span.hashCode;
@@ -1323,7 +1323,7 @@ class ImportInfo {
       other is ImportInfo &&
           runtimeType == other.runtimeType &&
           source == other.source &&
-          items == other.items &&
+          _alefValueEquals(items, other.items) &&
           alias == other.alias &&
           isWildcard == other.isWildcard &&
           span == other.span;
@@ -1445,7 +1445,8 @@ class PackConfig {
   const PackConfig({this.cacheDir, this.languages, this.groups});
 
   @override
-  int get hashCode => cacheDir.hashCode ^ languages.hashCode ^ groups.hashCode;
+  int get hashCode =>
+      cacheDir.hashCode ^ _alefValueHash(languages) ^ _alefValueHash(groups);
 
   @override
   bool operator ==(Object other) =>
@@ -1453,8 +1454,8 @@ class PackConfig {
       other is PackConfig &&
           runtimeType == other.runtimeType &&
           cacheDir == other.cacheDir &&
-          languages == other.languages &&
-          groups == other.groups;
+          _alefValueEquals(languages, other.languages) &&
+          _alefValueEquals(groups, other.groups);
 }
 
 /// A source position — row + column, zero-indexed.
@@ -1561,7 +1562,7 @@ class ProcessConfig {
   @override
   int get hashCode =>
       language.hashCode ^
-      features.hashCode ^
+      _alefValueHash(features) ^
       chunkMaxSize.hashCode ^
       maxSourceBytes.hashCode ^
       parseTimeoutMs.hashCode;
@@ -1572,7 +1573,7 @@ class ProcessConfig {
       other is ProcessConfig &&
           runtimeType == other.runtimeType &&
           language == other.language &&
-          features == other.features &&
+          _alefValueEquals(features, other.features) &&
           chunkMaxSize == other.chunkMaxSize &&
           maxSourceBytes == other.maxSourceBytes &&
           parseTimeoutMs == other.parseTimeoutMs;
@@ -1655,14 +1656,14 @@ class ProcessResult {
   int get hashCode =>
       language.hashCode ^
       metrics.hashCode ^
-      structure.hashCode ^
-      imports.hashCode ^
-      exports.hashCode ^
-      comments.hashCode ^
-      docstrings.hashCode ^
-      symbols.hashCode ^
-      diagnostics.hashCode ^
-      chunks.hashCode ^
+      _alefValueHash(structure) ^
+      _alefValueHash(imports) ^
+      _alefValueHash(exports) ^
+      _alefValueHash(comments) ^
+      _alefValueHash(docstrings) ^
+      _alefValueHash(symbols) ^
+      _alefValueHash(diagnostics) ^
+      _alefValueHash(chunks) ^
       data.hashCode;
 
   @override
@@ -1672,14 +1673,14 @@ class ProcessResult {
           runtimeType == other.runtimeType &&
           language == other.language &&
           metrics == other.metrics &&
-          structure == other.structure &&
-          imports == other.imports &&
-          exports == other.exports &&
-          comments == other.comments &&
-          docstrings == other.docstrings &&
-          symbols == other.symbols &&
-          diagnostics == other.diagnostics &&
-          chunks == other.chunks &&
+          _alefValueEquals(structure, other.structure) &&
+          _alefValueEquals(imports, other.imports) &&
+          _alefValueEquals(exports, other.exports) &&
+          _alefValueEquals(comments, other.comments) &&
+          _alefValueEquals(docstrings, other.docstrings) &&
+          _alefValueEquals(symbols, other.symbols) &&
+          _alefValueEquals(diagnostics, other.diagnostics) &&
+          _alefValueEquals(chunks, other.chunks) &&
           data == other.data;
 }
 
@@ -1813,8 +1814,8 @@ class StructureItem {
       name.hashCode ^
       visibility.hashCode ^
       span.hashCode ^
-      children.hashCode ^
-      decorators.hashCode ^
+      _alefValueHash(children) ^
+      _alefValueHash(decorators) ^
       docComment.hashCode ^
       signature.hashCode ^
       bodySpan.hashCode;
@@ -1828,8 +1829,8 @@ class StructureItem {
           name == other.name &&
           visibility == other.visibility &&
           span == other.span &&
-          children == other.children &&
-          decorators == other.decorators &&
+          _alefValueEquals(children, other.children) &&
+          _alefValueEquals(decorators, other.decorators) &&
           docComment == other.docComment &&
           signature == other.signature &&
           bodySpan == other.bodySpan;
@@ -1958,4 +1959,44 @@ sealed class SymbolKind with _$SymbolKind {
 
   /// A symbol kind not covered by the standard variants.
   const factory SymbolKind.other({required String field0}) = SymbolKind_Other;
+}
+
+bool _alefValueEquals(Object? a, Object? b) {
+  if (identical(a, b)) return true;
+  if (a is List && b is List) {
+    if (a.length != b.length) return false;
+    for (var i = 0; i < a.length; i++) {
+      if (!_alefValueEquals(a[i], b[i])) return false;
+    }
+    return true;
+  }
+  if (a is Map && b is Map) {
+    return a.length == b.length &&
+        a.keys.every(
+          (key) => b.containsKey(key) && _alefValueEquals(a[key], b[key]),
+        );
+  }
+  if (a is Set && b is Set) {
+    return a.length == b.length && a.containsAll(b);
+  }
+  if (a is (Object?, Object?) && b is (Object?, Object?)) {
+    return _alefValueEquals(a.$1, b.$1) && _alefValueEquals(a.$2, b.$2);
+  }
+  return a == b;
+}
+
+int _alefValueHash(Object? value) {
+  if (value is List) return Object.hashAll(value.map(_alefValueHash));
+  if (value is Map) {
+    return Object.hashAllUnordered(
+      value.entries.map(
+        (entry) => Object.hash(entry.key, _alefValueHash(entry.value)),
+      ),
+    );
+  }
+  if (value is Set) return Object.hashAllUnordered(value);
+  if (value is (Object?, Object?)) {
+    return Object.hash(_alefValueHash(value.$1), _alefValueHash(value.$2));
+  }
+  return value.hashCode;
 }

@@ -307,7 +307,11 @@ typedef uint64_t TS_PACKTree;
 typedef uint64_t TS_PACKTreeCursor;
 
 
-enum TsPackErrorCode {
+enum TsPackErrorCode
+#ifdef __cplusplus
+  : int32_t
+#endif // __cplusplus
+ {
   TsPackErrorCodeNone = 0,
   TsPackErrorCodeConversion = 1,
   TsPackErrorCodeUnknown = 2,
@@ -334,9 +338,15 @@ enum TsPackErrorCode {
   TreeSitterLanguagePackErrorUntrustedBundle = 115,
   TreeSitterLanguagePackErrorUntrustedLibrary = 116,
 };
+#ifndef __cplusplus
 typedef int32_t TsPackErrorCode;
+#endif // __cplusplus
 
 typedef uint64_t TsPackHandle;
+
+#ifdef __cplusplus
+extern "C" {
+#endif // __cplusplus
 
 /**
  * Return the last error code (0 means no error).
@@ -363,6 +373,17 @@ const char *ts_pack_last_error_context(void);
  * The returned pointer is borrowed from thread-local storage and must NOT be freed.
  */
 const char *ts_pack_last_error_variant(void);
+
+/**
+ * Return the type name of the last typed error, such as `ClientError`. Variant names can repeat
+ * across error types, so this is what tells them apart.
+ * The pointer is NULL when the last error did not come from a typed error value, and is borrowed
+ * and valid until the next FFI call on this thread.
+ * # Safety
+ * Caller must ensure all pointer arguments are valid or null.
+ * The returned pointer is borrowed from thread-local storage and must NOT be freed.
+ */
+const char *ts_pack_last_error_type(void);
 
 /**
  * Free a string previously returned by this library.
@@ -3570,5 +3591,9 @@ TsPackHandle ts_pack_pack_with_config(TsPackHandle config);
  */
 TsPackHandle ts_pack_process(const char *source,
                              TsPackHandle config);
+
+#ifdef __cplusplus
+}  // extern "C"
+#endif  // __cplusplus
 
 #endif  /* TS_PACK_H */

@@ -11,6 +11,12 @@
   ],
   "name": "@xberg-io/tree-sitter-language-pack",
   "version": "2.4.0",
+  "keywords": [
+    "language-pack",
+    "parser",
+    "syntax",
+    "tree-sitter"
+  ],
   "description": "Pre-compiled tree-sitter grammars for 587 programming languages",
   "license": "MIT",
   "homepage": "https://docs.tree-sitter-language-pack.xberg.io",

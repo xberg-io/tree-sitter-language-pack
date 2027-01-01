@@ -109,10 +109,10 @@ PLATFORMS
   x86_64-linux-musl
 
 DEPENDENCIES
-  rake-compiler (~> 1.2)
+  rake-compiler (~> 1.3)
   rb_sys (>= 0.9.130, < 0.10)
-  rspec (~> 3.0)
-  steep (~> 2.1)
+  rspec (~> 3.13)
+  steep (~> 2.2)
   tree_sitter_language_pack!
 
 CHECKSUMS

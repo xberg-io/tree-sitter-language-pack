@@ -23,6 +23,8 @@
          force runtime-specific output and break AnyCPU packaging. -->
     <PlatformTarget>AnyCPU</PlatformTarget>
     <RuntimeIdentifiers>win-x64;win-arm64;linux-x64;linux-arm64;osx-arm64</RuntimeIdentifiers>
+    <PackageTags>language-pack;parser;syntax;tree-sitter</PackageTags>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
   </PropertyGroup>
 
   <ItemGroup>
@@ -48,5 +50,8 @@
 
   <ItemGroup>
     <PackageReference Include="TreeSitter.DotNet" Version="1.3.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="../README.md" Pack="true" PackagePath="/" />
   </ItemGroup>
 </Project>

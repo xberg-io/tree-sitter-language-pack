@@ -27,6 +27,7 @@
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
     <NoWarn>$(NoWarn);NU5128</NoWarn>
     <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <PackageTags>language-pack;parser;syntax;tree-sitter</PackageTags>
   </PropertyGroup>
 
   <ItemGroup>

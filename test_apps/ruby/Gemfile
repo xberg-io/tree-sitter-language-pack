@@ -2,6 +2,6 @@
 
 source 'https://rubygems.org'
 
-gem 'faraday', '~> 2.0'
+gem 'faraday', '~> 2.17'
 gem 'rspec', '~> 3.13'
 gem 'tree_sitter_language_pack', '2.4.0'

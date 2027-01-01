@@ -1,5 +1,5 @@
 [workspace]
-alef_version = "1.5.0"
+alef_version = "1.6.0"
 # ~keep alef wraps a unit-returning setter whose parameter conversion can panic in `Ok({ ... })`, which
 # ~keep clippy reports as `unit_arg` in the generated PHP binding.
 extra_clippy_allows = ["unit_arg"]
@@ -53,9 +53,6 @@ user_owned = [
   "test_apps/kotlin_android/build.gradle.kts",
   "test_apps/zig/build.zig.zon",
 ]
-
-[workspace.targets]
-mac_intel = false
 
 [workspace.docs]
 reference_output = "docs-site/src/content/docs/reference"
