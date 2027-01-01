@@ -1,3 +1,4 @@
+use crate::tls::build_agent;
 use sha2::{Digest, Sha256};
 use std::env;
 use std::fs;
@@ -214,19 +215,6 @@ fn bundle_url() -> (String, &'static str) {
         "https://github.com/xberg-io/tree-sitter-language-pack/releases/download/v{version}/parser-sources-{version}.tar.zst"
     );
     (env::var("TSLP_SOURCE_BUNDLE_URL").unwrap_or(default_url), version)
-}
-
-/// An HTTPS agent with an explicit TLS provider; ureq is built without a default one.
-fn build_agent() -> ureq::Agent {
-    #[expect(
-        deprecated,
-        reason = "ring has no post-quantum key exchange; aws-lc-rs raises the glibc floor, ADR 0016"
-    )]
-    let provider = std::sync::Arc::new(rustls::crypto::ring::default_provider());
-    let tls = ureq::tls::TlsConfig::builder()
-        .unversioned_rustls_crypto_provider(provider)
-        .build();
-    ureq::Agent::config_builder().tls_config(tls).build().new_agent()
 }
 
 fn fetch_bytes(url: &str) -> Result<Vec<u8>, String> {
