@@ -157,7 +157,7 @@ assert pack.has_language("python")
 
 ### Node.js
 
-Requires Node.js 22+. Pre-built binaries for Linux (x64, arm64), macOS (x64, arm64), and Windows (x64).
+Requires Node.js 22+. Pre-built binaries for Linux (x64, arm64), macOS (arm64), and Windows (x64).
 
 <Tabs syncKey="lang">
 <TabItem label="npm">
@@ -211,7 +211,7 @@ cargo add tree-sitter-language-pack
 
 ```toml
 [dependencies]
-tree-sitter-language-pack = "1"
+tree-sitter-language-pack = "2"
 ```
 
 </TabItem>
@@ -264,7 +264,7 @@ Requires JDK 25+ (uses Panama FFM API).
 <dependency>
     <groupId>io.xberg.treesitterlanguagepack</groupId>
     <artifactId>tree-sitter-language-pack</artifactId>
-    <version>1.14.3</version>
+    <version>2.4.0</version>
 </dependency>
 ```
 
@@ -273,7 +273,7 @@ Requires JDK 25+ (uses Panama FFM API).
 
 ```kotlin
 dependencies {
-    implementation("io.xberg.treesitterlanguagepack:tree-sitter-language-pack:1.14.3")
+    implementation("io.xberg.treesitterlanguagepack:tree-sitter-language-pack:2.4.0")
 }
 ```
 
@@ -282,7 +282,7 @@ dependencies {
 
 ```groovy
 dependencies {
-    implementation 'io.xberg.treesitterlanguagepack:tree-sitter-language-pack:1.14.3'
+    implementation 'io.xberg.treesitterlanguagepack:tree-sitter-language-pack:2.4.0'
 }
 ```
 
@@ -306,7 +306,7 @@ System.out.println(pack.hasLanguage("python"));
 Requires .NET 10.
 
 ```bash
-dotnet add package XbergIo.TreeSitterLanguagePack --version 1.14.3
+dotnet add package XbergIo.TreeSitterLanguagePack
 ```
 
 Verify:
@@ -338,7 +338,7 @@ gem install tree_sitter_language_pack
 <TabItem label="Gemfile">
 
 ```ruby
-gem "tree_sitter_language_pack", "~> 1.14"
+gem "tree_sitter_language_pack", "~> 2.0"
 ```
 
 ```bash
@@ -370,7 +370,7 @@ Requires Elixir 1.17+ and OTP 25+.
 ```elixir
 defp deps do
   [
-    {:tree_sitter_language_pack, "~> 1.14"}
+    {:tree_sitter_language_pack, "~> 2.0"}
   ]
 end
 ```
@@ -416,7 +416,7 @@ composer require xberg-io/tree-sitter-language-pack
 {
     "require": {
         "mlocati/php-extension-installer": "^2.0",
-        "xberg-io/tree-sitter-language-pack": "^1.14"
+        "xberg-io/tree-sitter-language-pack": "^2.0"
     }
 }
 ```
@@ -461,7 +461,7 @@ print(await pack.hasLanguage(name: "python"));
 Requires Android minSdk 24 and Java 17 bytecode.
 
 ```kotlin
-implementation("io.xberg.tslp.android:tree-sitter-language-pack-android:1.14.3")
+implementation("io.xberg.tslp.android:tree-sitter-language-pack-android:2.4.0")
 ```
 
 This is an Android AAR. Kotlin/JVM users should use the Java artifact.
@@ -486,7 +486,7 @@ Requires Swift 6.2+.
 ```swift
 .package(
     url: "https://github.com/xberg-io/tree-sitter-language-pack",
-    exact: "1.14.3"
+    exact: "2.4.0"
 )
 ```
 

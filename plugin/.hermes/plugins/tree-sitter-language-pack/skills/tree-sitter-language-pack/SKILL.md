@@ -10,8 +10,8 @@ name: tree-sitter-language-pack
 
 <!--
 AI-RULEZ :: GENERATED FILE — DO NOT EDIT
-Content-Hash: blake3:e291d0b749969cb86b70e732f7a5e72ab12fedf3e91b70beff3f695ab6f2a7f0
-Source-Hash: blake3:850a99c1adcf793682246c6479e725d97a32da0ecd482fc31b8204037fd5b936
+Content-Hash: blake3:c1f9069f678e724433211577293d66d7545b251f9b55e358be9db4dd1924b099
+Source-Hash: blake3:1e68fd6b6fdcec24e69908f64a932ab114dd20744def9884497e804860afa997
 Schema-Version: v1
 -->
 
@@ -105,7 +105,7 @@ npm install @xberg-io/tree-sitter-language-pack
 ```toml
 # Cargo.toml
 [dependencies]
-tree-sitter-language-pack = { version = "1", features = ["download"] }
+tree-sitter-language-pack = { version = "2", features = ["download"] }
 ```
 
 Other bindings: Ruby (`gem install tree_sitter_language_pack`), Go, Java,

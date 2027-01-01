@@ -40,8 +40,9 @@ The flow in detail:
 
 1. Your code calls `pack.parser("python")` (or `pack.language`, or `pack.process`).
 2. The core checks the local cache directory for the parser binary.
-3. If not cached, it fetches `parsers.json` from GitHub releases to find the correct download URL for the current platform.
-4. The binary downloads and writes to the cache directory.
+3. If not cached, it fetches `parsers.json` from GitHub releases to find the bundle for the current platform.
+4. It downloads that bundle once and caches it. The bundle holds every grammar (35-42 MB compressed in 2.4.0),
+   and only the requested languages are unpacked into the cache directory.
 5. The process opens the binary via `dlopen` / `LoadLibrary` and resolves the parser symbol.
 6. On later calls, the cached binary serves directly — no network access.
 
@@ -56,9 +57,9 @@ set rather than reusing binaries built for an older release. The platform-specif
 
 | Platform | `<cache>` base                          | Resulting parser directory                                        |
 | -------- | --------------------------------------- | ----------------------------------------------------------------- |
-| Linux    | `$XDG_CACHE_HOME` or `~/.cache`         | `~/.cache/tree-sitter-language-pack/v1.14.3/libs`                 |
-| macOS    | `~/Library/Caches`                      | `~/Library/Caches/tree-sitter-language-pack/v1.14.3/libs`         |
-| Windows  | `%LOCALAPPDATA%`                        | `%LOCALAPPDATA%\tree-sitter-language-pack\v1.14.3\libs`           |
+| Linux    | `$XDG_CACHE_HOME` or `~/.cache`         | `~/.cache/tree-sitter-language-pack/v{version}/libs`                 |
+| macOS    | `~/Library/Caches`                      | `~/Library/Caches/tree-sitter-language-pack/v{version}/libs`         |
+| Windows  | `%LOCALAPPDATA%`                        | `%LOCALAPPDATA%\tree-sitter-language-pack\v{version}\libs`           |
 
 The cache directory must be owned by the current process's uid or by root, and must not be group- or other-writable — the load path `dlopen`s libraries from it, so a directory any other local user can write is refused. Root ownership is accepted deliberately: a read-only container image can bake the cache as root at build time and run as a non-root uid, since only root can write to it. See [Configuration § Cache ownership](/guides/configuration/#cache-ownership).
 
@@ -116,11 +117,11 @@ The manifest is a JSON file (`parsers.json`) hosted on each GitHub release. It h
 
 Platform keys are `{os}-{arch}`, where `os` is `linux`, `macos`, or `windows` and `arch` is
 the Rust target arch name (`x86_64`, `aarch64`) — except on macOS, where `aarch64` is spelled
-`arm64`. Intel macOS (`macos-x86_64`) is not published.
+`arm64`.
 
 ```json
 {
-  "version": "1.14.3",
+  "version": "2.4.0",
   "platforms": {
     "linux-x86_64": {
       "url": "https://github.com/.../parsers-linux-x86_64.tar.zst",
@@ -138,7 +139,12 @@ the Rust target arch name (`x86_64`, `aarch64`) — except on macOS, where `aarc
       "size": 12345678
     },
     "windows-x86_64": {
-      "url": "https://github.com/.../parsers-windows-x86_64.zip",
+      "url": "https://github.com/.../parsers-windows-x86_64.tar.zst",
+      "sha256": "…",
+      "size": 12345678
+    },
+    "windows-aarch64": {
+      "url": "https://github.com/.../parsers-windows-aarch64.tar.zst",
       "sha256": "…",
       "size": 12345678
     }

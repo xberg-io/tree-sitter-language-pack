@@ -10,17 +10,17 @@ no internet access or runtime downloads.
 ## Quick start
 
 ```bash
-docker pull ghcr.io/xberg-io/tree-sitter-language-pack:latest
+docker pull ghcr.io/xberg-io/ts-pack:latest
 
 # Parse a file by mounting the current directory
 docker run --rm \
   -v "$(pwd):/work" -w /work \
-  ghcr.io/xberg-io/tree-sitter-language-pack:latest \
+  ghcr.io/xberg-io/ts-pack:latest \
   parse src/main.py
 
 # From stdin
 echo "def hello(): pass" | docker run --rm -i \
-  ghcr.io/xberg-io/tree-sitter-language-pack:latest \
+  ghcr.io/xberg-io/ts-pack:latest \
   parse - --language python
 ```
 
@@ -64,7 +64,7 @@ jobs:
   analyze:
     runs-on: ubuntu-latest
     container:
-      image: ghcr.io/xberg-io/tree-sitter-language-pack:latest
+      image: ghcr.io/xberg-io/ts-pack:latest
     steps:
       - uses: actions/checkout@v7
       - name: Extract structure

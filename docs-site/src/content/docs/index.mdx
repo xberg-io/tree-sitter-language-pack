@@ -50,9 +50,9 @@ import { Content as SnipRust } from "../../snippets/generated/rust/parsing/parsi
         Parsing keeps up with editor keystrokes and large-repo scans, so you can build linters, formatters,
         and analysis that respond instantly.
     </Card>
-    <Card title="Only download the parsers you use" icon="download">
-        The base install stays small. Each parser is fetched and cached the first time you touch its
-        language, so you never ship 587 grammars you don't need.
+    <Card title="Small install, parsers on first use" icon="download">
+        The base install stays small. The first time you need a parser, your platform's bundle of all
+        grammars (35-42 MB in 2.4.0) is downloaded once, and only the languages you request are unpacked.
     </Card>
     <Card title="Find functions, classes, and imports in one call" icon="magnifier">
         Go past raw syntax trees: pull functions, classes, imports, exports, symbols, comments, and
@@ -81,7 +81,7 @@ import { Content as SnipRust } from "../../snippets/generated/rust/parsing/parsi
 | **C#**                   | `dotnet add package XbergIo.TreeSitterLanguagePack`                    | [API Reference](/reference/api-csharp/)           |
 | **Ruby**                 | `gem install tree_sitter_language_pack`                                | [API Reference](/reference/api-ruby/)             |
 | **PHP**                  | `composer require xberg-io/tree-sitter-language-pack`                  | [API Reference](/reference/api-php/)              |
-| **Elixir**               | `{:tree_sitter_language_pack, "~> 1.14"}`                               | [API Reference](/reference/api-elixir/)           |
+| **Elixir**               | `{:tree_sitter_language_pack, "~> 2.0"}`                                | [API Reference](/reference/api-elixir/)           |
 | **Dart / Flutter**       | `dart pub add tree_sitter_language_pack`                               | [API Reference](/reference/api-dart/)             |
 | **Swift**                | Swift Package Manager                                                  | [API Reference](/reference/api-swift/)            |
 | **Zig**                  | `zig fetch --save` from GitHub                                         | [API Reference](/reference/api-zig/)              |
