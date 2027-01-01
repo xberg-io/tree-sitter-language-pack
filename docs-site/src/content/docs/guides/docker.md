@@ -65,6 +65,8 @@ jobs:
     runs-on: ubuntu-latest
     container:
       image: ghcr.io/xberg-io/ts-pack:latest
+      # The image runs as uid 65532, which cannot write to the workspace actions/checkout uses.
+      options: --user root
     steps:
       - uses: actions/checkout@v7
       - name: Extract structure
