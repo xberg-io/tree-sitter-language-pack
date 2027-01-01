@@ -42,3 +42,50 @@ def test_missing_ruby_pin_still_fails_closed(tmp_path: Path, monkeypatch: pytest
     assert len(findings) == 1
     assert findings[0].detail.startswith("pattern matched nothing:")
     assert changed is False
+
+
+@pytest.mark.parametrize("release", ["2.5.0-rc.1", "2.5.0"])
+@pytest.mark.parametrize(
+    ("app", "template"),
+    [
+        ("go_e2e", '[crates.e2e.packages.go]\nversion = "v{}"\n'),
+        ("php", "PINNED_VERSION='{}'\n"),
+        ("c", "VERSION='{}'\n"),
+        ("zig", "/releases/download/v{0}/tree-sitter-language-pack-zig-v{0}-aarch64-apple-darwin.tar.gz\n"),
+    ],
+)
+def test_pin_moves_onto_and_off_a_prerelease(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch, app: str, template: str, release: str
+) -> None:
+    monkeypatch.setattr(check_test_app_pins, "ROOT", tmp_path)
+    for pin in (pin for pin in check_test_app_pins.PINS if pin.app == app):
+        manifest = tmp_path / pin.path
+        manifest.parent.mkdir(parents=True, exist_ok=True)
+        for old in ("2.4.0", "2.5.0-rc.1"):
+            manifest.write_text(template.format(old))
+            findings, _ = check_test_app_pins.check_pin(pin, release, fix=True)
+            assert findings == []
+            assert check_test_app_pins.check_pin(pin, release, fix=False) == ([], False)
+        # ~keep Both zig patterns share one file, so each fixes only its own occurrence.
+        if app != "zig":
+            assert manifest.read_text() == template.format(release)
+
+
+@pytest.mark.parametrize(
+    ("release", "python", "ruby"),
+    [("2.5.0-rc.1", "2.5.0rc1", "2.5.0.pre.rc.1"), ("2.5.0", "2.5.0", "2.5.0")],
+)
+def test_registry_pins_use_the_ecosystem_spelling_alef_writes(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch, release: str, python: str, ruby: str
+) -> None:
+    monkeypatch.setattr(check_test_app_pins, "ROOT", tmp_path)
+    config = tmp_path / "alef.toml"
+    template = (
+        '[[crates]]\n[crates.e2e.registry.packages.python]\nversion = "{}"\n'
+        '[crates.e2e.registry.packages.ruby]\nversion = "{}"\n'
+    )
+    config.write_text(template.format("2.4.0", "2.4.0"))
+
+    assert check_test_app_pins.registry_pins(release, fix=True) == ([], True)
+    assert config.read_text() == template.format(python, ruby)
+    assert check_test_app_pins.registry_pins(release, fix=False) == ([], False)
