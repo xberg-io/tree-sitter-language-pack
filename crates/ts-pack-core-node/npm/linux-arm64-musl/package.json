@@ -24,7 +24,7 @@
     "url": "git+https://github.com/xberg-io/tree-sitter-language-pack.git"
   },
   "main": "ts-pack-core-node.linux-arm64-musl.node",
-  "files": ["ts-pack-core-node.linux-arm64-musl.node"],
+  "files": ["ts-pack-core-node.linux-arm64-musl.node", "ATTRIBUTIONS.md"],
   "os": ["linux"],
   "cpu": ["arm64"],
   "libc": ["musl"],

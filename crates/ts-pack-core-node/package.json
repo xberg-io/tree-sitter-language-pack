@@ -42,7 +42,8 @@
     "binding.cjs",
     "index.mjs",
     "index.d.ts",
-    "*.node"
+    "*.node",
+    "ATTRIBUTIONS.md"
   ],
   "optionalDependencies": {
     "@xberg-io/tree-sitter-language-pack-darwin-arm64": "2.4.0",

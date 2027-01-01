@@ -14,6 +14,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Breaking** (Dart): `usize` values, such as byte offsets, line numbers and counts, are `BigInt` instead of `int`.
 - C: `include/ts_pack.h` declares `extern "C"` for C++ and adds `ts_pack_last_error_type`.
 - Swift: `PackConfig` has an initializer.
+- The npm, NuGet, Zig and CLI crate packages ship `ATTRIBUTIONS.md`.
 
 ### Removed
 

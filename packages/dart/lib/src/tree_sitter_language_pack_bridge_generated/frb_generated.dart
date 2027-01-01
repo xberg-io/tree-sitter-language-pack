@@ -84,7 +84,7 @@ class RustLib extends BaseEntrypoint<RustLibApi, RustLibApiImpl, RustLibWire> {
 abstract class RustLibApi extends BaseApi {
   Future<void> crateDownloadManagerCleanCache({required DownloadManager that});
 
-  Future<PlatformInt64> crateDownloadManagerDownloadAllBestEffort({
+  Future<BigInt> crateDownloadManagerDownloadAllBestEffort({
     required DownloadManager that,
   });
 
@@ -106,9 +106,9 @@ abstract class RustLibApi extends BaseApi {
     required String name,
   });
 
-  Future<PlatformInt64> crateNodeChildCount({required Node that});
+  Future<BigInt> crateNodeChildCount({required Node that});
 
-  Future<PlatformInt64> crateNodeEndByte({required Node that});
+  Future<BigInt> crateNodeEndByte({required Node that});
 
   Future<Point> crateNodeEndPosition({required Node that});
 
@@ -131,11 +131,11 @@ abstract class RustLibApi extends BaseApi {
     required PlatformInt64 index,
   });
 
-  Future<PlatformInt64> crateNodeNamedChildCount({required Node that});
+  Future<BigInt> crateNodeNamedChildCount({required Node that});
 
   Future<Node?> crateNodeParent({required Node that});
 
-  Future<PlatformInt64> crateNodeStartByte({required Node that});
+  Future<BigInt> crateNodeStartByte({required Node that});
 
   Future<Point> crateNodeStartPosition({required Node that});
 
@@ -155,14 +155,14 @@ abstract class RustLibApi extends BaseApi {
 
   Future<Pack?> cratePackDiscover();
 
-  Future<PlatformInt64> cratePackDownload({
+  Future<BigInt> cratePackDownload({
     required Pack that,
     required List<String> names,
   });
 
-  Future<PlatformInt64> cratePackDownloadAll({required Pack that});
+  Future<BigInt> cratePackDownloadAll({required Pack that});
 
-  Future<PlatformInt64> cratePackDownloadGroup({
+  Future<BigInt> cratePackDownloadGroup({
     required Pack that,
     required String name,
   });
@@ -183,7 +183,7 @@ abstract class RustLibApi extends BaseApi {
     required String name,
   });
 
-  Future<PlatformInt64> cratePackLanguageCount({required Pack that});
+  Future<BigInt> cratePackLanguageCount({required Pack that});
 
   Future<GrammarSource> cratePackLanguageSource({
     required Pack that,
@@ -246,7 +246,7 @@ abstract class RustLibApi extends BaseApi {
 
   Future<void> crateParserSetMaxSourceBytes({
     required Parser that,
-    PlatformInt64? maxBytes,
+    BigInt? maxBytes,
   });
 
   Future<void> crateParserSetParseTimeoutMs({
@@ -477,7 +477,7 @@ class RustLibApiImpl extends RustLibApiImplPlatform implements RustLibApi {
       );
 
   @override
-  Future<PlatformInt64> crateDownloadManagerDownloadAllBestEffort({
+  Future<BigInt> crateDownloadManagerDownloadAllBestEffort({
     required DownloadManager that,
   }) {
     return handler.executeNormal(
@@ -496,7 +496,7 @@ class RustLibApiImpl extends RustLibApiImplPlatform implements RustLibApi {
           );
         },
         codec: SseCodec(
-          decodeSuccessData: sse_decode_i_64,
+          decodeSuccessData: sse_decode_u_64,
           decodeErrorData:
               sse_decode_CustomSerializer_Auto_Owned_RustOpaque_flutter_rust_bridgefor_generatedRustAutoOpaqueInnerAlefBridgeError,
         ),
@@ -687,7 +687,7 @@ class RustLibApiImpl extends RustLibApiImplPlatform implements RustLibApi {
   );
 
   @override
-  Future<PlatformInt64> crateNodeChildCount({required Node that}) {
+  Future<BigInt> crateNodeChildCount({required Node that}) {
     return handler.executeNormal(
       NormalTask(
         callFfi: (port_) {
@@ -704,7 +704,7 @@ class RustLibApiImpl extends RustLibApiImplPlatform implements RustLibApi {
           );
         },
         codec: SseCodec(
-          decodeSuccessData: sse_decode_i_64,
+          decodeSuccessData: sse_decode_u_64,
           decodeErrorData: null,
         ),
         constMeta: kCrateNodeChildCountConstMeta,
@@ -718,7 +718,7 @@ class RustLibApiImpl extends RustLibApiImplPlatform implements RustLibApi {
       const TaskConstMeta(debugName: "Node_child_count", argNames: ["that"]);
 
   @override
-  Future<PlatformInt64> crateNodeEndByte({required Node that}) {
+  Future<BigInt> crateNodeEndByte({required Node that}) {
     return handler.executeNormal(
       NormalTask(
         callFfi: (port_) {
@@ -735,7 +735,7 @@ class RustLibApiImpl extends RustLibApiImplPlatform implements RustLibApi {
           );
         },
         codec: SseCodec(
-          decodeSuccessData: sse_decode_i_64,
+          decodeSuccessData: sse_decode_u_64,
           decodeErrorData: null,
         ),
         constMeta: kCrateNodeEndByteConstMeta,
@@ -1035,7 +1035,7 @@ class RustLibApiImpl extends RustLibApiImplPlatform implements RustLibApi {
   );
 
   @override
-  Future<PlatformInt64> crateNodeNamedChildCount({required Node that}) {
+  Future<BigInt> crateNodeNamedChildCount({required Node that}) {
     return handler.executeNormal(
       NormalTask(
         callFfi: (port_) {
@@ -1052,7 +1052,7 @@ class RustLibApiImpl extends RustLibApiImplPlatform implements RustLibApi {
           );
         },
         codec: SseCodec(
-          decodeSuccessData: sse_decode_i_64,
+          decodeSuccessData: sse_decode_u_64,
           decodeErrorData: null,
         ),
         constMeta: kCrateNodeNamedChildCountConstMeta,
@@ -1100,7 +1100,7 @@ class RustLibApiImpl extends RustLibApiImplPlatform implements RustLibApi {
       const TaskConstMeta(debugName: "Node_parent", argNames: ["that"]);
 
   @override
-  Future<PlatformInt64> crateNodeStartByte({required Node that}) {
+  Future<BigInt> crateNodeStartByte({required Node that}) {
     return handler.executeNormal(
       NormalTask(
         callFfi: (port_) {
@@ -1117,7 +1117,7 @@ class RustLibApiImpl extends RustLibApiImplPlatform implements RustLibApi {
           );
         },
         codec: SseCodec(
-          decodeSuccessData: sse_decode_i_64,
+          decodeSuccessData: sse_decode_u_64,
           decodeErrorData: null,
         ),
         constMeta: kCrateNodeStartByteConstMeta,
@@ -1411,7 +1411,7 @@ class RustLibApiImpl extends RustLibApiImplPlatform implements RustLibApi {
       const TaskConstMeta(debugName: "Pack_discover", argNames: []);
 
   @override
-  Future<PlatformInt64> cratePackDownload({
+  Future<BigInt> cratePackDownload({
     required Pack that,
     required List<String> names,
   }) {
@@ -1432,7 +1432,7 @@ class RustLibApiImpl extends RustLibApiImplPlatform implements RustLibApi {
           );
         },
         codec: SseCodec(
-          decodeSuccessData: sse_decode_i_64,
+          decodeSuccessData: sse_decode_u_64,
           decodeErrorData:
               sse_decode_CustomSerializer_Auto_Owned_RustOpaque_flutter_rust_bridgefor_generatedRustAutoOpaqueInnerAlefBridgeError,
         ),
@@ -1449,7 +1449,7 @@ class RustLibApiImpl extends RustLibApiImplPlatform implements RustLibApi {
   );
 
   @override
-  Future<PlatformInt64> cratePackDownloadAll({required Pack that}) {
+  Future<BigInt> cratePackDownloadAll({required Pack that}) {
     return handler.executeNormal(
       NormalTask(
         callFfi: (port_) {
@@ -1466,7 +1466,7 @@ class RustLibApiImpl extends RustLibApiImplPlatform implements RustLibApi {
           );
         },
         codec: SseCodec(
-          decodeSuccessData: sse_decode_i_64,
+          decodeSuccessData: sse_decode_u_64,
           decodeErrorData:
               sse_decode_CustomSerializer_Auto_Owned_RustOpaque_flutter_rust_bridgefor_generatedRustAutoOpaqueInnerAlefBridgeError,
         ),
@@ -1481,7 +1481,7 @@ class RustLibApiImpl extends RustLibApiImplPlatform implements RustLibApi {
       const TaskConstMeta(debugName: "Pack_download_all", argNames: ["that"]);
 
   @override
-  Future<PlatformInt64> cratePackDownloadGroup({
+  Future<BigInt> cratePackDownloadGroup({
     required Pack that,
     required String name,
   }) {
@@ -1502,7 +1502,7 @@ class RustLibApiImpl extends RustLibApiImplPlatform implements RustLibApi {
           );
         },
         codec: SseCodec(
-          decodeSuccessData: sse_decode_i_64,
+          decodeSuccessData: sse_decode_u_64,
           decodeErrorData:
               sse_decode_CustomSerializer_Auto_Owned_RustOpaque_flutter_rust_bridgefor_generatedRustAutoOpaqueInnerAlefBridgeError,
         ),
@@ -1702,7 +1702,7 @@ class RustLibApiImpl extends RustLibApiImplPlatform implements RustLibApi {
   );
 
   @override
-  Future<PlatformInt64> cratePackLanguageCount({required Pack that}) {
+  Future<BigInt> cratePackLanguageCount({required Pack that}) {
     return handler.executeNormal(
       NormalTask(
         callFfi: (port_) {
@@ -1719,7 +1719,7 @@ class RustLibApiImpl extends RustLibApiImplPlatform implements RustLibApi {
           );
         },
         codec: SseCodec(
-          decodeSuccessData: sse_decode_i_64,
+          decodeSuccessData: sse_decode_u_64,
           decodeErrorData: null,
         ),
         constMeta: kCratePackLanguageCountConstMeta,
@@ -2301,7 +2301,7 @@ class RustLibApiImpl extends RustLibApiImplPlatform implements RustLibApi {
   @override
   Future<void> crateParserSetMaxSourceBytes({
     required Parser that,
-    PlatformInt64? maxBytes,
+    BigInt? maxBytes,
   }) {
     return handler.executeNormal(
       NormalTask(
@@ -2311,7 +2311,10 @@ class RustLibApiImpl extends RustLibApiImplPlatform implements RustLibApi {
             that,
             serializer,
           );
-          sse_encode_opt_box_autoadd_i_64(maxBytes, serializer);
+          sse_encode_opt_box_autoadd_u_64(
+            _alefCheckNamedOptionalU64(maxBytes, 'maxBytes'),
+            serializer,
+          );
           pdeCallFfi(
             generalizedFrbRustBinding,
             serializer,
@@ -4438,8 +4441,8 @@ class RustLibApiImpl extends RustLibApiImplPlatform implements RustLibApi {
     if (arr.length != 2)
       throw Exception('unexpected arr length: expect 2 but see ${arr.length}');
     return ByteRange(
-      start: dco_decode_i_64(arr[0]),
-      end: dco_decode_i_64(arr[1]),
+      start: dco_decode_u_64(arr[0]),
+      end: dco_decode_u_64(arr[1]),
     );
   }
 
@@ -4451,8 +4454,8 @@ class RustLibApiImpl extends RustLibApiImplPlatform implements RustLibApi {
       throw Exception('unexpected arr length: expect 9 but see ${arr.length}');
     return ChunkContext(
       language: dco_decode_String(arr[0]),
-      chunkIndex: dco_decode_i_64(arr[1]),
-      totalChunks: dco_decode_i_64(arr[2]),
+      chunkIndex: dco_decode_u_64(arr[1]),
+      totalChunks: dco_decode_u_64(arr[2]),
       nodeTypes: dco_decode_list_String(arr[3]),
       contextPath: dco_decode_list_String(arr[4]),
       symbolsDefined: dco_decode_list_String(arr[5]),
@@ -4470,10 +4473,10 @@ class RustLibApiImpl extends RustLibApiImplPlatform implements RustLibApi {
       throw Exception('unexpected arr length: expect 6 but see ${arr.length}');
     return CodeChunk(
       content: dco_decode_String(arr[0]),
-      startByte: dco_decode_i_64(arr[1]),
-      endByte: dco_decode_i_64(arr[2]),
-      startLine: dco_decode_i_64(arr[3]),
-      endLine: dco_decode_i_64(arr[4]),
+      startByte: dco_decode_u_64(arr[1]),
+      endByte: dco_decode_u_64(arr[2]),
+      startLine: dco_decode_u_64(arr[3]),
+      endLine: dco_decode_u_64(arr[4]),
       metadata: dco_decode_chunk_context(arr[5]),
     );
   }
@@ -4700,14 +4703,14 @@ class RustLibApiImpl extends RustLibApiImplPlatform implements RustLibApi {
     if (arr.length != 8)
       throw Exception('unexpected arr length: expect 8 but see ${arr.length}');
     return FileMetrics(
-      totalLines: dco_decode_i_64(arr[0]),
-      codeLines: dco_decode_i_64(arr[1]),
-      commentLines: dco_decode_i_64(arr[2]),
-      blankLines: dco_decode_i_64(arr[3]),
-      totalBytes: dco_decode_i_64(arr[4]),
-      nodeCount: dco_decode_i_64(arr[5]),
-      errorCount: dco_decode_i_64(arr[6]),
-      maxDepth: dco_decode_i_64(arr[7]),
+      totalLines: dco_decode_u_64(arr[0]),
+      codeLines: dco_decode_u_64(arr[1]),
+      commentLines: dco_decode_u_64(arr[2]),
+      blankLines: dco_decode_u_64(arr[3]),
+      totalBytes: dco_decode_u_64(arr[4]),
+      nodeCount: dco_decode_u_64(arr[5]),
+      errorCount: dco_decode_u_64(arr[6]),
+      maxDepth: dco_decode_u_64(arr[7]),
     );
   }
 
@@ -4764,9 +4767,9 @@ class RustLibApiImpl extends RustLibApiImplPlatform implements RustLibApi {
     if (arr.length != 6)
       throw Exception('unexpected arr length: expect 6 but see ${arr.length}');
     return InputEdit(
-      startByte: dco_decode_i_64(arr[0]),
-      oldEndByte: dco_decode_i_64(arr[1]),
-      newEndByte: dco_decode_i_64(arr[2]),
+      startByte: dco_decode_u_64(arr[0]),
+      oldEndByte: dco_decode_u_64(arr[1]),
+      newEndByte: dco_decode_u_64(arr[2]),
       startPosition: dco_decode_point(arr[3]),
       oldEndPosition: dco_decode_point(arr[4]),
       newEndPosition: dco_decode_point(arr[5]),
@@ -4969,7 +4972,7 @@ class RustLibApiImpl extends RustLibApiImplPlatform implements RustLibApi {
     final arr = raw as List<dynamic>;
     if (arr.length != 2)
       throw Exception('unexpected arr length: expect 2 but see ${arr.length}');
-    return Point(row: dco_decode_i_64(arr[0]), column: dco_decode_i_64(arr[1]));
+    return Point(row: dco_decode_u_64(arr[0]), column: dco_decode_u_64(arr[1]));
   }
 
   @protected
@@ -4981,8 +4984,8 @@ class RustLibApiImpl extends RustLibApiImplPlatform implements RustLibApi {
     return ProcessConfig(
       language: dco_decode_String(arr[0]),
       features: dco_decode_opt_list_feature(arr[1]),
-      chunkMaxSize: dco_decode_opt_box_autoadd_i_64(arr[2]),
-      maxSourceBytes: dco_decode_opt_box_autoadd_i_64(arr[3]),
+      chunkMaxSize: dco_decode_opt_box_autoadd_u_64(arr[2]),
+      maxSourceBytes: dco_decode_opt_box_autoadd_u_64(arr[3]),
       parseTimeoutMs: dco_decode_opt_box_autoadd_u_64(arr[4]),
     );
   }
@@ -5015,12 +5018,12 @@ class RustLibApiImpl extends RustLibApiImplPlatform implements RustLibApi {
     if (arr.length != 6)
       throw Exception('unexpected arr length: expect 6 but see ${arr.length}');
     return Span(
-      startByte: dco_decode_i_64(arr[0]),
-      endByte: dco_decode_i_64(arr[1]),
-      startLine: dco_decode_i_64(arr[2]),
-      startColumn: dco_decode_i_64(arr[3]),
-      endLine: dco_decode_i_64(arr[4]),
-      endColumn: dco_decode_i_64(arr[5]),
+      startByte: dco_decode_u_64(arr[0]),
+      endByte: dco_decode_u_64(arr[1]),
+      startLine: dco_decode_u_64(arr[2]),
+      startColumn: dco_decode_u_64(arr[3]),
+      endLine: dco_decode_u_64(arr[4]),
+      endColumn: dco_decode_u_64(arr[5]),
     );
   }
 
@@ -5529,8 +5532,8 @@ class RustLibApiImpl extends RustLibApiImplPlatform implements RustLibApi {
   @protected
   ByteRange sse_decode_byte_range(SseDeserializer deserializer) {
     // Codec=Sse (Serialization based), see doc to use other codecs
-    var var_start = sse_decode_i_64(deserializer);
-    var var_end = sse_decode_i_64(deserializer);
+    var var_start = sse_decode_u_64(deserializer);
+    var var_end = sse_decode_u_64(deserializer);
     return ByteRange(start: var_start, end: var_end);
   }
 
@@ -5538,8 +5541,8 @@ class RustLibApiImpl extends RustLibApiImplPlatform implements RustLibApi {
   ChunkContext sse_decode_chunk_context(SseDeserializer deserializer) {
     // Codec=Sse (Serialization based), see doc to use other codecs
     var var_language = sse_decode_String(deserializer);
-    var var_chunkIndex = sse_decode_i_64(deserializer);
-    var var_totalChunks = sse_decode_i_64(deserializer);
+    var var_chunkIndex = sse_decode_u_64(deserializer);
+    var var_totalChunks = sse_decode_u_64(deserializer);
     var var_nodeTypes = sse_decode_list_String(deserializer);
     var var_contextPath = sse_decode_list_String(deserializer);
     var var_symbolsDefined = sse_decode_list_String(deserializer);
@@ -5563,10 +5566,10 @@ class RustLibApiImpl extends RustLibApiImplPlatform implements RustLibApi {
   CodeChunk sse_decode_code_chunk(SseDeserializer deserializer) {
     // Codec=Sse (Serialization based), see doc to use other codecs
     var var_content = sse_decode_String(deserializer);
-    var var_startByte = sse_decode_i_64(deserializer);
-    var var_endByte = sse_decode_i_64(deserializer);
-    var var_startLine = sse_decode_i_64(deserializer);
-    var var_endLine = sse_decode_i_64(deserializer);
+    var var_startByte = sse_decode_u_64(deserializer);
+    var var_endByte = sse_decode_u_64(deserializer);
+    var var_startLine = sse_decode_u_64(deserializer);
+    var var_endLine = sse_decode_u_64(deserializer);
     var var_metadata = sse_decode_chunk_context(deserializer);
     return CodeChunk(
       content: var_content,
@@ -5824,14 +5827,14 @@ class RustLibApiImpl extends RustLibApiImplPlatform implements RustLibApi {
   @protected
   FileMetrics sse_decode_file_metrics(SseDeserializer deserializer) {
     // Codec=Sse (Serialization based), see doc to use other codecs
-    var var_totalLines = sse_decode_i_64(deserializer);
-    var var_codeLines = sse_decode_i_64(deserializer);
-    var var_commentLines = sse_decode_i_64(deserializer);
-    var var_blankLines = sse_decode_i_64(deserializer);
-    var var_totalBytes = sse_decode_i_64(deserializer);
-    var var_nodeCount = sse_decode_i_64(deserializer);
-    var var_errorCount = sse_decode_i_64(deserializer);
-    var var_maxDepth = sse_decode_i_64(deserializer);
+    var var_totalLines = sse_decode_u_64(deserializer);
+    var var_codeLines = sse_decode_u_64(deserializer);
+    var var_commentLines = sse_decode_u_64(deserializer);
+    var var_blankLines = sse_decode_u_64(deserializer);
+    var var_totalBytes = sse_decode_u_64(deserializer);
+    var var_nodeCount = sse_decode_u_64(deserializer);
+    var var_errorCount = sse_decode_u_64(deserializer);
+    var var_maxDepth = sse_decode_u_64(deserializer);
     return FileMetrics(
       totalLines: var_totalLines,
       codeLines: var_codeLines,
@@ -5901,9 +5904,9 @@ class RustLibApiImpl extends RustLibApiImplPlatform implements RustLibApi {
   @protected
   InputEdit sse_decode_input_edit(SseDeserializer deserializer) {
     // Codec=Sse (Serialization based), see doc to use other codecs
-    var var_startByte = sse_decode_i_64(deserializer);
-    var var_oldEndByte = sse_decode_i_64(deserializer);
-    var var_newEndByte = sse_decode_i_64(deserializer);
+    var var_startByte = sse_decode_u_64(deserializer);
+    var var_oldEndByte = sse_decode_u_64(deserializer);
+    var var_newEndByte = sse_decode_u_64(deserializer);
     var var_startPosition = sse_decode_point(deserializer);
     var var_oldEndPosition = sse_decode_point(deserializer);
     var var_newEndPosition = sse_decode_point(deserializer);
@@ -6248,8 +6251,8 @@ class RustLibApiImpl extends RustLibApiImplPlatform implements RustLibApi {
   @protected
   Point sse_decode_point(SseDeserializer deserializer) {
     // Codec=Sse (Serialization based), see doc to use other codecs
-    var var_row = sse_decode_i_64(deserializer);
-    var var_column = sse_decode_i_64(deserializer);
+    var var_row = sse_decode_u_64(deserializer);
+    var var_column = sse_decode_u_64(deserializer);
     return Point(row: var_row, column: var_column);
   }
 
@@ -6258,8 +6261,8 @@ class RustLibApiImpl extends RustLibApiImplPlatform implements RustLibApi {
     // Codec=Sse (Serialization based), see doc to use other codecs
     var var_language = sse_decode_String(deserializer);
     var var_features = sse_decode_opt_list_feature(deserializer);
-    var var_chunkMaxSize = sse_decode_opt_box_autoadd_i_64(deserializer);
-    var var_maxSourceBytes = sse_decode_opt_box_autoadd_i_64(deserializer);
+    var var_chunkMaxSize = sse_decode_opt_box_autoadd_u_64(deserializer);
+    var var_maxSourceBytes = sse_decode_opt_box_autoadd_u_64(deserializer);
     var var_parseTimeoutMs = sse_decode_opt_box_autoadd_u_64(deserializer);
     return ProcessConfig(
       language: var_language,
@@ -6302,12 +6305,12 @@ class RustLibApiImpl extends RustLibApiImplPlatform implements RustLibApi {
   @protected
   Span sse_decode_span(SseDeserializer deserializer) {
     // Codec=Sse (Serialization based), see doc to use other codecs
-    var var_startByte = sse_decode_i_64(deserializer);
-    var var_endByte = sse_decode_i_64(deserializer);
-    var var_startLine = sse_decode_i_64(deserializer);
-    var var_startColumn = sse_decode_i_64(deserializer);
-    var var_endLine = sse_decode_i_64(deserializer);
-    var var_endColumn = sse_decode_i_64(deserializer);
+    var var_startByte = sse_decode_u_64(deserializer);
+    var var_endByte = sse_decode_u_64(deserializer);
+    var var_startLine = sse_decode_u_64(deserializer);
+    var var_startColumn = sse_decode_u_64(deserializer);
+    var var_endLine = sse_decode_u_64(deserializer);
+    var var_endColumn = sse_decode_u_64(deserializer);
     return Span(
       startByte: var_startByte,
       endByte: var_endByte,
@@ -6875,16 +6878,22 @@ class RustLibApiImpl extends RustLibApiImplPlatform implements RustLibApi {
   @protected
   void sse_encode_byte_range(ByteRange self, SseSerializer serializer) {
     // Codec=Sse (Serialization based), see doc to use other codecs
-    sse_encode_i_64(self.start, serializer);
-    sse_encode_i_64(self.end, serializer);
+    sse_encode_u_64(_alefCheckNamedU64(self.start, 'start'), serializer);
+    sse_encode_u_64(_alefCheckNamedU64(self.end, 'end'), serializer);
   }
 
   @protected
   void sse_encode_chunk_context(ChunkContext self, SseSerializer serializer) {
     // Codec=Sse (Serialization based), see doc to use other codecs
     sse_encode_String(self.language, serializer);
-    sse_encode_i_64(self.chunkIndex, serializer);
-    sse_encode_i_64(self.totalChunks, serializer);
+    sse_encode_u_64(
+      _alefCheckNamedU64(self.chunkIndex, 'chunkIndex'),
+      serializer,
+    );
+    sse_encode_u_64(
+      _alefCheckNamedU64(self.totalChunks, 'totalChunks'),
+      serializer,
+    );
     sse_encode_list_String(self.nodeTypes, serializer);
     sse_encode_list_String(self.contextPath, serializer);
     sse_encode_list_String(self.symbolsDefined, serializer);
@@ -6897,10 +6906,16 @@ class RustLibApiImpl extends RustLibApiImplPlatform implements RustLibApi {
   void sse_encode_code_chunk(CodeChunk self, SseSerializer serializer) {
     // Codec=Sse (Serialization based), see doc to use other codecs
     sse_encode_String(self.content, serializer);
-    sse_encode_i_64(self.startByte, serializer);
-    sse_encode_i_64(self.endByte, serializer);
-    sse_encode_i_64(self.startLine, serializer);
-    sse_encode_i_64(self.endLine, serializer);
+    sse_encode_u_64(
+      _alefCheckNamedU64(self.startByte, 'startByte'),
+      serializer,
+    );
+    sse_encode_u_64(_alefCheckNamedU64(self.endByte, 'endByte'), serializer);
+    sse_encode_u_64(
+      _alefCheckNamedU64(self.startLine, 'startLine'),
+      serializer,
+    );
+    sse_encode_u_64(_alefCheckNamedU64(self.endLine, 'endLine'), serializer);
     sse_encode_chunk_context(self.metadata, serializer);
   }
 
@@ -7108,14 +7123,35 @@ class RustLibApiImpl extends RustLibApiImplPlatform implements RustLibApi {
   @protected
   void sse_encode_file_metrics(FileMetrics self, SseSerializer serializer) {
     // Codec=Sse (Serialization based), see doc to use other codecs
-    sse_encode_i_64(self.totalLines, serializer);
-    sse_encode_i_64(self.codeLines, serializer);
-    sse_encode_i_64(self.commentLines, serializer);
-    sse_encode_i_64(self.blankLines, serializer);
-    sse_encode_i_64(self.totalBytes, serializer);
-    sse_encode_i_64(self.nodeCount, serializer);
-    sse_encode_i_64(self.errorCount, serializer);
-    sse_encode_i_64(self.maxDepth, serializer);
+    sse_encode_u_64(
+      _alefCheckNamedU64(self.totalLines, 'totalLines'),
+      serializer,
+    );
+    sse_encode_u_64(
+      _alefCheckNamedU64(self.codeLines, 'codeLines'),
+      serializer,
+    );
+    sse_encode_u_64(
+      _alefCheckNamedU64(self.commentLines, 'commentLines'),
+      serializer,
+    );
+    sse_encode_u_64(
+      _alefCheckNamedU64(self.blankLines, 'blankLines'),
+      serializer,
+    );
+    sse_encode_u_64(
+      _alefCheckNamedU64(self.totalBytes, 'totalBytes'),
+      serializer,
+    );
+    sse_encode_u_64(
+      _alefCheckNamedU64(self.nodeCount, 'nodeCount'),
+      serializer,
+    );
+    sse_encode_u_64(
+      _alefCheckNamedU64(self.errorCount, 'errorCount'),
+      serializer,
+    );
+    sse_encode_u_64(_alefCheckNamedU64(self.maxDepth, 'maxDepth'), serializer);
   }
 
   @protected
@@ -7157,9 +7193,18 @@ class RustLibApiImpl extends RustLibApiImplPlatform implements RustLibApi {
   @protected
   void sse_encode_input_edit(InputEdit self, SseSerializer serializer) {
     // Codec=Sse (Serialization based), see doc to use other codecs
-    sse_encode_i_64(self.startByte, serializer);
-    sse_encode_i_64(self.oldEndByte, serializer);
-    sse_encode_i_64(self.newEndByte, serializer);
+    sse_encode_u_64(
+      _alefCheckNamedU64(self.startByte, 'startByte'),
+      serializer,
+    );
+    sse_encode_u_64(
+      _alefCheckNamedU64(self.oldEndByte, 'oldEndByte'),
+      serializer,
+    );
+    sse_encode_u_64(
+      _alefCheckNamedU64(self.newEndByte, 'newEndByte'),
+      serializer,
+    );
     sse_encode_point(self.startPosition, serializer);
     sse_encode_point(self.oldEndPosition, serializer);
     sse_encode_point(self.newEndPosition, serializer);
@@ -7493,8 +7538,8 @@ class RustLibApiImpl extends RustLibApiImplPlatform implements RustLibApi {
   @protected
   void sse_encode_point(Point self, SseSerializer serializer) {
     // Codec=Sse (Serialization based), see doc to use other codecs
-    sse_encode_i_64(self.row, serializer);
-    sse_encode_i_64(self.column, serializer);
+    sse_encode_u_64(_alefCheckNamedU64(self.row, 'row'), serializer);
+    sse_encode_u_64(_alefCheckNamedU64(self.column, 'column'), serializer);
   }
 
   @protected
@@ -7502,8 +7547,14 @@ class RustLibApiImpl extends RustLibApiImplPlatform implements RustLibApi {
     // Codec=Sse (Serialization based), see doc to use other codecs
     sse_encode_String(self.language, serializer);
     sse_encode_opt_list_feature(self.features, serializer);
-    sse_encode_opt_box_autoadd_i_64(self.chunkMaxSize, serializer);
-    sse_encode_opt_box_autoadd_i_64(self.maxSourceBytes, serializer);
+    sse_encode_opt_box_autoadd_u_64(
+      _alefCheckNamedOptionalU64(self.chunkMaxSize, 'chunkMaxSize'),
+      serializer,
+    );
+    sse_encode_opt_box_autoadd_u_64(
+      _alefCheckNamedOptionalU64(self.maxSourceBytes, 'maxSourceBytes'),
+      serializer,
+    );
     sse_encode_opt_box_autoadd_u_64(
       _alefCheckNamedOptionalU64(self.parseTimeoutMs, 'parseTimeoutMs'),
       serializer,
@@ -7529,12 +7580,24 @@ class RustLibApiImpl extends RustLibApiImplPlatform implements RustLibApi {
   @protected
   void sse_encode_span(Span self, SseSerializer serializer) {
     // Codec=Sse (Serialization based), see doc to use other codecs
-    sse_encode_i_64(self.startByte, serializer);
-    sse_encode_i_64(self.endByte, serializer);
-    sse_encode_i_64(self.startLine, serializer);
-    sse_encode_i_64(self.startColumn, serializer);
-    sse_encode_i_64(self.endLine, serializer);
-    sse_encode_i_64(self.endColumn, serializer);
+    sse_encode_u_64(
+      _alefCheckNamedU64(self.startByte, 'startByte'),
+      serializer,
+    );
+    sse_encode_u_64(_alefCheckNamedU64(self.endByte, 'endByte'), serializer);
+    sse_encode_u_64(
+      _alefCheckNamedU64(self.startLine, 'startLine'),
+      serializer,
+    );
+    sse_encode_u_64(
+      _alefCheckNamedU64(self.startColumn, 'startColumn'),
+      serializer,
+    );
+    sse_encode_u_64(_alefCheckNamedU64(self.endLine, 'endLine'), serializer);
+    sse_encode_u_64(
+      _alefCheckNamedU64(self.endColumn, 'endColumn'),
+      serializer,
+    );
   }
 
   @protected
@@ -7663,7 +7726,7 @@ class DownloadManagerImpl extends RustOpaque implements DownloadManager {
   Future<void> cleanCache() =>
       RustLib.instance.api.crateDownloadManagerCleanCache(that: this);
 
-  Future<PlatformInt64> downloadAllBestEffort() => RustLib.instance.api
+  Future<BigInt> downloadAllBestEffort() => RustLib.instance.api
       .crateDownloadManagerDownloadAllBestEffort(that: this);
 
   Future<List<String>> installedLanguages() =>
@@ -7718,11 +7781,10 @@ class NodeImpl extends RustOpaque implements Node {
   Future<Node?> childByFieldName({required String name}) =>
       RustLib.instance.api.crateNodeChildByFieldName(that: this, name: name);
 
-  Future<PlatformInt64> childCount() =>
+  Future<BigInt> childCount() =>
       RustLib.instance.api.crateNodeChildCount(that: this);
 
-  Future<PlatformInt64> endByte() =>
-      RustLib.instance.api.crateNodeEndByte(that: this);
+  Future<BigInt> endByte() => RustLib.instance.api.crateNodeEndByte(that: this);
 
   Future<Point> endPosition() =>
       RustLib.instance.api.crateNodeEndPosition(that: this);
@@ -7746,12 +7808,12 @@ class NodeImpl extends RustOpaque implements Node {
   Future<Node?> namedChild({required PlatformInt64 index}) =>
       RustLib.instance.api.crateNodeNamedChild(that: this, index: index);
 
-  Future<PlatformInt64> namedChildCount() =>
+  Future<BigInt> namedChildCount() =>
       RustLib.instance.api.crateNodeNamedChildCount(that: this);
 
   Future<Node?> parent() => RustLib.instance.api.crateNodeParent(that: this);
 
-  Future<PlatformInt64> startByte() =>
+  Future<BigInt> startByte() =>
       RustLib.instance.api.crateNodeStartByte(that: this);
 
   Future<Point> startPosition() =>
@@ -7793,13 +7855,13 @@ class PackImpl extends RustOpaque implements Pack {
   Future<PackConfig> configuration() =>
       RustLib.instance.api.cratePackConfiguration(that: this);
 
-  Future<PlatformInt64> download({required List<String> names}) =>
+  Future<BigInt> download({required List<String> names}) =>
       RustLib.instance.api.cratePackDownload(that: this, names: names);
 
-  Future<PlatformInt64> downloadAll() =>
+  Future<BigInt> downloadAll() =>
       RustLib.instance.api.cratePackDownloadAll(that: this);
 
-  Future<PlatformInt64> downloadGroup({required String name}) =>
+  Future<BigInt> downloadGroup({required String name}) =>
       RustLib.instance.api.cratePackDownloadGroup(that: this, name: name);
 
   Future<List<String>> downloadedLanguages() =>
@@ -7817,7 +7879,7 @@ class PackImpl extends RustOpaque implements Pack {
   Future<Language> languageCacheOnly({required String name}) =>
       RustLib.instance.api.cratePackLanguageCacheOnly(that: this, name: name);
 
-  Future<PlatformInt64> languageCount() =>
+  Future<BigInt> languageCount() =>
       RustLib.instance.api.cratePackLanguageCount(that: this);
 
   Future<GrammarSource> languageSource({required String name}) =>
@@ -7896,9 +7958,7 @@ class ParserImpl extends RustOpaque implements Parser {
   Future<void> setLanguage({required String name}) =>
       RustLib.instance.api.crateParserSetLanguage(that: this, name: name);
 
-  Future<void> setMaxSourceBytes({PlatformInt64? maxBytes}) => RustLib
-      .instance
-      .api
+  Future<void> setMaxSourceBytes({BigInt? maxBytes}) => RustLib.instance.api
       .crateParserSetMaxSourceBytes(that: this, maxBytes: maxBytes);
 
   Future<void> setParseTimeoutMs({BigInt? timeoutMs}) => RustLib.instance.api

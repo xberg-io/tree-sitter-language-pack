@@ -10924,6 +10924,7 @@ owned_paths = [
   "packages/zig/ATTRIBUTIONS.md",
   "packages/zig/LICENSE",
   "packages/zig/README.md",
+  "packages/zig/build.zig.zon",
   "test_apps/c/.gitignore",
   "test_apps/c/Makefile",
   "test_apps/csharp/TreeSitterLanguagePack.E2eTests.csproj",

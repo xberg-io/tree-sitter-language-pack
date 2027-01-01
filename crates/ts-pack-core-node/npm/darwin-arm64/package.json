@@ -24,7 +24,7 @@
     "url": "git+https://github.com/xberg-io/tree-sitter-language-pack.git"
   },
   "main": "ts-pack-core-node.darwin-arm64.node",
-  "files": ["ts-pack-core-node.darwin-arm64.node"],
+  "files": ["ts-pack-core-node.darwin-arm64.node", "ATTRIBUTIONS.md"],
   "os": ["darwin"],
   "cpu": ["arm64"],
   "engines": { "node": ">= 22" },
