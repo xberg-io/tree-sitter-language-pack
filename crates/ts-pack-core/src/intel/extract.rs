@@ -18,6 +18,7 @@ use std::collections::BTreeSet;
 
 use tree_sitter::Node;
 
+use super::cpp;
 use super::elixir;
 use super::intelligence::{
     apply_comment_lines, comment_at, diagnostic_at, doc_comment_at, docstring_at, export_at, import_at,
@@ -300,15 +301,20 @@ impl StructureScope {
         while self.open.last().is_some_and(|open| depth <= open.depth) {
             let Some(mut open) = self.open.pop() else { break };
             open.item.children = open.children;
-            match self.open.last_mut() {
-                Some(parent) => parent.children.push(open.item),
-                None => self.done.push(open.item),
-            }
+            self.attach(open.item);
         }
         if let Some(top) = self.open.last_mut()
             && top.body_depth.is_some_and(|body_depth| depth <= body_depth)
         {
             top.body_depth = None;
+        }
+    }
+
+    /// Add a finished item to the innermost open one.
+    fn attach(&mut self, item: StructureItem) {
+        match self.open.last_mut() {
+            Some(parent) => parent.children.push(item),
+            None => self.done.push(item),
         }
     }
 
@@ -347,6 +353,41 @@ impl StructureScope {
                 return;
             }
         }
+        if cpp::is_family(language) {
+            let enclosing = self.open.last().map(|open| &open.item.kind);
+            match cpp::declaration(node, source, enclosing) {
+                Some(cpp::Declaration::Item { kind, name, body }) => {
+                    self.push(
+                        node,
+                        depth,
+                        source,
+                        Opening {
+                            kind,
+                            name: Some(name),
+                            visibility: None,
+                            body,
+                        },
+                    );
+                    return;
+                }
+                Some(cpp::Declaration::Prototypes { kind, names }) => {
+                    for name in names {
+                        let opening = Opening {
+                            kind: kind.clone(),
+                            name: Some(name),
+                            visibility: None,
+                            body: None,
+                        };
+                        self.attach(structure_item(node, source, opening));
+                    }
+                    return;
+                }
+                // ~keep `MACRO namespace x { ... }` parses as a function without a
+                // ~keep name, so the generic arm must not open an item for it.
+                None if node.kind() == "function_definition" => return,
+                None => {}
+            }
+        }
         if let Some(kind) = structure_kind_at(node, language) {
             let name = resolve_structure_name(node, source);
             let body = node.child_by_field_name("body");
@@ -365,28 +406,11 @@ impl StructureScope {
     }
 
     fn push(&mut self, node: &Node<'_>, depth: usize, source: &str, opening: Opening<'_>) {
-        let Opening {
-            kind,
-            name,
-            visibility,
-            body,
-        } = opening;
-        let signature = structure_signature(node, source, body.as_ref());
         self.open.push(OpenItem {
             depth,
-            body_id: body.as_ref().map(Node::id),
+            body_id: opening.body.as_ref().map(Node::id),
             body_depth: None,
-            item: StructureItem {
-                kind,
-                name,
-                visibility,
-                span: span_from_node(node),
-                children: Vec::new(),
-                decorators: Vec::new(),
-                doc_comment: doc_comment_at(node, source),
-                signature,
-                body_span: body.as_ref().map(span_from_node),
-            },
+            item: structure_item(node, source, opening),
             children: Vec::new(),
         });
     }
@@ -395,5 +419,25 @@ impl StructureScope {
         // ~keep Depth 0 is at or above every open item, so this closes all of them.
         self.leave(0);
         self.done
+    }
+}
+
+fn structure_item(node: &Node<'_>, source: &str, opening: Opening<'_>) -> StructureItem {
+    let Opening {
+        kind,
+        name,
+        visibility,
+        body,
+    } = opening;
+    StructureItem {
+        kind,
+        name,
+        visibility,
+        span: span_from_node(node),
+        children: Vec::new(),
+        decorators: Vec::new(),
+        doc_comment: doc_comment_at(node, source),
+        signature: structure_signature(node, source, body.as_ref()),
+        body_span: body.as_ref().map(span_from_node),
     }
 }

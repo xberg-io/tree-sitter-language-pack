@@ -13,6 +13,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   longer fails with `invalid peer certificate: UnknownIssuer` behind a proxy that inspects TLS. When
   `SSL_CERT_FILE` is set, it replaces the trust store for this download, and the build fails if the file holds no
   certificate.
+- `process()` names C++ functions by their declarator. They had no name, or the name of their return type. Classes,
+  structs, unions, enums and namespaces are items too and nest their members, and functions declared without a body
+  are included, as they already are for C. The same applies to `arduino`, `cuda`, `glsl`, `hlsl`, `ispc`, `metal`,
+  `mql5`, `objc`, `objcpp`, `opencl` and `slang`.
+- `symbols_defined` and `context_path` of a chunk hold the name of a C or C++ function without its parameters, and
+  include the types these languages define.
 
 ## [2.4.0] - 2026-12-28
 

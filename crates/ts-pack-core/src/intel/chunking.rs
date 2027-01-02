@@ -2,6 +2,7 @@ use memchr::memchr_iter;
 use std::ops::Range;
 use tree_sitter::{Language, Tree};
 
+use super::cpp;
 use super::intelligence::{comment_at, docstring_at};
 use super::types::*;
 use super::walk::{Descend, walk_bounded, warn_if_truncated};
@@ -192,6 +193,15 @@ const DEFINITION_NODE_KINDS: &[&str] = &[
     "impl_item",
 ];
 
+/// The C and C++ kinds that define a symbol only with a `body`: without one,
+/// `struct Node *next` uses the type.
+const DEFINITION_NODE_KINDS_WITH_BODY: &[&str] = &[
+    "class_specifier",
+    "struct_specifier",
+    "union_specifier",
+    "enum_specifier",
+];
+
 /// Whether `node` lies wholly inside the chunk.
 ///
 /// ~keep The root spans the whole file, so treating it as contained would make
@@ -234,7 +244,9 @@ pub(super) fn record_chunk_node(
         *collector.has_errors = true;
     }
 
-    if DEFINITION_NODE_KINDS.contains(&kind) {
+    if DEFINITION_NODE_KINDS.contains(&kind)
+        || (DEFINITION_NODE_KINDS_WITH_BODY.contains(&kind) && node.child_by_field_name("body").is_some())
+    {
         record_definition_name(node, source, chunk_start, chunk_end, collector);
     }
 
@@ -266,12 +278,16 @@ fn record_definition_name(
     chunk_end: usize,
     collector: &mut MetadataCollector<'_>,
 ) {
+    // ~keep A declarator holds the parameters as well as the name.
+    let declared = cpp::definition_name(node, source);
     let name_node = node
         .child_by_field_name("name")
         .or_else(|| node.child_by_field_name("declarator"))
         .or_else(|| node.child_by_field_name("binding"));
-    let Some(name_node) = name_node else { return };
-    let name = node_text(&name_node, source).to_string();
+    let Some(name) = declared.or_else(|| name_node.map(|name| node_text(&name, source))) else {
+        return;
+    };
+    let name = name.to_string();
 
     if node.start_byte() < chunk_start {
         collector.context_path.push(name);
