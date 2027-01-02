@@ -584,6 +584,10 @@ fn export_specifier_names(node: &tree_sitter::Node, source: &str) -> Vec<String>
 /// Classify `node` as a top-level structure item for the language-neutral
 /// matcher. Elixir definitions are handled by [`super::elixir::definition`].
 pub(super) fn structure_kind_at(node: &tree_sitter::Node, language: &str) -> Option<StructureKind> {
+    // ~keep The `class` keyword is a token of the same kind as Ruby's class node.
+    if !node.is_named() {
+        return None;
+    }
     match node.kind() {
         "function_definition"
         | "function_declaration"
