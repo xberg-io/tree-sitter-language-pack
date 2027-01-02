@@ -1514,6 +1514,8 @@ jobs:
           VERSION="${{ needs.prepare.outputs.version }}"
           python3 -c "
           import json
+          import os
+          import shutil
           with open('pkg/package.json', 'r') as f:
               data = json.load(f)
           data['name'] = '@xberg-io/tree-sitter-language-pack-wasm'
@@ -1531,6 +1533,10 @@ jobs:
           # Ensure Node.js is the primary entry point
           data['main'] = 'ts_pack_core_wasm.js'
           data['module'] = 'ts_pack_core_wasm.js'
+          # ~keep wasm-pack neither copies the notice into pkg/ nor lists it; older tags have none.
+          if os.path.exists('ATTRIBUTIONS.md'):
+              shutil.copy('ATTRIBUTIONS.md', 'pkg/ATTRIBUTIONS.md')
+              data['files'] = data['files'] + ['ATTRIBUTIONS.md']
           with open('pkg/package.json', 'w') as f:
               json.dump(data, f, indent=2)
               f.write('\n')
@@ -3497,6 +3503,11 @@ jobs:
           find artifacts -name '*.node' -type f
           echo ""
           napi create-npm-dirs --npm-dir npm
+          # ~keep create-npm-dirs rewrites each `files` list to the native binary alone.
+          for manifest in npm/*/package.json; do
+            jq '.files += ["ATTRIBUTIONS.md"]' "$manifest" > "$manifest.tmp"
+            mv "$manifest.tmp" "$manifest"
+          done
           napi artifacts --build-output-dir artifacts --npm-dir npm
           echo "=== Generated platform packages ==="
           find npm -name '*.node' -type f
