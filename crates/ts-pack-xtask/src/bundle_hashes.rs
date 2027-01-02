@@ -22,11 +22,10 @@ use serde::{Deserialize, Serialize};
 pub const TABLE_PATH: &str = "crates/ts-pack-core/bundle-hashes.json";
 
 /// Every platform the release matrix publishes parsers for.
-pub const RELEASE_PLATFORMS: [&str; 6] = [
+pub const RELEASE_PLATFORMS: [&str; 5] = [
     "linux-aarch64",
     "linux-x86_64",
     "macos-arm64",
-    "macos-x86_64",
     "windows-aarch64",
     "windows-x86_64",
 ];
@@ -260,5 +259,19 @@ mod tests {
         );
         let error = validate(&table, "1.2.3").expect_err("an unknown platform must be refused");
         assert!(error.to_string().contains("unknown platform"), "{error}");
+    }
+
+    #[test]
+    fn should_reject_intel_macos() {
+        let mut table = table("1.2.3");
+        table.platforms.insert(
+            "macos-x86_64".to_string(),
+            BundleEntry {
+                sha256: "b".repeat(64),
+                size: 1,
+            },
+        );
+        let error = validate(&table, "1.2.3").expect_err("no Intel macOS bundle is published");
+        assert!(error.to_string().contains("unknown platform 'macos-x86_64'"), "{error}");
     }
 }

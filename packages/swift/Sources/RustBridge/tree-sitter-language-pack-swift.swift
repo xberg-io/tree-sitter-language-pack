@@ -2199,6 +2199,11 @@ public class PackConfig: PackConfigRefMut {
         }
     }
 }
+extension PackConfig {
+    public convenience init<GenericIntoRustString: IntoRustString>(_ cache_dir: Optional<GenericIntoRustString>, _ languages: GenericIntoRustString, _ groups: GenericIntoRustString) {
+        self.init(ptr: __swift_bridge__$PackConfig$new({ if let rustString = optionalStringIntoRustString(cache_dir) { rustString.isOwned = false; return rustString.ptr } else { return nil } }(), { let rustString = languages.intoRustString(); rustString.isOwned = false; return rustString.ptr }(), { let rustString = groups.intoRustString(); rustString.isOwned = false; return rustString.ptr }()))
+    }
+}
 public class PackConfigRefMut: PackConfigRef {
     public override init(ptr: UnsafeMutableRawPointer) {
         super.init(ptr: ptr)

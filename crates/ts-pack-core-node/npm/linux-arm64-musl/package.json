@@ -11,13 +11,20 @@
   ],
   "name": "@xberg-io/tree-sitter-language-pack-linux-arm64-musl",
   "version": "2.4.0",
+  "description": "Pre-compiled tree-sitter grammars for 587 programming languages (linux-arm64-musl native binary)",
+  "keywords": [
+    "language-pack",
+    "parser",
+    "syntax",
+    "tree-sitter"
+  ],
   "license": "MIT",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/xberg-io/tree-sitter-language-pack.git"
   },
   "main": "ts-pack-core-node.linux-arm64-musl.node",
-  "files": ["ts-pack-core-node.linux-arm64-musl.node"],
+  "files": ["ts-pack-core-node.linux-arm64-musl.node", "ATTRIBUTIONS.md"],
   "os": ["linux"],
   "cpu": ["arm64"],
   "libc": ["musl"],

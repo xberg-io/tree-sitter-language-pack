@@ -11,6 +11,12 @@
   ],
   "name": "@xberg-io/tree-sitter-language-pack-wasm",
   "version": "2.4.0",
+  "keywords": [
+    "language-pack",
+    "parser",
+    "syntax",
+    "tree-sitter"
+  ],
   "private": false,
   "description": "A curated subset of pre-compiled tree-sitter grammars as a WebAssembly bundle",
   "license": "MIT",
@@ -31,7 +37,8 @@
     "pkg",
     "*.wasm",
     "*.d.ts",
-    "README.md"
+    "README.md",
+    "ATTRIBUTIONS.md"
   ],
   "main": "pkg/nodejs/ts_pack_core_wasm.js",
   "module": "pkg/web/ts_pack_core_wasm.js",

@@ -238,7 +238,7 @@ pub enum StructureKind {
 }
 
 /// A structural item (function, class, struct, etc.) in source code.
-#[derive(Debug, Clone, Default, PartialEq, Eq)]
+#[derive(Debug, Clone, Default, PartialEq, Eq, Hash)]
 #[cfg_attr(feature = "serde", derive(serde::Serialize, serde::Deserialize))]
 pub struct StructureItem {
     /// The kind of structural item.
@@ -357,7 +357,7 @@ pub enum DocstringFormat {
 }
 
 /// A docstring extracted from source code.
-#[derive(Debug, Clone, Default, PartialEq, Eq)]
+#[derive(Debug, Clone, Default, PartialEq, Eq, Hash)]
 #[cfg_attr(feature = "serde", derive(serde::Serialize, serde::Deserialize))]
 pub struct DocstringInfo {
     /// The raw text of the docstring.
@@ -499,7 +499,7 @@ pub enum SymbolKind {
 }
 
 /// A symbol (variable, function, type, etc.) extracted from source code.
-#[derive(Debug, Clone, Default, PartialEq, Eq)]
+#[derive(Debug, Clone, Default, PartialEq, Eq, Hash)]
 #[cfg_attr(feature = "serde", derive(serde::Serialize, serde::Deserialize))]
 pub struct SymbolInfo {
     /// The name of the symbol.
@@ -542,7 +542,7 @@ pub enum DiagnosticSeverity {
 }
 
 /// A diagnostic (syntax error, missing node, etc.) from parsing.
-#[derive(Debug, Clone, Default, PartialEq, Eq)]
+#[derive(Debug, Clone, Default, PartialEq, Eq, Hash)]
 #[cfg_attr(feature = "serde", derive(serde::Serialize, serde::Deserialize))]
 pub struct Diagnostic {
     /// Human-readable description of the diagnostic.

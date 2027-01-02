@@ -10,13 +10,13 @@ void main() {
     final parser = await pack.parser(name: 'python');
     final original = (await parser.parse(source: "x = 'é'\n"))!;
     final edited = await original.edited(
-      edit: const InputEdit(
-        startByte: 5,
-        oldEndByte: 7,
-        newEndByte: 9,
-        startPosition: Point(row: 0, column: 5),
-        oldEndPosition: Point(row: 0, column: 7),
-        newEndPosition: Point(row: 0, column: 9),
+      edit: InputEdit(
+        startByte: BigInt.from(5),
+        oldEndByte: BigInt.from(7),
+        newEndByte: BigInt.from(9),
+        startPosition: Point(row: BigInt.from(0), column: BigInt.from(5)),
+        oldEndPosition: Point(row: BigInt.from(0), column: BigInt.from(7)),
+        newEndPosition: Point(row: BigInt.from(0), column: BigInt.from(9)),
       ),
     );
     const source = "x = '🙂'\n";

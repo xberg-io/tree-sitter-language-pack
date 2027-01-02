@@ -27,10 +27,12 @@
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
     <NoWarn>$(NoWarn);NU5128</NoWarn>
     <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <PackageTags>language-pack;parser;syntax;tree-sitter</PackageTags>
   </PropertyGroup>
 
   <ItemGroup>
     <None Include="../../../LICENSE" Pack="true" PackagePath="/" />
+    <None Include="../../../ATTRIBUTIONS.md" Pack="true" PackagePath="/" />
     <None Include="../TreeSitterLanguagePack/runtimes/$(PublishedRID)/native/**" Pack="true" PackagePath="runtimes/$(PublishedRID)/native/" />
   </ItemGroup>
 

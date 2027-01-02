@@ -40,7 +40,7 @@ flutter_rust_bridge::frb_generated_boilerplate!(
     default_rust_auto_opaque = RustAutoOpaqueMoi,
 );
 pub(crate) const FLUTTER_RUST_BRIDGE_CODEGEN_VERSION: &str = "2.13.0";
-pub(crate) const FLUTTER_RUST_BRIDGE_CODEGEN_CONTENT_HASH: i32 = -1738895240; // alef:dart-schema-salt original=1273176072
+pub(crate) const FLUTTER_RUST_BRIDGE_CODEGEN_CONTENT_HASH: i32 = 843015854; // alef:dart-schema-salt original=1273176072
 
 // Section: executor
 
@@ -2277,7 +2277,7 @@ fn wire__crate__Parser_set_max_source_bytes_impl(
             let api_that = <RustOpaqueMoi<flutter_rust_bridge::for_generated::RustAutoOpaqueInner<Parser>>>::sse_decode(
                 &mut deserializer,
             );
-            let api_max_bytes = <Option<i64>>::sse_decode(&mut deserializer);
+            let api_max_bytes = <Option<u64>>::sse_decode(&mut deserializer);
             deserializer.end();
             move |context| {
                 transform_result_sse::<_, ()>((move || {
@@ -3974,14 +3974,14 @@ fn wire__crate__process_impl(
 const _: fn() = || {
     {
         let ByteRange = None::<crate::ByteRange>.unwrap();
-        let _: i64 = ByteRange.start;
-        let _: i64 = ByteRange.end;
+        let _: u64 = ByteRange.start;
+        let _: u64 = ByteRange.end;
     }
     {
         let ChunkContext = None::<crate::ChunkContext>.unwrap();
         let _: String = ChunkContext.language;
-        let _: i64 = ChunkContext.chunk_index;
-        let _: i64 = ChunkContext.total_chunks;
+        let _: u64 = ChunkContext.chunk_index;
+        let _: u64 = ChunkContext.total_chunks;
         let _: Vec<String> = ChunkContext.node_types;
         let _: Vec<String> = ChunkContext.context_path;
         let _: Vec<String> = ChunkContext.symbols_defined;
@@ -3992,10 +3992,10 @@ const _: fn() = || {
     {
         let CodeChunk = None::<crate::CodeChunk>.unwrap();
         let _: String = CodeChunk.content;
-        let _: i64 = CodeChunk.start_byte;
-        let _: i64 = CodeChunk.end_byte;
-        let _: i64 = CodeChunk.start_line;
-        let _: i64 = CodeChunk.end_line;
+        let _: u64 = CodeChunk.start_byte;
+        let _: u64 = CodeChunk.end_byte;
+        let _: u64 = CodeChunk.start_line;
+        let _: u64 = CodeChunk.end_line;
         let _: crate::ChunkContext = CodeChunk.metadata;
     }
     {
@@ -4122,14 +4122,14 @@ const _: fn() = || {
     }
     {
         let FileMetrics = None::<crate::FileMetrics>.unwrap();
-        let _: i64 = FileMetrics.total_lines;
-        let _: i64 = FileMetrics.code_lines;
-        let _: i64 = FileMetrics.comment_lines;
-        let _: i64 = FileMetrics.blank_lines;
-        let _: i64 = FileMetrics.total_bytes;
-        let _: i64 = FileMetrics.node_count;
-        let _: i64 = FileMetrics.error_count;
-        let _: i64 = FileMetrics.max_depth;
+        let _: u64 = FileMetrics.total_lines;
+        let _: u64 = FileMetrics.code_lines;
+        let _: u64 = FileMetrics.comment_lines;
+        let _: u64 = FileMetrics.blank_lines;
+        let _: u64 = FileMetrics.total_bytes;
+        let _: u64 = FileMetrics.node_count;
+        let _: u64 = FileMetrics.error_count;
+        let _: u64 = FileMetrics.max_depth;
     }
     {
         let GrammarSource = None::<crate::GrammarSource>.unwrap();
@@ -4153,9 +4153,9 @@ const _: fn() = || {
     }
     {
         let InputEdit = None::<crate::InputEdit>.unwrap();
-        let _: i64 = InputEdit.start_byte;
-        let _: i64 = InputEdit.old_end_byte;
-        let _: i64 = InputEdit.new_end_byte;
+        let _: u64 = InputEdit.start_byte;
+        let _: u64 = InputEdit.old_end_byte;
+        let _: u64 = InputEdit.new_end_byte;
         let _: crate::Point = InputEdit.start_position;
         let _: crate::Point = InputEdit.old_end_position;
         let _: crate::Point = InputEdit.new_end_position;
@@ -4168,15 +4168,15 @@ const _: fn() = || {
     }
     {
         let Point = None::<crate::Point>.unwrap();
-        let _: i64 = Point.row;
-        let _: i64 = Point.column;
+        let _: u64 = Point.row;
+        let _: u64 = Point.column;
     }
     {
         let ProcessConfig = None::<crate::ProcessConfig>.unwrap();
         let _: String = ProcessConfig.language;
         let _: Option<Vec<crate::Feature>> = ProcessConfig.features;
-        let _: Option<i64> = ProcessConfig.chunk_max_size;
-        let _: Option<i64> = ProcessConfig.max_source_bytes;
+        let _: Option<u64> = ProcessConfig.chunk_max_size;
+        let _: Option<u64> = ProcessConfig.max_source_bytes;
         let _: Option<u64> = ProcessConfig.parse_timeout_ms;
     }
     {
@@ -4195,12 +4195,12 @@ const _: fn() = || {
     }
     {
         let Span = None::<crate::Span>.unwrap();
-        let _: i64 = Span.start_byte;
-        let _: i64 = Span.end_byte;
-        let _: i64 = Span.start_line;
-        let _: i64 = Span.start_column;
-        let _: i64 = Span.end_line;
-        let _: i64 = Span.end_column;
+        let _: u64 = Span.start_byte;
+        let _: u64 = Span.end_byte;
+        let _: u64 = Span.start_line;
+        let _: u64 = Span.start_column;
+        let _: u64 = Span.end_line;
+        let _: u64 = Span.end_column;
     }
     {
         let StructureItem = None::<crate::StructureItem>.unwrap();
@@ -4444,8 +4444,8 @@ impl SseDecode for bool {
 impl SseDecode for crate::ByteRange {
     // Codec=Sse (Serialization based), see doc to use other codecs
     fn sse_decode(deserializer: &mut flutter_rust_bridge::for_generated::SseDeserializer) -> Self {
-        let mut var_start = <i64>::sse_decode(deserializer);
-        let mut var_end = <i64>::sse_decode(deserializer);
+        let mut var_start = <u64>::sse_decode(deserializer);
+        let mut var_end = <u64>::sse_decode(deserializer);
         return crate::ByteRange {
             start: var_start,
             end: var_end,
@@ -4457,8 +4457,8 @@ impl SseDecode for crate::ChunkContext {
     // Codec=Sse (Serialization based), see doc to use other codecs
     fn sse_decode(deserializer: &mut flutter_rust_bridge::for_generated::SseDeserializer) -> Self {
         let mut var_language = <String>::sse_decode(deserializer);
-        let mut var_chunkIndex = <i64>::sse_decode(deserializer);
-        let mut var_totalChunks = <i64>::sse_decode(deserializer);
+        let mut var_chunkIndex = <u64>::sse_decode(deserializer);
+        let mut var_totalChunks = <u64>::sse_decode(deserializer);
         let mut var_nodeTypes = <Vec<String>>::sse_decode(deserializer);
         let mut var_contextPath = <Vec<String>>::sse_decode(deserializer);
         let mut var_symbolsDefined = <Vec<String>>::sse_decode(deserializer);
@@ -4483,10 +4483,10 @@ impl SseDecode for crate::CodeChunk {
     // Codec=Sse (Serialization based), see doc to use other codecs
     fn sse_decode(deserializer: &mut flutter_rust_bridge::for_generated::SseDeserializer) -> Self {
         let mut var_content = <String>::sse_decode(deserializer);
-        let mut var_startByte = <i64>::sse_decode(deserializer);
-        let mut var_endByte = <i64>::sse_decode(deserializer);
-        let mut var_startLine = <i64>::sse_decode(deserializer);
-        let mut var_endLine = <i64>::sse_decode(deserializer);
+        let mut var_startByte = <u64>::sse_decode(deserializer);
+        let mut var_endByte = <u64>::sse_decode(deserializer);
+        let mut var_startLine = <u64>::sse_decode(deserializer);
+        let mut var_endLine = <u64>::sse_decode(deserializer);
         let mut var_metadata = <crate::ChunkContext>::sse_decode(deserializer);
         return crate::CodeChunk {
             content: var_content,
@@ -4827,14 +4827,14 @@ impl SseDecode for crate::Feature {
 impl SseDecode for crate::FileMetrics {
     // Codec=Sse (Serialization based), see doc to use other codecs
     fn sse_decode(deserializer: &mut flutter_rust_bridge::for_generated::SseDeserializer) -> Self {
-        let mut var_totalLines = <i64>::sse_decode(deserializer);
-        let mut var_codeLines = <i64>::sse_decode(deserializer);
-        let mut var_commentLines = <i64>::sse_decode(deserializer);
-        let mut var_blankLines = <i64>::sse_decode(deserializer);
-        let mut var_totalBytes = <i64>::sse_decode(deserializer);
-        let mut var_nodeCount = <i64>::sse_decode(deserializer);
-        let mut var_errorCount = <i64>::sse_decode(deserializer);
-        let mut var_maxDepth = <i64>::sse_decode(deserializer);
+        let mut var_totalLines = <u64>::sse_decode(deserializer);
+        let mut var_codeLines = <u64>::sse_decode(deserializer);
+        let mut var_commentLines = <u64>::sse_decode(deserializer);
+        let mut var_blankLines = <u64>::sse_decode(deserializer);
+        let mut var_totalBytes = <u64>::sse_decode(deserializer);
+        let mut var_nodeCount = <u64>::sse_decode(deserializer);
+        let mut var_errorCount = <u64>::sse_decode(deserializer);
+        let mut var_maxDepth = <u64>::sse_decode(deserializer);
         return crate::FileMetrics {
             total_lines: var_totalLines,
             code_lines: var_codeLines,
@@ -4909,9 +4909,9 @@ impl SseDecode for crate::ImportInfo {
 impl SseDecode for crate::InputEdit {
     // Codec=Sse (Serialization based), see doc to use other codecs
     fn sse_decode(deserializer: &mut flutter_rust_bridge::for_generated::SseDeserializer) -> Self {
-        let mut var_startByte = <i64>::sse_decode(deserializer);
-        let mut var_oldEndByte = <i64>::sse_decode(deserializer);
-        let mut var_newEndByte = <i64>::sse_decode(deserializer);
+        let mut var_startByte = <u64>::sse_decode(deserializer);
+        let mut var_oldEndByte = <u64>::sse_decode(deserializer);
+        let mut var_newEndByte = <u64>::sse_decode(deserializer);
         let mut var_startPosition = <crate::Point>::sse_decode(deserializer);
         let mut var_oldEndPosition = <crate::Point>::sse_decode(deserializer);
         let mut var_newEndPosition = <crate::Point>::sse_decode(deserializer);
@@ -5233,8 +5233,8 @@ impl SseDecode for crate::PackConfig {
 impl SseDecode for crate::Point {
     // Codec=Sse (Serialization based), see doc to use other codecs
     fn sse_decode(deserializer: &mut flutter_rust_bridge::for_generated::SseDeserializer) -> Self {
-        let mut var_row = <i64>::sse_decode(deserializer);
-        let mut var_column = <i64>::sse_decode(deserializer);
+        let mut var_row = <u64>::sse_decode(deserializer);
+        let mut var_column = <u64>::sse_decode(deserializer);
         return crate::Point {
             row: var_row,
             column: var_column,
@@ -5247,8 +5247,8 @@ impl SseDecode for crate::ProcessConfig {
     fn sse_decode(deserializer: &mut flutter_rust_bridge::for_generated::SseDeserializer) -> Self {
         let mut var_language = <String>::sse_decode(deserializer);
         let mut var_features = <Option<Vec<crate::Feature>>>::sse_decode(deserializer);
-        let mut var_chunkMaxSize = <Option<i64>>::sse_decode(deserializer);
-        let mut var_maxSourceBytes = <Option<i64>>::sse_decode(deserializer);
+        let mut var_chunkMaxSize = <Option<u64>>::sse_decode(deserializer);
+        let mut var_maxSourceBytes = <Option<u64>>::sse_decode(deserializer);
         let mut var_parseTimeoutMs = <Option<u64>>::sse_decode(deserializer);
         return crate::ProcessConfig {
             language: var_language,
@@ -5293,12 +5293,12 @@ impl SseDecode for crate::ProcessResult {
 impl SseDecode for crate::Span {
     // Codec=Sse (Serialization based), see doc to use other codecs
     fn sse_decode(deserializer: &mut flutter_rust_bridge::for_generated::SseDeserializer) -> Self {
-        let mut var_startByte = <i64>::sse_decode(deserializer);
-        let mut var_endByte = <i64>::sse_decode(deserializer);
-        let mut var_startLine = <i64>::sse_decode(deserializer);
-        let mut var_startColumn = <i64>::sse_decode(deserializer);
-        let mut var_endLine = <i64>::sse_decode(deserializer);
-        let mut var_endColumn = <i64>::sse_decode(deserializer);
+        let mut var_startByte = <u64>::sse_decode(deserializer);
+        let mut var_endByte = <u64>::sse_decode(deserializer);
+        let mut var_startLine = <u64>::sse_decode(deserializer);
+        let mut var_startColumn = <u64>::sse_decode(deserializer);
+        let mut var_endLine = <u64>::sse_decode(deserializer);
+        let mut var_endColumn = <u64>::sse_decode(deserializer);
         return crate::Span {
             start_byte: var_startByte,
             end_byte: var_endByte,
@@ -6567,8 +6567,8 @@ impl SseEncode for bool {
 impl SseEncode for crate::ByteRange {
     // Codec=Sse (Serialization based), see doc to use other codecs
     fn sse_encode(self, serializer: &mut flutter_rust_bridge::for_generated::SseSerializer) {
-        <i64>::sse_encode(self.start, serializer);
-        <i64>::sse_encode(self.end, serializer);
+        <u64>::sse_encode(self.start, serializer);
+        <u64>::sse_encode(self.end, serializer);
     }
 }
 
@@ -6576,8 +6576,8 @@ impl SseEncode for crate::ChunkContext {
     // Codec=Sse (Serialization based), see doc to use other codecs
     fn sse_encode(self, serializer: &mut flutter_rust_bridge::for_generated::SseSerializer) {
         <String>::sse_encode(self.language, serializer);
-        <i64>::sse_encode(self.chunk_index, serializer);
-        <i64>::sse_encode(self.total_chunks, serializer);
+        <u64>::sse_encode(self.chunk_index, serializer);
+        <u64>::sse_encode(self.total_chunks, serializer);
         <Vec<String>>::sse_encode(self.node_types, serializer);
         <Vec<String>>::sse_encode(self.context_path, serializer);
         <Vec<String>>::sse_encode(self.symbols_defined, serializer);
@@ -6591,10 +6591,10 @@ impl SseEncode for crate::CodeChunk {
     // Codec=Sse (Serialization based), see doc to use other codecs
     fn sse_encode(self, serializer: &mut flutter_rust_bridge::for_generated::SseSerializer) {
         <String>::sse_encode(self.content, serializer);
-        <i64>::sse_encode(self.start_byte, serializer);
-        <i64>::sse_encode(self.end_byte, serializer);
-        <i64>::sse_encode(self.start_line, serializer);
-        <i64>::sse_encode(self.end_line, serializer);
+        <u64>::sse_encode(self.start_byte, serializer);
+        <u64>::sse_encode(self.end_byte, serializer);
+        <u64>::sse_encode(self.start_line, serializer);
+        <u64>::sse_encode(self.end_line, serializer);
         <crate::ChunkContext>::sse_encode(self.metadata, serializer);
     }
 }
@@ -6889,14 +6889,14 @@ impl SseEncode for crate::Feature {
 impl SseEncode for crate::FileMetrics {
     // Codec=Sse (Serialization based), see doc to use other codecs
     fn sse_encode(self, serializer: &mut flutter_rust_bridge::for_generated::SseSerializer) {
-        <i64>::sse_encode(self.total_lines, serializer);
-        <i64>::sse_encode(self.code_lines, serializer);
-        <i64>::sse_encode(self.comment_lines, serializer);
-        <i64>::sse_encode(self.blank_lines, serializer);
-        <i64>::sse_encode(self.total_bytes, serializer);
-        <i64>::sse_encode(self.node_count, serializer);
-        <i64>::sse_encode(self.error_count, serializer);
-        <i64>::sse_encode(self.max_depth, serializer);
+        <u64>::sse_encode(self.total_lines, serializer);
+        <u64>::sse_encode(self.code_lines, serializer);
+        <u64>::sse_encode(self.comment_lines, serializer);
+        <u64>::sse_encode(self.blank_lines, serializer);
+        <u64>::sse_encode(self.total_bytes, serializer);
+        <u64>::sse_encode(self.node_count, serializer);
+        <u64>::sse_encode(self.error_count, serializer);
+        <u64>::sse_encode(self.max_depth, serializer);
     }
 }
 
@@ -6943,9 +6943,9 @@ impl SseEncode for crate::ImportInfo {
 impl SseEncode for crate::InputEdit {
     // Codec=Sse (Serialization based), see doc to use other codecs
     fn sse_encode(self, serializer: &mut flutter_rust_bridge::for_generated::SseSerializer) {
-        <i64>::sse_encode(self.start_byte, serializer);
-        <i64>::sse_encode(self.old_end_byte, serializer);
-        <i64>::sse_encode(self.new_end_byte, serializer);
+        <u64>::sse_encode(self.start_byte, serializer);
+        <u64>::sse_encode(self.old_end_byte, serializer);
+        <u64>::sse_encode(self.new_end_byte, serializer);
         <crate::Point>::sse_encode(self.start_position, serializer);
         <crate::Point>::sse_encode(self.old_end_position, serializer);
         <crate::Point>::sse_encode(self.new_end_position, serializer);
@@ -7214,8 +7214,8 @@ impl SseEncode for crate::PackConfig {
 impl SseEncode for crate::Point {
     // Codec=Sse (Serialization based), see doc to use other codecs
     fn sse_encode(self, serializer: &mut flutter_rust_bridge::for_generated::SseSerializer) {
-        <i64>::sse_encode(self.row, serializer);
-        <i64>::sse_encode(self.column, serializer);
+        <u64>::sse_encode(self.row, serializer);
+        <u64>::sse_encode(self.column, serializer);
     }
 }
 
@@ -7224,8 +7224,8 @@ impl SseEncode for crate::ProcessConfig {
     fn sse_encode(self, serializer: &mut flutter_rust_bridge::for_generated::SseSerializer) {
         <String>::sse_encode(self.language, serializer);
         <Option<Vec<crate::Feature>>>::sse_encode(self.features, serializer);
-        <Option<i64>>::sse_encode(self.chunk_max_size, serializer);
-        <Option<i64>>::sse_encode(self.max_source_bytes, serializer);
+        <Option<u64>>::sse_encode(self.chunk_max_size, serializer);
+        <Option<u64>>::sse_encode(self.max_source_bytes, serializer);
         <Option<u64>>::sse_encode(self.parse_timeout_ms, serializer);
     }
 }
@@ -7250,12 +7250,12 @@ impl SseEncode for crate::ProcessResult {
 impl SseEncode for crate::Span {
     // Codec=Sse (Serialization based), see doc to use other codecs
     fn sse_encode(self, serializer: &mut flutter_rust_bridge::for_generated::SseSerializer) {
-        <i64>::sse_encode(self.start_byte, serializer);
-        <i64>::sse_encode(self.end_byte, serializer);
-        <i64>::sse_encode(self.start_line, serializer);
-        <i64>::sse_encode(self.start_column, serializer);
-        <i64>::sse_encode(self.end_line, serializer);
-        <i64>::sse_encode(self.end_column, serializer);
+        <u64>::sse_encode(self.start_byte, serializer);
+        <u64>::sse_encode(self.end_byte, serializer);
+        <u64>::sse_encode(self.start_line, serializer);
+        <u64>::sse_encode(self.start_column, serializer);
+        <u64>::sse_encode(self.end_line, serializer);
+        <u64>::sse_encode(self.end_column, serializer);
     }
 }
 

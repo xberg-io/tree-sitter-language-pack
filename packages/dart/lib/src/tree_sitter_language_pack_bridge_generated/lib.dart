@@ -270,7 +270,7 @@ Future<Feature> createFeatureFromJson({required String json}) =>
 abstract class DownloadManager implements RustOpaqueInterface {
   Future<void> cleanCache();
 
-  Future<PlatformInt64> downloadAllBestEffort();
+  Future<BigInt> downloadAllBestEffort();
 
   Future<List<String>> installedLanguages();
 
@@ -290,9 +290,9 @@ abstract class Node implements RustOpaqueInterface {
 
   Future<Node?> childByFieldName({required String name});
 
-  Future<PlatformInt64> childCount();
+  Future<BigInt> childCount();
 
-  Future<PlatformInt64> endByte();
+  Future<BigInt> endByte();
 
   Future<Point> endPosition();
 
@@ -312,11 +312,11 @@ abstract class Node implements RustOpaqueInterface {
 
   Future<Node?> namedChild({required PlatformInt64 index});
 
-  Future<PlatformInt64> namedChildCount();
+  Future<BigInt> namedChildCount();
 
   Future<Node?> parent();
 
-  Future<PlatformInt64> startByte();
+  Future<BigInt> startByte();
 
   Future<Point> startPosition();
 
@@ -339,11 +339,11 @@ abstract class Pack implements RustOpaqueInterface {
 
   static Future<Pack?> discover() => RustLib.instance.api.cratePackDiscover();
 
-  Future<PlatformInt64> download({required List<String> names});
+  Future<BigInt> download({required List<String> names});
 
-  Future<PlatformInt64> downloadAll();
+  Future<BigInt> downloadAll();
 
-  Future<PlatformInt64> downloadGroup({required String name});
+  Future<BigInt> downloadGroup({required String name});
 
   Future<List<String>> downloadedLanguages();
 
@@ -355,7 +355,7 @@ abstract class Pack implements RustOpaqueInterface {
 
   Future<Language> languageCacheOnly({required String name});
 
-  Future<PlatformInt64> languageCount();
+  Future<BigInt> languageCount();
 
   Future<GrammarSource> languageSource({required String name});
 
@@ -403,7 +403,7 @@ abstract class Parser implements RustOpaqueInterface {
 
   Future<void> setLanguage({required String name});
 
-  Future<void> setMaxSourceBytes({PlatformInt64? maxBytes});
+  Future<void> setMaxSourceBytes({BigInt? maxBytes});
 
   Future<void> setParseTimeoutMs({BigInt? timeoutMs});
 }
@@ -445,10 +445,10 @@ sealed class AlefBridgeErrorWire with _$AlefBridgeErrorWire {
 /// A byte range — start (inclusive) to end (exclusive).
 class ByteRange {
   /// Inclusive start byte offset.
-  final PlatformInt64 start;
+  final BigInt start;
 
   /// Exclusive end byte offset.
-  final PlatformInt64 end;
+  final BigInt end;
 
   const ByteRange({required this.start, required this.end});
 
@@ -470,10 +470,10 @@ class ChunkContext {
   final String language;
 
   /// Zero-indexed position of this chunk within the file's chunk list.
-  final PlatformInt64 chunkIndex;
+  final BigInt chunkIndex;
 
   /// Total number of chunks the file was split into.
-  final PlatformInt64 totalChunks;
+  final BigInt totalChunks;
 
   /// Tree-sitter node kinds that appear at the top level of this chunk.
   final List<String> nodeTypes;
@@ -514,11 +514,11 @@ class ChunkContext {
       language.hashCode ^
       chunkIndex.hashCode ^
       totalChunks.hashCode ^
-      nodeTypes.hashCode ^
-      contextPath.hashCode ^
-      symbolsDefined.hashCode ^
-      comments.hashCode ^
-      docstrings.hashCode ^
+      _alefValueHash(nodeTypes) ^
+      _alefValueHash(contextPath) ^
+      _alefValueHash(symbolsDefined) ^
+      _alefValueHash(comments) ^
+      _alefValueHash(docstrings) ^
       hasErrorNodes.hashCode;
 
   @override
@@ -529,11 +529,11 @@ class ChunkContext {
           language == other.language &&
           chunkIndex == other.chunkIndex &&
           totalChunks == other.totalChunks &&
-          nodeTypes == other.nodeTypes &&
-          contextPath == other.contextPath &&
-          symbolsDefined == other.symbolsDefined &&
-          comments == other.comments &&
-          docstrings == other.docstrings &&
+          _alefValueEquals(nodeTypes, other.nodeTypes) &&
+          _alefValueEquals(contextPath, other.contextPath) &&
+          _alefValueEquals(symbolsDefined, other.symbolsDefined) &&
+          _alefValueEquals(comments, other.comments) &&
+          _alefValueEquals(docstrings, other.docstrings) &&
           hasErrorNodes == other.hasErrorNodes;
 }
 
@@ -543,20 +543,20 @@ class CodeChunk {
   final String content;
 
   /// Inclusive start byte offset of this chunk in the original source.
-  final PlatformInt64 startByte;
+  final BigInt startByte;
 
   /// Exclusive end byte offset of this chunk in the original source.
-  final PlatformInt64 endByte;
+  final BigInt endByte;
 
   /// Zero-indexed start line of this chunk.
-  final PlatformInt64 startLine;
+  final BigInt startLine;
 
   /// Zero-indexed row of the last byte actually included in this chunk
   /// (inclusive — the same row a `Span::end_line` would report for a node
   /// ending on that byte). Computed the same way regardless of whether the
   /// source has a trailing newline: it is always the row of `end_byte - 1`,
   /// never a phantom row past the file's real content.
-  final PlatformInt64 endLine;
+  final BigInt endLine;
 
   /// Contextual metadata about this chunk.
   final ChunkContext metadata;
@@ -738,8 +738,8 @@ class DataNode {
       kind.hashCode ^
       key.hashCode ^
       value.hashCode ^
-      attributes.hashCode ^
-      children.hashCode ^
+      _alefValueHash(attributes) ^
+      _alefValueHash(children) ^
       span.hashCode;
 
   @override
@@ -750,8 +750,8 @@ class DataNode {
           kind == other.kind &&
           key == other.key &&
           value == other.value &&
-          attributes == other.attributes &&
-          children == other.children &&
+          _alefValueEquals(attributes, other.attributes) &&
+          _alefValueEquals(children, other.children) &&
           span == other.span;
 }
 
@@ -916,7 +916,7 @@ class DocstringInfo {
       format.hashCode ^
       span.hashCode ^
       associatedItem.hashCode ^
-      parsedSections.hashCode;
+      _alefValueHash(parsedSections);
 
   @override
   bool operator ==(Object other) =>
@@ -927,7 +927,7 @@ class DocstringInfo {
           format == other.format &&
           span == other.span &&
           associatedItem == other.associatedItem &&
-          parsedSections == other.parsedSections;
+          _alefValueEquals(parsedSections, other.parsedSections);
 }
 
 @freezed
@@ -1116,28 +1116,28 @@ enum Feature {
 /// Aggregate metrics for a source file.
 class FileMetrics {
   /// Total number of lines (including blank and comment lines).
-  final PlatformInt64 totalLines;
+  final BigInt totalLines;
 
   /// Number of lines containing non-blank, non-comment source code.
-  final PlatformInt64 codeLines;
+  final BigInt codeLines;
 
   /// Number of lines that are entirely comments.
-  final PlatformInt64 commentLines;
+  final BigInt commentLines;
 
   /// Number of blank (whitespace-only) lines.
-  final PlatformInt64 blankLines;
+  final BigInt blankLines;
 
   /// Total byte length of the source file.
-  final PlatformInt64 totalBytes;
+  final BigInt totalBytes;
 
   /// Total number of nodes in the syntax tree.
-  final PlatformInt64 nodeCount;
+  final BigInt nodeCount;
 
   /// Number of error nodes in the syntax tree (parse errors).
-  final PlatformInt64 errorCount;
+  final BigInt errorCount;
 
   /// Maximum nesting depth reached in the syntax tree.
-  final PlatformInt64 maxDepth;
+  final BigInt maxDepth;
 
   const FileMetrics({
     required this.totalLines,
@@ -1312,7 +1312,7 @@ class ImportInfo {
   @override
   int get hashCode =>
       source.hashCode ^
-      items.hashCode ^
+      _alefValueHash(items) ^
       alias.hashCode ^
       isWildcard.hashCode ^
       span.hashCode;
@@ -1323,7 +1323,7 @@ class ImportInfo {
       other is ImportInfo &&
           runtimeType == other.runtimeType &&
           source == other.source &&
-          items == other.items &&
+          _alefValueEquals(items, other.items) &&
           alias == other.alias &&
           isWildcard == other.isWildcard &&
           span == other.span;
@@ -1332,13 +1332,13 @@ class ImportInfo {
 /// A change to a source document, measured in UTF-8 bytes.
 class InputEdit {
   /// Start offset in both documents.
-  final PlatformInt64 startByte;
+  final BigInt startByte;
 
   /// End offset of the replaced text in the original document.
-  final PlatformInt64 oldEndByte;
+  final BigInt oldEndByte;
 
   /// End offset of the replacement text in the new document.
-  final PlatformInt64 newEndByte;
+  final BigInt newEndByte;
 
   /// Start position in both documents.
   final Point startPosition;
@@ -1445,7 +1445,8 @@ class PackConfig {
   const PackConfig({this.cacheDir, this.languages, this.groups});
 
   @override
-  int get hashCode => cacheDir.hashCode ^ languages.hashCode ^ groups.hashCode;
+  int get hashCode =>
+      cacheDir.hashCode ^ _alefValueHash(languages) ^ _alefValueHash(groups);
 
   @override
   bool operator ==(Object other) =>
@@ -1453,14 +1454,14 @@ class PackConfig {
       other is PackConfig &&
           runtimeType == other.runtimeType &&
           cacheDir == other.cacheDir &&
-          languages == other.languages &&
-          groups == other.groups;
+          _alefValueEquals(languages, other.languages) &&
+          _alefValueEquals(groups, other.groups);
 }
 
 /// A source position — row + column, zero-indexed.
 class Point {
   /// Zero-indexed row number.
-  final PlatformInt64 row;
+  final BigInt row;
 
   /// Zero-indexed column, counted in **bytes** from the start of the row.
   ///
@@ -1476,7 +1477,7 @@ class Point {
   /// non-ASCII byte, and must re-measure the row against the source text
   /// instead. Earlier releases documented this field as UTF-16 code units;
   /// that was never what the value contained.
-  final PlatformInt64 column;
+  final BigInt column;
 
   const Point({required this.row, required this.column});
 
@@ -1525,7 +1526,7 @@ class ProcessConfig {
   /// [`Error::InvalidRange`](crate::Error::InvalidRange). A zero-sized chunk
   /// limit previously produced an empty chunk list and silently discarded the
   /// whole source; use `None` to mean "do not chunk".
-  final PlatformInt64? chunkMaxSize;
+  final BigInt? chunkMaxSize;
 
   /// Reject source longer than this many bytes instead of parsing it.
   /// Default: `None` (unbounded).
@@ -1539,7 +1540,7 @@ class ProcessConfig {
   /// Exceeding the limit fails the call with
   /// [`Error::InvalidRange`](crate::Error::InvalidRange) — the source is never
   /// silently truncated.
-  final PlatformInt64? maxSourceBytes;
+  final BigInt? maxSourceBytes;
 
   /// Wall-clock budget for the parse step, in milliseconds.
   /// Default: `None` (no timeout).
@@ -1561,7 +1562,7 @@ class ProcessConfig {
   @override
   int get hashCode =>
       language.hashCode ^
-      features.hashCode ^
+      _alefValueHash(features) ^
       chunkMaxSize.hashCode ^
       maxSourceBytes.hashCode ^
       parseTimeoutMs.hashCode;
@@ -1572,7 +1573,7 @@ class ProcessConfig {
       other is ProcessConfig &&
           runtimeType == other.runtimeType &&
           language == other.language &&
-          features == other.features &&
+          _alefValueEquals(features, other.features) &&
           chunkMaxSize == other.chunkMaxSize &&
           maxSourceBytes == other.maxSourceBytes &&
           parseTimeoutMs == other.parseTimeoutMs;
@@ -1655,14 +1656,14 @@ class ProcessResult {
   int get hashCode =>
       language.hashCode ^
       metrics.hashCode ^
-      structure.hashCode ^
-      imports.hashCode ^
-      exports.hashCode ^
-      comments.hashCode ^
-      docstrings.hashCode ^
-      symbols.hashCode ^
-      diagnostics.hashCode ^
-      chunks.hashCode ^
+      _alefValueHash(structure) ^
+      _alefValueHash(imports) ^
+      _alefValueHash(exports) ^
+      _alefValueHash(comments) ^
+      _alefValueHash(docstrings) ^
+      _alefValueHash(symbols) ^
+      _alefValueHash(diagnostics) ^
+      _alefValueHash(chunks) ^
       data.hashCode;
 
   @override
@@ -1672,14 +1673,14 @@ class ProcessResult {
           runtimeType == other.runtimeType &&
           language == other.language &&
           metrics == other.metrics &&
-          structure == other.structure &&
-          imports == other.imports &&
-          exports == other.exports &&
-          comments == other.comments &&
-          docstrings == other.docstrings &&
-          symbols == other.symbols &&
-          diagnostics == other.diagnostics &&
-          chunks == other.chunks &&
+          _alefValueEquals(structure, other.structure) &&
+          _alefValueEquals(imports, other.imports) &&
+          _alefValueEquals(exports, other.exports) &&
+          _alefValueEquals(comments, other.comments) &&
+          _alefValueEquals(docstrings, other.docstrings) &&
+          _alefValueEquals(symbols, other.symbols) &&
+          _alefValueEquals(diagnostics, other.diagnostics) &&
+          _alefValueEquals(chunks, other.chunks) &&
           data == other.data;
 }
 
@@ -1689,24 +1690,24 @@ class ProcessResult {
 /// positions (for display and diagnostics).
 class Span {
   /// Inclusive start byte offset in the source.
-  final PlatformInt64 startByte;
+  final BigInt startByte;
 
   /// Exclusive end byte offset in the source.
-  final PlatformInt64 endByte;
+  final BigInt endByte;
 
   /// Zero-indexed line number of the span's start.
-  final PlatformInt64 startLine;
+  final BigInt startLine;
 
   /// Zero-indexed column of the span's start, counted in **bytes** from the
   /// start of the line — not characters, not UTF-16 code units.
-  final PlatformInt64 startColumn;
+  final BigInt startColumn;
 
   /// Zero-indexed line number of the span's end.
-  final PlatformInt64 endLine;
+  final BigInt endLine;
 
   /// Zero-indexed column of the span's end, counted in **bytes** from the
   /// start of the line — not characters, not UTF-16 code units.
-  final PlatformInt64 endColumn;
+  final BigInt endColumn;
 
   const Span({
     required this.startByte,
@@ -1813,8 +1814,8 @@ class StructureItem {
       name.hashCode ^
       visibility.hashCode ^
       span.hashCode ^
-      children.hashCode ^
-      decorators.hashCode ^
+      _alefValueHash(children) ^
+      _alefValueHash(decorators) ^
       docComment.hashCode ^
       signature.hashCode ^
       bodySpan.hashCode;
@@ -1828,8 +1829,8 @@ class StructureItem {
           name == other.name &&
           visibility == other.visibility &&
           span == other.span &&
-          children == other.children &&
-          decorators == other.decorators &&
+          _alefValueEquals(children, other.children) &&
+          _alefValueEquals(decorators, other.decorators) &&
           docComment == other.docComment &&
           signature == other.signature &&
           bodySpan == other.bodySpan;
@@ -1958,4 +1959,44 @@ sealed class SymbolKind with _$SymbolKind {
 
   /// A symbol kind not covered by the standard variants.
   const factory SymbolKind.other({required String field0}) = SymbolKind_Other;
+}
+
+bool _alefValueEquals(Object? a, Object? b) {
+  if (identical(a, b)) return true;
+  if (a is List && b is List) {
+    if (a.length != b.length) return false;
+    for (var i = 0; i < a.length; i++) {
+      if (!_alefValueEquals(a[i], b[i])) return false;
+    }
+    return true;
+  }
+  if (a is Map && b is Map) {
+    return a.length == b.length &&
+        a.keys.every(
+          (key) => b.containsKey(key) && _alefValueEquals(a[key], b[key]),
+        );
+  }
+  if (a is Set && b is Set) {
+    return a.length == b.length && a.containsAll(b);
+  }
+  if (a is (Object?, Object?) && b is (Object?, Object?)) {
+    return _alefValueEquals(a.$1, b.$1) && _alefValueEquals(a.$2, b.$2);
+  }
+  return a == b;
+}
+
+int _alefValueHash(Object? value) {
+  if (value is List) return Object.hashAll(value.map(_alefValueHash));
+  if (value is Map) {
+    return Object.hashAllUnordered(
+      value.entries.map(
+        (entry) => Object.hash(entry.key, _alefValueHash(entry.value)),
+      ),
+    );
+  }
+  if (value is Set) return Object.hashAllUnordered(value);
+  if (value is (Object?, Object?)) {
+    return Object.hash(_alefValueHash(value.$1), _alefValueHash(value.$2));
+  }
+  return value.hashCode;
 }

@@ -40,7 +40,7 @@
     <dependency>
       <groupId>io.github.tree-sitter</groupId>
       <artifactId>jtreesitter</artifactId>
-      <version>0.26.1</version>
+      <version>0.27.0</version>
       <scope>test</scope>
     </dependency>
 
@@ -200,7 +200,7 @@
         <artifactId>maven-surefire-plugin</artifactId>
         <version>3.7.0</version>
         <configuration>
-          <argLine>--enable-preview --enable-native-access=ALL-UNNAMED -Djava.library.path=${project.basedir}/../../target/release</argLine>
+          <argLine>--enable-native-access=ALL-UNNAMED -Djava.library.path=${project.basedir}/../../target/release</argLine>
         </configuration>
       </plugin>
     </plugins>

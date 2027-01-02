@@ -11,6 +11,12 @@
   ],
   "name": "@xberg-io/tree-sitter-language-pack",
   "version": "2.4.0",
+  "keywords": [
+    "language-pack",
+    "parser",
+    "syntax",
+    "tree-sitter"
+  ],
   "description": "Pre-compiled tree-sitter grammars for 587 programming languages",
   "license": "MIT",
   "homepage": "https://docs.tree-sitter-language-pack.xberg.io",
@@ -36,7 +42,8 @@
     "binding.cjs",
     "index.mjs",
     "index.d.ts",
-    "*.node"
+    "*.node",
+    "ATTRIBUTIONS.md"
   ],
   "optionalDependencies": {
     "@xberg-io/tree-sitter-language-pack-darwin-arm64": "2.4.0",

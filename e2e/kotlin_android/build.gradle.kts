@@ -4,7 +4,7 @@ import java.util.zip.ZipFile
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 
 plugins {
-    id("com.android.library") version "9.2.1"
+    id("com.android.library") version "9.5.3"
 }
 
 group = "io.xberg.tslp.android"
@@ -64,14 +64,14 @@ dependencies {
     ktreesitterHostNative("io.github.tree-sitter:ktreesitter-jvm:$ktreesitterVersion@jar")
 
     // Jackson for JSON assertion helpers
-    testImplementation("com.fasterxml.jackson.core:jackson-annotations:2.22")
-    testImplementation("com.fasterxml.jackson.core:jackson-databind:2.22.2")
-    testImplementation("com.fasterxml.jackson.datatype:jackson-datatype-jdk8:2.22.2")
+    testImplementation("com.fasterxml.jackson.core:jackson-annotations:2.23")
+    testImplementation("com.fasterxml.jackson.core:jackson-databind:2.23.1")
+    testImplementation("com.fasterxml.jackson.datatype:jackson-datatype-jdk8:2.23.1")
 
     // jackson-module-kotlin registers constructors/properties for Kotlin data
     // classes, which have no default constructor and cannot be deserialized by
     // plain Jackson without this module.
-    testImplementation("com.fasterxml.jackson.module:jackson-module-kotlin:2.22.2")
+    testImplementation("com.fasterxml.jackson.module:jackson-module-kotlin:2.23.1")
 
     // jspecify for null-safety annotations on wrapped types
     testImplementation("org.jspecify:jspecify:1.0.1")
@@ -205,8 +205,8 @@ tasks.withType<Test> {
     }
 }
 
-tasks.matching { it.name.startsWith("processDebug") || it.name.startsWith("processRelease") }.configureEach {
-    if (project.properties["alef.skipHostJni"] != "true" && name.contains("UnitTestJavaRes")) {
+tasks.matching { it.name.endsWith("UnitTestJavaRes") && (it.name.startsWith("process") || it.name.startsWith("compress")) }.configureEach {
+    if (project.properties["alef.skipHostJni"] != "true") {
         dependsOn("copyHostJni")
     }
 }
