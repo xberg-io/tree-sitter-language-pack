@@ -48,6 +48,8 @@ const Mesh &reference(const Mesh &m) { return m; }
 auto trailing() -> Mesh { return Mesh(); }
 int (parenthesized)(int n) { return n; }
 int (*returns_function_pointer(void))(int) { return nullptr; }
+int (*returns_array_pointer())[4] { return nullptr; }
+int (&returns_array_reference())[4] { return table; }
 template <typename T> T largest(T a, T b) { return a > b ? a : b; }
 template <> int largest<int>(int a, int b) { return a; }
 bool operator==(const Mesh &a, const Mesh &b) { return true; }
@@ -63,6 +65,8 @@ bool operator==(const Mesh &a, const Mesh &b) { return true; }
             "Function trailing",
             "Function parenthesized",
             "Function returns_function_pointer",
+            "Function returns_array_pointer",
+            "Function returns_array_reference",
             "Function largest",
             "Function largest<int>",
             "Function operator==",
@@ -88,6 +92,31 @@ Mesh::operator bool() const { return true; }
             "Function geo::Mesh::data",
             "Function Mesh::operator=",
             "Function Mesh::operator bool",
+        ]
+    );
+}
+
+#[test]
+fn cpp_conversion_operators_are_named_by_the_whole_type_they_convert_to() {
+    let source = "struct Handle {
+  operator int() const;
+  operator int*() const;
+  operator const Mesh &() const { return mesh; }
+  operator Mesh &&();
+  operator char **();
+};
+Handle::operator int*() const { return nullptr; }
+";
+    assert_eq!(
+        outline(&extract(source, "cpp").structure),
+        [
+            "Struct Handle",
+            "  Method operator int",
+            "  Method operator int*",
+            "  Method operator const Mesh &",
+            "  Method operator Mesh &&",
+            "  Method operator char **",
+            "Function Handle::operator int*",
         ]
     );
 }
@@ -189,7 +218,9 @@ fn cpp_names_that_define_nothing_are_not_items() {
 struct Opaque *handle;
 enum class Later : int;
 int (*callback)(int);
+int (*callbacks[4])(int);
 int table[4];
+int (*row)[4];
 int Mesh::count = 0;
 template class Hash<int>;
 struct { int x; } nameless;
@@ -197,6 +228,7 @@ class Holder {
   friend class Forward;
   friend void swap(Holder &a, Holder &b);
   int (*hook)(int);
+  int count = [] { int local(int); return 0; }();
   Forward *next;
 };
 void run() {
@@ -217,15 +249,75 @@ void run() {
 fn cpp_blocks_behind_a_macro_are_not_functions_and_their_locals_are_not_either() {
     let source = "TEST_CASE(\"adds\") {
   std::lock_guard<std::mutex> lock(mutex);
+#ifdef DEBUG
+  std::string label(text);
+#endif
+}
+TEST_SUITE(\"mesh\") {
+namespace fixtures {
+int prepare(int);
+}
 }
 BEGIN_NAMESPACE
 namespace detail {
 int helper() { return 1; }
+int declared(int);
+template <typename T> void write(T value);
 }
 ";
     assert_eq!(
         outline(&extract_with_recovery(source, "cpp").structure),
-        ["Function helper"]
+        [
+            "Namespace fixtures",
+            "  Function prepare",
+            "Function helper",
+            "Function declared",
+            "Function write",
+        ]
+    );
+}
+
+#[test]
+fn cpp_types_defined_in_a_function_are_items_but_functions_declared_there_are_not() {
+    let source = "void run() {
+  struct Local { void member(); };
+  class API Exported { void member(); };
+  int nested(int);
+  FOREACH item {
+    std::string text(other);
+  }
+}
+TEST_CASE(\"adds\") {
+  struct Fixture { void member(); };
+  int nested(int);
+}
+";
+    assert_eq!(
+        outline(&extract_with_recovery(source, "cpp").structure),
+        [
+            "Function run",
+            "  Struct Local",
+            "    Method member",
+            "  Class Exported",
+            "    Method member",
+            "Struct Fixture",
+            "  Method member",
+        ]
+    );
+}
+
+#[test]
+fn cpp_members_of_a_type_behind_an_export_macro_survive_conditional_compilation() {
+    let source = "class API Mesh {
+#ifdef DEBUG
+  void check() const;
+#endif
+  int count() { int local(int); return 0; }
+};
+";
+    assert_eq!(
+        outline(&extract(source, "cpp").structure),
+        ["Class Mesh", "  Method check", "  Method count"]
     );
 }
 

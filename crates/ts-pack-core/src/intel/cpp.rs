@@ -12,8 +12,8 @@
 //!
 //! A function declared without a body is an item too, as it is for C: it is what
 //! a reader of a header is looking for. Function pointers, forward declarations,
-//! friends declared but not defined, and anything declared inside a function
-//! body are not.
+//! friends declared but not defined, and functions declared inside a function
+//! body are not. A type defined inside one is, as it is for Java and Python.
 //!
 //! C itself has its own adapter, [`super::c`].
 
@@ -53,36 +53,108 @@ pub(super) enum Declaration<'tree> {
     Prototypes { kind: StructureKind, names: Vec<String> },
 }
 
-/// The declaration `node` makes, given the kind of the item it sits in.
+/// What surrounds a declaration, which decides what it declares.
+#[derive(Clone, Copy, PartialEq, Eq)]
+enum Scope {
+    /// A file, a namespace or a type.
+    Members,
+    /// A block of statements, where `std::string text(other);` is a variable
+    /// that reads as a function taking an `other`.
+    Block,
+    Friend,
+}
+
+/// The scopes around the node being walked, innermost last.
+///
+/// Kept on the way down because looking a parent up costs as much as the node
+/// is deep.
+#[derive(Default)]
+pub(super) struct Scopes {
+    open: Vec<(usize, Scope)>,
+    /// Node id of a block that is the body of a type or namespace which a macro
+    /// made the grammar read as a function.
+    members_block: Option<usize>,
+}
+
+impl Scopes {
+    /// Drop the scopes that do not contain a node at `depth`.
+    pub(super) fn leave(&mut self, depth: usize) {
+        while self.open.last().is_some_and(|(opened, _)| depth <= *opened) {
+            self.open.pop();
+        }
+    }
+
+    fn current(&self) -> Scope {
+        self.open.last().map_or(Scope::Members, |(_, scope)| *scope)
+    }
+
+    /// Record the scope `node` opens, if it opens one.
+    pub(super) fn enter(&mut self, node: &Node<'_>, depth: usize, source: &str) {
+        let scope = match node.kind() {
+            "field_declaration_list" | "declaration_list" => Scope::Members,
+            "compound_statement" if self.members_block == Some(node.id()) => Scope::Members,
+            // ~keep Not every block belongs to an item: `TEST_CASE("adds") { }`
+            // ~keep and a lambda have one too.
+            "compound_statement" => Scope::Block,
+            "friend_declaration" => Scope::Friend,
+            "function_definition" | "template_declaration" => {
+                if let Some(body) = self.misread_body(&templated(*node), source) {
+                    self.members_block = Some(body.id());
+                }
+                return;
+            }
+            _ => return,
+        };
+        self.open.push((depth, scope));
+    }
+
+    /// The body of a `function_definition` that defines no function.
+    fn misread_body<'tree>(&self, node: &Node<'tree>, source: &str) -> Option<Node<'tree>> {
+        if node.kind() != "function_definition" {
+            return None;
+        }
+        let is_namespace = || {
+            self.current() == Scope::Members
+                && node
+                    .child_by_field_name("declarator")
+                    .is_some_and(|declarator| function_name(declarator, source).is_none())
+        };
+        (type_behind_macro(node).is_some() || is_namespace())
+            .then(|| node.child_by_field_name("body"))
+            .flatten()
+    }
+}
+
+/// The declaration `node` makes, given the kind of the item it sits in and the
+/// scopes around it.
 pub(super) fn declaration<'tree>(
     node: &Node<'tree>,
     source: &str,
     enclosing: Option<&StructureKind>,
+    scopes: &Scopes,
 ) -> Option<Declaration<'tree>> {
+    let scope = scopes.current();
     let declared = templated(*node);
     match declared.kind() {
         "function_definition" => Some(Declaration::Item {
-            kind: type_behind_macro(&declared).unwrap_or_else(|| function_kind(&declared, enclosing)),
+            kind: type_behind_macro(&declared).unwrap_or_else(|| function_kind(scope, enclosing)),
             name: definition_name(&declared, source)?.to_string(),
             body: declared.child_by_field_name("body"),
         }),
-        "declaration" | "field_declaration" => {
-            if is_local_or_friend(&declared, enclosing) {
-                return None;
-            }
+        "declaration" | "field_declaration" if scope == Scope::Members => {
+            let kind = function_kind(scope, enclosing);
             let mut cursor = declared.walk();
-            let mut names: Vec<String> = declared
+            let mut names = declared
                 .children_by_field_name("declarator", &mut cursor)
                 .filter_map(|declarator| function_name(declarator, source))
-                .map(str::to_string)
-                .collect();
-            let kind = function_kind(&declared, enclosing);
+                .map(str::to_string);
             // ~keep An item for the template keeps the walk from reporting the
             // ~keep declaration inside it a second time.
             if node.id() != declared.id() {
-                let name = names.pop()?;
+                let name = names.next()?;
                 return Some(Declaration::Item { kind, name, body: None });
             }
+            let names: Vec<String> = names.collect();
             (!names.is_empty()).then_some(Declaration::Prototypes { kind, names })
         }
         "namespace_definition" => defined(&declared, source, StructureKind::Namespace),
@@ -135,7 +207,11 @@ fn function_name<'source>(declarator: Node<'_>, source: &'source str) -> Option<
     let mut current = declarator;
     loop {
         match current.kind() {
-            "pointer_declarator" | "reference_declarator" | "parenthesized_declarator" | "attributed_declarator" => {
+            "pointer_declarator"
+            | "reference_declarator"
+            | "array_declarator"
+            | "parenthesized_declarator"
+            | "attributed_declarator" => {
                 current = inner_declarator(&current)?;
             }
             "function_declarator" => {
@@ -154,8 +230,9 @@ fn function_name<'source>(declarator: Node<'_>, source: &'source str) -> Option<
     }
 }
 
-/// `operator bool` or `Mesh::operator bool`, which have no declarator around
-/// them: their parameters are inside the operator itself.
+/// `operator bool` or `Mesh::operator int *`, which have no declarator around
+/// them: the parameters are inside the operator, at the bottom of a declarator
+/// that starts with the `*` or `&` of the type.
 fn conversion_name<'source>(node: &Node<'_>, source: &'source str) -> Option<&'source str> {
     let mut operator = *node;
     while operator.kind() == "qualified_identifier" {
@@ -164,7 +241,10 @@ fn conversion_name<'source>(node: &Node<'_>, source: &'source str) -> Option<&'s
     if operator.kind() != "operator_cast" {
         return None;
     }
-    let parameters = operator.child_by_field_name("declarator")?;
+    let mut parameters = operator.child_by_field_name("declarator")?;
+    while parameters.kind() != "abstract_function_declarator" {
+        parameters = inner_declarator(&parameters)?;
+    }
     Some(source.get(node.start_byte()..parameters.start_byte())?.trim_end())
 }
 
@@ -196,24 +276,12 @@ fn defined<'tree>(node: &Node<'tree>, source: &str, kind: StructureKind) -> Opti
 }
 
 /// A function declared directly in a type is its method, unless it is a friend.
-fn function_kind(node: &Node<'_>, enclosing: Option<&StructureKind>) -> StructureKind {
-    if is_type(enclosing) && !has_parent(node, "friend_declaration") {
+fn function_kind(scope: Scope, enclosing: Option<&StructureKind>) -> StructureKind {
+    if is_type(enclosing) && scope != Scope::Friend {
         StructureKind::Method
     } else {
         StructureKind::Function
     }
-}
-
-/// Whether a declaration without a body declares nothing of the file's own.
-///
-/// In a block, `std::string text(other);` reads as a function that takes an
-/// `other`. A block need not belong to a function item: `TEST_CASE("adds") { }`
-/// has one too. The body of a type behind a macro is the only block that holds
-/// real declarations.
-fn is_local_or_friend(node: &Node<'_>, enclosing: Option<&StructureKind>) -> bool {
-    matches!(enclosing, Some(StructureKind::Function | StructureKind::Method))
-        || has_parent(node, "friend_declaration")
-        || (!is_type(enclosing) && has_parent(node, "compound_statement"))
 }
 
 fn is_type(kind: Option<&StructureKind>) -> bool {
@@ -222,10 +290,6 @@ fn is_type(kind: Option<&StructureKind>) -> bool {
         Some(StructureKind::Other(label)) => label == "Union",
         _ => false,
     }
-}
-
-fn has_parent(node: &Node<'_>, kind: &str) -> bool {
-    node.parent().is_some_and(|parent| parent.kind() == kind)
 }
 
 /// The declarator `node` wraps, which a reference and parentheses hold as an

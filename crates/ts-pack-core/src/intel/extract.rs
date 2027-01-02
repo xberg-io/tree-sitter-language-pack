@@ -278,6 +278,7 @@ struct StructureScope {
     open: Vec<OpenItem>,
     done: Vec<StructureItem>,
     quote_depth: Option<usize>,
+    cpp_scopes: cpp::Scopes,
 }
 
 impl StructureScope {
@@ -308,6 +309,7 @@ impl StructureScope {
         {
             top.body_depth = None;
         }
+        self.cpp_scopes.leave(depth);
     }
 
     /// Add a finished item to the innermost open one.
@@ -355,7 +357,9 @@ impl StructureScope {
         }
         if cpp::is_family(language) {
             let enclosing = self.open.last().map(|open| &open.item.kind);
-            match cpp::declaration(node, source, enclosing) {
+            let declaration = cpp::declaration(node, source, enclosing, &self.cpp_scopes);
+            self.cpp_scopes.enter(node, depth, source);
+            match declaration {
                 Some(cpp::Declaration::Item { kind, name, body }) => {
                     self.push(
                         node,
