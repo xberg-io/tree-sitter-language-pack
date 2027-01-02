@@ -11,6 +11,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Java: the `jtreesitter` dependency is now 0.27.0.
 - The bindings are generated with Alef 1.6.0.
+- Python: `ByteRange`, `Point`, `InputEdit`, `Diagnostic`, `DocstringInfo`, `GrammarSource`, `StructureItem` and
+  `SymbolInfo` now compare by value and hash by value, so equal objects are one set entry or dict key. Rust derives
+  `Hash` for these types.
 - **Breaking** (Dart): `usize` values, such as byte offsets, line numbers and counts, are `BigInt` instead of `int`.
 - C: `include/ts_pack.h` declares `extern "C"` for C++ and adds `ts_pack_last_error_type`.
 - Swift: `PackConfig` has an initializer.

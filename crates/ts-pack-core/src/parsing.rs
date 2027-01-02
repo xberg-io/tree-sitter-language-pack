@@ -19,7 +19,7 @@ use tree_sitter::Language;
 use crate::error::Error;
 
 /// A source position — row + column, zero-indexed.
-#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Hash)]
 #[cfg_attr(feature = "serde", derive(serde::Serialize, serde::Deserialize))]
 pub struct Point {
     /// Zero-indexed row number.
@@ -60,7 +60,7 @@ impl From<tree_sitter::Point> for Point {
 }
 
 /// A change to a source document, measured in UTF-8 bytes.
-#[derive(Debug, Clone, PartialEq, Eq)]
+#[derive(Debug, Clone, PartialEq, Eq, Hash)]
 #[cfg_attr(feature = "serde", derive(serde::Serialize, serde::Deserialize))]
 pub struct InputEdit {
     /// Start offset in both documents.
@@ -78,7 +78,7 @@ pub struct InputEdit {
 }
 
 /// A byte range — start (inclusive) to end (exclusive).
-#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Hash)]
 #[cfg_attr(feature = "serde", derive(serde::Serialize, serde::Deserialize))]
 pub struct ByteRange {
     /// Inclusive start byte offset.

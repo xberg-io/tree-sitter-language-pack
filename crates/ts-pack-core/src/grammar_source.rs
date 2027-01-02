@@ -10,7 +10,7 @@
 /// generator's `parser.c` output changes. `queries_hash` changes independently
 /// when the bundled queries change. Neither changes with the pack version or the
 /// tree-sitter runtime version.
-#[derive(Debug, Clone, PartialEq, Eq)]
+#[derive(Debug, Clone, PartialEq, Eq, Hash)]
 #[cfg_attr(feature = "serde", derive(serde::Serialize, serde::Deserialize))]
 pub struct GrammarSource {
     /// Canonical language name this identity belongs to.
