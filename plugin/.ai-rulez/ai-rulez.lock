@@ -2,16 +2,16 @@
 # Refresh it with `ai-rulez lock`; `ai-rulez generate --locked` fails when it is stale.
 
 version = 1
-ai_rulez_version = '5.20.0'
+ai_rulez_version = '5.21.0'
 scope = 'all'
 outputs_pinned = true
-tree = 'sha256:a9a85879ac85a82c86db9070bc14fe7d3fe4e4c93aa4c1d498efc21120a5ae96'
+tree = 'sha256:287701b61e41c9a6528c90352bdaf4f24d0361f16b746045cdbf8c0686e3d970'
 
 [[item]]
 kind = 'skill'
 id = 'tree-sitter-language-pack'
 path = 'skills/tree-sitter-language-pack'
-digest = 'sha256:64896e9e99144289bc140aaa7762383dd83adf4f44083a1e59b60f254dcdda7b'
+digest = 'sha256:a0bb88b0d7af0457630bdba48793b8e492e1581a825df76c44abc27b72c849ff'
 
 [[item]]
 kind = 'skill'
